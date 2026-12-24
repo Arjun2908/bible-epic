@@ -4,7 +4,7 @@
  "passage": "Genesis 17",
  "translation": "BSB",
  "takes": 3,
- "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. The age of the patriarchs in the ancient Near East, about four thousand years ago: people dressed in simple garments of wool or linen, undyed or dyed in earth colours, tents of black goat hair, tools of wood, stone and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no borders, no watermark, no modern objects.",
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. The age of the patriarchs in the ancient Near East, about four thousand years ago: people dressed in simple garments of wool or linen, undyed or dyed in earth colours, tools of wood, stone and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no borders, no watermark, no modern objects.",
  "characters": {
   "ABRAM": {
    "name": "Abram",
@@ -60,7 +60,9 @@
   "FLINT": "a knife of knapped flint: a leaf-shaped blade of dark grey-brown stone about a hand long with a rippled, chipped surface, its grip wrapped in a strip of leather; it is stone, not metal",
   "CLOTHED": "Everyone is fully clothed in tunic and mantle. No blood, no wound and no bare body anywhere",
   "NOEYES": "His eyes are natural dark eyes and do not glow",
-  "DAWNSKY": "a vast dawn sky of deep blue paling to rose and gold at the horizon, with the last few stars fading"
+  "DAWNSKY": "a vast dawn sky of deep blue paling to rose and gold at the horizon, with the last few stars fading",
+  "HILLBG": "Behind him there is only the open grassy hillside and the pale morning sky, soft and out of focus. He is outdoors on the open hill: no tents, no poles, no walls, no buildings, no animals, no goats, no jars, no baskets, no tools",
+  "HERDSMEN": "two herdsmen of the household, bearded men standing upright in clean knee-length tunics of brown wool with rope belts and sandals, their hands empty"
  },
  "voices": {
   "G": "bm_george -2",
@@ -666,7 +668,7 @@
    "refs": [
     "ABRAHAM"
    ],
-   "prompt": "Close view of {ABRAHAM}, kneeling, seen from the chest up, his face lifted and his eyes shut, tears running into his white beard, his lips moving as if silently repeating a new name, warm golden-white light on his face from above. {ONE}. {NOHALO}. Close view."
+   "prompt": "Close view of {ABRAHAM}, kneeling on an open grassy hillside, seen from the chest up, his face lifted and his eyes shut, his cheeks wet, his lips a little parted as if silently repeating a new name, warm golden-white light on his face from above. {HILLBG}. {ONE}. {NOHALO}. Close view."
   },
   {
    "id": "F1",
@@ -749,7 +751,7 @@
    "refs": [
     "ABRAHAM"
    ],
-   "prompt": "Close view of {ABRAHAM}, his face raised and turned a little to the right toward a golden-white light from outside the picture, his brows drawn together, grave and attentive, as a man listening to a hard command. Head and shoulders only. {ONE}. {NOEYES}. {NOHALO}. Close view."
+   "prompt": "Close view of {ABRAHAM}, kneeling on an open grassy hillside, his face raised and turned a little to the right toward a golden-white light from outside the picture, his brows drawn together, grave and attentive, as a man listening to a hard command. Head and shoulders only. {HILLBG}. {ONE}. {NOEYES}. {NOHALO}. Close view."
   },
   {
    "id": "J2",
@@ -765,7 +767,7 @@
    "refs": [
     "ABRAHAM"
    ],
-   "prompt": "{ABRAHAM}, kneeling on the grass, looks down at his own two open hands held in front of him, old, weathered and lined, as if considering his own body; golden-white light falls on his hands and white head from above the frame. Seen from the front, from the waist up. {ONE}. {NOHALO}. Medium close view."
+   "prompt": "{ABRAHAM}, kneeling in the grass of an open hillside, looks down at his own two open, empty hands held in front of him, old, weathered and lined, as if considering his own body; soft golden morning light falls on him from above the frame. His hands hold nothing and do not glow, and no light shines from his hands or his chest. Seen from the front, from the waist up. {HILLBG}. {ONE}. {NOHALO}. Medium close view."
   },
   {
    "id": "K2",
@@ -886,7 +888,7 @@
    "refs": [
     "ABRAHAM"
    ],
-   "prompt": "Then he laughed: very close, low view of {ABRAHAM}, crouched low on his knees and elbows in the grass, his head only a hand's breadth above the ground and turned toward us, laughing silently to himself in disbelief, his eyes creased almost shut, his mouth open in a wide smile in his white beard, one hand half covering his mouth. Golden-white light from above on his white hair. {ONE}. {NOHALO}. Close view."
+   "prompt": "Very close, low view on an open grassy hillside: {ABRAHAM}, is crouched low on his knees and elbows in the spring grass, his head only a hand's breadth above the ground and turned toward us, laughing silently to himself in wonder, his eyes creased almost shut, a wide smile in his white beard, one hand half covering his mouth. Golden-white light from above on his white hair. {HILLBG}. {ONE}. {NOHALO}. Close view."
   },
   {
    "id": "Q3",
@@ -945,7 +947,7 @@
    "refs": [
     "ABRAHAM"
    ],
-   "prompt": "Close view of {ABRAHAM}, his face lifted into warm golden-white light from above, tears on his lined cheeks and a slow, wondering smile spreading in his white beard. Head and shoulders only. {ONE}. {NOEYES}. {NOHALO}. Close view."
+   "prompt": "Close view of {ABRAHAM}, kneeling on an open grassy hillside, his face lifted into warm golden-white light from above, his lined cheeks wet and a slow, wondering smile spreading in his white beard. Head and shoulders only. {HILLBG}. {ONE}. {NOEYES}. {NOHALO}. Close view."
   },
   {
    "id": "T1",
@@ -1011,7 +1013,7 @@
    "refs": [
     "ABRAHAM"
    ],
-   "prompt": "On that very day: {ABRAHAM}, strides with firm, quick steps down the hillside into the camp, his staff in his hand and his red mantle blown back, his face set with purpose. Beside the nearest black tent two herdsmen in rough brown wool tunics look up from their work at him in surprise. Exactly three people, all men. Medium wide view."
+   "prompt": "On that very day: {ABRAHAM}, strides with firm, quick steps down a grassy hillside path toward a low black goat-hair tent under oak trees, his staff in his hand, his red mantle lying on his shoulder, his face set with purpose. Beside the tent stand {HERDSMEN}, turning their heads toward him in surprise. Exactly three people, all men, no one else. No goats in the foreground, no weapons, no sticks in the herdsmen's hands. Medium wide view."
   },
   {
    "id": "W2",
@@ -1108,7 +1110,7 @@
    "id": "V-A3",
    "from": "A3",
    "duration": 6,
-   "prompt": "Animate this painting. The light pours down and brightens on the hillside, the grass bends away from it as in a strong wind, his mantle blows back and his staff drops into the grass as he shields his eyes. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The light from above brightens a little on the hillside; he keeps one hand raised to shield his eyes, sways back half a step and stands still, his staff staying in his other hand, the grass stirring only slightly. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. The ground, the rocks and the grass stay exactly as they are: nothing spreads over the ground and nothing new grows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A4",
@@ -1120,7 +1122,7 @@
    "id": "V-B1",
    "from": "B1",
    "duration": 6,
-   "prompt": "Animate this painting. He presses his hand to his chest and bows his head a little; the light on the grass before him shimmers softly and his mantle stirs. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He presses his hand to his chest and bows his head a little, breathing slowly; the light before him stays steady. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. The ground, the rocks and the grass stay exactly as they are: nothing spreads over the ground and nothing new grows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B2",
@@ -1132,7 +1134,7 @@
    "id": "V-C1",
    "from": "C1",
    "duration": 6,
-   "prompt": "Animate this painting. He stays face down on the ground the whole time, his shoulders rising and falling as he breathes, his fingers pressing into the grass; the light on his back shimmers and the grass bends in the wind. He does not lift his head and his face is never seen. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He stays face down on the ground the whole time, his shoulders rising and falling as he breathes, his fingers pressing into the grass. He does not lift his head and his face is never seen. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. The ground, the rocks and the grass stay exactly as they are: nothing spreads over the ground and nothing new grows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-D1",
@@ -1156,7 +1158,7 @@
    "id": "V-E2",
    "from": "E2",
    "duration": 6,
-   "prompt": "Animate this painting. A tear runs down into his beard; with his eyes still shut his lips slowly form a word twice, and he breathes out. His eyes stay closed. No glow around his head. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. With his eyes still shut his lips slowly form a word twice, and he breathes out. His eyes stay closed. His face stays exactly as wet as it is painted: no new tears, no drops and no streams run down. No glow around his head. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-F1",
@@ -1174,7 +1176,7 @@
    "id": "V-G1",
    "from": "G1",
    "duration": 6,
-   "prompt": "Animate this painting. He lifts his open hands a little higher and his chest rises with a deep breath; his beard and mantle stir in the wind. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He lifts his open hands a little higher and his chest rises with a deep breath; his beard stirs slightly. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-G2",
@@ -1210,7 +1212,7 @@
    "id": "V-I1",
    "from": "I1",
    "duration": 6,
-   "prompt": "Animate this painting. He stays kneeling with bowed head, nods once slowly and tightens his hands on his knees; his mantle stirs. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He stays kneeling with bowed head, nods once slowly and tightens his hands on his knees. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-I2",
@@ -1228,19 +1230,19 @@
    "id": "V-J2",
    "from": "J2",
    "duration": 6,
-   "prompt": "Animate this painting. The low sunlight slides slowly across the cloth and glints along the chipped edge of the stone blade; a corner of the linen lifts in a breath of wind. The knife does not move and stays exactly the same size and shape. No hand appears, no blood appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The low sunlight slides very slowly across the cloth; a corner of the linen lifts in a breath of wind. The knife does not move and stays exactly the same size and shape; it stays dull, dark grey-brown stone the whole time and does not shine, flash or turn silver or metal. No hand appears, no blood appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K1",
    "from": "K1",
    "duration": 6,
-   "prompt": "Animate this painting. He slowly turns his open hands over and back again, looking at them, then lets them sink a little. His head stays bowed toward his hands. No glow around his head, his eyes stay natural. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He slowly turns his open hands over and back again, looking at them, then lets them sink a little. His head stays bowed toward his hands. His hands stay empty and never glow; no light shines from them. No glow around his head, his eyes stay natural. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K2",
    "from": "K2",
    "duration": 6,
-   "prompt": "Animate this painting. The grass in the wide empty space between the man and the light ripples in the wind; he bows slowly forward where he kneels. He does not move closer to the light and the light does not move toward him. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He bows slowly forward where he kneels; the grass between the man and the light stirs only slightly. He does not move closer to the light and the light does not move toward him. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. The ground, the rocks and the grass stay exactly as they are: nothing spreads over the ground and nothing new grows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-L1",
@@ -1306,7 +1308,7 @@
    "id": "V-P2",
    "from": "P2",
    "duration": 6,
-   "prompt": "Animate this painting. His head jerks up, his eyes widen and his lifted hands tremble; he draws a sharp breath. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. His head jerks up a little, his eyes widen and his lifted hands tremble; he draws a sharp breath. His mouth does not open wider than it is painted. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-P3",
@@ -1324,7 +1326,7 @@
    "id": "V-Q2",
    "from": "Q2",
    "duration": 6,
-   "prompt": "Animate this painting. He laughs silently to himself, his shoulders shaking, shakes his head a little and presses his hand over his mouth, his eyes creased shut. He stays crouched low over the grass and does not stand up. No glow around his head. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He laughs silently to himself, his shoulders shaking, shakes his head a little and presses his hand over his mouth, his eyes creased shut. His mouth never opens wide. He stays crouched low over the grass and does not stand up. No glow around his head. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-Q3",
@@ -1348,7 +1350,7 @@
    "id": "V-R2",
    "from": "R2",
    "duration": 6,
-   "prompt": "Animate this painting. He stretches his open hands further toward the light and his lips move in urgent speech; his beard and sleeves stir in the wind. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He stretches his open hands a little further toward the light and his lips move in earnest, low speech; his mouth never opens wide. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-S1",
@@ -1366,7 +1368,7 @@
    "id": "V-S3",
    "from": "S3",
    "duration": 6,
-   "prompt": "Animate this painting. The smile slowly spreads across his face, a tear runs down his cheek into his beard and he gives one small breath of a laugh, shaking his head in wonder. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The smile slowly spreads across his face and he gives one small breath of a laugh, shaking his head a little in wonder. His face stays exactly as wet as it is painted: no new tears, no drops and no streams run down. His white hair and beard keep their colour. The light stays formless light the whole time: it never becomes a figure, a face, a cloth, a beam with edges or any solid shape. His eyes stay natural and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-T1",
@@ -1402,7 +1404,7 @@
    "id": "V-V1",
    "from": "V1",
    "duration": 6,
-   "prompt": "Animate this painting. The column of light draws slowly straight upward and away into the sky, narrowing and growing fainter, and its glow fades from the grass around the kneeling man, who keeps looking up. The light stays formless: no figure, no face, no wings and no shape appears in the light or the clouds. He is seen only from behind. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The column of light draws slowly straight upward and away into the sky, narrowing and growing fainter, and its glow fades from the land below; the kneeling man keeps looking up. The light stays formless: no figure, no face, no wings and no shape appears in the light or the clouds. He is seen only from behind and never turns his head. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. The ground, the rocks and the grass stay exactly as they are: nothing spreads over the ground and nothing new grows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-V2",
@@ -1414,7 +1416,7 @@
    "id": "V-W1",
    "from": "W1",
    "duration": 6,
-   "prompt": "Animate this painting. He strides down into the camp with firm steps, his mantle blowing back, and the two herdsmen straighten up and watch him come. There stay exactly three men. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He walks down toward the tent with firm steps, his staff in his hand; the two herdsmen stay where they stand and turn their heads to watch him come. There stay exactly three men from beginning to end. No one else appears. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-W2",
@@ -1432,7 +1434,7 @@
    "id": "V-W4",
    "from": "W4",
    "duration": 6,
-   "prompt": "Animate this painting. The old hand closes around the leather grip of the nearest flint knife and lifts it slowly a little way above the cloth; the water in the bowl trembles. The knife stays stone, the same size and shape. No second hand, no blood and no face comes into view. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The old hand closes around the leather grip of the nearest flint knife and lifts it slowly a little way above the cloth; the water in the bowl trembles. The knives stay dull, dark grey-brown stone, the same size and shape, and never shine, flash or turn silver or metal. No second hand, no blood and no face comes into view. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-W5",
@@ -1468,7 +1470,7 @@
    "id": "V-AA2",
    "from": "AA2",
    "duration": 6,
-   "prompt": "Animate this painting. He looks up at the evening sky as another star or two slowly comes out; the lamp flame wavers in the breeze and he draws the mantle closer around his shoulders. No moon rises, no shooting star, and no glow appears around his head. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He looks up at the evening sky, breathing slowly, and the lamp flame wavers in the breeze. The stars stay exactly as painted: no new stars appear, no sparkles, no moon rises, no shooting star, and no glow appears around his head. His red mantle hangs still against his body and keeps its dark russet colour; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
  "shots": [],
@@ -1498,12 +1500,41 @@
   "P3": 3,
   "Q3": 2,
   "S2": 2,
-  "T2": 1,
+  "T2": 2,
   "T3": 1,
   "U2": 3,
   "W4": 1,
   "W5": 3,
-  "AA1": 1
+  "AA1": 1,
+  "A2": 2,
+  "A3": 2,
+  "A4": 3,
+  "B1": 1,
+  "C1": 3,
+  "E1": 3,
+  "G1": 3,
+  "I1": 1,
+  "K2": 1,
+  "N2": 3,
+  "O1": 2,
+  "O2": 1,
+  "P1": 2,
+  "P2": 1,
+  "Q1": 1,
+  "Q4": 3,
+  "R1": 1,
+  "R2": 1,
+  "S1": 1,
+  "T1": 3,
+  "U1": 2,
+  "V1": 3,
+  "V2": 2,
+  "W2": 1,
+  "W3": 1,
+  "X1": 2,
+  "Y1": 2,
+  "Z1": 3,
+  "AA2": 1
  },
  "cues": {},
  "card_title": "Father of Many Nations",
