@@ -94,7 +94,9 @@
   "BEER": "the place of the well at Beersheba: a wide, shallow valley of dry pale-gold grassland and stony ground crossed by a broad dry stream bed of pale gravel, under a huge sky; no walls, no houses, no town",
   "SAPLING": "a young tamarisk tree, a slender sapling about waist high with thin reddish-brown stems and soft, feathery grey-green foliage",
   "NOTOWN": "The background is only open grassland, the dry stream bed and sky: no walls, no houses, no town, no flags and no ruins",
-  "BOW": "a simple hunting bow of plain wood, a single curved stave as long as his arm span with a string of twisted gut"
+  "BOW": "a simple hunting bow of plain wood, a single curved stave as long as his arm span with a string of twisted gut",
+  "FULLSKIN": "a full water bag made from a whole dark-brown goat hide sewn shut: round, tight and bulging with water like a stuffed sack about as long as a forearm, with a narrow tied neck and a leather carrying strap; it is a closed, bulging bag, not a flat hide, not a pelt and not a cloth",
+  "NOFRAME": "The well is only the low ring of rough stones, knee high: no wooden frame, no posts, no beam, no windlass, no roof, no rope and no bucket over it"
  },
  "voices": {
   "G": "bm_george -2",
@@ -1027,7 +1029,7 @@
     "HAGAR_OLDER",
     "ISHMAEL"
    ],
-   "prompt": "At dawn at the edge of a camp of black tents, three people stand. From left to right they are: {ABRAHAM}, who is settling the strap of a full dark-brown goat-hide water skin onto the woman's shoulder with both hands; then {HAGAR_OLDER}, in the middle, standing still with a cloth bundle of bread tied on her other shoulder and her eyes lowered; then {ISHMAEL}, at the right, a tall youth, nearly grown, looking at the old man with a bewildered face. {THREEP}: one old man, one woman and one youth. Medium view."
+   "prompt": "At dawn at the edge of a camp of black tents, three people stand. From left to right they are: {ABRAHAM}, who with both hands is settling onto the woman's shoulder the leather strap of {FULLSKIN}, which hangs heavy at her side; then {HAGAR_OLDER}, in the middle, standing still with a cloth bundle of bread tied on her other shoulder and her eyes lowered; then {ISHMAEL}, at the right, a tall youth, nearly grown, looking at the old man with a bewildered face. {THREEP}: one old man, one woman and one youth. Medium view."
   },
   {
    "id": "N4",
@@ -1174,7 +1176,7 @@
    "refs": [
     "HAGAR_OLDER"
    ],
-   "prompt": "{HAGAR_OLDER}, kneels at the low stone rim of a desert well and leans over it, pushing a dark-brown goat-hide water skin down at arm's length into the dark water just below the rim, water splashing over her wrists. {ONE}. Medium view."
+   "prompt": "{HAGAR_OLDER}, kneels at {WELL}, and leans over the low rim, holding by its neck a water bag of dark-brown goat hide, a sewn bag half swollen with water, which she pushes down into the dark water just below the rim, water splashing over her wrists. The bag is a sewn bag with a narrow neck, not a flat hide, not a pelt and not a cloth. {NOFRAME}. {ONE}. Medium view."
   },
   {
    "id": "S4",
@@ -1184,7 +1186,7 @@
     "HAGAR_OLDER",
     "ISHMAEL"
    ],
-   "prompt": "Beside the low stone ring of a desert well, {ISHMAEL}, a tall youth, nearly grown, sits on the ground drinking thirstily from the neck of a full dark-brown goat-hide water skin that he grips in both hands, water running down his chin; {HAGAR_OLDER}, kneels beside him holding up the bottom of the skin, watching him with tears and a breaking smile. {MOTHERSON}. Medium view."
+   "prompt": "Beside {WELL}, {ISHMAEL}, a tall youth, nearly grown, sits on the ground drinking thirstily from the narrow neck of {FULLSKIN}, which he grips in both hands and tilts up to his mouth, water running down his chin; {HAGAR_OLDER}, kneels beside him holding up the round bottom of the bag, watching him with tears and a breaking smile. {MOTHERSON}. {NOFRAME}. Medium view."
   },
   {
    "id": "T1",
@@ -1194,7 +1196,7 @@
     "HAGAR_OLDER",
     "ISHMAEL"
    ],
-   "prompt": "Evening in the desert. {ISHMAEL}, a tall youth, nearly grown, now walking upright and strong with a full dark-brown water skin slung on his shoulder, and {HAGAR_OLDER}, beside him, walk away from a stone well toward bare hills, while a soft golden-white light from above the frame lies on the ground ahead of them. {MOTHERSON}. {NOLIGHTFIG}. {NOHALO}. Medium wide view."
+   "prompt": "Evening in the desert. {ISHMAEL}, a tall youth, nearly grown, now walking upright and strong with {FULLSKIN}, slung on his shoulder, and {HAGAR_OLDER}, beside him, are seen from behind and a little to one side, walking away from us toward bare hills; behind them in the foreground stands {WELL}, while a soft golden-white light from above the frame lies on the ground ahead of them. {MOTHERSON}. {NOFRAME}. {NOLIGHTFIG}. {NOHALO}. Medium wide view."
   },
   {
    "id": "T2",
@@ -1323,7 +1325,7 @@
     "ABIMELECH",
     "PHICOL"
    ],
-   "prompt": "{ABIMELECH}, at the left, has turned sharply to {PHICOL}, at the right, and questions him with a hard look and one pointing finger; the commander spreads his empty hands and shakes his head. A stone well stands in the grassland behind them. {TWOMEN}. No one draws a weapon. Medium view."
+   "prompt": "{ABIMELECH}, at the left, has turned sharply to {PHICOL}, at the right, and questions him with a hard look and one pointing finger; the commander spreads his empty hands and shakes his head. In the grassland behind them stands {WELL}. {NOFRAME}. {TWOMEN}. No one draws a weapon. Medium view."
   },
   {
    "id": "AA1",
@@ -1361,7 +1363,7 @@
    "refs": [
     "ABIMELECH"
    ],
-   "prompt": "{ABIMELECH}, stands pointing downward with one hand at the woolly white backs of a few lambs seen only partly along the bottom edge of the picture, his eyebrows raised in question as he looks toward someone just outside the left of the picture. {ONE}. Medium view."
+   "prompt": "{ABIMELECH}, stands pointing downward with one hand at the woolly white backs of a few lambs seen only partly along the bottom edge of the picture, his eyebrows raised in question as he looks toward someone just outside the left of the picture. {ONE}. He stands outdoors on open dry grassland of pale gold grass under a wide sky: no walls, no buildings, no doorways, no tents, no jars and no tools anywhere. Medium view."
   },
   {
    "id": "AD1",
@@ -1971,7 +1973,30 @@
   "AE2": 1,
   "AG1": 2,
   "AG3": 1,
-  "AH1": 2
+  "AH1": 2,
+  "I3": 3,
+  "J2": 1,
+  "O1": 1,
+  "O3": 1,
+  "P3": 2,
+  "P4": 1,
+  "Q3": 3,
+  "R1": 2,
+  "R2": 1,
+  "S1": 1,
+  "T2": 3,
+  "T3": 2,
+  "U2": 1,
+  "V1": 3,
+  "V2": 2,
+  "W1": 3,
+  "W3": 3,
+  "Y1": 1,
+  "Z1": 1,
+  "AA1": 3,
+  "AA2": 1,
+  "AE1": 1,
+  "AF1": 3
  },
  "cues": {},
  "card_title": "The Son of Promise",
