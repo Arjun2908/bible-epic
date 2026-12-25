@@ -26,7 +26,7 @@
    "E13a"
   ],
   "blev10_07": [
-   "E33a"
+   "G06a"
   ],
   "blev10_10": [
    "H02a"
@@ -49,14 +49,21 @@
   "F24a": "pan left",
   "K07b": "tilt up",
   "E06a": "crop",
-  "G03b": "crop",
-  "E12a": "tilt down",
+  "G03b": [
+   "crop",
+   "pull back",
+   "eyes"
+  ],
+  "E12a": [
+   "crop",
+   "pull back"
+  ],
   "F22a": "crop"
  },
  "cues": {
   "tension": [
    "G01a",
-   "G03a"
+   "G03b"
   ],
   "swell": [
    "F22a",
@@ -64,5 +71,8 @@
   ],
   "strike": "G02a",
   "resolve": "END"
- }
+ },
+ "skip": [
+  "G03a"
+ ]
 }
