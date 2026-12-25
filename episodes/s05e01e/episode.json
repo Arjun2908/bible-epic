@@ -114,7 +114,9 @@
   "NERMAN": "Ner, a broad, blunt-faced man of about fifty-five with a grizzled black beard, in an ankle-length robe of dark-grey wool with an ochre sash",
   "ABIELMAN": "Abiel, a very old man of about eighty-five with a long white beard, in an ankle-length robe of undyed cream wool",
   "ONEPHIL": "one Philistine soldier, a clean-shaven man with olive-brown skin, wearing a feather crown: a plain bronze head band from which one dense, even ring of short, stiff, upright reddish-brown feathers rises straight up all round the head like a tall brush with a flat top; no metal helmet, no crest, no plume, no loose long feathers; a dull-red tunic and a plain brown leather corselet",
-  "INLAND": "Behind there are only bare inland hills of pale rock: no sea, no water"
+  "INLAND": "Behind there are only bare inland hills of pale rock: no sea, no water",
+  "GRAVE": "He is grave: his lips are closed, the corners of his mouth turn down, he does not smile and no teeth show",
+  "OFFICER": "an unarmed old Israelite officer with a grey beard and a plain brown head cloth, in an ankle-length robe of dull-green wool with a rope belt and empty hands"
  },
  "beats": [
   {
@@ -2376,7 +2378,7 @@
     "JONATHAN",
     "BEARER"
    ],
-   "prompt": "Seen from behind: {JONATHAN}, and {BEARER}, advance side by side across a stony hilltop field while {PRED}, flee before them in panic, some tripping and falling, dropping their spears. {NOBLOOD}. {INLAND}. Wide view."
+   "prompt": "Seen from behind: in the foreground {JONATHAN}, and {BEARER}, stride forward side by side across a stony hilltop field; before them {PRED}, run away from them toward the far edge of the field, all of them seen from behind, showing only their backs, some stumbling, their spears dropped on the ground. {NOBLOOD}. {INLAND}. Wide view."
   },
   {
    "id": "B14b",
@@ -2432,19 +2434,16 @@
    "verses": "14:17",
    "tag": "T",
    "refs": [
-    "SAUL",
-    "ABNER"
+    "SAUL"
    ],
-   "prompt": "Under {POMTREE}: {SAUL}, on his feet, gives an order to {ABNER}, who stands before him, on the right. {TWO}. {NOHALO}. {POMBG}. Medium view."
+   "prompt": "Under {POMTREE}: {SAUL}, on his feet, on the left, gives an order to {OFFICER}, who stands before him on the right. {TWO}. {NOWEAP}. {NOHALO}. {POMBG}. Medium view."
   },
   {
    "id": "B17b",
    "verses": "14:17",
    "tag": "T",
-   "refs": [
-    "ABNER"
-   ],
-   "prompt": "{ABNER}, walks along a line of standing {TROOPS}, counting them with his hand. No tents, no buildings. Medium-wide view."
+   "refs": [],
+   "prompt": "{OFFICER}, walks along a line of standing {TROOPS}, counting them with his open hand. {NOWEAP}. No tents, no buildings. Medium-wide view."
   },
   {
    "id": "B17c",
@@ -2661,7 +2660,7 @@
    "refs": [
     "JONATHAN"
    ],
-   "prompt": "{JONATHAN}, points with two fingers to his own bright eyes as he speaks to three tired bearded men in wool tunics sitting before him. Exactly four people. {FORBG}. Medium view."
+   "prompt": "In an oak wood, {JONATHAN}, stands and speaks earnestly to three tired bearded men in wool tunics who sit on the ground before him; one of his hands is open at chest height, the other holds a plain straight wooden staff. His face is serious and troubled, he does not smile. Exactly four people. {FORBG}. Medium view."
   },
   {
    "id": "B30a",
@@ -2912,7 +2911,7 @@
    "refs": [
     "JONATHAN"
    ],
-   "prompt": "{JONATHAN}, stands alone on a bare hilltop, all eyes on him, a ring of silent bearded men in wool tunics far behind him. He lifts his head, calm. {NOHALO}. No tents, no buildings. Medium-wide view."
+   "prompt": "{JONATHAN}, stands alone on a bare hilltop, a ring of silent bearded men in wool tunics far behind him, all looking at him. {GRAVE}. {NOHALO}. No tents, no buildings, grey overcast sky. Medium-wide view."
   },
   {
    "id": "B43a",
@@ -2931,7 +2930,7 @@
    "refs": [
     "JONATHAN"
    ],
-   "prompt": "Medium-close view of {JONATHAN}, answering honestly, holding {JSTAFF}, upright in one hand. {ONE}. {NOHALO}. {HILLBG}."
+   "prompt": "Medium-close view of {JONATHAN}, facing someone outside the picture, holding {JSTAFF}, upright in one hand, honest and sad. {GRAVE}. {ONE}. {NOHALO}. {HILLBG}. Grey overcast light."
   },
   {
    "id": "B44a",
@@ -2949,7 +2948,7 @@
    "refs": [
     "JONATHAN"
    ],
-   "prompt": "Close view of {JONATHAN}, his eyes lowered, accepting, still. {ONE}. {NOHALO}. {HILLBG}."
+   "prompt": "Close view of {JONATHAN}, his eyes lowered, accepting a sentence of death, still. {GRAVE}. {ONE}. {NOHALO}. {HILLBG}. Grey overcast light."
   },
   {
    "id": "B45a",
@@ -4324,7 +4323,53 @@
   "B51a": 1,
   "B52a": 1,
   "B52b": 2,
-  "B52c": 2
+  "B52c": 2,
+  "A02b": 2,
+  "A03a": 2,
+  "A10a": 3,
+  "A10b": 2,
+  "A11a": 3,
+  "A13a": 1,
+  "A14a": 3,
+  "A15a": 2,
+  "A16a": 2,
+  "A22b": 1,
+  "B01a": 2,
+  "B01b": 3,
+  "B03a": 3,
+  "B06a": 3,
+  "B06b": 2,
+  "B07a": 1,
+  "B08a": 1,
+  "B09a": 1,
+  "B09b": 1,
+  "B10a": 2,
+  "B10b": 3,
+  "B11a": 1,
+  "B12b": 2,
+  "B13a": 1,
+  "B13b": 1,
+  "B13d": 3,
+  "B17a": 1,
+  "B17b": 1,
+  "B18b": 1,
+  "B19a": 1,
+  "B19b": 2,
+  "B27a": 2,
+  "B27c": 1,
+  "B28a": 1,
+  "B29a": 1,
+  "B30b": 2,
+  "B36c": 3,
+  "B40a": 2,
+  "B41b": 1,
+  "B41d": 1,
+  "B43a": 3,
+  "B45b": 3,
+  "B45d": 3,
+  "B49a": 2,
+  "B49b": 2,
+  "B50b": 2
  },
  "cues": [],
  "card_title": "Saul and Jonathan",
@@ -4345,7 +4390,7 @@
  "notes": [
   "Text: 1 Samuel 13:1-23 and 14:1-52 in full, no verse skipped or abridged (one beat per verse), cut from the BSB by program. Speakers: N narrator; SA Saul; JO Jonathan; AB his armor-bearer; SM Samuel; AH Ahijah; PE the people; PH the Philistines; SO a soldier. Read verse by verse; no slips found.",
   "Still ids: A = chapter 13, B = chapter 14, then verse and letter; clips are V-<still id> (an r at the end marks a retake). Tags: T from the text, I inferred, D dramatized, REF character sheet (not in the film, no clip).",
-  "New sheets: REF-JONATHAN, REF-ARMOR-BEARER (chapter 14 only; not named), REF-AHIJAH, REF-MERAB, REF-MICHAL. Abner is REF-ABNER of s05e02a (the Abner sheets made here are not used). Saul is the pilot's REF-SAUL from here on: with a grown son who fights he cannot be the young man of chapters 9-12; how 13:1 (thirty years old; forty-two years) is counted is not resolved. Samuel is REF-SAMUEL-OLD (s05e01c), the ark REF-ARK (s05e01b).",
+  "New sheets: REF-JONATHAN, REF-ARMOR-BEARER (chapter 14 only; not named), REF-AHIJAH, REF-MERAB, REF-MICHAL. Abner (14:50 only) is REF-ABNER of s05e02a; at the roll call of 14:17 the text names no officer, so an unnamed unarmed old man counts (his sword would contradict 13:22). Saul is the pilot's REF-SAUL from here on: with a grown son who fights he cannot be the young man of chapters 9-12; how 13:1 (thirty years old; forty-two years) is counted is not resolved. Samuel is REF-SAMUEL-OLD (s05e01c), the ark REF-ARK (s05e01b).",
   "13:3 and 14:13-14: no blow, body or blood is shown. 13:8 the seven pebbles are D. 13:9 the offering is a fire on the altar; the animal is seen alive only. What exactly Saul's wrong was is left to Samuel's words. 13:14 the man after God's own heart is a distant shepherd from behind, not named (I). 13:19-22 only Saul and Jonathan have a sword or spear; the troops carry clubs, slings and farm tools; the armor-bearer carries a shield.",
   "14:3 the ephod is a plain white linen over-garment (I; compare 22:18). 14:18 follows the BSB ('the ark of God'); the Greek has 'the ephod'. 14:15 the earthquake has no light or figure. 14:32 the eating with blood is hunger in the dusk without gore. 14:41-42 the look of Urim and Thummim is unknown: two plain small stones and a closed linen pouch (I). 14:47 the enemies are seen in flight only; the Edomites are red-haired from Genesis 25:25 (I). 14:49-51 Ahinoam, Ishvi, Malchishua, Kish, Ner and Abiel are description blocks; the family is painted as portraits."
  ]

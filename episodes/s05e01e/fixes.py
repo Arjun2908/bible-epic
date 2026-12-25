@@ -24,3 +24,16 @@ if 'B14a' in [s['id'] for s in stills]: rep('B14a', '{NOBLOOD}. Wide view.', '{N
 SEL = dict(A01a=2,A01b=2,A02a=2,A02c=2,A03d=2,A03e=1,A04a=1,A04c=1,A05a=1,A05c=2,A06a=3,A06b=1,A06c=3,A07a=1,A07b=2,A07c=2,A08a=3,A08b=1,A08c=3,A08d=2,A09a=2,A09b=2,A09c=3,A11b=2,A11c=1,A12b=2,A13b=2,A13c=2,A14b=3,A15b=3,A16b=3,A17a=1,A17b=1,A18b=1,A19a=2,A20a=1,A20b=1,A21a=3,A22a=2,
  B02a=3,B02b=2,B03b=2,B03c=1,B04a=2,B04b=1,B05a=3,B06c=2,B12a=1,B14b=1,B15b=1,B15d=1,B16a=2,B16b=2,B17c=3,B18a=3,B20a=2,B20c=1,B21a=2,B21b=3,B22a=1,B22b=2,B23a=2,B24a=3,B24b=1,B24c=2,B25a=1,B25b=1,B26a=2,B26b=2,B27b=1,B28b=1,B30a=1,B31a=2,B31b=2,B32a=1,B32b=1,B33a=1,B33b=2,B33c=1,B34a=3,B34b=3,B34c=2,B35a=2,B35b=1,B36a=3,B36b=1,B37a=2,B37b=2,B37c=2,B38a=3,B39a=1,B39b=1,B40b=3,B41a=2,B41c=3,B42a=1,B44a=3,B45a=2,B45c=3,B46a=3,B46b=1,B47a=1,B47b=1,B47c=3,B47d=2,B47e=1,B48a=2,B48b=1,B50a=2,B51a=1,B52a=1,B52b=2,B52c=2)
 SELECTS.update(SEL)
+GRAVE = "He is grave: his lips are closed, the corners of his mouth turn down, he does not smile and no teeth show"
+B['GRAVE'] = GRAVE
+setp('B29b', "In an oak wood, {JONATHAN}, stands and speaks earnestly to three tired bearded men in wool tunics who sit on the ground before him; one of his hands is open at chest height, the other holds a plain straight wooden staff. His face is serious and troubled, he does not smile. Exactly four people. {FORBG}. Medium view.")
+setp('B42b', "{JONATHAN}, stands alone on a bare hilltop, a ring of silent bearded men in wool tunics far behind him, all looking at him. {GRAVE}. {NOHALO}. No tents, no buildings, grey overcast sky. Medium-wide view.")
+setp('B43b', "Medium-close view of {JONATHAN}, facing someone outside the picture, holding {JSTAFF}, upright in one hand, honest and sad. {GRAVE}. {ONE}. {NOHALO}. {HILLBG}. Grey overcast light.")
+setp('B44b', "Close view of {JONATHAN}, his eyes lowered, accepting a sentence of death, still. {GRAVE}. {ONE}. {NOHALO}. {HILLBG}. Grey overcast light.")
+setp('B14a', "Seen from behind: in the foreground {JONATHAN}, and {BEARER}, stride forward side by side across a stony hilltop field; before them {PRED}, run away from them toward the far edge of the field, all of them seen from behind, showing only their backs, some stumbling, their spears dropped on the ground. {NOBLOOD}. {INLAND}. Wide view.")
+SELECTS.update(dict(A02b=2,A03a=2,A10a=3,A10b=2,A11a=3,A13a=1,A14a=3,A15a=2,A16a=2,A22b=1,B01a=2,B01b=3,B03a=3,B06a=3,B06b=2,B07a=1,B08a=1,B09a=1,B09b=1,B10a=2,B10b=3,B11a=1,B12b=2,B13a=1,B13b=1,B13d=3,B17a=1,B17b=1,B18b=1,B19a=1,B19b=2,B27a=2,B27c=1,B28a=1,B29a=1,B30b=2,B36c=3,B40a=2,B41b=1,B41d=1,B43a=3,B45b=3,B45d=3,B49a=2,B49b=2,B50b=2))
+B['OFFICER'] = "an unarmed old Israelite officer with a grey beard and a plain brown head cloth, in an ankle-length robe of dull-green wool with a rope belt and empty hands"
+def refs(i, r): next(s for s in stills if s['id'] == i)['refs'] = r
+refs('B17a', ['SAUL']); refs('B17b', [])
+setp('B17a', "Under {POMTREE}: {SAUL}, on his feet, on the left, gives an order to {OFFICER}, who stands before him on the right. {TWO}. {NOWEAP}. {NOHALO}. {POMBG}. Medium view.")
+setp('B17b', "{OFFICER}, walks along a line of standing {TROOPS}, counting them with his open hand. {NOWEAP}. No tents, no buildings. Medium-wide view.")
