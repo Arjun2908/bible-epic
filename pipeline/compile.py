@@ -56,6 +56,7 @@ def main():
         run('ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{k / FPS - 0.004 if k else 0:.5f}', '-i', src, '-map', '0:v', '-frames:v', str(cut - k), '-vf', f'fade=t=out:st={(cut - k) / FPS - 1.0:.3f}:d=0.95', *ENC, f'{tmp}/{u}_tail.mp4')
         run('ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-vn', '-ac', '2', '-ar', str(SR), '-c:a', 'pcm_f32le', tmp + '/a.wav'); x, _ = sf.read(tmp + '/a.wav', dtype='float32')
         r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp + '/a.wav', '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; lufs = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1])
+        assert lufs > -30, (u, 'has no sound or almost none: render it again before compiling', lufs)
         g = 10 ** ((TARGET - lufs) / 20)      # level by loudness; a limiter with look-ahead catches the few peaks
         run('ffmpeg', '-y', '-loglevel', 'error', '-i', tmp + '/a.wav', '-af', f'volume={g:.5f},alimiter=limit=0.89:attack=4:release=60:level=disabled:latency=1', '-c:a', 'pcm_f32le', tmp + '/b.wav'); y, _ = sf.read(tmp + '/b.wav', dtype='float32')
         assert abs(len(y) - len(x)) < 100, (len(x), len(y)); x = y[:cut * SPF].copy(); m = int(1.4 * SR); x[-m:] *= np.linspace(1, 0, m, dtype=np.float32)[:, None] ** 1.5

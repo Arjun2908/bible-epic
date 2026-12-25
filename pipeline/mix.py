@@ -12,7 +12,7 @@ ep = json.load(open(sys.argv[1], encoding='utf-8')); media = os.path.join(ROOT, 
 tl = json.load(open(media + '/timeline.json')); DUR = ep['shots'][-1]['t1']; cues = ep.get('cues', {})
 SR = 48000; N = int(SR * DUR); t = np.arange(N) / SR; TAU = 2 * np.pi; rng = np.random.default_rng(11)
 def ss(x, a, b):
-    k = np.clip((x - a) / (b - a), 0, 1); return k * k * (3 - 2 * k)
+    k = np.clip((x - a) / max(b - a, 1e-3), 0, 1); return k * k * (3 - 2 * k)      # equal times used to give 0/0, and one such sample made a whole film silent (s08e08b, 25 Dec 2026)
 def tone(f, harm=(1.0,), det=0.0, ph=0.0):
     return sum(a * np.sin(TAU * f * k * (1 + det) * t + ph * k) for k, a in enumerate(harm, 1))
 def band(x, lo, hi): return sosfilt(butter(2, [lo, hi], btype='band', fs=SR, output='sos'), x)
@@ -80,6 +80,7 @@ win = np.hanning(int(0.35 * SR)); duck = oaconvolve(active, win / win.sum(), mod
 vs = np.stack([voice, voice], axis=1); vmix = vs + reverb(vs, 0.5, 2.0, 2) * 0.15
 mix = music * (0.36 * (1 - 0.55 * duck))[:, None] + vmix * 2.3
 mix = np.tanh(mix / np.max(np.abs(mix)) * 1.15) / np.tanh(1.15) * 0.89
+assert np.isfinite(mix).all() and np.sqrt(np.mean(mix ** 2)) > 0.01, 'the mix is silent or broken: look at the cue times'
 wavfile.write(media + '/mix.wav', SR, (mix * 32767).astype(np.int16))
 db = lambda x: round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12), 1)
 print('mix written | voice dB', db((vmix * 2.3)[active > 0.5]), '| music under voice dB', db((music * (0.36 * (1 - 0.55 * duck))[:, None])[active > 0.5]))

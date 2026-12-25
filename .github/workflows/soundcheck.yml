@@ -1,0 +1,22 @@
+name: soundcheck
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline\nepisodes\ncompile\n"}
+      - run: pip install -q --break-system-packages numpy && sudo apt-get update -qq && sudo apt-get install -y -q ffmpeg >/dev/null
+      - run: python3 pipeline/soundcheck.py /tmp/sound.json
+      - run: |
+          git config user.name "bible-epic-bot"; git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/sound.json compile/sound.json
+            git add --sparse compile/sound.json && git commit -q -m "sound check of all films"
+            if git push -q origin HEAD:main; then exit 0; fi; sleep $((RANDOM % 12 + 3))
+          done; exit 1
