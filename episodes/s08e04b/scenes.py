@@ -36,7 +36,7 @@ S('B04b','5:4','T',[],"Close view of the stony ground before a dark tomb: broken
  "Nothing moves: the broken chains lie still. Only a thorn twig trembles very slightly.")
 S('B04c','5:4','T',[],"{MEMORY}: on a stony slope six strong {GERAS2}, back away in fear with ropes and chains hanging useless in their hands, looking toward something out of the picture on the right. {NOBLOOD}. Medium wide view.",
  "The men back away one slow step, ropes and chains hanging from their hands. No one else comes into view.")
-S('B05a','5:5','T',['LEGION'],"Night on {TOMBS}: far off, small on a high rock against a dark sky with a thin moon, {LEGION}, stands with his head thrown back and his empty arms spread wide, crying out. {ONE}. Nothing in his hands. {NOBLOOD}. Very wide view.",
+S('B05a','5:5','T',['LEGION'],"Night on {TOMBS}: {LEGION}, stands on the slope with his head thrown back and his empty arms spread wide, crying out under a dark sky with a thin moon. {ONE}. The hilltops, the rocks and the tomb mouths behind him are empty and bare: no second figure anywhere, near or far. Nothing in his hands. {NOBLOOD}. Very wide view.",
  "The small far figure sways and cries out to the sky with empty, open hands. The moon stays the same and no star falls.")
 S('B05b','5:5','T',[],"Grey dawn over bare, lonely mountains and a low cliff with the dark open mouths of old rock tombs. {EMPTY}. Very wide view.",
  "The grey sky stays as painted. Nothing moves in the empty hills. No birds, no smoke, no mist.")
@@ -111,7 +111,7 @@ S('B27b','5:27','T',[],"Very close view: the thin hand of a woman in a patched b
  "The fingertips rest on the cream cloth and tremble slightly. No light and no glow appears; the cloth stays plain cream wool.")
 S('B28a','5:28','T',['WOMAN_H'],"Close view, head and shoulders, in the crowd: {WOMAN_H}, her lips closed, her eyes full of longing and trust, looking at something just ahead of her. Behind her only the blurred brown and grey clothes of the crowd. {NOHALO}.",
  "She looks ahead with longing and draws a slow breath; her lips stay closed. Her face stays dry.")
-S('B29a','5:29','T',['WOMAN_H'],"Medium close view, in the crowd: {WOMAN_H}, has stopped and stands quite still, one hand laid flat on her breast over her dress, her eyes wide with astonishment and her face just beginning to light with joy. {NOHALO}. No glow. Behind her blurred backs of people moving on.",
+S('B29a','5:29','T',['WOMAN_H'],"Medium close view, in the crowd: {WOMAN_H}, has stopped and stands quite still, one hand laid flat on her breast over her dress, her eyes wide with silent astonishment, her brow raised, her lips closed: she does not smile and no teeth are seen. {NOHALO}. No glow. Behind her blurred backs of people moving on.",
  "She stands still with her hand on her breast and breathes in deeply, astonished. No light appears on her. Her lips stay closed.")
 S('B30a','5:30','T',['JESUS'],"In {STREET}, in the middle of the crowd: {JESUS}, has stopped and turned round, looking back over the heads and shoulders of {CROWD}, asking a question. {ONLYJ}. {NOHALO}. Medium view.",
  "Jesus looks back over the crowd and asks a quiet question; the people round him stop and look at one another. "+LIPS+" "+CALMJ)
