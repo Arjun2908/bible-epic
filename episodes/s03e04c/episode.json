@@ -32,7 +32,7 @@
    "name": "Aaron the high priest",
    "ref": "refs/REF-AARON-PRIEST.jpg",
    "voice": "",
-   "desc": "Aaron at eighty-three, a sturdy old man of middle height who looks about seventy-five, with warm olive-brown skin, a broad, open, kindly face with a rounded nose, full cheeks and warm dark brown eyes under white brows, short, wavy, snow-white hair and a neatly trimmed square white beard that reaches only his collarbones, in the holy garments of the high priest: an ankle-length tunic of white linen; over it a plain robe entirely of blue cloth that reaches below his knees, its hem hung all round with small woven pomegranates of blue, purple and scarlet and small golden bells in turn; over that a sleeveless apron-like ephod woven of gold, blue, purple, scarlet and white threads, held by a woven waistband of the same work, with one dark onyx stone set in gold on each shoulder; on his chest one square breastpiece with twelve different gemstones in four rows of three, hung on two golden chains; on his head a wound turban of white linen with one narrow plate of plain gold tied to its front by a blue cord; barefoot"
+   "desc": "Aaron at eighty-three, a sturdy old man of middle height who looks about seventy-five, with warm olive-brown skin, a broad, open, kindly face with a rounded nose, full cheeks and warm dark brown eyes under white brows, short, wavy, snow-white hair and a neatly trimmed square white beard that reaches only his collarbones, in the holy garments of the high priest: an ankle-length tunic of white linen; over it a plain robe entirely of blue cloth that reaches below his knees, and only at the lower hem of this blue robe hangs a row of small woven pomegranates and small golden bells in turn; over that an ephod, a short, sleeveless, closed, apron-like garment from the shoulders to the upper thighs, woven of gold, blue, purple, scarlet and white threads, with a straight plain lower edge without bells, held by a woven waistband of the same work, with one dark onyx stone set in gold on each shoulder; on his chest one square breastpiece with exactly twelve different gemstones in four rows of three, hung on two golden chains; on his head a wound turban of white linen with one narrow plate of plain gold tied to its front by a blue cord; barefoot"
   },
   "TABT": {
    "name": "the tabernacle in its court",
@@ -44,6 +44,12 @@
    "name": "the bronze altar",
    "ref": "refs/REF-ALTAR-BRONZE.jpg",
    "desc": "the bronze altar, a large, low, square, box-shaped altar covered with plain dull bronze, chest high and wider than a man is tall, with one short, upright horn at each of its four top corners, a ledge halfway up its sides with a grate of bronze mesh under it, bronze rings and two bronze-covered carrying poles",
+   "voice": ""
+  },
+  "LAMP": {
+   "name": "the golden lampstand",
+   "ref": "refs/REF-LAMPSTAND.jpg",
+   "desc": "the golden lampstand, about as tall as a boy, all of one piece of hammered pure gold: one upright central shaft on a broad foot, and six curved branches, three on the left side and three on the right side, rising in pairs from the shaft to one level; small almond blossoms with buds and petals are worked into the shaft and the branches; on the top of the shaft and of each branch sits one small open oil lamp with one small flame, exactly seven lamps in one straight row",
    "voice": ""
   },
   "NADAB_P": {
@@ -103,7 +109,7 @@
   "CENSER": "a shallow bronze fire pan with a straight handle, with glowing coals and smoking incense in it",
   "PRIESTL": "a bearded Israelite priest of about forty in an ankle-length white linen tunic with a woven sash of blue, purple and scarlet and a plain white linen cap",
   "SICKM": "an Israelite man of about forty-five with warm olive-brown skin, thin and tired, in a torn, dusty, grey-brown wool tunic, with long, loose, uncombed dark hair",
-  "CLEANM": "the same Israelite man of about forty-five, thin, in a clean, plain cream wool tunic, his head and beard and brows freshly shaved quite smooth, his skin whole and healthy",
+  "CLEANM": "the same Israelite man of about forty-five, thin, in a clean, plain cream wool tunic, his head quite bald, his chin, cheeks and upper lip completely smooth and beardless, no beard, no moustache, no stubble, his skin whole and healthy",
   "MOTHER": "an Israelite mother of about twenty-five with warm olive-brown skin and dark eyes, in an ankle-length dull-red wool dress with a cream linen head scarf",
   "NOGORE": "No blood, no wound, no knife; the animal is alive and unhurt",
   "NOSMILE": "Nobody smiles"
@@ -1673,8 +1679,10 @@
   {
    "id": "A08a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Close view of split acacia logs piled crosswise in high, clear, orange flames on a bronze grate, a dark bronze horn at the corner in front. {NOPEOPLE}. {NOBLOOD}."
+   "refs": [
+    "BRA"
+   ],
+   "prompt": "Close view of split acacia logs piled crosswise in high, clear, orange flames on the flat top of {BRA}, only the near corner of the altar in the picture. {NOPEOPLE}. {NOBLOOD}. No jars, no trumpet, no instruments."
   },
   {
    "id": "A09a",
@@ -1771,8 +1779,10 @@
   {
    "id": "D01a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Night: {TENTM}, seen from the side, lies dark in its court, and over it stands {GLORY}, throwing its light on the white linen fence. {FORMLESS}. {NOPEOPLE}. Very wide view."
+   "refs": [
+    "TABT"
+   ],
+   "prompt": "Night. {TABT}. The court is empty and dark, and over the tent stands {GLORY}, throwing its light on the white linen wall. {FORMLESS}. {NOPEOPLE}. Very wide view."
   },
   {
    "id": "D02a",
@@ -1796,7 +1806,7 @@
    "id": "D05a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: a man's hands set a leather bag of silver pieces into the open hands of an old man, and lay five more small pieces of silver on top. {HANDS}: exactly four hands. {NOWRITE}."
+   "prompt": "Close view: a man's two hands set a leather bag into the two open hands of an old man; on top of the bag lie five small, rough, broken lumps of raw silver, uneven like pebbles. {HANDS}: exactly four hands. No coins, no round discs. {NOWRITE}."
   },
   {
    "id": "D05b",
@@ -1875,10 +1885,9 @@
    "id": "E07a",
    "tag": "T",
    "refs": [
-    "MOSES",
-    "AARON"
+    "MOSES"
    ],
-   "prompt": "{MOSES}, stands behind {AARON}, who now wears an ankle-length robe of plain, solid blue cloth with small golden bells along its hem, and ties a woven waistband of gold, blue, purple and scarlet round him. {TWO}. {COURTBG}. {NOHALO}. Medium view."
+   "prompt": "One single scene, one picture: in the open air {MOSES}, stands on the left and with both hands ties a woven waistband of gold, blue, purple and scarlet round the waist of an old man with short snow-white hair and a square white beard, who stands on the right in side view, bareheaded, in an ankle-length robe of plain, solid blue cloth. {TWO}. {COURTBG}. {NOHALO}. No panels, no collage, no inset pictures, no portraits at the side. Medium view."
   },
   {
    "id": "E08a",
@@ -1898,9 +1907,10 @@
    "id": "E10a",
    "tag": "T",
    "refs": [
-    "MOSES"
+    "MOSES",
+    "LAMP"
    ],
-   "prompt": "Inside a high, narrow, dim, golden room with walls of gold-covered boards {MOSES}, touches the wall with one oil-wet finger; on the left stands one golden lampstand with seven small flames. {ONE}. {NOWRITE}. Medium-wide view."
+   "prompt": "Inside a high, narrow, dim room with plain, smooth, gold-covered board walls: {MOSES}, on the right, touches the wall with one oil-wet finger; on the left stands {LAMP}. {ONE}. {NOWRITE}: the walls are quite plain. Medium-wide view."
   },
   {
    "id": "E11a",
@@ -1969,8 +1979,10 @@
   {
    "id": "F05a",
    "tag": "T",
-   "refs": [],
-   "prompt": "The whole court before {TENTM}, is filled with {CROWD}, standing close together in complete silence, an ox, a ram and a goat among them held on ropes. {NOGORE}. Very wide view from above."
+   "refs": [
+    "TABT"
+   ],
+   "prompt": "{TABT}. The whole open court before the tent is filled with a dense, silent crowd of Israelites, seen small from above, all facing the tent; in front of them an ox, a ram and a goat on ropes. {NOGORE}. Very wide view from above."
   },
   {
    "id": "F06a",
@@ -2185,8 +2197,10 @@
   {
    "id": "I06a",
    "tag": "T",
-   "refs": [],
-   "prompt": "{MOTHER}, with a sleeping newborn in linen on her arm, comes to the entrance of the white linen fence, her husband beside her leading a small white lamb. Exactly three people with the baby. {NOGORE}. Medium-wide view."
+   "refs": [
+    "TABT"
+   ],
+   "prompt": "{TABT}. In the foreground, large, outside the court before the gate curtain, stand {MOTHER}, with a sleeping newborn in linen on her arm, and her bearded husband in a brown tunic beside her, leading a small white lamb. Exactly three people with the baby. {NOGORE}. Medium-wide view from the ground."
   },
   {
    "id": "I07a",
@@ -2282,7 +2296,7 @@
    "id": "K08b",
    "tag": "I",
    "refs": [],
-   "prompt": "{CLEANM}, walks between the first tents into the camp, and his wife and two children run toward him with open arms. {FOUR}. Warm morning light. Medium-wide view."
+   "prompt": "{CLEANM}, with his arms wide open, stands between the first tents of the camp, and his wife and two children run toward him. {FOUR}. The man's face is smooth like a boy's. Warm morning light. Medium-wide view."
   },
   {
    "id": "K09a",
@@ -2293,7 +2307,62 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-NADAB-PRIEST": 2,
+  "REF-ABIHU-PRIEST": 2,
+  "REF-ELEAZAR": 1,
+  "REF-ITHAMAR": 2,
+  "A01b": 1,
+  "A02a": 1,
+  "A02b": 2,
+  "A04a": 1,
+  "A04b": 1,
+  "A09b": 2,
+  "B01a": 1,
+  "B13a": 1,
+  "C06a": 1,
+  "C07a": 1,
+  "C11a": 1,
+  "C11b": 1,
+  "C13a": 2,
+  "D02a": 1,
+  "D03a": 1,
+  "D04a": 2,
+  "D05b": 1,
+  "D07a": 2,
+  "D13a": 1,
+  "E01a": 1,
+  "E05a": 2,
+  "E06a": 1,
+  "E06b": 2,
+  "E08a": 1,
+  "E35a": 1,
+  "F06a": 1,
+  "F24b": 2,
+  "G01b": 1,
+  "G02a": 2,
+  "G02b": 1,
+  "G04a": 2,
+  "G05a": 1,
+  "G06b": 1,
+  "G09a": 1,
+  "H02a": 1,
+  "H03a": 2,
+  "H44a": 1,
+  "H44b": 1,
+  "H45a": 1,
+  "I08a": 1,
+  "I08b": 2,
+  "J45a": 1,
+  "J45b": 2,
+  "J46a": 1,
+  "K03b": 2,
+  "K04a": 1,
+  "K05a": 1,
+  "K07b": 2,
+  "K07c": 2,
+  "K09a": 1
+ },
  "cues": {},
  "card_title": "Be Holy",
  "card_notes": [

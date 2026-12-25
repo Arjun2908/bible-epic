@@ -6,7 +6,7 @@ ID = 's03e04c'; a = L('s03e03c'); c = L('s03e03a'); t4 = L('s03e04a')      # the
 C = {k: a['characters'][k] for k in ['MOSES', 'AARON', 'NADAB', 'ABIHU']}
 def CH(k, name, ref, desc): C[k] = {"name": name, "ref": f"refs/{ref}.jpg", "voice": "", "desc": desc}
 LIN = "wearing an ankle-length long-sleeved tunic of plain white linen, a wide woven sash of blue, purple and scarlet, a close-wound, plain white linen headband cap, and bare feet"
-for k in ['AARON_P', 'TABT', 'BRA']: C[k] = {**t4['characters'][k], 'voice': ''}
+for k in ['AARON_P', 'TABT', 'BRA', 'LAMP']: C[k] = {**t4['characters'][k], 'voice': ''}
 CH('NADAB_P', 'Nadab in priestly linen', 'REF-NADAB-PRIEST', "Nadab, the eldest son of Aaron, a tall, heavy-shouldered Israelite man of about fifty with warm olive-brown skin, a broad, proud face with a rounded nose, thick black brows and warm dark brown eyes, thick wavy black hair with grey at the temples and a full, square black beard with two grey streaks, " + LIN)
 CH('ABIHU_P', 'Abihu in priestly linen', 'REF-ABIHU-PRIEST', "Abihu, a son of Aaron, a slim Israelite man of about forty-five with warm olive-brown skin, a long, eager face with a rounded nose, high cheekbones and quick dark brown eyes, short curly dark-brown hair and a short, pointed dark-brown beard, " + LIN)
 CH('ELEAZAR', 'Eleazar', 'REF-ELEAZAR', "Eleazar, the third son of Aaron, a sturdy, calm Israelite man of about forty with warm olive-brown skin, a square, open face with a rounded nose, straight dark brows and steady dark brown eyes, short, straight black hair and a full, evenly trimmed, round black beard, " + LIN)
@@ -25,7 +25,7 @@ B.update({
  "CENSER": "a shallow bronze fire pan with a straight handle, with glowing coals and smoking incense in it",
  "PRIESTL": "a bearded Israelite priest of about forty in an ankle-length white linen tunic with a woven sash of blue, purple and scarlet and a plain white linen cap",
  "SICKM": "an Israelite man of about forty-five with warm olive-brown skin, thin and tired, in a torn, dusty, grey-brown wool tunic, with long, loose, uncombed dark hair",
- "CLEANM": "the same Israelite man of about forty-five, thin, in a clean, plain cream wool tunic, his head and beard and brows freshly shaved quite smooth, his skin whole and healthy",
+ "CLEANM": "the same Israelite man of about forty-five, thin, in a clean, plain cream wool tunic, his head quite bald, his chin, cheeks and upper lip completely smooth and beardless, no beard, no moustache, no stubble, his skin whole and healthy",
  "MOTHER": "an Israelite mother of about twenty-five with warm olive-brown skin and dark eyes, in an ankle-length dull-red wool dress with a cream linen head scarf",
  "NOGORE": "No blood, no wound, no knife; the animal is alive and unhurt",
 })
