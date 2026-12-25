@@ -49,5 +49,5 @@ J = json.load(open(f'episodes/{ID}/episode.json')); J['reuse'] = _reuse; json.du
 CH = dict(A=29, B=30, C=31, D=32, E=33, F=34); bo = {r['id']: f"bdeu{r['v'] // 100}_{r['v'] % 100:02d}" for r in _reuse}
 have = {f"bdeu{CH[s['id'][0]]}_{int(s['id'][1:3]):02d}" for s in J['stills']} | set(bo.values()); ids = {x['id'] for x in author._beats}
 assert have <= ids, have - ids; print('verses without a picture of their own:', sorted(ids - have), '|', len(_reuse), 'borrowed')
-lay = {"letters": {k: f'bdeu{v}_' for k, v in CH.items()}, "beat_of": bo, "cut": J2 if (J2 := (json.load(open(f'episodes/{ID}/cuts.json')) if os.path.exists(f'episodes/{ID}/cuts.json') else {})) else {}, "cues": {"swell": ["B19a", "B20a"], "strike": None, "resolve": "F09a"}}
+lay = {"letters": {k: f'bdeu{v}_' for k, v in CH.items()}, "beat_of": {**bo, "C08a": "bdeu31_07"}, "cut": J2 if (J2 := (json.load(open(f'episodes/{ID}/cuts.json')) if os.path.exists(f'episodes/{ID}/cuts.json') else {})) else {}, "cues": {"swell": ["B19a", "B20a"], "strike": None, "resolve": "F09a"}}
 json.dump(lay, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
