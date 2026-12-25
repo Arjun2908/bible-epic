@@ -55,8 +55,8 @@ S('A32a', "{EBG}. {CLEO}, on the left and {COMP}, on the right have sprung to th
 S('A33a', "Night, faint moonlight: {CLEO}, and {COMP}, hurry toward us along a stony road through dark hills, their mantles gathered up, eager and glad. {TWO}: two men. Medium-wide view.",
   "The two men hurry forward two steps and stay fully in the picture. Lips stay closed. Exactly two men." + AIR + KEEP)
 S('A33b', "{NIGHTST}: seen from behind, two men, a tall one in a dark-brown mantle and a short one in a dark-green mantle, knock at a heavy, shut, plain plank door. {TWO}. Medium-wide view.", '')
-S('A34a', "{UPPER}: {PETER}, in the middle, his face full of wonder, and five other {DISC}, gathered closely round him. All look toward us, as at someone who has just come in, and one of them speaks with joy. Exactly six men. Medium view.",
-  "One man beside him speaks a few glad words; the others look toward us without moving. Exactly six men." + LIPS + KEEP)
+S('A34a', "{UPPER}: {PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, stand upright close together and look toward us, as at friends who have just come in, their faces moved and full of solemn wonder; the man in dull green holds out one open hand in welcome. Lips closed, no one smiles broadly. {FOUR}: four men. {NOHALO}. Medium view.",
+  "The man in dull green speaks a few glad words, his hand staying where it is painted; the others look toward us without moving. Exactly four men." + LIPS + KEEP)
 S('A35a', "{UPPER}: {CLEO}, and {COMP}, stand on the left and tell their story; the old man shows with his two hands how bread is broken; {DISC}, sit and stand on the right and listen, amazed. {NOHALO}. Medium-wide view.",
   "The old man speaks, his two hands staying before his breast; the others listen without moving, their lips closed." + LIPS + KEEP)
 S('A36a', "{UPPER}: {JESUS}, stands quietly in the middle of the room, his arms at his sides; on both sides {DISC}, start back from him. The heavy door behind him is shut. He is lit only by the same warm lamplight as everyone else. Medium-wide view.",
@@ -114,8 +114,8 @@ S('C02a', "On a pebble beach at evening: {PETER}, stands and looks out over the 
   "The seven men stay where they are and look out over the lake; one breathes deeply. Exactly seven men." + LAKES + KEEP)
 S('C03a', "On a pebble beach at dusk {PETER}, on the left, speaks over his shoulder and lays one hand on the side of {BOAT}; {THOMAS}, and {JAMES_Z}, on the right, step toward him, ready to go with him. {THREE}: three men. {LAKEBG}. Medium view.",
   "The man at the boat speaks a few words, his hand staying on the boat; the two others look at him. Exactly three men." + LIPS + LAKES + KEEP)
-S('C03b', "Night under a dark, starry sky: far out on a wide black lake one plain, heavy, open wooden fishing boat with one short mast and seven small dark figures of men in it, some hauling an empty, limp net over the side. No lamp, no moon. Wide view.",
-  "Two of the small figures pull slowly at the net; the others sit still. The number of men stays the same. Every star stays exactly where it is." + LAKES + KEEP)
+S('C03b', "Night under a dark, starry sky: far out on a wide black lake one plain, heavy, open wooden rowing boat without any mast, pole or sail and with exactly seven small dark figures of men in it, all bareheaded, some hauling an empty, limp net over the side. No lamp, no moon. Wide view.",
+  "The small figures stay where they are painted; only the two men at the net pull at it a very little. The number of men stays the same. Every star stays exactly where it is." + LAKES + KEEP)
 S('C04a', "Early morning, a pale grey-gold haze over a calm lake: on the pebble shore, small and alone, stands a man in a cream mantle, seen from far away over the water from behind the dark side of a fishing boat, in which the backs of two men are seen. His face is too far away to be made out. Exactly three men in all. The sun is not seen. Wide view.",
   "The far man on the shore stands quite still and stays small; the two men in front, seen from behind, look across. Exactly three men." + LAKES + KEEP)
 S('C05a', "On the pebble shore {DAWNL}: {JESUS}, seen from the side, calls across the water with one hand at his mouth. {ONE}. {LAKEBG}. Medium-wide view.",
@@ -144,7 +144,7 @@ S('C12b', "Close view of the faces of {THOMAS}, on the left and {JOHN_Z}, on the
 S('C13a', "On the pebble beach {DAWNL}: {JESUS}, holds out a flat round loaf to {PETER}, who sits on a stone on the right and receives it with both hands; {JOHN_Z}, and {NATHANAEL}, sit beside him and already hold bread. {FOUR}: four men. {SHOREBG}. Medium view.",
   "The bread stays between the two men's hands; the one in the cream mantle looks at the other with kindness. Exactly four men. Lips stay closed." + MANT + KEEP)
 S('C13b', "Close view: the hand of a man with a cream wool sleeve holds out a small broiled fish on a piece of flat bread; on the back of the hand is one single small, round, dark, healed scar, no blood; a rough, wet hand with a rust-brown sleeve reaches to take it. {HANDS}: exactly two hands. {SHOREBG}.", '', 'I')
-S('C14a', "Wide view of a pebble beach {DAWNL}: seven men in plain wool tunics sit in a half circle round a small charcoal fire, and in the middle stands {JESUS}, with them. The empty boat and the full net lie at the edge of the calm lake. Exactly eight men in all. {LAKE}.",
+S('C14a', "Wide view of a pebble beach {DAWNL}: exactly seven bearded men in plain wool tunics of brown, green, grey, blue and dull red sit in one single curved row on the pebbles, none hidden behind another: three on the left of a small fire of glowing embers and four on the right of it; between the three and the four, behind the embers, stands {JESUS}. Nobody sits in front of the fire. The empty boat and the full net lie at the edge of the calm lake. Eight men in all. {LAKE}.",
   "The men sit quietly and eat; nobody stands up. Exactly eight men. The people stay small." + MANT + LAKES + KEEP)
 
 B['STREETJ2'] = "a narrow, stepped street in Jerusalem between plain, flat-roofed houses of pale limestone, in blue-grey evening shadow; no arches, no domes, no signs, no lamps"

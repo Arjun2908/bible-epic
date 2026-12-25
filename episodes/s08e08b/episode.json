@@ -75,7 +75,7 @@
   "THREE": "Exactly three people in the picture, no one else",
   "ROADE": "a stony road through dry hills with olive terraces under a pale blue sky in warm afternoon light; no buildings",
   "ROADBG": "Behind there are only dry hills with olive terraces in warm afternoon light, out of focus: no buildings",
-  "TOMBX": "a tomb cut into a low face of pale limestone in a garden: one low, square, plain doorway, dark inside, a big, thick, round, flat stone like a millstone beside it, old olive trees, low bushes and spring grass around; no cross, no writing, no pillars",
+  "TOMBX": "a tomb cut into a low face of pale limestone in a garden: one low, square, plain doorway, dark inside, a big, thick, round slab of solid stone, smooth and whole without any hole in it, beside it, old olive trees, low bushes and spring grass around; no cross, no writing, no pillars",
   "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
   "FOUR": "Exactly four people in the picture, no one else",
   "UPPER": "a large, plain upper room by evening: bare, smooth, whitewashed walls, a flat ceiling of wooden beams, a floor covered with woven mats, lit by a few small open clay oil lamps on a stone ledge; no windows, no chairs, no pictures, no curtains",
@@ -1111,9 +1111,12 @@
    "id": "A34a",
    "tag": "T",
    "refs": [
-    "PETER"
+    "PETER",
+    "JOHN_Z",
+    "JAMES_Z",
+    "ANDREW"
    ],
-   "prompt": "{UPPER}: {PETER}, in the middle, his face full of wonder, and five other {DISC}, gathered closely round him. All look toward us, as at someone who has just come in, and one of them speaks with joy. Exactly six men. Medium view."
+   "prompt": "{UPPER}: {PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, stand upright close together and look toward us, as at friends who have just come in, their faces moved and full of solemn wonder; the man in dull green holds out one open hand in welcome. Lips closed, no one smiles broadly. {FOUR}: four men. {NOHALO}. Medium view."
   },
   {
    "id": "A35a",
@@ -1373,7 +1376,7 @@
    "id": "C03b",
    "tag": "T",
    "refs": [],
-   "prompt": "Night under a dark, starry sky: far out on a wide black lake one plain, heavy, open wooden fishing boat with one short mast and seven small dark figures of men in it, some hauling an empty, limp net over the side. No lamp, no moon. Wide view."
+   "prompt": "Night under a dark, starry sky: far out on a wide black lake one plain, heavy, open wooden rowing boat without any mast, pole or sail and with exactly seven small dark figures of men in it, all bareheaded, some hauling an empty, limp net over the side. No lamp, no moon. Wide view."
   },
   {
    "id": "C04a",
@@ -1515,7 +1518,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "Wide view of a pebble beach {DAWNL}: seven men in plain wool tunics sit in a half circle round a small charcoal fire, and in the middle stands {JESUS}, with them. The empty boat and the full net lie at the edge of the calm lake. Exactly eight men in all. {LAKE}. {NOHALO}."
+   "prompt": "Wide view of a pebble beach {DAWNL}: exactly seven bearded men in plain wool tunics of brown, green, grey, blue and dull red sit in one single curved row on the pebbles, none hidden behind another: three on the left of a small fire of glowing embers and four on the right of it; between the three and the four, behind the embers, stands {JESUS}. Nobody sits in front of the fire. The empty boat and the full net lie at the edge of the calm lake. Eight men in all. {LAKE}. {NOHALO}."
   }
  ],
  "clips": [
@@ -1589,7 +1592,7 @@
    "id": "V-A34a",
    "from": "A34a",
    "duration": 6,
-   "prompt": "Animate this painting. One man beside him speaks a few glad words; the others look toward us without moving. Exactly six men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The man in dull green speaks a few glad words, his hand staying where it is painted; the others look toward us without moving. Exactly four men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A35a",
@@ -1727,7 +1730,7 @@
    "id": "V-C03b",
    "from": "C03b",
    "duration": 6,
-   "prompt": "Animate this painting. Two of the small figures pull slowly at the net; the others sit still. The number of men stays the same. Every star stays exactly where it is. The lake is a flat, painted surface that does not move: no waves, no foam, no rings, no drops. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The small figures stay where they are painted; only the two men at the net pull at it a very little. The number of men stays the same. Every star stays exactly where it is. The lake is a flat, painted surface that does not move: no waves, no foam, no rings, no drops. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C04a",
@@ -1809,7 +1812,60 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A25a": 2,
+  "A27a": 3,
+  "A27b": 3,
+  "A27c": 1,
+  "A30b": 3,
+  "A33b": 1,
+  "A36a": 1,
+  "A37a": 2,
+  "A38a": 3,
+  "A39a": 2,
+  "A40a": 3,
+  "A41a": 3,
+  "A42a": 3,
+  "A43a": 2,
+  "B21a": 3,
+  "B21b": 1,
+  "B22a": 2,
+  "B22b": 1,
+  "B23a": 3,
+  "B24a": 3,
+  "B25a": 3,
+  "B25b": 2,
+  "B26a": 3,
+  "B26b": 3,
+  "B27a": 1,
+  "B27b": 2,
+  "B28a": 2,
+  "B28b": 2,
+  "B29a": 3,
+  "B29b": 2,
+  "B30a": 3,
+  "B31a": 2,
+  "B31b": 1,
+  "C01a": 3,
+  "C02a": 2,
+  "C03a": 2,
+  "C04a": 1,
+  "C05a": 1,
+  "C05b": 3,
+  "C06a": 2,
+  "C06b": 1,
+  "C07a": 2,
+  "C07b": 2,
+  "C08a": 2,
+  "C09a": 2,
+  "C10a": 1,
+  "C11a": 1,
+  "C11b": 3,
+  "C12a": 3,
+  "C12b": 3,
+  "C13a": 2,
+  "C13b": 3
+ },
  "cues": {},
  "card_title": "He Is Risen",
  "card_notes": [
