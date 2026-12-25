@@ -1,11 +1,11 @@
 {
  "id": "s08e08b",
- "status": "clips",
+ "status": "banked",
  "claimed_at": "2026-12-25T09:02:23+00:00",
  "images": 195,
  "clip_seconds": 216,
- "next_step": "ASSEMBLY IN PROGRESS: narrated and laid out; waits for run 51761952749 (9 Emmaus clips), then assemble.yml",
- "notes": "",
- "updated_at": "2026-12-25T09:57:16+00:00",
+ "next_step": "ASSEMBLY IN PROGRESS: film dispatched 10:06 UTC (run 51767762192). If generation run 51761952749 finishes later, review its 9 clips, add cuts to layout.json and render once more.",
+ "notes": "65 stills, 36 clips made and reviewed (no retakes). 9 Emmaus clips (V-A26a V-A28a V-A29a V-A30a V-A31a V-A31b V-A32a V-A33a V-A35a) were dispatched at 09:20 UTC before the budget stop, but their runner hangs at checkout; until they exist the film shows the paintings. When the cap is raised: redo stills A34a, C03b, C14a (redo=true, prompts already improved), choose takes, make their 3 clips, take C14a out of skip in layout.json. Do not rerun build_episode.py without running autoshots.py afterwards (it clears the shots).",
+ "updated_at": "2026-12-25T10:06:40+00:00",
  "cost_usd": 69.69
 }
