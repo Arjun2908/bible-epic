@@ -1,0 +1,63 @@
+name: assemble
+# Renders the finished film of a banked episode (episode loop step 8). Uses no xAI key and costs no credits.
+# Needs in the repo: `shots` in episodes/<id>/episode.json (pipeline/autoshots.py) and episodes/<id>/narr/timeline.json; on the release: media.zip, clips-NN.zip, voice.flac (narrate.yml).
+# Result: <id>.mp4 on the release named <id>, and check frames committed as review/<id>/film_*.jpg.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "episode id", required: true}
+permissions:
+  contents: write
+concurrency:
+  group: assemble-${{ inputs.episode }}
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      EP: ${{ inputs.episode }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline\nepisodes\nassets\n"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy scipy soundfile Pillow opencv-python-headless && sudo apt-get install -y -q ffmpeg >/dev/null
+      - name: Gate
+        run: |
+          python pipeline/bsb.py build
+          python pipeline/gate.py "episodes/$EP/episode.json"
+      - name: Fetch media
+        run: |
+          mkdir -p "out/$EP/narr" /tmp/z
+          gh release download "$EP" --pattern '*.zip' --pattern voice.flac --dir /tmp/z
+          for z in /tmp/z/*.zip; do unzip -q -o "$z" -d "out/$EP"; rm "$z"; done
+          cp "episodes/$EP/narr/timeline.json" "out/$EP/narr/timeline.json"
+          python -c "import soundfile as s,sys; d,r=s.read('/tmp/z/voice.flac'); s.write(sys.argv[1],d,r,subtype='PCM_16')" "out/$EP/narr/voice.wav"
+          python pipeline/reuse.py "episodes/$EP/episode.json"      # borrowed pictures; without any it only copies the episode to out/<id>/episode.json
+      - name: Mix and assemble
+        run: |
+          python pipeline/mix.py "out/$EP/episode.json"
+          python pipeline/assemble.py "out/$EP/episode.json" /tmp/film.mp4
+          ffmpeg -y -loglevel error -i /tmp/film.mp4 -c:v libx264 -preset medium -crf 23 -maxrate 5M -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart "/tmp/$EP.mp4"
+          ls -l /tmp/film.mp4 "/tmp/$EP.mp4"; ffprobe -v error -show_entries format=duration -of csv=p=0 "/tmp/$EP.mp4"
+          gh release upload "$EP" "/tmp/$EP.mp4" --clobber
+      - name: Check frames
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          ep = os.environ['EP']; shots = json.load(open(f'episodes/{ep}/episode.json'))['shots']; os.makedirs('/tmp/f'); os.makedirs('/tmp/s')
+          for n, s in enumerate(shots):      # the last moment of every shot, 30 to a sheet
+              subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(max(s['t1'] - 0.5, s['t0'])), '-i', f'/tmp/{ep}.mp4', '-frames:v', '1', '-vf', 'scale=480:-2', '-q:v', '4', f'/tmp/f/{n:04d}.jpg'], check=True)
+          subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '1', '-i', '/tmp/f/%04d.jpg', '-vf', 'tile=5x6:padding=4', '-q:v', '4', '/tmp/s/film_%02d.jpg'], check=True)
+          PY
+          git config user.name "bible-epic-bot"; git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p "review/$EP" && cp /tmp/s/film_*.jpg "review/$EP/"
+            git add --sparse "review/$EP" && (git commit -q -m "film check frames: $EP" || echo "nothing to commit")
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep $((RANDOM % 12 + 3))
+          done
+          echo "::error::could not push the check frames"; exit 1
