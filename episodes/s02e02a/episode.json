@@ -46,13 +46,13 @@
    "name": "Lot's older daughter",
    "ref": "refs/REF-LOT-DAUGHTER1.jpg",
    "voice": "af_sarah",
-   "desc": "Lot's older daughter, a tall young woman of about twenty with warm brown skin, a long oval face, straight dark brows, dark eyes and long straight black hair in one thick braid over her right shoulder, with no head shawl, wearing an ankle-length long-sleeved dress of ochre-yellow wool with a red woven border at the hem and a brown cloth belt, and simple leather sandals"
+   "desc": "Lot's older daughter, a tall, mature adult woman of about thirty-two with warm brown skin, a long oval face with strong cheekbones, a firm jaw and fine lines at the eyes, straight dark brows and dark eyes, her black hair pinned up and mostly covered by a brown wool head shawl, wearing an ankle-length long-sleeved loose dress of ochre-yellow wool with a red woven border at the hem and a brown cloth belt, and simple leather sandals"
   },
   "DAUGHTER2": {
    "name": "Lot's younger daughter",
    "ref": "refs/REF-LOT-DAUGHTER2.jpg",
    "voice": "",
-   "desc": "Lot's younger daughter, a slim young woman of about nineteen, almost as tall as her sister, a grown adult and not a child, with a grown woman's face, figure and height, warm brown skin, a round face, large dark eyes and curly dark-brown hair loose to her shoulders held back by a plain cream cloth headband, with no head shawl, wearing an ankle-length long-sleeved dress of sage-green wool with a cream woven border at the hem and a cream cloth belt, and simple leather sandals"
+   "desc": "Lot's younger daughter, a mature adult woman of about thirty with warm brown skin, a broad face with strong cheekbones, a firm jaw and fine lines at the eyes and mouth, dark eyes, her dark-brown hair pinned up and mostly covered by a cream wool head shawl, exactly as tall as her sister, wearing an ankle-length long-sleeved loose dress of sage-green wool with a cream woven border at the hem and a cream cloth belt, and simple leather sandals"
   }
  },
  "blocks": {
@@ -96,9 +96,9 @@
   "CAVE": "a cave high in barren tawny mountains: a wide, low, dark cave mouth in a limestone cliff above a slope of broken rock and thorn scrub",
   "CLOTHED": "Everyone is fully clothed in long garments",
   "BABY": "a newborn baby boy with warm brown skin and a little soft black hair, wrapped tightly in plain undyed cream wool swaddling cloth so that only his small sleeping face shows",
-  "WITHCHILD": "is with child, and her belly is clearly rounded under her long dress",
   "DUSK": "It is dusk: the sun has set, the sky is deep orange low in the west and dark blue above",
-  "SKIN": "a wineskin, which is a soft, bulging, dark brown leather bag about as long as a forearm with a narrow neck tied with cord; it is only a smooth leather bag and not an animal: it has no head, no horns, no legs and no fur. There is no goat and no other animal in the picture"
+  "SKIN": "a wineskin, which is a soft, bulging, dark brown leather bag about as long as a forearm with a narrow neck tied with cord; it is only a smooth leather bag and not an animal: it has no head, no horns, no legs and no fur. There is no goat and no other animal in the picture",
+  "ADULTS": "Both daughters are mature adult women in their early thirties, equally tall, with lined adult faces and head shawls"
  },
  "voices": {
   "G": "bm_george -2",
@@ -1583,14 +1583,14 @@
    "verses": "ref",
    "tag": "REF",
    "refs": [],
-   "prompt": "Character reference sheet of {DAUGHTER1}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. Empty hands, no staff. The plain warm-grey painted background fills the whole picture from edge to edge behind both views: no landscape, no sky, no ground plants, no buildings, no writing and no other people anywhere."
+   "prompt": "Character reference sheet of {DAUGHTER1}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. She is a mature woman in her early thirties with a lined, weathered adult face, not a girl and not a teenager. One person only, shown twice. Empty hands, no staff. The plain warm-grey painted background fills the whole picture from edge to edge behind both views: no landscape, no sky, no ground plants, no buildings, no writing and no other people anywhere."
   },
   {
    "id": "REF-LOT-DAUGHTER2",
    "verses": "ref",
    "tag": "REF",
    "refs": [],
-   "prompt": "Character reference sheet of {DAUGHTER2}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. She is an adult woman of nineteen, only a little shorter than other women, with adult proportions; she must not look like a child or a young girl. One person only, shown twice. Empty hands, no staff. The plain warm-grey painted background fills the whole picture from edge to edge behind both views: no landscape, no sky, no ground plants, no buildings, no writing and no other people anywhere."
+   "prompt": "Character reference sheet of {DAUGHTER2}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. She is a mature woman in her early thirties with a lined, weathered adult face, not a girl and not a teenager. One person only, shown twice. Empty hands, no staff. The plain warm-grey painted background fills the whole picture from edge to edge behind both views: no landscape, no sky, no ground plants, no buildings, no writing and no other people anywhere."
   },
   {
    "id": "A1",
@@ -2240,7 +2240,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "{INHOUSE}. In the far corner {DAUGHTER1}, and {DAUGHTER2}, cling to each other, staring in terror toward the door, and their mother, {WIFE}, holds them both in her arms. Exactly three women in the picture, no man. Medium view. The two daughters are both grown young women of almost the same height; the younger one in sage-green is an adult, not a child, and stands as tall as her sister's eyes."
+   "prompt": "{INHOUSE}. In the far corner {DAUGHTER1}, and {DAUGHTER2}, cling to each other, staring in terror toward the door, and their mother, {WIFE}, holds them both in her arms. Exactly three women in the picture, no man. Medium view. {ADULTS}."
   },
   {
    "id": "AG1",
@@ -2277,7 +2277,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "I have two daughters: {INHOUSE}. Just inside the shut plank door, {DAUGHTER1}, stands frozen with one hand over her mouth, listening to the voices outside, and {DAUGHTER2}, hides her face against her sister's shoulder. {TWOWOMEN}. Medium close view."
+   "prompt": "I have two daughters: {INHOUSE}. Just inside the shut plank door, {DAUGHTER1}, stands frozen with one hand over her mouth, listening to the voices outside, and {DAUGHTER2}, hides her face against her sister's shoulder. {TWOWOMEN}. Medium close view. {ADULTS}."
   },
   {
    "id": "AI1",
@@ -2357,7 +2357,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "Anyone else in the city who belongs to you: {INHOUSE}. {LOT_OLD}, turns to look at his family at the back of the room: {DAUGHTER1}, and {DAUGHTER2}, standing close together beside their mother, {WIFE}. Exactly four people: one man and three women. Medium wide view. The two daughters are both grown young women of almost the same height; the younger one in sage-green is an adult, not a child, and stands as tall as her sister's eyes."
+   "prompt": "Anyone else in the city who belongs to you: {INHOUSE}. {LOT_OLD}, turns to look at his family at the back of the room: {DAUGHTER1}, and {DAUGHTER2}, standing close together beside their mother, {WIFE}. Exactly four people: one man and three women. Medium wide view. {ADULTS}."
   },
   {
    "id": "AM1",
@@ -2425,7 +2425,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "Take your wife and your two daughters who are here: in the grey dawn light by the door inside the house, three women stand ready with small cloth bundles in their arms, frightened: {WIFE}, in the middle, with {DAUGHTER1}, on the left and {DAUGHTER2}, on the right. Exactly three women in the picture, no man. Medium view."
+   "prompt": "Take your wife and your two daughters who are here: in the grey dawn light by the door inside the house, three women stand ready with small cloth bundles in their arms, frightened: {WIFE}, in the middle, with {DAUGHTER1}, on the left and {DAUGHTER2}, on the right. Exactly three women in the picture, no man. Medium view. {ADULTS}."
   },
   {
    "id": "AP1",
@@ -2448,7 +2448,7 @@
    "verses": "19:16",
    "tag": "T",
    "refs": [],
-   "prompt": "And the hands of his wife and his two daughters, and they led them out of the city: grey dawn in {STREET}, empty of townspeople. Seen from behind, six people hurry away from us toward the open city gate at the end of the street. From left to right they are: a man in a pale grey mantle over a white tunic leading by the hand a man in an olive-green tunic with a tan mantle, who holds the hand of a woman in a dark red dress and cream head shawl; then a young woman in an ochre-yellow dress with a long black braid, a girl in a sage-green dress with curly hair, and a man in a light brown mantle over a white tunic who leads the two girls by the hand. All six have their backs to us. Exactly six people. Wide view."
+   "prompt": "And the hands of his wife and his two daughters, and they led them out of the city: grey dawn in {STREET}, empty of townspeople. Seen from behind, six people hurry away from us toward the open city gate at the end of the street. From left to right they are: a man in a pale grey mantle over a white tunic leading by the hand a man in an olive-green tunic with a tan mantle, who holds the hand of a woman in a dark red dress and cream head shawl; then a grown woman in an ochre-yellow dress and brown head shawl, a grown woman of the same height in a sage-green dress and cream head shawl, and a man in a light brown mantle over a white tunic who leads the two women by the hand. All six have their backs to us. Exactly six people. Wide view. The three women are all full-grown and equally tall."
   },
   {
    "id": "AP4",
@@ -2464,7 +2464,7 @@
    "refs": [
     "ANGEL1"
    ],
-   "prompt": "Run for your lives: outside the walls at dawn, {ANGEL1}, stands on the road with one arm flung out, pointing away across the plain toward distant mountains, shouting urgently back over his shoulder to people outside the picture. The city wall is behind him. {ONE}. {NOHALO}. Medium view."
+   "prompt": "Run for your lives: outside the walls at dawn, {ANGEL1}, stands on the road with one arm flung out, pointing away across the plain toward distant mountains, shouting urgently back over his shoulder to people outside the picture. The city wall is behind him. {ONE}. {NOHALO}. Medium view. It is before sunrise: no sun is visible, only a pale glow low in the sky. His mantle hangs still."
   },
   {
    "id": "AQ2",
@@ -2475,7 +2475,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "Do not look back, and do not stop anywhere on the plain: dawn on the open plain. Four people hurry toward us along a road, the walls of a city behind them: {LOT_OLD}, in front, pulling by the hand {WIFE}, and close behind them {DAUGHTER1}, and {DAUGHTER2}, hand in hand. All four look straight ahead toward us, none of them looks behind. Exactly four people: one man and three women. Medium wide view."
+   "prompt": "Do not look back, and do not stop anywhere on the plain: dawn on the open plain. Four people hurry toward us along a road, the walls of a city behind them: {LOT_OLD}, in front, pulling by the hand {WIFE}, and close behind them {DAUGHTER1}, and {DAUGHTER2}, hand in hand. All four look straight ahead toward us, none of them looks behind. Exactly four people: one man and three women. Medium wide view. {ADULTS}. It is before sunrise: no sun is visible, only a pale glow low in the sky."
   },
   {
    "id": "AQ3",
@@ -2531,7 +2531,7 @@
    "verses": "19:22",
    "tag": "T",
    "refs": [],
-   "prompt": "Hurry! Run there quickly: seen from behind, four people run away from us along a track through fields toward a very small walled town among date palms at the foot of barren mountains: a man in an olive-green tunic, a woman in a dark red dress and cream head shawl, a young woman in an ochre-yellow dress with a long black braid and a girl in a sage-green dress. All four have their backs to us and look ahead toward the town. Exactly four people. The eastern sky ahead is bright gold. Wide view."
+   "prompt": "Hurry! Run there quickly: seen from behind, four people run away from us along a track through fields toward a very small walled town among date palms at the foot of barren mountains: a man in an olive-green tunic, a woman in a dark red dress and cream head shawl, a grown woman in an ochre-yellow dress and brown head shawl and a grown woman of the same height in a sage-green dress and cream head shawl. All four have their backs to us and look ahead toward the town. Exactly four people. The eastern sky ahead is pale gold; the sun has not risen and no sun is visible. Wide view."
   },
   {
    "id": "AT3",
@@ -2559,7 +2559,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "Lot had reached Zoar: in the first sunlight, {LOT_OLD}, stumbles exhausted in through the small wooden gate of a little mud-brick town toward us, with {DAUGHTER1}, and {DAUGHTER2}, close behind him holding each other up. All three look straight ahead toward us. Exactly three people in the picture: one man and two young women. Medium view."
+   "prompt": "Lot had reached Zoar: in the first sunlight, {LOT_OLD}, stumbles exhausted in through the small wooden gate of a little mud-brick town toward us, with {DAUGHTER1}, and {DAUGHTER2}, close behind him holding each other up. All three look straight ahead toward us. Exactly three people in the picture: one man and two grown women. Medium view. {ADULTS}."
   },
   {
    "id": "AV1",
@@ -2667,7 +2667,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "And He brought Lot out of the catastrophe: inside the low mud-brick wall of a very small town, under a sky brown with smoke, {LOT_OLD}, sits on the ground against the wall with his arms around {DAUGHTER1}, and {DAUGHTER2}, who huddle against him, all three grey with ash and dust, alive. Exactly three people in the picture: one man and two young women. {CLOTHED}. Medium view."
+   "prompt": "And He brought Lot out of the catastrophe: inside the low mud-brick wall of a very small town, under a sky brown with smoke, three exhausted people sit on the ground in a row with their backs against the wall, a little apart from one another, all grey with ash and dust, alive: {LOT_OLD}, on the left; {DAUGHTER1}, in the middle; and {DAUGHTER2}, on the right. Exactly three people. {ADULTS}. {CLOTHED}. Medium view."
   },
   {
    "id": "BB1",
@@ -2678,7 +2678,7 @@
     "DAUGHTER1",
     "DAUGHTER2"
    ],
-   "prompt": "Lot and his two daughters left Zoar and settled in the mountains: on a steep, stony mountain track, {LOT_OLD}, climbs toward us leaning on a staff, with a bundle on his back, and behind him climb {DAUGHTER1}, carrying {SKIN} and a bundle, and {DAUGHTER2}, carrying a clay jar. Far below behind them lie a tiny walled town and a blackened, smoke-hazed plain. Exactly three people in the picture: one man and two grown young women. The two daughters walk side by side close behind him and are almost the same height, both of them adults of about twenty; the one in sage-green is not a child and not a small girl. Medium wide view."
+   "prompt": "Lot and his two daughters left Zoar and settled in the mountains: on a steep, stony mountain track, {LOT_OLD}, climbs toward us leaning on a staff, with a bundle on his back, and behind him climb {DAUGHTER1}, carrying {SKIN} and a bundle, and {DAUGHTER2}, carrying a clay jar. Far below behind them lie a tiny walled town and a blackened, smoke-hazed plain. Exactly three people in the picture: one man and two grown women. {ADULTS}. Medium wide view."
   },
   {
    "id": "BB2",
@@ -2694,17 +2694,14 @@
    "verses": "19:30",
    "tag": "T",
    "refs": [],
-   "prompt": "Where they lived in a cave: evening at {CAVE}. A small cooking fire burns just inside the cave mouth, and three small figures sit near it: a man in an olive-green tunic and two young women, one in ochre-yellow and one in sage-green. Far below, a wide blackened plain lies in haze. Exactly three small figures. No tents, no buildings, no flocks. Wide view."
+   "prompt": "Where they lived in a cave: evening at {CAVE}. A small cooking fire burns just inside the cave mouth, and three small figures sit near it: a man in an olive-green tunic and two grown women, one in ochre-yellow and one in sage-green. Far below, a wide blackened plain lies in haze. Exactly three small figures. No tents, no buildings, no flocks. Wide view."
   },
   {
    "id": "BC1",
    "verses": "19:31",
    "tag": "T",
-   "refs": [
-    "DAUGHTER1",
-    "DAUGHTER2"
-   ],
-   "prompt": "One day the older daughter said to the younger: at the mouth of a cave in barren mountains, in daylight, {DAUGHTER1}, sits close beside {DAUGHTER2}, on a ledge of rock and speaks to her in a low voice, leaning toward her, while the younger listens with lowered eyes. {TWOWOMEN}. {CLOTHED}. Medium view."
+   "refs": [],
+   "prompt": "One day the older daughter said to the younger: seen from behind and some way off, two grown women in long loose dresses and head shawls, one in ochre-yellow with a brown shawl and one in sage-green with a cream shawl, sit side by side on a rock ledge in front of a cave in barren mountains, looking out over a wide dead plain, one leaning a little toward the other to speak. Both have their backs to us and no face can be seen. Exactly two people. {CLOTHED}. Wide view."
   },
   {
    "id": "BC2",
@@ -2734,10 +2731,9 @@
    "verses": "19:33",
    "tag": "T",
    "refs": [
-    "LOT_OLD",
-    "DAUGHTER1"
+    "LOT_OLD"
    ],
-   "prompt": "So that night they got their father drunk with wine: night in the cave, by a small fire. {LOT_OLD}, sits slumped against the rock wall with a clay cup in his hand, his eyes heavy and his head nodding, while {DAUGHTER1}, kneeling on the other side of the fire, reaches across to fill his cup again from a goatskin wineskin. Exactly two people in the picture. {CLOTHED}. Medium view."
+   "prompt": "So that night they got their father drunk with wine: night in a cave, by a small fire. {LOT_OLD}, sits alone, slumped against the rock wall with a plain clay cup in his hand, his eyes heavy and his head nodding; beside him on the ground lies {SKIN}. {ONE}. {CLOTHED}. Medium view."
   },
   {
    "id": "BE2",
@@ -2753,36 +2749,30 @@
    "verses": "19:33",
    "tag": "T",
    "refs": [],
-   "prompt": "The firstborn went in: seen from outside, late at night under a sky full of stars, the dark mouth of a cave in a limestone cliff with a faint red ember glow deep inside. A young woman in a long ochre-yellow dress with a long black braid down her back stands alone at the cave mouth, seen from behind and small in the picture, one hand on the rock, pausing. Exactly one person. {CLOTHED}. Wide view."
+   "prompt": "The firstborn went in: {NOPEOPLE}. Night in a cave, very close view of the rock floor: an empty plain clay cup lies tipped on its side beside the last red embers of a small dying fire, and everything beyond is black darkness. No one is visible. Close view."
   },
   {
    "id": "BF1",
    "verses": "19:34",
    "tag": "T",
-   "refs": [
-    "DAUGHTER1",
-    "DAUGHTER2"
-   ],
-   "prompt": "The next day the older daughter said to the younger: morning light at the mouth of the cave. {DAUGHTER1}, stands holding out {SKIN} toward {DAUGHTER2}, who sits on a rock with her arms wrapped round her knees and does not yet take it, looking up at her sister. {TWOWOMEN}. {CLOTHED}. Medium view."
+   "refs": [],
+   "prompt": "The next day the older daughter said to the younger: morning light on a rock ledge at the mouth of a cave. A grown woman's hand in an ochre-yellow wool sleeve holds out {SKIN}, toward another grown woman's hand in a sage-green wool sleeve that has not yet taken it. {HANDS}. Close view."
   },
   {
    "id": "BF2",
    "verses": "19:34",
    "tag": "D",
-   "refs": [
-    "DAUGHTER2"
-   ],
-   "prompt": "So we can preserve our father's line: close view of {DAUGHTER2}, sitting alone at the cave mouth at dusk, a goatskin wineskin on her knees, looking back over her shoulder into the dark of the cave, troubled and afraid. Only her head, shoulders and the wineskin are in the frame. {ONE}. {CLOTHED}. Close view."
+   "refs": [],
+   "prompt": "So we can preserve our father's line: {NOPEOPLE}. Dusk at the mouth of a cave in barren mountains: {SKIN}, lies on a flat rock beside a plain clay cup, with the dark cave behind and a dead grey plain far below under the last light. Close view."
   },
   {
    "id": "BG1",
    "verses": "19:35",
    "tag": "T",
    "refs": [
-    "LOT_OLD",
-    "DAUGHTER2"
+    "LOT_OLD"
    ],
-   "prompt": "So again that night they got their father drunk with wine: night in the cave, by a small fire. {LOT_OLD}, sits slumped against the rock wall, already drowsy, holding out a clay cup, while {DAUGHTER2}, kneeling on the other side of the fire, fills it from {SKIN} with her eyes lowered. Exactly two people in the picture. {CLOTHED}. Medium view."
+   "prompt": "So again that night they got their father drunk with wine: night in a cave. {LOT_OLD}, sits alone with his back against the rock wall, asleep, his chin sunk on his chest and a plain clay cup slipping from his fingers, in the low red light of a small fire that is burning down. {ONE}. {CLOTHED}. Medium view."
   },
   {
    "id": "BG2",
@@ -2795,11 +2785,8 @@
    "id": "BH1",
    "verses": "19:36",
    "tag": "T",
-   "refs": [
-    "DAUGHTER1",
-    "DAUGHTER2"
-   ],
-   "prompt": "Thus both of Lot's daughters became pregnant by their father: months later, in daylight at the mouth of the cave, {DAUGHTER1}, who {WITHCHILD}, stands with one hand on her belly, and {DAUGHTER2}, who also {WITHCHILD}, sits on a rock beside her. They do not look at each other. {TWOWOMEN}. {CLOTHED}. Medium view."
+   "refs": [],
+   "prompt": "Thus both of Lot's daughters became pregnant by their father: months later, in the pale light of morning, seen from behind and far off, two small figures of grown women in long loose dresses and head shawls, one in ochre-yellow and one in sage-green, stand some distance apart on the bare slope outside a cave, looking away over a dead grey plain. They have their backs to us; no face can be seen and they are small in the picture. Exactly two people. {CLOTHED}. Very wide view."
   },
   {
    "id": "BI1",
@@ -2808,7 +2795,7 @@
    "refs": [
     "DAUGHTER1"
    ],
-   "prompt": "The older daughter gave birth to a son and named him Moab: at the mouth of the cave in soft morning light, {DAUGHTER1}, sits holding in her arms {BABY}, looking down at him. Exactly one woman and one baby in the picture, no one else. {CLOTHED}. {NOHALO}. Medium close view."
+   "prompt": "The older daughter gave birth to a son and named him Moab: at the mouth of the cave in soft morning light, {DAUGHTER1}, sits holding in her arms {BABY}, looking down at him. Exactly one woman and one baby in the picture, no one else. {CLOTHED}. {NOHALO}. Medium close view. She is a mature woman of about thirty."
   },
   {
    "id": "BI2",
@@ -2824,7 +2811,7 @@
    "refs": [
     "DAUGHTER2"
    ],
-   "prompt": "The younger daughter also gave birth to a son, and she named him Ben-ammi: inside the cave mouth in soft light, {DAUGHTER2}, sits on a folded rug holding in her arms {BABY}, her cheek resting against his head. Exactly one young woman and one baby in the picture, no one else. {CLOTHED}. {NOHALO}. Medium close view."
+   "prompt": "The younger daughter also gave birth to a son, and she named him Ben-ammi: inside the cave mouth in soft light, {DAUGHTER2}, sits on a folded rug holding in her arms {BABY}, her cheek resting against his head. Exactly one grown woman and one baby in the picture, no one else. {CLOTHED}. {NOHALO}. Medium close view. She is a mature woman of about thirty."
   },
   {
    "id": "BJ2",
@@ -2863,7 +2850,7 @@
    "id": "V-B3",
    "from": "B3",
    "duration": 6,
-   "prompt": "Animate this painting. He runs from left to right across the grass, his red mantle streaming behind him, and begins to slow as he arrives. He does not fall. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The old man keeps running in side view from left to right in the direction he already faces, still running at the end, always seen from the side; he does not stop and does not turn toward us. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B4",
@@ -3061,7 +3048,7 @@
    "id": "V-P1",
    "from": "P1",
    "duration": 6,
-   "prompt": "Animate this painting. The old man in the red mantle gazes out over the valley, the wind moving his white hair and mantle; the hooded man in the foreground stands watching him. The man in the cream-white hood never turns his head: we see only his back the whole time, never his face. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The old man gazes out over the valley and breathes slowly; the hooded man in the foreground stands watching him. Neither mantle moves. His mantle hangs still against his body the whole time: it does not blow, lift, spread or open like a cape. The hooded man never turns his head: we see only his back, never his face. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-P2",
@@ -3073,7 +3060,7 @@
    "id": "V-P3",
    "from": "P3",
    "duration": 6,
-   "prompt": "Animate this painting. The long lines of tiny silhouettes move slowly toward the light, which grows a little brighter. The light stays formless light: it never becomes a figure, a face or any solid shape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The long lines of tiny silhouettes move very slowly forward. The light behind the hill stays exactly as soft and dim as it is: no sun disc, no rays, no beams, no star-shaped flare. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-P4",
@@ -3085,7 +3072,7 @@
    "id": "V-P5",
    "from": "P5",
    "duration": 6,
-   "prompt": "Animate this painting. The wind lifts his white hair and red mantle; he listens, grave and still, and slowly lowers his eyes. No glow appears around him and his eyes stay natural. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He listens, grave and still, and slowly lowers his eyes; only a few strands of his white hair stir. His mantle hangs still against his body the whole time: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-Q1",
@@ -3103,7 +3090,7 @@
    "id": "V-Q3",
    "from": "Q3",
    "duration": 6,
-   "prompt": "Animate this painting. The hooded figure stands motionless at the edge, his cream-white mantle stirring in the wind, looking down at the distant city. He never turns his head: we see only his back the whole time. No glow appears around him. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The hooded figure stands motionless looking down at the distant city; only the dry grass at his feet stirs. His mantle hangs still the whole time: it does not blow or open. He never turns his head: we see only his back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-R1",
@@ -3139,7 +3126,7 @@
    "id": "V-T1",
    "from": "T1",
    "duration": 6,
-   "prompt": "Animate this painting. He shakes his head and stretches his hand out toward the distant city in the valley, then presses his hand harder to his chest. His mantle blows in the wind. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He slowly shakes his head, his hand stretched toward the distant city and the other hand on his chest. His mantle hangs still against his body the whole time: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-T2",
@@ -3157,7 +3144,7 @@
    "id": "V-V1",
    "from": "V1",
    "duration": 6,
-   "prompt": "Animate this painting. The pale dust runs out between his fingers and blows away to the right on the wind until his hand is empty; he keeps his eyes lowered. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. A thin trickle of pale dry dust falls straight down from his fingers and thins to nothing; he keeps his eyes lowered. It is only a little dust: no smoke, no cloud, no steam, nothing billows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-V2",
@@ -3187,7 +3174,7 @@
    "id": "V-Y1",
    "from": "Y1",
    "duration": 6,
-   "prompt": "Animate this painting. His lips move as he asks; his eyes search anxiously, and the red-orange light on his face slowly dims. His eyes stay natural dark eyes and never glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. His lips move slightly as he asks and his brow tightens. The light on his face does not change: it never turns red. His mouth never opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-Y2",
@@ -3211,7 +3198,7 @@
    "id": "V-AA1",
    "from": "AA1",
    "duration": 6,
-   "prompt": "Animate this painting. He stands alone looking at the empty place before him; the dry grass bends in the wind and another star comes out. No one else is there and no light or figure appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He stands alone looking at the empty place before him and breathes; the dry grass bends a little. The sky does not change: no new star appears, nothing grows brighter. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AA2",
@@ -3295,7 +3282,7 @@
    "id": "V-AF2",
    "from": "AF2",
    "duration": 6,
-   "prompt": "Animate this painting. The two girls flinch and cling tighter to their mother at each blow on the door; the lamp flames shake. The door at the edge of the room stays shut and no one comes in. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The three women hold each other and stare toward the door. The lamp flames stay small. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AG1",
@@ -3319,7 +3306,7 @@
    "id": "V-AH2",
    "from": "AH2",
    "duration": 6,
-   "prompt": "Animate this painting. The older girl listens at the door with her hand over her mouth, her eyes filling; the younger presses her face into her sister's shoulder. The door stays shut. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two women stand close together, listening; the taller breathes fast behind her hand. The door stays shut. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AI1",
@@ -3385,7 +3372,7 @@
    "id": "V-AM2",
    "from": "AM2",
    "duration": 6,
-   "prompt": "Animate this painting. The red torch glow flickers among the roofs and the black clouds roll slowly; the narrow break of pale light high above widens a little. No fire falls, nothing burns and no figure or face appears in the light. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The red torch glow flickers among the roofs and the black clouds drift very slowly. It stays dark night: the pale break in the cloud keeps exactly the same size and brightness. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AN1",
@@ -3397,7 +3384,7 @@
    "id": "V-AN2",
    "from": "AN2",
    "duration": 6,
-   "prompt": "Animate this painting. The older man in olive green pleads urgently, pointing upward and then out toward the city gate; the two young men blink sleepily and exchange a look. The lamp flame wavers. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. Lot speaks low and urgently, holding his lamp, his raised arm staying where it is, pointing up at the sky past the two men; he never touches them. The two men look at him sleepily. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AN3",
@@ -3433,31 +3420,31 @@
    "id": "V-AP2",
    "from": "AP2",
    "duration": 6,
-   "prompt": "Animate this painting. The hand in the white sleeve tightens on the wrist and pulls it firmly to the right; the hand in the green sleeve yields and follows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The hand in the white sleeve holds the wrist firmly and draws it slowly to the right. The grip never changes: the fingers do not open, the two hands never clasp in a handshake. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AP3",
    "from": "AP3",
    "duration": 6,
-   "prompt": "Animate this painting. The six hurry away from us down the empty street toward the open gate, the two men in white tunics pulling the others along by the hand. No one turns round and no one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The six walk on away from us down the empty street, holding hands, in the same order. No one turns round and no one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AP4",
    "from": "AP4",
    "duration": 6,
-   "prompt": "Animate this painting. The six tiny figures move slowly out from the gate along the road while the golden light in the east grows. The city stays whole and quiet: no fire, no smoke, and the sun does not rise yet. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The six tiny figures walk slowly along the road. The sky does not change: it is still before sunrise. No sun appears, no sun disc, no rays and no star-shaped flare. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AQ1",
    "from": "AQ1",
    "duration": 6,
-   "prompt": "Animate this painting. He points away toward the mountains with his outstretched arm and shouts urgently, his mantle whipping in a rising wind. His eyes stay natural and no glow appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He points with his outstretched arm and calls out urgently over his shoulder. The sky does not change. His mantle hangs still against his body the whole time: it does not blow, lift, spread or open like a cape. No sun appears, no sun disc, no rays and no star-shaped flare. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AQ2",
    "from": "AQ2",
    "duration": 6,
-   "prompt": "Animate this painting. The four hurry toward us along the road, breathing hard, all looking straight ahead. None of them turns a head to look behind. The city behind them stays whole: no fire yet. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The four hurry toward us along the road, all looking straight ahead; none of them turns a head to look behind. The city behind them stays whole. No dust clouds rise. No sun appears, no sun disc, no rays and no star-shaped flare. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AQ3",
@@ -3481,7 +3468,7 @@
    "id": "V-AS1",
    "from": "AS1",
    "duration": 6,
-   "prompt": "Animate this painting. The early light slowly warms on the little town's wall and the palms beside it stir. No one appears; no smoke and no fire. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The palms beside the little town stir faintly. The light does not change: it is still before sunrise. No sun appears, no sun disc, no rays and no star-shaped flare. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AS2",
@@ -3499,13 +3486,13 @@
    "id": "V-AT2",
    "from": "AT2",
    "duration": 6,
-   "prompt": "Animate this painting. The four run away from us along the track toward the little town, the girls holding up their skirts, the bright sky growing ahead of them. None of them turns round or looks back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The four run away from us along the track toward the little town. None of them turns round or looks back. No dust clouds rise and the sky does not change. No sun appears, no sun disc, no rays and no star-shaped flare. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AT3",
    "from": "AT3",
    "duration": 6,
-   "prompt": "Animate this painting. The two men stand perfectly still, waiting and watching toward the right, their mantles moving in the wind, while dark cloud slowly thickens over the city behind them. No fire falls yet; no halo, wings or glow appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two men stand quite still, watching; the clouds behind them drift slowly. Their mantles hang still and never blow open. The light on them stays the same: the picture does not go dark. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AU1",
@@ -3517,19 +3504,19 @@
    "id": "V-AU2",
    "from": "AU2",
    "duration": 6,
-   "prompt": "Animate this painting. The three stumble in through the gate toward us, gasping, and the father leans a hand on the gatepost. None of them looks behind. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The three stagger a few steps forward through the gate, breathing hard, looking straight ahead. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AV1",
    "from": "AV1",
    "duration": 8,
-   "prompt": "Animate this painting. The streaks of fire rain steadily down out of the black clouds onto the far city and the fires on its roofs spread and join. No people are seen and no figure or face appears in the clouds. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. Streaks of burning sulfur keep falling steadily on the city and small fires flicker on its roofs. The fires stay small and painterly, the same size to the end: no wall of flame, no fire spilling over the walls, no explosion. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AV2",
    "from": "AV2",
    "duration": 8,
-   "prompt": "Animate this painting. Lumps of burning sulfur strike the roofs and the street and burst into flame; a roof beam sags in the fire and smoke rolls toward us. The street stays empty: no people and no bodies. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The fires on the roofs flicker and thin smoke drifts along the street; a few sparks fall. No explosions, no fireballs, no mushroom shapes, no lava, no cracks in the ground, no billowing black cloud. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AV3",
@@ -3541,7 +3528,7 @@
    "id": "V-AW1",
    "from": "AW1",
    "duration": 8,
-   "prompt": "Animate this painting. The lines of fire creep across the fields and the palm groves blaze; black smoke rolls upward over the whole plain. No people, bodies or animals are seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The fires across the plain flicker and the two columns of smoke rise slowly. The fires stay where they are: no lava, no glowing lines, nothing flows along the ground, the river does not burn. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AW2",
@@ -3553,19 +3540,19 @@
    "id": "V-AX1",
    "from": "AX1",
    "duration": 6,
-   "prompt": "Animate this painting. She stands stopped on the track with her head turned back over her shoulder, staring toward the fire, the red glow flickering on her face; her lips part and she does not move on. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. She stares back over her shoulder, breathing fast, her eyes wide; the distant fire flickers. The colour of her face and her clothes does not change: her face never turns red. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AX2",
    "from": "AX2",
    "duration": 8,
-   "prompt": "Animate this painting. The white pillar of salt stands motionless while the red firelight flickers on it and smoke drifts across the sky behind; a little salt dust blows from it in the wind. It does not move, change shape or grow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The distant fires flicker and dark smoke drifts far away behind. The pillar of salt is lifeless rock and perfectly motionless: nothing falls from it, no grains, no dust, no sparkles, and no smoke comes near it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AY1",
    "from": "AY1",
    "duration": 6,
-   "prompt": "Animate this painting. He steps out of the tent, stops and stares at the dark stain rising in the eastern sky, then reaches for the staff leaning by the door. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He stands before his tent and slowly turns his head toward the dark stain in the dawn sky. His hands stay empty at his sides: he holds no staff and no staff appears. His mantle hangs still against his body the whole time: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-AY2",
@@ -3601,7 +3588,7 @@
    "id": "V-BA2",
    "from": "BA2",
    "duration": 6,
-   "prompt": "Animate this painting. The three sit huddled against the wall, breathing hard, while fine grey ash drifts down around them; the father tightens his arms round his daughters and bows his head. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The three sit exhausted against the wall, breathing slowly; the brown smoke drifts far above. No one moves closer to another. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BB1",
@@ -3625,7 +3612,7 @@
    "id": "V-BC1",
    "from": "BC1",
    "duration": 6,
-   "prompt": "Animate this painting. The older sister leans close and speaks low and steadily; the younger listens with lowered eyes, twisting the end of her belt in her fingers. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two women sit still with their backs to us; one inclines her head toward the other. They never turn round and no face is seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BC2",
@@ -3649,7 +3636,7 @@
    "id": "V-BE1",
    "from": "BE1",
    "duration": 6,
-   "prompt": "Animate this painting. She pours more wine into his cup from the wineskin and sits back on her heels on her own side of the fire; he drinks, his head nodding lower and his eyes closing. The fire stays small. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He nods, his eyelids sinking, the cup resting in his hand; the small fire flickers. He is alone the whole time and no one comes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BE2",
@@ -3661,25 +3648,25 @@
    "id": "V-BE3",
    "from": "BE3",
    "duration": 6,
-   "prompt": "Animate this painting. She stands at the cave mouth with her hand on the rock, then bows her head and walks slowly forward into the darkness until the dark hides her. The stars shine steadily. She never turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The last embers fade slowly to black. The cup does not move. No one appears, no hand, no figure, no shadow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BF1",
    "from": "BF1",
    "duration": 6,
-   "prompt": "Animate this painting. The older sister holds out the wineskin and speaks; the younger looks up at her, then down at the wineskin, and slowly reaches out one hand for it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The hand in the ochre sleeve holds out the wineskin; after a pause the hand in the green sleeve slowly takes hold of it. Only hands and sleeves are seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BF2",
    "from": "BF2",
    "duration": 6,
-   "prompt": "Animate this painting. She looks into the dark of the cave, troubled, and her fingers tighten on the wineskin; she lowers her eyes. The dusk light slowly dims. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The light fades slowly over the far plain. The wineskin and the cup do not move. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BG1",
    "from": "BG1",
    "duration": 6,
-   "prompt": "Animate this painting. With lowered eyes she fills his cup from the wineskin and sits back on her own side of the fire; he drinks and his head sinks slowly onto his chest. The fire stays small. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He sleeps sitting up, his chest rising and falling slowly; the fire burns lower. He is alone the whole time and no one comes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BG2",
@@ -3691,7 +3678,7 @@
    "id": "V-BH1",
    "from": "BH1",
    "duration": 6,
-   "prompt": "Animate this painting. The older sister stands with her hand on her rounded belly, looking out over the valley; the younger, seated, lowers her eyes to her own. The wind moves their hair. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two small figures stand still, apart from each other, their backs to us; only the dry grass stirs. They never turn round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-BI1",
@@ -3886,7 +3873,7 @@
   "The two angels have faces and reference sheets (refs/REF-ANGEL1.jpg, refs/REF-ANGEL2.jpg, keys ANGEL1 and ANGEL2): the text calls them 'men' (18:2, 18:22, 19:5, 19:10, 19:12, 19:16), so they are ordinary travellers in white tunics, one bearded in a grey mantle and one beardless in a light brown mantle, with no wings, halo, glow or weapon. Their looks are I. Later units must not reuse these two faces for other angels unless the text ties them to this visit.",
   "19:17 'one of them said' and 19:21 'he answered': the speaker is painted and voiced as the first angel. Some read the 'he' of 19:21-22 as the LORD; the voice used is the angels' voice because 19:17 names 'one of them' and no new speaker is introduced. Logged in STATE.md.",
   "Lot: refs/REF-LOT-OLD.jpg (key LOT_OLD) is derived from refs/REF-LOT.jpg: the same man about twenty-four years on (Abram was 75 in 12:4 and is 99 here), painted as about fifty, greying, in a townsman's long tunic of the same olive green since he now lives in the city (19:1-3). His apparent age is I. The key LOT is kept in this file only so the old sheet can be attached when the new one is made.",
-  "Lot's family: his daughters have sheets (refs/REF-LOT-DAUGHTER1.jpg, the older, ochre-yellow dress and a black braid; refs/REF-LOT-DAUGHTER2.jpg, the younger, sage-green dress and curly hair); their looks and ages are I. His wife has a description block only (WIFE: dark red dress, cream head shawl). The text names none of the three. The sons-in-law (19:14) are two young townsmen (block SONSINLAW); the BSB reads 'pledged in marriage to his daughters', so the two daughters at home are the betrothed ones and no other daughters are shown.",
+  "Lot's family: his daughters have sheets (refs/REF-LOT-DAUGHTER1.jpg, the older, ochre-yellow dress and brown head shawl; refs/REF-LOT-DAUGHTER2.jpg, the younger, sage-green dress and cream head shawl); their looks and ages are I. His wife has a description block only (WIFE: dark red dress, cream head shawl). The text names none of the three. The sons-in-law (19:14) are two young townsmen (block SONSINLAW); the BSB reads 'pledged in marriage to his daughters', so the two daughters at home are the betrothed ones and no other daughters are shown.",
   "18:6-8: three seahs of flour is shown as a great mound of dough, not measured. The servant is a youth (the BSB says 'a servant'). The calf is shown alive and then as roasted meat; no slaughter. 18:8 Abraham stands while the guests eat (G2, G3). 18:1 and 18:4: the Oaks of Mamre and 'the tree' are painted as great oaks, as in earlier units.",
   "18:10-15: Sarah is behind the tent flap (I3, K1, K2) and laughs silently, since she 'laughed to herself'. In 18:15 she is painted stepping to the tent door to deny it (N1, N2): the text does not say where she stood. J1 (the old couple at rest) is I for 18:11. M1 (sun through the oak) and M2 (a vision of an old woman with a newborn, faceless silhouettes as in earlier units) are D.",
   "18:16-33: the place where they 'looked out over Sodom' is painted as a high bare ridge east of the camp with the plain and the salt sea far below (I: 19:27-28 says Abraham could look down on the plain from the place where he had stood). The hours pass from afternoon to dusk during the pleading (I). P2-P4 are visions (D) of 18:18-19; no nation is named or marked. Q2 (a beggar ignored by well-fed townsmen) is I for the 'outcry' and 'sin' of 18:20, taken from Ezekiel 16:49; 19:4-9 shows the rest. S2, X2 and Y2 are D. The numbers fifty to ten are not pictured as counted groups. 18:33 'He departed' is shown as the place standing empty (AA1).",
@@ -3894,7 +3881,8 @@
   "19:15-23: in 19:16 the two men lead the four by the hand (AP2, AP3). From 19:17 on, Lot and his daughters are never shown looking behind them; after 19:17 the wife is shown looking ahead until 19:26. Zoar is a very small walled town at the foot of the mountains at the edge of the plain (I; its site is disputed and is not fixed). AT3 (the two angels waiting) is I for 'I cannot do anything until you reach it'.",
   "19:24-25: the fire falls from the sky, 'from the LORD out of the heavens': a rift of formless light above the cloud, no figure. No people, bodies or animals are shown in the destruction (block NODEAD). Where exactly the cities stood and what natural means, if any, were involved are disputed and not shown. 19:26: Lot's wife is shown alone on the track outside Zoar looking back (AX1), then a pillar of rock salt only vaguely like a standing woman, with no face (AX2). The text does not say where she stood; 'behind him' in other translations is not in the BSB wording.",
   "19:27-29: Abraham returns to the same ridge (AY2-BA1). BA1 (a shaft of ordinary sunlight) is D for 'He remembered Abraham'; no figure in the light.",
-  "19:30-38: told in full as written and pictured by implication only, in keeping with the content default: the wineskin and cup (BD1), Lot drinking by the fire with his daughter on the far side of it (BE1, BG1), Lot asleep alone (BE2), the older daughter seen from behind at the cave mouth (BE3), the cave mouth at night with no one in view (BG2). Everyone is fully clothed in every picture and no one is shown lying down together. Where the wine came from is not said: they carry a wineskin up from Zoar (BB1, I). BI2 is a vision (D) of the Moabites; the Ammonites are not pictured separately. BJ2 is D.",
-  "Narration is not generated in this unit; shots are laid at assembly."
+  "Narration is not generated in this unit; shots are laid at assembly.",
+  "19:30-38: spoken in full as written; pictured by implication only. 19:31-36 are told through objects (wineskin, cup, dying embers), hands at the wineskin, Lot alone, and the two women seen from behind and far off; the pregnancies of 19:36 are not pictured and no daughter is ever shown with Lot in the cave at night. Their faces are seen again only as mothers with their sons (BI1, BJ1). Everyone is fully clothed. BI2 is a vision (D) of the Moabites; the Ammonites are not pictured separately; BJ2 is D. Where the wine came from is not said.",
+  "Lot's daughters are painted as mature women in their early thirties (I: the text gives no ages, only that they were pledged in marriage). The first sheets looked adolescent, which is unacceptable in this chapter, so both sheets and every picture using them were made again."
  ]
 }
