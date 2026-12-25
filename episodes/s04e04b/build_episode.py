@@ -8,14 +8,14 @@ B = {k: g['blocks'][k] for k in ['ONE', 'TWO', 'HANDS', 'NOPEOPLE', 'NOHALO', 'G
 B.update({k: a['blocks'][k] for k in ['BETHL', 'NHOUSE', 'GIRLS']})
 B.update({
  "MEN": "harvest workers, bearded Israelite men with curly dark hair and headcloths, in knee-length wool tunics of cream, brown and grey",
- "BGATE": "the town gate of Bethlehem, a square opening under one straight, heavy wooden beam in a rough, low fieldstone wall; no arch, no battlements",
+ "BGATE": "the town gate of Bethlehem, a plain, wide, square gateway with a flat timber lintel in a thick, rough wall of brown field stones, no arch, no battlements",
  "TFLOOR": "a threshing floor, a wide, round, level place of bare, beaten earth on an open hillside, with big golden heaps of threshed barley grain and stacks of sheaves at its edge",
  "HEAP": "a big, smooth, golden heap of threshed barley grain, as high as a man's waist",
  "ROOMBG": "Behind there is only one plain, dim fieldstone wall with nothing on it",
  "NIGHT": "It is deep night, dark blue and calm, lit softly by a moon that is outside the picture",
  "NIGHTBG": "Behind there are only the dark shape of a grain heap and the dark blue night sky: no buildings, no lamps",
  "SHAWL": "a wide, plain, cream-coloured wool shawl over her head and shoulders",
- "KINSMAN": "a stout man of about fifty in an ankle-length robe of dark-yellow wool with a brown mantle and a brown head cloth",
+ "KINSMAN": "a short, round-shouldered, well-fed man of about fifty-five with thin, straight, grey-brown hair combed over a balding, uncovered head, in an ankle-length tunic of pale green wool with a wide yellow-brown sash and a neat brown mantle over one shoulder",
  "APART": "Both are fully dressed, and there is a clear space between them",
 })
 VO = {"RU": C['RUTH']['voice'], "NA": C['NAOMI']['voice'], "BO": C['BOAZ']['voice']}
@@ -57,7 +57,7 @@ M('A07a', "{BOAZ}, sits on the ground with four {MEN}, round a cloth with flat b
 M('A07b', "{NIGHT}. {BOAZ}, lies down on his side on straw at the foot of {HEAP}, and draws his wide mantle over himself. {ONE}. Medium-wide view.", "He lays his head down on his arm and lies still.", 1)
 M('A07c', "{NIGHT}. {RUTH}, with {SHAWL}, comes with a careful, silent step between two dark heaps of grain, her hand holding the shawl together. {ONE}. Seen from the side, going from left to right. Medium-wide view.", "She takes two slow, careful steps to the right.", 1)
 M('A07d', "{NIGHT}. Close view: a woman's hand from a blue-green sleeve folds back the end of a heavy, dark-red wool mantle with a narrow cream border from a sleeping man's sandalled feet on straw. {HANDS}. Only the feet and ankles of the man are seen.", "", tag='T')
-M('A08a', "{NIGHT}, with many small stars. Seen from far above: {TFLOOR}; at the end of one heap a man lies asleep under his mantle, and across the ground at his feet, an arm's length away, lies a woman wrapped wholly in a cream shawl, like two small, dark shapes. {TWO}. Very wide view.", "", 2)
+M('A08a', "{NIGHT}, with many small stars. Seen from far above: {TFLOOR}; a sleeping man covered by a dark-red mantle lies stretched out with his head against the foot of the heap and his feet pointing toward us; past his feet, crosswise like the bar of a letter T and with a gap of bare earth between, lies a woman wrapped in a cream shawl. {TWO}. Very wide view.", "", 2)
 M('A08b', "{NIGHT}. {BOAZ}, has started up from sleep, leaning on one arm, his mantle round him, and stares, wide awake, toward the ground on the right. {ONE}. {NIGHTBG}. Medium view.", "He breathes quickly and stares to the right; he stays leaning on his arm." + SHUT, 1)
 M('A09a', "{NIGHT}. {BOAZ}, sits upright on the straw on the left, wrapped in his mantle, and peers at {RUTH}, who kneels on the ground at the far end of the straw on the right, her face half hidden by {SHAWL}. {TWO}. {APART}. {NIGHTBG}. Medium-wide view, from the side.", "Only the man speaks, astonished and low; the woman kneels motionless.", 2)
 M('A09b', "Close view of {RUTH}, with {SHAWL}, her face lifted in the soft moonlight, humble and without fear, speaking. {ONE}. {NIGHTBG}.", "She speaks quietly, her head still." + LIPS.replace('His', 'Her').replace('his', 'her'), 1)
@@ -75,7 +75,7 @@ M('A13b', "Close view of {BOAZ}, looking firmly at someone on the right, speakin
 M('A13c', "{NIGHT}. {BOAZ}, has risen to his knees and lifts his right hand toward the starry sky in an oath; {RUTH}, kneels at a distance and looks up at him. {TWO}. {APART}. {NOHALO}. Medium-wide view, from the side.", "He holds his hand still; the woman does not move." + SHUT, 2, 'I')
 M('A13d', "{NIGHT}. Close view of {RUTH}, lying on her side on straw, wrapped to the chin in {SHAWL}, her eyes open, awake and thinking. {ONE}. Behind her only a dark heap of grain.", "She lies still and blinks slowly." + SHUT, 1)
 # 3:14-15, before the day
-M('A14a', "The last grey hour before dawn, no sun, a narrow pale strip over black hills: {TFLOOR}, still and dim, with two small sleeping shapes at the end of one heap, an arm's length apart. {TWO}. Very wide view.", "", 2)
+M('A14a', "The last grey hour before dawn, no sun, a narrow pale strip over black hills: {TFLOOR}, still and dim; a sleeping man covered by a dark-red mantle lies stretched out with his head against the foot of the heap and his feet pointing toward us; past his feet, crosswise like the bar of a letter T and with a gap of bare earth between, lies a woman wrapped in a cream shawl. {TWO}. Very wide view.", "", 2)
 M('A14b', "In dim, blue-grey twilight before dawn {RUTH}, stands up from the straw and draws {SHAWL}, close round her face, so that she is hardly to be recognised. {ONE}. Medium view.", "She holds the shawl close and stands still.", 1)
 M('A14c', "Close view of {BOAZ}, in dim, blue-grey twilight before dawn, speaking very low, in earnest, one finger raised near his chest. {ONE}. {NIGHTBG}.", "He speaks very quietly, his finger still." + LIPS, 1)
 M('A15a', "In dim, grey twilight {RUTH}, on the right holds out a wide cream shawl like a sack with both hands, and {BOAZ}, on the left bends to {HEAP}, with a plain wooden measuring tub. {TWO}. {APART}. Medium-wide view, from the side.", "The woman holds the shawl still; the man bends slowly over the grain.", 2)

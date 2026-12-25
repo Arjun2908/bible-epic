@@ -39,14 +39,14 @@
   "NHOUSE": "a poor, almost empty room in an old fieldstone house in Bethlehem: rough stone walls, a floor of beaten earth, a straw mat, one clay jar, one tiny open clay lamp with a small bare flame; no chairs, no tables, no glass",
   "GIRLS": "servant girls of Boaz, grown Israelite women with plain linen head scarves, in ankle-length long-sleeved wool dresses of dull red, brown and grey",
   "MEN": "harvest workers, bearded Israelite men with curly dark hair and headcloths, in knee-length wool tunics of cream, brown and grey",
-  "BGATE": "the town gate of Bethlehem, a square opening under one straight, heavy wooden beam in a rough, low fieldstone wall; no arch, no battlements",
+  "BGATE": "the town gate of Bethlehem, a plain, wide, square gateway with a flat timber lintel in a thick, rough wall of brown field stones, no arch, no battlements",
   "TFLOOR": "a threshing floor, a wide, round, level place of bare, beaten earth on an open hillside, with big golden heaps of threshed barley grain and stacks of sheaves at its edge",
   "HEAP": "a big, smooth, golden heap of threshed barley grain, as high as a man's waist",
   "ROOMBG": "Behind there is only one plain, dim fieldstone wall with nothing on it",
   "NIGHT": "It is deep night, dark blue and calm, lit softly by a moon that is outside the picture",
   "NIGHTBG": "Behind there are only the dark shape of a grain heap and the dark blue night sky: no buildings, no lamps",
   "SHAWL": "a wide, plain, cream-coloured wool shawl over her head and shoulders",
-  "KINSMAN": "a stout man of about fifty in an ankle-length robe of dark-yellow wool with a brown mantle and a brown head cloth",
+  "KINSMAN": "a short, round-shouldered, well-fed man of about fifty-five with thin, straight, grey-brown hair combed over a balding, uncovered head, in an ankle-length tunic of pale green wool with a wide yellow-brown sash and a neat brown mantle over one shoulder",
   "APART": "Both are fully dressed, and there is a clear space between them"
  },
  "voices": {
@@ -560,7 +560,7 @@
    "id": "A08a",
    "tag": "T",
    "refs": [],
-   "prompt": "{NIGHT}, with many small stars. Seen from far above: {TFLOOR}; at the end of one heap a man lies asleep under his mantle, and across the ground at his feet, an arm's length away, lies a woman wrapped wholly in a cream shawl, like two small, dark shapes. {TWO}. Very wide view."
+   "prompt": "{NIGHT}, with many small stars. Seen from far above: {TFLOOR}; a sleeping man covered by a dark-red mantle lies stretched out with his head against the foot of the heap and his feet pointing toward us; past his feet, crosswise like the bar of a letter T and with a gap of bare earth between, lies a woman wrapped in a cream shawl. {TWO}. Very wide view."
   },
   {
    "id": "A08b",
@@ -683,7 +683,7 @@
    "id": "A14a",
    "tag": "T",
    "refs": [],
-   "prompt": "The last grey hour before dawn, no sun, a narrow pale strip over black hills: {TFLOOR}, still and dim, with two small sleeping shapes at the end of one heap, an arm's length apart. {TWO}. Very wide view."
+   "prompt": "The last grey hour before dawn, no sun, a narrow pale strip over black hills: {TFLOOR}, still and dim; a sleeping man covered by a dark-red mantle lies stretched out with his head against the foot of the heap and his feet pointing toward us; past his feet, crosswise like the bar of a letter T and with a gap of bare earth between, lies a woman wrapped in a cream shawl. {TWO}. Very wide view."
   },
   {
    "id": "A14b",
@@ -1010,7 +1010,15 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A03b": 2,
+  "A04b": 1,
+  "A07d": 2,
+  "A09c": 1,
+  "A13a": 2,
+  "A15b": 1,
+  "A17a": 1
+ },
  "cues": {},
  "card_title": "The Threshing Floor",
  "card_notes": [
