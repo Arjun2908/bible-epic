@@ -129,7 +129,7 @@ S('N57b', "In {CHALL}: a crowd of {COUNCIL}, seen from behind, has closed in fro
 S('N58a', "Under a dull grey sky: {RAGERS}, about ten of them, drag {STEPHEN}, by both arms out through a tall, square city gate under one straight stone lintel, in a high wall of large pale limestone blocks, toward us. No weapons, no blood. {NOHALO}. Wide view.",
   "The men hold him by the arms and lean forward; he does not resist. All stay on the same spot." + SHUT + SM + HOLD + FROZEN)
 S('N58b', "{OUTSIDE}. Three {RAGERS}, on the left throw down their heavy wool mantles in a heap on the ground at the feet of {SAUL_T}, who stands upright on the right with folded arms and looks past them. {FOUR}. {GRAVE}. Medium-wide view.",
-  "The mantles lie on the ground; the man on the right stands with folded arms and does not move. Exactly four men from beginning to end." + SHUT + HOLD + FROZEN)
+  "The three men on the left let the mantles in their hands sink onto the heap on the ground; the man on the right stands with folded arms and does not move. Exactly four men from beginning to end." + SHUT + HOLD + FROZEN)
 P('N58c', "Very close view of the ground outside a city wall: a heap of folded and crumpled wool mantles, brown, grey, dark blue, lies before the sandalled feet of a man in a long dark-grey tunic and a plum-brown mantle; only his feet and the hems are seen. No faces, no stones. Dull grey light.", 'T')
 S('N58d', "Close view of the hands and forearms of several men in rough wool sleeves, each hand gripping a grey stone as large as a fist, held low at their sides, against a dull grey sky. {HANDS}. No blood.",
   "The hands tighten round the stones; no hand is raised and no stone is thrown." + FROZEN)
