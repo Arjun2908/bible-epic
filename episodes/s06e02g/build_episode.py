@@ -173,4 +173,4 @@ J = lambda n: json.load(open(f'episodes/{ID}/{n}')); SKIP = ['B02a', 'B09b', 'D0
 CYC = [['slow push-in', 'pan'], ['pan left', 'pull back'], ['pull back', 'slow push-in'], ['pan', 'slow push-in'], ['slow push-in', 'pan left']]
 MV = {i: CYC[n % 5] for n, i in enumerate(i for o in ORDER.values() for i in o)}      # camera moves wherever a picture has no clip
 cut = json.load(open(f'episodes/{ID}/cuts.json')) if os.path.exists(f'episodes/{ID}/cuts.json') else {}
-json.dump({"letters": {}, "beat_of": {i: k for k, o in ORDER.items() for i in o}, "min_shot": 2.8, "max": 6, "motion": MV, "skip": [i for i in SKIP if i not in J('selects.json')], "cut": cut, "cues": {"tension": ["A04a", "A15a"], "swell": ["B09a", "B10b"], "strike": "A15b", "resolve": "C10a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
+json.dump({"letters": {}, "beat_of": {i: k for k, o in ORDER.items() for i in o}, "min_shot": 2.8, "max": 6, "motion": MV, "skip": [i for i in SKIP if i not in J('selects.json')], "cut": cut, "cues": {"tension": ["A04a", "A15a"], "swell": ["B09a", "B10b"], "strike": "A15b", "resolve": "A15c"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
