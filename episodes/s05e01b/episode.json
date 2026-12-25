@@ -38,7 +38,7 @@
    "name": "the boy Samuel",
    "ref": "refs/REF-SAMUEL-YOUTH.jpg",
    "voice": "af_nova 1",
-   "desc": "Samuel, a slim, serious boy of about twelve with warm olive-brown skin, a heart-shaped face with a small straight nose and large, clear, deep dark-brown eyes, and very long, wavy dark-brown hair that falls loose far down his back, wearing a plain white linen ephod, a simple sleeveless knee-length over-garment tied with a white linen sash, over a small long-sleeved robe of soft blue wool, and bare feet"
+   "desc": "Samuel, a slim, serious boy of about twelve with warm olive-brown skin, a heart-shaped face with a small straight nose and large, clear, deep dark-brown eyes, and thick, straight dark eyebrows, unmistakably a boy, his long uncut dark-brown hair drawn back tightly from his forehead and ears into one single thick braid that hangs down behind his back, wearing a plain white linen ephod, a simple sleeveless over-garment that ends above his knees, tied with a white linen sash, over a long-sleeved boy's tunic of soft blue wool that ends at his knees, with bare shins and bare feet"
   },
   "SAMUEL_M": {
    "name": "Samuel",
@@ -97,7 +97,7 @@
   "GODLIGHT": "a calm, soft white-gold light with no lamp, no figure and no shape in it",
   "ELIROOM": "a small, bare room with plain mud-plastered walls, a low wooden bed with wool blankets and one small clay oil lamp burning in a niche in the wall",
   "ELIBG": "Behind him there is only the plain mud-plastered wall in shadow",
-  "MAT": "a reed sleeping mat with a brown wool blanket on the floor",
+  "MAT": "a thin sleeping mat of plain grey wool felt with a brown wool blanket on the floor",
   "LAMPSTAND": "a golden lampstand with seven branches, each branch holding one small oil lamp, only a few of them still burning with small low flames",
   "SHILOHTOWN": "the town of Shiloh: a small hill town of low, flat-roofed houses of rough pale stone on a rounded hill, among higher terraced hills with olive trees",
   "GATE": "the town gate of Shiloh, a plain opening in a rough stone wall with heavy timber posts and a timber beam",
@@ -146,10 +146,10 @@
   "FARHILLS": "a line of low, rounded green and grey limestone hills in the distance",
   "RULERSB": "five men seen from behind walking side by side, the five rulers of the Philistines, with short hair, plain gold bands round their heads and ankle-length robes with fringed hems, one crimson, one deep blue, one ochre-yellow, one dark green and one cream",
   "BSHELDER": "an old man of Beth-shemesh, an Israelite with warm brown skin, a long grey beard and a brown wool mantle drawn over his head",
-  "HOLY": "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards and a hanging curtain woven in blue, purple and scarlet; dim and quiet, no statues, no pictures",
+  "HOLY": "inside the sanctuary tent at Shiloh: straight, flat walls of tall, smooth, upright wooden boards covered with gold and a hanging curtain woven in blue, purple and scarlet; dim and quiet, no statues, no pictures",
   "HOUSE": "the sanctuary at Shiloh: one long, high tent covered with dark red-brown hides, its entrance framed by two tall squared wooden doorposts with a hanging curtain woven in blue, purple and scarlet",
   "NIGHTELI": "In the night the old man wears only a long, plain white linen robe without a sash, and his head is bare, with thin white hair",
-  "INSIDE": "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards, a hanging curtain woven in blue, purple and scarlet, and one large golden menorah lampstand: one upright stem with six curved branches, three on each side, carrying seven small oil flames in one row; dim and quiet, no statues, no pictures",
+  "INSIDE": "inside the sanctuary tent at Shiloh: straight, flat walls of tall, smooth, upright wooden boards covered with gold, a hanging curtain woven in blue, purple and scarlet, and one golden lampstand shaped like a tree, with seven curved branches that end side by side in one straight row, each with one small oil flame; dim and quiet, no reeds, no straw, no statues, no pictures",
   "ALTARC": "The altar: a large, square, plain altar covered with dull bronze, chest high, with a small horn at each of its four corners"
  },
  "voices": {
@@ -1756,7 +1756,7 @@
    "refs": [
     "SAMUEL_B"
    ],
-   "prompt": "Character reference sheet of {SAMUEL_Y}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, serious expression, plain warm-grey background. One person only, shown twice. He is the same boy as in the attached portrait three years later: taller and longer-limbed, about twelve, with the same face, eyes and very long loose hair and the same clothes. Empty hands. {SHEETBG}. The skin is the same warm olive-brown in both views."
+   "prompt": "Character reference sheet of {SAMUEL_Y}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, serious expression, plain warm-grey background. One person only, shown twice. He is the same boy as in the attached portrait three years later: taller and longer-limbed, about twelve, a sturdy country boy with a clearly boyish face, a squarer jaw, a broader nose and big hands and feet. No loose hair anywhere: from the front his hair looks short and swept back, and only the end of the braid shows behind his shoulder. The tunic is short, not a dress. Empty hands. {SHEETBG}. The skin is the same warm olive-brown in both views."
   },
   {
    "id": "REF-SAMUEL-MAN",
@@ -1871,7 +1871,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "Close view, head and shoulders, at night: {SAMUEL_Y}, lying on his back on the reed mat, his eyes just opened wide, a faint {GODLIGHT} on his cheek. Behind his head there is only the reed mat and the dark floor. {ONE}. {NOHALO}."
+   "prompt": "Close view, head and shoulders, at night: {SAMUEL_Y}, lying on his back on the reed mat, his eyes just opened wide, a faint {GODLIGHT} on his cheek. Behind his head there is only the grey felt mat and the dark floor. {ONE}. {NOHALO}."
   },
   {
    "id": "A06b",
@@ -1908,7 +1908,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{INSIDE}, at night: a calm, soft white-gold light with no source lies over the floor and the lower folds of the closed curtain, and {SAMUEL_Y}, stands up beside {MAT}, his blanket falling from his shoulders, his face turned toward the light. {ONE}. {NOHALO}. Medium wide view."
+   "prompt": "{INSIDE}, at night: bright, calm white-gold light lies over the lower folds of the closed curtain on the left and over the floor before it, with no lamp and no source, while the rest of the room is dark; {SAMUEL_Y}, stands up beside {MAT}, on the right, holding his blanket in one hand, his face turned toward the lit curtain. {ONE}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A08b",
@@ -1955,7 +1955,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{INSIDE}, at night: a great, calm, soft white-gold light with no source, no figure and no shape in it stands before the closed curtain and fills the whole room from floor to ceiling; {SAMUEL_Y}, small, kneels on {MAT}, on the left, seen from the side. {ONE}. {NOHALO}. Very wide view."
+   "prompt": "{HOLY}, at night: the whole right half of the picture is filled with bright, calm white-gold light with no lamp, no source, no figure and no shape in it, so bright that the closed curtain behind it is almost lost in it, and the light floods across the floor; on the left, in shadow, small, seen from the side, {SAMUEL_Y}, kneels on {MAT}, facing the light. {ONE}. {NOHALO}. Very wide view."
   },
   {
    "id": "A10b",
@@ -1973,7 +1973,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{INSIDE}, at night: seen from behind, {SAMUEL_Y}, sits back on his heels on {MAT}, a small dark outline before a wide, calm, soft white-gold light with no source, no figure and no shape in it. {ONE}. {NOHALO}. Medium wide view."
+   "prompt": "{HOLY}, at night: a wall of bright, calm white-gold light with no lamp, no source, no figure and no shape in it fills the whole far side of the room from edge to edge and from floor to ceiling, evenly bright everywhere; in the foreground, off to the left, seen from behind, {SAMUEL_Y}, sits back on his heels on {MAT}, a small dark outline against it. {ONE}. {NOHALO}. Wide view."
   },
   {
    "id": "A11b",
@@ -2051,7 +2051,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "Outside in the morning light, close view: {SAMUEL_Y}, stands with his back against a plain wooden door, his hands behind him, looking down, afraid, biting his lower lip. Behind him there is only the wooden door. {ONE}. {NOHALO}."
+   "prompt": "Outside in the morning light, close view: {SAMUEL_Y}, stands with his back against a plain wooden door, his hands behind him, looking down, afraid, his lips pressed tightly together, nothing in his mouth. Behind him there is only the wooden door. {ONE}. {NOHALO}."
   },
   {
    "id": "A16a",

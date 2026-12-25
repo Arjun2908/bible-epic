@@ -24,7 +24,7 @@ B = {
  'GODLIGHT': "a calm, soft white-gold light with no lamp, no figure and no shape in it",
  'ELIROOM': "a small, bare room with plain mud-plastered walls, a low wooden bed with wool blankets and one small clay oil lamp burning in a niche in the wall",
  'ELIBG': "Behind him there is only the plain mud-plastered wall in shadow",
- 'MAT': "a reed sleeping mat with a brown wool blanket on the floor",
+ 'MAT': "a thin sleeping mat of plain grey wool felt with a brown wool blanket on the floor",
  'LAMPSTAND': "a golden lampstand with seven branches, each branch holding one small oil lamp, only a few of them still burning with small low flames",
  'SHILOHTOWN': "the town of Shiloh: a small hill town of low, flat-roofed houses of rough pale stone on a rounded hill, among higher terraced hills with olive trees",
  'GATE': "the town gate of Shiloh, a plain opening in a rough stone wall with heavy timber posts and a timber beam",
