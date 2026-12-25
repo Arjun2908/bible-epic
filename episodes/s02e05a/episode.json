@@ -82,18 +82,18 @@
   "LEVI_O": {
    "name": "Levi",
    "ref": "refs/REF-LEVI-MID.jpg",
-   "desc": "Levi in middle age, a tall, lean, long-limbed man who looks about forty-six, with warm brown weathered skin, a long bony face with high cheekbones, deep lines beside the mouth and pale hazel-brown eyes, straight black hair streaked with grey to his shoulders, tied back with a cord, and a long thin black beard streaked with grey, wearing a calf-length short-sleeved tunic of grey-green wool with a rope belt, and leather sandals"
+   "desc": "Levi in middle age, a tall, lean, long-limbed man who looks about forty-six, with warm brown weathered skin, a long bony face with high cheekbones, deep lines beside the mouth and pale hazel-brown eyes, straight black hair half turned grey to his shoulders, tied back with a cord, and a long thin beard half turned grey, wearing a calf-length short-sleeved tunic of grey-green wool with a rope belt, and leather sandals"
   },
   "DINAH_M": {
    "name": "Dinah",
    "ref": "refs/REF-DINAH-MID.jpg",
-   "desc": "Dinah in middle age, a slender, quiet woman who looks about forty, with warm brown skin, a long oval face with faint lines, soft hazel-brown eyes under straight dark brows, a straight nose and a small gentle mouth, her dark-brown hair with a little grey in it in two long braids that hang in front of her shoulders, a head scarf of pale saffron-yellow linen lying loosely over the back of her head so that her whole face is seen, wearing a loose ankle-length long-sleeved dress of undyed cream wool, high at the neck, with a woven belt of olive green and brown, and simple leather sandals"
+   "desc": "Dinah in middle age, a slender, quiet woman who looks about forty-five, with warm brown skin, a long oval face with clear lines at the eyes, forehead and mouth, soft hazel-brown eyes under straight dark brows, a straight nose and a small gentle mouth, her dark-brown hair streaked with grey in two long braids that hang in front of her shoulders, a head scarf of pale saffron-yellow linen lying loosely over the back of her head so that her whole face is seen, wearing a loose ankle-length long-sleeved dress of undyed cream wool, high at the neck, with a woven belt of olive green and brown, and simple leather sandals"
   },
   "JACOB_147": {
    "name": "Jacob",
    "ref": "refs/REF-JACOB-147.jpg",
    "voice": "am_michael -1",
-   "desc": "Jacob at the end of his life, a very frail, thin, bent old man who looks about ninety-five, with warm brown, deeply wrinkled skin, sunken cheeks, smooth hairless forearms, a narrow, thoughtful face with dark eyes grown dim under straight white eyebrows, thin wavy snow-white hair to the nape of his neck and a long white beard to the middle of his chest, wearing an ankle-length long-sleeved tunic of sand-yellow wool with a narrow dark-blue woven belt and a plain dark-grey wool mantle round his shoulders"
+   "desc": "Jacob at the end of his life, an extremely old, very frail, wasted man who looks a hundred years old, with narrow bent shoulders, warm brown skin creased all over with deep wrinkles, hollow cheeks and hollow temples, smooth hairless thin forearms, a narrow, thoughtful face with drooping eyelids over dark eyes grown dim, straight white eyebrows, thin, sparse, wispy snow-white hair to the nape of his neck through which his brown scalp shows and a long white beard to the middle of his chest, wearing an ankle-length long-sleeved tunic of sand-yellow wool with a narrow dark-blue woven belt and a plain dark-grey wool mantle round his shoulders"
   },
   "JOSEPH_56": {
    "name": "Joseph",
@@ -131,7 +131,6 @@
   "NOHALO": "No halo, no rays and no glow around any person, and no bright patch behind anyone’s head",
   "VISION": "Painted as a dream: the edges of the picture dissolve into deep blue-violet darkness and the light is soft and strange",
   "REAPERS": "Egyptian field workers with reddish-brown skin and short black hair, in knee-length white linen tunics with short sleeves that cover the chest, cutting the wheat with short curved wooden sickles",
-  "CAVE": "the cave of Machpelah: the low, dark mouth of a natural cave, about as high as a man, opening in a ledge of grey limestone at the far end of a field and half shaded by an old oak; a natural opening in the living rock, with no masonry, no doorway, no steps, no carving and no building",
   "BEER": "the place of the well at Beersheba: a wide, shallow valley of dry pale-gold grassland and stony ground crossed by a broad dry stream bed of pale gravel, under a huge sky; no walls, no houses, no town",
   "ALTAR": "a low square altar built of rough unhewn field stones piled without mortar, about waist high, with no carving and no steps",
   "MEMFACE": "Painted as a memory of long ago: soft, dim and amber, the edges of the picture lost in darkness",
@@ -1394,7 +1393,7 @@
    "refs": [
     "LEVI"
    ],
-   "prompt": "Character reference sheet of {LEVI_O}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. He is clearly a middle-aged man of forty-six, with grey streaks in his hair and beard. {SHEETBG}."
+   "prompt": "Character reference sheet of {LEVI_O}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The attached portrait shows him as a youth; twenty-three years have passed. Now he is clearly middle-aged: heavy lines across his forehead, crow’s feet at his eyes, deep folds beside his mouth, and his hair and beard are half grey. {SHEETBG}."
   },
   {
    "id": "REF-DINAH-MID",
@@ -1402,7 +1401,7 @@
    "refs": [
     "DINAH"
    ],
-   "prompt": "Character reference sheet of {DINAH_M}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. She is clearly a middle-aged woman of forty. {SHEETBG}."
+   "prompt": "Character reference sheet of {DINAH_M}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The attached portrait shows her as a girl; more than twenty years have passed. Now she is clearly middle-aged: a thinner, fuller-boned face with lines at the eyes, on the forehead and beside the mouth, and many grey strands in her braids. {SHEETBG}."
   },
   {
    "id": "REF-JACOB-147",
@@ -1410,7 +1409,7 @@
    "refs": [
     "JACOB_O"
    ],
-   "prompt": "Character reference sheet of {JACOB_147}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. He is clearly much older and frailer than in the attached portrait, with snow-white hair and beard. {SHEETBG}."
+   "prompt": "Character reference sheet of {JACOB_147}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. He is twenty years older than in the attached portrait and has become very weak and shrunken: his face is thin, his cheeks are hollow, his skin is folded in deep wrinkles, his back is bent. {SHEETBG}."
   },
   {
    "id": "REF-JOSEPH-56",
@@ -1787,14 +1786,14 @@
    "verses": "46:26",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen from high above: a long, winding line of many people on foot, ox-drawn wagons, loaded donkeys and flocks crosses a wide, empty, pale-gold desert plain with low dunes and grey thorn bushes, casting long morning shadows. All the people are tiny. The sky is not seen. No buildings, no town."
+   "prompt": "Seen from high above: one family's small caravan crosses a wide, empty, pale-gold desert plain with low dunes and grey thorn bushes: five plain open ox-drawn wagons without any cover, a few loaded donkeys, some dozens of people on foot walking in small groups, and one flock of sheep behind them, casting long morning shadows. All the people are tiny. The sky is not seen. No cloth covers or canopies on the wagons, no buildings, no town."
   },
   {
    "id": "A26b",
    "verses": "46:26",
    "tag": "T",
    "refs": [],
-   "prompt": "At evening on the plain, {WIVES}, sit and stand with their husbands, bearded herdsmen in plain wool tunics, and many children around three small cooking fires beside the unhitched wagons, sharing bread from hand to hand. Too many people to count. {ROADBG}. Wide view."
+   "prompt": "At evening on the plain, one large family rests around two small cooking fires beside three unhitched open wooden wagons: {WIVES}, bearded herdsmen in plain wool tunics and many children, about thirty people in all, sit close together and share bread from hand to hand. Behind them the plain is empty: no further people anywhere in the background. {ROADBG}. Medium wide view."
   },
   {
    "id": "A27a",
@@ -1803,7 +1802,7 @@
    "refs": [
     "JACOB_O"
    ],
-   "prompt": "Seen from behind over the shoulder of {JACOB_O}, who sits in an open wooden ox wagon: far ahead, beyond the last dry yellow plain, lies a wide green lowland with shining channels of water and date palms, and the family's line of people, wagons and flocks stretches down toward it. No pyramids, no buildings. Wide view."
+   "prompt": "Seen from behind over the shoulder of {JACOB_O}, who sits in an open wooden ox wagon with his grey mantle covering both his shoulders and his back and long sleeves down to his wrists: far ahead, beyond the last dry yellow plain, lies a wide green lowland with shining channels of water and date palms, and a small group of his family, a few people on foot, two open wagons and a flock of sheep, goes down toward it. No pyramids, no buildings. Wide view."
   },
   {
    "id": "A27b",
@@ -1838,7 +1837,7 @@
    "verses": "46:28",
    "tag": "T",
    "refs": [],
-   "prompt": "{GOSHEN}. The travelling family of Jacob arrives: ox-drawn wagons, people on foot and flocks spread out over the green pasture, sheep lower their heads to the deep grass and children run ahead barefoot with raised arms. No pyramids, no buildings. Wide view."
+   "prompt": "{GOSHEN}. The travelling family of Jacob arrives: three open ox-drawn wagons, low wooden carts with slatted sides and bundles on them and no cloth cover, no canopy and no hoops, people on foot, and flocks spread out over the green pasture; sheep lower their heads to the deep grass and children run ahead barefoot with raised arms. No pyramids, no buildings. Wide view."
   },
   {
    "id": "A29a",
@@ -2501,14 +2500,14 @@
    "verses": "47:30",
    "tag": "T",
    "refs": [],
-   "prompt": "{CAVE}, in calm evening light, its mouth closed by one big rough round boulder that fills the whole opening. {EMPTY}. Medium wide view."
+   "prompt": "A ledge of grey limestone at the far end of a field, half shaded by an old oak, in calm evening light. In the ledge the low mouth of a natural cave is completely blocked by one big rough round grey boulder that fills the whole opening from side to side and from top to bottom, so that no dark opening and no gap is visible at all: only the boulder pressed into the rock. A natural place with no masonry, no doorway, no steps, no carving and no building. {EMPTY}. Medium wide view."
   },
   {
    "id": "B30b",
    "verses": "47:30",
    "tag": "T",
    "refs": [],
-   "prompt": "{IMAGINED}. A long line of men in plain mantles, seen from behind, carries {BIER}, on their shoulders away from a green river valley up toward pale distant hills. No faces are seen. No buildings, no pyramids. Wide view."
+   "prompt": "{IMAGINED}. A long line of men in plain mantles, seen from behind, carries {BIER}, on their shoulders up a stony path toward the dry, pale limestone hills of Canaan far ahead. In front of them there are only bare dry hills and pale sky: no river, no water, no green valley. No faces are seen. No buildings, no pyramids. Wide view."
   },
   {
    "id": "B30c",
@@ -3358,7 +3357,94 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01a": 1,
+  "A01b": 1,
+  "A01c": 3,
+  "A01d": 2,
+  "A02a": 3,
+  "A02b": 3,
+  "A03a": 3,
+  "A03b": 3,
+  "A04a": 1,
+  "A04b": 2,
+  "A04c": 3,
+  "A05a": 1,
+  "A05b": 1,
+  "A05c": 3,
+  "A06a": 3,
+  "A06b": 2,
+  "A07a": 2,
+  "A07b": 2,
+  "A08a": 2,
+  "A08b": 1,
+  "A09a": 2,
+  "A10b": 1,
+  "A12b": 2,
+  "A12c": 1,
+  "A13a": 2,
+  "A14a": 1,
+  "A15a": 2,
+  "A16a": 3,
+  "A17a": 2,
+  "A17b": 2,
+  "A18a": 1,
+  "A19a": 2,
+  "A19b": 3,
+  "A21a": 3,
+  "A22a": 2,
+  "A23a": 3,
+  "A24a": 2,
+  "A25a": 3,
+  "A30b": 3,
+  "A32a": 3,
+  "A32b": 1,
+  "A34a": 2,
+  "A34b": 1,
+  "A34c": 3,
+  "B01b": 1,
+  "B03a": 2,
+  "B03b": 3,
+  "B04b": 3,
+  "B04c": 3,
+  "B06b": 1,
+  "B06c": 3,
+  "B07b": 2,
+  "B08a": 2,
+  "B09a": 2,
+  "B09b": 1,
+  "B09c": 3,
+  "B09d": 3,
+  "B10a": 2,
+  "B10b": 3,
+  "B11b": 2,
+  "B12b": 1,
+  "B13a": 2,
+  "B13b": 3,
+  "B13c": 2,
+  "B14a": 2,
+  "B15a": 3,
+  "B15c": 3,
+  "B16b": 2,
+  "B17a": 3,
+  "B17c": 1,
+  "B18b": 3,
+  "B18c": 1,
+  "B19a": 3,
+  "B19c": 2,
+  "B20b": 2,
+  "B21a": 1,
+  "B22a": 2,
+  "B22b": 1,
+  "B23b": 2,
+  "B24a": 3,
+  "B24b": 2,
+  "B24c": 3,
+  "B25b": 1,
+  "B26b": 1,
+  "B27a": 2,
+  "B27b": 1
+ },
  "cues": [],
  "card_title": "Jacob Goes Down to Egypt",
  "card_notes": [
