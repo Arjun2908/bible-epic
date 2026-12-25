@@ -114,11 +114,10 @@ NOTES = {
 }
 finish(ID, "First Called Christians", "Acts 11", C, B, VO, [k + ': ' + v for k, v in NOTES.items()],
        ["Every spoken word is Scripture: Acts 11, complete.", "The imagery is artistic interpretation."], a['style'])
-# Pictures borrowed from other units (the generator ignores this key).
-ART = {'(Acts 10:11)': 'A11a', '(10:12)': 'A12a', '(10:13-14)': 'A13a', '(10:16)': 'A16a', '(10:17-21)': 'A18a', '(10:23-25)': 'A27a', '(10:3, 30)': 'A30b', '(10:44)': 'A44a', '(2:3)': 'B03c', '(1:5)': 'A04a', 'John baptizes in the Jordan': 'A11a', 'Stephen before his accusers': 'N51a'}
-P = f'episodes/{ID}/episode.json'; ep = json.load(open(P))
-ep['borrowed'] = [{"unit": u, "art": next(a for k, a in ART.items() if k in w), "shows": w, "beat": f"bact11_{v:02d}"} for u, w, v in [
- ("s09e02b", "the great sheet let down by its four corners (Acts 10:11)", 5), ("s09e02b", "the animals in the sheet (10:12)", 6), ("s09e02b", "Peter on the roof hears the voice (10:13-14)", 7),
- ("s09e02b", "the sheet taken back up (10:16)", 10), ("s09e02b", "the three men at the gate (10:17-21)", 11), ("s09e02b", "Peter and the brothers enter the house (10:23-25)", 12), ("s09e02b", "the angel before Cornelius (10:3, 30)", 13),
- ("s09e02b", "the Spirit falls on the household (10:44)", 15), ("s09e01a", "the upper room at Pentecost (2:3)", 15), ("s08e08c", "the risen Jesus speaks of the baptism with the Spirit (1:5)", 16), ("s08e02a", "John baptizes in the Jordan", 16), ("s09e01e", "Stephen before his accusers", 19)]]
+# Pictures borrowed from other units (pipeline/reuse.py; the generator ignores this key).
+P = f'episodes/{ID}/episode.json'; ep = json.load(open(P)); ep['reuse'] = []
+for u, x, v in [('s09e02b', 'A11a', 5), ('s09e02b', 'A12a', 6), ('s09e02b', 'A13a', 7), ('s09e02b', 'A15a', 9), ('s09e02b', 'A16a', 10), ('s09e02b', 'A18a', 11), ('s09e02b', 'A27a', 12), ('s09e02b', 'A30b', 13),
+                ('s09e02b', 'A44a', 15), ('s09e01a', 'B03c', 15), ('s08e08c', 'A04a', 16), ('s08e02a', 'A06a', 16), ('s09e01e', 'N51a', 19)]:
+    q = L(u); c = [c['id'] for c in q['clips'] if c['from'] == x]
+    ep['reuse'].append({"id": f"R{v:02d}{'abcd'[sum(r['v'] == v for r in ep['reuse'])]}", "v": v, "unit": u, "still": x, "take": q['selects'][x], "clip": c[-1] if c else None, "tag": "T", "shows": next(s for s in q['stills'] if s['id'] == x)['prompt'][:120]})
 json.dump(ep, open(P, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
