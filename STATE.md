@@ -28,6 +28,7 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - The Gospel spine is a chapter-level draft. The first run that reaches season 8 must first rework it into a scene-level harmony (edit `pipeline/make_spine.py`, keep unit ids of banked units unchanged).
 
 ## Waiting on Arjun (not blocking)
+- (A notification about this decision was sent to Arjun on 25 Dec, about 11:06 UTC, by worker 6; do not send it again every hour.)
 - DECISION NEEDED, 25 Dec 2026: the $20,000 generation cap is reached ($20,135 recorded), so no new pictures or clips are made. Finishing tier 1 (Acts, Revelation, the missing clips of s08e07e and s08e08b) needs roughly $2,900 more. Only Arjun raises the cap (`BUDGET_USD` in `pipeline/next_unit.py`); no worker does. Until then runs only look after the assembly of units they hold.
 - Feedback on the pilot film, especially the voices, which Claude cannot hear.
 
