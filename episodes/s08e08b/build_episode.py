@@ -157,6 +157,7 @@ NOTES = [
  "Luke 24:33 says 'the Eleven', John 20:24 that Thomas was absent: both are spoken as written; the pictures of that evening never count eleven and never show Thomas.",
  "John 20:22 the breath is not made visible. 20:23 is pictured only as two men making peace; what the authority means is not decided. 20:27-28 the text does not say whether Thomas touched him: the finger stops before the hand.",
  "The disciple whom Jesus loved is seen only with his face turned away and is not identified (block BELOVED). In 21:2 the two sons of Zebedee are shown with their own sheets; the other two disciples are unnamed men.",
+ "BUDGET STOP: A34a and C03b use take 1 of an earlier prompt (six men; a boat with mast and yard) and have no clip; their prompts here are the improved ones for a redo. C14a shows eight disciples instead of the seven of 21:2 in every take and must NOT be used until it is redone: layout.json skips it, and verse 14 ('the third time') shows the three appearances again (A36a, B26b, C13a). V-B27b: the finger touches the hand after one second, so only the painting is used.",
  "21:7 Peter had removed his outer garment: he is painted already dressed as he leaps, so no stripped figure is shown. 21:11 the 153 fish are a heap, not a count. 21:12 nobody asks.",
 ]
 finish(ID, "He Is Risen", "Luke 24:25-43; John 20:21-31; John 21:1-14", C, B, VO, NOTES, ["Every spoken word is Scripture: Luke 24:25-43; John 20:21-31; John 21:1-14, complete.", "The imagery is artistic interpretation."], a['style'])
