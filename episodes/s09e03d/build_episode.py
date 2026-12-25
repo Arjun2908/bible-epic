@@ -58,11 +58,11 @@ S('A05b', "Close view of {PAUL}, in {SYNP}, testifying with all his heart, both 
 S('A06a', "In {SYNP}: three men on a bench have jumped up, shouting and waving {PAUL}, away, who stands on the left, upright and silent. {FOUR}: four men. {EMPTYH}. Medium view.",
   "The three men speak angrily, each in the posture he is painted in; Paul stands still with closed lips. No one touches him. Exactly four men." + LIPS + FR)
 S('A06b', "{PAUL}, at the door of the synagogue, holds the edge of his plum-brown mantle in both hands and shakes it out before him, grave and sorrowful. {ONE}. {SYNPBG}. Medium view.",
-  "He shakes the edge of the mantle once and holds it still, speaking gravely. It does not fly up or spread. Exactly one man." + LIPS + EYES + FR)
+  "He holds the edges of his mantle in his two hands and looks down at the cloth, which trembles very slightly. It does not fly up, swing or spread. His lips stay closed. Exactly one man." + LIPS + EYES + FR)
 S('A07a', "In {STREETC}: two plain doors side by side; from the left one {PAUL}, has come out, and before the right one stands {TITUS}, and invites him in with an open hand. {TWO}. Medium-wide view.",
   "The friendly man holds his open hand toward his door; Paul stands and looks at him. Exactly two men. Lips stay closed." + FR)
 S('A08a', "In a well-kept house {CRISPUS}, his wife, a grey-haired woman in a dark-blue shawl, two grown sons, a daughter of about thirty and two servants kneel together, moved, before {PAUL}, who stands on the right with lifted hands. Exactly eight people. {NOHALO}. Medium-wide view.",
-  "The family kneels still; Paul prays quietly with lifted hands. No light grows. Exactly eight people." + FR)
+  "The family kneels still and looks at Paul; Paul prays quietly, his hands held as they are painted. No light grows. Exactly seven people." + FR)
 S('A08b', "On the flat, pebbly shore of a quiet bay {SILAS}, stands waist-deep in calm water beside a clean-shaven Corinthian man in a long cream tunic, wet and radiant; on the shore {GREEKS}, fully dressed, wait. Medium-wide view.",
   "The two men stand still in the water; the people on the shore wait. The water is a flat painted surface that does not move." + FR)
 S('A09a', "In {NIGHTR}: {PAUL}, has sat up in bed in a plain undertunic and looks up, listening, toward a soft, white-golden brightness that falls from outside the picture above. {ONE}. {FORMLESS}. {NOHALO}. Medium view.",
@@ -73,7 +73,7 @@ S('A11a', "In the inner courtyard of a plain house {PAUL}, sits and teaches; {AQ
 
 # ===== B: 18:12-17 Gallio
 S('B12a', "In a street {ACCUS}, hold {PAUL}, by the arms and hurry him along toward the right, while others press behind. {GRAVE}. Medium view.",
-  "The men hold his arms fast and all stand for a moment; Paul looks straight ahead. No one strikes." + FR)
+  "The men hold his arms fast; every man stays on his place as he is painted, breathing hard; Paul looks straight ahead with closed lips. No one strikes." + FR)
 S('B12b', "In the market place of Corinth: on {SEAT}, sits {GALLIO}, above; below before the steps stand {PAUL}, on the left, and {ACCUS}, on the right; two {ROMSOLD}, stand at the sides. Wide view.",
   "The proconsul sits still and looks down; the men below stand still. No one goes up the steps." + SKY + FR)
 S('B13a', "{ACCUS}, look up to the left and accuse; the foremost, grey-bearded, points with a stretched-out arm to the side. {FOUR}: four men. Behind them only blue-grey marble blocks. Medium view.",
@@ -85,7 +85,7 @@ S('B14b', "{GALLIO}, seated on his folding chair on the high platform, seen from
 S('B15a', "Close view of {GALLIO}, one eyebrow raised, turning his face a little away with a tired, dismissive look. {ONE}. Pale sky behind.",
   "He speaks one dismissive sentence and looks to the side; his head stays as it is painted." + LIPS + EYES + FR)
 S('B16a', "Before the steps of {SEAT}: two {ROMSOLD}, with their staffs held crosswise push {ACCUS}, back from the platform. Exactly six men. Medium-wide view.",
-  "The two soldiers hold their staffs crosswise before them; the four men draw back one slow step. No one strikes. Exactly six men." + FR)
+  "The two soldiers hold their staffs crosswise before them; the four men lean away from them and stay where they are. The seated man does not move. No one strikes. Exactly seven men." + FR)
 S('B17a', "In the market place an angry crowd of men, seen from behind, closes round {SOSTH}, who lifts both arms before his face; only his arms, his forehead and his dark-red mantle are still seen. No sticks, no blood. Medium view.",
   "The backs of the crowd stand close round him; he holds his arms before his face. No one strikes a blow." + FR)
 S('B17b', "On {SEAT}: {GALLIO}, sits and looks calmly at a wax tablet that a secretary, a clean-shaven young man in a plain tunic, holds out to him, his back half turned to the noise below; far below, small, the crowd. {NOWRITE}. Medium view.",
@@ -95,23 +95,23 @@ S('B17b', "On {SEAT}: {GALLIO}, sits and looks calmly at a wax tablet that a sec
 S('C18a', "On the plain stone quay of a small harbour near Corinth: about ten {GREEKS}, men and women, embrace {PAUL}, {SILAS}, and others in farewell, some in tears. {EMPTYH}. Medium-wide view.",
   "The people hold one another; each keeps the posture he is painted in. Lips stay closed." + SKY + FR)
 S('C18b', "In a small, plain barber's room in the harbour town {PAUL}, sits on a stool with bowed head, half of his head already shaved, while an old, clean-shaven barber stands behind him with a small bronze razor held away from him and dark hair lies on the floor. {TWO}. Medium view.",
-  "Both men keep still; the old man holds the razor away. No hair falls. Exactly two men." + FR)
+  "The old man slowly moves the small cloth over the back of the shaved head; the sitting man keeps still, his head bowed as it is painted, his eyes closed. The head stays smooth and bald. Exactly two men." + FR)
 S('C18c', "On the deck of {SHIP}: {PAULS}, stands at the rail with {PRISCILLA}, and {AQUILA}, and looks out over the open blue sea. {THREE}. Medium view.",
   "The three stand still and look out over the sea. Paul's head stays smooth and shaved. The sea is a still painting. Exactly three people. Lips stay closed." + SKY + FR)
 P('C19a', "{EMPTY}. {EPH}. Seen from a ship far out in the bay in morning light. Very wide view.")
 S('C19b', "In a synagogue room with walls of white limestone {PAULS}, on the left, talks with six attentive bearded Jewish men in tasselled mantles, who sit on a bench on the right. Exactly seven men. Medium-wide view.",
   "Paul speaks with one open hand; the six others listen, sitting still. Exactly seven men." + LIPS + FR)
 S('C20a', "At the door of a synagogue two bearded men in tasselled mantles hold {PAULS}, kindly by the sleeve and ask him to stay; he lays his hand on his breast and gently shakes his head. {THREE}: three men. A white limestone wall behind. Medium view.",
-  "One of the men speaks, pleading; Paul keeps his hand on his breast, his lips closed. Exactly three men." + LIPS + FR)
+  "The two men, one on each side, hold his sleeves and look at him with closed lips; Paul keeps his hand on his breast and slowly shakes his head once. Exactly three men." + FR)
 S('C21a', "At the harbour of Ephesus {PAULS}, already on the plank of a ship on the right, turns back and speaks with lifted hand to {PRISCILLA}, and {AQUILA}, who stand on the quay on the left. {THREE}. Medium-wide view.",
   "Paul speaks with lifted hand; the two on the quay stand still and look at him. The ship and the water are a still painting. Exactly three people." + LIPS + SKY + FR)
 P('C22a', "{EMPTY}. {SHIP}, small under a wide evening sky, sails toward a long, flat, sandy coast with a harbour town of cream-coloured houses. Very wide view from above.")
 S('C22b', "In a plain, whitewashed upper room in Jerusalem {PAULS}, kisses an old, grey-bearded elder on the cheek in greeting; other bearded elders in brown and grey mantles stand round them. {NOSMILE}. Medium view.",
-  "The two men hold each other by the shoulders and stand still; the others look on." + FR)
+  "The two men in the middle stand quite still, cheek beside cheek, with closed eyes; the others look on. No one steps back." + FR)
 S('C23a', "Seen from the side, {PAUL}, alone with a plain, straight staff, walks through a wide, dry, brown highland under great clouds, from left to right. {ONE}. Very wide view.",
   "He walks steadily on in side view, in the direction he already faces; the staff stays straight. Exactly one man." + AIR + SKY)
 S('C23b', "In a small mud-brick house in Galatia {PAUL}, sits among eight country people in rough wool cloaks, men, women and a boy, and lays his hand on an old man's arm to strengthen him. Exactly nine people. One small lamp. Medium view.",
-  "Paul speaks quietly, his hand resting on the old man's arm; the others sit still and listen. The small lamp flame stays small. Exactly nine people." + LIPS + FR)
+  "Paul speaks quietly, his hand resting on the old man's arm; the others sit still and listen. The small lamp flame stays small. The same ten people from beginning to end." + LIPS + FR)
 
 # ===== D: 18:24-28 Apollos
 S('D24a', "Down the plank of a ship at the harbour of Ephesus comes {APOLLOS}, a leather case for scrolls under his arm, and looks up at the city with bright eyes. {ONE}. Morning light. Medium view.",
@@ -124,7 +124,7 @@ P('D25b', R25, 'I')
 S('D26a', "In a synagogue room with walls of white limestone {APOLLOS}, speaks boldly in the middle to a full room; in the foreground, seen half from behind, {PRISCILLA}, and {AQUILA}, sit and look at one another. Medium-wide view.",
   "Apollos speaks with one open hand; the two in the foreground exchange one look and sit still." + LIPS + FR)
 S('D26b', "In {ROOFR}: {PRISCILLA}, on the left, explains something to {APOLLOS}, who sits in the middle and listens humbly, his chin on his hand; {AQUILA}, on the right, nods and lays bread on the table. {THREE}. Medium view.",
-  "Priscilla speaks, one open hand held out; the two men listen with closed lips. The small lamp flame stays small. Exactly three people." + FR)
+  "Priscilla speaks, one open hand held out; the two men listen with closed lips. Exactly three people." + FR)
 S('D26c', "Close view of {APOLLOS}, by lamplight, as something becomes clear to him: his eyes wide, moved, a hand at his breast, his lips closed. {ONE}. A whitewashed wall behind. {NOHALO}.",
   "He sits still like a portrait and breathes deeply. No light appears." + EYES + FR, 'I')
 P('D27a', "Close view of a man's hand, coming from a brick-red sleeve, that ties a flax cord round one small, rolled papyrus letter on a wooden table by lamplight. {HANDS}: exactly two hands. {NOWRITE}.")
