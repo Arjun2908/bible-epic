@@ -71,7 +71,7 @@ W = '1CH 15:'
 S('D02a', W+'2', 'T', ['DAVID_K', 'ZADOK', 'ABIATHAR'], "In {PALROOM}: {DAVID_K}, on the right, speaks earnestly with one hand raised; on the left {ZADOK}, and beside him {ABIATHAR}, listen. {THREE}. {UNARMED}. Medium view.",
   "The king speaks earnestly, his raised hand steady; the two priests listen with closed lips.", 'L')
 S('D02b', W+'2', 'T', ['ARK'], "{IMAGINED}: {FOURL}, carry {ARK}, by its poles over an open plain toward the light. {NOHANDS}. No cart. Wide view from the side.",
-  "The four men walk slowly on in side view; the chest stays level. There are four men from beginning to end.")
+  "The four men come a few slow steps toward us, staying the same size; the poles stay on their shoulders and the chest stays level. There are four men from beginning to end.")
 S('D512a', W+'12', 'T', ['DAVID_K'], "In the courtyard of a stone house: {DAVID_K}, seen from behind on the right, speaks to a half circle of six grave heads of families, {LEVITES}, who stand facing him and us. {UNARMED}. Medium wide view.",
   "The king stands with his back to us and moves one hand a little; the men in white listen and nod slightly.")
 S('D512b', W+'12', 'T', ['ZADOK'], "Close view from the chest up of {ZADOK}, listening with grave attention, his head slightly bowed. {ONE}. Behind him only a pale stone wall out of focus. {NOHALO}.",
@@ -93,7 +93,7 @@ S('D16a', W+'16', 'T', ['ASAPH'], "In a sunny stone courtyard: {ASAPH}, stands a
 S('C12c', V+'12', 'T', ['DAVID_E', 'OBED'], "Before {OHOUSE}, in bright morning: {DAVID_E}, takes both hands of {OBED}, and the two men look at each other with joy; behind them wait {LEVITES}. {UNARMED}. Medium view.",
   "The two men hold each other's hands and nod, their faces glad, lips closed. The men in white stand still.")
 S('D15a', W+'15', 'T', ['ARK'], "Seen from the side in clear morning light on a road between green fields: {FOURL}, walk from left to right carrying {ARK}, high on their shoulders by its two long poles. {NOHANDS}. No cart, no oxen. {ARKSMALL}. Medium wide view.",
-  "The four men walk slowly on in side view in step; the chest stays level. There are four men from beginning to end.")
+  "The four men come a few slow steps toward us in step, staying the same size; the poles stay on their shoulders and the chest stays level. There are four men from beginning to end.")
 S('D15b', W+'15', 'T', ['ARK'], "Close view: a long gold-covered pole lies on the white linen shoulder of a bearded Levite, his hand steadying it, his face solemn and glad; behind his shoulder a corner of {ARK}. {ONE}.",
   "The man breathes and looks ahead; the pole stays on his shoulder. His lips stay closed.")
 S('C13a', V+'13', 'T', ['ARK'], "On an open road: {FOURL}, have stopped after their first few steps and stand still with {ARK}, on their shoulders; behind them a great crowd of Israelites holds its breath and watches. {NOHANDS}. {UNARMED}. Wide view from the side.",
@@ -111,7 +111,7 @@ S('C15a', V+'15', 'T', [], "Medium view of three bearded priests in white linen 
 S('C15b', V+'15', 'T', ['ARK'], "Up the steep road to {CITY}: a great, joyful procession of {CROWD}, with green branches, climbs toward the gate, and in its middle {FOURL}, carry {ARK}. {UNARMED}. Very wide view from below, bright noon light.",
   "The procession moves slowly up the road in the direction it already faces, staying small.")
 S('C16a', V+'16', 'T', ['ARK'], "Seen from inside a town: through the wide open gate, a square opening under one great flat stone beam, no arch, {FOURL}, carry {ARK}, into the street, while people line the walls on both sides with joy. {NOHANDS}. {UNARMED}. Medium wide view.",
-  "The four men come a few slow steps in through the gate, staying the same size. The chest stays level.")
+  "The four men come a few slow steps in through the gate, staying the same size. The poles stay on their shoulders and the chest stays level.")
 S('C16b', V+'16', 'T', ['MICHAL'], "Seen from the street below: high up in {WINDOW}, stands {MICHAL}, looking down, alone and unsmiling. {ONE}. Medium wide view.",
   "She stands still at the window and looks down; only her eyes move slowly. Her shawl stays over her hair.")
 S('C16c', V+'16', 'T', ['MICHAL', 'DAVID_E'], "Seen from inside a shadowed upper room, over the shoulder of {MICHAL}, who stands with her back to us at an open window without glass: far down in the sunny street, small, {DAVID_E}, leaps and dances among a cheering crowd. Wide view.",
@@ -119,7 +119,7 @@ S('C16c', V+'16', 'T', ['MICHAL', 'DAVID_E'], "Seen from inside a shadowed upper
 S('C16d', V+'16', 'T', ['MICHAL'], "Close view, head and shoulders, of {MICHAL}, looking down out of an open window, half her face in shadow, her lips pressed together, her eyes cold with contempt. {ONE}. {NOHALO}.",
   "Her eyes follow something below; the corners of her mouth turn down a little. She does not smile. Her lips stay closed.")
 S('C17a', V+'17', 'T', ['ARK'], "On a level open place inside the town: {TENT}, and toward its open front {FOURL}, carry {ARK}, seen from behind and from the side; a silent, reverent crowd at a distance. {NOHANDS}. {UNARMED}. Wide view.",
-  "The four men take a few slow steps toward the open tent. The chest stays level; the crowd stands still.")
+  "The four men stand under the poles and breathe; the poles stay on their shoulders. The crowd stands still.")
 S('C17b', V+'17', 'T', ['ARK'], "{TENTIN}: in the middle {ARK}, stands in its place on the ground, its poles resting in their rings, in soft, cream-coloured daylight that comes through the cloth. {NOMAN}. Medium wide view.".replace('{TENTIN}: in', 'The scene is {TENTIN}. In'),
   "Nothing moves. The cloth walls hang still and the soft daylight stays exactly as it is painted.")
 S('C17c', V+'17', 'T', ['DAVID_E', 'ZADOK'], "In front of {TENT}: beside {ALTAR}, stand {DAVID_E}, on the right with lifted, open hands and {ZADOK}, on the left with bowed head. {TWO}. No animals. {NOSWORD}. Medium wide view, late afternoon.",
@@ -176,7 +176,7 @@ S('C20c', V+'20', 'T', ['MICHAL'], "Close view from the chest up of {MICHAL}, sp
 S('C20d', V+'20', 'T', ['DAVID_E'], "{MEMORY}: in the sunny street {DAVID_E}, dances with lifted arms, fully clothed in the long white robe and ephod; along the wall stand a few {MAIDS}, clapping and watching with respect and joy. Medium wide view.",
   "The king dances lightly on the spot; the women clap softly, staying along the wall.")
 S('C20e', V+'20', 'I', [], "Close view of a deep blue wool mantle with a gold pin and a plain narrow gold band laid aside, folded, on a cedar-wood stool. {NOMAN}. Quiet lamp-less evening light, plain stone wall behind.",
-  "Nothing moves. The mantle, the pin and the gold band stay exactly as they are painted.")
+  "Nothing moves. The mantle and the gold circlet stay exactly as they are painted.")
 S('C21a', V+'21', 'T', ['DAVID_E'], "Close view from the chest up of {DAVID_E}, answering calmly and firmly, his eyes bright, looking to the right. {ONE}. Behind him only a dusky pale stone wall. {NOHALO}.",
   "He speaks calmly and firmly, looking to the right.", 'L')
 S('C21b', V+'21', 'T', ['DAVID'], "{MEMORY}: {DAVID}, kneels on the floor of a plain farmhouse room with bowed head while an old man's hand, coming from a dark-blue sleeve, holds a ram's horn above him and a thin thread of golden oil runs onto his hair. No other face is seen. Medium view. {NOHALO}.",
