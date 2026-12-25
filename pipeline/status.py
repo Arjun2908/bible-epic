@@ -40,5 +40,5 @@ print(json.dumps(dict(
     updated=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
     total=len(units), queued=len(units) - len(out_units), core=sum(1 for u in units if u.get('tier', 1) == 1), counts=counts,
     images=sum(u.get('img', 0) for u in out_units), clip_seconds=sum(u.get('clip', 0) for u in out_units),
-    spent_reported=round(spent_real), spent_est=round(spent_est), budget=20000, blocked=blocked,
+    spent_reported=round(spent_real), spent_est=round(spent_est), budget=23500, blocked=blocked,
     units=out_units, runs=runs, commits=commits), ensure_ascii=False, separators=(',', ':')))

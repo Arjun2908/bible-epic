@@ -7,7 +7,7 @@ State file: {"id", "status": claimed|written|stills|selected|clips|banked|blocke
 A unit not updated for STALE_HOURS and not banked may be resumed by any run. Update the file (and push) after every step."""
 import sys, os, json, glob, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STALE_HOURS = 2.0; BUDGET_USD = 20000; PRICE_IMAGE = 0.07; PRICE_CLIP_SECOND = 0.22    # deliberately pessimistic prices
+STALE_HOURS = 2.0; BUDGET_USD = 23500; PRICE_IMAGE = 0.07; PRICE_CLIP_SECOND = 0.22    # deliberately pessimistic prices
 DEADLINE = dt.date(2027, 12, 31); GOSPELS_NO_LATER_THAN = dt.date(2027, 12, 31)   # Arjun, 24 Dec 2026: the xAI credits did not expire on 30 Nov; no known expiry now
 now = dt.datetime.now(dt.timezone.utc)
 units = json.load(open(os.path.join(ROOT, 'story-spine.json')))['units']
@@ -30,10 +30,12 @@ def age(s): return (now - dt.datetime.fromisoformat(s['updated_at'])).total_seco
 order = units
 if now.date() >= GOSPELS_NO_LATER_THAN:      # do not let the Gospels miss the credit deadline
     order = [u for u in units if u['season'] == 8] + [u for u in units if u['season'] != 8]
+tier1_open = [u for u in units if u.get('tier') == 1 and state.get(u['id'], {}).get('status') not in ('banked', 'blocked')]
+if tier1_open: order = [u for u in order if u.get('tier') == 1]      # the core story first: no tier 2 unit while a core unit is unfinished (Arjun's $3,500 of 25 Dec 2026 is for the core)
 pick = next((u for u in order if u['id'] in state and state[u['id']]['status'] not in ('banked', 'blocked') and age(state[u['id']]) > STALE_HOURS), None)
 resume = pick is not None
 if pick is None: pick = next((u for u in order if u['id'] not in state), None)
-if pick is None: print('NOTHING TO CLAIM: every unit is banked or in progress.'); sys.exit(5)
+if pick is None: print('NOTHING TO CLAIM: every unit is banked or in progress' + (f' ({len(tier1_open)} core units still open; tier 2 waits for them).' if tier1_open else '.')); sys.exit(5)
 print(('RESUME ' if resume else 'NEW ') + json.dumps(pick, ensure_ascii=False))
 if resume: print('previous state: ' + json.dumps(state[pick['id']], ensure_ascii=False))
 if '--claim' in sys.argv:

@@ -24,15 +24,14 @@ Updated: 11 Nov 2026 (UTC 19:45)
 
 ## Queue
 - `story-spine.json`: 252 sequences in 48 episodes covering all 66 books. Gospels (season 8) are queued last so Arjun can still decide about Jesus's face, but `next_unit.py` moves them to the front on 24 Nov so they cannot miss the credit deadline.
-- Claims and progress live in `state/<unit id>.json`, one file per unit. `python pipeline/next_unit.py --summary` shows progress and a pessimistic spend estimate; generation stops itself at an estimated $20,000 or after 30 Nov 2026.
+- Claims and progress live in `state/<unit id>.json`, one file per unit. `python pipeline/next_unit.py --summary` shows progress and a pessimistic spend estimate; generation stops itself at an estimated $23,500 or after 31 Dec 2027.
 - The Gospel spine is a chapter-level draft. The first run that reaches season 8 must first rework it into a scene-level harmony (edit `pipeline/make_spine.py`, keep unit ids of banked units unchanged).
 
 ## Waiting on Arjun (not blocking)
-- (A notification about this decision was sent to Arjun on 25 Dec, about 11:06 UTC, by worker 6; do not send it again every hour.)
-- DECISION NEEDED, 25 Dec 2026: the $20,000 generation cap is reached ($20,135 recorded), so no new pictures or clips are made. Finishing tier 1 (Acts, Revelation, the missing clips of s08e07e and s08e08b) needs roughly $2,900 more. Only Arjun raises the cap (`BUDGET_USD` in `pipeline/next_unit.py`); no worker does. Until then runs only look after the assembly of units they hold.
 - Feedback on the pilot film, especially the voices, which Claude cannot hear.
 
 ## Decision log
+- 25 Dec 2026 13:10 UTC, Arjun: $3,500 more is approved for generation. The cap is now $23,500 (`BUDGET_USD`). EVERY "BUDGET HOLD" AND "WAITS FOR BUDGET" NOTE IN `state/` AND BELOW IS LIFTED. Order of work: (1) the 28 missing crucifixion clips of s08e07e and any missing clips of s08e08b, then render those films again; (2) Acts, season 9; (3) Revelation, season 10. In seasons 9 and 10 make and commit the shared character sheets first (REF-SAUL-TARSUS and REF-PAUL before all others), so other units do not wait or design a second version. `next_unit.py` hands out no tier 2 unit while a core unit is unfinished. The money covers about $2,900 of core work, so keep to about 85 stills and 6-second clips per unit, and check `next_unit.py --summary` before each clip run. If xAI refuses for lack of credit, stop, record it here and do not retry in a loop.
 - 24 Dec 2026, Arjun: the xAI credits did not expire on 30 Nov. Work restarts. The deadline in `next_unit.py` is moved to 31 Dec 2027 (no known expiry) and the 24 Nov Gospels jump is removed, so the queue stays in story order. The $20,000 spend stop still applies. Last activity before the pause was 11 Nov 22:34 UTC; the workers after that failed only because Arjun's Claude usage limit was reached, so every unit not banked is stale and will be resumed from its `next_step`.
 - 11 Nov 2026 17:10 UTC, Arjun: Jesus is to be shown using an accurate historical assumption. The description block and reference-sheet rule are in `PIPELINE.md` under the defaults. This replaces the earlier "face withheld" default.
 - 11 Nov 2026 17:10 UTC, Arjun: the repo is now public, so Actions minutes are not a constraint. Workers run only between midnight and 5 PM India time (he uses Claude himself in the evening).

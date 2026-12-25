@@ -68,7 +68,7 @@
 - Review sheets and manifests: committed under `review/`.
 
 ## Budget and deadline
-- xAI credits: about $25,000. They did not expire on 30 Nov 2026 as expected and have no known expiry now (Arjun, 24 Dec 2026). Generation stops itself at an estimated $20,000 spent.
+- xAI credits: about $25,000. They did not expire on 30 Nov 2026 as expected and have no known expiry now (Arjun, 24 Dec 2026). Generation stops itself at an estimated $23,500 spent (raised from $20,000 by Arjun, 25 Dec 2026).
 - Plan: 3 takes per still and one 6-8 s clip for every still. Track counts in `STATE.md`; Arjun can read exact spend in the xAI console.
 
 ## Scheduled runs (several run in parallel, every hour)
