@@ -1,0 +1,43 @@
+name: lite_test
+on:
+  workflow_dispatch:
+    inputs:
+      clips: {description: "UNIT:CLIP,CLIP UNIT:CLIP ...", required: true}
+      model: {description: "xAI video model", required: true, default: grok-imagine-video-1.5-lite}
+      res: {description: "480p, 720p or 1080p", required: true, default: 720p}
+      tag: {description: "review/<tag> for the frames", required: true, default: lite-test}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CLIPS: ${{ inputs.clips }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Fetch the paintings and the clips now in use
+        run: for a in $CLIPS; do u="${a%%:*}"; mkdir -p "t/$u"; gh release download "$u" --pattern '*.zip' --dir "t/$u"; done
+      - name: Generate and compare
+        env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          XAI_VIDEO_MODEL: ${{ inputs.model }}
+          XAI_VIDEO_RES: ${{ inputs.res }}
+        run: python pipeline/lite_test.py $CLIPS
+      - name: Store
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --prerelease --title "$TAG" --notes "Model comparison, not part of the film"
+          gh release upload "$TAG" t/out/*_pair.mp4 t/out/*_new.mp4 --clobber
+          git config user.name "bible-epic-bot"; git config user.email "bot@users.noreply.github.com"
+          mkdir -p /tmp/r && cp t/out/*.jpg t/out/report.json /tmp/r/
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p "review/$TAG" && cp /tmp/r/* "review/$TAG/"
+            git add "review/$TAG" && git commit -q -m "model comparison frames: $TAG"
+            if git push -q origin HEAD:main; then exit 0; fi; sleep $((RANDOM % 12 + 3))
+          done; exit 1
