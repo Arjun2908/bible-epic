@@ -16,7 +16,7 @@ SP = {('JHN', c, v): 'JS' for c in (13, 14, 15, 16, 17) for v in range(1, 39)}
 SP.update({('JHN', 13, 36): ['PT', 'JS'], ('JHN', 13, 37): 'PT', ('JHN', 14, 5): 'TH', ('JHN', 14, 8): 'PH'})
 beats([('JHN', 13, 31, 38), ('JHN', 14, 1, 14), ('JHN', 15, 1, 13), ('JHN', 16, 32, 33), ('JHN', 17, 1, 5), ('JHN', 17, 20, 26)], SP)
 END = " Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters and no new thing appears."
-def P(i, prompt, tag='I'): S(i, prompt, '', tag); author._clips.pop()       # a picture without a clip
+def P(i, prompt, tag='I'): S(i, prompt, '', tag)       # a picture without a clip
 def V(i, prompt, motion, tag='T', dur=6, refs=None): S(i, prompt, motion + END, tag, dur, refs)
 SPEAK = " His lips barely part: his mouth never opens wide and no teeth show."; SHUT = " Lips stay closed; the faces stay as serious as they are painted, no one smiles."
 exec(open(f'episodes/{ID}/pictures.py').read())

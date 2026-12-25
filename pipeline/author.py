@@ -34,10 +34,11 @@ def beats(passages, sp, skip=()):
 def REF(i, prompt, refs=()): _stills.append({"id": i, "tag": 'REF', "refs": list(refs), "prompt": prompt})
 def S(i, prompt, motion, tag='T', dur=6, refs=None):
     _stills.append({"id": i, "tag": tag, "refs": refs, "prompt": prompt})
-    if motion: _clips.append({"id": "V-" + i, "from": i, "duration": dur, "prompt": "Animate this painting. " + motion + ST})
+    _clips.append({"id": "V-" + i, "from": i, "duration": dur, "prompt": "Animate this painting. " + motion + ST})      # always added, so build scripts that pop() the clip of a picture without motion stay right; finish() drops those with motion ''
 def finish(ID, title, passage, C, B, VO, notes, card_notes, style, takes=3):
     D = f'episodes/{ID}'; J = lambda n: json.load(open(f'{D}/{n}')) if os.path.exists(f'{D}/{n}') else {}
     fx = J('stillfixes.json'); rt = J('retakes.json')           # stillfixes: still id -> new prompt; retakes: clip id -> new motion (new clip id gets the suffix r)
+    _clips[:] = [c for c in _clips if c['prompt'] != "Animate this painting. " + ST]      # motion '' = a picture without a clip
     for s in _stills:
         if s['id'] in fx: s['prompt'] = fx[s['id']]
         tok = re.findall(r'\{(\w+)\}', s['prompt'])
