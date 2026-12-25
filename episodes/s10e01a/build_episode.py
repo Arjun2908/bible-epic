@@ -7,7 +7,7 @@ C = {k: q['characters'][k] for k in ['JESUS', 'JOHN_Z']}
 C['JOHN_OLD'] = {"name": "John in old age", "ref": "refs/REF-JOHN-OLD.jpg", "voice": "bm_lewis -2",
   "desc": "John as a very old man of about ninety, thin, frail and a little bent, with deeply wrinkled olive-brown skin, a narrow, keen, thoughtful face with a pointed chin, a fine straight nose and large, intent, still bright dark eyes under white brows, wavy, thin white hair to his ears and a long, thin white beard, wearing an ankle-length, threadbare tunic of undyed grey-brown wool with a rope belt, a patched, dull wine-red mantle and worn leather sandals"}
 C['JESUS_R'] = {"name": "the risen Jesus in glory", "ref": "refs/REF-JESUS-GLORY.jpg", "voice": "am_adam 1",
-  "desc": "the risen Jesus in glory, as John saw him: the same olive-brown face with short beard as before, but his hair and beard are white as wool and snow, his eyes burn like clear fire, his whole face shines from within like the sun; he wears a long, plain, white robe down to his feet with a broad golden sash around his chest, and his bare feet gleam like polished, glowing bronze"}
+  "desc": "the risen Jesus in glory, as John saw him: the same man with the same olive-brown skin, the same strong, calm face and the same short-cropped curly hair and short trimmed beard as before, but hair and beard are white as wool and snow; his eyes are living human eyes with dark pupils and flame-coloured amber irises, bright and clear like fire; a warm light lies on his whole face as if it shone like the sun; he wears one plain, white robe that falls in long straight folds from his shoulders down to his feet, and a broad golden sash wrapped level round his chest just under the arms; no mantle, no tassels, no cloak; his bare feet gleam like polished bronze"}
 B = {k: q['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOPEOPLE', 'NOHALO', 'FORMLESS', 'NOWRITE', 'SHEETBG', 'EMPTY', 'NOSMILE']}
 B['EMPTYH'] = p['blocks']['EMPTYH']; B['MEMORY'] = p['blocks']['MEMORY']
 B.update({
@@ -29,6 +29,7 @@ B.update({
  "CALF": "a great living creature like a strong young red-brown bull, with six long, feathered wings, its body and wings covered with many calm, open, dark eyes",
  "MANF": "a great living creature with the calm, beardless face of a man, wrapped in six long, feathered wings that cover its body, the wings covered with many calm, open, dark eyes",
  "EAGLE": "a great living creature like a flying golden-brown eagle, with six long, feathered wings, its body and wings covered with many calm, open, dark eyes",
+ "HEAV": "The whole background is only deep blue-black space with a soft golden radiance: nothing of the earth is seen, no hills, no mountains, no land, no lake, no clouds, no human beings",
  "SOLEMN": "Solemn, beautiful and full of awe, not frightening, not a monster",
 })
 VO = {"JN": "bm_lewis -2", "JS": "am_adam 1", "G": "bm_george -2", "LC": "am_onyx -2", "EL": "bm_daniel -1"}
@@ -49,7 +50,7 @@ GL = " His face shines the whole time, from the first moment to the last, exactl
 LS = " Every flame stays exactly as small and as clear as it is painted; no flame appears or goes out."
 
 REF('REF-JOHN-OLD', "Character reference sheet of the same man nearly seventy years older, {JOHN_OLD}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Unmistakably a very old man of ninety: many deep wrinkles, white hair and white beard. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}.", ['JOHN_Z'])
-REF('REF-JESUS-GLORY', "Character reference sheet of {JESUS_R}: full-body front view and a head-and-shoulders portrait side by side, plain dark-grey background. One person only, shown twice, in the same white robe and golden sash both times. His hands are empty, his lips are closed. No halo, no crown, no wings, no sword. The plain dark-grey painted background fills the whole picture from edge to edge: no landscape, no other people anywhere.", ['JESUS'])
+REF('REF-JESUS-GLORY', "Character reference sheet of {JESUS_R}: full-body front view and a head-and-shoulders portrait side by side, plain dark-grey background. One person only, shown twice, in the same long, plain, white robe reaching to the feet and the same broad golden sash level round the chest both times. His eyes are natural human eyes with visible dark pupils and amber irises, not glowing lamps, not blank. His skin is living skin, not metal. His hands are empty, his lips are closed. No halo, no crown, no wings, no sword. The plain dark-grey painted background fills the whole picture from edge to edge: no landscape, no other people anywhere.", ['JESUS'])
 
 # ===== A: 1:1-8 the greeting
 P('A01a', "Morning twilight over {PATMOS}. {FORMLESS}. One soft, clear brightness lies on the highest rock. Very wide view from the sea.")
