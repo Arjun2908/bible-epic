@@ -2636,7 +2636,8 @@
    "id": "V-A03b",
    "from": "A03b",
    "duration": 6,
-   "prompt": "Animate this painting. The guards hold the two prisoners by the arms and all stand for a moment; the man in the background watches. No one strikes. Exactly five people. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The guards hold the two prisoners by the arms and all stand for a moment; the man in the background watches. No one strikes. Exactly five people. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 4
   },
   {
    "id": "V-A05a",
@@ -2882,7 +2883,8 @@
    "id": "V-D08a",
    "from": "D08a",
    "duration": 6,
-   "prompt": "Animate this painting. He kneels and turns his empty hand slowly in the air before him; his eyes stay open, dull and fixed on nothing. Exactly one man. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He kneels and turns his empty hand slowly in the air before him; his eyes stay open, dull and fixed on nothing. Exactly one man. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 2.5
   },
   {
    "id": "V-D08b",
@@ -3101,7 +3103,939 @@
    "prompt": "Animate this painting. The two men sit side by side and look out over the sea; one speaks a few quiet words. The hides and the sea are a still painting. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 7.81,
+   "art": "A01a",
+   "action": "Close view of SAUL_T, standing upright and looking down at something outside the picture, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 7.81,
+   "t1": 15.62,
+   "art": "A01b",
+   "action": "Families of BELIEVERS, with bundles on their backs, children by the hand and one grey donk",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 15.62,
+   "t1": 20.96,
+   "art": "A02a",
+   "action": "Four bearded men in dark mantles, their heads covered, carry a bier with a body wholly wra",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 20.96,
+   "t1": 25.48,
+   "art": "A03a",
+   "action": "In LANE: SAUL_T, stands before a house and points with a stretched-out arm at its door, wh",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 25.48,
+   "t1": 29.99,
+   "art": "A03b",
+   "action": "In LANE: two GUARDS, lead away a bearded man and a woman of about forty with a linen head ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 29.99,
+   "t1": 35.0,
+   "art": "A04a",
+   "action": "On a country road between olive trees a poor bearded traveller with a bundle on his back h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 35.0,
+   "t1": 41.01,
+   "art": "A05a",
+   "action": "Seen from behind, with his back to us, PHILIP_E, walks alone up a path toward SAMCITY. ONE",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 41.01,
+   "t1": 44.91,
+   "art": "A06a",
+   "action": "In SAMSQ: PHILIP_E, stands on a stone step on the right and speaks with an open hand to a ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 44.91,
+   "t1": 48.8,
+   "art": "A06b",
+   "action": "Close view of PHILIP_E, speaking warmly and quickly, his eyes bright with joy. ONE. SAMBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 48.8,
+   "t1": 53.26,
+   "art": "A07a",
+   "action": "In SAMSQ: a gaunt man with tangled hair, fully clothed in a torn brown tunic, has fallen o",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 53.26,
+   "t1": 57.71,
+   "art": "A07b",
+   "action": "In SAMSQ: a lame man of about fifty stands upright beside his empty mat and his fallen cru",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 57.71,
+   "t1": 61.02,
+   "art": "A08a",
+   "action": "Evening in SAMSQ: SAMAR, old and young, stand together in the golden light, embrace one an",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 61.02,
+   "t1": 66.88,
+   "art": "B09a",
+   "action": "Painted as a memory in dim, amber light: in SAMSQ, at dusk, SIMON_M, stands high on a ston",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 66.88,
+   "t1": 71.67,
+   "art": "B09a",
+   "action": "Painted as a memory in dim, amber light: in SAMSQ, at dusk, SIMON_M, stands high on a ston",
+   "motion": "pull back"
+  },
+  {
+   "t0": 71.67,
+   "t1": 76.68,
+   "art": "B10a",
+   "action": "Close view of three SAMAR: a rich old man in a yellow mantle, a market woman and a boy of ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 76.68,
+   "t1": 80.78,
+   "art": "B10a",
+   "action": "Close view of three SAMAR: a rich old man in a yellow mantle, a market woman and a boy of ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 80.78,
+   "t1": 87.9,
+   "art": "B11a",
+   "action": "Close view of the long, thin hands of a man, coming from deep violet sleeves with a yellow",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 87.9,
+   "t1": 93.76,
+   "art": "B12a",
+   "action": "At a broad, shallow stream below the hills of Samaria: PHILIP_E, stands waist-deep in the ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 93.76,
+   "t1": 98.55,
+   "art": "B12a",
+   "action": "At a broad, shallow stream below the hills of Samaria: PHILIP_E, stands waist-deep in the ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 98.55,
+   "t1": 104.53,
+   "art": "B13a",
+   "action": "In SAMSQ: SIMON_M, his hair and beard wet, stands close behind the shoulder of PHILIP_E, a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 104.53,
+   "t1": 109.42,
+   "art": "B13a",
+   "action": "In SAMSQ: SIMON_M, his hair and beard wet, stands close behind the shoulder of PHILIP_E, a",
+   "motion": "pull back"
+  },
+  {
+   "t0": 109.42,
+   "t1": 114.52,
+   "art": "B14a",
+   "action": "In ROOM: PETER, and JOHN_Z, tie up small travelling bundles, while JAMES_Z, and JAMES_B, s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 114.52,
+   "t1": 118.69,
+   "art": "B14a",
+   "action": "In ROOM: PETER, and JOHN_Z, tie up small travelling bundles, while JAMES_Z, and JAMES_B, s",
+   "motion": "pull back"
+  },
+  {
+   "t0": 118.69,
+   "t1": 126.8,
+   "art": "B15a",
+   "action": "In SAMSQ: PETER, and JOHN_Z, stand with lifted, open hands and closed eyes and pray in the",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 126.8,
+   "t1": 133.43,
+   "art": "B15a",
+   "action": "In SAMSQ: PETER, and JOHN_Z, stand with lifted, open hands and closed eyes and pray in the",
+   "motion": "pull back"
+  },
+  {
+   "t0": 133.43,
+   "t1": 139.94,
+   "art": "B17a",
+   "action": "Close view: JOHN_Z, lays both hands gently on the head of a kneeling young Samaritan farme",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 139.94,
+   "t1": 144.5,
+   "art": "B18a",
+   "action": "Close view of SIMON_M, half hidden behind the corner of a house, watching with narrowed, g",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 144.5,
+   "t1": 148.22,
+   "art": "B18a",
+   "action": "Close view of SIMON_M, half hidden behind the corner of a house, watching with narrowed, g",
+   "motion": "pull back"
+  },
+  {
+   "t0": 148.22,
+   "t1": 152.78,
+   "art": "B18b",
+   "action": "SIMON_M, on the right, bows a little and holds out on both palms an open leather purse wit",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 152.78,
+   "t1": 156.51,
+   "art": "B18b",
+   "action": "SIMON_M, on the right, bows a little and holds out on both palms an open leather purse wit",
+   "motion": "pull back"
+  },
+  {
+   "t0": 156.51,
+   "t1": 164.02,
+   "art": "B20a",
+   "action": "Close view of PETER, stern, grieved and angry, his heavy brows drawn together, speaking st",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 164.02,
+   "t1": 170.65,
+   "art": "B21a",
+   "action": "PETER, on the left, holds up one open hand in refusal between himself and SIMON_M, on the ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 170.65,
+   "t1": 176.08,
+   "art": "B21a",
+   "action": "PETER, on the left, holds up one open hand in refusal between himself and SIMON_M, on the ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 176.08,
+   "t1": 180.64,
+   "art": "B23a",
+   "action": "Close view: a few pieces of silver lie scattered in the dust beside a dropped leather purs",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 180.64,
+   "t1": 187.74,
+   "art": "B24a",
+   "action": "Close view of SIMON_M, shaken and pale, his ringed hands clasped together before his chest",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 187.74,
+   "t1": 194.4,
+   "art": "B25a",
+   "action": "Outside a small village of plain stone houses among green hills PETER, and JOHN_Z, sit on ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 194.4,
+   "t1": 199.85,
+   "art": "B25a",
+   "action": "Outside a small village of plain stone houses among green hills PETER, and JOHN_Z, sit on ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 199.85,
+   "t1": 204.64,
+   "art": "C26a",
+   "action": "Night in a small, plain house in Samaria: PHILIP_E, has sat up on his mat and looks up, st",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 204.64,
+   "t1": 209.44,
+   "art": "C26b",
+   "action": "EMPTY. DROAD. The empty road winds away toward a far, flat, hazy coastal plain. Very wide ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 209.44,
+   "t1": 214.43,
+   "art": "C27a",
+   "action": "PHILIP_E, strides alone along DROAD, seen from the side, going from left to right, his clo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 214.43,
+   "t1": 219.43,
+   "art": "C27b",
+   "action": "On DROAD: CHARIOT, comes slowly along the road, driven by DRIVER; on the bench under the s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 219.43,
+   "t1": 224.42,
+   "art": "C27c",
+   "action": "Painted as a memory: a queen's treasury in a mud-brick palace on the upper Nile: ETHIOP, s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 224.42,
+   "t1": 230.7,
+   "art": "C28a",
+   "action": "Close view of ETHIOP, seated in the carriage under the sunshade, bent over an open parchme",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 230.7,
+   "t1": 236.82,
+   "art": "C29a",
+   "action": "Close view of PHILIP_E, on the road, standing still with lifted head, listening inwardly, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 236.82,
+   "t1": 241.83,
+   "art": "C30a",
+   "action": "PHILIP_E, runs along the dusty road beside CHARIOT, seen from the side, one hand stretched",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 241.83,
+   "t1": 245.93,
+   "art": "C30a",
+   "action": "PHILIP_E, runs along the dusty road beside CHARIOT, seen from the side, one hand stretched",
+   "motion": "pull back"
+  },
+  {
+   "t0": 245.93,
+   "t1": 250.8,
+   "art": "C31a",
+   "action": "The carriage stands still. ETHIOP, leans down from the bench and holds out his open hand t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 250.8,
+   "t1": 254.79,
+   "art": "C31a",
+   "action": "The carriage stands still. ETHIOP, leans down from the bench and holds out his open hand t",
+   "motion": "pull back"
+  },
+  {
+   "t0": 254.79,
+   "t1": 258.31,
+   "art": "C32a",
+   "action": "ETHIOP, and PHILIP_E, sit side by side on the bench of the carriage, seen from the front; ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 258.31,
+   "t1": 261.84,
+   "art": "C32b",
+   "action": "Painted as a picture of the prophet's words: one single white sheep is led by a rope along",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 261.84,
+   "t1": 265.36,
+   "art": "C32c",
+   "action": "Close view of one young white lamb that stands quite still and silent, its mouth closed, b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 265.36,
+   "t1": 272.99,
+   "art": "C33a",
+   "action": "EMPTY. A bare, rocky hill outside a city wall, empty, under a black sky with one narrow, p",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 272.99,
+   "t1": 279.66,
+   "art": "C34a",
+   "action": "Close view of ETHIOP, his hand resting on the scroll, looking at someone beside him on the",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 279.66,
+   "t1": 286.45,
+   "art": "C35a",
+   "action": "In the slowly rolling carriage PHILIP_E, speaks with great joy, one hand on the open scrol",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 286.45,
+   "t1": 291.85,
+   "art": "C36a",
+   "action": "On DROAD: ETHIOP, stands up in CHARIOT, and points with a wide, joyful gesture to WATER, i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 291.85,
+   "t1": 296.27,
+   "art": "C36a",
+   "action": "On DROAD: ETHIOP, stands up in CHARIOT, and points with a wide, joyful gesture to WATER, i",
+   "motion": "pull back"
+  },
+  {
+   "t0": 296.27,
+   "t1": 300.87,
+   "art": "C38a",
+   "action": "In WATER: PHILIP_E, and ETHIOP, now only in a plain, long white tunic without collar and m",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 300.87,
+   "t1": 305.46,
+   "art": "C38b",
+   "action": "Close view of ETHIOP, his face and short hair wet, just come up out of the water, his eyes",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 305.46,
+   "t1": 310.4,
+   "art": "C39a",
+   "action": "At the edge of WATER: ETHIOP, now only in a plain, wet, long white tunic without collar an",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 310.4,
+   "t1": 315.34,
+   "art": "C39b",
+   "action": "CHARIOT, seen from behind, rolls away from us down the road toward the south; ETHIOP, stan",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 315.34,
+   "t1": 320.13,
+   "art": "C40a",
+   "action": "EMPTY. A long, straight coast in evening light: a sandy shore, small, plain, flat-roofed t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 320.13,
+   "t1": 324.92,
+   "art": "C40b",
+   "action": "At the harbour wall of a small coast town PHILIP_E, sits among fishermen and their wives a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 324.92,
+   "t1": 329.73,
+   "art": "D01a",
+   "action": "In a bare stone chamber: SAUL_T, stands leaning forward on the left, his fists on a plain ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 329.73,
+   "t1": 333.66,
+   "art": "D01a",
+   "action": "In a bare stone chamber: SAUL_T, stands leaning forward on the left, his fists on a plain ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 333.66,
+   "t1": 339.72,
+   "art": "D02a",
+   "action": "Close view of two hands over a wooden table: the hand of an old man from a wide cream line",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 339.72,
+   "t1": 345.78,
+   "art": "D02b",
+   "action": "Seen from the side, SAUL_T, walks fast from right to left at the head of MENT, along a sto",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 345.78,
+   "t1": 349.59,
+   "art": "D03a",
+   "action": "Noon on DAMROAD. Seen from the side, all four men walk from left to right along the stony ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 349.59,
+   "t1": 353.41,
+   "art": "D03b",
+   "action": "The road before Damascus in the instant of LIGHT. Four small, dark figures of men on foot ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 353.41,
+   "t1": 359.97,
+   "art": "D04a",
+   "action": "SAUL_T, has fallen to the ground on the stony road and lies on his side, propped on one el",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 359.97,
+   "t1": 363.89,
+   "art": "D05a",
+   "action": "Close view from above of SAUL_T, lying on his back on the stony road, propped on his elbow",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 363.89,
+   "t1": 367.82,
+   "art": "D05b",
+   "action": "Very wide view: nothing but LIGHT, over a bare, dark plain, and in the middle, very small,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 367.82,
+   "t1": 372.25,
+   "art": "D06a",
+   "action": "Close view of the two hands of SAUL_T, dug into the dust of the road, three folded letters",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 372.25,
+   "t1": 379.45,
+   "art": "D07a",
+   "action": "MENT, stand close together on the road, speechless, their mouths half open, one with a han",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 379.45,
+   "t1": 384.1,
+   "art": "D08a",
+   "action": "Close view of SAUL_T, on his knees on the road in ordinary daylight, dust in his beard, BL",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 384.1,
+   "t1": 388.74,
+   "art": "D08b",
+   "action": "Seen from the side, all going from left to right toward DAMGATE, at the right edge. First,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 388.74,
+   "t1": 394.75,
+   "art": "D09a",
+   "action": "In DROOM: SAUL_T, sits on the floor against the wall, BLINDS, his hands open on his knees;",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 394.75,
+   "t1": 401.04,
+   "art": "E10a",
+   "action": "In a plain, whitewashed room at first light ANANIAS_D, kneels on a mat in prayer and lifts",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 401.04,
+   "t1": 406.18,
+   "art": "E10a",
+   "action": "In a plain, whitewashed room at first light ANANIAS_D, kneels on a mat in prayer and lifts",
+   "motion": "pull back"
+  },
+  {
+   "t0": 406.18,
+   "t1": 410.99,
+   "art": "E11a",
+   "action": "DAMST, long and straight, almost empty in the early morning; one plain, closed wooden door",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 410.99,
+   "t1": 415.79,
+   "art": "E11b",
+   "action": "In DROOM: SAUL_T, kneels upright with closed eyes and folded hands and prays. ONE. NOHALO.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 415.79,
+   "t1": 422.01,
+   "art": "E12a",
+   "action": "ANANIAS_D, seen faintly as in a dream in pale, misty light, bends down and stretches out b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 422.01,
+   "t1": 426.75,
+   "art": "E13a",
+   "action": "Close view of ANANIAS_D, deeply worried, speaking up toward someone unseen above, both han",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 426.75,
+   "t1": 431.49,
+   "art": "E13b",
+   "action": "Painted as a dark memory: a narrow street of limestone houses at night with doors torn ope",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 431.49,
+   "t1": 438.06,
+   "art": "E14a",
+   "action": "Close view on a plain wooden table in grey light: three folded, sealed papyrus letters and",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 438.06,
+   "t1": 443.51,
+   "art": "E15a",
+   "action": "Painted as something still to come, in soft, pale golden light: SAUL_T, stands small, his ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 443.51,
+   "t1": 447.97,
+   "art": "E15a",
+   "action": "Painted as something still to come, in soft, pale golden light: SAUL_T, stands small, his ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 447.97,
+   "t1": 451.3,
+   "art": "E16a",
+   "action": "Painted as something still to come: a lonely, stony road under a stormy sky, a broken chai",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 451.3,
+   "t1": 457.32,
+   "art": "E17a",
+   "action": "Before a plain wooden door in DAMST, ANANIAS_D, stands, his hand lifted to knock, and gath",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 457.32,
+   "t1": 463.33,
+   "art": "E17b",
+   "action": "In DROOM: ANANIAS_D, bends down on the left and lays both hands on the head of SAUL_T, who",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 463.33,
+   "t1": 469.35,
+   "art": "E17c",
+   "action": "Close view of the kind, wrinkled face of ANANIAS_D, near and moved, his fear gone, saying ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 469.35,
+   "t1": 473.99,
+   "art": "E18a",
+   "action": "Very close view of the face of SAUL_T: his eyes are clear and seeing again, wide and wet w",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 473.99,
+   "t1": 478.63,
+   "art": "E18b",
+   "action": "At a quiet river between green gardens outside Damascus ANANIAS_D, stands to his waist in ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 478.63,
+   "t1": 483.0,
+   "art": "E19a",
+   "action": "In DROOM: SAUL_T, sits at a low table, seen from the front, and eats a piece of bread hung",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 483.0,
+   "t1": 487.38,
+   "art": "E19b",
+   "action": "In a plain house in Damascus SAUL_T, sits on a mat in a circle with six BELIEVERS, men and",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 487.38,
+   "t1": 491.35,
+   "art": "F20a",
+   "action": "In SYNG: SAUL_T, stands in the middle of the floor and speaks with fire, both hands open; ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 491.35,
+   "t1": 495.31,
+   "art": "F20b",
+   "action": "Close view of SAUL_T, clear-eyed and glad, speaking one short, certain sentence. ONE. SYNB",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 495.31,
+   "t1": 501.94,
+   "art": "F21a",
+   "action": "Close view of three astonished men on a stone bench: one grey-bearded man in a brown mantl",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 501.94,
+   "t1": 507.37,
+   "art": "F21a",
+   "action": "Close view of three astonished men on a stone bench: one grey-bearded man in a brown mantl",
+   "motion": "pull back"
+  },
+  {
+   "t0": 507.37,
+   "t1": 512.63,
+   "art": "F22a",
+   "action": "In SYNG: SAUL_T, on the left, bends over a closed scroll on a plain wooden table, one fing",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 512.63,
+   "t1": 516.94,
+   "art": "F22a",
+   "action": "In SYNG: SAUL_T, on the left, bends over a closed scroll on a plain wooden table, one fing",
+   "motion": "pull back"
+  },
+  {
+   "t0": 516.94,
+   "t1": 522.11,
+   "art": "F23a",
+   "action": "Night: five men in dark mantles stand with their heads together in a corner of a street, l",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 522.11,
+   "t1": 529.2,
+   "art": "F24a",
+   "action": "Dusk at DAMGATE: three men in dark mantles stand in the shadow beside the open gate and wa",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 529.2,
+   "t1": 533.03,
+   "art": "F25a",
+   "action": "Deep night under a clear sky with a few small stars: the high, plain, dark city wall of Da",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 533.03,
+   "t1": 536.85,
+   "art": "F25b",
+   "action": "Close view inside a dark room: the hands and faces of three bearded men, who lean over the",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 536.85,
+   "t1": 541.91,
+   "art": "F26a",
+   "action": "Seen from behind and above, one man in a deep plum-brown mantle walks alone up the road to",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 541.91,
+   "t1": 546.97,
+   "art": "F26b",
+   "action": "In ROOM: SAUL_T, stands alone near the door on the left, his hand half lifted in greeting;",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 546.97,
+   "t1": 554.46,
+   "art": "F27a",
+   "action": "In ROOM: BARNABAS, tall and broad, in the middle, has one arm round the shoulders of SAUL_",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 554.46,
+   "t1": 561.95,
+   "art": "F27b",
+   "action": "Close view: PETER, on the right, takes the right hand of SAUL_T, on the left, in both of h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 561.95,
+   "t1": 566.57,
+   "art": "F28a",
+   "action": "On a street of pale limestone in Jerusalem SAUL_T, walks openly beside PETER, among the pe",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 566.57,
+   "t1": 570.35,
+   "art": "F28a",
+   "action": "On a street of pale limestone in Jerusalem SAUL_T, walks openly beside PETER, among the pe",
+   "motion": "pull back"
+  },
+  {
+   "t0": 570.35,
+   "t1": 576.33,
+   "art": "F29a",
+   "action": "In SYNG: SAUL_T, on the left, in debate with four GRECIAN, on the right, whose faces are d",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 576.33,
+   "t1": 583.05,
+   "art": "F30a",
+   "action": "At a stone quay in the early morning: BARNABAS, and two bearded brothers in brown mantles,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 583.05,
+   "t1": 589.94,
+   "art": "F31a",
+   "action": "EMPTY. The whole land from a great height in clear, peaceful morning light: green hills, a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 589.94,
+   "t1": 596.83,
+   "art": "F31b",
+   "action": "Evening in a village courtyard: BELIEVERS, of three generations sit together on mats and l",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 596.83,
+   "t1": 602.6,
+   "art": "G32a",
+   "action": "PETER, seen from the side, walks alone with a staff along a road through a wide green plai",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 602.6,
+   "t1": 609.48,
+   "art": "G33a",
+   "action": "In a poor, dim room a thin, pale man of about fifty with a grey-brown beard lies on a worn",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 609.48,
+   "t1": 614.6,
+   "art": "G34a",
+   "action": "In a poor, dim room PETER, on the right, bends forward with one open hand and speaks to a ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 614.6,
+   "t1": 618.78,
+   "art": "G34a",
+   "action": "In a poor, dim room PETER, on the right, bends forward with one open hand and speaks to a ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 618.78,
+   "t1": 624.43,
+   "art": "G35a",
+   "action": "In a village street in the plain of Sharon a crowd of men and women of every age has gathe",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 624.43,
+   "t1": 629.85,
+   "art": "G36a",
+   "action": "In UPJOP: TABITHA, alive and well, sits on a low stool by the light of the doorway and sew",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 629.85,
+   "t1": 635.27,
+   "art": "G36b",
+   "action": "At a poor doorway in Joppa TABITHA, lays a folded blue wool tunic round the shoulders of a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 635.27,
+   "t1": 642.86,
+   "art": "G37a",
+   "action": "In UPJOP: on a low bed lies TABITHA, dead, her eyes closed, her face pale and peaceful, co",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 642.86,
+   "t1": 647.7,
+   "art": "G38a",
+   "action": "On a road through a green plain two bearded men in dusty brown and blue tunics stand out o",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 647.7,
+   "t1": 652.53,
+   "art": "G38b",
+   "action": "EMPTY. JOPPA. Seen from the road on the land side in late afternoon light. Wide view.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 652.53,
+   "t1": 660.07,
+   "art": "G39a",
+   "action": "In UPJOP: four weeping WIDOWS, stand round PETER, and hold up to him CLOTHES, one of them ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 660.07,
+   "t1": 667.6,
+   "art": "G39b",
+   "action": "Close view: the thin, wrinkled hands of an old woman spread a small, finely sewn blue tuni",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 667.6,
+   "t1": 674.45,
+   "art": "G40a",
+   "action": "In UPJOP: PETER, kneels alone on the floor in prayer, seen from the side, his head bowed o",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 674.45,
+   "t1": 681.29,
+   "art": "G40b",
+   "action": "Close view of TABITHA, lying on a low bed with a plain white linen sheet, her eyes just op",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 681.29,
+   "t1": 685.49,
+   "art": "G41a",
+   "action": "In UPJOP: PETER, on the right, holds the hand of TABITHA, who sits upright on the edge of ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 685.49,
+   "t1": 689.69,
+   "art": "G41b",
+   "action": "In UPJOP: TABITHA, stands alive in the middle of the room and holds out both hands; WIDOWS",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 689.69,
+   "t1": 695.59,
+   "art": "G42a",
+   "action": "On a steep street of sand-coloured houses in Joppa, above the sea, people stand in the doo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 695.59,
+   "t1": 703.06,
+   "art": "G43a",
+   "action": "At the edge of Joppa by the calm sea: PETER, sits in the evening on a stone bench before t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 703.06,
+   "t1": 709.56,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "REF-SIMON-SORCERER": 1,
   "REF-ETHIOPIAN-OFFICIAL": 1,
@@ -3224,7 +4158,18 @@
   "D05a": 1,
   "D08b": 1
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   20.96,
+   333.66
+  ],
+  "swell": [
+   286.45,
+   681.29
+  ],
+  "strike": 349.59,
+  "resolve": 695.59
+ },
  "card_title": "Saul on the Damascus Road",
  "card_notes": [
   "Every spoken word is Scripture: Acts 8 and 9, complete (8:37 is not in the BSB main text).",
