@@ -82,9 +82,9 @@
   "JERUSW": "Jerusalem, a walled city of pale stone on a narrow ridge between two deep valleys, low flat roofs; no arches, no domes, no spires, no columns",
   "TWALL": "one high, plain wall of huge, squared, pale stone blocks without any opening",
   "EGYPT": "Egyptian soldiers, clean-shaven, brown-skinned men with short, straight black hair, bareheaded, in knee-length white linen tunics with brown leather belts, with bronze spears and tall hide shields rounded at the top",
-  "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, in knee-length tunics of cream and brown wool with leather corselets, plain round bronze caps, spears and large rectangular hide shields",
+  "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, bareheaded or with a plain brown cloth band round the hair, in simple, knee-length, long-sleeved tunics of cream, brown and grey wool with cloth belts, with spears and large rectangular shields of brown hide; no helmets, no armour, no metal",
   "CUSH": "Cushite warriors, tall, strong, very dark-skinned men with close-cropped black hair, in knee-length tunics of white and ochre linen with leopard-skin sashes, with long spears and big hide shields",
-  "ARAMK": "Ben-hadad, king of Aram, a stout man of about fifty with a long, curled black beard and shoulder-length curled hair under a tall, plain red felt cap, in a long fringed robe of dark blue and red",
+  "ARAMK": "Ben-hadad, king of Aram, a stout man of about fifty with a long, curled black beard and shoulder-length curled hair held by a broad, plain gold band, bareheaded, in a long fringed robe of dark blue and red",
   "AZARIAH": "Azariah son of Oded, a wiry Israelite man of about thirty-five with a sun-burnt face, wild, short black hair and a short black beard, in a plain, knee-length tunic of light-brown wool with a rope belt",
   "HANANI": "Hanani the seer, a small, grey-bearded Israelite man of about sixty with a high, bald forehead and very clear eyes, in an ankle-length robe of undyed grey wool with a brown mantle",
   "ASAOLD": "King Asa in his old age, a heavy, white-bearded man of about seventy-five with short white hair, a plain, narrow gold band round his head, in a cream robe and a dark-green mantle",
@@ -1123,7 +1123,7 @@
    "id": "A03a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of a plain table: exactly ten flat, round loaves of bread in two stacks of five, a small heap of little cakes on a cloth and one clay jar of golden honey. {NOPEOPLE}. {NOWRITE}. Lamplight."
+   "prompt": "Close view of a plain table: ten flat, round loaves of bread lie side by side in two straight rows, exactly five in the back row and exactly five in the front row, a small gap between each and the next, none on top of another; on the right a small heap of little cakes on a cloth and one clay jar of golden honey. Seen a little from above. {NOPEOPLE}. {NOWRITE}. Lamplight."
   },
   {
    "id": "A04a",
@@ -1542,7 +1542,7 @@
    "id": "B20a",
    "tag": "T",
    "refs": [],
-   "prompt": "Horsemen and chariots of Aram, bearded men with tall red felt caps, charge at dawn through green fields toward a small walled town beside a blue lake; far off smoke already rises. {NOGORE}. {NOWRITE}. Very wide view."
+   "prompt": "Horsemen and chariots of Aram, long-haired, bearded men in dark-blue and brown fringed tunics, bareheaded, with spears, charge at dawn through green fields toward a small walled town beside a blue lake; far off smoke already rises. {NOGORE}. {NOWRITE}. Very wide view."
   },
   {
    "id": "B21a",
@@ -1620,7 +1620,7 @@
    "id": "B23b",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view: a physician's two hands wrap a clean linen bandage round a swollen old foot on a cushion, beside it small jars of ointment. {HANDS}: exactly two hands. {NOGORE}."
+   "prompt": "Close view: a physician's two hands wrap a clean linen bandage round a swollen old foot on a cushion, beside it small jars of ointment. Indoors, a plain, dim stone wall behind. {HANDS}: exactly two hands. {NOGORE}."
   },
   {
    "id": "B24a",
@@ -1652,7 +1652,7 @@
    "id": "B28a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: a plain gold band lies on trampled ground beside a tipped-over cup; a big, hairy hand reaches down for it. {HANDS}: exactly one hand. {NOGORE}. Torchlight."
+   "prompt": "Close view: a king's plain golden circlet, a crown band as wide as a man's head, lies on trampled ground beside a tipped-over clay cup; a big, hairy hand reaches down for it. {HANDS}: exactly one hand. {NOGORE}. Torchlight."
   },
   {
    "id": "B29a",
@@ -1664,7 +1664,7 @@
    "id": "B29b",
    "tag": "I",
    "refs": [],
-   "prompt": "In a hall a long table stands deserted, with overturned cups, spilled wine and fallen stools, one lamp still smoking; nobody is left. {NOPEOPLE}. {NOGORE}. Medium-wide view."
+   "prompt": "In a hall a long table stands deserted, with overturned, empty, dry clay cups, broken bread and fallen stools; one small clay lamp has gone out; nobody is left. No liquid, nothing red, no stains. {NOPEOPLE}. {NOGORE}. Medium-wide view."
   },
   {
    "id": "B30a",
@@ -1675,7 +1675,56 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-JEROBOAMS-WIFE": 1,
+  "REF-ASA": 2,
+  "REF-BAASHA": 2,
+  "A01a": 1,
+  "A02b": 1,
+  "A05b": 2,
+  "A06a": 2,
+  "A08a": 2,
+  "A08b": 2,
+  "A09a": 2,
+  "A10b": 1,
+  "A11a": 1,
+  "A11b": 1,
+  "A13a": 2,
+  "A13b": 2,
+  "A14a": 1,
+  "A18a": 2,
+  "A21b": 2,
+  "A22a": 2,
+  "A25a": 2,
+  "A26a": 1,
+  "A26b": 1,
+  "A28b": 2,
+  "A31a": 1,
+  "B13c": 1,
+  "B14a": 1,
+  "C09a": 1,
+  "C09b": 2,
+  "C12a": 2,
+  "C12b": 1,
+  "D01a": 2,
+  "D02b": 2,
+  "D07a": 1,
+  "D15a": 1,
+  "B17b": 2,
+  "B22a": 1,
+  "B22b": 1,
+  "E07b": 1,
+  "E08a": 1,
+  "E09a": 1,
+  "E09b": 1,
+  "E10b": 1,
+  "B23a": 2,
+  "B24a": 2,
+  "B25a": 2,
+  "B26a": 1,
+  "B29a": 1,
+  "B30a": 1
+ },
  "cues": {},
  "card_title": "The Eyes of the LORD",
  "card_notes": [

@@ -26,9 +26,9 @@ B.update({
  "JERUSW": "Jerusalem, a walled city of pale stone on a narrow ridge between two deep valleys, low flat roofs; no arches, no domes, no spires, no columns",
  "TWALL": "one high, plain wall of huge, squared, pale stone blocks without any opening",
  "EGYPT": "Egyptian soldiers, clean-shaven, brown-skinned men with short, straight black hair, bareheaded, in knee-length white linen tunics with brown leather belts, with bronze spears and tall hide shields rounded at the top",
- "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, in knee-length tunics of cream and brown wool with leather corselets, plain round bronze caps, spears and large rectangular hide shields",
+ "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, bareheaded or with a plain brown cloth band round the hair, in simple, knee-length, long-sleeved tunics of cream, brown and grey wool with cloth belts, with spears and large rectangular shields of brown hide; no helmets, no armour, no metal",
  "CUSH": "Cushite warriors, tall, strong, very dark-skinned men with close-cropped black hair, in knee-length tunics of white and ochre linen with leopard-skin sashes, with long spears and big hide shields",
- "ARAMK": "Ben-hadad, king of Aram, a stout man of about fifty with a long, curled black beard and shoulder-length curled hair under a tall, plain red felt cap, in a long fringed robe of dark blue and red",
+ "ARAMK": "Ben-hadad, king of Aram, a stout man of about fifty with a long, curled black beard and shoulder-length curled hair held by a broad, plain gold band, bareheaded, in a long fringed robe of dark blue and red",
  "AZARIAH": "Azariah son of Oded, a wiry Israelite man of about thirty-five with a sun-burnt face, wild, short black hair and a short black beard, in a plain, knee-length tunic of light-brown wool with a rope belt",
  "HANANI": "Hanani the seer, a small, grey-bearded Israelite man of about sixty with a high, bald forehead and very clear eyes, in an ankle-length robe of undyed grey wool with a brown mantle",
  "ASAOLD": "King Asa in his old age, a heavy, white-bearded man of about seventy-five with short white hair, a plain, narrow gold band round his head, in a cream robe and a dark-green mantle",
@@ -55,7 +55,7 @@ P('A01a', "Night in {PROOM}: {BOY}, lies on a low bed with closed eyes, his face
 P('A01b', "Close view of {JEROB}, watching from a dark doorway with fear in his eyes. {ONE}. {NOHALO}.", 'I')
 P('A02a', "In {PROOM}, {JEROB}, bends close to {JWIFE}, and whispers to her, holding out to her the edge of the faded dark-grey shawl. {TWO}. {GRAVE}. Medium view.")
 P('A02b', "Close view: a woman's two hands take a golden necklace and golden rings off and lay them on a table beside a folded, coarse grey-brown dress. {HANDS}: exactly two hands. Lamplight.", 'I')
-P('A03a', "Close view of a plain table: exactly ten flat, round loaves of bread in two stacks of five, a small heap of little cakes on a cloth and one clay jar of golden honey. {NOPEOPLE}. {NOWRITE}. Lamplight.")
+P('A03a', "Close view of a plain table: ten flat, round loaves of bread lie side by side in two straight rows, exactly five in the back row and exactly five in the front row, a small gap between each and the next, none on top of another; on the right a small heap of little cakes on a cloth and one clay jar of golden honey. Seen a little from above. {NOPEOPLE}. {NOWRITE}. Lamplight.")
 P('A04a', "{JWIFE}, a basket on her arm, walks alone and bent along a stony hill road in grey morning light and draws the shawl over her face. {ONE}. {HILLBG}. Medium-wide view.")
 P('A04b', "Close view of {AHIJAH_B}, sitting before a rough stone wall, his milky eyes wide open and looking at nothing, his long, thin hands on the head of a staff. {ONE}. {NOHALO}. Soft light from the left.")
 P('A05a', "{AHIJAH_B}, sits alone on a mat in {AROOM}, and has lifted his blind face; quiet, golden light without a source fills the poor room. {ONE}. {FORMLESS}. {NOHALO}. Medium-wide view.")
@@ -121,7 +121,7 @@ P('B17b', "Two soldiers with crossed spears stop an old farmer with a loaded don
 P('B18a', "In a dim treasury {ASA}, now about fifty with grey in his beard, watches with a hard face as two servants put the last golden bowls and silver bars into sacks; the shelves behind are almost empty. {THREE}. {NOWRITE}. Medium view.")
 P('B18b', "In a hall with red-painted pillars of wood {ARAMK}, bends greedily over an open chest full of silver and gold, both hands in it, while two messengers of Judah kneel before him. {THREE}. {NOWRITE}. Medium view.")
 P('B19a', "{PROOM} by lamplight: {ASA}, now about fifty with grey in his beard, leans over a table with a small, rolled leather letter in his hand and speaks to a kneeling messenger. {TWO}. {NOWRITE}. Medium view.")
-P('B20a', "Horsemen and chariots of Aram, bearded men with tall red felt caps, charge at dawn through green fields toward a small walled town beside a blue lake; far off smoke already rises. {NOGORE}. {NOWRITE}. Very wide view.")
+P('B20a', "Horsemen and chariots of Aram, long-haired, bearded men in dark-blue and brown fringed tunics, bareheaded, with spears, charge at dawn through green fields toward a small walled town beside a blue lake; far off smoke already rises. {NOGORE}. {NOWRITE}. Very wide view.")
 P('B21a', "{BAASHA}, has torn a small leather letter in two and shouts an order over his shoulder; behind him workers let their ropes fall. {NOWRITE}. {RAMAH}. Medium view.")
 P('B22a', "A human chain without end: hundreds of men of Judah of every age, old and young, pass big stones and cedar beams from hand to hand down the hill from {RAMAH}. {NOHALO}. Wide view.")
 P('B22b', "{EMPTY}. On another hill a new, small fortress of the same pale stones stands finished in the evening sun over the green land. {NOWRITE}. Wide view.")
@@ -135,14 +135,14 @@ P('E10a', "{ASA}, now about sixty with a grey beard, has sprung up from his ceda
 P('E10b', "Close view of {HANANI}, sitting in a dark cell with his feet fastened between two heavy wooden beams, his clear eyes lifted to a thin ray of daylight. {ONE}. {NOHALO}. {NOGORE}.")
 # ===== 1 Kings 15:23-30
 P('B23a', "{ASAOLD}, sits in a chair with both feet wrapped in thick linen on a cushion and stares out of a doorway at the evening. {ONE}. {NOHALO}. {PROOM}. Medium view.")
-P('B23b', "Close view: a physician's two hands wrap a clean linen bandage round a swollen old foot on a cushion, beside it small jars of ointment. {HANDS}: exactly two hands. {NOGORE}.", 'I')
+P('B23b', "Close view: a physician's two hands wrap a clean linen bandage round a swollen old foot on a cushion, beside it small jars of ointment. Indoors, a plain, dim stone wall behind. {HANDS}: exactly two hands. {NOGORE}.", 'I')
 P('B24a', "Evening over {JERUSW}: a long line of torches moves slowly to a dark opening in the rock below the city wall. {GRAVE}. Very wide view.")
 P('B25a', "A soft, vain Israelite king of about twenty-five with a thin dark beard and oiled hair, a gold band on his head, in a rust-orange silk-smooth robe, sits on a cedar chair and yawns. {ONE}. {PROOM}. Medium view.")
 P('B26a', "Close view of {CALF}, by torchlight; in front a man's hand with a golden ring lays incense on a small fire bowl. Exactly one hand, no face is seen. {NOWRITE}. Medium view.")
 P('B27a', "Night in a camp before a besieged town: {BAASHA}, stands with four armed men in the shadow of a tent, and they look with narrowed eyes toward one large, lamplit tent in the middle of the camp. Exactly five men. {NOGORE}. Medium-wide view.")
-P('B28a', "Close view: a plain gold band lies on trampled ground beside a tipped-over cup; a big, hairy hand reaches down for it. {HANDS}: exactly one hand. {NOGORE}. Torchlight.")
+P('B28a', "Close view: a king's plain golden circlet, a crown band as wide as a man's head, lies on trampled ground beside a tipped-over clay cup; a big, hairy hand reaches down for it. {HANDS}: exactly one hand. {NOGORE}. Torchlight.")
 P('B29a', "{EMPTY}. The king's house of {TIRZAH}, stands dark and empty in the grey morning, its door hanging open, a child's wooden horse and a torn curtain on the steps. {NOGORE}. Wide view.")
-P('B29b', "In a hall a long table stands deserted, with overturned cups, spilled wine and fallen stools, one lamp still smoking; nobody is left. {NOPEOPLE}. {NOGORE}. Medium-wide view.", 'I')
+P('B29b', "In a hall a long table stands deserted, with overturned, empty, dry clay cups, broken bread and fallen stools; one small clay lamp has gone out; nobody is left. No liquid, nothing red, no stains. {NOPEOPLE}. {NOGORE}. Medium-wide view.", 'I')
 P('B30a', "{CALF}, dull, dusty and deserted in cold, grey morning light, dead leaves round its feet. {NOPEOPLE}. {NOWRITE}. Wide view.", 'I')
 
 NOTES = [
