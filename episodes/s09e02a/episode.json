@@ -51,8 +51,8 @@
   "SAUL_T": {
    "name": "Saul of Tarsus",
    "ref": "refs/REF-SAUL-TARSUS.jpg",
-   "voice": "am_fenrir",
-   "desc": "Saul of Tarsus, a Jewish man of about thirty, rather short, compact and wiry, with olive-brown skin, a strong, intense, narrow face with a broad, high forehead, thick black brows close above burning dark brown eyes, a firm, curved nose and a determined mouth, black hair already receding at the temples and cut short, and a dense, pointed black beard, wearing an ankle-length tunic of dark madder-red wool with a black leather belt, a charcoal-grey mantle with tassels at its corners and leather sandals"
+   "voice": "bm_george 1",
+   "desc": "Saul of Tarsus, a young Jewish man of about twenty-eight, rather short and compact, with olive skin, a strong, narrow face with a high forehead, joined thick black brows, a long, slightly hooked nose and piercing dark-brown eyes, short, straight black hair already thin at the temples and a full, pointed black beard, wearing an ankle-length tunic of fine dark-grey wool with a black woven belt, a long mantle of deep plum-brown wool with tassels at its corners and leather sandals"
   },
   "SIMON_M": {
    "name": "Simon the sorcerer",
@@ -135,7 +135,7 @@
   "SM": "bm_fable 1",
   "ET": "am_onyx -1",
   "PH": "am_fenrir 1",
-  "SA": "am_fenrir",
+  "SA": "bm_george 1",
   "AD": "bm_lewis -1",
   "CR": "am_eric"
  },
@@ -1697,12 +1697,6 @@
  ],
  "stills": [
   {
-   "id": "REF-SAUL-TARSUS",
-   "tag": "REF",
-   "refs": [],
-   "prompt": "Character reference sheet of {SAUL_T}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
-  },
-  {
    "id": "REF-SIMON-SORCERER",
    "tag": "REF",
    "refs": [],
@@ -2133,7 +2127,7 @@
    "id": "D02a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of two hands over a wooden table: the hand of an old man from a wide cream linen sleeve lays three folded, sealed papyrus letters into the hand of a younger man from a dark madder-red sleeve. {HANDS}: exactly two hands. {NOWRITE}."
+   "prompt": "Close view of two hands over a wooden table: the hand of an old man from a wide cream linen sleeve lays three folded, sealed papyrus letters into the hand of a younger man from a dark-grey wool sleeve. {HANDS}: exactly two hands. {NOWRITE}."
   },
   {
    "id": "D02b",
@@ -2406,7 +2400,7 @@
    "id": "F26a",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen from behind and above, one man in a charcoal-grey mantle walks alone up the road toward Jerusalem, a walled city of pale limestone with flat-roofed houses and the plain, square white temple above them. {ONE}. No domes, no towers. Early morning. Very wide view."
+   "prompt": "Seen from behind and above, one man in a deep plum-brown mantle walks alone up the road toward Jerusalem, a walled city of pale limestone with flat-roofed houses and the plain, square white temple above them. {ONE}. No domes, no towers. Early morning. Very wide view."
   },
   {
    "id": "F26b",
@@ -3191,7 +3185,7 @@
   "Text: Acts 8:1-40 and 9:1-43, both chapters complete, one beat per verse, cut from the BSB by program (pipeline/author.py). 8:37 is not in the BSB main text (a footnote there) and is not spoken. 8:6: the local BSB snapshot misprints one word ('cloase'); that single word is left out (ellipsis on screen), restore it if the snapshot is corrected.",
   "Speakers: N narrator; JS the risen Jesus (9:4-6, and 'the Lord' of 9:10-16, whom 9:17 names as Jesus); G the Spirit (8:29, the voice used for God); AN the angel (8:26); PE Peter; SM Simon the sorcerer; ET the Ethiopian; PH Philip; SA Saul; AD Ananias; CR people.",
   "Still ids: A = 8:1-8, B = 8:9-25, C = 8:26-40, D = 9:1-9, E = 9:10-19, F = 9:20-31, G = 9:32-43, then verse and letter; clips V-<still id>. Tags: T from the text, I inferred, D dramatized. Lean unit (budget): pictures of things, places and foretold scenes have no clip.",
-  "New sheets: SAUL_T (Saul, later Paul, about thirty; the 'young man' of 7:58 in Acts 7; Acts 11-13 may reuse him, an older stage for Acts 15 on should be derived from this sheet), SIMON_M, ETHIOP, ANANIAS_D (not the Ananias of Acts 5 or of Acts 23) and TABITHA. The New Testament describes none of them (I). PHILIP_E is the sheet of s09e01d, BARNABAS of s09e01b, JAMES_B of s09e01a.",
+  "SAUL_T is the sheet of s09e01e (Acts 7:58). New sheets: SIMON_M, ETHIOP, ANANIAS_D (not the Ananias of Acts 5 or of Acts 23) and TABITHA. The New Testament describes none of them (I). PHILIP_E is the sheet of s09e01d, BARNABAS of s09e01b, JAMES_B of s09e01a.",
   "8:2 the body of Stephen is a wholly wrapped shape. 8:3 no blow is shown. 8:7 the unclean spirits are not pictured. 8:9-11 Simon's sorcery is shown only by its effect on people; no magic light is painted. 8:16-17 the coming of the Spirit is not explained or pictured, only faces and hands. 8:12, 8:38 and 9:18 baptism is painted as standing in water, fully clothed; the manner is not decided.",
   "8:26 the angel and 8:29 the Spirit are light outside the picture and a listening face. 8:27 'Ethiopian' is the kingdom on the upper Nile (Nubia, Meroe), so he is a dark-skinned African man (T/I); 'eunuch' is spoken as written and he is painted clean-shaven (I). His carriage has room for two seated men (I, from 8:31). 8:32-33 Isaiah's words are painted as a sheep, a lamb and an empty hill, because 8:35 applies them to Jesus. 8:39 Philip is simply gone; how is not shown.",
   "9:3-7 the light is formless and the risen Jesus is not pictured: 9:17 and 9:27 say Saul saw Him, 9:7 that the others saw no one; the film shows what the men beside him could see. No horse, because the text names none. 9:7 the men stand (26:14 has all fall; not harmonised). 9:12 and 9:15-16 are painted as foretold. 9:18 the scales are a few dry flakes (the text says 'something like scales').",

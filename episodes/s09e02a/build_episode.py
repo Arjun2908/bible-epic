@@ -4,8 +4,7 @@ import sys; sys.path.insert(0, 'pipeline')
 import author, bsb; from author import *
 ID = 's09e02a'; a = L('s08e01a'); q = L('s09e01b'); d = L('s09e01d'); p = L('s09e01a'); m = L('s09e01c')
 C = {**{k: q['characters'][k] for k in ['PETER', 'JOHN_Z', 'JAMES_Z', 'BARNABAS', 'CAIAPHAS']}, 'PHILIP_E': d['characters']['PHILIP_E'], 'JAMES_B': p['characters']['JAMES_B']}
-C['SAUL_T'] = {"name": "Saul of Tarsus", "ref": "refs/REF-SAUL-TARSUS.jpg", "voice": "am_fenrir",
-  "desc": "Saul of Tarsus, a Jewish man of about thirty, rather short, compact and wiry, with olive-brown skin, a strong, intense, narrow face with a broad, high forehead, thick black brows close above burning dark brown eyes, a firm, curved nose and a determined mouth, black hair already receding at the temples and cut short, and a dense, pointed black beard, wearing an ankle-length tunic of dark madder-red wool with a black leather belt, a charcoal-grey mantle with tassels at its corners and leather sandals"}
+C['SAUL_T'] = L('s09e01e')['characters']['SAUL_T']      # designed in s09e01e (Acts 7:58), reused word for word
 C['SIMON_M'] = {"name": "Simon the sorcerer", "ref": "refs/REF-SIMON-SORCERER.jpg", "voice": "bm_fable 1",
   "desc": "Simon the sorcerer of Samaria, a tall, thin man of about fifty with olive skin, a long, clever face with hollow temples, a thin, arched nose, thin lips and pale, watchful grey eyes, sleek, dark hair with one broad white streak combed back to the nape and a narrow, oiled, dark forked beard, wearing an ankle-length robe of deep violet wool with a wide yellow border, many bronze rings on his fingers and a dark-blue shawl over one shoulder"}
 C['ETHIOP'] = {"name": "the Ethiopian official", "ref": "refs/REF-ETHIOPIAN-OFFICIAL.jpg", "voice": "am_onyx -1",
@@ -41,7 +40,7 @@ B.update({
  "JOPPA": "Joppa, a small harbour town of plain, flat-roofed, sand-coloured houses on a rocky hill above a calm, blue-green sea; no towers, no domes, no large ships",
  "CLOTHES": "simple, beautifully sewn wool tunics in soft red, blue, cream and brown",
 })
-VO = {"JS": "am_adam 1", "G": "bm_george -2", "AN": "am_michael -1", "PE": "am_onyx 1", "SM": "bm_fable 1", "ET": "am_onyx -1", "PH": "am_fenrir 1", "SA": "am_fenrir", "AD": "bm_lewis -1", "CR": "am_eric"}
+VO = {"JS": "am_adam 1", "G": "bm_george -2", "AN": "am_michael -1", "PE": "am_onyx 1", "SM": "bm_fable 1", "ET": "am_onyx -1", "PH": "am_fenrir 1", "SA": "bm_george 1", "AD": "bm_lewis -1", "CR": "am_eric"}
 A = lambda c, v, w: (('ACT', c, v), w)
 SP = dict([A(8, 10, 'CR'), A(8, 19, 'SM'), *[A(8, v, 'PE') for v in range(20, 24)], A(8, 24, 'SM'), A(8, 26, 'AN'), A(8, 29, 'G'), A(8, 30, 'PH'), A(8, 31, 'ET'), A(8, 32, 'ET'), A(8, 33, 'ET'), A(8, 34, 'ET'), A(8, 36, 'ET'),
   A(9, 4, 'JS'), A(9, 5, ['SA', 'JS']), A(9, 6, 'JS'), A(9, 10, ['JS', 'AD']), A(9, 11, 'JS'), A(9, 12, 'JS'), A(9, 13, 'AD'), A(9, 14, 'AD'), A(9, 15, 'JS'), A(9, 16, 'JS'), A(9, 17, 'AD'), A(9, 20, 'SA'), A(9, 21, 'CR'), A(9, 34, 'PE'), A(9, 38, 'CR'), A(9, 40, 'PE')])
@@ -52,7 +51,7 @@ for b in author._beats:      # 8:6 is misprinted in the BSB snapshot ('cloase'):
 def P(i, prompt, tag='T'): S(i, prompt, '', tag)     # a picture without a clip (budget)
 FR = FROZEN + " No one new enters from any side."
 
-for k, r in [('SAUL_T', 'REF-SAUL-TARSUS'), ('SIMON_M', 'REF-SIMON-SORCERER'), ('ETHIOP', 'REF-ETHIOPIAN-OFFICIAL'), ('ANANIAS_D', 'REF-ANANIAS-DAMASCUS'), ('TABITHA', 'REF-TABITHA')]:
+for k, r in [('SIMON_M', 'REF-SIMON-SORCERER'), ('ETHIOP', 'REF-ETHIOPIAN-OFFICIAL'), ('ANANIAS_D', 'REF-ANANIAS-DAMASCUS'), ('TABITHA', 'REF-TABITHA')]:
     REF(r, "Character reference sheet of {" + k + "}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}.")
 
 # ===== A: 8:1-8 scattered; Philip in Samaria
@@ -157,7 +156,7 @@ S('C40b', "At the harbour wall of a small coast town {PHILIP_E}, sits among fish
 # ===== D: 9:1-9 the road to Damascus
 S('D01a', "In a bare stone chamber: {SAUL_T}, stands leaning forward on the left, his fists on a plain wooden table, and speaks with burning anger to {CAIAPHAS}, who sits behind the table on the right and listens, unmoved. {TWO}. Grey daylight. {NOWRITE}. Medium view.",
   "Only the man on the left speaks, low and fierce, his fists on the table; the seated man listens with closed lips. Exactly two men." + LIPS + FR)
-S('D02a', "Close view of two hands over a wooden table: the hand of an old man from a wide cream linen sleeve lays three folded, sealed papyrus letters into the hand of a younger man from a dark madder-red sleeve. {HANDS}: exactly two hands. {NOWRITE}.",
+S('D02a', "Close view of two hands over a wooden table: the hand of an old man from a wide cream linen sleeve lays three folded, sealed papyrus letters into the hand of a younger man from a dark-grey wool sleeve. {HANDS}: exactly two hands. {NOWRITE}.",
   "The younger hand closes round the three letters and keeps them; the old hand lets go. The letters stay closed. Exactly two hands.")
 S('D02b', "Seen from the side, {SAUL_T}, walks fast from right to left at the head of {MENT}, along a stony road through bare hills, letters in his belt, his eyes fixed ahead. {FOUR}: four men, all on foot. Clear morning light. Wide view.",
   "The four men walk on in side view, in the direction they already face. No one turns to us. Exactly four men." + AIR + SKY)
@@ -227,7 +226,7 @@ S('F25a', "Deep night under a clear sky with a few small stars: the high, plain,
   "The basket hangs on its ropes and sinks very slowly a little way down the wall; the man in it holds on and keeps still. Every star stays exactly where it is. Exactly one man." + FR)
 S('F25b', "Close view inside a dark room: the hands and faces of three bearded men, who lean over the sill of a small, square window opening and let a taut rope run slowly through their hands, tense and silent. {THREE}: three men. Dim blue night light.",
   "The three men hold the taut rope and let it slip a hand's breadth; they look down in silence. Exactly three men. Lips stay closed." + FR)
-P('F26a', "Seen from behind and above, one man in a charcoal-grey mantle walks alone up the road toward Jerusalem, a walled city of pale limestone with flat-roofed houses and the plain, square white temple above them. {ONE}. No domes, no towers. Early morning. Very wide view.")
+P('F26a', "Seen from behind and above, one man in a deep plum-brown mantle walks alone up the road toward Jerusalem, a walled city of pale limestone with flat-roofed houses and the plain, square white temple above them. {ONE}. No domes, no towers. Early morning. Very wide view.")
 S('F26b', "In {ROOM}: {SAUL_T}, stands alone near the door on the left, his hand half lifted in greeting; on the right six {BELIEVERS}, draw back from him close together, a mother with her arm before her child. {NOSMILE}. Medium-wide view.",
   "The man on the left stands with half-lifted hand; the others stand close together and look at him with fear. A wide, empty space stays between them. No one takes a step." + FR)
 S('F27a', "In {ROOM}: {BARNABAS}, tall and broad, in the middle, has one arm round the shoulders of {SAUL_T}, on his left, and speaks for him to {PETER}, and {JAMES_B}, who stand on the right and listen. {FOUR}: four men. Medium view.",
@@ -283,7 +282,7 @@ NOTES = [
  "Text: Acts 8:1-40 and 9:1-43, both chapters complete, one beat per verse, cut from the BSB by program (pipeline/author.py). 8:37 is not in the BSB main text (a footnote there) and is not spoken. 8:6: the local BSB snapshot misprints one word ('cloase'); that single word is left out (ellipsis on screen), restore it if the snapshot is corrected.",
  "Speakers: N narrator; JS the risen Jesus (9:4-6, and 'the Lord' of 9:10-16, whom 9:17 names as Jesus); G the Spirit (8:29, the voice used for God); AN the angel (8:26); PE Peter; SM Simon the sorcerer; ET the Ethiopian; PH Philip; SA Saul; AD Ananias; CR people.",
  "Still ids: A = 8:1-8, B = 8:9-25, C = 8:26-40, D = 9:1-9, E = 9:10-19, F = 9:20-31, G = 9:32-43, then verse and letter; clips V-<still id>. Tags: T from the text, I inferred, D dramatized. Lean unit (budget): pictures of things, places and foretold scenes have no clip.",
- "New sheets: SAUL_T (Saul, later Paul, about thirty; the 'young man' of 7:58 in Acts 7; Acts 11-13 may reuse him, an older stage for Acts 15 on should be derived from this sheet), SIMON_M, ETHIOP, ANANIAS_D (not the Ananias of Acts 5 or of Acts 23) and TABITHA. The New Testament describes none of them (I). PHILIP_E is the sheet of s09e01d, BARNABAS of s09e01b, JAMES_B of s09e01a.",
+ "SAUL_T is the sheet of s09e01e (Acts 7:58). New sheets: SIMON_M, ETHIOP, ANANIAS_D (not the Ananias of Acts 5 or of Acts 23) and TABITHA. The New Testament describes none of them (I). PHILIP_E is the sheet of s09e01d, BARNABAS of s09e01b, JAMES_B of s09e01a.",
  "8:2 the body of Stephen is a wholly wrapped shape. 8:3 no blow is shown. 8:7 the unclean spirits are not pictured. 8:9-11 Simon's sorcery is shown only by its effect on people; no magic light is painted. 8:16-17 the coming of the Spirit is not explained or pictured, only faces and hands. 8:12, 8:38 and 9:18 baptism is painted as standing in water, fully clothed; the manner is not decided.",
  "8:26 the angel and 8:29 the Spirit are light outside the picture and a listening face. 8:27 'Ethiopian' is the kingdom on the upper Nile (Nubia, Meroe), so he is a dark-skinned African man (T/I); 'eunuch' is spoken as written and he is painted clean-shaven (I). His carriage has room for two seated men (I, from 8:31). 8:32-33 Isaiah's words are painted as a sheep, a lamb and an empty hill, because 8:35 applies them to Jesus. 8:39 Philip is simply gone; how is not shown.",
  "9:3-7 the light is formless and the risen Jesus is not pictured: 9:17 and 9:27 say Saul saw Him, 9:7 that the others saw no one; the film shows what the men beside him could see. No horse, because the text names none. 9:7 the men stand (26:14 has all fall; not harmonised). 9:12 and 9:15-16 are painted as foretold. 9:18 the scales are a few dry flakes (the text says 'something like scales').",
