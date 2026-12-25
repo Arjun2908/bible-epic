@@ -225,7 +225,7 @@ S('D45b', "At the door of a poor house {PHILIP}, gives a basket of bread and a f
 S('D46a', "In {COURTT}: {PETER}, {JOHN_Z}, {JAMES_Z}, and {MATTHEW}, stand together in the front with open, lifted hands and pray; a crowd of worshippers, men and women, stands behind them. {NOHALO}. Wide view.",
   "The four men in front pray quietly with lifted hands; the crowd behind stands still." + AIR + SKY)
 S('D46b', "In {HOUSER}: {MARY_M}, {JAMES_B}, {THOMAS}, and two women with linen shawls sit round a low table with bread, olives and lentils and look at one another with glad faces, lips closed. Exactly five people. Medium view.",
-  "One hands the bread bowl to the next, who keeps it; the others sit still. Exactly five people. Lips stay closed, no teeth show." + OIL)
+  "The five people sit still and look at one another gladly; the food lies untouched on the table. Exactly five people. Lips stay closed, no teeth show." + OIL)
 S('D47a', "At evening on a street in Jerusalem a group of believers, men and women, walks singing past open doors, from which neighbours look out kindly; warm lamplight in the doorways. Deep blue, clear dusk sky. Wide view.",
   "The group stands and sings quietly; the neighbours in the doorways look on. The light in the doorways stays as it is painted." + SKY)
 S('D47b', "In a doorway {PETER}, on the left, holds out his hand in welcome to a shy young couple and an old man, who come in from the dark street with one small clay lamp. {FOUR}. Medium view.",
