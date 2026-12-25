@@ -86,7 +86,7 @@
   "SHIMEI": {
    "name": "Shimei",
    "ref": "refs/REF-SHIMEI.jpg",
-   "voice": "bm_lewis 1",
+   "voice": "am_onyx 1",
    "desc": "Shimei the son of Gera, a gaunt, bony Benjamite man of about fifty-five with sallow olive skin, a long, bitter face with a crooked nose, sunken cheeks and pale, angry brown eyes, wild, thin, shoulder-length grey hair and a straggling, uneven grey beard, wearing an ankle-length robe of dusty mustard-yellow wool with a frayed hem, a rope belt and worn leather sandals"
   },
   "AMASA": {
@@ -153,7 +153,7 @@
  "voices": {
   "D": "am_puck",
   "Z": "bm_daniel",
-  "SH": "bm_lewis 1",
+  "SH": "am_onyx 1",
   "AI": "am_fenrir",
   "AB": "am_adam",
   "HU": "bm_daniel",
@@ -164,7 +164,7 @@
   "WO": "bf_emma",
   "FR": "am_onyx -1",
   "PE": "am_echo -1",
-  "MA": "am_michael",
+  "MA": "am_liam -1",
   "CU": "am_fenrir 1",
   "WA": "am_eric"
  },
@@ -1986,7 +1986,7 @@
    "refs": [
     "ZIBA"
    ],
-   "prompt": "{ZIBA}, stands waiting at the side of a stony hill track holding the halters of two saddled grey donkeys that are heavily loaded with baskets of round loaves, bunches of dark raisins, summer fruit and one bulging wineskin. {ONE}. {OPENBG}. Medium wide view."
+   "prompt": "{ZIBA}, stands waiting at the side of a stony hill track holding the halters of two saddled grey donkeys that are heavily loaded with baskets of round loaves, bunches of dark raisins and summer fruit. On one donkey also hangs a wineskin: a whole, soft, bulging, light-brown goatskin bag tied with cord at the neck and the legs, the size of a goat. It is a sewn leather skin: no bottle, no jug, no jar, no glass. {ONE}. {OPENBG}. Medium wide view."
   },
   {
    "id": "A02a",
@@ -2104,7 +2104,7 @@
    "verses": "16:8",
    "tag": "T",
    "refs": [],
-   "prompt": "{PICTURED}. A narrow gold band lies in the dust of a stony road. {NOPEOPLE}. {NOWRITE}. Close view."
+   "prompt": "{PICTURED}. A king's crown lies in the dust of a stony road: a plain, narrow, open gold circlet, as wide as a man's head, big enough to be worn round the brow, a little dented on one side. It is a circlet for the head, not a finger ring. {NOPEOPLE}. {NOWRITE}. Very close view from a little above, so that the circlet fills a third of the picture."
   },
   {
    "id": "A09a",
@@ -2402,7 +2402,7 @@
    "verses": "17:8",
    "tag": "T",
    "refs": [],
-   "prompt": "One huge brown bear stands reared up on its hind legs before the mouth of a rocky den on a wild mountainside, raging. {NOPEOPLE}. {NOBLOOD}."
+   "prompt": "{EMPTY}. One huge brown bear stands reared up on its hind legs before the mouth of a rocky den on a wild, lonely mountainside, raging. Only the bear, rocks and sky: no people, no hunters, no jars, no path. {NOBLOOD}. Medium view."
   },
   {
    "id": "B08b",
@@ -4320,6 +4320,7 @@
   "17:8 bear, 17:10 lion, 17:12 dew and 17:3 the bride are the text's own images. 17:23 Ahithophel's death is spoken and not shown: he saddles his donkey, rides home, leaves a room in order, and a closed tomb. No means of death is pictured. 17:25 follows the BSB main text (Ithra the Ishmaelite).",
   "18:9 the text says his head was caught fast; that his hair was tangled with it is I (from 14:26). He is shown from the chest up, alive, holding the bough. 18:14-15 the killing is spoken and not shown: Joab with the spears upright, a far figure in shadow, a ring of backs. 18:6 the place of the forest of Ephraim is not decided. 18:7-8 shields pushing, flight, abandoned weapons; no dead and no blood.",
   "18:18 the pillar is a plain unhewn stone and is not the later monument in the Kidron valley. That Absalom says he has no son stands beside 14:27 (three sons) without explanation. 18:21 the Cushite is a man of Cush, south of Egypt; his name is not given.",
-  "Narration is not generated in this unit; shots are laid at assembly."
+  "Narration is not generated in this unit; shots are laid at assembly.",
+  "Voices: Ziba (s05e03e) and Hushai (s05e04b) were both given bm_daniel by the units that designed them; they never share a scene. Any default can be changed in 'voices'."
  ]
 }
