@@ -1,0 +1,2763 @@
+{
+ "id": "s09e04d",
+ "title": "And So We Came to Rome",
+ "passage": "Acts 27-28",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. The Mediterranean Sea, Malta and Italy in the first century, two thousand years ago: where people are described they are people of that time and land, fully dressed in simple tunics and mantles of wool or linen; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "PAUL": {
+   "name": "Paul",
+   "ref": "refs/REF-PAUL.jpg",
+   "voice": "bm_george 1",
+   "desc": "Paul, a Jewish man of about forty-five, rather short and compact, with weathered olive skin, a strong, narrow, lined face with a high forehead, joined thick black brows, a long, slightly hooked nose and piercing dark-brown eyes, short, straight black hair greying at the sides and receded far back from the forehead, and a full, pointed black beard with grey in it, wearing an ankle-length tunic of plain dark-grey wool with a brown leather belt, a worn travelling mantle of deep plum-brown wool and leather sandals"
+  },
+  "PAUL_OLD": {
+   "name": "Paul at about sixty",
+   "ref": "refs/REF-PAUL-OLD.jpg",
+   "voice": "bm_george 1",
+   "desc": "Paul, a Jewish man of about sixty, rather short and compact, with weathered olive skin, a strong, narrow, deeply lined face with a high forehead, joined thick grey brows, a long, slightly hooked nose and piercing dark-brown eyes, a bald crown with short grey hair at the sides, and a full, pointed white beard with a little dark grey in it, wearing an ankle-length tunic of plain dark-grey wool with a brown leather belt, a worn mantle of deep plum-brown wool and leather sandals"
+  },
+  "JULIUS": {
+   "name": "Julius the centurion",
+   "ref": "refs/REF-JULIUS.jpg",
+   "voice": "bm_lewis",
+   "desc": "Julius, a Roman centurion of about forty-five, a tall, upright, broad-shouldered man with fair, wind-reddened skin, a long, clean-shaven face with a strong jaw, a thin scar through the left eyebrow and steady light-blue eyes, cropped sandy-blond hair, bareheaded, wearing a knee-length tunic of dark-red wool with a plain, dull ring-mail shirt over it, a broad leather belt, a heavy dark-blue wool cloak pinned on the right shoulder and heavy leather sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "LUKE": "the companion who writes this account, a lean man of about forty with a short brown beard in a plain fawn-coloured mantle, always seen from behind or half turned away",
+  "GRAVE": "Nobody smiles and nobody looks at the viewer",
+  "ARIST": "Aristarchus, a stocky Macedonian man of about thirty-five with curly brown hair and a short brown beard in a grass-green tunic and a grey cloak",
+  "COASTER": "a small, sturdy wooden coasting ship of the ancient world with one mast, one square, patched cream sail and two steering oars at the stern; no rows of oars, no flags, no figures on the sail",
+  "SHIPA": "a big, broad, deep-bellied wooden grain ship of the ancient world, its hull of plain dark timber, with a high, curved stern, one tall mast with one huge, square, plain cream sail and two long steering oars at the stern; no rows of oars, no flags, no figures on the sail, no second big mast, no modern rigging",
+  "BAREHULL": "the big, broad, deep-bellied wooden grain ship with a high, curved stern, its great sail gone and its one tall mast bare; no rows of oars, no flags, no modern rigging",
+  "STORMSEA": "a black, torn storm sky and huge, dark grey-green waves with white crests and flying spray",
+  "DECK": "the wet, sloping timber deck of a big wooden ship with a low plank bulwark and plain, thick ropes; no cabin windows, no wheel, no cannon, no iron fittings",
+  "DECKBG": "Behind there are only dark, wet planks and grey, driving spray, out of focus",
+  "HOLD": "the low, dark space below the deck of a big wooden ship, between heavy, curved ribs and plain sacks, lit by one weak clay oil lamp",
+  "CREW": "sailors, lean, weather-tanned, bareheaded men with short, dark beards in soaked, knee-length brown and grey tunics",
+  "SOLDIERS": "Roman soldiers, clean-shaven, bareheaded men in knee-length dull-red tunics with leather belts and brown cloaks, without armour and without shields",
+  "PRISONERS": "other prisoners, bearded, tired men of different ages in plain, worn, undyed tunics",
+  "COMPANY": "a mixed, exhausted company of men: sailors in brown and grey tunics, soldiers in dull-red tunics, prisoners and travellers in worn, undyed ones",
+  "PILOT": "the pilot, a leathery, white-stubbled old seaman of about sixty in a dark-blue tunic with a short grey cloak",
+  "OWNERS": "the owner of the ship, a stout, clean-shaven merchant of about fifty with oiled black hair in a fine mustard-yellow tunic and a white cloak",
+  "HAVEN": "a small, open bay under steep, bare, tawny mountains, with a few low stone huts at the shore",
+  "MBAY": "a wide, wild bay of a low, rocky, tawny-green island, with a narrow, pale sandy beach between low cliffs",
+  "MBEACH": "a pale sandy beach below low, rocky, tawny cliffs under a grey, rainy sky; no buildings",
+  "MALTESE": "islanders of Malta, tanned, dark-haired men and women in simple long tunics and rough cloaks of undyed, ochre and dull-blue wool",
+  "FIRE": "a big, crackling bonfire of driftwood and brushwood on the sand",
+  "PUBLIUS": "Publius, the chief man of the island, a well-fed, courteous, clean-shaven man of about forty-five with short, curly black hair in a long white tunic and a pale-green cloak",
+  "ESTATE": "a wide, one-storey country house of pale golden stone with low tiled roofs and a plain, shady courtyard, among olive trees on a gentle slope above the sea; no statues",
+  "SICKROOM": "a cool, plain bedroom with smooth, pale-ochre walls, soft daylight from a doorway and a low wooden bed; no window glass, no pictures",
+  "TWINSHIP": "a big, broad, deep-bellied wooden grain ship with one tall mast, one huge, square, plain cream sail, two steering oars at the stern, and on its high bow two identical carved wooden heads of young men side by side as a figurehead; no rows of oars, no flags",
+  "ROAD": "a long, perfectly straight, paved Roman road of big, dark, fitted stones between flat, green fields and tall, dark umbrella pines",
+  "ROME": "the city of Rome in the first century: a wide sea of tall, plain, ochre and red-brown houses with tiled roofs over low hills, with a few great white columned temples far off among them; everything whole, no ruins, no domes, no big round arena",
+  "RSTREET": "a narrow, shaded street in Rome between tall, plain, four-storey houses of ochre plaster with wooden shutters; no signs, no writing, no arches",
+  "RROOM": "the plain main room of a rented house in Rome, with smooth, whitewashed walls, a tiled floor, simple wooden stools and benches and a low table, in soft daylight from one high, open window; no pictures, no writing",
+  "RBG": "Behind there is only a plain whitewashed wall in soft daylight, out of focus",
+  "GUARD": "one Roman soldier, a clean-shaven, bareheaded man of about thirty with short brown hair, in a knee-length dull-red tunic, a leather belt and a brown cloak",
+  "CHAIN": "one light iron chain runs from Paul's right wrist to the left wrist of the soldier",
+  "LEADERS": "leaders of the Jews in Rome, dignified, bearded men between forty-five and seventy in long, good tunics and tasselled mantles of cream, grey, brown and dark blue",
+  "SPOKES": "their spokesman, a tall, thoughtful old man of about seventy with a long, well-combed white beard in a cream tunic and a dark-blue tasselled mantle"
+ },
+ "voices": {
+  "PA": "bm_george 1",
+  "IS": "am_eric",
+  "LD": "bm_daniel -1"
+ },
+ "beats": [
+  {
+   "id": "bact27_01",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When it was decided that we would sail for Italy, Paul and some other prisoners were handed over to a centurion named Julius, who belonged to the Imperial Regiment."
+    }
+   ]
+  },
+  {
+   "id": "bact27_02",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "We boarded an Adramyttian ship about to sail for ports along the coast of Asia, and we put out to sea. Aristarchus, a Macedonian from Thessalonica, was with us."
+    }
+   ]
+  },
+  {
+   "id": "bact27_03",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The next day we landed at Sidon, and Julius treated Paul with consideration, allowing him to visit his friends and receive their care."
+    }
+   ]
+  },
+  {
+   "id": "bact27_04",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After putting out from there, we sailed to the lee of Cyprus because the winds were against us."
+    }
+   ]
+  },
+  {
+   "id": "bact27_05",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when we had sailed across the open sea off the coast of Cilicia and Pamphylia, we came to Myra in Lycia."
+    }
+   ]
+  },
+  {
+   "id": "bact27_06",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "There the centurion found an Alexandrian ship sailing for Italy and put us on board."
+    }
+   ]
+  },
+  {
+   "id": "bact27_07",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After sailing slowly for many days, we arrived off Cnidus. When the wind impeded us, we sailed to the lee of Crete, opposite Salmone."
+    }
+   ]
+  },
+  {
+   "id": "bact27_08",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After we had moved along the coast with difficulty, we came to a place called Fair Havens, near the town of Lasea."
+    }
+   ]
+  },
+  {
+   "id": "bact27_09",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "By now much time had passed, and the voyage had already become dangerous because it was after the Fast. So Paul advised them,"
+    }
+   ]
+  },
+  {
+   "id": "bact27_10",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "Men, I can see that our voyage will be filled with disaster and great loss, not only to ship and cargo, but to our own lives as well."
+    }
+   ]
+  },
+  {
+   "id": "bact27_11",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But contrary to Paul’s advice, the centurion was persuaded by the pilot and by the owner of the ship."
+    }
+   ]
+  },
+  {
+   "id": "bact27_12",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Since the harbor was unsuitable to winter in, the majority decided to sail on, hoping that somehow they could reach Phoenix to winter there. Phoenix was a harbor in Crete facing both southwest and northwest."
+    }
+   ]
+  },
+  {
+   "id": "bact27_13",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When a gentle south wind began to blow, they thought they had their opportunity. So they weighed anchor and sailed along, hugging the coast of Crete."
+    }
+   ]
+  },
+  {
+   "id": "bact27_14",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But it was not long before a cyclone called the Northeaster swept down across the island."
+    }
+   ]
+  },
+  {
+   "id": "bact27_15",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Unable to head into the wind, the ship was caught up. So we gave way and let ourselves be driven along."
+    }
+   ]
+  },
+  {
+   "id": "bact27_16",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Passing to the lee of a small island called Cauda, we barely managed to secure the lifeboat."
+    }
+   ]
+  },
+  {
+   "id": "bact27_17",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After hoisting it up, the crew used ropes to undergird the ship. And fearing that they would run aground on the sandbars of Syrtis, they lowered the sea anchor and were driven along."
+    }
+   ]
+  },
+  {
+   "id": "bact27_18",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "We were tossed so violently that the next day the men began to jettison the cargo."
+    }
+   ]
+  },
+  {
+   "id": "bact27_19",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the third day, they threw the ship’s tackle overboard with their own hands."
+    }
+   ]
+  },
+  {
+   "id": "bact27_20",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When neither sun nor stars appeared for many days and the great storm continued to batter us, we abandoned all hope of being saved."
+    }
+   ]
+  },
+  {
+   "id": "bact27_21",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After the men had gone a long time without food, Paul stood up among them and said,"
+    },
+    {
+     "sp": "PA",
+     "text": "Men, you should have followed my advice not to sail from Crete. Then you would have averted this disaster and loss."
+    }
+   ]
+  },
+  {
+   "id": "bact27_22",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "But now I urge you to keep up your courage, because you will not experience any loss of life, but only of the ship."
+    }
+   ]
+  },
+  {
+   "id": "bact27_23",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "For just last night an angel of the God to whom I belong and whom I serve stood beside me"
+    }
+   ]
+  },
+  {
+   "id": "bact27_24",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "and said, ‘Do not be afraid, Paul; you must stand before Caesar. And look, God has granted you the lives of all who sail with you.’"
+    }
+   ]
+  },
+  {
+   "id": "bact27_25",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "So take courage, men, for I believe God that it will happen just as He told me."
+    }
+   ]
+  },
+  {
+   "id": "bact27_26",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "However, we must run aground on some island."
+    }
+   ]
+  },
+  {
+   "id": "bact27_27",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the fourteenth night we were still being driven across the Adriatic Sea. About midnight the sailors sensed they were approaching land."
+    }
+   ]
+  },
+  {
+   "id": "bact27_28",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They took soundings and found that the water was twenty fathoms deep. Going a little farther, they took another set of soundings that read fifteen fathoms."
+    }
+   ]
+  },
+  {
+   "id": "bact27_29",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Fearing that we would run aground on the rocks, they dropped four anchors from the stern and prayed for daybreak."
+    }
+   ]
+  },
+  {
+   "id": "bact27_30",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Meanwhile, the sailors attempted to escape from the ship. Pretending to lower anchors from the bow, they let the lifeboat down into the sea."
+    }
+   ]
+  },
+  {
+   "id": "bact27_31",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Paul said to the centurion and the soldiers,"
+    },
+    {
+     "sp": "PA",
+     "text": "Unless these men remain with the ship, you cannot be saved."
+    }
+   ]
+  },
+  {
+   "id": "bact27_32",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the soldiers cut the ropes to the lifeboat and set it adrift."
+    }
+   ]
+  },
+  {
+   "id": "bact27_33",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Right up to daybreak, Paul kept urging them all to eat:"
+    },
+    {
+     "sp": "PA",
+     "text": "Today is your fourteenth day in constant suspense, without taking any food."
+    }
+   ]
+  },
+  {
+   "id": "bact27_34",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "So for your own preservation, I urge you to eat something, because not a single hair of your head will be lost."
+    }
+   ]
+  },
+  {
+   "id": "bact27_35",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After he had said this, Paul took bread and gave thanks to God in front of them all. Then he broke it and began to eat."
+    }
+   ]
+  },
+  {
+   "id": "bact27_36",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They were all encouraged and took some food themselves."
+    }
+   ]
+  },
+  {
+   "id": "bact27_37",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In all, there were 276 of us on board."
+    }
+   ]
+  },
+  {
+   "id": "bact27_38",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After the men had eaten their fill, they lightened the ship by throwing the grain into the sea."
+    }
+   ]
+  },
+  {
+   "id": "bact27_39",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     39,
+     39
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When daylight came, they did not recognize the land, but they sighted a bay with a sandy beach, where they decided to run the ship aground if they could."
+    }
+   ]
+  },
+  {
+   "id": "bact27_40",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     40,
+     40
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Cutting away the anchors, they left them in the sea as they loosened the ropes that held the rudders. Then they hoisted the foresail to the wind and made for the beach."
+    }
+   ]
+  },
+  {
+   "id": "bact27_41",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     41,
+     41
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the ship struck a sandbar and ran aground. The bow stuck fast and would not move, and the stern was being broken up by the pounding of the waves."
+    }
+   ]
+  },
+  {
+   "id": "bact27_42",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     42,
+     42
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The soldiers planned to kill the prisoners so none of them could swim to freedom."
+    }
+   ]
+  },
+  {
+   "id": "bact27_43",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     43,
+     43
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the centurion, wanting to spare Paul’s life, thwarted their plan. He commanded those who could swim to jump overboard first and get to land."
+    }
+   ]
+  },
+  {
+   "id": "bact27_44",
+   "ref": {
+    "book": "ACT",
+    "ch": 27,
+    "v": [
+     44,
+     44
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The rest were to follow on planks and various parts of the ship. In this way everyone was brought safely to land."
+    }
+   ]
+  },
+  {
+   "id": "bact28_01",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Once we were safely ashore, we learned that the island was called Malta."
+    }
+   ]
+  },
+  {
+   "id": "bact28_02",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The islanders showed us extraordinary kindness. They kindled a fire and welcomed all of us because it was raining and cold."
+    }
+   ]
+  },
+  {
+   "id": "bact28_03",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Paul gathered a bundle of sticks, and as he laid them on the fire, a viper, driven out by the heat, fastened itself to his hand."
+    }
+   ]
+  },
+  {
+   "id": "bact28_04",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the islanders saw the creature hanging from his hand, they said to one another,"
+    },
+    {
+     "sp": "IS",
+     "text": "Surely this man is a murderer. Although he was saved from the sea, Justice has not allowed him to live."
+    }
+   ]
+  },
+  {
+   "id": "bact28_05",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Paul shook the creature off into the fire and suffered no ill effects."
+    }
+   ]
+  },
+  {
+   "id": "bact28_06",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The islanders were expecting him to swell up or suddenly drop dead. But after waiting a long time and seeing nothing unusual happen to him, they changed their minds and said he was a god."
+    }
+   ]
+  },
+  {
+   "id": "bact28_07",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Nearby stood an estate belonging to Publius, the chief official of the island. He welcomed us and entertained us hospitably for three days."
+    }
+   ]
+  },
+  {
+   "id": "bact28_08",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The father of Publius was sick in bed, suffering from fever and dysentery. Paul went in to see him, and after praying and placing his hands on him, he healed the man."
+    }
+   ]
+  },
+  {
+   "id": "bact28_09",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After this had happened, the rest of the sick on the island came and were cured as well."
+    }
+   ]
+  },
+  {
+   "id": "bact28_10",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The islanders honored us in many ways and supplied our needs when we were ready to sail."
+    }
+   ]
+  },
+  {
+   "id": "bact28_11",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After three months we set sail in an Alexandrian ship that had wintered in the island. It had the Twin Brothers as a figurehead."
+    }
+   ]
+  },
+  {
+   "id": "bact28_12",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Putting in at Syracuse, we stayed there three days."
+    }
+   ]
+  },
+  {
+   "id": "bact28_13",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "From there we weighed anchor and came to Rhegium. After one day, a south wind came up, and on the second day we arrived at Puteoli."
+    }
+   ]
+  },
+  {
+   "id": "bact28_14",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "There we found some brothers who invited us to spend the week with them. And so we came to Rome."
+    }
+   ]
+  },
+  {
+   "id": "bact28_15",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The brothers there had heard about us and traveled as far as the Forum of Appius and the Three Taverns to meet us. When Paul saw them, he was encouraged and gave thanks to God."
+    }
+   ]
+  },
+  {
+   "id": "bact28_16",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When we arrived in Rome, Paul was permitted to stay by himself, with a soldier to guard him."
+    }
+   ]
+  },
+  {
+   "id": "bact28_17",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After three days, he called together the leaders of the Jews. When they had gathered, he said to them,"
+    },
+    {
+     "sp": "PA",
+     "text": "Brothers, although I have done nothing against our people or the customs of our fathers, I was taken prisoner in Jerusalem and handed over to the Romans."
+    }
+   ]
+  },
+  {
+   "id": "bact28_18",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "They examined me and wanted to release me, because there was no basis for a death sentence against me."
+    }
+   ]
+  },
+  {
+   "id": "bact28_19",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "But when the Jews objected, I was compelled to appeal to Caesar, even though I have no charge to bring against my nation."
+    }
+   ]
+  },
+  {
+   "id": "bact28_20",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "So for this reason I have called to see you and speak with you. It is because of the hope of Israel that I am bound with this chain."
+    }
+   ]
+  },
+  {
+   "id": "bact28_21",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The leaders replied,"
+    },
+    {
+     "sp": "LD",
+     "text": "We have not received any letters about you from Judea, nor have any of the brothers from there reported or even mentioned anything bad about you."
+    }
+   ]
+  },
+  {
+   "id": "bact28_22",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LD",
+     "text": "But we consider your views worth hearing, because we know that people everywhere are speaking against this sect."
+    }
+   ]
+  },
+  {
+   "id": "bact28_23",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they set a day to meet with Paul, and many people came to the place he was staying. He expounded to them from morning to evening, testifying about the kingdom of God and persuading them about Jesus from the Law of Moses and the Prophets."
+    }
+   ]
+  },
+  {
+   "id": "bact28_24",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Some of them were convinced by what he said, but others refused to believe."
+    }
+   ]
+  },
+  {
+   "id": "bact28_25",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They disagreed among themselves and began to leave after Paul had made this final statement:"
+    },
+    {
+     "sp": "PA",
+     "text": "The Holy Spirit was right when He spoke to your fathers through Isaiah the prophet:"
+    }
+   ]
+  },
+  {
+   "id": "bact28_26",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "‘Go to this people and say,"
+    },
+    {
+     "sp": "PA",
+     "text": "You will be ever hearing but never understanding; you will be ever seeing but never perceiving."
+    }
+   ]
+  },
+  {
+   "id": "bact28_27",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "For this people’s heart has grown callous; they hardly hear with their ears, and they have closed their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn, and I would heal them.’"
+    }
+   ]
+  },
+  {
+   "id": "bact28_28",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PA",
+     "text": "Be advised, therefore, that God’s salvation has been sent to the Gentiles, and they will listen!"
+    }
+   ]
+  },
+  {
+   "id": "bact28_30",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Paul stayed there two full years in his own rented house, welcoming all who came to visit him."
+    }
+   ]
+  },
+  {
+   "id": "bact28_31",
+   "ref": {
+    "book": "ACT",
+    "ch": 28,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Boldly and freely he proclaimed the kingdom of God and taught about the Lord Jesus Christ."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-PAUL-OLD",
+   "tag": "REF",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Character reference sheet of the same man fifteen years older, {PAUL_OLD}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Clearly old: a bald crown, a white beard, deep lines on his forehead and beside his mouth. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-JULIUS",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {JULIUS}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes and colours both times. His hands are empty, no sword, no helmet, no red crest. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [
+    "JULIUS",
+    "PAUL_OLD"
+   ],
+   "prompt": "On a stone quay beside the sea {JULIUS}, stands on the right with a rolled, sealed document in his hand and looks at {PAUL_OLD}, who stands on the left with his wrists bound in front of him by a light chain; behind Paul wait three {PRISONERS}, between two {SOLDIERS}. {GRAVE}. {NOWRITE}. Clear morning light. Medium-wide view."
+  },
+  {
+   "id": "A01b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two strong hands of an officer in dark-red sleeves hold a small, rolled, sealed papyrus document; beside them the bound wrists of an old man in a dark-grey sleeve with a light iron chain. {HANDS}: exactly four hands. {NOWRITE}."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{COASTER}, puts out from a harbour quay into a wide, blue morning sea, small figures of men on its deck. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A02b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "On the deck of a small wooden ship: {PAUL_OLD}, sits on a coil of rope between {ARIST}, who faces us, and {LUKE}, who is seen from behind; all three look out over the bulwark at the sinking coast. {THREE}. Medium view."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD",
+    "JULIUS"
+   ],
+   "prompt": "On a harbour street of Sidon before a plain house door: an old, bearded man and a grey-haired woman in a brown head shawl embrace {PAUL_OLD}; a young woman holds out a basket with bread and a folded cloak; a few steps behind, {JULIUS}, stands and quietly lets it happen. Exactly five people. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{COASTER}, very small, sails close under the high, green, mountainous coast of a big island on the right; on the left the open sea is rough and streaked with wind. Seen from high above. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A river-mouth harbour town of plain, flat-roofed white houses below steep, dark-green mountains on a deep-blue sea, seen from far out over the water in evening light. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [
+    "JULIUS",
+    "PAUL_OLD"
+   ],
+   "prompt": "At a harbour quay {SHIPA}, lies high above the people; up a long plank to its deck walk {JULIUS}, in front, then {PAUL_OLD}, then a line of {PRISONERS}, and {SOLDIERS}, seen from the side, walking from left to right. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SHIPA}, its big sail slack and wrinkled, labours slowly along a steep, rocky headland in hard, gusty light, white foam at the foot of the cliffs. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A07b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A painted map-like view from very high above, like a bird's eye: a long, narrow, mountainous, tawny island lying from left to right in a dark-blue sea, with small white lines of surf along its coasts. No ship, no clouds. {NOWRITE}."
+  },
+  {
+   "id": "A08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SHIPA}, its sail rolled up, lies at anchor in {HAVEN}, in late, yellow light. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A09a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Late autumn over {HAVEN}: heavy, dark-grey clouds pile up over the open sea beyond the mouth of the bay, and the first hard gusts draw dark streaks on the water. No ship. Wide view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD",
+    "JULIUS"
+   ],
+   "prompt": "On {DECK}, in the still bay: {PAUL_OLD}, stands on the left and warns with one lifted hand; {JULIUS}, {PILOT}, and {OWNERS}, stand before him on the right. {FOUR}: four men. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A10b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view, from the chest up, of {PAUL_OLD}, looking out to the dark sea on the left with grave foreknowledge. {ONE}. Behind him only a bare, tawny mountain slope, out of focus. {NOHALO}."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [
+    "JULIUS",
+    "PAUL_OLD"
+   ],
+   "prompt": "On {DECK}, in the still bay: {PILOT}, and {OWNERS}, talk to {JULIUS}, between them, and point confidently out to sea; he nods. In the background, alone at the bulwark, stands {PAUL_OLD}, turned away, silent. {FOUR}: four men. Medium view."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, in the still bay: about a dozen {CREW}, and {SOLDIERS}, stand in a half circle, most of them with one hand raised in agreement, and look at {PILOT}, in the middle. {NOWRITE}. Medium-wide view from slightly above."
+  },
+  {
+   "id": "A12b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A deep, calm, sheltered harbour between two long, rocky points under a high, blue mountain wall, the water smooth as glass, in soft winter light, the safe harbour they hope for. No ship. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "B13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SHIPA}, its huge sail gently filled, glides in mild, golden daylight over a quiet sea close along a steep, tawny coast; a little lifeboat is towed behind it on a rope. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, in mild sunlight: four {CREW}, haul together on one thick, wet rope that runs over the bow down into the water. {FOUR}. Medium view."
+  },
+  {
+   "id": "B14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Over the high, dark mountain wall of an island a towering, blue-black storm cloud rolls down to the sea, and below it a white line of whipped water races toward us. No lightning. Very wide view."
+  },
+  {
+   "id": "B14b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {PILOT}, at the steering oar, his face turned up in sudden dread, his hair and cloak torn sideways by the wind. {ONE}. {DECKBG}."
+  },
+  {
+   "id": "B15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SHIPA}, leaning far over, its sail bulging and pulled askew, is driven along between {STORMSEA}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, in the storm: six {CREW}, and {LUKE}, lean back with all their strength on one long, wet rope that runs over the stern; at the end of the rope the edge of a small, water-filled lifeboat shows above the bulwark. {STORMSEA}, behind. Exactly seven men. Medium-wide view."
+  },
+  {
+   "id": "B17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from outside, close to the dark timber hull of a big wooden ship in the storm: thick ropes are passed right round the hull from side to side, one beside the other, and above at the bulwark three {CREW}, pull them tight. {THREE}. {STORMSEA}. Medium view from below."
+  },
+  {
+   "id": "B17b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A desolate shallow sea at a low, hazy, yellow-grey desert coast: long lines of dirty white breakers over hidden sandbars, and from one of them stick a few black, broken ship's timbers. Very wide view."
+  },
+  {
+   "id": "B17c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Over the stern bulwark of a big wooden ship three {CREW}, let a heavy bundle of timber and canvas down into the waves on a thick rope. {THREE}. {STORMSEA}. Medium view."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, in the storm: {CREW}, in a chain heave big, wet sacks and clay jars over the bulwark; one sack is just falling into {STORMSEA}. Wide view."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: many bare, wet hands of several men push a long, heavy wooden spar with wound ropes over the edge of a low plank bulwark; below it the grey, foaming sea. {HANDS}."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{BAREHULL}, tiny and lost between {STORMSEA}, under a low, lightless ceiling of cloud, neither sun nor stars. {NOWRITE}. Very wide view from above."
+  },
+  {
+   "id": "B20b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HOLD}: {COMPANY}, about ten of them, sit and lie leaning against the ribs, soaked and grey with weariness, their eyes empty, their hands hanging down. {GRAVE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "B21a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "On {DECK}, in grey storm light: {PAUL_OLD}, has stood up in the middle, one hand on a rope, and speaks to {COMPANY}, who crouch round him and lift their heads. {STORMSEA}, behind. Medium-wide view."
+  },
+  {
+   "id": "B21b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: an empty wooden bowl, an untouched, wet, flat loaf of bread and an overturned clay cup lie on the wet planks of a ship's deck. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "B22a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view, from the chest up, of {PAUL_OLD}, wet from the spray, his eyes warm and sure. {ONE}. {DECKBG}. {NOHALO}."
+  },
+  {
+   "id": "B23a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Night in {HOLD}: {PAUL_OLD}, sits upright on the planks on the left and looks up at an angel on the right: a tall, calm man in a long, plain, softly shining white robe, seen from behind so that his face is never seen, without wings and without a halo. All round men sleep in the dark. Medium view."
+  },
+  {
+   "id": "B24a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A great, bare, dim marble hall seen from its entrance: at the far end, small, on a high step, sits a clean-shaven man in a purple toga on a plain high-backed chair, his face too far away to be made out; before him stands one tiny, dark, bearded figure in a plum-brown mantle. Exactly two people. No statues, no eagles, {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "B25a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "On {DECK}, in the storm: three men lift their faces to someone outside the picture on the left: a young soldier in a dull-red tunic, an old, bearded prisoner in an undyed tunic and one sailor in brown; in their tired faces wakes a first hope. {THREE}. {DECKBG}. Close view."
+  },
+  {
+   "id": "B26a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Through driving rain and spray, far off over a dark, heaving sea, the low, black outline of an unknown island, hardly to be made out, at night. Very wide view."
+  },
+  {
+   "id": "C27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Midnight on {DECK}: two {CREW}, lean out over the bulwark with a hand behind the ear and listen into the blackness; far out one thin, pale line of surf. {TWO}. Dim, blue-black light. Medium view."
+  },
+  {
+   "id": "C28a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night at the bow of a big wooden ship: one of the {CREW}, holds a wet, knotted line with a lead weight and measures it between his outstretched arms by the light of a clay lamp that a second sailor holds. {TWO}. {DECKBG}. Medium view."
+  },
+  {
+   "id": "C28b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Under water at night: a small, pear-shaped lead weight on a thin line hangs just above a dim sea floor of sand and dark rocks, in faint, blue-green light. {NOPEOPLE}. No fish. {NOWRITE}."
+  },
+  {
+   "id": "C29a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night: the high, curved stern of a big wooden ship seen from the water; four thick ropes run from it steeply down into the black, heaving sea, exactly four, side by side, stretched tight; a few small figures on deck. No other ship. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C29b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, at night: {CREW}, and {SOLDIERS}, some on their knees, some holding on to ropes, with lifted or bowed heads, pray for the day to come; the eastern sky is still black. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "C30a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night at the bow of a big wooden ship: four {CREW}, furtive, let a small wooden lifeboat down on two ropes to the black water; one looks back over his shoulder. {FOUR}. Medium view."
+  },
+  {
+   "id": "C31a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD",
+    "JULIUS"
+   ],
+   "prompt": "Night on {DECK}: {PAUL_OLD}, on the left, points urgently toward the bow outside the picture on the right and speaks to {JULIUS}, and two {SOLDIERS}, on the right, who turn their heads. {FOUR}: four men. {DECKBG}. Medium view."
+  },
+  {
+   "id": "C32a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view, night: a soldier's strong hand with a short, broad blade cuts through a thick, tight, wet rope on a wooden bulwark; the last strands are fraying. {HANDS}."
+  },
+  {
+   "id": "C32b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A small, empty wooden lifeboat with a trailing rope drifts away over black, heaving waves into the night, seen from above. No ship. Wide view."
+  },
+  {
+   "id": "C33a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "First grey light before dawn on {DECK}: {PAUL_OLD}, goes among {COMPANY}, who sit weak against the bulwark; he bends down to an exhausted young soldier with one hand on his shoulder and speaks to him kindly. Medium view."
+  },
+  {
+   "id": "C34a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view, from the chest up, of {PAUL_OLD}, in cold grey dawn light, speaking with fatherly warmth and touching his own thin grey hair with two fingers. {ONE}. {DECKBG}. {NOHALO}."
+  },
+  {
+   "id": "C35a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "On {DECK}, in grey dawn light: {PAUL_OLD}, stands in the middle, holds up a round, flat loaf of bread in both hands and gives thanks with lifted eyes; {COMPANY}, sit and stand all round and watch him in silence. {NOHALO}. Wide view."
+  },
+  {
+   "id": "C35b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: the weathered hands of an old man in plum-brown sleeves have just broken a round, flat loaf in two halves, a few crumbs falling, in grey dawn light. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "C36a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, at daybreak: a circle of {COMPANY}, share flat bread and eat, colour and life coming back into their faces; a soldier hands a piece to an old prisoner. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C37a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The whole deck of a big wooden ship seen from high up on the mast in grey dawn light, crowded from bow to stern with a great many small figures of men, well over two hundred, sitting and standing in groups. Round it the dark sea. {NOWRITE}. Very wide view from above."
+  },
+  {
+   "id": "C38a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, at daybreak: {CREW}, and {SOLDIERS}, side by side tip big, open sacks over the bulwark, and golden wheat pours down in broad streams into the grey sea. Medium-wide view."
+  },
+  {
+   "id": "D39a",
+   "tag": "T",
+   "refs": [
+    "JULIUS"
+   ],
+   "prompt": "Seen from behind, over the shoulders of {PILOT}, {OWNERS}, and {JULIUS}, at the bulwark: in the first daylight lies before them {MBAY}, with white surf. {THREE}: three men, all with their backs to us. Wide view."
+  },
+  {
+   "id": "D39b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {MBAY}, in cold, grey morning light, lines of white surf before the beach, rain over the hills. No ship, no buildings. Very wide view."
+  },
+  {
+   "id": "D40a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At the stern of a big wooden ship in grey daylight: a sailor strikes through a tight anchor rope with an axe, and two others untie the ropes from the shaft of a long steering oar. {THREE}: three {CREW}. Medium view."
+  },
+  {
+   "id": "D40b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The big, broad, deep-bellied wooden grain ship with a high, curved stern, its tall mainmast bare, runs with one small, square, wind-filled foresail at the bow straight toward {MBAY}. Seen from behind and above. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "D41a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{BAREHULL}, has run aground a stone's throw from {MBAY}: its bow sits fast and tilted on a hidden sandbar, and great, white-crested waves break against its stern, from which planks are torn. Wide side view."
+  },
+  {
+   "id": "D41b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: under the blow of a big grey wave the heavy planks and ribs of a ship's stern split apart, splinters and foam flying. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "D42a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECK}, that slopes steeply: five {SOLDIERS}, stand close together with hard faces, one with his hand on the hilt of his sheathed short sword, and look across at a group of {PRISONERS}, who crouch at the bulwark. No drawn weapon. {GRAVE}. Medium view."
+  },
+  {
+   "id": "D43a",
+   "tag": "T",
+   "refs": [
+    "JULIUS",
+    "PAUL_OLD"
+   ],
+   "prompt": "On {DECK}, that slopes steeply: {JULIUS}, stands with outspread arms between two {SOLDIERS}, on the left and {PAUL_OLD}, on the right, and orders his men back. {FOUR}: four men. No drawn weapon. {DECKBG}. Medium view."
+  },
+  {
+   "id": "D43b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "From the tilted bow of a big stranded wooden ship men in tunics jump into the grey, foaming water, and others are already swimming toward a pale beach; everyone is fully dressed. Wide view."
+  },
+  {
+   "id": "D44a",
+   "tag": "I",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In the grey surf: {PAUL_OLD}, soaked, and {ARIST}, half lying on one broad ship's plank, hold on to it with both arms and are carried toward the beach by the waves. {TWO}. Medium view."
+  },
+  {
+   "id": "D44b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {MBEACH}: {COMPANY}, soaked and worn out, wade ashore, kneel on the sand, embrace and count one another; planks and ropes lie in the surf; far behind in the breakers the black wreck. Very wide view."
+  },
+  {
+   "id": "E01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A low, rocky, tawny-green island in a grey sea after a storm, seen from very high above like a painted map, white surf all round its coasts. No ship, no houses, no clouds. {NOWRITE}."
+  },
+  {
+   "id": "E02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {MBEACH}: six {MALTESE}, come down a path to the shipwrecked men with blankets, jugs and baskets; an old island woman lays a dry cloak round the shoulders of a shivering, bearded prisoner. Medium-wide view."
+  },
+  {
+   "id": "E02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {MBEACH}, in fine rain at dusk: {MALTESE}, and {COMPANY}, sit close together round {FIRE}, holding out their hands to the warmth, their faces lit by the flames. Wide view."
+  },
+  {
+   "id": "E03a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "{PAUL_OLD}, bends down beside {FIRE}, on the right and lays an armful of dry sticks on it. {ONE}. No snake is in the picture. Dusk. Medium view."
+  },
+  {
+   "id": "E03b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view, firelight: an old man's outstretched right hand and forearm in a plum-brown sleeve over burning sticks; one single, thin, dark-brown viper with a zigzag back has fastened its mouth to the back of the hand and hangs down from it. No blood. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "E04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In firelight: four {MALTESE}, two men and two women, have started back and stare in horror at something outside the picture on the right; one old man whispers to his neighbour behind his hand. {FOUR}. Medium view."
+  },
+  {
+   "id": "E04b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In firelight, seen from the side: {PAUL_OLD}, stands on the left and looks calmly at his raised right hand, from which one thin, dark-brown viper hangs; on the right, at a distance, three {MALTESE}, stare at him in horror. {FOUR}. Medium-wide view."
+  },
+  {
+   "id": "E05a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "{PAUL_OLD}, stands calm beside {FIRE}, his right arm stretched out over it; the one thin, dark-brown viper falls from his hand down into the flames. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E06a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "On {MBEACH}, at night in firelight: {PAUL_OLD}, sits quietly by the fire and warms his hands; round him, at a distance, stand about eight {MALTESE}, and watch him tensely without a word. {GRAVE}. Wide view."
+  },
+  {
+   "id": "E06b",
+   "tag": "I",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "The fire has burned down to embers: some of the {MALTESE}, look at one another with wide eyes and point at {PAUL_OLD}, who lifts both hands to refuse, troubled. Night. Medium view."
+  },
+  {
+   "id": "E07a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Before {ESTATE}: {PUBLIUS}, comes with open arms to {PAUL_OLD}, {LUKE}, and {ARIST}, and welcomes them. {FOUR}: four men. Clear daylight. Medium-wide view."
+  },
+  {
+   "id": "E07b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{ESTATE}, in warm evening light, a long table with bread, olives, fruit and clay cups laid under the trees. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "E08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {SICKROOM}: a frail old man with thin white hair and a stubbly white beard lies covered up to the chest on the bed, his face flushed and damp with fever, his eyes closed; {PUBLIUS}, sits beside him and lays a wet cloth on his forehead, anxious. {TWO}. Medium view."
+  },
+  {
+   "id": "E08b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In {SICKROOM}: {PAUL_OLD}, kneels beside the bed with closed eyes, both hands laid on the head of the frail old man with thin white hair, who lies under the blanket; {PUBLIUS}, stands behind, his hands clasped. {THREE}. {NOHALO}. No light comes from the hands. Medium view."
+  },
+  {
+   "id": "E08c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {SICKROOM}: the old man with thin white hair and a stubbly white beard sits upright on the edge of the bed in a long cream tunic, his face clear and healthy, and holds both hands of {PUBLIUS}, who kneels before him in tears of joy. {TWO}. Medium view."
+  },
+  {
+   "id": "E09a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In the courtyard of {ESTATE}: a long line of sick {MALTESE}, a man on two crutches, a woman with a wrapped arm, a blind old man led by a boy, waits before {PAUL_OLD}, who lays a hand on the shoulder of the first; at the side some who are healed embrace. Wide view."
+  },
+  {
+   "id": "E10a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "At a small harbour in spring sunlight: {MALTESE}, load baskets of bread, jars, blankets and a live goat for the travellers, and an old islander clasps the hand of {PAUL_OLD}, in farewell. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "F11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{TWINSHIP}, puts out in spring light from a harbour of a low, tawny-green island onto a calm, blue sea. {NOWRITE}. Wide side view."
+  },
+  {
+   "id": "F11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the high bow of a wooden ship against the sky: as figurehead two identical carved and painted wooden heads of beardless young men with curly hair, side by side. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "F12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A great, bright harbour city of white and ochre houses with tiled roofs on a flat point of land between two blue bays, in the far distance a high, snow-covered volcano with a thin thread of smoke. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "F13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{TWINSHIP}, its sail filled from behind, runs north through a narrow, blue strait between two green, mountainous coasts, seen from high above. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "F13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A wide, blue bay with a busy harbour of plain warehouses, long stone moles and many small wooden sailing ships, a gentle green mountain far behind. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "F14a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD",
+    "JULIUS"
+   ],
+   "prompt": "In a small harbour street four believers of the place, two men and two women in simple tunics and mantles, embrace {PAUL_OLD}, and {ARIST}, with joy; a step aside stands {JULIUS}, and waits patiently. Exactly seven people. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "F14b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD",
+    "JULIUS"
+   ],
+   "prompt": "On {ROAD}: seen from behind, a small group walks away from us toward the far city: {PAUL_OLD}, {LUKE}, {ARIST}, {JULIUS}, and three {SOLDIERS}. Exactly seven men, all seen from behind. Morning haze. Wide view."
+  },
+  {
+   "id": "F15a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "On {ROAD}: about ten men and women of Rome in simple tunics and mantles of many colours come toward us with open arms, joy in their faces, lips closed; in the foreground, seen from behind, {PAUL_OLD}, has stopped. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "F15b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view of {PAUL_OLD}, his eyes wet and lifted, new courage in his worn face, his hands folded on his breast; green fields and dark pines out of focus behind him. {ONE}. {NOHALO}."
+  },
+  {
+   "id": "F16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ROME}, seen in golden evening light from the road on a low hill before it; tiny travellers on the road. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "F16b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In {RROOM}: {PAUL_OLD}, sits on a stool on the left and unrolls a scroll whose written side is turned away from us; on a stool on the right sits {GUARD}; {CHAIN}. {TWO}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "G17a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In {RROOM}: about eight {LEADERS}, sit on benches along the wall; before them stands {PAUL_OLD}, and greets them with one open hand; {GUARD}, stands behind him at the wall; {CHAIN}. Wide view."
+  },
+  {
+   "id": "G17b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view, from the chest up, of {PAUL_OLD}, speaking frankly and without bitterness. {ONE}. {RBG}. {NOHALO}."
+  },
+  {
+   "id": "G18a",
+   "tag": "I",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "A bare, high audience hall with plain stone walls: on a low platform on the right sits a Roman governor, a clean-shaven man in a white toga with a purple border, his open hands lifted because he finds nothing; before him on the left stands {PAUL_OLD}, in chains, upright. {TWO}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "G19a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "{PAUL_OLD}, stands on the left with his hand on his heart and speaks; on the right, close to him, three {LEADERS}, sit and look up at him thoughtfully. {FOUR}: four men. {RBG}. Medium view."
+  },
+  {
+   "id": "G20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: the lifted right wrist of an old man in a plum-brown sleeve with an iron ring and a light iron chain, in soft daylight. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "G20b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view of {PAUL_OLD}, looking down at the chain on his lifted wrist, then beyond it, with a quiet, unshaken hope in his eyes, his lips closed. {ONE}. {RBG}. {NOHALO}."
+  },
+  {
+   "id": "G21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {RROOM}: from among the {LEADERS}, on the bench has risen {SPOKES}; he opens both empty hands and answers calmly. The others sit on both sides of him. Medium view."
+  },
+  {
+   "id": "G21b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Seen past the shoulder of {PAUL_OLD}, from behind: four {LEADERS}, on a bench look at him openly, without hostility, one shaking his head a little because he has heard nothing. {RBG}. {GRAVE}. Exactly five men. Medium view."
+  },
+  {
+   "id": "G22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {SPOKES}, attentive, reserved and curious, one hand in his beard. {ONE}. {RBG}."
+  },
+  {
+   "id": "G22b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "On a street corner in {RSTREET}: five men and women of the city put their heads together and talk with frowning faces. Exactly five people. {GRAVE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "G23a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In {RROOM}, crowded to the door with about twenty-five Jewish men and women, old and young, sitting on benches and on the floor: {PAUL_OLD}, stands in the middle, an open scroll whose written side is turned away from us in one hand, and explains; {GUARD}, leans at the wall. Bright morning light. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "G23b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "The same crowded, plain room in the late evening by the light of two small clay lamps: {PAUL_OLD}, tired but still glowing with eagerness, bends forward on his stool to three {LEADERS}, close before him. {FOUR}: four men. {NOWRITE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "G24a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two men side by side on a bench, seen from the side: on the left a young, bearded man in a brown tasselled mantle, tears in his eyes, his hand on his heart, convinced; on the right an older man in a grey tasselled mantle, his arms folded, his face turned away, refusing. {TWO}. {RBG}."
+  },
+  {
+   "id": "G25a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In {RROOM}: the {LEADERS}, and other guests have stood up and argue with one another in two groups; some already go toward the door on the right. {PAUL_OLD}, stands on the left and lifts one hand for a last word. Lamplight. Wide view."
+  },
+  {
+   "id": "G25b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view of {PAUL_OLD}, standing, one finger lifted, his eyes burning with sorrowful earnestness. {ONE}. Behind him only a plain wall in warm lamplight, out of focus. {NOHALO}."
+  },
+  {
+   "id": "G26a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Long ago in an old, plain, mud-brick street: a bearded prophet in a coarse, dark-brown cloak, seen from behind, stretches out both hands to a crowd of men and women who pass by with averted, indifferent faces. {NOHALO}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "G27a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of a man of about fifty with a grey-brown beard who has pressed his hands over his ears and squeezed his eyes shut, his face hard. {ONE}. A dark, plain background."
+  },
+  {
+   "id": "G27b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Dark, cracked, stone-hard earth, and through one single crack comes a small, fresh, green shoot with two leaves, touched by light. {NOPEOPLE}. {NOWRITE}. Close view."
+  },
+  {
+   "id": "G28a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view of {PAUL_OLD}, in warm lamplight, his face sorrowful and at the same time full of certainty, his eyes fixed far away. {ONE}. {RBG}. {NOHALO}."
+  },
+  {
+   "id": "G28b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In {RSTREET}, in morning light: people of many nations stand together and listen to {ARIST}, who speaks to them on a doorstep: a dark-skinned African man in a blue robe, a fair, red-bearded man in a checked cloak, a Greek woman with pinned-up hair in a rose dress, a Roman workman in a grey tunic, an old slave woman in brown. Exactly six people. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "G30a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "The open door of a plain house in {RSTREET}: {PAUL_OLD}, stands on the threshold and welcomes with both hands a young mother with a small child on her arm, an old man with a stick and a clean-shaven Roman workman; {GUARD}, stands behind him in the shade; {CHAIN}. Exactly six people. Medium view."
+  },
+  {
+   "id": "G30b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{RSTREET}, seen from above in the blue hour before night; in one single upper room warm light shines out of an open door onto the steps, and small figures go up to it. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "G31a",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "In {RROOM}: {PAUL_OLD}, sits among about twelve listeners of every age and nation, who sit close round him on stools and on the floor, and even {GUARD}, has bent forward and listens. {CHAIN}. {NOHALO}. Warm evening light. Medium-wide view."
+  },
+  {
+   "id": "G31b",
+   "tag": "T",
+   "refs": [
+    "PAUL_OLD"
+   ],
+   "prompt": "Close view, from the chest up, of {PAUL_OLD}, speaking boldly and freely, his old face full of light-hearted joy, morning light on his forehead. {ONE}. {RBG}. {NOHALO}."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The centurion looks at the old man, who quietly returns his look; everyone else stands still. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ship moves very slowly away from the quay; the sail stays full and still. The water is a still painting and does not change at all. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three sit still and look at the coast; the wind only stirs the edges of their cloaks. Exactly three people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old friends hold him close; the centurion stands still and watches kindly with closed lips. Exactly five people from beginning to end. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The line of men walks slowly up the plank from left to right; the ship is a still painting. The water is a still painting and does not change at all. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ship lies still at anchor; only a very small ripple glitters round it. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks earnestly with his hand lifted; the three others listen. Exactly four men from beginning to end. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The pilot speaks and points out to sea; the centurion nods once slowly. The man in the background does not move. Exactly four men from beginning to end. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand with raised hands; the old seaman looks round the circle. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ship glides very slowly on; the little boat follows it at the same distance. The water is a still painting and does not change at all. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13b",
+   "from": "B13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men lean back and pull slowly on the rope together. Exactly four men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14b",
+   "from": "B14b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares up with closed lips and grips the oar; his cloak pulls in the wind. Exactly one person from beginning to end. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ship heaves slowly up and down in one place. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16a",
+   "from": "B16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The seven men strain on the rope and hardly gain anything; the edge of the boat hangs still. Exactly seven men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men pull the ropes tight; the ropes on the hull do not move. Exactly three men from beginning to end. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17c",
+   "from": "B17c",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men let the rope run slowly through their hands; the bundle hangs in the water. Exactly three men from beginning to end. Lips stay closed; the face stays as serious as it is painted. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men pass a sack along the chain, each standing where he is painted. Lips stay closed; the face stays as serious as it is painted. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands push the heavy spar slowly outward over the edge; it does not fall. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The tiny ship rises and sinks slowly in one place. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20b",
+   "from": "B20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men sit without hope and hardly move; one lets his head sink on his knees. The little flame stays small. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with a firm face; the crouching men look at him and stay where they are. His lips barely part: his mouth never opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly; his wet mantle stirs a little in the wind. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man looks up without moving; the figure in white stands perfectly still, seen from behind. Its soft light stays as it is painted. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three look only to the left; the old one breathes in deeply. Exactly three people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27a",
+   "from": "C27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two lean out and listen without moving. Exactly two men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C28a",
+   "from": "C28a",
+   "duration": 6,
+   "prompt": "Animate this painting. He draws the wet line slowly between his hands and looks at it; the other holds the lamp still. Exactly two men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29a",
+   "from": "C29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four ropes stay tight; the stern rises and sinks very slowly. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29b",
+   "from": "C29b",
+   "duration": 6,
+   "prompt": "Animate this painting. Each prays in the posture he is painted in; no light appears. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30a",
+   "from": "C30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men let the ropes slip slowly; one looks back over his shoulder and stays so. Exactly four men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31a",
+   "from": "C31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks urgently, his arm stretched out and still; the three others look where he points. Exactly four men from beginning to end. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C32a",
+   "from": "C32a",
+   "duration": 6,
+   "prompt": "Animate this painting. The blade moves slowly back and forth on the rope; the last strands stretch. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33a",
+   "from": "C33a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks kindly, his hand resting on the young man's shoulder; the others look up at him. His lips barely part: his mouth never opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C34a",
+   "from": "C34a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his fingers resting at his temple and staying there. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C35a",
+   "from": "C35a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the bread still and prays; the men watch him without moving. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C35b",
+   "from": "C35b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hands hold the two halves a little apart and stay still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C36a",
+   "from": "C36a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men eat quietly; the soldier holds out the bread and the old man takes it. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C38a",
+   "from": "C38a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men hold the sacks tipped; the wheat runs down in thin, even streams. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D39a",
+   "from": "D39a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three stand with their backs to us; the old seaman points to the beach. Exactly three men from beginning to end. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D40a",
+   "from": "D40a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two loosen the knots; the man with the axe rests its blade on the rope. Exactly three men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D40b",
+   "from": "D40b",
+   "duration": 6,
+   "prompt": "Animate this painting. The ship moves slowly on toward the beach, seen from behind. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D41a",
+   "from": "D41a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bow does not move at all; white spray rises and falls at the stern. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D42a",
+   "from": "D42a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers look across and do not move; no sword is drawn. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D43a",
+   "from": "D43a",
+   "duration": 6,
+   "prompt": "Animate this painting. The centurion stands firm with outspread arms and speaks one short order; the others stand still. Exactly four men from beginning to end. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D43b",
+   "from": "D43b",
+   "duration": 6,
+   "prompt": "Animate this painting. The swimmers move slowly toward the beach; the men at the bow stand ready. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D44a",
+   "from": "D44a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hold fast to the plank, which rises and sinks slowly. Exactly two men from beginning to end. Lips stay closed; the face stays as serious as it is painted. The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D44b",
+   "from": "D44b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men on the beach hold one another and kneel, each where he is painted. Lips stay closed; the face stays as serious as it is painted. The water is a still painting and does not change at all. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E02a",
+   "from": "E02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old woman draws the cloak round the man's shoulders; the others stand with their gifts. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E02b",
+   "from": "E02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The flames flicker gently and stay the same size; the people sit still and warm their hands. The sky is a still painting and does not change. No one takes a step, no one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E03a",
+   "from": "E03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He lays the sticks on the edge of the fire; the flames stay the same size. Exactly one person from beginning to end. Lips stay closed; the face stays as serious as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E03b",
+   "from": "E03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand stays still in the air; the snake hangs from it and its tail curls slowly. Exactly one snake. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E04a",
+   "from": "E04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man whispers behind his hand; the others stare to the right. Exactly four people from beginning to end. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E05a",
+   "from": "E05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his open hand over the fire and stands quite calm; the flames stay the same size. Exactly one person from beginning to end. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E06a",
+   "from": "E06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits quietly and warms his hands; the islanders stand and watch him. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E06b",
+   "from": "E06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The islanders stare in awe; he shakes his head once and keeps his hands lifted. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E07a",
+   "from": "E07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The host stands with open arms and speaks a friendly word; the three guests stand before him. Exactly four men from beginning to end. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E08a",
+   "from": "E08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The son holds the cloth on the old man's forehead; the sick man breathes weakly. Exactly two people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E08b",
+   "from": "E08b",
+   "duration": 6,
+   "prompt": "Animate this painting. He prays quietly, his hands resting where they are; the two others do not move. No light appears. Exactly three people from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E08c",
+   "from": "E08c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two look at each other and hold each other's hands. Exactly two people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E09a",
+   "from": "E09a",
+   "duration": 6,
+   "prompt": "Animate this painting. He lays his hand on the shoulder of the first and prays; the others wait where they stand. No light appears. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E10a",
+   "from": "E10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old islander holds his hand and nods to him; the others stand with their gifts. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F11a",
+   "from": "F11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ship moves very slowly forward; the figurehead does not change. The water is a still painting and does not change at all. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F14a",
+   "from": "F14a",
+   "duration": 6,
+   "prompt": "Animate this painting. They hold one another by the arms, glad; the centurion stands still. Exactly seven people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F14b",
+   "from": "F14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The group walks slowly on away from us, seen from behind the whole time. Exactly seven men from beginning to end. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F15a",
+   "from": "F15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand with open arms; the man in the foreground stands still, seen from behind. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F15b",
+   "from": "F15b",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes in deeply and gives thanks silently, his lips closed. Exactly one person from beginning to end. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F16b",
+   "from": "F16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man reads silently; the soldier sits beside him and looks before him. The chain hangs still. Exactly two men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G17a",
+   "from": "G17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with one open hand; the seated men listen gravely. His lips barely part: his mouth never opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G17b",
+   "from": "G17b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly and openly. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G19a",
+   "from": "G19a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with his hand on his heart; the three listen without moving. Exactly four men from beginning to end. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G20a",
+   "from": "G20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand holds quite still; the chain swings a very little. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G20b",
+   "from": "G20b",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his wrist still and slowly lifts his eyes. Exactly one person from beginning to end. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G21a",
+   "from": "G21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks calmly with open, empty hands; the seated men look at him. His lips barely part: his mouth never opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G22a",
+   "from": "G22a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks thoughtfully, his hand resting in his beard. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G23a",
+   "from": "G23a",
+   "duration": 6,
+   "prompt": "Animate this painting. He explains with one open hand; the people listen closely. His lips barely part: his mouth never opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G23b",
+   "from": "G23b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks eagerly and low; the three listen. The small flames stay small. Exactly four men from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G24a",
+   "from": "G24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man breathes deeply, his hand on his heart; the older one looks away. Exactly two men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G25a",
+   "from": "G25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two groups talk with restrained gestures; he stands with lifted hand and speaks. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G26a",
+   "from": "G26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The prophet stands with outstretched hands, seen from behind; the people have their faces turned away and stand still. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G27a",
+   "from": "G27a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still, his hands on his ears, his eyes shut. Exactly one person from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G28a",
+   "from": "G28a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly and firmly. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G28b",
+   "from": "G28b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with one open hand; the five listen gladly. Exactly six people from beginning to end. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G30a",
+   "from": "G30a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds out both hands in welcome; the visitors stand before him, glad. Exactly six people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G31a",
+   "from": "G31a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with one open hand; the listeners, and the soldier too, look at him. His lips barely part: his mouth never opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G31b",
+   "from": "G31b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks boldly and joyfully. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "And So We Came to Rome",
+ "card_notes": [
+  "Every spoken word is Scripture: Acts 27–28, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Acts 27 and 28 complete as the BSB prints them, every word spoken, one beat per verse, cut from the BSB by program (pipeline/author.py). Acts 28:29 is not in the BSB main text (it stands only in a footnote there), so the narration goes from 28:28 to 28:30. Speakers: N narrator, PA Paul (also where he quotes the angel in 27:24 and Isaiah in 28:26-27), IS the islanders, LD the leaders of the Jews.",
+  "Still ids: A = 27:1-12, B = 27:13-26, C = 27:27-38, D = 27:39-44, E = 28:1-10, F = 28:11-16, G = 28:17-31, then verse and letter; clips are V-<still id>. Pictures without a clip are held with a slow move at assembly. Tags: T from the text, I inferred.",
+  "BORROWED ART (\"reuse\", ids R28<verse><letter>): the exodus, David, the cross, the open tomb and the risen Jesus for 28:23 and 28:31 come from s03e02a, s05e03d, s08e07e, s08e08a and s08e08b; run this script again after those units are banked (their takes are read from their selects) and pipeline/reuse.py before assembly.",
+  "New sheets: REF-PAUL-OLD (Paul at about sixty, derived from REF-PAUL; the text gives no age and no looks, so both are I) and REF-JULIUS (this unit only). Luke, the 'we' of these chapters, is only a man seen from behind (block LUKE); Aristarchus (27:2) is described in words.",
+  "27:4-8, 28:12-13 the route is shown in landscapes without names; no map carries writing. 27:12 the harbour Phoenix is the hope of the crew and is never reached. 27:17 Syrtis is their fear, not a place they reach.",
+  "27:17 how the ship was undergirded and what exactly was lowered is disputed; ropes round the hull and a bundle on a rope follow the BSB wording ('undergird the ship', 'sea anchor').",
+  "27:23 the angel is seen from behind only, without wings. 27:24 Caesar is a far, faceless figure; the text does not tell of the hearing itself, and the picture belongs to the promise. 27:42 the plan to kill the prisoners is spoken; no weapon is drawn.",
+  "27:35 bread at sea: thanks, breaking and eating as written; no practice is argued for. 28:3-6 one viper, no wound shown. 28:8 fever is shown, dysentery is spoken only; no light comes from the hands.",
+  "28:11 the Twin Brothers (Castor and Pollux in Greek belief) are only a carved figurehead with two heads. 28:12 the snow-covered volcano behind Syracuse is Etna (I, from geography).",
+  "28:16, 28:20 the chain joins Paul to one soldier (I: the text names a soldier and a chain). 28:24-28: some believe and others do not; those who listen and those who refuse are dressed alike, and Paul and those who believe in 28:24 are Jews themselves.",
+  "The film ends where Acts ends, with Paul teaching; his death is not told in Scripture and is not hinted at.",
+  "Narration is not generated in this unit; shots are laid at assembly."
+ ],
+ "reuse": [
+  {
+   "id": "R2823a",
+   "v": 2823,
+   "unit": "s03e02a",
+   "still": "L37a",
+   "take": 2,
+   "clip": "V-L37a",
+   "tag": "I",
+   "shows": "Seen from a height at sunrise: COLUMN, moves out of a city of flat mud-brick roofs into the open. ROADBG. Very wide view."
+  },
+  {
+   "id": "R2823b",
+   "v": 2823,
+   "unit": "s05e03d",
+   "still": "A09c",
+   "take": 3,
+   "clip": "V-A09c",
+   "tag": "I",
+   "shows": "DAVID_K, stands on a hilltop at sunrise and looks out over endless ranges of hills with many far towns. He is seen from behind and a little "
+  },
+  {
+   "id": "R2823c",
+   "v": 2823,
+   "unit": "s08e07e",
+   "still": "L46b",
+   "take": 1,
+   "clip": null,
+   "tag": "I",
+   "shows": "Very wide view from far away: on top of GOLG, DARK, stand three tall wooden crosses, black against a thin strip of paler grey at the horizon"
+  },
+  {
+   "id": "R2823d",
+   "v": 2823,
+   "unit": "s08e08a",
+   "still": "A02b",
+   "take": 1,
+   "clip": "V-A02b",
+   "tag": "I",
+   "shows": "TOMBX, DAWN: the big round stone has been rolled aside and leans beside the open, dark doorway, and on top of the stone sits ANGEL. ONE. The"
+  },
+  {
+   "id": "R2831a",
+   "v": 2831,
+   "unit": "s08e08b",
+   "still": "A36a",
+   "take": 1,
+   "clip": "V-A36a",
+   "tag": "I",
+   "shows": "UPPER: JESUS, stands quietly in the middle of the room, his arms at his sides; on both sides DISC, start back from him. The heavy door behin"
+  }
+ ]
+}
