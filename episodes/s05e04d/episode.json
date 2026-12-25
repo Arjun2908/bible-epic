@@ -24,40 +24,40 @@
    "desc": "Ziba, the old servant of Saul's house, a well-fed, square-built Israelite man of about fifty-five with sun-browned skin, a broad, smooth, shrewd face with small, quick dark eyes under heavy grey brows, short grey hair and a carefully trimmed grey beard, wearing an ankle-length robe of good brown wool with a wide ochre-yellow sash, and leather sandals"
   },
   "ZADOK_50": {
-   "name": "ZADOK_50",
-   "ref": "refs/REF-WAIT-ZADOK_50.jpg",
-   "voice": "",
-   "desc": "ZADOK_50"
+   "name": "Zadok",
+   "ref": "refs/REF-ZADOK-FIFTY.jpg",
+   "voice": "bm_fable",
+   "desc": "Zadok the priest at about fifty-five, a tall, upright, broad-browed Israelite man with warm olive-brown skin, a calm, lined face, steady dark eyes, a straight nose, short grey hair and a full, neatly trimmed beard that is mostly grey, wearing an ankle-length long-sleeved robe of white linen, over it a plain white linen ephod tied with a white linen sash, and a plain wrapped white linen cap, barefoot"
   },
   "ABIATHAR_50": {
-   "name": "ABIATHAR_50",
-   "ref": "refs/REF-WAIT-ABIATHAR_50.jpg",
-   "voice": "",
-   "desc": "ABIATHAR_50"
+   "name": "Abiathar the priest",
+   "ref": "refs/REF-ABIATHAR-FIFTY.jpg",
+   "voice": "am_liam 1",
+   "desc": "Abiathar the priest at about fifty, a slight, fine-boned Israelite man with light olive-brown skin, a narrow, sensitive, careworn face with large, dark, grieving eyes under thin arched brows, thinning curly hair and a short, soft beard, both black mixed with much grey, wearing an ankle-length long-sleeved robe of white linen with a white linen sash, and a plain brown wool cloak over his shoulders, bareheaded, and simple leather sandals"
   },
   "ABISHAI_50": {
-   "name": "ABISHAI_50",
-   "ref": "refs/REF-WAIT-ABISHAI_50.jpg",
-   "voice": "",
-   "desc": "ABISHAI_50"
+   "name": "Abishai",
+   "ref": "refs/REF-ABISHAI-FIFTY.jpg",
+   "voice": "am_fenrir",
+   "desc": "Abishai the son of Zeruiah at about fifty, a tall, wiry, fierce Israelite warrior with weathered, scarred olive-brown skin, a lean, sharp, lined face with a hooked nose, a cleft chin and burning black eyes under thick brows that nearly meet, long straight iron-grey hair tied back with a leather thong and a short, pointed grey beard, wearing a knee-length tunic of dark rust-red wool, a wide black leather belt with a dagger in its sheath, a short brown cloak and leather sandals laced to the shin"
   },
   "SHIMEI": {
-   "name": "SHIMEI",
-   "ref": "refs/REF-WAIT-SHIMEI.jpg",
-   "voice": "",
-   "desc": "SHIMEI"
+   "name": "Shimei",
+   "ref": "refs/REF-SHIMEI.jpg",
+   "voice": "am_onyx 1",
+   "desc": "Shimei the son of Gera, a gaunt, bony Benjamite man of about fifty-five with sallow olive skin, a long, bitter face with a crooked nose, sunken cheeks and pale, angry brown eyes, wild, thin, shoulder-length grey hair and a straggling, uneven grey beard, wearing an ankle-length robe of dusty mustard-yellow wool with a frayed hem, a rope belt and worn leather sandals"
   },
   "AMASA": {
-   "name": "AMASA",
-   "ref": "refs/REF-WAIT-AMASA.jpg",
+   "name": "Amasa",
+   "ref": "refs/REF-AMASA.jpg",
    "voice": "",
-   "desc": "AMASA"
+   "desc": "Amasa, commander of Absalom's army, a big, heavy-shouldered, confident man of about forty-five with olive-brown skin, a broad face with a flat, broken nose, full lips and heavy-lidded dark eyes, thick, curly, chestnut-brown hair and a full, curly chestnut-brown beard, wearing a knee-length tunic of dark green wool, a corselet of overlapping brown leather scales, a wide red leather belt with a bronze sword in a leather sheath, and leather sandals laced to the shin"
   },
   "BARZILLAI": {
-   "name": "BARZILLAI",
-   "ref": "refs/REF-WAIT-BARZILLAI.jpg",
-   "voice": "",
-   "desc": "BARZILLAI"
+   "name": "Barzillai",
+   "ref": "refs/REF-BARZILLAI.jpg",
+   "voice": "am_onyx -1",
+   "desc": "Barzillai the Gileadite, a very old, wealthy, kindly man of eighty, tall but bent, with sun-browned, deeply wrinkled skin, a long, gentle face with a large nose and small, bright, merry dark eyes under bushy white brows, a bald crown with long white hair at the sides and a long, full white beard, wearing an ankle-length robe of soft grey wool with a wide dark-red border, a sheepskin mantle over his shoulders and leather sandals, leaning on a thick wooden staff"
   },
   "BENAIAH": {
    "name": "Benaiah",
@@ -90,7 +90,7 @@
   "SHEBA_B": {
    "name": "Sheba",
    "ref": "refs/REF-SHEBA-BICHRI.jpg",
-   "voice": "am_onyx 1",
+   "voice": "am_fenrir 1",
    "desc": "Sheba the son of Bichri, a loud, burly Benjamite man of about forty with ruddy, coarse skin, a wide, sneering face with a flattened nose, small, pale-brown, restless eyes, a balding head with a fringe of wild, dark-red hair and a big, bushy, dark-red beard, wearing a calf-length tunic of dirty mustard-yellow wool, a brown leather belt, a shaggy brown goat-hair cloak and leather sandals"
   },
   "WISEW": {
@@ -152,11 +152,11 @@
   "PE": "am_eric",
   "IS": "am_eric",
   "JU": "am_echo",
-  "SH": "am_adam 1",
+  "SH": "am_onyx 1",
   "AI": "am_fenrir",
   "ME": "am_liam",
-  "BZ": "bm_daniel -2",
-  "SB": "am_onyx 1",
+  "BZ": "am_onyx -1",
+  "SB": "am_fenrir 1",
   "YM": "am_michael 1",
   "WW": "bf_emma"
  },
@@ -1596,7 +1596,7 @@
    "verses": "19:3",
    "tag": "T",
    "refs": [],
-   "prompt": "{MIGHTY}, seen from behind, steal through {GATE}, in the dusk with bent backs and lowered heads, keeping close to the walls, as if ashamed. No crowds, no cheering."
+   "prompt": "A narrow street inside a small walled town of rough brown field stone at dusk: {MIGHTY}, come in through the open gate at the far end and steal toward us along the house walls with bent backs and lowered heads, as if ashamed. No crowds, no cheering."
   },
   {
    "id": "A04a",
@@ -1690,7 +1690,7 @@
    "verses": "19:7",
    "tag": "I",
    "refs": [],
-   "prompt": "{MEM}, but in cold blue night light. {MIGHTY}, seen from behind, walk away one after another into the dark, and one empty wooden chair stands alone in the gateway of a town."
+   "prompt": "{MEM}, but in cold blue night light. In the foreground one empty wooden chair stands alone in a plain stone gateway, seen from inside; beyond it, out on the dark open plain, {MIGHTY}, small, seen from behind, walk away in all directions into the night. No arch."
   },
   {
    "id": "A08a",
@@ -1754,7 +1754,7 @@
    "verses": "19:10",
    "tag": "T",
    "refs": [],
-   "prompt": "{EMPTY}. A great, rough heap of stones in a dark oak forest, dead leaves on it, one long strand of black-brown hair caught on a low oak branch above. {NOBLOOD}."
+   "prompt": "{EMPTY}. A great, rough heap of stones in a dark oak forest, dead leaves on it, under the low, thick, bent branches of one great oak. {NOBLOOD}."
   },
   {
    "id": "A10b",
@@ -2357,7 +2357,7 @@
    "verses": "20:3",
    "tag": "T",
    "refs": [],
-   "prompt": "Ten {WIDOWS}, stand quietly in two rows in a plain walled courtyard, eyes lowered, dignified and sad. Exactly ten women. {NOPIC}."
+   "prompt": "{WIDOWS} stand quietly in one single straight row along a plain stone courtyard wall, five on the left of a closed wooden door and five on the right of it, each woman fully visible from head to foot with a little space between her and the next, none behind another, eyes lowered, dignified and sad. Exactly ten women, five and five. {NOPIC}."
   },
   {
    "id": "B03c",
@@ -2454,7 +2454,7 @@
    "verses": "20:8",
    "tag": "T",
    "refs": [],
-   "prompt": "Very close view of a wide black leather belt over a dark slate-grey tunic, a short dagger in a plain sheath hanging at the hip, its bronze blade slipped halfway out, and a man's left hand closing round the hilt. No faces. {NOBLOOD}."
+   "prompt": "Close view of a soldier's left side from the waist to the knee: a wide black leather belt over a dark slate-grey wool tunic, an empty plain leather sheath hanging from the belt, and his left arm hanging straight down, the hand holding a short, plain bronze dagger by its grip, point downward, half hidden in the folds of the tunic. Exactly one hand and one dagger. No face. {NOBLOOD}. {ROADBG}."
   },
   {
    "id": "B09a",
@@ -2481,7 +2481,7 @@
    "verses": "20:10",
    "tag": "I",
    "refs": [],
-   "prompt": "The sunlit side of a huge rounded grey limestone boulder on which only the dark shadows of two men are seen, standing breast to breast, one shadow sinking against the other. Only shadows on the stone, no people in the frame. {NOBLOOD}. No weapon."
+   "prompt": "The sunlit side of a huge rounded grey limestone boulder on which only the dark shadows of two burly, bearded soldiers are seen: at the left one stands upright with his feet apart, and at the right the other collapses to his knees, his head falling forward and his arms hanging. There is a clear gap between the two shadows. Only shadows on the stone, no people in the frame, no glow. {NOBLOOD}. No weapon."
   },
   {
    "id": "B10b",
@@ -2723,7 +2723,7 @@
    "verses": "20:22",
    "tag": "T",
    "refs": [],
-   "prompt": "{MIGHTY}, scatter from {ABEL}, in small groups over the green land in every direction, going home, seen from behind."
+   "prompt": "{ABEL}, stands safe in the distance, its gate open. Away from it, toward us and to both sides, {MIGHTY}, walk home in small groups over the green land, their backs to the town and their faces toward us, shields slung, relieved."
   },
   {
    "id": "B22f",
@@ -2832,7 +2832,7 @@
    "id": "V-A03a",
    "from": "A03a",
    "duration": 6,
-   "prompt": "Animate this painting. The soldiers walk slowly and quietly away from us through the gateway. We see only their backs. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The soldiers walk slowly and quietly forward along the walls, their heads lowered. Lips stay closed, no teeth show and no one looks into the camera. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A04a",
@@ -2946,7 +2946,7 @@
    "id": "V-A10a",
    "from": "A10a",
    "duration": 6,
-   "prompt": "Animate this painting. One dead leaf falls slowly. The strand of hair stirs very slightly. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. One dead leaf falls slowly. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A10b",
@@ -3426,7 +3426,7 @@
    "id": "V-B08b",
    "from": "B08b",
    "duration": 6,
-   "prompt": "Animate this painting. The left hand slowly closes round the hilt. The dagger stays halfway in its sheath, dull bronze: it does not flash or shine. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The hand tightens slowly round the grip and draws the dagger a little further into the folds of the tunic. The blade stays dull bronze and does not flash or shine. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B09a",
@@ -3444,7 +3444,7 @@
    "id": "V-B10a",
    "from": "B10a",
    "duration": 6,
-   "prompt": "Animate this painting. The one shadow slowly sinks a little lower against the other. Only shadows are seen the whole time. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The kneeling shadow slowly sinks a little lower. The standing shadow does not move. Only shadows are seen the whole time. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B10b",
@@ -3624,7 +3624,7 @@
    "id": "V-B22e",
    "from": "B22e",
    "duration": 6,
-   "prompt": "Animate this painting. The small groups walk slowly away from the town. We see only their backs. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The small groups walk slowly forward, toward us and to the sides. The town stays far behind them. Lips stay closed, no teeth show and no one looks into the camera. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B22f",
@@ -3682,7 +3682,60 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-BENAIAH-FIFTY": 2,
+  "REF-MEPHIBOSHETH-UNKEMPT": 2,
+  "REF-CHIMHAM": 1,
+  "REF-SHEBA-BICHRI": 1,
+  "REF-WISE-WOMAN-ABEL": 3,
+  "A02a": 3,
+  "A02b": 2,
+  "A04c": 3,
+  "A05c": 2,
+  "A06b": 2,
+  "A08d": 3,
+  "A09a": 3,
+  "A09b": 3,
+  "A10b": 1,
+  "A12b": 2,
+  "A14a": 1,
+  "A14b": 3,
+  "A15b": 1,
+  "A15c": 1,
+  "A17a": 3,
+  "A17b": 2,
+  "A18a": 1,
+  "A24b": 1,
+  "A27a": 3,
+  "A29b": 2,
+  "A35a": 1,
+  "A37a": 1,
+  "A41b": 3,
+  "A41c": 2,
+  "A42a": 3,
+  "A42b": 1,
+  "A43a": 2,
+  "A43b": 2,
+  "B03c": 1,
+  "B03d": 1,
+  "B10b": 1,
+  "B11a": 1,
+  "B12a": 3,
+  "B12b": 1,
+  "B12c": 3,
+  "B13a": 3,
+  "B14b": 1,
+  "B15a": 1,
+  "B15b": 1,
+  "B15c": 2,
+  "B15d": 1,
+  "B16b": 2,
+  "B19b": 2,
+  "B22b": 1,
+  "B24a": 2,
+  "B24b": 1,
+  "B25a": 2
+ },
  "cues": [],
  "card_title": "David",
  "card_notes": [
