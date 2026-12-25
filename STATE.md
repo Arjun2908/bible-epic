@@ -1,3 +1,7 @@
+# ALL DONE (25 Dec 2026, 23:40 UTC)
+
+All 48 parts (37 Story, 11 Companion) are compiled and listened to; `next_task.py` prints NOTHING TO DO. A worker that finds this has nothing to do and stops. Waiting on Arjun: watching and listening, and where to publish.
+
 # COMPILE PHASE (25 Dec 2026, 19:30 UTC, Arjun: "Not adding more money, let's find the best way to compile what we have")
 
 Generation is over; read `COMPILE.md`. Nothing is blocked: all remaining work is free. The notes below about the refused requests are kept only for their lists of missing pictures. Do not test xAI again.
