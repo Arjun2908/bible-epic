@@ -118,7 +118,7 @@ S('C21a', "Close view of one of the owners, a sleek, clean-shaven man of about f
 S('C22a', "On {MARKET}: a shouting crowd of {TOWNSMEN}, presses forward with raised, empty fists; behind them on the platform {MAGIS}, stand, and one of them stretches out his arm in command. {NOWRITE}. Medium-wide view.",
   "The people shout and shake their fists; each stays in his place." + HOLD + FROZEN, 'T')
 S('C22b', "On {MARKET}, seen from behind the crowd: beyond the heads and shoulders of many people the {OFFICERS}, stand with their rods, and between them, half hidden, the bowed heads of {PAUL}, and {SILAS}. No blow is seen, no bare skin, no blood. Medium-wide view.",
-  "Nobody moves but one woman in the foreground, who turns her face away and covers her eyes with her hand." + HOLD + FROZEN, 'T')
+  "The two prisoners in the middle stand with bowed heads and only breathe. The rods stay in the arms of the officers; nobody strikes. The crowd, seen from behind, does not move." + HOLD + FROZEN, 'T')
 S('C23a', "At dusk in a dark stone gateway: two guards push {PAUL}, and {SILAS}, each {WORN}, in toward {JAILER}, who stands on the right with a ring of big iron keys in his hand. Exactly five men. {GRAVE}. Medium view.",
   "The jailer lifts the ring of keys a little and nods toward the dark inside." + SHUT + HOLD + FROZEN, 'T')
 S('C24a', "In {INNER}, by the light of one small lamp: {JAILER}, kneels and presses down the upper beam of the stocks over the ankles of {PAUL}, and {SILAS}, who sit side by side on the straw, each {WORN}. {THREE}. Medium view.",
@@ -171,7 +171,7 @@ S('F02a', "In {TSYN}: {PAUL}, stands at a wooden table with a large, open scroll
 S('F03a', "Close view of {PAUL}, one hand flat on an open scroll, the other open before him, speaking with burning conviction. {ONE}. Behind him a plain, whitewashed wall. {NOWRITE}. {NOHALO}.",
   "He speaks with deep conviction; the hand on the scroll does not move." + E1 + LIPS + EYES + FROZEN, 'T')
 S('F04a', "In front of a plain synagogue: {PAUL}, and {SILAS}, in the middle of a glad group of bearded Jewish men, clean-shaven Greeks and several well-dressed women with veils, who press their hands. {NOHALO}. Medium-wide view.",
-  "One after another grasps their hands; everyone keeps his place." + SHUT + HOLD + FROZEN, 'T')
+  "The people look at the two men in the middle and nod quietly; all hands stay as they are painted." + SHUT + HOLD + FROZEN, 'T')
 S('F05a', "In the shade at the edge of {MARKET}: two bearded men in dark tasselled mantles talk quietly with a knot of idle, rough, clean-shaven ruffians in short tunics and press a few coins into one man's hand. Exactly six men. Medium view.",
   "The hand closes over the coins; the ruffians nod to one another." + SHUT + HOLD + FROZEN, 'T')
 S('F05b', "Night in a narrow street: an angry mob with torches beats with fists on the plank door of a plain house. No weapons. {NOWRITE}. Medium-wide view.",
@@ -184,7 +184,7 @@ S('F08a', "Three clean-shaven city officials in white cloaks stand on plain ston
   "They whisper and look down at the crowd, disturbed." + E3 + THEIR + FROZEN, 'T')
 P('F09a', "Close view of a leather bag of silver coins, tipped out on a stone table by torchlight, and a clean-shaven man's hand laid flat over them. {HANDS}. Exactly one hand. {NOWRITE}.", 'T')
 S('F10a', "Night outside a city: {PAUL}, and {SILAS}, wrapped in their mantles, take hurried leave of three men at a dark roadside and turn to a road that leads to far mountains under the stars. Exactly five people. Wide view.",
-  "They clasp hands once more; no one speaks." + SHUT + HOLD + FROZEN, 'T')
+  "They look at one another in farewell and nod once; all arms stay as they are painted. The flame stays small." + SHUT + HOLD + FROZEN, 'T')
 S('F11a', "In a plain synagogue with whitewashed walls: about ten bearded men and several women with veils bend eagerly over three open scrolls on wooden tables, one following the lines with his finger; {PAUL}, stands beside them and waits, smiling with closed lips. The written sides are turned away from us. {NOHALO}. Medium-wide view.",
   "They read and look at one another with growing joy; each stays in his place." + SHUT + HOLD + FROZEN, 'T')
 P('F12a', "In a green mountain town with running water beside the street a large, glad group of men and women, Jews and Greeks, some richly dressed, sits together under plane trees and listens to a man who stands among them, small in the picture. {NOWRITE}. Very wide view.", 'T')
@@ -223,7 +223,7 @@ S('G27a', "Night on a hilltop: a lone man in a plain cloak, seen from the side, 
   "He feels his way with stretched hands on the spot; the light behind him stays exactly as it is painted." + E1 + SHUT + EYES + FROZEN)
 P('G28a', "At first light a mother in a plain brown dress sits in a doorway and holds her sleeping newborn child close against her, her breath and his almost touching. {TWO}. Soft morning light. Close view.")
 S('G29a', "In a sculptor's yard a clean-shaven craftsman in a dusty tunic rests his wooden mallet and looks up at a half-finished marble statue of a robed god, whose face is still only rough, blank stone. {ONE}. {NOWRITE}. Medium view.",
-  "The craftsman lowers the mallet and looks at the blank stone face, thoughtful. The stone does not move." + E1 + SHUT + FROZEN, 'T')
+  "The craftsman sits, breathes and looks up at the blank stone face, thoughtful; his hands rest. The stone does not move." + E1 + SHUT + FROZEN, 'T')
 S('G30a', "Close view of {PAUL}, earnest, both open hands held out to all his listeners. {ONE}. {AREOBG}. {NOHALO}.",
   "He speaks earnestly; his open hands stay where they are." + E1 + LIPS + EYES + FROZEN, 'T')
 R(1731, 's08e08a', 'A02b')
