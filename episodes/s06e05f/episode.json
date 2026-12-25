@@ -1,0 +1,1807 @@
+{
+ "id": "s06e05f",
+ "title": "Out of the Cistern",
+ "passage": "Jeremiah 37-43; 51:59-64, selected",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. The land of Judah in the days of King Josiah and his sons, about two thousand six hundred years ago: where people are described they are Judeans of that time, fully dressed in simple garments of linen or wool; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "JEREMIAH_O": {
+   "name": "Jeremiah the prophet",
+   "ref": "refs/REF-JEREMIAH-FIFTY.jpg",
+   "voice": "am_echo -1",
+   "desc": "Jeremiah the prophet, a lean, slightly stooping Judean man of about fifty with light olive-brown skin, a long, bony, deeply furrowed face with hollow cheeks, a narrow, slightly crooked nose, very deep-set, dark, sorrowful eyes under straight, grizzled brows, short, thinning, iron-grey hair receding from a high forehead and a short, sparse, untrimmed grey beard, wearing an ankle-length tunic of coarse, undyed grey-brown wool with a narrow rope belt, a threadbare, dull dark-blue mantle and worn leather sandals"
+  },
+  "BARUCH": {
+   "name": "Baruch the scribe",
+   "ref": "refs/REF-BARUCH.jpg",
+   "voice": "am_liam",
+   "desc": "Baruch the scribe, a neat, slender Judean man of about thirty with light olive-brown skin, a narrow, clever face with thick, arched black brows, a pointed nose and lively brown eyes, short, tightly curled black hair and a closely trimmed black beard, wearing an ankle-length robe of cream linen with a slate-blue cloth belt, in which a small, flat wooden writing case is stuck"
+  },
+  "ZEDEK_32": {
+   "name": "King Zedekiah in his last year",
+   "ref": "refs/REF-ZEDEKIAH-LAST.jpg",
+   "voice": "am_echo",
+   "desc": "King Zedekiah in his last year, a slight, narrow-shouldered man of thirty-two who looks older, with olive skin, a long, pale, hollow-cheeked face with a weak, receding chin, a thin, crooked nose and uneasy, light-brown eyes with dark rings under them, straight, dull-brown hair cut to his ears and a thin brown beard along his jaw, a narrow gold band round his head, wearing an ankle-length robe of dull violet wool with a grey border and a grey mantle"
+  },
+  "NEBUZAR": {
+   "name": "Nebuzaradan captain of the guard",
+   "ref": "refs/REF-NEBUZARADAN.jpg",
+   "voice": "",
+   "desc": "Nebuzaradan, captain of the guard of the king of Babylon, a hard, upright soldier of about fifty with light-brown skin, a lean, scarred face with a broken nose, watchful grey-black eyes and a short, square, curled black beard with grey in it, short curled black hair, wearing a knee-length fringed tunic of black wool under a coat of small bronze scales, a dark-red cloak over one shoulder, a wide leather belt with a short sword in its sheath and laced leather boots; bareheaded"
+  },
+  "GEDALIAH": {
+   "name": "Gedaliah son of Ahikam",
+   "ref": "refs/REF-GEDALIAH.jpg",
+   "voice": "am_michael",
+   "desc": "Gedaliah son of Ahikam, a gentle, broad-faced Judean man of about forty-five with olive-brown skin, a short, wide nose, kind, trusting brown eyes with laughter lines, curly black hair with grey threads and a full, round black beard, wearing an ankle-length robe of plain brown wool with an olive-green mantle and leather sandals"
+  },
+  "EBED": {
+   "name": "Ebed-melech the Cushite",
+   "ref": "refs/REF-EBED-MELECH.jpg",
+   "voice": "am_michael -2",
+   "desc": "Ebed-melech the Cushite, a tall, broad-shouldered man of about forty from Cush, with very dark brown skin, a smooth, clean-shaven, noble face with high cheekbones, a broad nose and warm, fearless dark eyes, a closely shaved head, wearing an ankle-length robe of plain white linen with a broad saffron-yellow sash and one narrow bronze arm ring"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "NOPEOPLE": "No people anywhere",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "GRAVE": "Every face is grave, the lips closed; nobody smiles",
+  "NOBLOOD": "No blood and no wounds",
+  "JERU": "Jerusalem in the days of the kings, a walled city of pale golden limestone on its hill, flat roofs, and above them the tall, plain, flat-roofed temple; no domes, no arches, no towers",
+  "BABYLON": "Babylon, an immense city of tan mud brick with straight, high, crenellated walls, one great square stepped tower and a broad brown river with date palms; no domes, no arches, no round columns",
+  "JUDAH": "people of Judah, men with warm olive-brown skin and dark beards in knee-length wool tunics of cream, brown and grey-green, women in ankle-length long-sleeved dresses of dull red, brown and grey-blue with plain linen head scarves, and their children",
+  "GUARDJ": "soldiers of Judah, bearded men in knee-length brown wool tunics with plain leather corselets and simple, pointed bronze caps",
+  "BABSOL": "Babylonian soldiers, men with light-brown skin and square, curled black beards in knee-length fringed tunics of dull red wool, wide leather belts, pointed bronze helmets and tall, plain, round-topped wicker shields, with spears",
+  "BABOFF": "Babylonian officials, men with curled black beards in ankle-length fringed robes of dark blue and ochre with low round felt caps",
+  "EXILESJ": "captives of Judah, men, women and children with olive-brown skin in dusty wool clothes of brown, cream, grey-blue and dull red, with bundles on their backs",
+  "INNERP": "Indoors: smooth walls of dressed pale stone and dark cedar panels fill the whole background from edge to edge; no sky, no hills, no landscape",
+  "ROOMBG": "Behind there is only a dark, plain wall, out of focus",
+  "WALLJ": "the high city wall of Jerusalem of rough, pale golden limestone blocks; no round towers, no arches",
+  "SIEGE": "a huge Babylonian siege camp of brown tents and earth ramps all round the city hill, with countless watch fires",
+  "MIZPAH": "Mizpah, a small, plain hill town of grey stone with a thick wall",
+  "OFFICS": "four officials of Judah, well-fed, bearded men between forty and sixty in ankle-length robes of dark red, dark green, ochre and grey-blue wool with plain wound head cloths",
+  "IRIJAH": "Irijah, a captain of the guard, a thick-set man of about thirty-five with a black beard in a brown wool tunic with a leather corselet and a pointed bronze cap",
+  "GATEB": "a square city gate of pale golden stone with heavy wooden doors",
+  "GCOURT": "a small, bare courtyard of trodden earth between high walls of pale stone, with a narrow roofed passage along one side; no plants",
+  "CIST": "a deep, bell-shaped, dark cistern cut into the rock, its floor covered with thick, dark mud, light falling only through one small, round opening high above",
+  "DUNG": "a low, dark, vaulted underground cell of rough stone",
+  "JOHANAN": "Johanan son of Kareah, a hard, weather-beaten commander of about forty with a short, brown beard and a scar across his eyebrow in a dark-brown tunic with a worn leather corselet",
+  "COMM": "commanders of the last troops of Judah, dusty, bearded men in brown and grey wool tunics with worn leather corselets",
+  "SCROLLB": "a plain leather scroll on wooden rollers, turned away from us so that only its blank back is seen",
+  "SERAIAH": "Seraiah, a dignified man of about fifty with a grey-black beard in a dark-green robe with a wound head cloth"
+ },
+ "voices": {
+  "JR": "am_echo -1",
+  "G": "bm_george -2",
+  "IR": "am_fenrir",
+  "ZE": "am_echo",
+  "OF": "bm_fable -1",
+  "EB": "am_michael -2",
+  "NZ": "am_onyx -1",
+  "NN": "am_fenrir -2",
+  "PE": "am_eric",
+  "JH": "am_liam -1"
+ },
+ "beats": [
+  {
+   "id": "bjer37_11",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the Chaldean army withdrew from Jerusalem for fear of Pharaoh’s army,"
+    }
+   ]
+  },
+  {
+   "id": "bjer37_12",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jeremiah started to leave Jerusalem to go to the land of Benjamin to claim his portion there among the people."
+    }
+   ]
+  },
+  {
+   "id": "bjer37_13",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But when he reached the Gate of Benjamin, the captain of the guard, whose name was Irijah son of Shelemiah, the son of Hananiah, seized him and said,"
+    },
+    {
+     "sp": "IR",
+     "text": "You are deserting to the Chaldeans!"
+    }
+   ]
+  },
+  {
+   "id": "bjer37_15",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The officials were angry with Jeremiah, and they beat him and placed him in jail in the house of Jonathan the scribe, for it had been made into a prison."
+    }
+   ]
+  },
+  {
+   "id": "bjer37_16",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Jeremiah went into a cell in the dungeon and remained there a long time."
+    }
+   ]
+  },
+  {
+   "id": "bjer37_17",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Later, King Zedekiah sent for Jeremiah and received him in his palace, where he asked him privately,"
+    },
+    {
+     "sp": "ZE",
+     "text": "Is there a word from the LORD?"
+    },
+    {
+     "sp": "JR",
+     "text": "There is,"
+    },
+    {
+     "sp": "N",
+     "text": "Jeremiah replied."
+    },
+    {
+     "sp": "JR",
+     "text": "You will be delivered into the hand of the king of Babylon."
+    }
+   ]
+  },
+  {
+   "id": "bjer37_18",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jeremiah asked King Zedekiah,"
+    },
+    {
+     "sp": "JR",
+     "text": "How have I sinned against you or your servants or these people, that you have put me in prison?"
+    }
+   ]
+  },
+  {
+   "id": "bjer37_20",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "But now please listen, O my lord the king. May my petition come before you. Do not send me back to the house of Jonathan the scribe, or I will die there."
+    }
+   ]
+  },
+  {
+   "id": "bjer37_21",
+   "ref": {
+    "book": "JER",
+    "ch": 37,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So King Zedekiah gave orders for Jeremiah to be placed in the courtyard of the guard and given a loaf of bread daily from the street of the bakers, until all the bread in the city was gone. So Jeremiah remained in the courtyard of the guard."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_01",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Shephatiah son of Mattan, Gedaliah son of Pashhur, Jucal son of Shelemiah, and Pashhur son of Malchijah heard that Jeremiah had been telling all the people:"
+    }
+   ]
+  },
+  {
+   "id": "bjer38_02",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "This is what the LORD says: Whoever stays in this city will die by sword and famine and plague, but whoever surrenders to the Chaldeans will live; he will retain his life like a spoil of war, and he will live."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_04",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the officials said to the king,"
+    },
+    {
+     "sp": "OF",
+     "text": "This man ought to die, for he is discouraging the warriors who remain in this city, as well as all the people, by speaking such words to them; this man is not seeking the well-being of these people, but their ruin."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_05",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ZE",
+     "text": "Here he is,"
+    },
+    {
+     "sp": "N",
+     "text": "replied King Zedekiah."
+    },
+    {
+     "sp": "ZE",
+     "text": "He is in your hands, since the king can do nothing to stop you."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_06",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they took Jeremiah and dropped him into the cistern of Malchiah, the king’s son, which was in the courtyard of the guard. They lowered Jeremiah with ropes into the cistern, which had no water but only mud, and Jeremiah sank down into the mud."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_07",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Ebed-melech the Cushite, a court official in the royal palace, heard that Jeremiah had been put into the cistern. While the king was sitting at the Gate of Benjamin,"
+    }
+   ]
+  },
+  {
+   "id": "bjer38_08",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Ebed-melech went out from the king’s palace and said to the king,"
+    }
+   ]
+  },
+  {
+   "id": "bjer38_09",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "EB",
+     "text": "My lord the king, these men have acted wickedly in all that they have done to Jeremiah the prophet. They have dropped him into the cistern, where he will starve to death, for there is no more bread in the city."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_10",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the king commanded Ebed-melech the Cushite,"
+    },
+    {
+     "sp": "ZE",
+     "text": "Take thirty men from here with you and pull Jeremiah the prophet out of the cistern before he dies."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_11",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Ebed-melech took the men with him and went to the king’s palace, to a place below the storehouse. From there he took old rags and worn-out clothes and lowered them with ropes to Jeremiah in the cistern."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_12",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Ebed-melech the Cushite cried out to Jeremiah,"
+    },
+    {
+     "sp": "EB",
+     "text": "Put these worn-out rags and clothes under your arms to pad the ropes."
+    },
+    {
+     "sp": "N",
+     "text": "Jeremiah did so,"
+    }
+   ]
+  },
+  {
+   "id": "bjer38_13",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and they pulled him up with the ropes and lifted him out of the cistern. And Jeremiah remained in the courtyard of the guard."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_14",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then King Zedekiah sent for Jeremiah the prophet and received him at the third entrance to the house of the LORD."
+    },
+    {
+     "sp": "ZE",
+     "text": "I am going to ask you something,"
+    },
+    {
+     "sp": "N",
+     "text": "said the king to Jeremiah."
+    },
+    {
+     "sp": "ZE",
+     "text": "Do not hide anything from me."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_17",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jeremiah said to Zedekiah,"
+    },
+    {
+     "sp": "JR",
+     "text": "This is what the LORD God of Hosts, the God of Israel, says: ‘If you indeed surrender to the officers of the king of Babylon, then you will live, this city will not be burned down, and you and your household will survive."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_18",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "But if you do not surrender to the officers of the king of Babylon, then this city will be delivered into the hands of the Chaldeans. They will burn it down, and you yourself will not escape their grasp.’"
+    }
+   ]
+  },
+  {
+   "id": "bjer38_19",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But King Zedekiah said to Jeremiah,"
+    },
+    {
+     "sp": "ZE",
+     "text": "I am afraid of the Jews who have deserted to the Chaldeans, for the Chaldeans may deliver me into their hands to abuse me."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_20",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "They will not hand you over,"
+    },
+    {
+     "sp": "N",
+     "text": "Jeremiah replied."
+    },
+    {
+     "sp": "JR",
+     "text": "Obey the voice of the LORD in what I am telling you, that it may go well with you and you may live."
+    }
+   ]
+  },
+  {
+   "id": "bjer38_28",
+   "ref": {
+    "book": "JER",
+    "ch": 38,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Jeremiah remained in the courtyard of the guard until the day Jerusalem was captured."
+    }
+   ]
+  },
+  {
+   "id": "bjer39_01",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the ninth year of Zedekiah king of Judah, in the tenth month, Nebuchadnezzar king of Babylon marched against Jerusalem with his entire army and laid siege to the city."
+    }
+   ]
+  },
+  {
+   "id": "bjer39_02",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And on the ninth day of the fourth month of Zedekiah’s eleventh year, the city was breached."
+    }
+   ]
+  },
+  {
+   "id": "bjer39_08",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The Chaldeans set fire to the palace of the king and to the houses of the people, and they broke down the walls of Jerusalem."
+    }
+   ]
+  },
+  {
+   "id": "bjer39_11",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Nebuchadnezzar king of Babylon had given orders about Jeremiah through Nebuzaradan captain of the guard, saying,"
+    }
+   ]
+  },
+  {
+   "id": "bjer39_12",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NN",
+     "text": "Take him, look after him, and do not let any harm come to him; do for him whatever he says."
+    }
+   ]
+  },
+  {
+   "id": "bjer39_14",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "had Jeremiah brought from the courtyard of the guard, and they turned him over to Gedaliah son of Ahikam, the son of Shaphan, to take him home. So Jeremiah remained among his own people."
+    }
+   ]
+  },
+  {
+   "id": "bjer39_15",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And while Jeremiah had been confined in the courtyard of the guard, the word of the LORD had come to him:"
+    }
+   ]
+  },
+  {
+   "id": "bjer39_16",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Go and tell Ebed-melech the Cushite that this is what the LORD of Hosts, the God of Israel, says: ‘I am about to fulfill My words against this city for harm and not for good, and on that day they will be fulfilled before your eyes."
+    }
+   ]
+  },
+  {
+   "id": "bjer39_18",
+   "ref": {
+    "book": "JER",
+    "ch": 39,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "For I will surely rescue you so that you do not fall by the sword. Because you have trusted in Me, you will escape with your life like a spoil of war, declares the LORD.’"
+    }
+   ],
+   "pause": 2.4
+  },
+  {
+   "id": "bjer40_02",
+   "ref": {
+    "book": "JER",
+    "ch": 40,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The captain of the guard found Jeremiah and said to him,"
+    },
+    {
+     "sp": "NZ",
+     "text": "The LORD your God decreed this disaster on this place,"
+    }
+   ]
+  },
+  {
+   "id": "bjer40_04",
+   "ref": {
+    "book": "JER",
+    "ch": 40,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NZ",
+     "text": "But now, behold, I am freeing you today from the chains that were on your wrists. If it pleases you to come with me to Babylon, then come, and I will take care of you. But if it seems wrong to you to come with me to Babylon, go no farther. Look, the whole land is before you. Wherever it seems good and right to you, go there."
+    }
+   ]
+  },
+  {
+   "id": "bjer40_06",
+   "ref": {
+    "book": "JER",
+    "ch": 40,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Jeremiah went to Gedaliah son of Ahikam at Mizpah and stayed with him among the people who were left in the land."
+    }
+   ]
+  },
+  {
+   "id": "bjer42_01",
+   "ref": {
+    "book": "JER",
+    "ch": 42,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then all the commanders of the forces, along with Johanan son of Kareah, Jezaniah son of Hoshaiah, and all the people from the least to the greatest, approached"
+    }
+   ]
+  },
+  {
+   "id": "bjer42_02",
+   "ref": {
+    "book": "JER",
+    "ch": 42,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jeremiah the prophet and said,"
+    },
+    {
+     "sp": "PE",
+     "text": "May our petition come before you; pray to the LORD your God on behalf of this entire remnant. For few of us remain of the many, as you can see with your own eyes."
+    }
+   ]
+  },
+  {
+   "id": "bjer42_03",
+   "ref": {
+    "book": "JER",
+    "ch": 42,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PE",
+     "text": "Pray that the LORD your God will tell us the way we should walk and the thing we should do."
+    }
+   ]
+  },
+  {
+   "id": "bjer42_07",
+   "ref": {
+    "book": "JER",
+    "ch": 42,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After ten days the word of the LORD came to Jeremiah,"
+    }
+   ]
+  },
+  {
+   "id": "bjer42_08",
+   "ref": {
+    "book": "JER",
+    "ch": 42,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and he summoned Johanan son of Kareah, all the commanders of the forces who were with him, and all the people from the least to the greatest."
+    }
+   ]
+  },
+  {
+   "id": "bjer42_10",
+   "ref": {
+    "book": "JER",
+    "ch": 42,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "‘If you will indeed stay in this land, then I will build you up and not tear you down; I will plant you and not uproot you, for I will relent of the disaster I have brought upon you."
+    }
+   ]
+  },
+  {
+   "id": "bjer42_11",
+   "ref": {
+    "book": "JER",
+    "ch": 42,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Do not be afraid of the king of Babylon, whom you now fear; do not be afraid of him, declares the LORD, for I am with you to save you and deliver you from him."
+    }
+   ]
+  },
+  {
+   "id": "bjer43_02",
+   "ref": {
+    "book": "JER",
+    "ch": 43,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Azariah son of Hoshaiah, Johanan son of Kareah, and all the arrogant men said to Jeremiah,"
+    },
+    {
+     "sp": "JH",
+     "text": "You are lying! The LORD our God has not sent you to say, ‘You must not go to Egypt to reside there.’"
+    }
+   ]
+  },
+  {
+   "id": "bjer43_04",
+   "ref": {
+    "book": "JER",
+    "ch": 43,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Johanan son of Kareah and all the commanders of the forces disobeyed the command of the LORD to stay in the land of Judah."
+    }
+   ]
+  },
+  {
+   "id": "bjer43_05",
+   "ref": {
+    "book": "JER",
+    "ch": 43,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Instead, Johanan son of Kareah and all the commanders of the forces took the whole remnant of Judah, those who had returned to the land of Judah from all the nations to which they had been scattered,"
+    }
+   ]
+  },
+  {
+   "id": "bjer43_07",
+   "ref": {
+    "book": "JER",
+    "ch": 43,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they entered the land of Egypt because they did not obey the voice of the LORD, and they went as far as Tahpanhes."
+    }
+   ],
+   "pause": 2.4
+  },
+  {
+   "id": "bjer51_59",
+   "ref": {
+    "book": "JER",
+    "ch": 51,
+    "v": [
+     59,
+     59
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "This is the message that Jeremiah the prophet gave to the quartermaster Seraiah son of Neriah, the son of Mahseiah, when he went to Babylon with King Zedekiah of Judah in the fourth year of Zedekiah’s reign."
+    }
+   ]
+  },
+  {
+   "id": "bjer51_61",
+   "ref": {
+    "book": "JER",
+    "ch": 51,
+    "v": [
+     61,
+     61
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Jeremiah said to Seraiah,"
+    },
+    {
+     "sp": "JR",
+     "text": "When you get to Babylon, see that you read all these words aloud,"
+    }
+   ]
+  },
+  {
+   "id": "bjer51_63",
+   "ref": {
+    "book": "JER",
+    "ch": 51,
+    "v": [
+     63,
+     63
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "When you finish reading this scroll, tie a stone to it and cast it into the Euphrates."
+    }
+   ]
+  },
+  {
+   "id": "bjer51_64",
+   "ref": {
+    "book": "JER",
+    "ch": 51,
+    "v": [
+     64,
+     64
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "Then you are to say, ‘In the same way Babylon will sink and never rise again, because of the disaster I will bring upon her. And her people will grow weary.’"
+    },
+    {
+     "sp": "N",
+     "text": "Here end the words of Jeremiah."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-EBED-MELECH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {EBED}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The whole head and the feet are in the picture. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from the top of {WALLJ}: far below a great Babylonian army with tents, horses and wagons breaks camp and draws off toward the east in clouds of dust. Very wide view."
+  },
+  {
+   "id": "A11b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "On {WALLJ}, {GUARDJ}, throw up their arms and embrace one another, cheering. Morning light. Medium-wide view."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JEREMIAH_O}, a small bundle over his shoulder, walks alone through a busy street of Jerusalem toward {GATEB}. {ONE} in the foreground. Seen from behind. Wide view."
+  },
+  {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In the opening of {GATEB}, {IRIJAH}, grips {JEREMIAH_O}, hard by the arm and shouts at him; the bundle has fallen to the ground. {TWO}. {GRAVE}. Medium view, from the side."
+  },
+  {
+   "id": "A13b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, shaking his head, startled and hurt, looking at someone on the right. {ONE}. {NOHALO}. Pale golden stone wall behind him."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In a stone hall {OFFICS}, stand round {JEREMIAH_O}, who has sunk to his knees with bowed head, and rage at him, one with a lifted staff. Exactly five people. {NOBLOOD}. {INNERP}. Medium-wide view."
+  },
+  {
+   "id": "A15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a heavy wooden door with iron bands falls shut in a dark stone wall, two hands push the thick wooden bar across it. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JEREMIAH_O}, sits on the ground in {DUNG}, his arms round his knees, one single thin ray of light on the wall. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "A17a",
+   "tag": "T",
+   "refs": [
+    "ZEDEK_32",
+    "JEREMIAH_O"
+   ],
+   "prompt": "Night. In a small palace chamber {ZEDEK_32}, bends anxiously toward {JEREMIAH_O}, who stands before him pale and dusty; one small, flat clay lamp on a low table. {TWO}. {INNERP}. Medium view, from the side."
+  },
+  {
+   "id": "A17b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, by lamplight, answering quietly and without fear. {ONE}. {NOHALO}. {ROOMBG}."
+  },
+  {
+   "id": "A18a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "ZEDEK_32"
+   ],
+   "prompt": "{JEREMIAH_O}, holds out both thin, chafed wrists before {ZEDEK_32}, who looks aside, ashamed. {TWO}. {NOBLOOD}. {INNERP}. Medium view, from the side."
+  },
+  {
+   "id": "A20a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "ZEDEK_32"
+   ],
+   "prompt": "{JEREMIAH_O}, kneels before the seated {ZEDEK_32}, and pleads for his life with folded hands. {TWO}. {INNERP}. Medium-wide view, from the side."
+  },
+  {
+   "id": "A20b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Painted as something feared: a dark, vaulted cell, a clay bowl overturned on the wet stones, an empty heap of straw. {NOPEOPLE}. Close view."
+  },
+  {
+   "id": "A21a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JEREMIAH_O}, sits against the wall in {GCOURT}, in daylight and takes one small, round loaf of bread from the hand of a guard in a brown tunic. {TWO}. Medium-wide view."
+  },
+  {
+   "id": "A21b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A narrow street of bakers: cold clay ovens with open, dark mouths, an empty wooden board, two or three last small loaves. {NOPEOPLE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{OFFICS}, stand close together in a doorway and listen with angry faces to someone outside. {FOUR}: four men. {GRAVE}. Medium view."
+  },
+  {
+   "id": "B02a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {GCOURT}, {JEREMIAH_O}, stands on a stone step and speaks with lifted hand to {JUDAH}, who crowd at a low wooden gate and listen, thin and frightened. {NOHALO}. Wide view."
+  },
+  {
+   "id": "B02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SIEGE}. In the middle on its hill {JERU}, under a dark, smoky sky. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [
+    "ZEDEK_32"
+   ],
+   "prompt": "In a palace hall {OFFICS}, stand before {ZEDEK_32}, who sits on a plain throne, and press him, one pointing back toward the door. Exactly five people. {INNERP}. Medium-wide view, from the side."
+  },
+  {
+   "id": "B04b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of one official of Judah of about fifty in a dark-red robe with a wound head cloth, speaking with hard, narrow eyes. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [
+    "ZEDEK_32"
+   ],
+   "prompt": "Close view of {ZEDEK_32}, helpless, lifting both empty hands, his eyes turned away. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "B06a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {GCOURT}, four men in brown and grey tunics let {JEREMIAH_O}, down on ropes into a round, dark opening in the ground; only his head and shoulders are still seen. Exactly five people. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "B06b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{CIST}. {JEREMIAH_O}, stands up to his knees in the mud, small, his face lifted to the light high above. {ONE}. {NOHALO}. Wide view, from the side."
+  },
+  {
+   "id": "B06c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two bare feet of a man sink deep into thick, dark, wet mud. Only the legs and the hem of a grey-brown tunic are seen."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "In a palace passage {EBED}, stops, a water jug in his hand, and listens in dismay to a whispering servant girl. {TWO}. {INNERP}. Medium view."
+  },
+  {
+   "id": "B07b",
+   "tag": "T",
+   "refs": [
+    "ZEDEK_32"
+   ],
+   "prompt": "{ZEDEK_32}, sits on a plain chair in the shade of {GATEB}, two {GUARDJ}, behind him, and people wait before him. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "B08a",
+   "tag": "T",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "{EBED}, strides alone with long steps through a street of Jerusalem in bright noon light, his white robe flying, his face resolute. {ONE}. Medium-wide view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [
+    "EBED",
+    "ZEDEK_32"
+   ],
+   "prompt": "{EBED}, stands upright before {ZEDEK_32}, who sits on a chair at a stone gate, and speaks boldly, one hand stretched out. {TWO}. {NOHALO}. Medium view, from the side."
+  },
+  {
+   "id": "B09b",
+   "tag": "T",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "Close view of {EBED}, speaking with burning compassion. {ONE}. {NOHALO}. Pale golden stone wall behind him."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [
+    "ZEDEK_32"
+   ],
+   "prompt": "Close view of {ZEDEK_32}, lifting his head, for once decided, one hand raised to give an order. {ONE}. Pale golden stone wall behind him."
+  },
+  {
+   "id": "B11a",
+   "tag": "T",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "In a dim storeroom {EBED}, gathers old rags and worn-out clothes from a heap into his arms. {ONE}. {ROOMBG}. Medium view."
+  },
+  {
+   "id": "B11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from the bottom of a deep, dark cistern: high above in the small, round, bright opening the head and shoulders of a man bend over, and a bundle of rags comes down on a rope. View straight up."
+  },
+  {
+   "id": "B12a",
+   "tag": "T",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "Close view of {EBED}, who kneels at the edge of a dark, round opening in the ground, bends over it and calls down gently, a rope in his hands. {ONE}. {GCOURT}."
+  },
+  {
+   "id": "B12b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{CIST}. {JEREMIAH_O}, muddy, pushes thick, old rags under his arms and lays a rope round his chest. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B13a",
+   "tag": "T",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "In {GCOURT}, many strong men in brown and cream tunics, {EBED}, first of all, pull together on a long rope that runs down into a round opening in the ground. Seen from the side. Wide view."
+  },
+  {
+   "id": "B13b",
+   "tag": "T",
+   "refs": [
+    "EBED",
+    "JEREMIAH_O"
+   ],
+   "prompt": "{EBED}, lifts {JEREMIAH_O}, covered with dark mud, out of a round opening in the ground with both arms into bright daylight. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B14a",
+   "tag": "T",
+   "refs": [
+    "ZEDEK_32",
+    "JEREMIAH_O"
+   ],
+   "prompt": "In a narrow, dim stone passage {ZEDEK_32}, in a dark cloak, one finger at his lips, stands close before {JEREMIAH_O}. {TWO}. {INNERP}. Medium view, from the side."
+  },
+  {
+   "id": "B14b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, listening, tired and wary, his head a little bent. {ONE}. {NOHALO}. {ROOMBG}."
+  },
+  {
+   "id": "B17a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "ZEDEK_32"
+   ],
+   "prompt": "{JEREMIAH_O}, speaks urgently to {ZEDEK_32}, one hand on the king's arm. {TWO}. {INNERP}. Medium view, from the side."
+  },
+  {
+   "id": "B17b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Painted as something that could be, in soft, pale morning light: the gate of an unharmed city of pale golden stone stands open, and a small man in a violet robe walks out alone with empty, open hands toward a waiting army. {NOBLOOD}. Very wide view."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as a warning: {JERU}, stands in flames in the night. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "B18b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, warning, his eyes full of sorrow. {ONE}. {NOHALO}. {ROOMBG}."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [
+    "ZEDEK_32"
+   ],
+   "prompt": "Close view of {ZEDEK_32}, full of fear, biting his lip, his fingers at his throat. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, pleading, compassion in his deep eyes. {ONE}. {NOHALO}. {ROOMBG}."
+  },
+  {
+   "id": "B28a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Evening. {JEREMIAH_O}, sits alone in {GCOURT}, and looks up to a square of red sky, against which smoke drifts. {ONE}. {NOHALO}. Wide view, from above."
+  },
+  {
+   "id": "C11a",
+   "tag": "T",
+   "refs": [
+    "NEBUZAR"
+   ],
+   "prompt": "In a great tent {NEBUZAR}, stands at attention before a king in a rich robe, who is seen only from behind on a high chair, and receives an order. {TWO}. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "C12a",
+   "tag": "T",
+   "refs": [
+    "NEBUZAR",
+    "JEREMIAH_O"
+   ],
+   "prompt": "{NEBUZAR}, followed by two {BABSOL}, comes through a smoking, broken gateway into a small courtyard, where {JEREMIAH_O}, sits on the ground and looks up. {FOUR}. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "C14a",
+   "tag": "T",
+   "refs": [
+    "GEDALIAH",
+    "JEREMIAH_O"
+   ],
+   "prompt": "{GEDALIAH}, lays his own olive-green mantle round the shoulders of {JEREMIAH_O}, and leads him out through a broken gate. {TWO}. Morning light. Medium view."
+  },
+  {
+   "id": "C15a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Painted as a memory: at night in {GCOURT}, {JEREMIAH_O}, lifts his head and listens to a soft light from above. {ONE}. {FORMLESS}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C16a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "EBED"
+   ],
+   "prompt": "At the low wooden gate of a courtyard {JEREMIAH_O}, speaks to {EBED}, who listens gravely, his hand on his heart. {TWO}. {NOHALO}. Night, faint light. Medium view, from the side."
+  },
+  {
+   "id": "C16b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Black smoke and red firelight stand over the roofs of a city of pale stone at night. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "C18a",
+   "tag": "I",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "In the grey morning after the fire {EBED}, walks unharmed out of a smoke-blackened gate into the open land, the first sun on his face. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "C18b",
+   "tag": "I",
+   "refs": [
+    "EBED"
+   ],
+   "prompt": "Close view of {EBED}, tears of thanks in his eyes, looking up. {ONE}. {NOHALO}. Pale morning sky behind him."
+  },
+  {
+   "id": "D02a",
+   "tag": "T",
+   "refs": [
+    "NEBUZAR",
+    "JEREMIAH_O"
+   ],
+   "prompt": "Among a long line of {EXILESJ}, bound with ropes, {NEBUZAR}, stops before {JEREMIAH_O}, whose wrists are chained, and speaks to him. {GRAVE}. Medium-wide view, from the side."
+  },
+  {
+   "id": "D04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a soldier's strong hands open a heavy bronze shackle on the thin wrist of an old man. {HANDS}: exactly three hands. {NOBLOOD}."
+  },
+  {
+   "id": "D04b",
+   "tag": "T",
+   "refs": [
+    "NEBUZAR",
+    "JEREMIAH_O"
+   ],
+   "prompt": "{NEBUZAR}, stands beside {JEREMIAH_O}, on a hill and points with a wide gesture over the empty land. {TWO}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "D04c",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Where two roads part: on the left a long column of captives disappears in dust toward the east, on the right a narrow path leads back into bare hills; {JEREMIAH_O}, stands between, seen from behind. {NOHALO}. Very wide view."
+  },
+  {
+   "id": "D06a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "GEDALIAH"
+   ],
+   "prompt": "{JEREMIAH_O}, comes on foot to the gate of {MIZPAH}, and {GEDALIAH}, comes out to meet him with open arms; some poor people of Judah stand by. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E01a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "At a caravan camp under a few trees {JOHANAN}, with {COMM}, and behind them {JUDAH}, old and young with bundles, comes up to {JEREMIAH_O}, who sits on a stone. {NOHALO}. Wide view."
+  },
+  {
+   "id": "E02a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JOHANAN}, kneels before {JEREMIAH_O}, and pleads with folded hands; many ragged people stand behind him. {NOHALO}. Medium view, from the side."
+  },
+  {
+   "id": "E02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the faces of a tired mother, a small child and an old man, hollow-cheeked, looking hopefully at someone on the left. {THREE}. Dusty light."
+  },
+  {
+   "id": "E03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A fork in a sandy road at dusk: one way leads back to dark hills, the other to a far, flat, hazy land with palm trees. {EMPTY}. Wide view."
+  },
+  {
+   "id": "E07a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JEREMIAH_O}, kneels alone on a hill at night under the stars, his face in his hands, waiting. {ONE}. {NOHALO}. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "E08a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JEREMIAH_O}, stands on a rock and calls with a lifted arm; {JUDAH}, come running from their tents. {NOHALO}. Morning light. Wide view."
+  },
+  {
+   "id": "E10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as a promise, in clear morning light: a ruined house of pale stone is being built up again by a family, and beside it a woman plants a young vine in dark earth. Medium-wide view."
+  },
+  {
+   "id": "E10b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two old hands press the earth firmly round a small, green olive seedling. {HANDS}: exactly two hands. Warm light."
+  },
+  {
+   "id": "E11a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, speaking with great urgency and kindness. {ONE}. {NOHALO}. Pale sky behind him."
+  },
+  {
+   "id": "E11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as a promise: people of Judah of every age sleep peacefully by a small fire under the open sky, and one watchman leans on his staff. {NOHALO}. No soldiers. Wide view."
+  },
+  {
+   "id": "F02a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JOHANAN}, and four {COMM}, shout at {JEREMIAH_O}, their faces dark with anger, one shaking his fist; {JEREMIAH_O}, stands silent. {NOHALO}. Medium-wide view, from the side."
+  },
+  {
+   "id": "F02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {JOHANAN}, his lips curled in scorn, pointing at someone on the left. {ONE}. Dusty light."
+  },
+  {
+   "id": "F04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{JOHANAN}, on a donkey, turns his back on a green hill country and gives the sign to set out toward the south. Behind him {COMM}. {GRAVE}. Wide view."
+  },
+  {
+   "id": "F05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long, tired procession of {JUDAH}, with donkeys, bundles and small children winds southward through sand dunes. Very wide view, from above."
+  },
+  {
+   "id": "F05b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "BARUCH"
+   ],
+   "prompt": "Among the walking people {JEREMIAH_O}, and {BARUCH}, are led along by two armed men, looking back. {FOUR}. {NOHALO}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "F07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, the people of Judah stand before a border town of Egypt: a long, flat fortress of tan mud brick with slanting walls at a broad, brown river arm with palms. {NOWRITE}, no statues, no pyramids. Very wide view."
+  },
+  {
+   "id": "F07b",
+   "tag": "I",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JEREMIAH_O}, stands alone on a brick pavement before a tan mud-brick wall in glaring light, his mantle drawn close round him, and looks at the ground. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "G59a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Painted as a memory: {JEREMIAH_O}, on the left lays {SCROLLB}, into the hands of {SERAIAH}, on the right, before a loaded donkey. {TWO}. {NOWRITE}. {NOHALO}. Medium view, from the side."
+  },
+  {
+   "id": "G59b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as a memory: a royal travelling party with horses, donkeys and tents moves over a wide, flat, brown land along a great river. Very wide view."
+  },
+  {
+   "id": "G61a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SERAIAH}, stands on the bank of a broad river, opposite {BABYLON}, and reads aloud from {SCROLLB}. {ONE}. {NOWRITE}. Wide view, from behind and the side."
+  },
+  {
+   "id": "G63a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a man's two hands tie a heavy grey stone with cord to a rolled-up leather scroll. {HANDS}: exactly two hands. {NOWRITE}."
+  },
+  {
+   "id": "G63b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SERAIAH}, on the river bank throws a scroll with a stone tied to it in a high arc out over the brown water of a wide river. {ONE}. {NOWRITE}. Evening light. Medium-wide view."
+  },
+  {
+   "id": "G64a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Rings spread on the dark, brown, still surface of a great river, where something has just sunk; the huge walls of a city are mirrored upside down in the water and break apart in the rings. {NOPEOPLE}. Close, low view."
+  },
+  {
+   "id": "G64b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as something that has not yet happened: the enormous walls of Babylon lie broken down, half buried in sand, an empty waste under a red evening sky. {EMPTY}. Very wide view."
+  }
+ ],
+ "clips": [],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Out of the Cistern",
+ "card_notes": [
+  "Every spoken word is Scripture: selected verses of Jeremiah 37 to 43 and 51.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: selected, whole verses of Jeremiah: 37:11-13, 15-18, 20-21; 38:1-2, 4-14, 17-20, 28; 39:1-2, 8, 11-12, 14-16, 18; 40:2, 4, 6; 42:1-3, 7-8, 10-11; 43:2, 4-5, 7; 51:59, 61, 63-64. Every word verbatim BSB, one beat per verse. Left out: the verses between, chapters 41 (told in s06e05c from 2 Kings 25), 44-50 and 52. Nothing is summed up.",
+  "Speakers: N narrator, JR Jeremiah (also where he hands on the words of the LORD in 38:2, 17-18), G the LORD (39:16-18, 42:10-11), IR Irijah, ZE Zedekiah, OF the officials, EB Ebed-melech, NN Nebuchadnezzar, NZ Nebuzaradan, PE the people, JH Johanan and the others (43:2).",
+  "The scroll for Babylon (51:59-64) belongs to the fourth year of Zedekiah, before these events; it stands at the end because the book itself closes Jeremiah's words with it ('Here end the words of Jeremiah').",
+  "Still ids: A = 37, B = 38, C = 39, D = 40, E = 42, F = 43, G = 51, then verse and letter; R = borrowed from s06e05c. T from the text, I inferred. layout.json is written by this script.",
+  "New sheet: REF-EBED-MELECH (from Cush, 38:7; the rest I). Jeremiah and Baruch are the sheets of s06e05e, Zedekiah, Nebuzaradan and Gedaliah those of s06e05c.",
+  "37:15 the beating is a lifted staff, no blow. 39:6-7 is not spoken here (told in s06e05c). Whether the two imprisonments of chapters 37 and 38 are one is not decided; they are told in the order of the text."
+ ],
+ "reuse": [
+  {
+   "id": "R3901a",
+   "ch": 39,
+   "v": 1,
+   "unit": "s06e05c",
+   "still": "A01a",
+   "take": 1,
+   "clip": "V-A01a",
+   "tag": "T",
+   "shows": "NEBUCH, rides in a two-wheeled chariot at the head of an immense army of BABSOL, over a ridge, and JERU, lies before him in the winter light"
+  },
+  {
+   "id": "R3901b",
+   "ch": 39,
+   "v": 1,
+   "unit": "s06e05c",
+   "still": "A01b",
+   "take": 1,
+   "clip": null,
+   "tag": "T",
+   "shows": "SIEGE. In the middle on its hill JERU. Dusk. EMPTY. Very wide view."
+  },
+  {
+   "id": "R3902a",
+   "ch": 39,
+   "v": 2,
+   "unit": "s06e05c",
+   "still": "A04a",
+   "take": 1,
+   "clip": "V-A04a",
+   "tag": "T",
+   "shows": "Night: a wide breach has been broken in WALLJ, and through dust and torchlight BABSOL, climb over the rubble into the city. Medium-wide view"
+  },
+  {
+   "id": "R3908a",
+   "ch": 39,
+   "v": 8,
+   "unit": "s06e05c",
+   "still": "A09c",
+   "take": 1,
+   "clip": "V-A09c",
+   "tag": "T",
+   "shows": "The whole city of Jerusalem burns on its hill in the night, seen from the Mount of Olives; on the slope in front a few people kneel with tor"
+  },
+  {
+   "id": "R3908b",
+   "ch": 39,
+   "v": 8,
+   "unit": "s06e05c",
+   "still": "A10a",
+   "take": 1,
+   "clip": "V-A10a",
+   "tag": "T",
+   "shows": "BABSOL, lever great stone blocks out of the top of WALLJ, with iron bars, and blocks crash down in dust. Medium-wide view."
+  }
+ ]
+}
