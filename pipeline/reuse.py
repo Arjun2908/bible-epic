@@ -15,9 +15,9 @@ def main():
         want = {}
         for r in ep['reuse']:
             if r['unit'] != unit: continue
-            want[f"stills/{r['still']}_t{r['take']}.jpg"] = f"{out}/stills/{r['id']}_t1.jpg"
-            if r['clip']: want[f"clips/{r['clip']}.mp4"] = f"{out}/clips/V-{r['id']}.mp4"
-        want = {k: v for k, v in want.items() if not (os.path.exists(v) and os.path.getsize(v))}
+            want.setdefault(f"stills/{r['still']}_t{r['take']}.jpg", []).append(f"{out}/stills/{r['id']}_t1.jpg")      # a list: one picture may be borrowed twice
+            if r['clip']: want.setdefault(f"clips/{r['clip']}.mp4", []).append(f"{out}/clips/V-{r['id']}.mp4")
+        want = {k: v for k, v in want.items() if not all(os.path.exists(x) and os.path.getsize(x) for x in v)}
         for asset in json.loads(gh(f'repos/{REPO}/releases/tags/{unit}'))['assets'] if want else []:
             if not asset['name'].endswith('.zip') or not want: continue
             if asset['name'] == 'media.zip' and not any(k.startswith('stills/') for k in want): continue
@@ -30,7 +30,9 @@ def main():
                 else: raise SystemExit(f"could not download {unit} {asset['name']}")
                 with zipfile.ZipFile(z) as f:
                     for n in f.namelist():
-                        if n in want: open(want.pop(n), 'wb').write(f.read(n))
+                        if n in want:
+                            data = f.read(n)
+                            for x in want.pop(n): open(x, 'wb').write(data)
         missing += [f'{unit}: {k}' for k in want]; print(unit, 'done', flush=True)
     for r in ep.get('reuse', []):
         ep['stills'].append({'id': r['id'], 'tag': r['tag'], 'refs': [], 'prompt': f"(borrowed from {r['unit']} {r['still']})"}); ep['selects'][r['id']] = 1
