@@ -169,5 +169,8 @@ style = j['style'].replace('The land of Canaan in the time of the judges, more t
 assert 'eighth century' in style
 finish(ID, "Should I Not Care About Nineveh?", "Jonah 1-4", C, B, VO, NOTES, ["Every spoken word is Scripture: the Book of Jonah, complete.", "The imagery is artistic interpretation."], style, takes=2)
 have = {x['id'] for x in author._beats}; assert set(ORDER) == have, set(ORDER) ^ have
+J = lambda n: json.load(open(f'episodes/{ID}/{n}')); SKIP = ['B02a', 'B09b', 'D06c']      # not painted yet: left out of the film until their takes are in selects.json
+CYC = [['slow push-in', 'pan'], ['pan left', 'pull back'], ['pull back', 'slow push-in'], ['pan', 'slow push-in'], ['slow push-in', 'pan left']]
+MV = {i: CYC[n % 5] for n, i in enumerate(i for o in ORDER.values() for i in o)}      # camera moves wherever a picture has no clip
 cut = json.load(open(f'episodes/{ID}/cuts.json')) if os.path.exists(f'episodes/{ID}/cuts.json') else {}
-json.dump({"letters": {}, "beat_of": {i: k for k, o in ORDER.items() for i in o}, "min_shot": 3.0, "cut": cut, "cues": {"tension": ["A04a", "A15a"], "swell": ["B09a", "B10b"], "strike": "A15b", "resolve": "C10a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
+json.dump({"letters": {}, "beat_of": {i: k for k, o in ORDER.items() for i in o}, "min_shot": 2.8, "max": 6, "motion": MV, "skip": [i for i in SKIP if i not in J('selects.json')], "cut": cut, "cues": {"tension": ["A04a", "A15a"], "swell": ["B09a", "B10b"], "strike": "A15b", "resolve": "C10a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

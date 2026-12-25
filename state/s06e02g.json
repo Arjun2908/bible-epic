@@ -1,12 +1,13 @@
 {
  "id": "s06e02g",
- "status": "selected",
+ "status": "blocked",
  "claimed_at": "2026-12-25T18:02:48+00:00",
  "images": 222,
  "clip_seconds": 0,
- "next_step": "stills redo B02a,B09b,D06c, then lite clips batch 1 (chapters 1-2) and batch 2 (3-4); check 5 moments of each; bank; layreuse.sh; film",
+ "next_step": "blocked: xAI 403 permission-denied (credits or monthly limit), since 25 Dec 2026 19:03 UTC, see the top of STATE.md. 93 paintings + 6 sheets are chosen, 77 clip motions are written (motions.json), no clip exists. A provisional film from the paintings is laid out and dispatched. When xAI works: (1) mode=stills only=B02a,B09b,D06c WITHOUT redo (their old takes are gone), choose them in selects.json; (2) mode=clips in two batches (chapter 1 = V-A.., then B, C, D), check five moments of each, put cuts in cuts.json; (3) run build_episode.py, autoshots.py, gate; status banked; assemble again. If no more credits are bought: set status banked, the film from paintings is complete as it is.",
  "notes": "Jonah complete: 48 beats, 1224 words, 96 stills + 6 sheets.",
- "updated_at": "2026-12-25T18:54:03+00:00",
+ "updated_at": "2026-12-25T19:12:06+00:00",
  "art_mode": "lite",
- "claim": "932f951b"
+ "claim": "932f951b",
+ "cost_usd": 16.58
 }
