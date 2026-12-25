@@ -1,22 +1,288 @@
 {
- "letters": {
-  "A": "b2ki23_",
-  "B": "b2ki24_"
- },
- "beat_of": {
-  "R2316a": "b2ki23_16",
-  "R2317a": "b2ki23_17"
+ "max": 6,
+ "anchor": false,
+ "skip": [
+  "A01a",
+  "A02a",
+  "A02b",
+  "A02c",
+  "A02d",
+  "A03a",
+  "A03b",
+  "A03c",
+  "A03d",
+  "A04a",
+  "A04b",
+  "A04c",
+  "A04d",
+  "A06a",
+  "A06b",
+  "A06c",
+  "A10a",
+  "A10b",
+  "A11a",
+  "A11b",
+  "A14a",
+  "A14b",
+  "A15a",
+  "A15b",
+  "A16a",
+  "A16b",
+  "A16c",
+  "A17a",
+  "A17b",
+  "A18a",
+  "A18b",
+  "A21a",
+  "A22a",
+  "A22b",
+  "A22c",
+  "A23a",
+  "A25a",
+  "A25b",
+  "A26a",
+  "A26b",
+  "A27a",
+  "A27b",
+  "A29a",
+  "A29b",
+  "A29c",
+  "A30a",
+  "A30b",
+  "A30c",
+  "A34a",
+  "A34b",
+  "B01a",
+  "B01b",
+  "B01c",
+  "B02a",
+  "B02b",
+  "B03a",
+  "B03b",
+  "B06a",
+  "B10a",
+  "B10b",
+  "B11a",
+  "B12a",
+  "B12b",
+  "B12c",
+  "B13a",
+  "B13b",
+  "B13c",
+  "B14a",
+  "B14b",
+  "B14c",
+  "B15a",
+  "B15b",
+  "B17a",
+  "B20a",
+  "B20b",
+  "B20c",
+  "PHILB",
+  "PHILF",
+  "PJCHB",
+  "PJCHF",
+  "PJKMB",
+  "PJKMF",
+  "PJOSB",
+  "PJOSF",
+  "PNEBB",
+  "PNEBF",
+  "PNECB",
+  "PNECF",
+  "REF-JEHOIACHIN",
+  "REF-JEHOIAKIM",
+  "REF-NEBUCHADNEZZAR",
+  "REF-PHARAOH-NECO",
+  "REF-ZEDEKIAH-KING",
+  "X03e02bL06bt1",
+  "X06e01aB02at1",
+  "X06e01aB02ct1",
+  "X06e01bA25at2",
+  "X06e02dA24bt1",
+  "X06e05aE03at2",
+  "X06e05aF03at1",
+  "X06e05cA01bt1",
+  "X06e05cC16bt1",
+  "XOA03ct2",
+  "XOA04bt2",
+  "XOA11at2",
+  "XOA14at2",
+  "XOA17bt2",
+  "XOB02at2",
+  "XOB10at2",
+  "XOB14at2"
+ ],
+ "again": {
+  "b2ki23_01": [
+   "PJOSB",
+   "X06e05aF03at1"
+  ],
+  "b2ki23_02": [
+   "A02a",
+   "A02c",
+   "PJOSF",
+   "A02d"
+  ],
+  "b2ki23_03": [
+   "PJOSB",
+   "A03c",
+   "PJOSF",
+   "A03d"
+  ],
+  "b2ki23_04": [
+   "PHILB",
+   "A04d",
+   "A04b",
+   "A04c"
+  ],
+  "b2ki23_06": [
+   "A06a",
+   "XOA04bt2",
+   "A06c"
+  ],
+  "b2ki23_10": [
+   "A10a",
+   "A10b"
+  ],
+  "b2ki23_11": [
+   "A11a",
+   "A11b",
+   "XOA11at2"
+  ],
+  "b2ki23_14": [
+   "A14a",
+   "A14b"
+  ],
+  "b2ki23_15": [
+   "X06e01aB02at1",
+   "A15b",
+   "XOA14at2"
+  ],
+  "b2ki23_16": [
+   "PJOSF",
+   "A16b",
+   "X06e01aB02ct1",
+   "A16c"
+  ],
+  "b2ki23_17": [
+   "PJOSB",
+   "A17b",
+   "X06e01aB02at1"
+  ],
+  "b2ki23_18": [
+   "PJOSF",
+   "XOA17bt2"
+  ],
+  "b2ki23_21": [
+   "PJOSB",
+   "XOA03ct2"
+  ],
+  "b2ki23_22": [
+   "A22b",
+   "X03e02bL06bt1",
+   "A22c"
+  ],
+  "b2ki23_23": [
+   "A23a"
+  ],
+  "b2ki23_25": [
+   "X06e05aE03at2",
+   "A02d",
+   "PJOSF"
+  ],
+  "b2ki23_26": [
+   "A26a",
+   "A26b"
+  ],
+  "b2ki23_27": [
+   "A27a",
+   "A27b",
+   "A27a"
+  ],
+  "b2ki23_29": [
+   "X06e01bA25at2",
+   "PNECF",
+   "PJOSF",
+   "X06e02dA24bt1"
+  ],
+  "b2ki23_30": [
+   "X06e02dA24bt1",
+   "A30b",
+   "A03c",
+   "PHILF"
+  ],
+  "b2ki23_34": [
+   "PNECB",
+   "PJKMB",
+   "A34b"
+  ],
+  "b2ki24_01": [
+   "PNEBB",
+   "XOB10at2",
+   "PJKMF"
+  ],
+  "b2ki24_02": [
+   "B02a",
+   "B02b",
+   "XOB02at2"
+  ],
+  "b2ki24_03": [
+   "B03a",
+   "B03b"
+  ],
+  "b2ki24_06": [
+   "PJKMB",
+   "PJCHB"
+  ],
+  "b2ki24_10": [
+   "B10a",
+   "B10b"
+  ],
+  "b2ki24_11": [
+   "PNEBF",
+   "XOB10at2"
+  ],
+  "b2ki24_12": [
+   "PJCHF",
+   "B10b",
+   "PNEBB"
+  ],
+  "b2ki24_13": [
+   "B13a",
+   "B13b",
+   "B13c"
+  ],
+  "b2ki24_14": [
+   "B14a",
+   "B14b",
+   "B14c"
+  ],
+  "b2ki24_15": [
+   "PJCHB",
+   "XOB14at2",
+   "B15b"
+  ],
+  "b2ki24_17": [
+   "PNEBF",
+   "X06e05cA01bt1"
+  ],
+  "b2ki24_20": [
+   "B03a",
+   "B20b",
+   "X06e05cC16bt1"
+  ]
  },
  "cues": {
   "tension": [
    "B10a",
-   "B12a"
+   "B13a"
   ],
   "swell": [
-   "A22a",
+   "A22b",
    "A23a"
   ],
-  "strike": "A29c",
+  "strike": "X06e02dA24bt1",
   "resolve": "B20b"
  }
 }
