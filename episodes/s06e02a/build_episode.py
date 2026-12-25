@@ -10,7 +10,7 @@ C['JORAM'] = {"name": "Jehoram king of Israel", "ref": "refs/REF-JORAM-ISRAEL.jp
   "desc": "Jehoram son of Ahab, king of Israel, a slim, nervous man of about thirty-five with light olive skin, a narrow, sharp face with hollow cheeks, a long, thin nose and quick, suspicious dark-brown eyes, wavy dark-brown hair to his neck and a thin, pointed dark-brown beard, wearing a narrow, plain gold circlet, an ankle-length robe of dark wine-red wool with a grey fringe and a black leather belt with bronze plates"}
 B = {k: p['blocks'][k] for k in ['HANDS', 'EMPTY', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOHALO', 'NOPEOPLE', 'NOWRITE', 'NOBLOOD', 'FORMLESS', 'SHEETBG', 'ISR', 'GRAVE', 'PALACE', 'PALBG', 'JUDAH', 'HILLBG', 'ANGELB', 'MOUNTBG']}
 B.update({
- "AHAZ": "Ahaziah king of Israel, a pale man of about thirty with light olive skin, a soft, sick face and long, sweaty dark-brown hair and a short beard, a narrow gold circlet beside him",
+ "AHAZ": "Ahaziah king of Israel, a pale, heavy, fleshy man of about thirty with light olive skin, a broad, puffy, sick face with a double chin, close-cropped, sweaty black hair and a short, wide black beard trimmed square",
  "BEDR": "an upper chamber of the palace with plain cream-coloured stone walls and a low wooden bed with dark-red wool covers",
  "MESS": "three messengers, bearded Israelite men in short, dusty brown and grey tunics",
  "SOLDI": "soldiers of Israel, bearded men with olive-brown skin in knee-length tunics of dark-red and brown wool with leather corselets, plain round bronze caps and spears",
@@ -24,7 +24,7 @@ B.update({
  "MESHA": "Mesha king of Moab, a big, thick-set man of about fifty-five with dark olive skin, a square, black-and-grey beard and long black hair bound with a gold band, in a long, wrapped robe of dark blue and ochre stripes",
  "EDOMK": "the king of Edom, a lean, red-brown-skinned man of about fifty with a short, reddish beard, in a long robe of rust-red wool with a plain bronze band round his head",
  "ARMY3": "a very long column of soldiers with spears, pack donkeys and cattle",
- "DESERT": "a burning, waterless desert valley of cracked, red-yellow ground between bare, red cliffs",
+ "DESERT": "a hot, dry, waterless desert valley of cracked, red-yellow ground between bare, red cliffs",
  "MOABS": "soldiers of Moab, black-bearded men with dark olive skin in knee-length tunics of dark blue and ochre with round hide shields and spears, their heads bound with cloth bands, without helmets",
 })
 VO = {"AZ": "am_echo 1", "AN": "am_michael -1", "G": "bm_george -2", "SM": "am_eric", "CA": "am_fenrir -1", "EL": C['ELIJAH']['voice'], "ES": C['ELISHA']['voice'], "SP": "bm_lewis", "CI": "bm_daniel", "BO": "am_puck 3", "JO": C['JORAM']['voice'], "JH": C['JEHOSH']['voice'], "SV": "am_liam", "MO": "am_onyx -1"}
@@ -89,7 +89,7 @@ M('B09b', "Close view of {ELISHA}, asking, humble and earnest, his eyes wet. {ON
 M('B10a', "Close view of {ELIJAH}, thoughtful, his look going past us into the distance, the wind in his hair. {ONE}. {NOHALO}. {MOUNTBG}.", "He speaks slowly, his head still." + LIPS, 1)
 M('B10b', "{ELIJAH}, and {ELISHA}, walk side by side over a dry plain, deep in talk, a bank of dark cloud gathering behind them. {TWO}. {NOHALO}. Seen from the front. Medium-wide view.", "The two walk slowly on, talking quietly." + LIPS, 2)
 M('B11a', "Out of a dark sky {FIRECH}, storms down between two men on a bare plain, tiny in the foreground, who are thrown apart to the left and the right. Exactly two people. Very wide view.", "The horses and the chariot of fire blaze; the two small men stand apart, their arms before their faces.", 2)
-M('B11b', "{FIRECH}, rushes past close to us, sparks and wind round it. No people anywhere. Dynamic, wide view, from the side.", "The fire flickers over the horses and wheels; they gallop on.", 0)
+M('B11b', "{FIRECH}. It rushes past close to us through a dark sky full of sparks and wind and fills the whole picture, seen from the side; exactly two horses. No ground, no people, no onlookers anywhere. Dynamic, wide view.", "The fire flickers over the horses and wheels; they gallop on.", 0)
 M('B11c', "A mighty whirlwind of dark cloud and golden light reaches from the plain up into the sky, and high in it, tiny, seen from behind, a man with a shaggy, dark mantle is carried up. {ONE}. {NOHALO}. Very wide view, from below.", "The cloud turns very slowly; the tiny man rises and stays tiny.", 1)
 M('B12a', "{ELISHA}, stands on the plain with arms stretched up and cries out to the sky, golden light on his face. {ONE}. {NOHALO}. Medium-wide view.", "He cries out, his arms lifted; his feet stay where they are.", 1)
 M('B12b', "Close view of {ELISHA}, on his knees, weeping, as he tears the front of his olive-green tunic at the neck with both hands. {ONE}. {MOUNTBG}. Fully dressed.", "", 1)
@@ -108,7 +108,7 @@ M('B22a', "Clear, fresh water runs from a spring through green gardens with palm
 M('B23a', "{ELISHA_P}, walks alone up a stony hill road beside a dark oak wood; far behind him, before a town gate, a crowd of half-grown youths waves and jeers. {GRAVE} in the foreground. Wide view.", "The man walks slowly on; the far youths wave.")
 M('B23b', "A noisy crowd of half-grown youths of about sixteen in short tunics, mocking, one of them with his hand on his own head. {HILLBG}. Medium view.", "One youth calls out; the others stand still.")
 M('B24a', "{ELISHA_P}, has turned round on the road and looks back, his face dark and grave, one hand lifted. {ONE}. {NOHALO}. Dark oak wood behind him. Medium view.", "He stands still with lifted hand." + SHUT, 1)
-M('B24b', "Two big, brown bears break out of a dark oak wood onto an empty, stony road. {NOPEOPLE}. {NOBLOOD}. Wide view.", "The two bears stand at the edge of the wood and growl; exactly two bears.", 0)
+M('B24b', "Exactly two big, full-grown brown bears of the same size stand side by side at the edge of a dark oak wood on an empty, stony road, their jaws open, growling. No cub. {NOPEOPLE}. {NOBLOOD}. Wide view.", "The two bears stand at the edge of the wood and growl; exactly two bears.", 0)
 M('B24c', "The empty, stony road before a town in dull light, a few sandals and a stick lost in the dust. {NOPEOPLE}. {NOBLOOD}. Wide view.", "", tag='I')
 
 # ===== C: 2 Kings 3, the valley full of water
@@ -118,7 +118,7 @@ M('C04b', "Close view: great, full sacks of white wool are loaded on kneeling do
 M('C05a', "{MESHA}, sits on a plain stone seat and with a hard face breaks a clay tablet over his knee. {ONE}. {NOWRITE}. Medium view.", "", 1, 'I')
 M('C07a', "{JORAM}, and {JEHOSH}, stand facing each other in a stone hall and clasp each other by the forearms. {TWO}. {PALBG}. {GRAVE}. Medium view, from the side.", "The two stand still and look at each other; the man in green speaks quietly." + LIPS, 2)
 M('C07b', "In a wide valley long rows of {SOLDI}, on the left and {JUDAH}, on the right march together toward the south, horses among them. Dust. Very wide view, from above.", "")
-M('C09a', "{ARMY3}, winds through {DESERT}. At its head ride three kings on brown horses, tiny, one in wine-red, one in green, one in rust-red. Very wide view.", "The column moves very slowly on.")
+M('C09a', "{ARMY3}, winds through {DESERT}. At its head ride three kings on brown horses, tiny, one in wine-red, one in green, one in rust-red. A white, empty, hot sky: no fire, no smoke. Very wide view.", "The column moves very slowly on.")
 M('C09b', "Close view: a soldier turns an empty leather water bag upside down over his open hand; not one drop falls. {ONE}. {DESERT}.", "He holds the empty bag; nothing falls out of it.", 1)
 M('C09c', "Exhausted cattle and donkeys lie on cracked, dry ground with hanging heads; soldiers sit beside them in the thin shade of a cliff. {NOBLOOD}. Wide view.", "")
 M('C10a', "{JORAM}, throws up both hands in despair before {JEHOSH}, and {EDOMK}. {THREE}. {DESERT}. Medium-wide view.", "Only the man in wine-red speaks, his hands lifted; the two others stand still." + LIPS, 3)
@@ -131,10 +131,10 @@ M('C15a', "At dusk before a brown tent a white-bearded musician sits on a stone 
 M('C16a', "By torchlight many soldiers dig long ditches with wooden spades and hoes in the dry bottom of a valley. {DESERT}. Wide view.", "")
 M('C17a', "Night. A dry valley full of long, empty, dark ditches lies under a clear, still, starry sky; no wind, no cloud. {NOPEOPLE}. Very wide view.", "")
 M('C18a', "Close view of {ELISHA_P}, speaking with quiet certainty, starlight and the glow of a fire on his face. {ONE}. {NOHALO}. Dark background.", "He speaks quietly, his head still." + LIPS, 1)
-M('C20a', "First light: broad, shining water comes flowing silently from between red cliffs and fills one ditch after another. {NOPEOPLE}. Very wide view.", "The water glides slowly forward along the ditches, flat and calm.", 0)
+M('C20a', "First light in a dry, bare desert valley between red cliffs: broad, shining water comes flowing silently over the cracked, red-yellow ground from the far end of the valley and fills one long, straight, hand-dug ditch after another. No grass, no trees. {NOPEOPLE}. Very wide view, from above.", "The water glides slowly forward along the ditches, flat and calm.", 0)
 M('C20b', "Soldiers, cattle and donkeys kneel and stand side by side at a ditch full of clear water and drink, overjoyed. Morning light. {NOHALO}. Medium-wide view.", "The animals and men drink.")
 M('C22a', "Sunrise over a desert valley: the still water in all the ditches shines blood-red in the red morning sun. {NOPEOPLE}. Very wide view.", "")
-M('C22b', "{MOABS}, stand on a ridge in the first light, shade their eyes with their hands and stare at a red glow in the valley. Medium-wide view.", "The men stand still and stare.")
+M('C22b', "{MOABS}, seen from behind and the side, stand on a ridge at sunrise, shade their eyes with their hands and stare down into a bare valley, where still water in many long ditches mirrors the red morning sky and looks like blood. No fire, no smoke. Medium-wide view.", "The men stand still and stare.")
 M('C23a', "{MOABS}, run shouting down a slope, without order, some throwing away their shields to have their hands free. {NOBLOOD}. Wide view.", "The men run on down the slope.")
 M('C24a', "From behind a low rise before a camp of tents rows of {SOLDI}, stand up all at once with levelled spears; before them {MOABS}, stop in terror. {NOBLOOD}. No fighting. Wide view.", "The rows stand with levelled spears; the men before them stand still.")
 M('C24b', "Seen from far away: a scattered crowd of small figures flees through clouds of dust over the hills of Moab. {NOBLOOD}. No bodies. Very wide view.", "The small figures hurry on, away from us.")

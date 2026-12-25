@@ -54,11 +54,11 @@
   "GRAVE": "Nobody smiles",
   "PALACE": "a hall in the palace of Samaria with plain walls of smooth, dressed cream-coloured stone, small panels of carved ivory, square wooden pillars and a low throne of dark wood inlaid with ivory; no arches, no windows, no round columns",
   "PALBG": "Behind there is only a plain wall of cream-coloured stone, out of focus",
-  "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, in knee-length tunics of cream and brown wool with leather corselets, plain round bronze caps, spears and large rectangular hide shields",
+  "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, bareheaded or with a plain brown cloth band round the hair, in simple, knee-length, long-sleeved tunics of cream, brown and grey wool with cloth belts, with spears and large rectangular shields of brown hide; no helmets, no armour, no metal",
   "HILLBG": "Behind there are only pale limestone hills with olive trees, far off and out of focus: no buildings",
   "ANGELB": "a tall, grave, clean-shaven man without age with short dark hair, in a long, plain, softly shining white robe, without wings and without a halo",
   "MOUNTBG": "The background is only bare red-brown rock, gravel and sky: no tents, no walls, no buildings, no other people",
-  "AHAZ": "Ahaziah king of Israel, a pale man of about thirty with light olive skin, a soft, sick face and long, sweaty dark-brown hair and a short beard, a narrow gold circlet beside him",
+  "AHAZ": "Ahaziah king of Israel, a pale, heavy, fleshy man of about thirty with light olive skin, a broad, puffy, sick face with a double chin, close-cropped, sweaty black hair and a short, wide black beard trimmed square",
   "BEDR": "an upper chamber of the palace with plain cream-coloured stone walls and a low wooden bed with dark-red wool covers",
   "MESS": "three messengers, bearded Israelite men in short, dusty brown and grey tunics",
   "SOLDI": "soldiers of Israel, bearded men with olive-brown skin in knee-length tunics of dark-red and brown wool with leather corselets, plain round bronze caps and spears",
@@ -72,7 +72,7 @@
   "MESHA": "Mesha king of Moab, a big, thick-set man of about fifty-five with dark olive skin, a square, black-and-grey beard and long black hair bound with a gold band, in a long, wrapped robe of dark blue and ochre stripes",
   "EDOMK": "the king of Edom, a lean, red-brown-skinned man of about fifty with a short, reddish beard, in a long robe of rust-red wool with a plain bronze band round his head",
   "ARMY3": "a very long column of soldiers with spears, pack donkeys and cattle",
-  "DESERT": "a burning, waterless desert valley of cracked, red-yellow ground between bare, red cliffs",
+  "DESERT": "a hot, dry, waterless desert valley of cracked, red-yellow ground between bare, red cliffs",
   "MOABS": "soldiers of Moab, black-bearded men with dark olive skin in knee-length tunics of dark blue and ochre with round hide shields and spears, their heads bound with cloth bands, without helmets"
  },
  "voices": {
@@ -1400,7 +1400,7 @@
    "id": "B11b",
    "tag": "T",
    "refs": [],
-   "prompt": "{FIRECH}, rushes past close to us, sparks and wind round it. No people anywhere. Dynamic, wide view, from the side."
+   "prompt": "{FIRECH}. It rushes past close to us through a dark sky full of sparks and wind and fills the whole picture, seen from the side; exactly two horses. No ground, no people, no onlookers anywhere. Dynamic, wide view."
   },
   {
    "id": "B11c",
@@ -1536,7 +1536,7 @@
    "id": "B24b",
    "tag": "T",
    "refs": [],
-   "prompt": "Two big, brown bears break out of a dark oak wood onto an empty, stony road. {NOPEOPLE}. {NOBLOOD}. Wide view."
+   "prompt": "Exactly two big, full-grown brown bears of the same size stand side by side at the edge of a dark oak wood on an empty, stony road, their jaws open, growling. No cub. {NOPEOPLE}. {NOBLOOD}. Wide view."
   },
   {
    "id": "B24c",
@@ -1589,7 +1589,7 @@
    "id": "C09a",
    "tag": "T",
    "refs": [],
-   "prompt": "{ARMY3}, winds through {DESERT}. At its head ride three kings on brown horses, tiny, one in wine-red, one in green, one in rust-red. Very wide view."
+   "prompt": "{ARMY3}, winds through {DESERT}. At its head ride three kings on brown horses, tiny, one in wine-red, one in green, one in rust-red. A white, empty, hot sky: no fire, no smoke. Very wide view."
   },
   {
    "id": "C09b",
@@ -1688,7 +1688,7 @@
    "id": "C20a",
    "tag": "T",
    "refs": [],
-   "prompt": "First light: broad, shining water comes flowing silently from between red cliffs and fills one ditch after another. {NOPEOPLE}. Very wide view."
+   "prompt": "First light in a dry, bare desert valley between red cliffs: broad, shining water comes flowing silently over the cracked, red-yellow ground from the far end of the valley and fills one long, straight, hand-dug ditch after another. No grass, no trees. {NOPEOPLE}. Very wide view, from above."
   },
   {
    "id": "C20b",
@@ -1706,7 +1706,7 @@
    "id": "C22b",
    "tag": "T",
    "refs": [],
-   "prompt": "{MOABS}, stand on a ridge in the first light, shade their eyes with their hands and stare at a red glow in the valley. Medium-wide view."
+   "prompt": "{MOABS}, seen from behind and the side, stand on a ridge at sunrise, shade their eyes with their hands and stare down into a bare valley, where still water in many long ditches mirrors the red morning sky and looks like blood. No fire, no smoke. Medium-wide view."
   },
   {
    "id": "C23a",
@@ -2138,7 +2138,55 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-JORAM-ISRAEL": 1,
+  "A02a": 2,
+  "A03a": 2,
+  "A03b": 1,
+  "A04a": 1,
+  "A04b": 1,
+  "A08b": 2,
+  "A09a": 2,
+  "A09b": 2,
+  "A10a": 1,
+  "A10b": 2,
+  "A10c": 2,
+  "A13a": 1,
+  "A13b": 2,
+  "A14a": 2,
+  "A14b": 1,
+  "A15a": 1,
+  "A17a": 1,
+  "B07a": 2,
+  "B10a": 1,
+  "B11a": 1,
+  "B11c": 1,
+  "B15b": 2,
+  "B19b": 2,
+  "B20a": 2,
+  "B21b": 2,
+  "B22a": 1,
+  "B23b": 2,
+  "B24c": 2,
+  "C04a": 2,
+  "C04b": 2,
+  "C05a": 1,
+  "C07b": 1,
+  "C09b": 1,
+  "C09c": 1,
+  "C16a": 1,
+  "C17a": 2,
+  "C20b": 2,
+  "C22a": 1,
+  "C23a": 2,
+  "C24a": 1,
+  "C24b": 1,
+  "C26a": 1,
+  "C26b": 2,
+  "C27a": 1,
+  "C27b": 1,
+  "C27c": 1
+ },
  "cues": {},
  "card_title": "The Chariot of Fire",
  "card_notes": [
