@@ -17,7 +17,7 @@ def stale(p): return p['id'] not in rel or any(rel[u] > rel[p['id']] for u in p[
 todo = [p['id'] for p in parts if ready(p) and stale(p)]
 if '--summary' in sys.argv:
     print(f"sequences to finish {len(open_seq)}: {' '.join(t['id'] for t in open_seq)}\nfilms missing {len(nofilm)}: {' '.join(nofilm)}\nparts compiled {sum(p['id'] in rel for p in parts)} of {len(parts)}, ready to compile {len(todo)}: {' '.join(todo)}"); sys.exit()
-cand = [('PART', k, 'compile') for k in todo if free('part-' + k)][:1]      # joining is quick, so it goes first
+cand = [('PART', k, 'compile') for k in todo if free('part-' + k) or st('part-' + k).get('status') == 'done'][:1]      # joining is quick, so it goes first
 cand += [('SEQUENCE', t['id'], t['how']) for t in open_seq if free(t['id'])] + [('FILM', u, 'render') for u in nofilm if free('film-' + u) or (st('film-' + u).get('status') == 'done')]
 if not cand: print('NOTHING TO DO' if not open_seq and not nofilm and not todo else 'NOTHING TO CLAIM: the rest is in progress'); sys.exit(1)
 kind, k, how = cand[0]; print(f'{kind} {k} ({how}). See "{kind}" in COMPILE.md')

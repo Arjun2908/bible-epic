@@ -35,6 +35,9 @@ New files `episodes/<id>/`, made only from borrowed pictures plus maps, text car
 ## FILM (render)
 A banked sequence without a film: check its `next_step`, dispatch `assemble.yml` if no run is under way, look at `review/<id>/film_*.jpg`, repair, `--done film-<id>`.
 
+## Sound
+`compile/sound.json` (from `soundcheck.yml`) lists speech level and silent lines for every film. On 25 Dec three Gospel films had no sound at all because two cue times were equal; `mix.py` is fixed and now refuses a silent mix. Checking end frames is not enough: read the sound numbers too.
+
 ## Dropped
 The ids under `dropped` in `compile/finish.json` have no pictures. They stay written in the repo for a later day. Do not work on them.
 
