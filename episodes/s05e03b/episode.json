@@ -1,0 +1,2177 @@
+{
+ "id": "s05e03b",
+ "title": "David the King, part 2 of 5: Abner comes over to David, and Abner’s death",
+ "passage": "2 Samuel 3",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. The hill country of Israel in the early Iron Age, about three thousand years ago: everyone fully dressed in simple garments of wool or linen, undyed or dyed in earth colours, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no modern objects.",
+ "characters": {
+  "DAVID_K": {
+   "name": "David",
+   "ref": "refs/REF-DAVID-KING.jpg",
+   "desc": "David as king, a man of about thirty, of middle height, lean, strong and quick, with a ruddy, sun-flushed complexion, a handsome, open face with bright, clear eyes, dark auburn curly hair to the nape of his neck and a short, neat, dark auburn beard, a plain narrow gold band round his head, wearing an ankle-length long-sleeved robe of fine undyed cream wool with a dark-blue woven border, a wide brown leather belt, a long dark-blue wool mantle fastened at his right shoulder with a plain gold pin, and leather sandals",
+   "voice": "am_puck"
+  },
+  "ABNER": {
+   "name": "Abner",
+   "ref": "refs/REF-ABNER.jpg",
+   "desc": "Abner, commander of Saul's army, a hard, compact, muscular man of about forty-five with sun-browned skin, a scar across his left cheek, a short broken nose and steady grey-brown eyes, short iron-grey hair under a plain bronze-studded leather cap and a close-cut iron-grey beard, wearing a thigh-length brown leather corselet over a knee-length dark-blue wool tunic, a sheathed bronze-hilted sword at his left hip and high leather sandals"
+  },
+  "ABISHAI": {
+   "name": "Abishai",
+   "ref": "refs/REF-ABISHAI.jpg",
+   "voice": "am_fenrir",
+   "desc": "Abishai the son of Zeruiah, a tall, wiry, fierce Israelite warrior of about thirty with weathered olive-brown skin, a lean, sharp face with a hooked nose, a cleft chin and burning black eyes under thick brows that nearly meet, straight black hair tied back with a leather thong and a short, pointed black beard, wearing a knee-length tunic of dark rust-red wool, a wide black leather belt with a dagger in its sheath, a short brown cloak and leather sandals laced to the shin"
+  },
+  "ABIGAIL": {
+   "name": "Abigail",
+   "ref": "refs/REF-ABIGAIL.jpg",
+   "voice": "af_sky",
+   "desc": "Abigail, an intelligent and beautiful woman of about twenty-eight, slender and upright, with warm olive-brown skin, an oval face, large, clear, thoughtful hazel eyes under arched dark brows, a fine straight nose and a calm mouth, long dark-brown hair in one thick braid over her shoulder under a loose head scarf of white linen that leaves her whole face seen, wearing an ankle-length long-sleeved dress of deep plum-red wool with a woven belt of saffron-yellow and cream, and leather sandals"
+  },
+  "JOAB": {
+   "name": "Joab",
+   "ref": "refs/REF-JOAB.jpg",
+   "desc": "Joab the son of Zeruiah, a broad-chested, powerful, battle-hardened Israelite warrior of about thirty-five, with weathered olive-brown skin, a hard, lean face with a hooked nose, a cleft chin and cold, calculating black eyes under thick brows, short black hair and a full, short, thick black beard, wearing a knee-length tunic of dark slate-grey wool, a plain corselet of thick brown leather, a wide black leather belt with a short bronze sword in a plain leather sheath, and leather sandals laced to the shin; bareheaded, no cloak",
+   "voice": "bm_fable -1"
+  },
+  "ASAHEL": {
+   "name": "Asahel",
+   "ref": "refs/REF-ASAHEL.jpg",
+   "desc": "Asahel the son of Zeruiah, a slim, long-legged, very fast Israelite man of about twenty-four with olive-brown skin, a lean, eager face with a slightly hooked nose, a cleft chin and bright black eyes under thick brows, straight black hair bound with a narrow leather band and a thin, short black beard, wearing a light knee-length sleeveless tunic of undyed cream wool with a rust-red woven belt, his arms bare, a short dagger at the belt, and light leather sandals",
+   "voice": "am_liam"
+  },
+  "ISHB": {
+   "name": "Ish-bosheth",
+   "ref": "refs/REF-ISH-BOSHETH.jpg",
+   "desc": "Ish-bosheth the son of Saul, a tall, stooping, soft-bodied Israelite man of about forty with pale olive-brown skin, a long, weak, anxious face with a small chin and large, uncertain dark eyes, thin dark hair to his collar and a sparse dark beard, wearing an ankle-length long-sleeved robe of dull violet-red wool with a fringed hem, a cream wool mantle and leather sandals",
+   "voice": "am_adam"
+  },
+  "MICHAL": {
+   "name": "Michal",
+   "ref": "refs/REF-MICHAL.jpg",
+   "voice": "af_bella",
+   "desc": "Michal, King Saul's younger daughter, an unmistakably mature adult woman of about thirty with warm olive-brown skin, a square, lively face with strong cheekbones, a firm chin, thick dark brows, a proud mouth and quick, bright dark brown eyes with fine lines at their corners, dark-brown hair pinned up under a saffron-yellow linen head shawl, wearing an ankle-length long-sleeved dress of deep teal-green wool closed to the neck, with a red woven sash"
+  },
+  "RIZPAH": {
+   "name": "Rizpah",
+   "ref": "refs/REF-RIZPAH.jpg",
+   "desc": "Rizpah the daughter of Aiah, a dignified Israelite woman of about thirty-five with warm olive-brown skin, a long, grave face with deep-set dark eyes, straight black brows and a firm mouth, black hair with one narrow grey streak at the temple under a dark-brown wool head shawl that leaves her whole face seen, wearing an ankle-length long-sleeved dress of dark wine-red wool closed to the neck, with a plain cream woven belt, and leather sandals"
+  },
+  "PALTIEL": {
+   "name": "Paltiel",
+   "ref": "refs/REF-PALTIEL.jpg",
+   "desc": "Paltiel the son of Laish, a gentle, heavy-set Israelite man of about forty with warm olive-brown skin, a round, soft face with kind brown eyes and a high forehead, thinning curly brown hair and a full curly brown beard, wearing an ankle-length tunic of light grey-brown wool with a green woven belt, a plain cream mantle over one shoulder, and leather sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "HILLSJ": "the bare, rolling limestone hill country of Judah, with dry grass, thorn bushes and a few scattered oaks",
+  "AHINOAM": "Ahinoam of Jezreel, a sturdy young Israelite woman of about twenty-five with warm brown skin, a round, frank face and thick black hair under a pale yellow head scarf, in an ankle-length long-sleeved dress of dark green wool",
+  "DMEN": "David's men, bearded, weather-beaten Israelite warriors with warm olive-brown skin and dark hair, in worn knee-length tunics of cream, brown and grey wool, each with a plain blue-grey cloth band round his forehead, without armour and without helmets",
+  "AMEN": "Abner's men, bearded Benjamite warriors with warm olive-brown skin and dark hair, in knee-length tunics of brown and ochre wool, each with a plain dull-red cloth band round his forehead, without armour and without helmets",
+  "ARMS": "with simple wooden spears and round wooden shields faced with plain hide",
+  "MEMORY": "Painted as a memory of earlier days, in soft, pale golden light with the edges of the picture fading into haze",
+  "IMAGINED": "Painted as something only spoken of: in soft, pale light, the edges of the picture fading into haze",
+  "HEBRON": "Hebron: an old hill town of low, flat-roofed houses of pale rough field stone behind a thick stone wall, among terraces of vines and olive trees in the high hills of Judah; no towers, no domes, no arches, no flags",
+  "JELDERS": "men of Judah: dignified bearded Israelite men, most with grey beards, in ankle-length robes of brown, grey, dull green and cream wool with plain head cloths",
+  "MAHANAIM": "Mahanaim: a walled town of rough brown field stone with flat roofs on a green, wooded height east of the Jordan; no towers, no domes, no arches, no flags",
+  "GHALL": "a plain, dim hall of rough stone with a beamed wooden ceiling and a simple high-backed wooden chair on one low step; no carving, no pictures, no writing",
+  "OPENBG": "Behind there are only bare limestone hills, dry grass and sky: no tents, no walls, no buildings, no animals",
+  "UNARMED": "No one holds a weapon or a pole",
+  "DROOM": "a plain, quiet room of rough field stone with a small window high in the wall; no pictures, no writing",
+  "NOBLOOD": "No blood and no wounds",
+  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which a dense ring of short, stiff, upright reddish-brown feathers stands straight up all round the head; no metal helmets, no crests, no plumes, no cloaks; short dull-red or grey kilts and plain brown leather corselets, carrying long spears and round bronze-faced shields",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "WALLBG": "Behind there is only a plain wall of pale rough field stone, out of focus: no windows, no writing, no animals",
+  "HALLBG": "Behind there is only the dim rough stone wall of a hall, out of focus: no windows, no writing",
+  "ELD": "elders of Israel: dignified bearded Israelite men, most with grey beards, in ankle-length robes of brown, ochre, dull red and cream wool with plain head cloths",
+  "BABY": "a newborn baby wrapped tightly in plain cream wool swaddling cloth so that only the small face shows",
+  "MESS": "two bearded messengers in short belted tunics of brown wool with staffs and shoulder bags",
+  "GATE": "the deep, shadowed gateway of a stone-walled hill town: two thick walls of pale rough field stone with a heavy timber lintel across the top; no towers, no arches, no flags",
+  "WELL": "a lonely old well with a low round rim of rough stones beside a stony road among bare hills",
+  "BIER": "a simple bier made of two long wooden poles with rope webbing between them, on which lies a still shape wrapped from head to foot in plain undyed cream linen with a dark-blue wool cloak laid lengthwise over it: no face, no hands and no skin are seen",
+  "SACKC": "torn tunics covered with rough, dark-brown goat-hair sackcloth",
+  "TOMB": "a low, dark opening of a tomb cut into a pale limestone hillside, with a big rough round stone beside it; no masonry, no columns, no writing",
+  "DAVIDS": "David is the only one with a gold band on his head and a dark-blue mantle"
+ },
+ "voices": {
+  "D": "am_puck",
+  "A": "am_onyx",
+  "J": "bm_fable -1",
+  "I": "bm_daniel",
+  "X": "am_liam"
+ },
+ "beats": [
+  {
+   "id": "b03_01",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the war between the house of Saul and the house of David was protracted. And David grew stronger and stronger, while the house of Saul grew weaker and weaker."
+    }
+   ]
+  },
+  {
+   "id": "b03_02",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And sons were born to David in Hebron: His firstborn was Amnon, by Ahinoam of Jezreel;"
+    }
+   ]
+  },
+  {
+   "id": "b03_03",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "his second was Chileab, by Abigail the widow of Nabal of Carmel; his third was Absalom, the son of Maacah daughter of King Talmai of Geshur;"
+    }
+   ]
+  },
+  {
+   "id": "b03_04",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "his fourth was Adonijah, the son of Haggith; his fifth was Shephatiah, the son of Abital;"
+    }
+   ]
+  },
+  {
+   "id": "b03_05",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and his sixth was Ithream, by David’s wife Eglah. These sons were born to David in Hebron."
+    }
+   ]
+  },
+  {
+   "id": "b03_06",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "During the war between the house of Saul and the house of David, Abner had continued to strengthen his position in the house of Saul."
+    }
+   ]
+  },
+  {
+   "id": "b03_07",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Saul had a concubine named Rizpah, the daughter of Aiah. So Ish-bosheth questioned Abner,"
+    },
+    {
+     "sp": "I",
+     "text": "Why did you sleep with my father’s concubine?"
+    }
+   ]
+  },
+  {
+   "id": "b03_08",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Abner was furious over Ish-bosheth’s accusation."
+    },
+    {
+     "sp": "A",
+     "text": "Am I the head of a dog that belongs to Judah?"
+    },
+    {
+     "sp": "N",
+     "text": "he asked."
+    },
+    {
+     "sp": "A",
+     "text": "All this time I have been loyal to the house of your father Saul, to his brothers, and to his friends. I have not delivered you into the hand of David, but now you accuse me of wrongdoing with this woman!"
+    }
+   ]
+  },
+  {
+   "id": "b03_09",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "May God punish Abner, and ever so severely, if I do not do for David what the LORD has sworn to him:"
+    }
+   ]
+  },
+  {
+   "id": "b03_10",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "to transfer the kingdom from the house of Saul and to establish the throne of David over Israel and Judah, from Dan to Beersheba."
+    }
+   ]
+  },
+  {
+   "id": "b03_11",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And for fear of Abner, Ish-bosheth did not dare to say another word to him."
+    }
+   ]
+  },
+  {
+   "id": "b03_12",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Abner sent messengers on his behalf to say to David,"
+    },
+    {
+     "sp": "A",
+     "text": "To whom does the land belong? Make your covenant with me, and surely my hand will be with you to bring all Israel over to you."
+    }
+   ]
+  },
+  {
+   "id": "b03_13",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "Good,"
+    },
+    {
+     "sp": "N",
+     "text": "replied David,"
+    },
+    {
+     "sp": "D",
+     "text": "I will make a covenant with you. But there is one thing I require of you: Do not appear before me unless you bring Saul’s daughter Michal when you come to see me."
+    }
+   ]
+  },
+  {
+   "id": "b03_14",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David sent messengers to say to Ish-bosheth son of Saul,"
+    },
+    {
+     "sp": "D",
+     "text": "Give me back my wife, Michal, whom I betrothed to myself for a hundred Philistine foreskins."
+    }
+   ]
+  },
+  {
+   "id": "b03_15",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Ish-bosheth sent and took Michal from her husband Paltiel son of Laish."
+    }
+   ]
+  },
+  {
+   "id": "b03_16",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Her husband followed her, weeping all the way to Bahurim. Then Abner said to him,"
+    },
+    {
+     "sp": "A",
+     "text": "Go back."
+    },
+    {
+     "sp": "N",
+     "text": "So he returned home."
+    }
+   ]
+  },
+  {
+   "id": "b03_17",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Abner conferred with the elders of Israel and said,"
+    },
+    {
+     "sp": "A",
+     "text": "In the past you sought David as your king."
+    }
+   ]
+  },
+  {
+   "id": "b03_18",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "Now take action, because the LORD has said to David, ‘Through My servant David I will save My people Israel from the hands of the Philistines and of all their enemies.’"
+    }
+   ]
+  },
+  {
+   "id": "b03_19",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Abner also spoke to the Benjamites. Then he went to Hebron to tell David all that seemed good to Israel and to the whole house of Benjamin."
+    }
+   ]
+  },
+  {
+   "id": "b03_20",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Abner and twenty of his men came to David at Hebron, David held a feast for them."
+    }
+   ]
+  },
+  {
+   "id": "b03_21",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Abner said to David,"
+    },
+    {
+     "sp": "A",
+     "text": "Let me go at once, and I will gather all Israel to my lord the king, that they may make a covenant with you, and that you may rule over all that your heart desires."
+    },
+    {
+     "sp": "N",
+     "text": "So David dismissed Abner, and he went in peace."
+    }
+   ]
+  },
+  {
+   "id": "b03_22",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Just then David’s soldiers and Joab returned from a raid, bringing with them a great plunder. But Abner was not with David in Hebron because David had sent him on his way in peace."
+    }
+   ]
+  },
+  {
+   "id": "b03_23",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Joab and all his troops arrived, he was informed,"
+    },
+    {
+     "sp": "X",
+     "text": "Abner son of Ner came to see the king, who sent him on his way in peace."
+    }
+   ]
+  },
+  {
+   "id": "b03_24",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joab went to the king and said,"
+    },
+    {
+     "sp": "J",
+     "text": "What have you done? Look, Abner came to you. Why did you dismiss him? Now he is getting away!"
+    }
+   ]
+  },
+  {
+   "id": "b03_25",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "J",
+     "text": "Surely you realize that Abner son of Ner came to deceive you and to track your movements and all that you are doing."
+    }
+   ]
+  },
+  {
+   "id": "b03_26",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As soon as Joab had left David, he sent messengers after Abner, who brought him back from the well of Sirah. But David was unaware of it."
+    }
+   ]
+  },
+  {
+   "id": "b03_27",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Abner returned to Hebron, Joab pulled him aside into the gateway, as if to speak to him privately, and there Joab stabbed him in the stomach. So Abner died on account of the blood of Joab’s brother Asahel."
+    }
+   ]
+  },
+  {
+   "id": "b03_28",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Afterward, David heard about this and said,"
+    },
+    {
+     "sp": "D",
+     "text": "I and my kingdom are forever guiltless before the LORD concerning the blood of Abner son of Ner."
+    }
+   ]
+  },
+  {
+   "id": "b03_29",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "May it whirl over the heads of Joab and over the entire house of his father, and may the house of Joab never be without one having a discharge or skin disease, or one who leans on a staff or falls by the sword or lacks food."
+    }
+   ]
+  },
+  {
+   "id": "b03_30",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "(Joab and his brother Abishai murdered Abner because he had killed their brother Asahel in the battle at Gibeon.)"
+    }
+   ]
+  },
+  {
+   "id": "b03_31",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David ordered Joab and all the people with him,"
+    },
+    {
+     "sp": "D",
+     "text": "Tear your clothes, put on sackcloth, and mourn before Abner."
+    },
+    {
+     "sp": "N",
+     "text": "And King David himself walked behind the funeral bier."
+    }
+   ]
+  },
+  {
+   "id": "b03_32",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When they buried Abner in Hebron, the king wept aloud at Abner’s tomb, and all the people wept."
+    }
+   ]
+  },
+  {
+   "id": "b03_33",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the king sang this lament for Abner:"
+    },
+    {
+     "sp": "D",
+     "text": "Should Abner die the death of a fool?"
+    }
+   ]
+  },
+  {
+   "id": "b03_34",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "Your hands were not bound, your feet were not fettered. As a man falls before the wicked, so also you fell."
+    },
+    {
+     "sp": "N",
+     "text": "And all the people wept over him even more."
+    }
+   ]
+  },
+  {
+   "id": "b03_35",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then all the people came and urged David to eat something while it was still day, but David took an oath, saying,"
+    },
+    {
+     "sp": "D",
+     "text": "May God punish me, and ever so severely, if I taste bread or anything else before the sun sets!"
+    }
+   ]
+  },
+  {
+   "id": "b03_36",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "All the people took note and were pleased. In fact, everything the king did pleased them."
+    }
+   ]
+  },
+  {
+   "id": "b03_37",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So on that day all the troops and all Israel were convinced that the king had no part in the murder of Abner son of Ner."
+    }
+   ]
+  },
+  {
+   "id": "b03_38",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king said to his servants,"
+    },
+    {
+     "sp": "D",
+     "text": "Do you not realize that a great prince has fallen today in Israel?"
+    }
+   ]
+  },
+  {
+   "id": "b03_39",
+   "ref": {
+    "book": "2SA",
+    "ch": 3,
+    "v": [
+     39,
+     39
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "And I am weak this day, though anointed as king, and these men, the sons of Zeruiah, are too fierce for me. May the LORD repay the evildoer according to his evil!"
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-RIZPAH",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {RIZPAH}: full-body front view and a head-and-shoulders portrait side by side, calm expression, plain warm-grey background. One person only, shown twice. Empty hands. She is clearly a mature adult woman, fully dressed from neck to ankles. {SHEETBG}."
+  },
+  {
+   "id": "REF-PALTIEL",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {PALTIEL}: full-body front view and a head-and-shoulders portrait side by side, calm expression, plain warm-grey background. One person only, shown twice. Empty hands. He is fully dressed. {SHEETBG}."
+  },
+  {
+   "id": "C01a",
+   "verses": "3:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a stony hillside two small bands of warriors stand facing each other across a dry gully: on the left {DMEN}, and on the right {AMEN}, both {ARMS}, tired and dusty. No one strikes. {OPENBG}. Wide view."
+  },
+  {
+   "id": "C01b",
+   "verses": "3:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "{DAVID_K}, stands on the wall of {HEBRON}, and looks out over a large camp of {DMEN}, who gather below in the morning light. {DAVIDS}. Wide view."
+  },
+  {
+   "id": "C01c",
+   "verses": "3:1",
+   "tag": "T",
+   "refs": [
+    "ISHB"
+   ],
+   "prompt": "{ISHB}, sits sunk in a simple high-backed chair in {GHALL}, almost empty, staring before him, one hand at his mouth. {ONE}. Medium view."
+  },
+  {
+   "id": "C02a",
+   "verses": "3:2",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "In {DROOM}: {DAVID_K}, bends smiling over {AHINOAM}, who sits on a low bed and holds {BABY}, in her arms. Two adults and one baby. Medium view."
+  },
+  {
+   "id": "C02b",
+   "verses": "3:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {HEBRON}, in warm morning sunlight. Wide view."
+  },
+  {
+   "id": "C03a",
+   "verses": "3:3",
+   "tag": "T",
+   "refs": [
+    "ABIGAIL"
+   ],
+   "prompt": "In {DROOM}: {ABIGAIL}, stands and rocks {BABY}, in her arms, looking down at it. One woman and one baby. Medium close view."
+  },
+  {
+   "id": "C03b",
+   "verses": "3:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A proud young Israelite queen of about twenty-five, Maacah, with olive-brown skin, long black hair under a thin silver band and a long-sleeved dress of deep blue wool with a fringed hem, holds a small boy of about two with thick black curls on her lap. {TWO}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C04a",
+   "verses": "3:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two Israelite women, one of about thirty in a brown wool dress and one of about twenty-five in an ochre wool dress, both with cream head scarves, sit side by side on a stone bench in a sunny courtyard, each with a wrapped baby in her arms. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C05a",
+   "verses": "3:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A gentle young Israelite woman of about twenty-two with long brown braids and a long-sleeved dress of dull green wool lays a wrapped newborn into a woven reed basket. One woman and one baby. {WALLBG}. Medium close view."
+  },
+  {
+   "id": "C05b",
+   "verses": "3:5",
+   "tag": "I",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "In a courtyard of pale stone {DAVID_K}, sits on a low bench and laughs as three small boys between two and five in short wool tunics climb round his knees. {FOUR}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C06a",
+   "verses": "3:6",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "In a torchless stone courtyard {ABNER}, stands and gives orders to three {AMEN}, who listen with bowed heads. {FOUR}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C06b",
+   "verses": "3:6",
+   "tag": "T",
+   "refs": [
+    "ABNER",
+    "ISHB"
+   ],
+   "prompt": "In {GHALL}: {ISHB}, sits small in his high-backed chair in the background, while in the foreground {ABNER}, stands large and sure with his arms folded, his back half turned to the king. {TWO}. Medium wide view."
+  },
+  {
+   "id": "C07a",
+   "verses": "3:7",
+   "tag": "T",
+   "refs": [
+    "RIZPAH"
+   ],
+   "prompt": "{RIZPAH}, stands alone in a stone doorway and looks gravely toward us, her hands folded. {ONE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C07b",
+   "verses": "3:7",
+   "tag": "T",
+   "refs": [
+    "ISHB",
+    "ABNER"
+   ],
+   "prompt": "In {GHALL}: {ISHB}, on the left has half risen from his chair and points an unsteady finger at {ABNER}, on the right, who turns his head sharply to him. {TWO}. Medium view."
+  },
+  {
+   "id": "C08a",
+   "verses": "3:8",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "Close view of {ABNER}, his face dark with fury, his jaw clenched, his eyes burning. Head and shoulders only. {ONE}. {HALLBG}."
+  },
+  {
+   "id": "C08b",
+   "verses": "3:8",
+   "tag": "T",
+   "refs": [
+    "ABNER",
+    "ISHB"
+   ],
+   "prompt": "In {GHALL}: {ABNER}, on the right leans forward with one fist pressed to his own chest and speaks in rage; {ISHB}, on the left shrinks back in his chair. {TWO}. The sword stays in its sheath. Medium view."
+  },
+  {
+   "id": "C08c",
+   "verses": "3:8",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "{MEMORY}: {ABNER}, stands with his round wooden shield held before a crowded gate where frightened townspeople in plain wool shelter behind him. Medium wide view."
+  },
+  {
+   "id": "C08d",
+   "verses": "3:8",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "In a dim stone hall {ABNER}, stands with one arm flung out, pointing away into the distance, his face full of contempt. {ONE}. {HALLBG}. Medium view."
+  },
+  {
+   "id": "C09a",
+   "verses": "3:9",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "In a dim stone hall {ABNER}, raises his right hand to swear an oath, his face hard and resolved, lit by plain daylight from one side. {ONE}. {HALLBG}. {NOHALO}. Medium close view."
+  },
+  {
+   "id": "C10a",
+   "verses": "3:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "{IMAGINED}: {DAVID_K}, sits upright on a simple high-backed wooden chair on a stone step, and crowds of Israelites from north and south stand before him, seen from behind. {DAVIDS}. Wide view."
+  },
+  {
+   "id": "C10b",
+   "verses": "3:10",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{IMAGINED}. {EMPTY}. A whole land seen from a great height: a snowy mountain and green valleys at the far end, wooded hills in the middle and a dry yellow plain in the foreground. No buildings, no letters. Very wide view."
+  },
+  {
+   "id": "C11a",
+   "verses": "3:11",
+   "tag": "T",
+   "refs": [
+    "ISHB"
+   ],
+   "prompt": "Close view of {ISHB}, pale with fear, his lips pressed shut, his eyes turned aside. Head and shoulders only. {ONE}. {HALLBG}."
+  },
+  {
+   "id": "C11b",
+   "verses": "3:11",
+   "tag": "T",
+   "refs": [
+    "ABNER",
+    "ISHB"
+   ],
+   "prompt": "In {GHALL}: {ABNER}, strides away toward the open door, seen from behind, and {ISHB}, sits alone and silent in his chair and does not look up. {TWO}. Wide view."
+  },
+  {
+   "id": "C12a",
+   "verses": "3:12",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "At a dark doorway at dusk {ABNER}, gives a message in a low voice to {MESS}. {THREE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C12b",
+   "verses": "3:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MESS}, seen from behind, hurry along a path through {HILLSJ}, toward a far walled town. Exactly two people. Wide view."
+  },
+  {
+   "id": "C12c",
+   "verses": "3:12",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "In {DROOM}: {DAVID_K}, seated on the right on a plain chair, listens thoughtfully to {MESS}, who stand before him on the left, one of them speaking. {THREE}. Medium view."
+  },
+  {
+   "id": "C13a",
+   "verses": "3:13",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "Close view of {DAVID_K}, answering with calm resolve, one finger lifted. Head, shoulders and hand only. {ONE}. {WALLBG}. {NOHALO}."
+  },
+  {
+   "id": "C13b",
+   "verses": "3:13",
+   "tag": "T",
+   "refs": [
+    "MICHAL"
+   ],
+   "prompt": "{MEMORY}: {MICHAL}, stands at a small window at night and looks out after someone who has gone, one hand on the stone sill. {ONE}. Medium view."
+  },
+  {
+   "id": "C14a",
+   "verses": "3:14",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "In {DROOM}: {DAVID_K}, stands and stretches out his hand in a firm demand as he speaks to {MESS}, who bow their heads. {THREE}. Medium view."
+  },
+  {
+   "id": "C14b",
+   "verses": "3:14",
+   "tag": "T",
+   "refs": [
+    "ISHB"
+   ],
+   "prompt": "In {GHALL}: {ISHB}, sits stiffly in his chair and listens unhappily to {MESS}, who stand before him. {THREE}. Medium wide view."
+  },
+  {
+   "id": "C15a",
+   "verses": "3:15",
+   "tag": "T",
+   "refs": [
+    "MICHAL",
+    "PALTIEL"
+   ],
+   "prompt": "At the door of a simple stone house two {AMEN}, wait with a donkey on the right while {MICHAL}, comes out with a small bundle in her arms, and {PALTIEL}, stands in the doorway behind her and holds out both hands to her. {FOUR}. {UNARMED}. Medium wide view."
+  },
+  {
+   "id": "C15b",
+   "verses": "3:15",
+   "tag": "T",
+   "refs": [
+    "MICHAL"
+   ],
+   "prompt": "Close view of {MICHAL}, her face still and unreadable, looking straight ahead. Head and shoulders only. {ONE}. {WALLBG}."
+  },
+  {
+   "id": "C16a",
+   "verses": "3:16",
+   "tag": "T",
+   "refs": [
+    "PALTIEL",
+    "MICHAL"
+   ],
+   "prompt": "On a dusty road {MICHAL}, rides on a donkey led by a soldier at the right, and some way behind them at the left {PALTIEL}, walks after them, weeping, with one arm stretched out. {THREE}. {OPENBG}. Wide view."
+  },
+  {
+   "id": "C16b",
+   "verses": "3:16",
+   "tag": "T",
+   "refs": [
+    "PALTIEL"
+   ],
+   "prompt": "Close view of {PALTIEL}, his kind face broken with grief, his eyes red. Head and shoulders only. {ONE}. {OPENBG}."
+  },
+  {
+   "id": "C16c",
+   "verses": "3:16",
+   "tag": "T",
+   "refs": [
+    "ABNER",
+    "PALTIEL"
+   ],
+   "prompt": "On a road below a small hill village {ABNER}, on the right holds up a flat hand and orders {PALTIEL}, on the left, who stops with bowed shoulders, to turn back. {TWO}. The sword stays in its sheath. Medium view."
+  },
+  {
+   "id": "C16d",
+   "verses": "3:16",
+   "tag": "T",
+   "refs": [
+    "PALTIEL"
+   ],
+   "prompt": "Seen from behind, {PALTIEL}, walks home alone along an empty road at evening, his head bowed. {ONE}. {OPENBG}. Wide view."
+  },
+  {
+   "id": "C17a",
+   "verses": "3:17",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "Under a big oak {ABNER}, stands and speaks to a half circle of seated {ELD}. {UNARMED}, only his sword hangs in its sheath. Medium wide view."
+  },
+  {
+   "id": "C17b",
+   "verses": "3:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three {ELD}, listening with thoughtful, stirred faces, one stroking his beard. {THREE}. {OPENBG}."
+  },
+  {
+   "id": "C18a",
+   "verses": "3:18",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "{IMAGINED}: {DAVID_K}, stands on a hilltop at the head of a crowd of Israelite men with spears held upright and looks out over a wide plain. {DAVIDS}. Wide view."
+  },
+  {
+   "id": "C18b",
+   "verses": "3:18",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}: a line of {PHIL}, turns and withdraws over a far plain, seen from a distance and from behind. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "C19a",
+   "verses": "3:19",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "In a village lane {ABNER}, talks earnestly with four men of Benjamin, bearded farmers in plain brown and ochre tunics. Exactly five people. {WALLBG}. {UNARMED}. Medium view."
+  },
+  {
+   "id": "C19b",
+   "verses": "3:19",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "{ABNER}, walks at the head of a troop of {AMEN}, up a road toward {HEBRON}, their hands empty. Wide view."
+  },
+  {
+   "id": "C20a",
+   "verses": "3:20",
+   "tag": "T",
+   "refs": [
+    "DAVID_K",
+    "ABNER"
+   ],
+   "prompt": "In the gate square of {HEBRON}: {DAVID_K}, on the right with open arms welcomes {ABNER}, on the left, who bows his head; behind Abner stand some {AMEN}. {UNARMED}. {DAVIDS}. Medium wide view."
+  },
+  {
+   "id": "C20b",
+   "verses": "3:20",
+   "tag": "T",
+   "refs": [
+    "DAVID_K",
+    "ABNER"
+   ],
+   "prompt": "By lamplight in a stone hall {DAVID_K}, and {ABNER}, sit side by side at the head of a long low table with bread, roasted meat and clay cups, and along its sides sit many {AMEN}. {DAVIDS}. Wide view."
+  },
+  {
+   "id": "C20c",
+   "verses": "3:20",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HANDS}: two bearded men's hands break one round loaf of bread together over a table with clay cups and a dish of roasted meat, by lamplight. Close view."
+  },
+  {
+   "id": "C21a",
+   "verses": "3:21",
+   "tag": "T",
+   "refs": [
+    "ABNER",
+    "DAVID_K"
+   ],
+   "prompt": "By lamplight {ABNER}, stands on the left before the table, his hand on his chest, and speaks with eager loyalty to {DAVID_K}, who sits on the right. {TWO}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C21b",
+   "verses": "3:21",
+   "tag": "T",
+   "refs": [
+    "DAVID_K",
+    "ABNER"
+   ],
+   "prompt": "At the open gate of {HEBRON}: {DAVID_K}, on the left clasps the forearm of {ABNER}, on the right, in farewell, both faces calm. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C21c",
+   "verses": "3:21",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "Seen from behind, {ABNER}, and some of his {AMEN}, walk away along the road from the town in peace in the light of late afternoon. {OPENBG}. {UNARMED}. Wide view."
+  },
+  {
+   "id": "C22a",
+   "verses": "3:22",
+   "tag": "T",
+   "refs": [
+    "JOAB"
+   ],
+   "prompt": "{JOAB}, walks at the head of a troop of {DMEN}, who lead donkeys loaded with sacks and bundles and drive sheep and cattle toward {HEBRON}. Wide view."
+  },
+  {
+   "id": "C22b",
+   "verses": "3:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Heaps of plunder lie in a stone courtyard: bronze pots, bundles of cloth, sacks of grain and leather harness. No people. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C23a",
+   "verses": "3:23",
+   "tag": "T",
+   "refs": [
+    "JOAB"
+   ],
+   "prompt": "At the gate of the town a young soldier of David with a blue-grey head band leans close and tells {JOAB}, a piece of news; Joab's face hardens. {TWO}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C23b",
+   "verses": "3:23",
+   "tag": "T",
+   "refs": [
+    "JOAB"
+   ],
+   "prompt": "Close view of {JOAB}, his black eyes cold and narrow with anger, his jaw set. Head and shoulders only. {ONE}. {WALLBG}."
+  },
+  {
+   "id": "C24a",
+   "verses": "3:24",
+   "tag": "T",
+   "refs": [
+    "JOAB",
+    "DAVID_K"
+   ],
+   "prompt": "In {DROOM}: {JOAB}, on the left leans toward the king and flings out both hands in reproach; {DAVID_K}, on the right sits on a plain chair and looks at him gravely. {TWO}. The sword stays in its sheath. Medium view."
+  },
+  {
+   "id": "C24b",
+   "verses": "3:24",
+   "tag": "T",
+   "refs": [
+    "JOAB"
+   ],
+   "prompt": "{JOAB}, stands at a small window and points out toward the hills, his face urgent. {ONE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C25a",
+   "verses": "3:25",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "{IMAGINED}, dim and uneasy: {ABNER}, stands in the shadow of a stone wall at night and looks sideways toward a lit window. {ONE}. Medium view."
+  },
+  {
+   "id": "C25b",
+   "verses": "3:25",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "Close view of {DAVID_K}, silent and troubled, looking down. Head and shoulders only. {ONE}. {WALLBG}. {NOHALO}."
+  },
+  {
+   "id": "C26a",
+   "verses": "3:26",
+   "tag": "T",
+   "refs": [
+    "JOAB"
+   ],
+   "prompt": "Outside a stone doorway at dusk {JOAB}, whispers an order to {MESS}. {THREE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C26b",
+   "verses": "3:26",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "At {WELL}, {ABNER}, sits on the stone rim and looks up as {MESS}, come up to him and bow. {THREE}. Medium wide view."
+  },
+  {
+   "id": "C26c",
+   "verses": "3:26",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "By the light of one clay lamp {DAVID_K}, sits alone on a plain stool and plays a small wooden lyre, his eyes closed, knowing nothing. {ONE}. {WALLBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C27a",
+   "verses": "3:27",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "In evening light {ABNER}, walks alone, calm and unsuspecting, toward {GATE}. {ONE}. Seen from behind. Wide view."
+  },
+  {
+   "id": "C27b",
+   "verses": "3:27",
+   "tag": "T",
+   "refs": [
+    "JOAB",
+    "ABNER"
+   ],
+   "prompt": "In {GATE}: {JOAB}, on the left lays one arm round the shoulders of {ABNER}, on the right, and draws him aside into the shadow as if to tell him a secret; Abner bends his head to listen. {TWO}. No weapon is drawn. Medium view."
+  },
+  {
+   "id": "C27c",
+   "verses": "3:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HANDS}: in deep shadow a man's hand in a dark slate-grey sleeve closes round the bronze hilt of a short sword that is still in its plain leather sheath. {NOBLOOD}. Close view."
+  },
+  {
+   "id": "C27d",
+   "verses": "3:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On the stone paving of {GATE}, a bronze-studded leather cap and one end of a dark-blue wool cloak lie fallen in a strip of evening light. No people, no body. {NOBLOOD}. Close view from above."
+  },
+  {
+   "id": "C27e",
+   "verses": "3:27",
+   "tag": "T",
+   "refs": [
+    "ASAHEL"
+   ],
+   "prompt": "{MEMORY}: {ASAHEL}, runs lightly over open hills, young and laughing, his hair flying. {ONE}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "C28a",
+   "verses": "3:28",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "In {DROOM}: {DAVID_K}, has sprung up from his chair, horrified, one hand at his head, before a messenger who kneels with bowed head. {TWO}. Medium view."
+  },
+  {
+   "id": "C28b",
+   "verses": "3:28",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "{DAVID_K}, stands in an open courtyard under the evening sky and lifts both open, empty hands, his face solemn. {ONE}. {WALLBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C29a",
+   "verses": "3:29",
+   "tag": "T",
+   "refs": [
+    "JOAB"
+   ],
+   "prompt": "{JOAB}, stands alone in a dark doorway under a heavy, stormy evening sky, his face half in shadow. {ONE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C29b",
+   "verses": "3:29",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{IMAGINED}: a line of men of one family in plain grey tunics seen from behind on a bare road: one leans on a crutch, one is wrapped in cloths, one holds an empty bowl. {THREE}. Wide view."
+  },
+  {
+   "id": "C30a",
+   "verses": "3:30",
+   "tag": "T",
+   "refs": [
+    "JOAB",
+    "ABISHAI"
+   ],
+   "prompt": "Close together in a dim stone passage stand {JOAB}, on the left and {ABISHAI}, on the right, two brothers with the same hard look. {TWO}. {WALLBG}. No weapon is drawn. Medium view."
+  },
+  {
+   "id": "C30b",
+   "verses": "3:30",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}: in bare hills one wooden spear stands upright in the earth, and at its foot lies a narrow leather head band. No people, no body. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "C31a",
+   "verses": "3:31",
+   "tag": "T",
+   "refs": [
+    "DAVID_K",
+    "JOAB"
+   ],
+   "prompt": "In the square of {HEBRON}: {DAVID_K}, on the right stretches out his arm in a stern command to {JOAB}, on the left, who stands with lowered eyes before a crowd of {DMEN}. {UNARMED}. Medium wide view."
+  },
+  {
+   "id": "C31b",
+   "verses": "3:31",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HANDS}: a man's two strong hands tear the neck of a grey wool tunic a hand's breadth downward over a cream undershirt. Close view."
+  },
+  {
+   "id": "C31c",
+   "verses": "3:31",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "Four bearded men in {SACKC}, carry on their shoulders {BIER}, and directly behind it {DAVID_K}, walks alone with bowed head; a silent crowd in sackcloth follows. {OPENBG}. Wide view from the side."
+  },
+  {
+   "id": "C32a",
+   "verses": "3:32",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "Before {TOMB}, {DAVID_K}, stands weeping with his face lifted and one hand on the rock, and a crowd of people in sackcloth weeps behind him. {DAVIDS}. Wide view."
+  },
+  {
+   "id": "C32b",
+   "verses": "3:32",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of an old Israelite man and a young soldier in sackcloth, both bowed in grief, the old man's hand on the other's shoulder. {TWO}. {OPENBG}."
+  },
+  {
+   "id": "C33a",
+   "verses": "3:33",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "Before {TOMB}, {DAVID_K}, stands and sings a lament, his eyes closed, one open hand held out toward the dark opening. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C34a",
+   "verses": "3:34",
+   "tag": "T",
+   "refs": [
+    "ABNER"
+   ],
+   "prompt": "{MEMORY}: {ABNER}, stands free and upright on a hill in the sunlight, his two empty hands open at his sides. {ONE}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "C34b",
+   "verses": "3:34",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a coil of rope and a pair of plain bronze fetters lying unused on bare stone in evening light. No people."
+  },
+  {
+   "id": "C34c",
+   "verses": "3:34",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A great crowd of Israelite men and women in {SACKC}, kneels and stands weeping on a bare hillside at evening. No tents. Wide view."
+  },
+  {
+   "id": "C35a",
+   "verses": "3:35",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "In late daylight {DAVID_K}, sits on the bare ground and turns away with a raised hand from two servants in cream tunics who offer him bread and a bowl. {THREE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C35b",
+   "verses": "3:35",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A low sun stands just above the dark hills and has not yet gone down; in front, on a flat stone, lies an untouched loaf of bread beside a full clay bowl. Medium wide view."
+  },
+  {
+   "id": "C36a",
+   "verses": "3:36",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the square of {HEBRON}: a crowd of people, men and women in plain wool, look at one another with approving, softened faces. {UNARMED}. Medium wide view."
+  },
+  {
+   "id": "C37a",
+   "verses": "3:37",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four {ELD}, stand together and speak quietly with grave, convinced faces, one laying a hand on his heart. {FOUR}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "C38a",
+   "verses": "3:38",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "By lamplight {DAVID_K}, sits among three servants in plain cream tunics and speaks to them low, his face worn with grief. {FOUR}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "C39a",
+   "verses": "3:39",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "Close view of {DAVID_K}, tired and burdened, his narrow gold band held in his own two hands before his chest and his hair bare. Head, shoulders and hands only. {ONE}. {WALLBG}. {NOHALO}."
+  },
+  {
+   "id": "C39b",
+   "verses": "3:39",
+   "tag": "T",
+   "refs": [
+    "JOAB",
+    "ABISHAI"
+   ],
+   "prompt": "Seen through a dark doorway, {JOAB}, and {ABISHAI}, stand side by side in the courtyard at night with folded arms, lit by one small lamp. {TWO}. No weapon is drawn. Medium view."
+  },
+  {
+   "id": "C39c",
+   "verses": "3:39",
+   "tag": "T",
+   "refs": [
+    "DAVID_K"
+   ],
+   "prompt": "Seen from behind and small, {DAVID_K}, stands alone on the town wall at night and lifts his face to an immense starry sky. {ONE}. {NOHALO}. Wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-C01a",
+   "from": "C01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two bands stand and watch each other across the gully; spears stay upright and no one strikes or crosses. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01b",
+   "from": "C01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stands still and looks out; the men below move about quietly. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01c",
+   "from": "C01c",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits still and his eyes move uneasily; his hand stays at his mouth. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02a",
+   "from": "C02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king smiles and strokes the baby's cloth; the mother looks down at the child. The baby stays wrapped. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02b",
+   "from": "C02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The leaves of the olive trees stir a little. Nothing else moves. No smoke rises. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03a",
+   "from": "C03a",
+   "duration": 6,
+   "prompt": "Animate this painting. She rocks the wrapped baby gently and smiles. The baby stays wrapped. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03b",
+   "from": "C03b",
+   "duration": 6,
+   "prompt": "Animate this painting. She smooths the boy's curls and he leans against her. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04a",
+   "from": "C04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two women rock their babies and look at each other with a smile. The babies stay wrapped. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05a",
+   "from": "C05a",
+   "duration": 6,
+   "prompt": "Animate this painting. She lays the baby down softly and tucks the cloth round it. The baby stays wrapped. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05b",
+   "from": "C05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The boys lean on his knees and he lays a hand on one boy's head. Exactly four people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06a",
+   "from": "C06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks firmly and points once; the three nod. Exactly four people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06b",
+   "from": "C06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander stands with folded arms and turns his head a little; the seated king watches him. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07a",
+   "from": "C07a",
+   "duration": 6,
+   "prompt": "Animate this painting. She stands still and slowly lowers her eyes. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07b",
+   "from": "C07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king's hand shakes as he speaks; the commander stares at him without moving. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08a",
+   "from": "C08a",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes hard and speaks through clenched teeth. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08b",
+   "from": "C08b",
+   "duration": 6,
+   "prompt": "Animate this painting. He beats his chest once with his fist and speaks; the king shrinks back. No one touches a weapon. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08c",
+   "from": "C08c",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands firm with his shield; the people behind him stay close together. No one strikes. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08d",
+   "from": "C08d",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his arm out and speaks bitterly, then lets it fall. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09a",
+   "from": "C09a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his right hand raised and speaks. The light does not change. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C10a",
+   "from": "C10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king sits still and looks over the crowd; the people stand quietly. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C10b",
+   "from": "C10b",
+   "duration": 6,
+   "prompt": "Animate this painting. Soft haze drifts very slightly over the far hills. Nothing else moves. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11a",
+   "from": "C11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He swallows and lowers his eyes; his lips stay closed. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11b",
+   "from": "C11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander walks slowly toward the door; the king does not move. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12a",
+   "from": "C12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks low and the two messengers nod. Exactly three people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12b",
+   "from": "C12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men walk quickly away along the path and never turn round. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12c",
+   "from": "C12c",
+   "duration": 6,
+   "prompt": "Animate this painting. One messenger speaks and moves his hand; the king listens and rubs his chin. Exactly three people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13a",
+   "from": "C13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly and lowers his hand. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13b",
+   "from": "C13b",
+   "duration": 6,
+   "prompt": "Animate this painting. She gazes out and slowly lowers her head; her hand stays on the sill. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C14a",
+   "from": "C14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks firmly and the messengers nod. Exactly three people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C14b",
+   "from": "C14b",
+   "duration": 6,
+   "prompt": "Animate this painting. One messenger speaks; the king grips the arms of his chair and nods weakly. Exactly three people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15a",
+   "from": "C15a",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks one slow step forward and looks back; the man in the doorway holds out his hands. No one touches anyone. Exactly four people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15b",
+   "from": "C15b",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks straight ahead and breathes slowly; her expression stays as painted. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16a",
+   "from": "C16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The donkey walks slowly to the right; the man behind follows with his arm stretched out. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16b",
+   "from": "C16b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks ahead and breathes heavily; his expression stays as painted. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16c",
+   "from": "C16c",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander keeps his hand raised and speaks one short word; the other man bows his head. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16d",
+   "from": "C16d",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly away and never turns round. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C17a",
+   "from": "C17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks and opens his hand; the elders listen and one nods. No one enters. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C17b",
+   "from": "C17b",
+   "duration": 6,
+   "prompt": "Animate this painting. One elder strokes his beard and nods slowly to his neighbour. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C18a",
+   "from": "C18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stands still and looks out; the wind stirs his hair. His mantle hangs still. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C18b",
+   "from": "C18b",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers walk slowly away into the distance. No one turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C19a",
+   "from": "C19a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks earnestly; the farmers listen and one nods. Exactly five people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C19b",
+   "from": "C19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men walk slowly up the road toward the town. No one runs and no one new enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C20a",
+   "from": "C20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king opens his hands in welcome and Abner bows his head. The men behind stand still. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C20b",
+   "from": "C20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men eat and talk quietly; the two at the head raise their clay cups. No one stands up and no one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C20c",
+   "from": "C20c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hands break the loaf in two halves. No other hands appear. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C21a",
+   "from": "C21a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks eagerly with his hand on his chest; the king listens and nods. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C21b",
+   "from": "C21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men hold each other's forearm and nod. Neither lets go. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C21c",
+   "from": "C21c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men walk slowly away along the road and never turn round. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C22a",
+   "from": "C22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men and animals walk slowly forward. No one runs and no one new enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C22b",
+   "from": "C22b",
+   "duration": 6,
+   "prompt": "Animate this painting. The daylight shifts very slightly over the heap. Nothing moves. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C23a",
+   "from": "C23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man speaks quietly; the commander's eyes narrow. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C23b",
+   "from": "C23b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares ahead without moving and breathes slowly; his mouth stays closed. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24a",
+   "from": "C24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks angrily and shakes his open hands; the king looks at him without moving. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24b",
+   "from": "C24b",
+   "duration": 6,
+   "prompt": "Animate this painting. He points out of the window and speaks sharply. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C25a",
+   "from": "C25a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands in the shadow and his eyes move toward the light. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C25b",
+   "from": "C25b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks down and breathes slowly; his mouth stays closed. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C26a",
+   "from": "C26a",
+   "duration": 6,
+   "prompt": "Animate this painting. He whispers and jerks his head once toward the road; the two men nod. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C26b",
+   "from": "C26b",
+   "duration": 6,
+   "prompt": "Animate this painting. One messenger speaks; Abner rises slowly from the rim. Exactly three people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C26c",
+   "from": "C26c",
+   "duration": 6,
+   "prompt": "Animate this painting. His fingers move softly over the strings; the lamp flame wavers. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27a",
+   "from": "C27a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly toward the dark gateway and does not turn round. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27b",
+   "from": "C27b",
+   "duration": 6,
+   "prompt": "Animate this painting. Joab bends close and speaks low; Abner inclines his head to listen. No weapon appears. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27c",
+   "from": "C27c",
+   "duration": 6,
+   "prompt": "Animate this painting. The fingers tighten slowly round the hilt. The sword stays in its sheath. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27d",
+   "from": "C27d",
+   "duration": 6,
+   "prompt": "Animate this painting. The strip of evening light slowly fades. The cap and the cloth do not move. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27e",
+   "from": "C27e",
+   "duration": 6,
+   "prompt": "Animate this painting. He runs slowly on in the direction he already faces. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C28a",
+   "from": "C28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stands shaken and slowly lowers his hand; the messenger stays kneeling. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C28b",
+   "from": "C28b",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his open hands up and speaks solemnly. His hands stay clean. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29a",
+   "from": "C29a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands without moving and stares ahead; the shadow stays as it is. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29b",
+   "from": "C29b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men move slowly away along the road and never turn round. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30a",
+   "from": "C30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two brothers look at each other in silence and then ahead. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30b",
+   "from": "C30b",
+   "duration": 6,
+   "prompt": "Animate this painting. The head band stirs a little in the wind. The spear stays upright. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31a",
+   "from": "C31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks sternly with his arm stretched out; Joab keeps his eyes lowered. No one enters. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31b",
+   "from": "C31b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands pull the cloth slowly apart a little farther and stop. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31c",
+   "from": "C31c",
+   "duration": 6,
+   "prompt": "Animate this painting. The procession walks slowly forward in the direction it already faces; the shape on the bier never moves. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C32a",
+   "from": "C32a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king leans his hand on the rock and bows his head; the people sway a little in grief. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C32b",
+   "from": "C32b",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand with bowed heads and breathe slowly. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33a",
+   "from": "C33a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sings quietly with closed eyes and moves his hand a little. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C34a",
+   "from": "C34a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks into the distance; the wind stirs the grass. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C34b",
+   "from": "C34b",
+   "duration": 6,
+   "prompt": "Animate this painting. The evening light fades slowly. Nothing moves. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C34c",
+   "from": "C34c",
+   "duration": 6,
+   "prompt": "Animate this painting. The people sway and bow their heads in grief. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C35a",
+   "from": "C35a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king shakes his head and keeps his hand raised; the servants hold still. He does not take the food. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C35b",
+   "from": "C35b",
+   "duration": 6,
+   "prompt": "Animate this painting. The light deepens very slowly. The sun stays above the hills. Nothing moves. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C36a",
+   "from": "C36a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people look at one another and nod quietly. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C37a",
+   "from": "C37a",
+   "duration": 6,
+   "prompt": "Animate this painting. One lays his hand on his heart and nods; the others nod too. Exactly four people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C38a",
+   "from": "C38a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks low and lowers his eyes; the servants listen. Exactly four people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C39a",
+   "from": "C39a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks down at the gold band and turns it a little in his hands. The band keeps its shape. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C39b",
+   "from": "C39b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two brothers stand with folded arms and do not move. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C39c",
+   "from": "C39c",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks up; the stars shine steadily. No shooting stars and no new lights. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "A Great Prince Has Fallen",
+ "card_notes": [
+  "Every spoken word is Scripture: 2 Samuel 3:1–39, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: 2 Samuel 3:1-39 in full, no verses skipped or abridged (39 verses, one beat per verse; the build checks that every word is spoken). Speakers: N narrator, D David, A Abner, J Joab, I Ish-bosheth, X the man who reports to Joab (3:23). Voices of David, Abner and Joab as in s05e03a. Every verse was read in the local BSB snapshot; no slips found.",
+  "The unit's 'also' (1 Chronicles 11-17) is not used: nothing in it runs parallel to 2 Samuel 3 (the list of sons is in 1 Chronicles 3:1-4, where the second son is called Daniel; the film speaks the name of 2 Samuel).",
+  "Still ids: C, the verse and a letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized, REF sheet (no clip).",
+  "New sheets: REF-RIZPAH (RIZPAH, returns in 2 Samuel 21, older) and REF-PALTIEL (PALTIEL, this chapter only). Reused word for word: DAVID_K, ABNER, JOAB, ABISHAI, ASAHEL, ISHB, ABIGAIL and the blocks AHINOAM, DMEN, AMEN of s05e03a, MICHAL of s05e01e. The other wives have descriptions in their prompts only.",
+  "3:2-5 the wives and sons are shown without comment. 3:7 the accusation is spoken as written; whether it was true is not told, not pictured and not decided. 3:14 the hundred foreskins are spoken as written and not pictured. 3:15-16 Michal's feelings are not told: her face is still. Only Paltiel weeps.",
+  "3:27 the stabbing is not shown: the arm round the shoulder, a hand on a sheathed sword, a fallen cap and cloak. 3:30 the BSB sets the verse in brackets; Abishai's part is only the two brothers standing together. 3:29 the curse is spoken as written, with three men on a road as an imagined picture.",
+  "3:18 God's word is quoted by Abner; no light or sign is painted. 3:31 David walks behind the bier (T). 3:35 the sun has not yet set. 3:36-37 the people's judgement is spoken as written.",
+  "The coloured head bands (blue-grey for David's men, dull red for Abner's) continue from s05e03a (D). 3:20 Abner's twenty men are not shown as a counted group. Bahurim and the well of Sirah are not identified places here. Narration is not generated in this unit; shots are laid at assembly."
+ ]
+}
