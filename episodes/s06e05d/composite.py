@@ -1,0 +1,20 @@
+"""Jeremiah set from his sheet into paintings of this unit (pipeline/compose); nothing generated."""
+import sys; sys.path.insert(0,'/tmp/claude-0'); from scene import *
+U='s06e05d'; A=U+'/'; J='JEREMIAH'
+P=lambda n,src,crop=None,dark=.75,br=.92,tint=None,blur=13,h=1300: (lambda b:(port(b,J,h,'R',br,tint),out(U,n,b)))(bg(src,crop,dark,blur))
+P('JHORROR',A+'C23a_t2',None,.9,.72,(.95,.98,1.06))
+b=bg(A+'G09a_t1',(.55,.05,.45),1,3); man(b,J,1650,1150,2250,br=.98); out(U,'JGATE',b)
+b=bg(A+'D06a_t1',None,1,1); man(b,J,1150,1750,1520,br=.95); out(U,'JSTEPS',b)
+P('JPLEAD',A+'G09a_t1',(.5,.0,.5),.85,.98)
+P('JDARK',A+'E22a_t2',(0,.0,.5),.45,.7,(1.05,.97,.88))
+P('JGRIEF',A+'E20a_t1',None,.7,.82)
+b=bg(A+'A12a_t1',None,1,1.5); man(b,J,1150,1750,1520,br=.55,tint=(.85,.93,1.12)); out(U,'JNIGHT',b)
+b=bg(A+'A01a_t1',None,1,1.5); man(b,J,1080,1650,1480,br=.95,tint=(1.05,1,.92)); out(U,'JVILL',b)
+b=bg(A+'G06a_t1',None,1.05,1.5); man(b,J,1080,650,1480,br=.85); out(U,'JGORGE',b)
+P('JRIVER',A+'G06a_t2',None,.8,.82)
+P('JLAMP',A+'K18a_t1',(.3,.35,.5),.6,.85,(1.12,.98,.8),20)
+b=bg(A+'H20a_t1',None,1,1.5); man(b,J,1080,700,1480,br=.88); out(U,'JWALL',b)
+P('JPOT',A+'K04a_t1',None,.6,.9,(1.05,.98,.9),16)
+P('JDAWN',A+'I07a_t1',(0,0,.55),.95,.98,(1.08,1,.88),10)
+b=bg(A+'K11b_t1',None,1,1.5); man(b,J,1150,1800,1520,br=.85); out(U,'JCITY',b)
+sheet()

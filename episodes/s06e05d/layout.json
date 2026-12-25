@@ -1,94 +1,422 @@
 {
- "letters": {},
- "beat_of": {
-  "A01a": "bjer1_01",
-  "A01b": "bjer1_01",
-  "A02a": "bjer1_02",
-  "A04a": "bjer1_04",
-  "A05a": "bjer1_05",
-  "A05b": "bjer1_05",
-  "A06a": "bjer1_06",
-  "A07a": "bjer1_07",
-  "A08a": "bjer1_08",
-  "A09a": "bjer1_09",
-  "A10a": "bjer1_10",
-  "A11a": "bjer1_11",
-  "A11b": "bjer1_11",
-  "A12a": "bjer1_12",
-  "A13a": "bjer1_13",
-  "A14a": "bjer1_14",
-  "A17a": "bjer1_17",
-  "A18a": "bjer1_18",
-  "A18b": "bjer1_18",
-  "A19a": "bjer1_19",
-  "B11a": "bjer2_11",
-  "B12a": "bjer2_12",
-  "B13a": "bjer2_13",
-  "B13b": "bjer2_13",
-  "C23a": "bjer4_23",
-  "C24a": "bjer4_24",
-  "C25a": "bjer4_25",
-  "C26a": "bjer4_26",
-  "C26b": "bjer4_26",
-  "D01a": "bjer7_01",
-  "D02a": "bjer7_02",
-  "D03a": "bjer7_03",
-  "D04a": "bjer7_04",
-  "D05a": "bjer7_05",
-  "D06a": "bjer7_06",
-  "D07a": "bjer7_07",
-  "D08a": "bjer7_08",
-  "D09a": "bjer7_09",
-  "D10a": "bjer7_10",
-  "D11a": "bjer7_11",
-  "D11b": "bjer7_11",
-  "E18a": "bjer8_18",
-  "E19a": "bjer8_19",
-  "E19b": "bjer8_19",
-  "E20a": "bjer8_20",
-  "E21a": "bjer8_21",
-  "E22a": "bjer8_22",
-  "F01a": "bjer9_01",
-  "G01a": "bjer13_01",
-  "G02a": "bjer13_02",
-  "G03a": "bjer13_03",
-  "G04a": "bjer13_04",
-  "G05a": "bjer13_05",
-  "G06a": "bjer13_06",
-  "G07a": "bjer13_07",
-  "G07b": "bjer13_07",
-  "G08a": "bjer13_08",
-  "G09a": "bjer13_09",
-  "G10a": "bjer13_10",
-  "G10b": "bjer13_10",
-  "H16a": "bjer15_16",
-  "H17a": "bjer15_17",
-  "H18a": "bjer15_18",
-  "H19a": "bjer15_19",
-  "H19b": "bjer15_19",
-  "H20a": "bjer15_20",
-  "H20b": "bjer15_20",
-  "I05a": "bjer17_05",
-  "I06a": "bjer17_06",
-  "I07a": "bjer17_07",
-  "I08a": "bjer17_08",
-  "I08b": "bjer17_08",
-  "I09a": "bjer17_09",
-  "I10a": "bjer17_10",
-  "K01a": "bjer18_01",
-  "K03a": "bjer18_03",
-  "K04a": "bjer18_04",
-  "K04b": "bjer18_04",
-  "K05a": "bjer18_05",
-  "K06a": "bjer18_06",
-  "K11a": "bjer18_11",
-  "K11b": "bjer18_11",
-  "K12a": "bjer18_12",
-  "K18a": "bjer18_18",
-  "K18b": "bjer18_18",
-  "K19a": "bjer18_19",
-  "K20a": "bjer18_20",
-  "K20b": "bjer18_20"
+ "max": 6,
+ "anchor": false,
+ "skip": [
+  "A01a",
+  "A01b",
+  "A02a",
+  "A04a",
+  "A05a",
+  "A05b",
+  "A06a",
+  "A07a",
+  "A08a",
+  "A09a",
+  "A10a",
+  "A11a",
+  "A11b",
+  "A12a",
+  "A13a",
+  "A14a",
+  "A17a",
+  "A18a",
+  "A18b",
+  "A19a",
+  "B11a",
+  "B12a",
+  "B13a",
+  "B13b",
+  "C23a",
+  "C24a",
+  "C25a",
+  "C26a",
+  "C26b",
+  "D01a",
+  "D02a",
+  "D03a",
+  "D04a",
+  "D05a",
+  "D06a",
+  "D07a",
+  "D08a",
+  "D09a",
+  "D10a",
+  "D11a",
+  "D11b",
+  "E18a",
+  "E19a",
+  "E19b",
+  "E20a",
+  "E21a",
+  "E22a",
+  "F01a",
+  "G01a",
+  "G02a",
+  "G03a",
+  "G04a",
+  "G05a",
+  "G06a",
+  "G07a",
+  "G07b",
+  "G08a",
+  "G09a",
+  "G10a",
+  "G10b",
+  "H16a",
+  "H17a",
+  "H18a",
+  "H19a",
+  "H19b",
+  "H20a",
+  "H20b",
+  "I05a",
+  "I06a",
+  "I07a",
+  "I08a",
+  "I08b",
+  "I09a",
+  "I10a",
+  "K01a",
+  "K03a",
+  "K04a",
+  "K04b",
+  "K05a",
+  "K06a",
+  "K11a",
+  "K11b",
+  "K12a",
+  "K18a",
+  "K18b",
+  "K19a",
+  "K20a",
+  "K20b",
+  "PJCI",
+  "PJDA",
+  "PJDW",
+  "PJGA",
+  "PJGO",
+  "PJGR",
+  "PJHO",
+  "PJLA",
+  "PJNI",
+  "PJPL",
+  "PJPO",
+  "PJRI",
+  "PJST",
+  "PJVI",
+  "PJWA",
+  "REF-JEREMIAH",
+  "REF-JEREMIAH-YOUNG",
+  "X06e04aA03at1",
+  "X06e04aA03at2",
+  "X06e04aA04at1",
+  "X06e04aA25at1",
+  "X06e04aE21at1",
+  "X06e05aF03at1",
+  "X06e05bA02dt2",
+  "XOA01at1",
+  "XOA05bt2",
+  "XOA10at2",
+  "XOA11at2",
+  "XOA12at1",
+  "XOA13at2",
+  "XOA14at1",
+  "XOB11at2",
+  "XOB13bt1",
+  "XOD04at2",
+  "XOD06at2",
+  "XOD09at2",
+  "XOD10at2",
+  "XOE19at2",
+  "XOE22at1",
+  "XOG05at2",
+  "XOG06at1",
+  "XOG07bt1",
+  "XOG09at2",
+  "XOH18at2",
+  "XOH20at2",
+  "XOH20bt1",
+  "XOI06at1",
+  "XOI08at2",
+  "XOI10at2",
+  "XOK04bt2",
+  "XOK06at1",
+  "XOK12at1",
+  "XOK18at1"
+ ],
+ "again": {
+  "bjer1_01": [
+   "A01a",
+   "XOA01at1"
+  ],
+  "bjer1_02": [
+   "X06e05aF03at1",
+   "X06e04aA25at1"
+  ],
+  "bjer1_04": [
+   "X06e04aA25at1"
+  ],
+  "bjer1_05": [
+   "A05a",
+   "A05b"
+  ],
+  "bjer1_06": [
+   "XOA12at1",
+   "X06e04aA04at1"
+  ],
+  "bjer1_07": [
+   "X06e04aA03at1",
+   "XOA05bt2"
+  ],
+  "bjer1_08": [
+   "X06e04aA25at1",
+   "X06e04aA03at2"
+  ],
+  "bjer1_09": [
+   "X06e04aA25at1",
+   "XOA11at2"
+  ],
+  "bjer1_10": [
+   "A10a",
+   "XOA10at2"
+  ],
+  "bjer1_11": [
+   "A11a",
+   "XOA11at2"
+  ],
+  "bjer1_12": [
+   "A12a"
+  ],
+  "bjer1_13": [
+   "A13a",
+   "XOA13at2"
+  ],
+  "bjer1_14": [
+   "A14a"
+  ],
+  "bjer1_17": [
+   "X06e04aA03at1",
+   "XOA14at1"
+  ],
+  "bjer1_18": [
+   "H20a",
+   "A18b",
+   "XOH20at2"
+  ],
+  "bjer1_19": [
+   "XOA12at1",
+   "XOH20at2"
+  ],
+  "bjer2_11": [
+   "B11a",
+   "XOB11at2"
+  ],
+  "bjer2_12": [
+   "B12a"
+  ],
+  "bjer2_13": [
+   "B13a",
+   "B13b",
+   "XOB13bt1"
+  ],
+  "bjer4_23": [
+   "C23a"
+  ],
+  "bjer4_24": [
+   "C24a"
+  ],
+  "bjer4_25": [
+   "C25a"
+  ],
+  "bjer4_26": [
+   "C26a",
+   "PJHO"
+  ],
+  "bjer7_01": [
+   "PJNI"
+  ],
+  "bjer7_02": [
+   "XOD06at2",
+   "PJGA"
+  ],
+  "bjer7_03": [
+   "PJPL"
+  ],
+  "bjer7_04": [
+   "D04a",
+   "XOD04at2"
+  ],
+  "bjer7_05": [
+   "PJPL"
+  ],
+  "bjer7_06": [
+   "D06a",
+   "PJST"
+  ],
+  "bjer7_07": [
+   "D07a"
+  ],
+  "bjer7_08": [
+   "D08a"
+  ],
+  "bjer7_09": [
+   "D09a",
+   "XOD09at2"
+  ],
+  "bjer7_10": [
+   "D10a",
+   "XOD10at2"
+  ],
+  "bjer7_11": [
+   "D11a",
+   "PJGA"
+  ],
+  "bjer8_18": [
+   "PJDA"
+  ],
+  "bjer8_19": [
+   "E19a",
+   "E19b",
+   "XOE19at2"
+  ],
+  "bjer8_20": [
+   "E20a"
+  ],
+  "bjer8_21": [
+   "PJGR"
+  ],
+  "bjer8_22": [
+   "E22a",
+   "XOE22at1"
+  ],
+  "bjer9_01": [
+   "PJNI",
+   "PJDA"
+  ],
+  "bjer13_01": [
+   "XOD06at2",
+   "PJVI"
+  ],
+  "bjer13_02": [
+   "PJVI"
+  ],
+  "bjer13_03": [
+   "PJDW"
+  ],
+  "bjer13_04": [
+   "XOG06at1",
+   "XOG05at2"
+  ],
+  "bjer13_05": [
+   "G05a"
+  ],
+  "bjer13_06": [
+   "G06a",
+   "PJGO"
+  ],
+  "bjer13_07": [
+   "PJGO",
+   "G07b"
+  ],
+  "bjer13_08": [
+   "PJRI"
+  ],
+  "bjer13_09": [
+   "G09a",
+   "XOG09at2"
+  ],
+  "bjer13_10": [
+   "G10a",
+   "XOG07bt1",
+   "G10b"
+  ],
+  "bjer15_16": [
+   "PJLA",
+   "X06e05bA02dt2"
+  ],
+  "bjer15_17": [
+   "PJLA",
+   "PJNI"
+  ],
+  "bjer15_18": [
+   "H18a",
+   "XOH18at2"
+  ],
+  "bjer15_19": [
+   "PJDW",
+   "XOH20bt1",
+   "PJPL"
+  ],
+  "bjer15_20": [
+   "H20a",
+   "PJWA",
+   "H20b"
+  ],
+  "bjer17_05": [
+   "XOD10at2",
+   "XOI06at1"
+  ],
+  "bjer17_06": [
+   "I06a",
+   "XOI06at1"
+  ],
+  "bjer17_07": [
+   "I07a"
+  ],
+  "bjer17_08": [
+   "I08a",
+   "I08b",
+   "XOI08at2"
+  ],
+  "bjer17_09": [
+   "I09a"
+  ],
+  "bjer17_10": [
+   "I10a",
+   "XOI10at2"
+  ],
+  "bjer18_01": [
+   "PJVI"
+  ],
+  "bjer18_02": [
+   "X06e04aE21at1"
+  ],
+  "bjer18_03": [
+   "K04a"
+  ],
+  "bjer18_04": [
+   "K04a",
+   "K04b"
+  ],
+  "bjer18_05": [
+   "PJPO"
+  ],
+  "bjer18_06": [
+   "K06a",
+   "XOK06at1",
+   "XOK04bt2"
+  ],
+  "bjer18_11": [
+   "PJCI",
+   "K11b",
+   "PJPL"
+  ],
+  "bjer18_12": [
+   "K12a",
+   "XOK12at1"
+  ],
+  "bjer18_18": [
+   "K18a",
+   "XOK18at1",
+   "PJST"
+  ],
+  "bjer18_19": [
+   "PJNI"
+  ],
+  "bjer18_20": [
+   "K20a",
+   "PJCI"
+  ]
  },
  "cues": {
   "tension": [
@@ -96,10 +424,9 @@
    "C26a"
   ],
   "swell": [
-   "K03a",
+   "K04a",
    "K06a"
   ],
-  "strike": null,
-  "resolve": "K20b"
+  "resolve": "PJCI"
  }
 }
