@@ -5,7 +5,7 @@ from author import *
 ID = 's04e03c'; w = L('s04e02e')
 C = {
  'LEVITE': {"name": "the Levite", "ref": "refs/REF-LEVITE-EPHRAIM.jpg", "voice": "bm_daniel",
-  "desc": "the Levite from Ephraim, an Israelite man of about forty, tall and thin, with pale olive skin, a long, closed, hard-to-read face with a narrow, straight nose, thin lips and cool grey-brown eyes, smooth, dark-brown hair parted in the middle to his neck and a long, neatly combed dark-brown beard, wearing an ankle-length long-sleeved tunic of cream wool with a dark-grey woven belt and a slate-blue wool mantle over both shoulders"},
+  "desc": "the Levite from Ephraim, an Israelite man of about fifty, broad, heavy and round-shouldered, with sallow olive skin, a square, fleshy, closed face with a low brow, a flat, broad nose, a heavy double chin and small, cool, grey-brown eyes, short-cropped, receding, pepper-and-salt hair and a short, square, bristly grey beard, wearing an ankle-length long-sleeved tunic of dark-brown wool with a wide black leather belt and a mantle of plain mustard-brown wool over his left shoulder"},
  'CONCUBINE': {"name": "the woman from Bethlehem", "ref": "refs/REF-LEVITES-CONCUBINE.jpg", "voice": "",
   "desc": "the woman from Bethlehem, an Israelite woman of about thirty with warm olive-brown skin, an oval, quiet, sad face with a small, straight nose and large dark-brown eyes, long black hair in one thick braid under a plain dark-red linen head scarf, wearing an ankle-length long-sleeved, high-necked dress of dull ochre-yellow wool with a dark-red woven belt"}}
 B = {k: w['blocks'][k] for k in ['ONE', 'TWO', 'THREE', 'FOUR', 'HANDS', 'NOPEOPLE', 'NOHALO', 'GRAVE', 'HEBREWS', 'ISRM', 'HILLS', 'HILLBG', 'VILL', 'NOWRITE', 'EMPTY', 'PEOPLEJ', 'NOGORE', 'FORMLESS']}
@@ -53,7 +53,7 @@ P('A12a', "Close view of {LEVITE}, cool and decided, shaking his head, the dark 
 P('B14a', "{EMPTY}. {GIBEAH}, black against a sky from which the last red light is going. Very wide view.")
 P('B15a', "{LEVITE}, {CONCUBINE}, and {SERVY}, sit on the ground close to {DONK}, in the middle of {SQUAREG}, at nightfall; nobody else is there. {THREE}. {GRAVE}. Wide view.")
 P('B15b', "Close view of a wooden shutter in a fieldstone house, closed from inside; one narrow strip of warm lamplight shows at its edge. {NOPEOPLE}. {NOWRITE}. Dusk.", 'I')
-P('B16a', "{OLDE}, comes alone through the open town gate of {GIBEAH}, from the fields in the last light. {ONE}. Medium-wide view.")
+P('B16a', "Seen from inside a small walled hill town at dusk: through the open town gate, from the dark fields outside, {OLDE}, comes in toward us into a narrow lane between fieldstone houses. {ONE}. Medium-wide view.")
 P('B17a', "In {SQUAREG}, at dusk {OLDE}, has stopped, surprised, and speaks with an open hand to {LEVITE}, who has stood up from the ground. {TWO}. Medium view.")
 P('B18a', "Close view of {LEVITE}, answering, tired and offended, with a gesture at the closed doors round him. {ONE}. Dark, blurred house walls behind.")
 P('B19a', "Close view: a sack of straw, two flat loaves of bread and a goatskin of wine lie on the ground beside the hoof of a donkey. {NOPEOPLE}. {NOWRITE}. Dusk.")
@@ -72,7 +72,7 @@ P('C25c', "{EMPTY}. A black night sky over the flat roofs of a small hill town, 
 P('C26a', "Grey first light in a stony lane: far away, small, {CONCUBINE}, fully dressed, her head bare, comes slowly along, leaning with one hand on the wall of a house, seen from behind. {ONE}. {NOGORE}. Wide view.")
 P('C27a', "Close view, low: the two still hands of a woman, coming from sleeves of dull ochre-yellow wool, lie on a worn stone threshold before the foot of a closed plank door, in cold morning light. {HANDS}: exactly two hands. {NOGORE}.")
 P('C27b', "Morning: seen from inside the dark house through the open door: {LEVITE}, stands as a black outline in the doorway and looks down at the threshold before his feet. What lies there is not seen. {ONE}. Bright, cold light outside. Medium view.")
-P('C28a', "In the empty square in cold morning light {LEVITE}, seen from behind, leads one donkey away by the rope; on it lies a long shape wholly wrapped in a slate-blue mantle; the boy leads the second donkey behind. {TWO}, exactly two donkeys. {NOGORE}. Wide view.")
+P('C28a', "In the empty square in cold morning light {LEVITE}, seen from behind, leads one donkey away by the rope; on it lies a long shape wholly wrapped in a mustard-brown mantle; the boy leads the second donkey behind. {TWO}, exactly two donkeys. {NOGORE}. Wide view.")
 P('C29a', "The inside of a bare fieldstone house: {LEVITE}, seen from behind, stands before a plain, closed inner curtain, his head sunk, his arms hanging down. {ONE}. No knife, no table. {NOGORE}. Dim light. Medium view.")
 P('C29b', "Seen from a great height: small, single messengers on foot go out from one lonely house along many paths in all directions over {HILLS}. {NOWRITE}. Grey light. Very wide view.")
 P('C30a', "At a village gate a crowd of {HEBREWS}, stands frozen with horror, women with their hands before their mouths, an old man turned away with covered face; before them a messenger with bowed head. {NOGORE}. Medium-wide view.")
@@ -89,7 +89,7 @@ P('D08a', "All the people have risen at once: a sea of {ISRM}, stands upright {A
 P('D12a', "Three elders of Israel with plain staffs stand before the closed gate of a hill town and speak up to {BENJ}, who stand on the wall. {NOWRITE}. Medium-wide view.")
 P('D13a', "Close view of a hard-faced Benjamite leader of about forty-five with a black beard in a dark-red tunic on a town wall, who folds his arms and turns his head away. {ONE}. {HILLBG}.")
 P('D14a', "{BENJ}, in long lines pour from several small hill towns toward {GIBEAH}. Seen from above. Wide view.")
-P('D16a', "Close view: a young Benjamite in a dark-green tunic with a leather sling wound round his LEFT hand and a smooth stone in it, his left arm drawn back, aims with narrowed eyes at a single thin twig far on the right. {ONE}. {HILLBG}.")
+P('D16a', "A young, left-handed Benjamite in a dark-green tunic, seen in full profile, faces toward the left edge of the picture; the arm nearest to us, his left arm, is drawn back and swings a long leather sling with a stone in it, while his other, far arm points forward to the left at a single thin twig on a far wall. {ONE}. {HILLBG}.")
 P('D18a', "Before {ALTARJ}, {ISRM}, kneel with bowed heads, their spears on the ground beside them; an old priest in plain white linen, seen from behind, lifts his hands to a sky of grey cloud. {NOHALO}. Wide view.")
 
 # ===== E: 20:21-48 the war of brothers
