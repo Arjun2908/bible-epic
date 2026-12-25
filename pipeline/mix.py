@@ -67,7 +67,7 @@ hh = tuple(1 / k ** 1.35 for k in range(1, 7))
 for f, a in zip((146.83, 220.0, 293.66, 369.99, 440.0, 587.33, 739.99), (0.9, 0.8, 1.0, 0.9, 0.8, 0.6, 0.4)):
     for det in (-0.0016, 0.0, 0.0016):
         L += 0.0035 * a * st(lambda c: tone(f, hh, det + (0.0004 if c else -0.0004), det * 900 + c)) * maj[:, None]
-music = L * 0.72 + reverb(L, 1.0) * 0.5; music *= (ss(t, 0, 0.6) * (1 - ss(t, DUR - 1, DUR)))[:, None]; music /= np.max(np.abs(music))
+music = L * 0.72 + reverb(L, 1.0) * 0.5; music *= (ss(t, 0, 0.6) * (1 - ss(t, DUR - 1, DUR)))[:, None]; music = np.tanh(music * 0.26 / np.sqrt(np.mean(music ** 2)))      # set by loudness, not by the peak: one loud strike must not make the rest inaudible
 sr, v = wavfile.read(media + '/voice.wav'); v = v.astype(np.float64) / (32768.0 if v.dtype == np.int16 else 1.0)
 if v.ndim > 1: v = v[:, 0]
 assert sr == SR, sr
