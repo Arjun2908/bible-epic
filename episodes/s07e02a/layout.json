@@ -1,112 +1,413 @@
 {
- "letters": {},
- "beat_of": {
-  "A01a": "bdan1_01",
-  "A02a": "bdan1_02",
-  "A02b": "bdan1_02",
-  "A03a": "bdan1_03",
-  "A03b": "bdan1_03",
-  "A06a": "bdan1_06",
-  "A07a": "bdan1_07",
-  "A08a": "bdan1_08",
-  "A08b": "bdan1_08",
-  "A11a": "bdan1_11",
-  "A12a": "bdan1_12",
-  "A14a": "bdan1_14",
-  "A15a": "bdan1_15",
-  "A17a": "bdan1_17",
-  "A19a": "bdan1_19",
-  "B01a": "bdan2_01",
-  "B02a": "bdan2_02",
-  "B03a": "bdan2_03",
-  "B04a": "bdan2_04",
-  "B05a": "bdan2_05",
-  "B10a": "bdan2_10",
-  "B11a": "bdan2_11",
-  "B12a": "bdan2_12",
-  "B16a": "bdan2_16",
-  "B17a": "bdan2_17",
-  "B18a": "bdan2_18",
-  "B19a": "bdan2_19",
-  "B20a": "bdan2_20",
-  "B21a": "bdan2_21",
-  "B21b": "bdan2_21",
-  "B22a": "bdan2_22",
-  "B25a": "bdan2_25",
-  "B26a": "bdan2_26",
-  "B27a": "bdan2_27",
-  "B28a": "bdan2_28",
-  "B31a": "bdan2_31",
-  "B32a": "bdan2_32",
-  "B33a": "bdan2_33",
-  "B34a": "bdan2_34",
-  "B34b": "bdan2_34",
-  "B35a": "bdan2_35",
-  "B35b": "bdan2_35",
-  "B37a": "bdan2_37",
-  "B38a": "bdan2_38",
-  "B39a": "bdan2_39",
-  "B40a": "bdan2_40",
-  "B44a": "bdan2_44",
-  "B45a": "bdan2_45",
-  "B47a": "bdan2_47",
-  "B48a": "bdan2_48",
-  "C01a": "bdan3_01",
-  "C01b": "bdan3_01",
-  "C04a": "bdan3_04",
-  "C05a": "bdan3_05",
-  "C06a": "bdan3_06",
-  "C06b": "bdan3_06",
-  "C08a": "bdan3_08",
-  "C12a": "bdan3_12",
-  "C13a": "bdan3_13",
-  "C14a": "bdan3_14",
-  "C15a": "bdan3_15",
-  "C15b": "bdan3_15",
-  "C16a": "bdan3_16",
-  "C17a": "bdan3_17",
-  "C18a": "bdan3_18",
-  "C19a": "bdan3_19",
-  "C19b": "bdan3_19",
-  "C20a": "bdan3_20",
-  "C22a": "bdan3_22",
-  "C23a": "bdan3_23",
-  "C24a": "bdan3_24",
-  "C25a": "bdan3_25",
-  "C25b": "bdan3_25",
-  "C26a": "bdan3_26",
-  "C26b": "bdan3_26",
-  "C28a": "bdan3_28",
-  "C28b": "bdan3_28",
-  "C30a": "bdan3_30"
+ "max": 6,
+ "anchor": false,
+ "skip": [
+  "A01a",
+  "A02a",
+  "A02b",
+  "A03a",
+  "A03b",
+  "A06a",
+  "A07a",
+  "A08a",
+  "A08b",
+  "A11a",
+  "A12a",
+  "A14a",
+  "A15a",
+  "A17a",
+  "A19a",
+  "B01a",
+  "B02a",
+  "B03a",
+  "B04a",
+  "B05a",
+  "B10a",
+  "B11a",
+  "B12a",
+  "B16a",
+  "B17a",
+  "B18a",
+  "B19a",
+  "B20a",
+  "B21a",
+  "B21b",
+  "B22a",
+  "B25a",
+  "B26a",
+  "B27a",
+  "B28a",
+  "B31a",
+  "B32a",
+  "B33a",
+  "B34a",
+  "B34b",
+  "B35a",
+  "B35b",
+  "B37a",
+  "B38a",
+  "B39a",
+  "B40a",
+  "B44a",
+  "B45a",
+  "B47a",
+  "B48a",
+  "C01a",
+  "C01b",
+  "C04a",
+  "C05a",
+  "C06a",
+  "C06b",
+  "C08a",
+  "C12a",
+  "C13a",
+  "C14a",
+  "C15a",
+  "C15b",
+  "C16a",
+  "C17a",
+  "C18a",
+  "C19a",
+  "C19b",
+  "C20a",
+  "C22a",
+  "C23a",
+  "C24a",
+  "C25a",
+  "C25b",
+  "C26a",
+  "C26b",
+  "C28a",
+  "C28b",
+  "C30a",
+  "PDAND",
+  "PDANF",
+  "PDANK",
+  "PDANN",
+  "PDANT",
+  "PFOUR",
+  "PKING",
+  "PKINGA",
+  "PKINGF",
+  "PKINGFU",
+  "PKINGI",
+  "PKINGN",
+  "PKINGR",
+  "PKINGS",
+  "PMESH",
+  "PSHAD",
+  "PSTAT",
+  "PSTATH",
+  "PSTATL",
+  "PTHRE",
+  "PTHREE",
+  "PTHRF",
+  "PTHRK",
+  "PTHRO",
+  "REF-ABEDNEGO",
+  "REF-DANIEL-YOUNG",
+  "REF-DREAM-STATUE",
+  "REF-MESHACH",
+  "REF-SHADRACH",
+  "XOA02at2",
+  "XOA03bt2",
+  "XOA07at1",
+  "XOA14at1",
+  "XOB11at1",
+  "XOB12at2",
+  "XOB18at2",
+  "XOB21at2",
+  "XOB33at2",
+  "XOB34at1",
+  "XOB35at1",
+  "XOB35bt2",
+  "XOB38at2",
+  "XOB39at2",
+  "XOB40at2",
+  "XOB44at2",
+  "XOC04at2",
+  "XOC05at1",
+  "XOC06at1",
+  "XOC06bt2",
+  "XOC19bt2",
+  "XOC22at1",
+  "XOC23at1"
+ ],
+ "again": {
+  "bdan1_01": [
+   "A01a",
+   "PKINGF"
+  ],
+  "bdan1_02": [
+   "A02a",
+   "A02b",
+   "XOA02at2"
+  ],
+  "bdan1_03": [
+   "PKING",
+   "A03b"
+  ],
+  "bdan1_06": [
+   "XOA03bt2",
+   "PDANF"
+  ],
+  "bdan1_07": [
+   "A07a",
+   "XOA07at1"
+  ],
+  "bdan1_08": [
+   "PDANT",
+   "PDANF"
+  ],
+  "bdan1_11": [
+   "PDANT",
+   "XOA07at1"
+  ],
+  "bdan1_12": [
+   "A12a"
+  ],
+  "bdan1_14": [
+   "A14a"
+  ],
+  "bdan1_15": [
+   "XOA14at1"
+  ],
+  "bdan1_17": [
+   "A14a",
+   "PDANN",
+   "XOB11at1"
+  ],
+  "bdan1_19": [
+   "PDANK",
+   "PKINGF"
+  ],
+  "bdan2_01": [
+   "PKINGN",
+   "B11a"
+  ],
+  "bdan2_02": [
+   "PKING",
+   "XOB38at2"
+  ],
+  "bdan2_03": [
+   "PKINGN"
+  ],
+  "bdan2_04": [
+   "PKINGF",
+   "XOB11at1"
+  ],
+  "bdan2_05": [
+   "PKINGF",
+   "B12a",
+   "PKING"
+  ],
+  "bdan2_10": [
+   "PKING",
+   "XOB38at2",
+   "PKINGF"
+  ],
+  "bdan2_11": [
+   "B11a"
+  ],
+  "bdan2_12": [
+   "B12a",
+   "XOB12at2"
+  ],
+  "bdan2_16": [
+   "PDANK"
+  ],
+  "bdan2_17": [
+   "PDANT",
+   "B18a"
+  ],
+  "bdan2_18": [
+   "B18a",
+   "XOB18at2"
+  ],
+  "bdan2_19": [
+   "PDANN"
+  ],
+  "bdan2_20": [
+   "PDAND"
+  ],
+  "bdan2_21": [
+   "B21a",
+   "XOB21at2"
+  ],
+  "bdan2_22": [
+   "B22a"
+  ],
+  "bdan2_25": [
+   "XOB12at2",
+   "PDANK"
+  ],
+  "bdan2_26": [
+   "PKINGF",
+   "PDANF"
+  ],
+  "bdan2_27": [
+   "PDANF"
+  ],
+  "bdan2_28": [
+   "PDANK",
+   "XOB11at1",
+   "PKINGN"
+  ],
+  "bdan2_31": [
+   "PSTAT",
+   "XOB33at2"
+  ],
+  "bdan2_32": [
+   "PSTATH"
+  ],
+  "bdan2_33": [
+   "B33a"
+  ],
+  "bdan2_34": [
+   "B34a",
+   "PSTATL"
+  ],
+  "bdan2_35": [
+   "B35a",
+   "XOB35at1",
+   "B35b"
+  ],
+  "bdan2_36": [
+   "XOB35bt2"
+  ],
+  "bdan2_37": [
+   "PKINGF",
+   "XOB38at2"
+  ],
+  "bdan2_38": [
+   "B38a",
+   "PSTATH"
+  ],
+  "bdan2_39": [
+   "B39a",
+   "XOB39at2"
+  ],
+  "bdan2_40": [
+   "B40a",
+   "XOB40at2"
+  ],
+  "bdan2_44": [
+   "B44a",
+   "XOB40at2",
+   "XOB44at2"
+  ],
+  "bdan2_45": [
+   "XOB34at1",
+   "B35a",
+   "PDANF"
+  ],
+  "bdan2_47": [
+   "PDANK",
+   "PKINGF"
+  ],
+  "bdan2_48": [
+   "PDAND",
+   "B38a"
+  ],
+  "bdan3_01": [
+   "C01a",
+   "PKINGI"
+  ],
+  "bdan3_04": [
+   "C04a"
+  ],
+  "bdan3_05": [
+   "C05a",
+   "XOC05at1"
+  ],
+  "bdan3_06": [
+   "C06a"
+  ],
+  "bdan3_08": [
+   "XOC04at2"
+  ],
+  "bdan3_09": [
+   "PKINGI"
+  ],
+  "bdan3_12": [
+   "C06b",
+   "XOC06bt2"
+  ],
+  "bdan3_13": [
+   "PKINGF",
+   "PTHRK"
+  ],
+  "bdan3_14": [
+   "PTHRK",
+   "PKINGF"
+  ],
+  "bdan3_15": [
+   "XOC05at1",
+   "C06b",
+   "C15b"
+  ],
+  "bdan3_16": [
+   "PTHREE"
+  ],
+  "bdan3_17": [
+   "PSHAD",
+   "XOC06at1"
+  ],
+  "bdan3_18": [
+   "PMESH",
+   "PTHREE"
+  ],
+  "bdan3_19": [
+   "PKINGR",
+   "C19b"
+  ],
+  "bdan3_20": [
+   "PTHRF",
+   "XOC19bt2"
+  ],
+  "bdan3_21": [
+   "XOC22at1",
+   "C23a"
+  ],
+  "bdan3_22": [
+   "C22a",
+   "C19b"
+  ],
+  "bdan3_23": [
+   "C23a",
+   "XOC23at1"
+  ],
+  "bdan3_24": [
+   "PKINGR",
+   "PKINGA"
+  ],
+  "bdan3_25": [
+   "PKINGA",
+   "PFOUR"
+  ],
+  "bdan3_26": [
+   "PKINGFU",
+   "PFOUR",
+   "PTHRO"
+  ],
+  "bdan3_28": [
+   "PKINGS",
+   "PTHRO",
+   "PFOUR"
+  ],
+  "bdan3_30": [
+   "PTHRE"
+  ]
  },
  "cues": {
   "tension": [
-   "C19a",
+   "PKINGR",
    "C23a"
   ],
   "swell": [
-   "C25a",
-   "C26b"
+   "PFOUR",
+   "PTHRO"
   ],
-  "strike": null,
-  "resolve": "C30a"
- },
- "again": {
-  "bdan2_28": [
-   "B19a"
-  ],
-  "bdan2_44": [
-   "B34b"
-  ],
-  "bdan2_45": [
-   "B31a"
-  ],
-  "bdan3_12": [
-   "C06b"
-  ],
-  "bdan3_15": [
-   "C14a"
-  ]
+  "resolve": "PTHRE"
  }
 }

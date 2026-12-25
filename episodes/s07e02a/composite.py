@@ -1,0 +1,51 @@
+"""Scenes composed in code from character sheets and existing paintings (pipeline/compose; paths are those of the work folder, needs the stills of the named units). Nothing generated."""
+import sys; sys.path.insert(0,'/tmp/claude-0'); from scene import *
+U='s07e02a'; A='s07e02a/'; HALL='s06e05c/A28b_t1'
+hall=lambda d=1.0,bl=0: bg(hallclean(),(.18,.18,.80),d,bl)
+N='NEBUCHADNEZZAR'; D='DANIEL-YOUNG'; S,M,B='SHADRACH','MESHACH','ABEDNEGO'
+im=cv2.imread('/tmp/claude-0/med/s07e02a/stills/C23a_t2.jpg'); q=cv2.resize(im,(704,396)); L=cv2.cvtColor(q,cv2.COLOR_BGR2HSV).astype(int); m=np.zeros((396,704),np.uint8)
+for x0,y0,x1,y1 in((380,20,540,140),(260,120,430,220),(400,190,560,290)): m[y0:y1,x0:x1]=1
+src=q.copy(); 
+for x0,y0,x1,y1 in((380,20,540,140),(260,120,430,220),(400,190,560,290)):
+    h,w=y1-y0,x1-x0; pat=q[250:250+h,200:200+w] if False else cv2.flip(q[240:240+h,230:230+w],1); e=cv2.GaussianBlur(np.pad(np.ones((h-40,w-40),np.float32),20),(0,0),9)[...,None]; src[y0:y1,x0:x1]=(q[y0:y1,x0:x1]*(1-e)+pat*e)
+cv2.imwrite('/tmp/claude-0/fire.png',cv2.resize(src,(2816,1584),interpolation=cv2.INTER_CUBIC))
+b=hall(); man(b,N,900,1500,1290,br=.95); out(U,'KING',b)
+b=hall(.8,14); port(b,N,1358,'R',.95); out(U,'KINGF',b)
+b=hall(); man(b,N,860,1680,1240,br=.92); man(b,D,900,620,1330,br=.9); out(U,'DANKING',b)
+b=hall(.75,14); port(b,D,1300,1150,.92); out(U,'DANF',b)
+b=bg(A+'A12a_t1',None,.45,22); port(b,D,1300,1500,.85,(1.05,1,.9)); out(U,'DANTABLE',b)
+b=bg(A+'B22a_t2',None,.5,18); glow(b,700,300,900,.75); port(b,D,1280,1500,.9,(1.1,1.0,.8)); out(U,'DANNIGHT',b)
+b=bg(A+'B38a_t1',None,.95,3); man(b,D,1750,700,1900,br=1.0,tint=(1.08,1,.88)); out(U,'DANDAWN',b)
+b=bg('refs/REF-DREAM-STATUE.jpg'); out(U,'STATUE',b)
+b=bg('refs/REF-DREAM-STATUE.jpg',(.33,0,.34)); out(U,'STATUEH',b)
+b=bg('refs/REF-DREAM-STATUE.jpg',(.3,.5,.4)); out(U,'STATUEL',b)
+b=bg(A+'B11a_t2',(0,0,1),.6,20); port(b,N,1358,'R',.6,(.8,.9,1.15)); out(U,'KINGNIGHT',b)
+b=bg(A+'C01a_t1',None,1,2); man(b,N,1900,1850,2160,br=.95,tint=(1.05,1,.9)); out(U,'KINGIDOL',b)
+b=hall(); man(b,N,800,1690,1190,br=.92)
+for n,x,h in((S,330,900),(M,690,900),(B,1040,900)): man(b,n,h,x,1330,br=.92)
+out(U,'THREEKING',b)
+b=hall(.8,9)
+for n,x,h in((S,560,1900),(B,1840,1900),(M,1200,1900)): man(b,n,h,x,2050,br=.93)
+out(U,'THREE',b)
+b=hall(.7,14); port(b,S,1300,'R',.95); out(U,'SHAD',b)
+b=hall(.7,14); port(b,M,1230,'R',.95); port(b,B,1180,900,.9); out(U,'MESHABED',b)
+b=bg(A+'C19b_t1',(.35,.0,.6),.8,16); port(b,N,1358,'R',.95,(1.25,.9,.7)); out(U,'KINGRAGE',b)
+b=bg(A+'C19b_t1',None,.9)
+for n,x in((S,1000),(M,1230),(B,1440)): man(b,n,520,x,1330,br=.62,tint=(1.15,.95,.8))
+out(U,'THREEFURN',b)
+f=bg('/tmp/claude-0/fire.png',(.3,.3,.7),1.0,2); b=f.copy()
+for n,x in((S,520),(M,960),(B,1880)): man(b,n,960,x,1290,br=1.12,tint=(1.15,1.0,.75),shadow=False)
+glow(b,1420,330,330,.95,(255,235,170)); light(b,D,980,1420,1290)
+y,x=np.mgrid[0:H0,0:W0].astype(np.float32); m=np.clip((y-980)/330,0,1)*(.55+.35*np.sin(x/61+np.sin(x/23)*1.3)); m=cv2.GaussianBlur(m,(0,0),14); front(b,f,lambda:np.clip(m,0,.85)); 
+b=b*.93+f*.10; out(U,'FOURFIRE',b)
+b=bg('/tmp/claude-0/fire.png',(.3,.3,.6),.7,18); port(b,N,1358,'R',.98,(1.2,1.0,.72)); out(U,'KINGAWE',b)
+b=bg(A+'C19b_t1',None,1); man(b,N,640,520,1330,br=.7,tint=(1.2,.95,.75)); out(U,'KINGFURN',b)
+b=bg(A+'C06a_t2',(.1,.12,.85),1)
+for n,x in((S,980),(M,1250),(B,1520)): man(b,n,640,x,1310,br=.9,tint=(1.05,1,.92))
+out(U,'THREEOUT',b)
+b=bg(A+'B38a_t1',None,1,1.5)
+for n,x in((S,1330),(M,1640),(B,1950)): man(b,n,860,x,1320,br=.92,tint=(1.08,1,.88))
+out(U,'THREEEND',b)
+b=bg(A+'B35b_t1',(0,0,.8),1,8); port(b,N,1358,'R',.98,(1.05,1,.92)); out(U,'KINGSKY',b)
+# the stone and the statue
+sheet()
