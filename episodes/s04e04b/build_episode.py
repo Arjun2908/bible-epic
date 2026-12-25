@@ -5,18 +5,17 @@ import author, bsb; from author import *
 ID = 's04e04b'; g = L('s04e02c'); a = L('s04e04a')
 C = {k: a['characters'][k] for k in ('RUTH', 'NAOMI', 'BOAZ')}
 B = {k: g['blocks'][k] for k in ['ONE', 'TWO', 'HANDS', 'NOPEOPLE', 'NOHALO', 'GRAVE', 'HEBREWS', 'HILLBG', 'NOWRITE']}
+B.update({k: a['blocks'][k] for k in ['BETHL', 'NHOUSE', 'GIRLS']})
 B.update({
- "BETHL": "Bethlehem, a small walled hill town of low, flat-roofed houses of pale fieldstone on a ridge above terraced barley fields; no towers, no domes, no arches, no columns",
+ "MEN": "harvest workers, bearded Israelite men with curly dark hair and headcloths, in knee-length wool tunics of cream, brown and grey",
  "BGATE": "the town gate of Bethlehem, a square opening under one straight, heavy wooden beam in a rough, low fieldstone wall; no arch, no battlements",
  "TFLOOR": "a threshing floor, a wide, round, level place of bare, beaten earth on an open hillside, with big golden heaps of threshed barley grain and stacks of sheaves at its edge",
  "HEAP": "a big, smooth, golden heap of threshed barley grain, as high as a man's waist",
- "NHOUSE": "a small, poor, clean room with rough fieldstone walls, a woven mat on the floor and a basket of barley",
  "ROOMBG": "Behind there is only one plain, dim fieldstone wall with nothing on it",
  "NIGHT": "It is deep night, dark blue and calm, lit softly by a moon that is outside the picture",
  "NIGHTBG": "Behind there are only the dark shape of a grain heap and the dark blue night sky: no buildings, no lamps",
  "SHAWL": "a wide, plain, cream-coloured wool shawl over her head and shoulders",
  "KINSMAN": "a stout man of about fifty in an ankle-length robe of dark-yellow wool with a brown mantle and a brown head cloth",
- "MEN": "bearded Israelite harvest workers in knee-length tunics of brown, cream and grey wool",
  "APART": "Both are fully dressed, and there is a clear space between them",
 })
 VO = {"RU": C['RUTH']['voice'], "NA": C['NAOMI']['voice'], "BO": C['BOAZ']['voice']}
@@ -40,16 +39,15 @@ def M(i, prompt, motion, k=None, tag='T'):      # k people: the count is said to
     S(i, prompt, motion, tag)
 
 # Ruth 3:1-5, Naomi's plan
-M('A01a', "{NAOMI}, sits on a woven mat across from {RUTH}, who has laid down her sickle-worn hands in her lap and listens. {TWO}. {NHOUSE}. Warm evening light through a doorway outside the picture. Medium-wide view, from the side, both in profile.", "Only the old woman speaks, gently; the younger woman listens with closed lips.", 2)
+M('A01a', "{NAOMI}, sits on a woven mat across from {RUTH}, who has laid down her tired hands in her lap and listens. {TWO}. {NHOUSE}. Warm evening light through a doorway outside the picture. Medium-wide view, from the side, both in profile.", "Only the old woman speaks, gently; the younger woman listens with closed lips.", 2)
 M('A01b', "Close view of {NAOMI}, speaking with tender concern to someone on the right. {ONE}. {ROOMBG}. Warm evening light.", "She speaks quietly, her head still." + LIPS.replace('His', 'Her').replace('his', 'her'), 1)
-M('A02a', "In bright daylight {BOAZ}, stands at the edge of a golden barley field and watches three women in long wool dresses and head scarves who bind sheaves; one of the three is {RUTH}. Four people in all: the man and three women. Medium-wide view.", "The women bend over the sheaves; the man stands still." + SHUT)
+M('A02a', "In bright daylight {BOAZ}, stands at the edge of a golden barley field and watches two {GIRLS}, and {RUTH}, who bind sheaves. Four people in all: the man and three women. Medium-wide view.", "The women bend over the sheaves; the man stands still." + SHUT)
 M('A02b', "{TFLOOR}. In a golden evening wind {BOAZ}, throws grain high with a plain wooden winnowing fork, and the pale chaff drifts away to the left in the low light. {ONE}. Medium-wide view.", "The pale chaff drifts slowly to the left; the man stands with his fork.", 1)
 M('A03a', "{RUTH}, kneels, fully dressed, before a wide clay bowl of water on the floor and holds both wet hands to her cheeks. {ONE}. {ROOMBG}. Soft evening light. Medium view.", "", 1)
 M('A03b', "Close view: a small, round clay flask of scented oil with a wooden stopper stands beside a neatly folded, cream-coloured wool shawl on a woven mat. {NOPEOPLE}. {NOWRITE}. {ROOMBG}.", "", tag='I')
 M('A03c', "{NAOMI}, lays {SHAWL}, round the shoulders of {RUTH}, who stands before her. {TWO}. {ROOMBG}. Lamplight from outside the picture. Medium view, from the side.", "The old woman smooths the shawl on the younger woman's shoulder; both stand still." + SHUT, 2, 'I')
-M('A03d', "Seen from high on the hill at dusk: far below the dark fields lies {TFLOOR}, with one small cooking fire and a few tiny figures sitting round it. Very wide view.", "", tag='I')
 M('A04a', "Very close view of the wise, lined face of {NAOMI}, speaking softly and earnestly. {ONE}. {ROOMBG}. Lamplight from the side.", "She speaks slowly, her head still." + LIPS.replace('His', 'Her').replace('his', 'her'), 1)
-M('A04b', "{NIGHT}. {HEAP}, and at its end, small in the wide, quiet picture, one sleeping man wholly wrapped in a dark mantle. Nobody else. Wide view.", "", tag='I')
+M('A04b', "{NIGHT}. {HEAP}, and at its end, small in the wide, quiet picture, one sleeping man wholly wrapped in a dark-red mantle. Nobody else. Wide view.", "", tag='I')
 M('A04c', "Close view of {RUTH}, listening with lowered eyes, thoughtful and brave. {ONE}. {ROOMBG}. Lamplight from the side.", "She breathes slowly and lowers her eyes a little more." + SHUT, 1)
 M('A05a', "Close view of {RUTH}, looking straight at someone on the left, resolved and trusting, answering. {ONE}. {ROOMBG}.", "She answers calmly, her head still." + LIPS.replace('His', 'Her').replace('his', 'her'), 1)
 # 3:6-8, the night
@@ -58,16 +56,15 @@ M('A06b', "{RUTH}, with {SHAWL}, stands hidden in the shadow behind a tall stack
 M('A07a', "{BOAZ}, sits on the ground with four {MEN}, round a cloth with flat bread, a bowl of roasted grain and plain clay cups, content and in good spirits, in the warm light of a low fire. Five men in all. {TFLOOR}, dark behind them. Medium-wide view.", "The men sit and talk quietly; one lifts a piece of bread. The fire stays small.")
 M('A07b', "{NIGHT}. {BOAZ}, lies down on his side on straw at the foot of {HEAP}, and draws his wide mantle over himself. {ONE}. Medium-wide view.", "He lays his head down on his arm and lies still.", 1)
 M('A07c', "{NIGHT}. {RUTH}, with {SHAWL}, comes with a careful, silent step between two dark heaps of grain, her hand holding the shawl together. {ONE}. Seen from the side, going from left to right. Medium-wide view.", "She takes two slow, careful steps to the right.", 1)
-M('A07d', "{NIGHT}. Close view: a woman's hand folds back the end of a heavy, striped wool mantle from a sleeping man's sandalled feet on straw. {HANDS}. Only the feet and ankles of the man are seen.", "", tag='T')
+M('A07d', "{NIGHT}. Close view: a woman's hand from a blue-green sleeve folds back the end of a heavy, dark-red wool mantle with a narrow cream border from a sleeping man's sandalled feet on straw. {HANDS}. Only the feet and ankles of the man are seen.", "", tag='T')
 M('A08a', "{NIGHT}, with many small stars. Seen from far above: {TFLOOR}; at the end of one heap a man lies asleep under his mantle, and across the ground at his feet, an arm's length away, lies a woman wrapped wholly in a cream shawl, like two small, dark shapes. {TWO}. Very wide view.", "", 2)
 M('A08b', "{NIGHT}. {BOAZ}, has started up from sleep, leaning on one arm, his mantle round him, and stares, wide awake, toward the ground on the right. {ONE}. {NIGHTBG}. Medium view.", "He breathes quickly and stares to the right; he stays leaning on his arm." + SHUT, 1)
 M('A09a', "{NIGHT}. {BOAZ}, sits upright on the straw on the left, wrapped in his mantle, and peers at {RUTH}, who kneels on the ground at the far end of the straw on the right, her face half hidden by {SHAWL}. {TWO}. {APART}. {NIGHTBG}. Medium-wide view, from the side.", "Only the man speaks, astonished and low; the woman kneels motionless.", 2)
 M('A09b', "Close view of {RUTH}, with {SHAWL}, her face lifted in the soft moonlight, humble and without fear, speaking. {ONE}. {NIGHTBG}.", "She speaks quietly, her head still." + LIPS.replace('His', 'Her').replace('his', 'her'), 1)
-M('A09c', "{NIGHT}. Close view: a woman's open hand rests on the ground beside the fringed corner of a wide, striped wool mantle that lies spread on straw. {HANDS}: exactly one hand.", "", tag='I')
+M('A09c', "{NIGHT}. Close view: a woman's open hand from a blue-green sleeve rests on the ground beside the corner of a wide, dark-red wool mantle with a narrow cream border that lies spread on straw. {HANDS}: exactly one hand.", "", tag='I')
 # 3:10-13, the answer of Boaz
 M('A10a', "Close view of {BOAZ}, moved and kind, speaking softly in the moonlight. {ONE}. {NIGHTBG}.", "He speaks quietly, his head still." + LIPS, 1)
 M('A10b', "Bright morning. {RUTH}, carries a heavy bundle of barley stalks in her arms along a stubble field, looking at her path, while behind her three young, bearded reapers, one in a fine blue robe and two in patched brown tunics, look after her. Four people in all. Medium-wide view.", "The young men stand still and look; the woman walks one slow step on.")
-M('A10c', "{NIGHT}. {BOAZ}, sitting, and {RUTH}, kneeling, face each other beside {HEAP}, quiet and full of respect. {TWO}. {APART}. {NOHALO}. Wide view, from the side.", "", 2)
 M('A11a', "{NIGHT}. {BOAZ}, sits on the left and holds out one open hand, palm up, in reassurance; across from him kneels {RUTH}, who looks at him. {TWO}. {APART}. They do not touch. {NIGHTBG}. Medium view, from the side.", "Only the man speaks, calmly, his hand still; the woman listens with closed lips.", 2)
 M('A11b', "Close view of {RUTH}, with {SHAWL}, as the fear leaves her face; her eyes shine a little, her lips are closed. {ONE}. {NIGHTBG}. The eyes are quite natural, without glow.", "She breathes out slowly." + SHUT, 1)
 M('A11c', "By day {RUTH}, walks past {BGATE}, a basket of grain on her hip, and a few older {HEBREWS}, who sit and stand by the wall, look at her with respect. Medium-wide view.", "")
@@ -82,13 +79,13 @@ M('A14a', "The last grey hour before dawn, no sun, a narrow pale strip over blac
 M('A14b', "In dim, blue-grey twilight before dawn {RUTH}, stands up from the straw and draws {SHAWL}, close round her face, so that she is hardly to be recognised. {ONE}. Medium view.", "She holds the shawl close and stands still.", 1)
 M('A14c', "Close view of {BOAZ}, in dim, blue-grey twilight before dawn, speaking very low, in earnest, one finger raised near his chest. {ONE}. {NIGHTBG}.", "He speaks very quietly, his finger still." + LIPS, 1)
 M('A15a', "In dim, grey twilight {RUTH}, on the right holds out a wide cream shawl like a sack with both hands, and {BOAZ}, on the left bends to {HEAP}, with a plain wooden measuring tub. {TWO}. {APART}. Medium-wide view, from the side.", "The woman holds the shawl still; the man bends slowly over the grain.", 2)
-M('A15b', "Close view: golden barley grain lies in a high mound in the hollow of a cream wool shawl held by two hands; an empty round wooden measure is beside it. {HANDS}. Grey early light.", "")
+M('A15b', "Close view: golden barley grain lies in a high mound in the hollow of a cream wool shawl held open by two hands from blue-green sleeves; an empty round wooden measure is beside it. {HANDS}. Grey early light.", "")
 M('A15c', "In grey early light {BOAZ}, lifts a big, heavy, knotted cream-coloured bundle of grain onto the shoulder of {RUTH}, who steadies it with both hands. {TWO}. Medium view, from the side.", "She holds the bundle on her shoulder with both hands; the man takes his hands away and stands back.", 2)
 M('A15d', "In the first pale daylight {BOAZ}, seen from behind, his back to us, climbs a stony path up toward {BGATE}, with quick, long steps. {ONE}. Wide view.", "He walks on up the path, seen from behind the whole time.", 1)
 # 3:16-18, home
 M('A16a', "Early morning. {NAOMI}, stands in the doorway of a small fieldstone house, one hand on the doorpost, and looks with anxious expectation at {RUTH}, who comes to her on the left with a heavy cream-coloured bundle on her shoulder. {TWO}. Medium-wide view, from the side.", "Only the old woman speaks; the younger woman stands before her with the bundle.", 2)
 M('A16b', "{RUTH}, and {NAOMI}, sit close together on a woven mat, and Ruth tells her story with quiet hands while the old woman bends forward to hear every word. {TWO}. {ROOMBG}. Morning light from the side. Medium view.", "Only the younger woman speaks, quietly; the old woman listens, motionless.", 2)
-M('A17a', "Close view: a cream shawl lies open on a woven mat, heaped high with golden barley grain; the thin, wrinkled hands of an old woman are sunk into the grain. {HANDS}: exactly two hands.", "The old hands lie still in the grain; one finger moves a little.", 0)
+M('A17a', "Close view: a cream shawl lies open on a woven mat, heaped high with golden barley grain; the thin, wrinkled hands of an old woman in charcoal-grey sleeves are sunk into the grain. {HANDS}: exactly two hands.", "The old hands lie still in the grain; one finger moves a little.", 0)
 M('A17b', "Close view of {RUTH}, with warm, quiet joy, speaking to someone on the right. {ONE}. {ROOMBG}. Morning light.", "She speaks quietly, her head still." + LIPS.replace('His', 'Her').replace('his', 'her'), 1)
 M('A18a', "Close view of {NAOMI}, calm and sure, new hope in her old eyes, speaking. {ONE}. {ROOMBG}. Morning light.", "She speaks slowly and surely, her head still." + LIPS.replace('His', 'Her').replace('his', 'her'), 1)
 M('A18b', "In clear morning sun {BOAZ}, passes under the beam of {BGATE}, with a determined face, his mantle over his shoulder, coming toward us. {ONE}. Medium-wide view.", "He takes two firm steps toward us.", 1, 'I')
@@ -99,7 +96,7 @@ NOTES = [
  "Speakers: N narrator, NA Naomi, RU Ruth, BO Boaz. Sheets, descriptions and voices of all three are those of s04e04a; no new sheet is made here.",
  "Still ids: A, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
  "3:4, 7 the uncovering of the feet is shown as written: a hand folds the end of a mantle back from sandalled feet. The night is pictured with both fully dressed and a clear space between them, because Boaz calls her a woman of noble character (3:11) and sends her home with a promise; what 'uncover his feet' may further imply is not discussed.",
- "3:9 'the corner of your garment' is shown as the fringed corner of his mantle; that the Hebrew word also means 'wing' (2:12) is not pictured.",
+ "3:9 'the corner of your garment' is shown as the corner of his mantle; that the Hebrew word also means 'wing' (2:12) is not pictured.",
  "3:12 the nearer redeemer is not named by the text: a man seen only from behind.",
  "3:15 'six measures': the size of the measure is not given, so the six are not counted out; one empty tub and one heap in the shawl. The BSB follows the reading 'he went into the city': Boaz is shown going up to the gate, Ruth coming home separately.",
  "The moon, the weather and the hour of the meal are I.",
