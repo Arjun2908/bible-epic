@@ -24,7 +24,7 @@ B.update({
  "AROOM": "a bare, dim room with rough stone walls and a clay floor, a mat and one clay jar",
  "PROOM": "a plain, high room with walls of smooth pale stone and a ceiling of cedar beams; no carving, no pictures, no arches",
  "JERUSW": "Jerusalem, a walled city of pale stone on a narrow ridge between two deep valleys, low flat roofs; no arches, no domes, no spires, no columns",
- "TWALL": "one high, plain wall of huge, squared, pale stone blocks without any opening",
+ "TWALL": "one high, plain wall of huge, squared, pale stone blocks",
  "EGYPT": "Egyptian soldiers, clean-shaven, brown-skinned men with short, straight black hair, bareheaded, in knee-length white linen tunics with brown leather belts, with bronze spears and tall hide shields rounded at the top",
  "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, bareheaded or with a plain brown cloth band round the hair, in simple, knee-length, long-sleeved tunics of cream, brown and grey wool with cloth belts, with spears and large rectangular shields of brown hide; no helmets, no armour, no metal",
  "CUSH": "Cushite warriors, tall, strong, very dark-skinned men with close-cropped black hair, in knee-length tunics of white and ochre linen with leopard-skin sashes, with long spears and big hide shields",
@@ -63,7 +63,7 @@ P('A05b', "Seen from a hill: a tiny woman in a dark-grey shawl comes along the r
 P('A06a', "Low view from inside a dark room: on the threshold of a low, open door stand a woman's two feet in worn sandals under the hem of a patched grey-brown dress, bright daylight behind them. No face is seen.")
 P('A06b', "In {AROOM}: {AHIJAH_B}, seated on the right, has stretched out his open hand toward the door before she could speak; {JWIFE}, stands on the left in the doorway, frozen with shock, her basket on her arm. {TWO}. {NOHALO}. Medium view.")
 P('A07a', "Painted as a memory in soft golden light: {JEROBOAM}, stands on a hill above a great, cheering crowd of {HEBREWS}, who lift their open hands to him. {NOHALO}. Wide view.")
-P('A07b', "Painted as a memory in soft golden light: close view of {JEROBOAM}, with lowered eyes, as an old man's two hands set a plain gold band on his short black hair. {NOHALO}.")
+P('A07b', "Painted as a memory in soft golden light: close view of {JEROBOAM}, with lowered eyes, who already wears a plain, narrow gold band round his forehead over his short black hair; behind him, out of focus, men lift their open hands. {NOHALO}.")
 P('A08a', "Painted as a memory in soft golden light: close view of a big, new, dark-blue cloak being torn into pieces by two strong old hands. {HANDS}: exactly two hands.")
 P('A08b', "Painted as a memory in soft golden light: a shepherd king, an auburn-bearded man with a plain gold band, kneels alone with his open hands lifted on a hill at sunrise, seen from the side, a small wooden lyre beside him. {ONE}. {NOHALO}. Medium-wide view.", 'I')
 P('A09a', "Night at {SHRINE}, with {CALF}; before it by torchlight {HEBREWS}, lie on their faces. {NOWRITE}. {NOHALO}. No arches. Wide view.")
@@ -72,7 +72,7 @@ P('A10a', "Close view of {AHIJAH_B}, speaking hard words with a face full of pai
 P('A10b', "{EMPTY}. A black storm rolls over {TIRZAH}, and only one last strip of light lies on the king's house. {FORMLESS}. Very wide view.", 'I')
 P('A11a', "At dusk three lean, half-wild dogs trot along the foot of a dark city wall, and above them in the grey sky circle big black birds. {NOPEOPLE}. {NOGORE}. Wide view.")
 P('A11b', "{EMPTY}. A bare, ploughed field under a heavy, dark sky; on a broken cart sit three black ravens. {NOGORE}. Wide view.")
-P('A12a', "Close view of {JWIFE}, who has let the shawl slide from her hair; her face is white, her mouth open without a sound, one hand on her throat. {ONE}. {NOHALO}. Behind her only the dark doorway.")
+P('A12a', "Close view of {JWIFE}, who has let the shawl slide from her hair; she has turned pale with grief, her natural skin quite ashen but not white, her eyes full of tears, her lips pressed together, one hand on her throat. {ONE}. {NOHALO}. Behind her only the dark doorway.")
 P('A13a', "Close view of the sleeping, pale face of {BOY}, on a white pillow, peaceful, a soft, quiet light on it. {ONE}. {NOHALO}.")
 P('A13b', "In the lanes of {TIRZAH}, stand {HEBREWS}, at their doors with covered heads and weep, and look up toward the king's house. {GRAVE}. {NOHALO}. Evening. Medium-wide view.")
 P('A14a', "In a camp of soldiers a huge man with a shaved head and a black fur over his shoulder, seen from behind, looks from a dark hill toward the lights of {TIRZAH}. {ONE} in the foreground. Night. Wide view.", 'I')
@@ -99,7 +99,7 @@ P('B13a', "In {PROOM}, {ASA}, stands upright and sad and points to the door; {GR
 P('B13b', "In a deep valley below a city wall {ASA}, strikes with an axe at the foot of {POLE}, which already leans; men pull at it with ropes. {NOHALO}. Medium-wide view.")
 P('B13c', "Night in the deep Kidron Valley: a thick, broken wooden pole burns on a high fire, and round it stand dark figures, seen from behind. {NOHALO}. Wide view.")
 P('B14a', "{EMPTY}. On a far hilltop in the evening haze still stand a few rough standing stones under a dark tree, forgotten or overlooked. {NOWRITE}. Wide view.", 'I')
-P('B15a', "{ASA}, walks at the head of priests in white linen who carry silver bowls, golden cups and chests up the steps before {TWALL}. {NOHALO}. {NOWRITE}. Medium-wide view.")
+P('B15a', "Seen from behind and a little below, all with their backs to us, going up and away from us: a king in a dark-green mantle with a plain gold band on his dark-brown hair climbs a broad flight of steps toward a high, dark doorway in {TWALL}, and after him priests in white linen carry silver bowls, golden cups and chests on their shoulders. We see no face. {NOHALO}. {NOWRITE}. Medium-wide view.")
 # ===== 2 Chronicles 14:9-12 Zerah
 P('C09a', "Seen from very high above: an army without end, countless as sand, fills a wide, dry valley from edge to edge, with rows of chariots in front. {NOWRITE}, no banners. {NOGORE}. Very wide view.")
 P('C09b', "Close view of the front row: five {CUSH}, stand shoulder to shoulder with grim, proud faces, dust in the sun behind them. Exactly five men. {NOGORE}.")
