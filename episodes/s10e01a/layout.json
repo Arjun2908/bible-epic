@@ -1,7 +1,82 @@
 {
- "letters": {"A": "brev1_", "B": "brev1_", "C": "brev2_", "D": "brev2_", "E": "brev3_", "F": "brev3_", "G": "brev4_", "R": "brev"},
- "beat_of": {"R105a": "brev1_05", "R105b": "brev1_05", "R107a": "brev1_07", "R118a": "brev1_18", "R207a": "brev2_07", "R217a": "brev2_17", "R411a": "brev4_11", "R411b": "brev4_11"},
- "again": {"brev1_11": ["A04a"], "brev1_20": ["B16a"], "brev2_02": ["C01a"], "brev2_06": ["C02a"], "brev2_15": ["D14b"], "brev2_18": ["B14a"], "brev2_25": ["D24a"], "brev2_26": ["A04a"], "brev2_29": ["C07a"], "brev3_06": ["A03a"], "brev3_13": ["E08b"], "brev3_15": ["F14b"], "brev4_09": ["G08b"]},
- "cut": {},
- "cues": {"tension": ["D12a", "D13c"], "swell": ["G06b", "G08b"], "strike": null, "resolve": "G10a"}
+ "letters": {
+  "A": "brev1_",
+  "B": "brev1_",
+  "C": "brev2_",
+  "D": "brev2_",
+  "E": "brev3_",
+  "F": "brev3_",
+  "G": "brev4_",
+  "R": "brev"
+ },
+ "beat_of": {
+  "R105a": "brev1_05",
+  "R105b": "brev1_05",
+  "R107a": "brev1_07",
+  "R118a": "brev1_18",
+  "R207a": "brev2_07",
+  "R217a": "brev2_17",
+  "R411a": "brev4_11",
+  "R411b": "brev4_11"
+ },
+ "again": {
+  "brev1_11": [
+   "A04a"
+  ],
+  "brev1_20": [
+   "B16a"
+  ],
+  "brev2_02": [
+   "C01a"
+  ],
+  "brev2_06": [
+   "C02a"
+  ],
+  "brev2_15": [
+   "D14b"
+  ],
+  "brev2_18": [
+   "B14a"
+  ],
+  "brev2_25": [
+   "D24a"
+  ],
+  "brev2_26": [
+   "A04a"
+  ],
+  "brev2_29": [
+   "C07a"
+  ],
+  "brev3_06": [
+   "A03a"
+  ],
+  "brev3_13": [
+   "E08b"
+  ],
+  "brev3_15": [
+   "F14b"
+  ],
+  "brev4_09": [
+   "G08b"
+  ]
+ },
+ "cut": {
+  "B14a": 2.5,
+  "G04a": 0.1,
+  "G10b": 2,
+  "G10a": 2,
+  "F14b": 4
+ },
+ "cues": {
+  "tension": [
+   "D12a",
+   "D13c"
+  ],
+  "swell": [
+   "G06b",
+   "G08b"
+  ],
+  "strike": null,
+  "resolve": "G10a"
+ }
 }
