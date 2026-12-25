@@ -8,7 +8,7 @@ C['SAUL_T'] = L('s09e01e')['characters']['SAUL_T']      # designed in s09e01e (A
 C['SIMON_M'] = {"name": "Simon the sorcerer", "ref": "refs/REF-SIMON-SORCERER.jpg", "voice": "bm_fable 1",
   "desc": "Simon the sorcerer of Samaria, a tall, thin man of about fifty with olive skin, a long, clever face with hollow temples, a thin, arched nose, thin lips and pale, watchful grey eyes, sleek, dark hair with one broad white streak combed back to the nape and a narrow, oiled, dark forked beard, wearing an ankle-length robe of deep violet wool with a wide yellow border, many bronze rings on his fingers and a dark-blue shawl over one shoulder"}
 C['ETHIOP'] = {"name": "the Ethiopian official", "ref": "refs/REF-ETHIOPIAN-OFFICIAL.jpg", "voice": "am_onyx -1",
-  "desc": "the Ethiopian official, a tall, dignified African man from the kingdom on the upper Nile, about forty-five, with very dark brown skin, a smooth, full, clean-shaven face with high cheekbones, a broad nose, full lips and large, thoughtful dark eyes, very short, tightly curled black hair, wearing an ankle-length, long-sleeved robe of fine white linen with a broad border of green and gold, a wide flat collar of gold and blue beads and a leopard-brown wool mantle over the left shoulder"}
+  "desc": "the Ethiopian official, a tall, dignified African man from the kingdom on the upper Nile, about forty-five, with very dark brown skin, a smooth, full, clean-shaven face with high cheekbones, a broad nose, full lips and large, thoughtful dark eyes, very short, tightly curled black hair, wearing an ankle-length, long-sleeved robe of fine white linen with a broad border of green and gold, a wide flat collar of gold and blue beads and a leopard-skin mantle over the left shoulder"}
 C['ANANIAS_D'] = {"name": "Ananias of Damascus", "ref": "refs/REF-ANANIAS-DAMASCUS.jpg", "voice": "bm_lewis -1",
   "desc": "Ananias of Damascus, a devout Jewish man of about sixty, small and round-shouldered, with light olive-brown skin, a round, mild, wrinkled face with full cheeks, a small, blunt nose and anxious, kind hazel eyes under bushy grey brows, a bald crown with a ring of grey curls and a short, full, woolly grey beard, wearing an ankle-length tunic of pale sand-coloured wool, a moss-green mantle with tassels at its corners and leather sandals"}
 C['TABITHA'] = {"name": "Tabitha", "ref": "refs/REF-TABITHA.jpg", "voice": "af_sarah",
@@ -21,7 +21,7 @@ B.update({
  "HOUSEBG": "Behind there is only a plain limestone house wall in grey daylight, out of focus",
  "SAMCITY": "a hill town in Samaria with plain, square, flat-roofed houses of brown-grey stone behind a low wall, among green hills with olive trees; no temples, no columns, no towers",
  "SAMSQ": "an open, unpaved square between plain, flat-roofed stone houses in a town of Samaria, in clear daylight; no arches, no columns, no statues",
- "SAMBG": "Behind there is only a plain brown-grey stone house wall in daylight, out of focus",
+ "SAMBG": "The whole background is filled by one plain brown-grey stone house wall in daylight, out of focus: no roof edge, no window, no sky",
  "SAMAR": "Samaritans, men and women of every age with olive-brown skin, the men bearded, in wool tunics and mantles of rust, brown, dull yellow and grey, the women with plain head shawls",
  "DROAD": "a pale, dusty desert road that runs down through bare, stony, sand-coloured hills with a few dry thorn bushes, in clear daylight under a pale blue sky; no buildings",
  "CHARIOT": "a sturdy, open, four-wheeled travelling carriage of dark wood with a cushioned bench under a plain cloth sunshade, drawn by two brown horses, with solid wooden wheels",
@@ -57,8 +57,8 @@ for k, r in [('SIMON_M', 'REF-SIMON-SORCERER'), ('ETHIOP', 'REF-ETHIOPIAN-OFFICI
 # ===== A: 8:1-8 scattered; Philip in Samaria
 S('A01a', "Close view of {SAUL_T}, standing upright and looking down at something outside the picture, hard-faced and satisfied, a heap of folded mantles at the lower edge before him. {ONE}. Behind him only a bare, stony slope and a grey sky.",
   "He stands quite still like a portrait and looks down; once he nods a very little. His lips stay closed. No one is seen beside him." + EYES + FR)
-S('A01b', "Families of {BELIEVERS}, with bundles on their backs, children by the hand and one grey donkey, hurry away from us along a road out of a plain square city gate, all seen from behind. {GREYSKY}. Wide view.",
-  "The families walk slowly on away from us, seen from behind the whole time. No one turns round." + AIR + SKY)
+S('A01b', "Families of {BELIEVERS}, with bundles on their backs, children by the hand and one grey donkey, flee from the city: they come toward us down a stony road, seen from the front, anxious and tired; small and far behind them on its hill lies the walled city they have left. {NOSMILE}. {GREYSKY}. Wide view.",
+  "The families stand still on the road like a painting; the foremost father draws his child closer. No one walks out of the picture." + AIR + SKY + FR)
 S('A02a', "Four bearded men in dark mantles, their heads covered, carry a bier with a body wholly wrapped in white linen along a stony path at dusk; behind them walk weeping men and women. {NOSMILE}. Medium-wide view.",
   "The four men stand still with the bier; the mourners behind them bow their heads. The wrapped body does not move. Everyone stays where he stands." + FR)
 S('A03a', "In {LANE}: {SAUL_T}, stands before a house and points with a stretched-out arm at its door, while two {GUARDS}, push the plain wooden door open. {THREE}: three men. Medium view.",

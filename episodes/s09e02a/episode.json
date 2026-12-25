@@ -64,7 +64,7 @@
    "name": "the Ethiopian official",
    "ref": "refs/REF-ETHIOPIAN-OFFICIAL.jpg",
    "voice": "am_onyx -1",
-   "desc": "the Ethiopian official, a tall, dignified African man from the kingdom on the upper Nile, about forty-five, with very dark brown skin, a smooth, full, clean-shaven face with high cheekbones, a broad nose, full lips and large, thoughtful dark eyes, very short, tightly curled black hair, wearing an ankle-length, long-sleeved robe of fine white linen with a broad border of green and gold, a wide flat collar of gold and blue beads and a leopard-brown wool mantle over the left shoulder"
+   "desc": "the Ethiopian official, a tall, dignified African man from the kingdom on the upper Nile, about forty-five, with very dark brown skin, a smooth, full, clean-shaven face with high cheekbones, a broad nose, full lips and large, thoughtful dark eyes, very short, tightly curled black hair, wearing an ankle-length, long-sleeved robe of fine white linen with a broad border of green and gold, a wide flat collar of gold and blue beads and a leopard-skin mantle over the left shoulder"
   },
   "ANANIAS_D": {
    "name": "Ananias of Damascus",
@@ -108,7 +108,7 @@
   "HOUSEBG": "Behind there is only a plain limestone house wall in grey daylight, out of focus",
   "SAMCITY": "a hill town in Samaria with plain, square, flat-roofed houses of brown-grey stone behind a low wall, among green hills with olive trees; no temples, no columns, no towers",
   "SAMSQ": "an open, unpaved square between plain, flat-roofed stone houses in a town of Samaria, in clear daylight; no arches, no columns, no statues",
-  "SAMBG": "Behind there is only a plain brown-grey stone house wall in daylight, out of focus",
+  "SAMBG": "The whole background is filled by one plain brown-grey stone house wall in daylight, out of focus: no roof edge, no window, no sky",
   "SAMAR": "Samaritans, men and women of every age with olive-brown skin, the men bearded, in wool tunics and mantles of rust, brown, dull yellow and grey, the women with plain head shawls",
   "DROAD": "a pale, dusty desert road that runs down through bare, stony, sand-coloured hills with a few dry thorn bushes, in clear daylight under a pale blue sky; no buildings",
   "CHARIOT": "a sturdy, open, four-wheeled travelling carriage of dark wood with a cushioned bench under a plain cloth sunshade, drawn by two brown horses, with solid wooden wheels",
@@ -1732,7 +1732,7 @@
    "id": "A01b",
    "tag": "T",
    "refs": [],
-   "prompt": "Families of {BELIEVERS}, with bundles on their backs, children by the hand and one grey donkey, hurry away from us along a road out of a plain square city gate, all seen from behind. {GREYSKY}. Wide view."
+   "prompt": "Families of {BELIEVERS}, with bundles on their backs, children by the hand and one grey donkey, flee from the city: they come toward us down a stony road, seen from the front, anxious and tired; small and far behind them on its hill lies the walled city they have left. {NOSMILE}. {GREYSKY}. Wide view."
   },
   {
    "id": "A02a",
@@ -2618,7 +2618,7 @@
    "id": "V-A01b",
    "from": "A01b",
    "duration": 6,
-   "prompt": "Animate this painting. The families walk slowly on away from us, seen from behind the whole time. No one turns round. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The families stand still on the road like a painting; the foremost father draws his child closer. No one walks out of the picture. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A02a",
@@ -3174,7 +3174,31 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-SIMON-SORCERER": 1,
+  "REF-ETHIOPIAN-OFFICIAL": 1,
+  "REF-ANANIAS-DAMASCUS": 2,
+  "REF-TABITHA": 3,
+  "A02a": 2,
+  "A03c": 1,
+  "A04a": 1,
+  "A05a": 3,
+  "A06a": 3,
+  "A06b": 1,
+  "A07a": 3,
+  "A07b": 3,
+  "A08a": 3,
+  "B10a": 3,
+  "B11a": 1,
+  "B12a": 3,
+  "B14a": 1,
+  "B15a": 1,
+  "B17a": 1,
+  "B17b": 1,
+  "B20a": 2,
+  "B23a": 1,
+  "B25a": 1
+ },
  "cues": {},
  "card_title": "Saul on the Damascus Road",
  "card_notes": [
