@@ -54,7 +54,7 @@ SHEET('JEREMIAH_Y', 'REF-JEREMIAH-YOUNG', 'Seventeen years earlier than on the a
 # ===== A: the call
 P('A01a', "Early morning over {ANATH}; far off behind the hills lies a pale, walled city. {NOPEOPLE}. Very wide view.")
 P('A01b', "Before a small stone house an old priest in white linen and {JEREMIAH_Y}, sit together over an old leather scroll, and the youth listens with a lowered head. {TWO}. {NOWRITE}. {NOHALO}. Medium view.", 'I')
-P('A02a', "In a hall of pale stone sits a boy king of about sixteen in a sky-blue robe with a plain gold band on a high cedar chair, very small among tall, bearded counsellors. {NOWRITE}. {NOHALO}. Medium-wide view.")
+P('A02a', "In a hall of pale stone sits King Josiah, a grown, slender, still beardless young man of twenty-one, as tall as the men around him, in a sky-blue robe with a plain gold band round his short dark hair, on a plain cedar chair; bearded counsellors stand on both sides. {NOWRITE}. {NOHALO}. Medium-wide view.")
 P('A04a', "{JEREMIAH_Y}, stands alone at dusk on a bare hill above the village and suddenly turns his face to a quiet, golden light that comes from everywhere. {ONE}. {FORMLESS}. {NOHALO}. Wide view.")
 P('A05a', "Painted in deep, warm red-gold darkness: a tiny, unborn child sleeps curled up in soft, glowing light as in a shelter. No other person, no blood, only light and darkness. Tender and still.")
 P('A05b', "Seen from very high above, as an eagle sees it: many lands, rivers, seas and walled cities to a far, curved horizon in the first light. {NOPEOPLE}. {NOWRITE}. Very wide view.")
@@ -126,7 +126,7 @@ P('H19b', "{JEREMIAH}, steps out of a low, dark doorway into the bright morning 
 P('H20a', "In a storm of dust and flying sand one plain, high wall of dull bronze stands unshaken on a hill. {NOPEOPLE}. {NOWRITE}. Wide view.")
 P('H20b', "Close view: a prisoner's two bound wrists, and the rope that held them falls open in clear light. {HANDS}: exactly two hands. {NOGORE}.")
 # ===== I: 17 the two trees
-P('I05a', "A rich man leans with his whole weight on a huge, armed soldier beside him, and the soldier looks away and steps aside. {TWO}. {NOGORE}. {HILLBG}. Medium view.")
+P('I05a', "A rich old man in a fine robe leans with his whole weight on the shoulder of a huge, strong servant in a plain, long-sleeved brown wool tunic, and the servant looks away and steps aside. No armour, no weapons. {TWO}. {NOGORE}. {HILLBG}. Medium view.")
 P('I06a', "{EMPTY}. One single dry, grey shrub in a white salt desert under a merciless sun. Wide view.")
 P('I07a', "{HEBREWS}: exactly one of them, an old farmer, stands in his field at sunrise and lifts his open hands with a peaceful face. {ONE}. {NOHALO}. Medium-wide view.")
 P('I08a', "{EMPTY}. One great, green tree full of fruit on the bank of a clear river, its strong roots reaching into the water; the land all round is burnt yellow. Wide view.")
