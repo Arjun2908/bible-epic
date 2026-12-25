@@ -868,3 +868,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 26 Dec 2026 (s06e02e): SHEETS READY: `refs/REF-ATHALIAH.jpg`, `refs/REF-JEHOIADA.jpg`, `refs/REF-JOASH-BOY.jpg`, `refs/REF-JOASH-KING.jpg` (clean-shaven, round face, short hair: the first version came out as the usual picture of Jesus).
 
 - 25 Dec 2026 18:35 UTC (s06e05f, Jeremiah 37-43 and 51:59-64, paintings, in work): takes JEREMIAH_O and BARUCH from s06e05e, ZEDEK_32, NEBUZAR and GEDALIAH from s06e05c; makes only `refs/REF-EBED-MELECH.jpg` (EBED). Told here: 37:11-13, 15-18, 20-21; 38:1-2, 4-14, 17-20, 28; 39:1-2, 8, 11-12, 14-16, 18; 40:2, 4, 6; 42:1-3, 7-8, 10-11; 43:2, 4-5, 7; 51:59, 61, 63-64. Jeremiah 45 and 50 are free for others.
+
+- 25 Dec 2026 (s06e05g, Joel, Nahum, Habakkuk, Zephaniah, Obadiah, paintings, in work), ANNOUNCEMENT: this unit makes `refs/REF-JOEL.jpg` (Acts 2:16 names him), `refs/REF-NAHUM.jpg`, `refs/REF-HABAKKUK.jpg`, `refs/REF-ZEPHANIAH.jpg` and `refs/REF-OBADIAH-PROPHET.jpg` (not the steward Obadiah). DECISION: the date of Joel is uncertain and is not claimed; the order is that of the spine. Blocks to copy: LOCUSTS, NINEVEH, EDOM, EDOMH, EDOMITES, WTOWER.
