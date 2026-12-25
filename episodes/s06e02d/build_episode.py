@@ -16,7 +16,7 @@ B.update({
  "YP": "a young prophet, a thin, quick Israelite man of about twenty with a first, soft beard and tousled dark-brown hair, in an ankle-length tunic of plain grey wool tucked up under his belt, with a brown cloak",
  "OFFJ": "army commanders of Israel, hard, bearded men between thirty and fifty in leather corselets over dark-red and brown tunics, bareheaded",
  "RAMOTH": "a fortress town of rough grey stone on a hill, with a plain courtyard and an outer stone staircase",
- "CHARJ": "a light, open, two-wheeled wooden chariot with bronze fittings, drawn by two dark-brown horses side by side",
+ "CHARJ": "a light, open war chariot with exactly two spoked wheels and a waist-high front rail, in which one stands, drawn by two dark-brown horses side by side; not a wagon, no four wheels",
  "JEZR": "Jezreel, a small fortified royal town of pale stone on a low ridge above a wide, green plain, with one square, flat-topped watchtower at its gate",
  "PLAINJ": "a wide, green plain with a long, straight, dusty road",
  "WATCH": "a watchman, a sinewy man of about forty-five with a brown beard in a grey tunic and a leather cap",
@@ -81,13 +81,13 @@ M('A22a', "In a fallow field by broken vineyard walls two chariots have stopped,
 M('A22b', "Close view of {JEHU}, answering with contempt, his jaw set. {ONE}. Dark, stormy sky behind him.", "He speaks hard and slowly, his head still." + LIPS, 1)
 M('A23a', "{JORAM}, tears the reins of his chariot round with a cry, terror in his face, and looks over to {AHAZ_J}, in a second chariot. {TWO}. Dust. Medium-wide view.", "He pulls at the reins and calls out; the other turns his head.", 2)
 M('A24a', "{JEHU}, stands in his chariot and draws a great bow with an arrow to the full, one eye narrowed. {ONE}. {NOGORE}. Stormy sky. Medium view, from the side.", "He holds the bow drawn, quite still.", 1)
-M('A24b', "Seen from behind and far away: one lone chariot with two horses rolls to a stop in an empty field, the reins trailing on the ground; nobody is seen in it. {NOPEOPLE}. {NOGORE}. Wide view.", "")
+M('A24b', "{CHARJ}, stands still, quite empty, in the middle of a wide, fallow field under a stormy sky, the reins trailing on the ground, the horses with lowered heads. {NOPEOPLE}. {NOGORE}. Seen from the side. Wide view.", "")
 M('A25a', "{JEHU}, in his chariot, points down at a fallow field beside a broken vineyard wall and speaks to an officer in a leather corselet, who stands at the wheel. {TWO}. {GRAVE}. Medium view.", "Only the man in the chariot speaks; he points down at the field." + LIPS, 2)
-M('A25b', "Painted as a memory: two younger horsemen in leather ride side by side in the dust behind the chariot of a king in a crimson robe, all seen from behind, under a dark, heavy sky. {THREE}. Wide view.", "", 3)
+M('A25b', "Painted as a memory, all seen from behind: in front, on a dusty road, a king in a crimson robe stands in a light war chariot with exactly two wheels, drawn by two brown horses; close behind him two younger men in leather ride side by side on brown horses. A dark, heavy sky. {THREE}. Wide view.", "", 3)
 M('A26a', "Painted as a memory in cold light: an old vineyard, its walls torn down, its vines pulled out, lies deserted beside a royal palace of pale stone; one single, crushed bunch of grapes in the foreground. {NOPEOPLE}. {NOGORE}. Wide view.", "")
 M('A26b', "Close view of {JEHU}, grave, remembering. {ONE}. Dull sky behind him.", "", 1)
 M('A27a', "{AHAZ_J}, flees in {CHARJ}, up a steep road between trees, looking back over his shoulder, white with fear. {ONE}. Seen from the side. Wide view.", "The horses gallop up the road toward the right; he looks back.", 1)
-M('A27b', "Evening before a hill town: a chariot stands empty by the road, a deep-blue mantle with a white fringe hangs over its rail; servants stand by with bowed heads. {NOGORE}. Wide view.", "")
+M('A27b', "Evening before a hill town: {CHARJ}, stands empty by the road, a deep-blue mantle with a white fringe hanging over its rail; two servants in grey tunics stand by the horses with bowed heads. {TWO}. {NOGORE}. Seen from the side. Wide view.", "")
 M('A30a', "Close view: {JEZEBEL_O}, seen in a round, dull bronze mirror, draws a black line under her eye with a small stick. {ONE}. Lamplight. Dark background.", "She draws the small stick slowly along under her eye.", 1)
 M('A30b', "{JEZEBEL_O}, stands upright, richly adorned, in a high, square window of a pale palace wall and looks down. {ONE}. Seen from below. Medium-wide view.", "She stands still and looks down; her head does not move." + SHUT, 1)
 M('A31a', "Close view of {JEZEBEL_O}, at the window, with a cold, scornful smile, her lips just parted. {ONE}. Dark room behind her.", "She speaks slowly and coldly, her head still." + LIPS, 1)
@@ -100,7 +100,7 @@ M('A36a', "Close view of {JEHU}, at a table by lamplight, his cup put down, sudd
 M('A36b', "Painted as a memory: {ELIJAH}, stands in a vineyard under a dark sky, one arm stretched out in judgment. {ONE}. {NOHALO}. Medium-wide view.", "", 1)
 
 # ===== B: 2 Kings 10
-M('B11a', "Deserted, wide palace steps of pale stone at dusk, overturned chairs, a trailing curtain, an open door into darkness. {NOPEOPLE}. {NOGORE}. Wide view.", "")
+M('B11a', "A deserted courtyard of plain, smooth, pale stone walls at dusk; a low, square doorway stands open into darkness, stools lie overturned, a torn, dark-red curtain trails over the threshold. No columns, no pillars, no arches, no ornaments. {NOPEOPLE}. {NOGORE}. Wide view.", "")
 M('B11b', "{JEHU}, walks alone through a dark, empty palace hall, a drawn, short, dull bronze sword hanging in his hand. {ONE}. {NOGORE}. Wide view.", "He walks slowly on; the sword stays lowered, short and dull.", 1)
 M('B15a', "On a country road {CHARJ}, has stopped; {JEHU}, bends down from it and stretches out his hand to {JEHON}, who stands beside the wheel and grasps it. {TWO}. {HILLBG}. Medium view, from the side.", "The two hold each other's hand; only the man in the chariot speaks." + LIPS, 2)
 M('B15b', "Close view of {JEHON}, upright and unbending, answering with a nod. {ONE}. {HILLBG}.", "He nods once, very slightly." + SHUT, 1)

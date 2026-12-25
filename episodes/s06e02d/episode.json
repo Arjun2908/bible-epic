@@ -72,7 +72,7 @@
   "YP": "a young prophet, a thin, quick Israelite man of about twenty with a first, soft beard and tousled dark-brown hair, in an ankle-length tunic of plain grey wool tucked up under his belt, with a brown cloak",
   "OFFJ": "army commanders of Israel, hard, bearded men between thirty and fifty in leather corselets over dark-red and brown tunics, bareheaded",
   "RAMOTH": "a fortress town of rough grey stone on a hill, with a plain courtyard and an outer stone staircase",
-  "CHARJ": "a light, open, two-wheeled wooden chariot with bronze fittings, drawn by two dark-brown horses side by side",
+  "CHARJ": "a light, open war chariot with exactly two spoked wheels and a waist-high front rail, in which one stands, drawn by two dark-brown horses side by side; not a wagon, no four wheels",
   "JEZR": "Jezreel, a small fortified royal town of pale stone on a low ridge above a wide, green plain, with one square, flat-topped watchtower at its gate",
   "PLAINJ": "a wide, green plain with a long, straight, dusty road",
   "WATCH": "a watchman, a sinewy man of about forty-five with a brown beard in a grey tunic and a leather cap",
@@ -1301,7 +1301,7 @@
    "id": "A24b",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen from behind and far away: one lone chariot with two horses rolls to a stop in an empty field, the reins trailing on the ground; nobody is seen in it. {NOPEOPLE}. {NOGORE}. Wide view."
+   "prompt": "{CHARJ}, stands still, quite empty, in the middle of a wide, fallow field under a stormy sky, the reins trailing on the ground, the horses with lowered heads. {NOPEOPLE}. {NOGORE}. Seen from the side. Wide view."
   },
   {
    "id": "A25a",
@@ -1315,7 +1315,7 @@
    "id": "A25b",
    "tag": "T",
    "refs": [],
-   "prompt": "Painted as a memory: two younger horsemen in leather ride side by side in the dust behind the chariot of a king in a crimson robe, all seen from behind, under a dark, heavy sky. {THREE}. Wide view."
+   "prompt": "Painted as a memory, all seen from behind: in front, on a dusty road, a king in a crimson robe stands in a light war chariot with exactly two wheels, drawn by two brown horses; close behind him two younger men in leather ride side by side on brown horses. A dark, heavy sky. {THREE}. Wide view."
   },
   {
    "id": "A26a",
@@ -1343,7 +1343,7 @@
    "id": "A27b",
    "tag": "T",
    "refs": [],
-   "prompt": "Evening before a hill town: a chariot stands empty by the road, a deep-blue mantle with a white fringe hangs over its rail; servants stand by with bowed heads. {NOGORE}. Wide view."
+   "prompt": "Evening before a hill town: {CHARJ}, stands empty by the road, a deep-blue mantle with a white fringe hanging over its rail; two servants in grey tunics stand by the horses with bowed heads. {TWO}. {NOGORE}. Seen from the side. Wide view."
   },
   {
    "id": "A30a",
@@ -1421,7 +1421,7 @@
    "id": "B11a",
    "tag": "T",
    "refs": [],
-   "prompt": "Deserted, wide palace steps of pale stone at dusk, overturned chairs, a trailing curtain, an open door into darkness. {NOPEOPLE}. {NOGORE}. Wide view."
+   "prompt": "A deserted courtyard of plain, smooth, pale stone walls at dusk; a low, square doorway stands open into darkness, stools lie overturned, a torn, dark-red curtain trails over the threshold. No columns, no pillars, no arches, no ornaments. {NOPEOPLE}. {NOGORE}. Wide view."
   },
   {
    "id": "B11b",
@@ -1881,7 +1881,39 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-JEHU": 1,
+  "REF-AHAZIAH-JUDAH": 2,
+  "A01b": 2,
+  "A03b": 1,
+  "A04a": 1,
+  "A07a": 1,
+  "A07b": 2,
+  "A10a": 2,
+  "A10b": 2,
+  "A12a": 1,
+  "A13b": 2,
+  "A17a": 1,
+  "A18b": 2,
+  "A26a": 1,
+  "A32b": 2,
+  "A33a": 2,
+  "A33b": 1,
+  "A35a": 1,
+  "A36b": 2,
+  "B15b": 1,
+  "B17b": 1,
+  "B19b": 1,
+  "B21a": 2,
+  "B21b": 1,
+  "B23b": 1,
+  "B25b": 1,
+  "B26a": 2,
+  "B27a": 1,
+  "B28a": 1,
+  "B29a": 1,
+  "B35a": 1
+ },
  "cues": {},
  "card_title": "Jehu Drives Like a Madman",
  "card_notes": [
