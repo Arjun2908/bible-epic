@@ -57,4 +57,4 @@ finish(ID, "The Wisdom of Solomon", "1 Kings 1-3 (selected verses)", C, B, VO, n
 ids = {x['id'] for x in author._beats}; M = dict(A=1, B=2, D=3); have = {f"b1ki{M[s['id'][0]]}_{int(s['id'][1:3]):02d}" for s in author._stills if not s['id'].startswith('REF')}
 print('no beat', have - ids, '| no picture', sorted(ids - have))
 cuts = json.load(open(f'episodes/{ID}/cuts.json')) if os.path.exists(f'episodes/{ID}/cuts.json') else {}
-json.dump({"letters": {k: f'b1ki{v}_' for k, v in M.items()}, "cut": cuts, "cues": {"tension": ["D24a", "D26a"], "swell": ["A39a", "A40a"], "strike": "D26a", "resolve": "D27a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
+json.dump({"letters": {k: f'b1ki{v}_' for k, v in M.items()}, "cut": cuts, "again": {"b1ki3_22": ["D17a"]}, "cues": {"tension": ["D24a", "D26a"], "swell": ["A39a", "A40a"], "strike": "D26a", "resolve": "D27a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

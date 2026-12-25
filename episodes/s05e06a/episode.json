@@ -1832,7 +1832,8 @@
    "id": "V-D12a",
    "from": "D12a",
    "duration": 6,
-   "prompt": "Animate this painting. He breathes in deeply, his hand on his heart; the light stays the same. Exactly one person from the first frame to the last. Nobody enters the picture and nobody leaves it. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He breathes in deeply, his hand on his heart; the light stays the same. Exactly one person from the first frame to the last. Nobody enters the picture and nobody leaves it. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 3
   },
   {
    "id": "V-D15a",
@@ -1913,7 +1914,617 @@
    "prompt": "Animate this painting. They stand in silent awe. No one takes a step. Nobody enters the picture and nobody leaves it. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 5.17,
+   "art": "A01a",
+   "action": "In BEDR: DAVID_O, lies propped up in bed under many wool blankets, pale and shivering, and",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 5.17,
+   "t1": 9.4,
+   "art": "A01a",
+   "action": "In BEDR: DAVID_O, lies propped up in bed under many wool blankets, pale and shivering, and",
+   "motion": "pull back"
+  },
+  {
+   "t0": 9.4,
+   "t1": 16.09,
+   "art": "A05a",
+   "action": "ADONIJAH, stands proudly in a light wooden chariot with two horses on a stone-paved street",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 16.09,
+   "t1": 22.79,
+   "art": "A05b",
+   "action": "Seen from behind: about fifty young men in short red-brown tunics run in rows up a street ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 22.79,
+   "t1": 30.61,
+   "art": "A07a",
+   "action": "In a shady courtyard ADONIJAH, in the middle, confers in a low voice with JOAB_50, on the ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 30.61,
+   "t1": 36.18,
+   "art": "A08a",
+   "action": "ZADOK_50, BENAIAH_50, and NATHAN_O, stand side by side in a pale stone doorway with stern,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 36.18,
+   "t1": 40.73,
+   "art": "A08a",
+   "action": "ZADOK_50, BENAIAH_50, and NATHAN_O, stand side by side in a pale stone doorway with stern,",
+   "motion": "pull back"
+  },
+  {
+   "t0": 40.73,
+   "t1": 47.0,
+   "art": "A11a",
+   "action": "In a quiet palace corridor NATHAN_O, on the left, speaks urgently and quietly to BATHSHEBA",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 47.0,
+   "t1": 52.13,
+   "art": "A11a",
+   "action": "In a quiet palace corridor NATHAN_O, on the left, speaks urgently and quietly to BATHSHEBA",
+   "motion": "pull back"
+  },
+  {
+   "t0": 52.13,
+   "t1": 58.44,
+   "art": "A16a",
+   "action": "In BEDR: BATHSHEBA_50, kneels bowed low beside the bed, and DAVID_O, in the bed, turns his",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 58.44,
+   "t1": 64.44,
+   "art": "A18a",
+   "action": "Close view of BATHSHEBA_50, pleading, her eyes wet, one open hand held out. ONE. NOHALO. C",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 64.44,
+   "t1": 68.94,
+   "art": "A20a",
+   "action": "Seen from high above: a great silent crowd of FOLK, stands packed in the streets before PA",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 68.94,
+   "t1": 73.43,
+   "art": "A20b",
+   "action": "Close view of DAVID_O, in bed, listening, his tired eyes growing clear and awake. ONE. NOH",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 73.43,
+   "t1": 81.35,
+   "art": "A29a",
+   "action": "In BEDR: DAVID_O, has sat up straight in bed and raises his right hand in an oath, strong ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 81.35,
+   "t1": 87.7,
+   "art": "A30a",
+   "action": "DAVID_O, sitting in bed, holds both hands of BATHSHEBA_50, who kneels beside him with tear",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 87.7,
+   "t1": 92.9,
+   "art": "A30a",
+   "action": "DAVID_O, sitting in bed, holds both hands of BATHSHEBA_50, who kneels beside him with tear",
+   "motion": "pull back"
+  },
+  {
+   "t0": 92.9,
+   "t1": 98.45,
+   "art": "A32a",
+   "action": "In BEDR: ZADOK_50, NATHAN_O, and BENAIAH_50, stand in a row at the foot of the bed before ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 98.45,
+   "t1": 102.99,
+   "art": "A32a",
+   "action": "In BEDR: ZADOK_50, NATHAN_O, and BENAIAH_50, stand in a row at the foot of the bed before ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 102.99,
+   "t1": 110.92,
+   "art": "A33a",
+   "action": "In a palace yard stands MULE, held by a servant in a brown tunic. ONE. Morning light, pale",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 110.92,
+   "t1": 116.35,
+   "art": "A34a",
+   "action": "Close view of HORN, and beside it a smaller, dark, polished horn closed with a wooden stop",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 116.35,
+   "t1": 120.79,
+   "art": "A34a",
+   "action": "Close view of HORN, and beside it a smaller, dark, polished horn closed with a wooden stop",
+   "motion": "pull back"
+  },
+  {
+   "t0": 120.79,
+   "t1": 125.99,
+   "art": "A35a",
+   "action": "EMPTY. THRONE, stands alone and empty in HALL, one shaft of soft daylight on it. Wide view",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 125.99,
+   "t1": 130.25,
+   "art": "A35a",
+   "action": "EMPTY. THRONE, stands alone and empty in HALL, one shaft of soft daylight on it. Wide view",
+   "motion": "pull back"
+  },
+  {
+   "t0": 130.25,
+   "t1": 137.53,
+   "art": "A38a",
+   "action": "SOLOMON, rides on MULE, down a steep street between pale stone houses; BENAIAH_50, leads t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 137.53,
+   "t1": 144.82,
+   "art": "A38a",
+   "action": "SOLOMON, rides on MULE, down a steep street between pale stone houses; BENAIAH_50, leads t",
+   "motion": "pull back"
+  },
+  {
+   "t0": 144.82,
+   "t1": 151.08,
+   "art": "A39a",
+   "action": "At GIHON: SOLOMON, kneels on both knees with bowed head, and ZADOK_50, holds HORN, high ab",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 151.08,
+   "t1": 157.35,
+   "art": "A39b",
+   "action": "BENAIAH_50, on a rock beside the water puts HORN, to his lips and blows it toward the city",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 157.35,
+   "t1": 161.74,
+   "art": "A40a",
+   "action": "A jubilant crowd of FOLK, with plain reed flutes and lifted arms fills a narrow green vall",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 161.74,
+   "t1": 166.13,
+   "art": "A40b",
+   "action": "Close view of three Israelite musicians, a man, a woman and an old man, playing plain reed",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 166.13,
+   "t1": 173.42,
+   "art": "A41a",
+   "action": "At FEAST: ADONIJAH, sits in the middle among PRINCES, and JOAB_50, has half risen and list",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 173.42,
+   "t1": 179.39,
+   "art": "A41a",
+   "action": "At FEAST: ADONIJAH, sits in the middle among PRINCES, and JOAB_50, has half risen and list",
+   "motion": "pull back"
+  },
+  {
+   "t0": 179.39,
+   "t1": 186.29,
+   "art": "A42a",
+   "action": "JONATHAN_A, dusty and out of breath, stands before the feast tables; ADONIJAH, on the righ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 186.29,
+   "t1": 191.93,
+   "art": "A42a",
+   "action": "JONATHAN_A, dusty and out of breath, stands before the feast tables; ADONIJAH, on the righ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 191.93,
+   "t1": 198.76,
+   "art": "A43a",
+   "action": "SOLOMON, seated upright on THRONE, in HALL, his hands on the arm rests; along both walls s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 198.76,
+   "t1": 204.48,
+   "art": "A49a",
+   "action": "PRINCES, leap up in terror from FEAST, and flee in all directions, seen from behind; bowls",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 204.48,
+   "t1": 211.9,
+   "art": "A50a",
+   "action": "Seen from the side: ADONIJAH, his hair loose, terrified, kneels close against HALTAR, his ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 211.9,
+   "t1": 219.14,
+   "art": "A51a",
+   "action": "In HALL: a servant in a brown tunic kneels and reports to SOLOMON, who sits on THRONE. TWO",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 219.14,
+   "t1": 225.07,
+   "art": "A51a",
+   "action": "In HALL: a servant in a brown tunic kneels and reports to SOLOMON, who sits on THRONE. TWO",
+   "motion": "pull back"
+  },
+  {
+   "t0": 225.07,
+   "t1": 231.22,
+   "art": "A52a",
+   "action": "Close view of SOLOMON, calm and firm, speaking a judgment. ONE. NOHALO. PALBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 231.22,
+   "t1": 236.26,
+   "art": "A52a",
+   "action": "Close view of SOLOMON, calm and firm, speaking a judgment. ONE. NOHALO. PALBG.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 236.26,
+   "t1": 242.11,
+   "art": "A53a",
+   "action": "In HALL: ADONIJAH, lies bowed with his forehead to the floor before SOLOMON, who stands be",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 242.11,
+   "t1": 246.9,
+   "art": "A53a",
+   "action": "In HALL: ADONIJAH, lies bowed with his forehead to the floor before SOLOMON, who stands be",
+   "motion": "pull back"
+  },
+  {
+   "t0": 246.9,
+   "t1": 252.59,
+   "art": "B01a",
+   "action": "By lamplight in BEDR: SOLOMON, kneels beside the bed and holds the hand of DAVID_O, who is",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 252.59,
+   "t1": 257.86,
+   "art": "B02a",
+   "action": "Very close view of DAVID_O, on his pillow, speaking his last words with love, his eyes cle",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 257.86,
+   "t1": 264.6,
+   "art": "B03a",
+   "action": "Close view: the old, thin, wrinkled hand of David lies on the head of SOLOMON, who bows it",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 264.6,
+   "t1": 271.34,
+   "art": "B03b",
+   "action": "Close view of an unrolled leather scroll with tiny ink marks far too small to read on a pl",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 271.34,
+   "t1": 274.29,
+   "art": "B10a",
+   "action": "The empty, neatly covered low bed in BEDR, a plain narrow gold band and a small wooden lyr",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 274.29,
+   "t1": 277.25,
+   "art": "B10b",
+   "action": "Dawn over CITY: a long, silent procession of FOLK, seen from behind, follows a covered bie",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 277.25,
+   "t1": 284.75,
+   "art": "B12a",
+   "action": "SOLOMON, stands alone on a roof terrace at sunrise and looks out over CITY, seen from behi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 284.75,
+   "t1": 289.08,
+   "art": "D05a",
+   "action": "Night over GIBEON, the last embers glowing on the altar, a small tent beside it under a sk",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 289.08,
+   "t1": 293.41,
+   "art": "D05b",
+   "action": "SOLOMON, lies asleep on a mat in a small tent, his face peaceful, a soft golden light fall",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 293.41,
+   "t1": 299.52,
+   "art": "D07a",
+   "action": "DREAMW: SOLOMON, kneels very small in the middle of a vast, empty, shining plain, his hand",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 299.52,
+   "t1": 304.52,
+   "art": "D07a",
+   "action": "DREAMW: SOLOMON, kneels very small in the middle of a vast, empty, shining plain, his hand",
+   "motion": "pull back"
+  },
+  {
+   "t0": 304.52,
+   "t1": 310.19,
+   "art": "D09a",
+   "action": "DREAMW: close view of SOLOMON, his face lifted, asking with humility, his eyes shining. ON",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 310.19,
+   "t1": 315.87,
+   "art": "D09b",
+   "action": "DREAMW: seen from behind, a slender young man in a crimson mantle stands before an endless",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 315.87,
+   "t1": 321.04,
+   "art": "D10a",
+   "action": "High over the dark hills a wide, calm, golden-white brightness opens in the night clouds. ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 321.04,
+   "t1": 326.67,
+   "art": "D12a",
+   "action": "DREAMW: SOLOMON, kneels with one hand laid on his own heart, his eyes closed, warm light o",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 326.67,
+   "t1": 331.27,
+   "art": "D12a",
+   "action": "DREAMW: SOLOMON, kneels with one hand laid on his own heart, his eyes closed, warm light o",
+   "motion": "pull back"
+  },
+  {
+   "t0": 331.27,
+   "t1": 337.25,
+   "art": "D13a",
+   "action": "A heap of plain gold bowls, rolls of purple cloth, ivory tusks and a small chest of uncut ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 337.25,
+   "t1": 342.15,
+   "art": "D13a",
+   "action": "A heap of plain gold bowls, rolls of purple cloth, ivory tusks and a small chest of uncut ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 342.15,
+   "t1": 350.07,
+   "art": "D15a",
+   "action": "Grey morning: SOLOMON, has sat up on his mat in the small tent and looks before him in won",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 350.07,
+   "t1": 358.0,
+   "art": "D15b",
+   "action": "Seen from behind: SOLOMON, stands with bowed head before ARK, in a plain cream-white tent.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 358.0,
+   "t1": 363.49,
+   "art": "D16a",
+   "action": "In HALL: WOMAN1, on the left, and WOMAN2, on the right, who holds BABY, stand before SOLOM",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 363.49,
+   "t1": 368.04,
+   "art": "D17a",
+   "action": "Close view of WOMAN1, telling her story with trembling lips and pleading eyes. ONE. PALBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 368.04,
+   "t1": 371.77,
+   "art": "D17a",
+   "action": "Close view of WOMAN1, telling her story with trembling lips and pleading eyes. ONE. PALBG.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 371.77,
+   "t1": 376.22,
+   "art": "D18a",
+   "action": "EMPTY. A small, poor, flat-roofed house of fieldstone and mud stands alone at the end of a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 376.22,
+   "t1": 379.86,
+   "art": "D18a",
+   "action": "EMPTY. A small, poor, flat-roofed house of fieldstone and mud stands alone at the end of a",
+   "motion": "pull back"
+  },
+  {
+   "t0": 379.86,
+   "t1": 384.41,
+   "art": "D19a",
+   "action": "Night in a poor, bare room: two sleeping mats with rumpled blankets on an earth floor on e",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 384.41,
+   "t1": 389.39,
+   "art": "D20a",
+   "action": "Night in a poor, dark room: seen from behind, WOMAN2, bends over a sleeping woman under a ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 389.39,
+   "t1": 393.46,
+   "art": "D20a",
+   "action": "Night in a poor, dark room: seen from behind, WOMAN2, bends over a sleeping woman under a ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 393.46,
+   "t1": 398.82,
+   "art": "D21a",
+   "action": "First daylight through a small window: WOMAN1, sits on her mat, bent forward over her empt",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 398.82,
+   "t1": 403.21,
+   "art": "D21a",
+   "action": "First daylight through a small window: WOMAN1, sits on her mat, bent forward over her empt",
+   "motion": "pull back"
+  },
+  {
+   "t0": 403.21,
+   "t1": 407.98,
+   "art": "D22a",
+   "action": "Before the throne: WOMAN1, on the left, and WOMAN2, on the right, argue face to face, each",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 407.98,
+   "t1": 411.89,
+   "art": "D22a",
+   "action": "Before the throne: WOMAN1, on the left, and WOMAN2, on the right, argue face to face, each",
+   "motion": "pull back"
+  },
+  {
+   "t0": 411.89,
+   "t1": 416.66,
+   "art": "D17a",
+   "action": "Close view of WOMAN1, telling her story with trembling lips and pleading eyes. ONE. PALBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 416.66,
+   "t1": 420.57,
+   "art": "D17a",
+   "action": "Close view of WOMAN1, telling her story with trembling lips and pleading eyes. ONE. PALBG.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 420.57,
+   "t1": 426.64,
+   "art": "D24a",
+   "action": "SWORDM, brings a long, plain bronze sword, held upright before him in both hands, into HAL",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 426.64,
+   "t1": 433.61,
+   "art": "D25a",
+   "action": "Very close view of SOLOMON, his face hard to read, watching two people closely. ONE. NOHAL",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 433.61,
+   "t1": 439.02,
+   "art": "D26a",
+   "action": "Seen from the front: WOMAN1, has thrown herself on her knees on an empty stone floor and s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 439.02,
+   "t1": 443.44,
+   "art": "D26a",
+   "action": "Seen from the front: WOMAN1, has thrown herself on her knees on an empty stone floor and s",
+   "motion": "pull back"
+  },
+  {
+   "t0": 443.44,
+   "t1": 448.85,
+   "art": "D26b",
+   "action": "Close view of WOMAN2, cold and bitter, her arms folded, her chin raised. ONE. PALBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 448.85,
+   "t1": 453.28,
+   "art": "D26b",
+   "action": "Close view of WOMAN2, cold and bitter, her arms folded, her chin raised. ONE. PALBG.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 453.28,
+   "t1": 457.97,
+   "art": "D27a",
+   "action": "SOLOMON, has risen from his throne, his face full of compassion, and points with one open ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 457.97,
+   "t1": 462.66,
+   "art": "D27b",
+   "action": "Close view of WOMAN1, holding BABY, close against her, her cheek on its head, weeping with",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 462.66,
+   "t1": 470.0,
+   "art": "D28a",
+   "action": "In HALL: a great crowd of FOLK, and COURT, looks in silent awe toward SOLOMON, who sits sm",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 470.0,
+   "t1": 476.0,
+   "art": "D28a",
+   "action": "In HALL: a great crowd of FOLK, and COURT, looks in silent awe toward SOLOMON, who sits sm",
+   "motion": "pull back"
+  },
+  {
+   "t0": 476.0,
+   "t1": 482.5,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "REF-SOLOMON-YOUNG": 1,
   "REF-ADONIJAH": 2,
@@ -1982,7 +2593,18 @@
   "D27a": 1,
   "D27b": 2
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   420.57,
+   433.61
+  ],
+  "swell": [
+   144.82,
+   157.35
+  ],
+  "strike": 433.61,
+  "resolve": 453.28
+ },
  "card_title": "The Wisdom of Solomon",
  "card_notes": [
   "Every spoken word is Scripture: verses from 1 Kings 1–3.",
