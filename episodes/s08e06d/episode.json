@@ -1746,7 +1746,8 @@
    "id": "V-A10a",
    "from": "A10a",
    "duration": 6,
-   "prompt": "Animate this painting. The hooded man keeps pointing and glances over his shoulder; the guards look at the door. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The hooded man keeps pointing and glances over his shoulder; the guards look at the door. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 4
   },
   {
    "id": "V-A11a",
@@ -1782,7 +1783,8 @@
    "id": "V-B30b",
    "from": "B30b",
    "duration": 6,
-   "prompt": "Animate this painting. They gaze upward and breathe heavily; one man slowly presses his hand to his breast. Their faces stay dry. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. They gaze upward and breathe heavily; one man slowly presses his hand to his breast. Their faces stay dry. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 4.2
   },
   {
    "id": "V-B30c",
@@ -1872,7 +1874,8 @@
    "id": "V-C04a",
    "from": "C04a",
    "duration": 6,
-   "prompt": "Animate this painting. She looks down at the flask and presses it a little closer. Exactly one person from beginning to end. Her lips stay closed. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. She looks down at the flask and presses it a little closer. Exactly one person from beginning to end. Her lips stay closed. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 4
   },
   {
    "id": "V-C06a",
@@ -1914,7 +1917,8 @@
    "id": "V-C11a",
    "from": "C11a",
    "duration": 6,
-   "prompt": "Animate this painting. The woman in red lays her palm against the wood again and pleads; the others look at the door. The door stays shut, without any gap, from first to last. Exactly five women. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The woman in red lays her palm against the wood again and pleads; the others look at the door. The door stays shut, without any gap, from first to last. Exactly five women. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 2.2
   },
   {
    "id": "V-C12a",
@@ -2010,7 +2014,8 @@
    "id": "V-D40b",
    "from": "D40b",
    "duration": 6,
-   "prompt": "Animate this painting. They sit quietly; the hungry man slowly lifts his eyes and looks at us. Exactly three people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. They sit quietly; the hungry man slowly lifts his eyes and looks at us. Exactly three people from beginning to end. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 4.2
   },
   {
    "id": "V-D41a",
@@ -2049,7 +2054,645 @@
    "prompt": "Animate this painting. The people stand with their backs to us and look into the brightness; it stays exactly the same. Only the grass stirs a very little. No one takes a step, no one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 6.24,
+   "art": "A01a",
+   "action": "bmat24_01",
+   "motion": "hold"
+  },
+  {
+   "t0": 6.24,
+   "t1": 8.71,
+   "art": "A01b",
+   "action": "bmat24_01",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 8.71,
+   "t1": 13.18,
+   "art": "A02a",
+   "action": "bmat24_02",
+   "motion": "hold"
+  },
+  {
+   "t0": 13.18,
+   "t1": 17.72,
+   "art": "A02b",
+   "action": "bmat24_02",
+   "motion": "pull back"
+  },
+  {
+   "t0": 17.72,
+   "t1": 23.97,
+   "art": "A03a",
+   "action": "bmat24_03",
+   "motion": "hold"
+  },
+  {
+   "t0": 23.97,
+   "t1": 31.29,
+   "art": "A03b",
+   "action": "bmat24_03",
+   "motion": "hold"
+  },
+  {
+   "t0": 31.29,
+   "t1": 36.09,
+   "art": "A04a",
+   "action": "bmat24_04",
+   "motion": "hold"
+  },
+  {
+   "t0": 36.09,
+   "t1": 41.25,
+   "art": "A05a",
+   "action": "bmat24_05",
+   "motion": "hold"
+  },
+  {
+   "t0": 41.25,
+   "t1": 43.84,
+   "art": "A06a",
+   "action": "bmat24_06",
+   "motion": "hold"
+  },
+  {
+   "t0": 43.84,
+   "t1": 49.65,
+   "art": "A06b",
+   "action": "bmat24_06",
+   "motion": "hold"
+  },
+  {
+   "t0": 49.65,
+   "t1": 53.54,
+   "art": "A07a",
+   "action": "bmat24_07",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 53.54,
+   "t1": 54.83,
+   "art": "A07b",
+   "action": "bmat24_07",
+   "motion": "hold"
+  },
+  {
+   "t0": 54.83,
+   "t1": 57.38,
+   "art": "A07c",
+   "action": "bmat24_07",
+   "motion": "pan"
+  },
+  {
+   "t0": 57.38,
+   "t1": 60.42,
+   "art": "A08a",
+   "action": "bmat24_08",
+   "motion": "tilt up"
+  },
+  {
+   "t0": 60.42,
+   "t1": 64.01,
+   "art": "A09a",
+   "action": "bmat24_09",
+   "motion": "hold"
+  },
+  {
+   "t0": 64.01,
+   "t1": 67.61,
+   "art": "A09b",
+   "action": "bmat24_09",
+   "motion": "hold"
+  },
+  {
+   "t0": 67.61,
+   "t1": 72.3,
+   "art": "A10a",
+   "action": "bmat24_10",
+   "motion": "hold"
+  },
+  {
+   "t0": 72.3,
+   "t1": 75.92,
+   "art": "A11a",
+   "action": "bmat24_11",
+   "motion": "hold"
+  },
+  {
+   "t0": 75.92,
+   "t1": 81.03,
+   "art": "A12a",
+   "action": "bmat24_12",
+   "motion": "hold"
+  },
+  {
+   "t0": 81.03,
+   "t1": 84.49,
+   "art": "A13a",
+   "action": "bmat24_13",
+   "motion": "hold"
+  },
+  {
+   "t0": 84.49,
+   "t1": 88.16,
+   "art": "A14a",
+   "action": "bmat24_14",
+   "motion": "hold"
+  },
+  {
+   "t0": 88.16,
+   "t1": 91.75,
+   "art": "A14b",
+   "action": "bmat24_14",
+   "motion": "hold"
+  },
+  {
+   "t0": 91.75,
+   "t1": 96.3,
+   "art": "B29a",
+   "action": "bmat24_29",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 96.3,
+   "t1": 100.34,
+   "art": "B29b",
+   "action": "bmat24_29",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 100.34,
+   "t1": 103.49,
+   "art": "B29c",
+   "action": "bmat24_29",
+   "motion": "pull back"
+  },
+  {
+   "t0": 103.49,
+   "t1": 107.23,
+   "art": "B30a",
+   "action": "bmat24_30",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 107.23,
+   "t1": 109.65,
+   "art": "B30b",
+   "action": "bmat24_30",
+   "motion": "hold"
+  },
+  {
+   "t0": 109.65,
+   "t1": 115.05,
+   "art": "B30c",
+   "action": "bmat24_30",
+   "motion": "hold"
+  },
+  {
+   "t0": 115.05,
+   "t1": 118.31,
+   "art": "B31a",
+   "action": "bmat24_31",
+   "motion": "hold"
+  },
+  {
+   "t0": 118.31,
+   "t1": 123.66,
+   "art": "B31b",
+   "action": "bmat24_31",
+   "motion": "pan"
+  },
+  {
+   "t0": 123.66,
+   "t1": 126.22,
+   "art": "B32a",
+   "action": "bmat24_32",
+   "motion": "hold"
+  },
+  {
+   "t0": 126.22,
+   "t1": 131.56,
+   "art": "B32b",
+   "action": "bmat24_32",
+   "motion": "tilt up"
+  },
+  {
+   "t0": 131.56,
+   "t1": 137.06,
+   "art": "B33a",
+   "action": "bmat24_33",
+   "motion": "pull back"
+  },
+  {
+   "t0": 137.06,
+   "t1": 142.72,
+   "art": "B34a",
+   "action": "bmat24_34",
+   "motion": "hold"
+  },
+  {
+   "t0": 142.72,
+   "t1": 147.44,
+   "art": "B35a",
+   "action": "bmat24_35",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 147.44,
+   "t1": 149.8,
+   "art": "B36a",
+   "action": "bmat24_36",
+   "motion": "hold"
+  },
+  {
+   "t0": 149.8,
+   "t1": 153.98,
+   "art": "B36b",
+   "action": "bmat24_36",
+   "motion": "pull back"
+  },
+  {
+   "t0": 153.98,
+   "t1": 159.01,
+   "art": "B37a",
+   "action": "bmat24_37",
+   "motion": "hold"
+  },
+  {
+   "t0": 159.01,
+   "t1": 164.42,
+   "art": "B38a",
+   "action": "bmat24_38",
+   "motion": "hold"
+  },
+  {
+   "t0": 164.42,
+   "t1": 166.78,
+   "art": "B38b",
+   "action": "bmat24_38",
+   "motion": "hold"
+  },
+  {
+   "t0": 166.78,
+   "t1": 174.03,
+   "art": "B39a",
+   "action": "bmat24_39",
+   "motion": "hold"
+  },
+  {
+   "t0": 174.03,
+   "t1": 175.93,
+   "art": "B40a",
+   "action": "bmat24_40",
+   "motion": "hold"
+  },
+  {
+   "t0": 175.93,
+   "t1": 178.49,
+   "art": "B40b",
+   "action": "bmat24_40",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 178.49,
+   "t1": 180.89,
+   "art": "B41a",
+   "action": "bmat24_41",
+   "motion": "hold"
+  },
+  {
+   "t0": 180.89,
+   "t1": 183.42,
+   "art": "B41b",
+   "action": "bmat24_41",
+   "motion": "pan"
+  },
+  {
+   "t0": 183.42,
+   "t1": 188.4,
+   "art": "B42a",
+   "action": "bmat24_42",
+   "motion": "hold"
+  },
+  {
+   "t0": 188.4,
+   "t1": 194.95,
+   "art": "C01a",
+   "action": "bmat25_01",
+   "motion": "hold"
+  },
+  {
+   "t0": 194.95,
+   "t1": 198.33,
+   "art": "C02a",
+   "action": "bmat25_02",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 198.33,
+   "t1": 203.2,
+   "art": "C03a",
+   "action": "bmat25_03",
+   "motion": "hold"
+  },
+  {
+   "t0": 203.2,
+   "t1": 207.12,
+   "art": "C04a",
+   "action": "bmat25_04",
+   "motion": "hold"
+  },
+  {
+   "t0": 207.12,
+   "t1": 211.85,
+   "art": "C05a",
+   "action": "bmat25_05",
+   "motion": "pull back"
+  },
+  {
+   "t0": 211.85,
+   "t1": 216.63,
+   "art": "C06a",
+   "action": "bmat25_06",
+   "motion": "hold"
+  },
+  {
+   "t0": 216.63,
+   "t1": 220.02,
+   "art": "C07a",
+   "action": "bmat25_07",
+   "motion": "hold"
+  },
+  {
+   "t0": 220.02,
+   "t1": 225.23,
+   "art": "C08a",
+   "action": "bmat25_08",
+   "motion": "hold"
+  },
+  {
+   "t0": 225.23,
+   "t1": 229.85,
+   "art": "C04a",
+   "action": "bmat25_09",
+   "motion": "hold"
+  },
+  {
+   "t0": 229.85,
+   "t1": 234.07,
+   "art": "C09a",
+   "action": "bmat25_09",
+   "motion": "hold"
+  },
+  {
+   "t0": 234.07,
+   "t1": 236.45,
+   "art": "C10a",
+   "action": "bmat25_10",
+   "motion": "hold"
+  },
+  {
+   "t0": 236.45,
+   "t1": 240.55,
+   "art": "C10b",
+   "action": "bmat25_10",
+   "motion": "hold"
+  },
+  {
+   "t0": 240.55,
+   "t1": 242.17,
+   "art": "C10c",
+   "action": "bmat25_10",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 242.17,
+   "t1": 247.43,
+   "art": "C11a",
+   "action": "bmat25_11",
+   "motion": "hold"
+  },
+  {
+   "t0": 247.43,
+   "t1": 251.06,
+   "art": "C12a",
+   "action": "bmat25_12",
+   "motion": "hold"
+  },
+  {
+   "t0": 251.06,
+   "t1": 255.31,
+   "art": "C13a",
+   "action": "bmat25_13",
+   "motion": "hold"
+  },
+  {
+   "t0": 255.31,
+   "t1": 261.88,
+   "art": "D31a",
+   "action": "bmat25_31",
+   "motion": "hold"
+  },
+  {
+   "t0": 261.88,
+   "t1": 267.01,
+   "art": "D32a",
+   "action": "bmat25_32",
+   "motion": "pull back"
+  },
+  {
+   "t0": 267.01,
+   "t1": 270.08,
+   "art": "D32b",
+   "action": "bmat25_32",
+   "motion": "hold"
+  },
+  {
+   "t0": 270.08,
+   "t1": 274.02,
+   "art": "D33a",
+   "action": "bmat25_33",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 274.02,
+   "t1": 278.84,
+   "art": "D34a",
+   "action": "bmat25_34",
+   "motion": "hold"
+  },
+  {
+   "t0": 278.84,
+   "t1": 283.06,
+   "art": "D34b",
+   "action": "bmat25_34",
+   "motion": "pan"
+  },
+  {
+   "t0": 283.06,
+   "t1": 286.06,
+   "art": "D35a",
+   "action": "bmat25_35",
+   "motion": "hold"
+  },
+  {
+   "t0": 286.06,
+   "t1": 288.72,
+   "art": "D35b",
+   "action": "bmat25_35",
+   "motion": "hold"
+  },
+  {
+   "t0": 288.72,
+   "t1": 291.21,
+   "art": "D35c",
+   "action": "bmat25_35",
+   "motion": "hold"
+  },
+  {
+   "t0": 291.21,
+   "t1": 293.24,
+   "art": "D36a",
+   "action": "bmat25_36",
+   "motion": "hold"
+  },
+  {
+   "t0": 293.24,
+   "t1": 295.21,
+   "art": "D36b",
+   "action": "bmat25_36",
+   "motion": "hold"
+  },
+  {
+   "t0": 295.21,
+   "t1": 297.75,
+   "art": "D36c",
+   "action": "bmat25_36",
+   "motion": "hold"
+  },
+  {
+   "t0": 297.75,
+   "t1": 304.86,
+   "art": "D37a",
+   "action": "bmat25_37",
+   "motion": "hold"
+  },
+  {
+   "t0": 304.86,
+   "t1": 309.45,
+   "art": "D38a",
+   "action": "bmat25_38",
+   "motion": "hold"
+  },
+  {
+   "t0": 309.45,
+   "t1": 313.02,
+   "art": "D39a",
+   "action": "bmat25_39",
+   "motion": "hold"
+  },
+  {
+   "t0": 313.02,
+   "t1": 315.5,
+   "art": "D40a",
+   "action": "bmat25_40",
+   "motion": "hold"
+  },
+  {
+   "t0": 315.5,
+   "t1": 320.12,
+   "art": "D40b",
+   "action": "bmat25_40",
+   "motion": "hold"
+  },
+  {
+   "t0": 320.12,
+   "t1": 324.58,
+   "art": "D41a",
+   "action": "bmat25_41",
+   "motion": "hold"
+  },
+  {
+   "t0": 324.58,
+   "t1": 328.45,
+   "art": "D41b",
+   "action": "bmat25_41",
+   "motion": "tilt up"
+  },
+  {
+   "t0": 328.45,
+   "t1": 334.37,
+   "art": "D42a",
+   "action": "bmat25_42",
+   "motion": "hold"
+  },
+  {
+   "t0": 334.37,
+   "t1": 339.25,
+   "art": "D43a",
+   "action": "bmat25_43",
+   "motion": "hold"
+  },
+  {
+   "t0": 339.25,
+   "t1": 342.88,
+   "art": "D43b",
+   "action": "bmat25_43",
+   "motion": "pull back"
+  },
+  {
+   "t0": 342.88,
+   "t1": 347.29,
+   "art": "D44a",
+   "action": "bmat25_44",
+   "motion": "hold"
+  },
+  {
+   "t0": 347.29,
+   "t1": 352.22,
+   "art": "D45b",
+   "action": "bmat25_44",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 352.22,
+   "t1": 359.38,
+   "art": "D45a",
+   "action": "bmat25_45",
+   "motion": "hold"
+  },
+  {
+   "t0": 359.38,
+   "t1": 362.21,
+   "art": "D46a",
+   "action": "bmat25_46",
+   "motion": "pull back"
+  },
+  {
+   "t0": 362.21,
+   "t1": 364.78,
+   "art": "D46b",
+   "action": "bmat25_46",
+   "motion": "hold"
+  },
+  {
+   "t0": 364.78,
+   "t1": 369.78,
+   "art": "D46c",
+   "action": "after the last word",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 369.78,
+   "t1": 376.78,
+   "art": "END",
+   "action": "end card",
+   "motion": "pan"
+  }
+ ],
  "selects": {
   "A01a": 1,
   "A01b": 2,
@@ -2141,7 +2784,18 @@
   "B30a": 1,
   "A03a": 1
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   212.0,
+   240.5
+  ],
+  "swell": [
+   255.7,
+   262.0
+  ],
+  "strike": 240.55,
+  "resolve": 362.08
+ },
  "card_title": "Keep Watch",
  "card_notes": [
   "Every spoken word is Scripture: Matthew 24:1–14, 29–42; 25:1–13, 31–46.",

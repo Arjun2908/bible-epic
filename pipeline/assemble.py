@@ -66,18 +66,23 @@ def blit(f, ln, cx, top, alpha):
     reg = f[ya:yb, xa:xb]; reg *= (1 - ps); reg += (ln['color'] - reg) * pa
 
 def captions(ep, tl):
-    """One caption per spoken segment, with ellipses where an excerpt starts or ends mid-sentence."""
-    caps = []
+    """One caption per spoken segment, in pages of at most two lines; an ellipsis only where words of the verse are left out."""
+    caps = []; words = lambda x: re.search(r'\w', x) is not None
     for b, t in zip(ep['beats'], tl['beats']):
-        r = b['ref']; src = bsb.norm(bsb.verses(r['book'], r['ch'], r['v'][0], r['v'][1])); pos = 0
+        r = b['ref']; src = bsb.norm(bsb.verses(r['book'], r['ch'], r['v'][0], r['v'][1])); pos = 0; spans = []
         ref = f"{BOOKS.get(r['book'], r['book'])} {r['ch']}:{r['v'][0]}" + (f"-{r['v'][1]}" if r['v'][1] != r['v'][0] else '')
-        for s, ts in zip(b['segs'], t['segs']):
-            n = bsb.norm(s['text']); i = src.find(n, pos); j = i + len(n); pos = j
-            before = src[:i].rstrip(); text = s['text']
-            if i > 0 and before[-1:] not in '.!?"' and before[-1:] != '': text = '…' + text
-            if text.rstrip()[-1:] not in '.!?”"': text = text + '…'
-            lines = [line_img(l, F_VERSE, IVORY) for l in wrap(text, F_VERSE, 1500)]
-            caps.append(dict(t0=ts['start'] - 0.25, t1=ts['end'] + 0.45, lines=lines, ref=line_img(ref.upper(), F_REF, GOLD, 7)))
+        for s in b['segs']: n = bsb.norm(s['text']); i = src.find(n, pos); pos = i + len(n); spans.append((i, pos))
+        for q, (s, ts) in enumerate(zip(b['segs'], t['segs'])):
+            text = s['text']
+            if words(src[spans[q - 1][1] if q else 0:spans[q][0]]): text = '…' + text
+            if words(src[spans[q][1]:spans[q + 1][0] if q + 1 < len(spans) else len(src)]): text = text + '…'
+            ls = wrap(text, F_VERSE, 1500); pages = [ls[k:k + 2] for k in range(0, len(ls), 2)]
+            if len(pages) > 1 and len(pages[-1]) == 1 and len(pages[-2]) == 2 and len(pages[-1][0]) < 24:      # no lonely last word: share the last three lines out again
+                tail = ' '.join(pages[-2] + pages[-1]); pages[-2:] = [wrap(tail, F_VERSE, 1650)[k:k + 2] for k in range(0, len(wrap(tail, F_VERSE, 1650)), 2)]
+            size = [sum(len(l) for l in p) for p in pages]; tot = sum(size); at = 0
+            for p, n in zip(pages, size):
+                p0 = ts['start'] + (ts['end'] - ts['start']) * at / tot; at += n; p1 = ts['start'] + (ts['end'] - ts['start']) * at / tot
+                caps.append(dict(t0=p0 - 0.25, t1=p1 + 0.45, lines=[line_img(l, F_VERSE, IVORY) for l in p], text=p, ref=line_img(ref.upper(), F_REF, GOLD, 7)))
     for a, b in zip(caps, caps[1:]): a['t1'] = min(a['t1'], b['t0'] + 0.15)
     return caps
 
