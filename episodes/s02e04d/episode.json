@@ -1,0 +1,2317 @@
+{
+ "id": "s02e04d",
+ "title": "Joseph, part 4 of 6: Joseph’s Brothers Go Down to Egypt",
+ "passage": "Genesis 42",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. The ancient Near East in the age of the patriarchs, almost four thousand years ago: everyone fully dressed in simple garments of linen or wool, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no hieroglyphs, no borders, no watermark, no modern objects.",
+ "characters": {
+  "JACOB_G": {
+   "name": "Jacob",
+   "ref": "refs/REF-JACOB-GREY.jpg",
+   "voice": "am_michael -1",
+   "desc": "Jacob, a lean, sinewy man who looks about sixty, of medium height, with warm brown skin lined and weathered by years in the open, smooth hairless forearms, a narrow, thoughtful face with keen dark eyes under straight dark-grey eyebrows, neat wavy iron-grey hair to the nape of his neck and a short, full iron-grey beard, wearing a calf-length long-sleeved tunic of sand-yellow wool with a narrow dark-blue woven belt, and simple leather sandals"
+  },
+  "REUBEN_M": {
+   "name": "Reuben",
+   "ref": "refs/REF-REUBEN.jpg",
+   "voice": "am_onyx",
+   "desc": "Reuben, the firstborn, a tall, broad-shouldered man of about twenty-five with warm brown skin, an open oval face with large restless dark eyes, thick curly dark-brown hair that covers his ears and a short curly dark-brown beard, wearing a knee-length short-sleeved tunic of slate-blue wool with a brown leather belt, and leather sandals"
+  },
+  "SIMEON": {
+   "name": "Simeon",
+   "ref": "refs/REF-SIMEON.jpg",
+   "voice": "am_eric",
+   "desc": "Simeon, a stocky, thick-necked, powerful Middle Eastern man of about twenty-four with sun-browned, warm olive-brown skin, a square face with a long straight nose, thin lips, heavy dark-brown eyebrows that nearly meet and deep-set hazel-brown eyes, short thick black hair and a short thick black beard, wearing a knee-length short-sleeved tunic of dark russet-brown wool with a wide leather belt, and leather sandals"
+  },
+  "JOSEPH": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-YOUTH.jpg",
+   "voice": "am_adam 1",
+   "desc": "Joseph, a handsome, well-built youth of seventeen with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing a plain knee-length short-sleeved tunic of undyed cream wool with a narrow brown cloth belt, and simple leather sandals"
+  },
+  "JOSEPH_V": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-VIZIER.jpg",
+   "voice": "am_adam 1",
+   "desc": "Joseph, a handsome, well-built man of thirty with warm brown skin, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, a completely smooth, beardless face, and short, neatly trimmed curly black hair that leaves his ears uncovered, bareheaded, wearing an ankle-length short-sleeved robe of fine pleated white linen with a broad sash of deep blue and gold, a heavy gold chain of large round links around his neck that hangs to the middle of his chest, a gold signet ring on his right hand, and fine leather sandals"
+  },
+  "JACOB_O": {
+   "name": "Jacob",
+   "ref": "refs/REF-JACOB-OLD.jpg",
+   "desc": "Jacob in old age, a lean, slightly stooped old man who looks about eighty, of medium height, with warm brown, deeply lined and weathered skin, smooth hairless forearms, a narrow, thoughtful face with keen dark eyes under straight grey eyebrows, neat wavy silver-grey hair to the nape of his neck and a full silver-grey beard to his collarbones, wearing an ankle-length long-sleeved tunic of sand-yellow wool with a narrow dark-blue woven belt, a plain dark-grey wool mantle round his shoulders, and simple leather sandals"
+  },
+  "REUBEN_O": {
+   "name": "Reuben",
+   "ref": "refs/REF-REUBEN-MID.jpg",
+   "desc": "Reuben in middle age, the firstborn, a tall, broad-shouldered man who looks about forty-eight, with warm brown weathered skin, an open oval face with large restless dark eyes and deep lines at the brow, thick curly dark-brown hair streaked with grey that covers his ears and a full curly dark-brown beard streaked with grey, wearing a calf-length short-sleeved tunic of slate-blue wool with a brown leather belt, and leather sandals"
+  },
+  "SIMEON_O": {
+   "name": "Simeon",
+   "ref": "refs/REF-SIMEON-MID.jpg",
+   "desc": "Simeon in middle age, a stocky, thick-necked, powerful man who looks about forty-six, with sun-browned, warm olive-brown skin, a square lined face with a long straight nose, thin lips, heavy dark-brown eyebrows that nearly meet and deep-set hazel-brown eyes, short thick black hair and a short thick black beard, both flecked with grey, wearing a calf-length short-sleeved tunic of dark russet-brown wool with a wide leather belt, and leather sandals"
+  },
+  "BENJAMIN": {
+   "name": "Benjamin",
+   "ref": "refs/REF-BENJAMIN.jpg",
+   "desc": "Benjamin, a slim, gentle young man of about twenty-two with warm brown skin, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, wavy black hair to his collar and only a thin, soft, short black beard along his jaw, wearing a knee-length short-sleeved tunic of pale moss-green wool with a red-brown woven belt, and simple leather sandals"
+  }
+ },
+ "blocks": {
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "EGYPT": "the land of Egypt: a broad, slow, blue-green river fringed with papyrus reeds and date palms, with bright green fields on both banks and tawny desert cliffs beyond; no pyramids, no sphinx, no obelisks",
+  "GUARDS": "Egyptian guards, clean-shaven men with reddish-brown skin and short black hair, in knee-length belted white linen tunics with short sleeves that cover the chest, and brown leather belts",
+  "SILOS": "a walled granary yard with a row of tall, round, beehive-shaped grain bins of whitewashed mud brick, each with a small square hatch near its domed top reached by a mud-brick stair",
+  "STORE": "inside a long, dim storehouse with thick mud-brick walls and a roof of palm logs, lit by daylight from the open door",
+  "STREET": "a broad street of an Egyptian city between plain whitewashed mud-brick houses with flat roofs and a few date palms; no statues, no obelisks, no writing on the walls",
+  "NATIONS": "foreigners from many lands: bearded men from Canaan and the east in knee-length wool tunics striped in red, blue and ochre with cloth head wraps, dark-skinned men from the south in long white robes, and desert men in loose tan robes, leading donkeys that carry empty sacks",
+  "SILVER": "small rings and broken pieces of plain silver, weighed out; no coins",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "PORTERS": "Egyptian workers with reddish-brown skin and short black hair, in knee-length white linen tunics with short sleeves that cover the chest",
+  "PITMOUTH": "the mouth of an old water pit: a round dark hole in the bare rock ground, about as wide as a man is tall, with a few rough stones round its edge; no wall, no roof, no bucket, no rope frame",
+  "INTENT": "inside a large dim tent of woven black goat-hair cloth by day, with wooden poles, woven rugs and cushions on the ground; indoors: no animals, no sky",
+  "CAMPBG": "Behind there is only the dark cloth wall of a tent: no sky, no animals, no buildings",
+  "PRISON": "inside a large, dim prison room with thick, bare mud-brick walls, a low ceiling of palm logs and a floor of packed earth with straw mats, lit by daylight falling from one small square opening high in the wall; no iron, no bars, no chains, no torches",
+  "BRO": "weather-beaten herdsmen of Canaan between forty and forty-eight, all bearded, with warm brown skin and dark hair and beards flecked with grey, in calf-length tunics of rough wool, each in a different plain colour, brown, dull green, rust-orange, grey, ochre and cream, with leather belts and sandals",
+  "HALLJ": "a wide, cool audience hall beside the granaries, with plain whitewashed walls, slim wooden columns painted dull red and a floor of beaten clay, daylight falling in from the left; no animals, no statues, no pictures and no writing anywhere",
+  "INTERP": "the interpreter, a thin, clean-shaven Egyptian man of about fifty with reddish-brown skin, a shaved bald head and a long serious face, in a plain ankle-length short-sleeved robe of white linen with a plain tan sash",
+  "CAMPDRY": "a camp of low, wide tents of woven black goat-hair cloth in a drought-stricken valley of Canaan: bare limestone hills, brown withered grass, leafless oaks and a hot pale sky",
+  "DRYHILLS": "the drought-stricken hill country of Canaan: bare limestone hills, cracked earth, brown withered grass and leafless trees under a hot pale sky",
+  "LODGE": "a walled resting place beside a desert road at night, a low rough enclosure of field stones open to the sky, lit by one small campfire, with stars above",
+  "SACK": "big sacks of coarse brown goat-hair cloth",
+  "SBAG": "a small tied leather bag of silver",
+  "MEMORY": "Painted as a memory: soft, dim and amber, the edges of the picture lost in darkness",
+  "FEW": "Exactly four men in the picture, no one else",
+  "ONLYJ": "Joseph is the only one without a beard and the only one in white linen and gold"
+ },
+ "voices": {
+  "J": "am_michael -1",
+  "O": "am_adam 1",
+  "B": "am_echo",
+  "U": "am_onyx"
+ },
+ "beats": [
+  {
+   "id": "b42_01",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Jacob learned that there was grain in Egypt, he said to his sons,"
+    },
+    {
+     "sp": "J",
+     "text": "Why are you staring at one another?"
+    }
+   ]
+  },
+  {
+   "id": "b42_02",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "J",
+     "text": "Look,"
+    },
+    {
+     "sp": "N",
+     "text": "he added,"
+    },
+    {
+     "sp": "J",
+     "text": "I have heard that there is grain in Egypt. Go down there and buy some for us, so that we may live and not die."
+    }
+   ]
+  },
+  {
+   "id": "b42_03",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So ten of Joseph’s brothers went down to buy grain from Egypt."
+    }
+   ]
+  },
+  {
+   "id": "b42_04",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Jacob did not send Joseph’s brother Benjamin with his brothers, for he said,"
+    },
+    {
+     "sp": "J",
+     "text": "I am afraid that harm might befall him."
+    }
+   ]
+  },
+  {
+   "id": "b42_05",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the sons of Israel were among those who came to buy grain, since the famine had also spread to the land of Canaan."
+    }
+   ]
+  },
+  {
+   "id": "b42_06",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Joseph was the ruler of the land; he was the one who sold grain to all its people. So when his brothers arrived, they bowed down before him with their faces to the ground."
+    }
+   ]
+  },
+  {
+   "id": "b42_07",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when Joseph saw his brothers, he recognized them, but he treated them as strangers and spoke harshly to them."
+    },
+    {
+     "sp": "O",
+     "text": "Where have you come from?"
+    },
+    {
+     "sp": "N",
+     "text": "he asked."
+    },
+    {
+     "sp": "B",
+     "text": "From the land of Canaan,"
+    },
+    {
+     "sp": "N",
+     "text": "they replied."
+    },
+    {
+     "sp": "B",
+     "text": "We are here to buy food."
+    }
+   ]
+  },
+  {
+   "id": "b42_08",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Although Joseph recognized his brothers, they did not recognize him."
+    }
+   ]
+  },
+  {
+   "id": "b42_09",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Joseph remembered his dreams about them and said,"
+    },
+    {
+     "sp": "O",
+     "text": "You are spies! You have come to see if our land is vulnerable."
+    }
+   ]
+  },
+  {
+   "id": "b42_10",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "Not so, my lord,"
+    },
+    {
+     "sp": "N",
+     "text": "they replied."
+    },
+    {
+     "sp": "B",
+     "text": "Your servants have come to buy food."
+    }
+   ]
+  },
+  {
+   "id": "b42_11",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "We are all sons of one man. Your servants are honest men, not spies."
+    }
+   ]
+  },
+  {
+   "id": "b42_12",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "No,"
+    },
+    {
+     "sp": "N",
+     "text": "he told them."
+    },
+    {
+     "sp": "O",
+     "text": "You have come to see if our land is vulnerable."
+    }
+   ]
+  },
+  {
+   "id": "b42_13",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But they answered,"
+    },
+    {
+     "sp": "B",
+     "text": "Your servants are twelve brothers, the sons of one man in the land of Canaan. The youngest is now with our father, and one is no more."
+    }
+   ]
+  },
+  {
+   "id": "b42_14",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joseph declared,"
+    },
+    {
+     "sp": "O",
+     "text": "Just as I said, you are spies!"
+    }
+   ]
+  },
+  {
+   "id": "b42_15",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "And this is how you will be tested: As surely as Pharaoh lives, you shall not leave this place unless your youngest brother comes here."
+    }
+   ]
+  },
+  {
+   "id": "b42_16",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "Send one of your number to get your brother; the rest of you will be confined so that the truth of your words may be tested. If they are untrue, then as surely as Pharaoh lives, you are spies!"
+    }
+   ]
+  },
+  {
+   "id": "b42_17",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joseph imprisoned them for three days,"
+    }
+   ]
+  },
+  {
+   "id": "b42_18",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and on the third day he said to them,"
+    },
+    {
+     "sp": "O",
+     "text": "I fear God. So do this and you will live:"
+    }
+   ]
+  },
+  {
+   "id": "b42_19",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "If you are honest, leave one of your brothers in custody while the rest of you go and take back grain to relieve the hunger of your households."
+    }
+   ]
+  },
+  {
+   "id": "b42_20",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "Then bring your youngest brother to me so that your words can be verified, that you may not die."
+    },
+    {
+     "sp": "N",
+     "text": "And to this they consented."
+    }
+   ]
+  },
+  {
+   "id": "b42_21",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then they said to one another,"
+    },
+    {
+     "sp": "B",
+     "text": "Surely we are being punished because of our brother. We saw his anguish when he pleaded with us, but we would not listen. That is why this distress has come upon us."
+    }
+   ]
+  },
+  {
+   "id": "b42_22",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Reuben responded,"
+    },
+    {
+     "sp": "U",
+     "text": "Didn’t I tell you not to sin against the boy? But you would not listen. Now we must account for his blood!"
+    }
+   ]
+  },
+  {
+   "id": "b42_23",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They did not realize that Joseph understood them, since there was an interpreter between them."
+    }
+   ]
+  },
+  {
+   "id": "b42_24",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And he turned away from them and wept. When he turned back and spoke to them, he took Simeon from them and had him bound before their eyes."
+    }
+   ]
+  },
+  {
+   "id": "b42_25",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joseph gave orders to fill their bags with grain, to return each man’s silver to his sack, and to give them provisions for their journey. This order was carried out,"
+    }
+   ]
+  },
+  {
+   "id": "b42_26",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and they loaded the grain on their donkeys and departed."
+    }
+   ]
+  },
+  {
+   "id": "b42_27",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At the place where they lodged for the night, one of them opened his sack to get feed for his donkey, and he saw his silver in the mouth of the sack."
+    }
+   ]
+  },
+  {
+   "id": "b42_28",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "My silver has been returned!"
+    },
+    {
+     "sp": "N",
+     "text": "he said to his brothers."
+    },
+    {
+     "sp": "B",
+     "text": "It is here in my sack."
+    },
+    {
+     "sp": "N",
+     "text": "Their hearts sank, and trembling, they turned to one another and said,"
+    },
+    {
+     "sp": "B",
+     "text": "What is this that God has done to us?"
+    }
+   ]
+  },
+  {
+   "id": "b42_29",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When they reached their father Jacob in the land of Canaan, they described to him all that had happened to them:"
+    }
+   ]
+  },
+  {
+   "id": "b42_30",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "The man who is lord of the land spoke harshly to us and accused us of spying on the country."
+    }
+   ]
+  },
+  {
+   "id": "b42_31",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "But we told him, ‘We are honest men, not spies."
+    }
+   ]
+  },
+  {
+   "id": "b42_32",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "We are twelve brothers, sons of one father. One is no more, and the youngest is now with our father in the land of Canaan.’"
+    }
+   ]
+  },
+  {
+   "id": "b42_33",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "Then the man who is lord of the land said to us, ‘This is how I will know whether you are honest: Leave one brother with me, take food to relieve the hunger of your households, and go."
+    }
+   ]
+  },
+  {
+   "id": "b42_34",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "B",
+     "text": "But bring your youngest brother back to me so I will know that you are not spies but honest men. Then I will give your brother back to you, and you can trade in the land.’"
+    }
+   ]
+  },
+  {
+   "id": "b42_35",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As they began emptying their sacks, there in each man’s sack was his bag of silver! And when they and their father saw the bags of silver, they were dismayed."
+    }
+   ]
+  },
+  {
+   "id": "b42_36",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Their father Jacob said to them,"
+    },
+    {
+     "sp": "J",
+     "text": "You have deprived me of my sons. Joseph is gone and Simeon is no more. Now you want to take Benjamin. Everything is going against me!"
+    }
+   ]
+  },
+  {
+   "id": "b42_37",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Reuben said to his father,"
+    },
+    {
+     "sp": "U",
+     "text": "You may kill my two sons if I fail to bring him back to you. Put him in my care, and I will return him."
+    }
+   ]
+  },
+  {
+   "id": "b42_38",
+   "ref": {
+    "book": "GEN",
+    "ch": 42,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Jacob replied,"
+    },
+    {
+     "sp": "J",
+     "text": "My son will not go down there with you, for his brother is dead, and he alone is left. If any harm comes to him on your journey, you will bring my gray hair down to Sheol in sorrow."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-JACOB-OLD",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "JACOB_G"
+   ],
+   "prompt": "Character reference sheet of {JACOB_O}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. The same person as in the attached portrait more than twenty years later: the same narrow face and eyes, now an old man of about eighty, stooped and much more deeply lined, his hair and beard silver-grey, with no dark hair left."
+  },
+  {
+   "id": "REF-REUBEN-MID",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "REUBEN_M"
+   ],
+   "prompt": "Character reference sheet of {REUBEN_O}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. The same person as in the attached portrait more than twenty years later: the same open oval face, eyes and curly hair, now a mature man of about forty-eight with grey in his hair and beard and lines in his face."
+  },
+  {
+   "id": "REF-SIMEON-MID",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "SIMEON"
+   ],
+   "prompt": "Character reference sheet of {SIMEON_O}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. The same person as in the attached portrait more than twenty years later: the same square face, heavy brows and deep-set eyes, now a mature man of about forty-six with a little grey in his hair and beard and lines in his face."
+  },
+  {
+   "id": "REF-BENJAMIN",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "Character reference sheet of {BENJAMIN}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the younger full brother of the person in the attached portrait and plainly resembles him in the eyes and the shape of the face, but he is a different man, slimmer, with longer wavy hair, a thin soft beard and a moss-green tunic."
+  },
+  {
+   "id": "A01a",
+   "verses": "42:1",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. {CAMPDRY}. In the foreground a dry stone water trough and an overturned empty grain basket lie on the cracked earth. No animals. Wide view."
+  },
+  {
+   "id": "A01b",
+   "verses": "42:1",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "{JACOB_O}, sits on a cushion at the left inside {INTENT}, leaning forward with one hand open in a sharp question. Facing him at the right sit three {BRO}, idle, looking blankly at one another. {FEW}: one old man and three middle-aged men. Medium view."
+  },
+  {
+   "id": "A01c",
+   "verses": "42:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two {BRO}, sit side by side on the ground with an empty clay grain bowl between them and stare at each other in silence, helpless and hollow-cheeked. {TWO}. {CAMPBG}. Medium close view."
+  },
+  {
+   "id": "A02a",
+   "verses": "42:2",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "Close view of the head and shoulders of {JACOB_O}, speaking urgently, his eyes intent. {ONE}. {CAMPBG}."
+  },
+  {
+   "id": "A02b",
+   "verses": "42:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HANDS}: an old man's lined hands coming from long sleeves of sand-yellow wool hold a shallow clay bowl with only a small handful of wheat grains left at the bottom. Behind them only dark tent cloth. Close view from above."
+  },
+  {
+   "id": "A02c",
+   "verses": "42:2",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A distant view of {EGYPT}, seen across a dry desert from the top of a rocky ridge, a far green ribbon beneath a hazy sky. Wide view."
+  },
+  {
+   "id": "A03a",
+   "verses": "42:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Ten {BRO}, stand ready for a journey in two rows facing us, exactly five men in the back row and exactly five men in the front row, ten men in all and no more, each clearly seen with empty folded sacks over his shoulder. Behind them only {DRYHILLS}. No tents, no animals. Wide view."
+  },
+  {
+   "id": "A03b",
+   "verses": "42:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a line of {BRO}, walk away from us down a stony track with grey donkeys that carry only empty folded sacks, through {DRYHILLS}. No tents. Wide view."
+  },
+  {
+   "id": "A04a",
+   "verses": "42:4",
+   "tag": "T",
+   "refs": [
+    "JACOB_O",
+    "BENJAMIN"
+   ],
+   "prompt": "At the door of a black goat-hair tent {JACOB_O}, on the left keeps a firm hand on the arm of {BENJAMIN}, on the right, holding him back. Both look away toward the right, out of the picture. {TWO}. No animals. Medium view."
+  },
+  {
+   "id": "A04b",
+   "verses": "42:4",
+   "tag": "T",
+   "refs": [
+    "BENJAMIN"
+   ],
+   "prompt": "{BENJAMIN}, stands alone beside a leafless oak and looks after the travellers, one hand on the trunk. Behind him only {DRYHILLS}. {ONE}. No tents, no animals. Medium close view."
+  },
+  {
+   "id": "A04c",
+   "verses": "42:4",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "Close view of the face of {JACOB_O}, full of dread, his brow furrowed, his eyes turned to one side. Head and shoulders only. {ONE}. {CAMPBG}."
+  },
+  {
+   "id": "A05a",
+   "verses": "42:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a dusty desert road {NATIONS}, stream toward a distant green valley with date palms, many small groups of travellers one behind another, seen from behind. Among them are some {BRO}. No pyramids, no city. Wide view."
+  },
+  {
+   "id": "A05b",
+   "verses": "42:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A failed grain field in {DRYHILLS}: a few dead grey stalks stand in cracked clods, and beside them lies the bleached dry bed of a stream. Close to the ground, medium view."
+  },
+  {
+   "id": "A05c",
+   "verses": "42:5",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "In {STREET}, {REUBEN_O}, leads a grey donkey with empty sacks on its back and looks up at the tall white walls in unease. Two {BRO}, follow close behind him. {THREE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A06a",
+   "verses": "42:6",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "In front of {SILOS}, {JOSEPH_V}, stands on a low step and stretches out one hand, giving an order, while {PORTERS}, pour wheat from baskets into the open sacks of waiting buyers. {ONLYJ}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A06b",
+   "verses": "42:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HANDS}: an Egyptian worker's reddish-brown hands level a round wooden measure heaped with golden wheat, above the open mouth of a coarse sack; {SILVER}, lie on a plain cloth beside it. Close view."
+  },
+  {
+   "id": "A06c",
+   "verses": "42:6",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "In {HALLJ}, {JOSEPH_V}, stands at the right, upright and still. Before him at the left a group of {BRO}, all kneel bowed low with their foreheads and faces pressed down to the ground, so that only their backs and the backs of their heads are seen. {ONLYJ}. No one else stands. Wide view."
+  },
+  {
+   "id": "A06d",
+   "verses": "42:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view at floor level: two {BRO}, kneel side by side with their foreheads touching the beaten clay floor and their hands flat beside their heads, their faces hidden. {TWO}. {HALLJ}. Close view."
+  },
+  {
+   "id": "A07a",
+   "verses": "42:7",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Close view of the face of {JOSEPH_V}, struck by recognition: his eyes wide and fixed on something below him outside the picture, his lips a little parted. Head and shoulders only. {ONE}. {HALLJ}."
+  },
+  {
+   "id": "A07b",
+   "verses": "42:7",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "{JOSEPH_V}, seated on a plain high-backed wooden chair in {HALLJ}, points sharply with one hand toward someone outside the picture at the left, his face hard and cold. {ONE}. Medium view."
+  },
+  {
+   "id": "A07c",
+   "verses": "42:7",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "In {HALLJ}, {REUBEN_O}, kneels in front with both hands open and empty, looking up and explaining humbly; two {BRO}, kneel close behind him. {THREE}. Medium view."
+  },
+  {
+   "id": "A08a",
+   "verses": "42:8",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V",
+    "REUBEN_O"
+   ],
+   "prompt": "In {HALLJ}, {JOSEPH_V}, on the right and {REUBEN_O}, on the left, kneeling, look at each other: the one in white with a searching, knowing gaze, the other blank and puzzled, seeing only a stranger. {TWO}. Medium view."
+  },
+  {
+   "id": "A08b",
+   "verses": "42:8",
+   "tag": "I",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "{MEMORY}. {JOSEPH}, stands alone in dry grassland and smiles openly toward the viewer, as his brothers once knew him. {ONE}. Medium view."
+  },
+  {
+   "id": "A09a",
+   "verses": "42:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. In a harvested field under a soft strange light one tall sheaf of golden wheat stands upright in the middle, and round it many other sheaves lean over and bow down toward it. No people, no animals. Wide view."
+  },
+  {
+   "id": "A09b",
+   "verses": "42:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. In a deep blue-violet night sky over dark empty hills hang a pale round sun, a thin crescent moon and exactly eleven bright stars, set low and bending downward in an arc: eleven stars in all and no more. No other stars, no people. Wide view."
+  },
+  {
+   "id": "A09c",
+   "verses": "42:9",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "{JOSEPH_V}, has risen from his chair in {HALLJ} and stands accusing someone outside the picture at the left, one arm stretched out with a pointing finger, his brows drawn down. {ONE}. Medium view from a low angle."
+  },
+  {
+   "id": "A10a",
+   "verses": "42:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HALLJ}, four {BRO}, on their knees, throw up their open hands in frightened denial and look up toward someone outside the picture at the right. {FEW}. Medium view."
+  },
+  {
+   "id": "A10b",
+   "verses": "42:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HANDS}: a bearded herdsman's rough brown hands hold open an empty sack of coarse brown goat-hair cloth to show that there is nothing in it. Behind them a floor of beaten clay. Close view from above."
+  },
+  {
+   "id": "A11a",
+   "verses": "42:11",
+   "tag": "T",
+   "refs": [
+    "SIMEON_O"
+   ],
+   "prompt": "In {HALLJ}, {SIMEON_O}, kneels and presses his fist to his chest, protesting his honesty, his heavy brows knotted. {ONE}. Medium close view."
+  },
+  {
+   "id": "A12a",
+   "verses": "42:12",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Close view of {JOSEPH_V}, shaking his head coldly, his chin raised, one hand lifted flat to stop all answers. Head, shoulders and one hand only. {ONE}. {HALLJ}."
+  },
+  {
+   "id": "A12b",
+   "verses": "42:12",
+   "tag": "D",
+   "refs": [],
+   "prompt": "{EMPTY}. Seen from a dry ridge: {SILOS}, standing unguarded at the edge of a green river valley with date palms. No pyramids, no city walls. Wide view."
+  },
+  {
+   "id": "A13a",
+   "verses": "42:13",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O",
+    "SIMEON_O"
+   ],
+   "prompt": "In {HALLJ}, {REUBEN_O}, on the left and {SIMEON_O}, on the right, both kneeling, answer together with open pleading hands. {TWO}. Medium view."
+  },
+  {
+   "id": "A13b",
+   "verses": "42:13",
+   "tag": "T",
+   "refs": [
+    "JACOB_O",
+    "BENJAMIN"
+   ],
+   "prompt": "Inside {INTENT}, {JACOB_O}, and {BENJAMIN}, sit side by side on a rug sharing one small flat loaf of bread. {TWO}. Medium view."
+  },
+  {
+   "id": "A13c",
+   "verses": "42:13",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Very close view of the face of {JOSEPH_V}, hearing himself spoken of as no more: his face is still, but his eyes glisten and his jaw is tight. {ONE}. {HALLJ}."
+  },
+  {
+   "id": "A14a",
+   "verses": "42:14",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "In {HALLJ}, {JOSEPH_V}, stands on the right over three kneeling {BRO}, and brings one hand down in a firm gesture of judgement; the three shrink back. {FEW}. {ONLYJ}. Medium wide view."
+  },
+  {
+   "id": "A15a",
+   "verses": "42:15",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "{JOSEPH_V}, seated in {HALLJ}, raises his right hand in a solemn oath, a gold signet ring on his finger, his face stern. {ONE}. Medium close view."
+  },
+  {
+   "id": "A15b",
+   "verses": "42:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the wide doorway of {HALLJ}, two {GUARDS}, step together and cross their plain wooden staffs to bar the way out into the bright daylight. {TWO}. Medium view from inside."
+  },
+  {
+   "id": "A16a",
+   "verses": "42:16",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HALLJ}, four {BRO}, on their knees, turn to one another in alarm, each looking to see who will be sent. {FEW}. Medium view."
+  },
+  {
+   "id": "A16b",
+   "verses": "42:16",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Close view of {JOSEPH_V}, seen from the side, speaking a hard sentence, his eyes cold and his chin high. Head and shoulders only. {ONE}. {HALLJ}."
+  },
+  {
+   "id": "A16c",
+   "verses": "42:16",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HALLJ}, two {GUARDS}, take one of the {BRO}, by both arms and raise him to his feet; he looks back over his shoulder in fear. {THREE}. No blows, no weapons. Medium view."
+  },
+  {
+   "id": "A17a",
+   "verses": "42:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PRISON}. A group of {BRO}, sit crowded along the wall on straw mats, silent and frightened, their knees drawn up. No Egyptians. Wide view."
+  },
+  {
+   "id": "A17b",
+   "verses": "42:17",
+   "tag": "T",
+   "refs": [
+    "SIMEON_O",
+    "REUBEN_O"
+   ],
+   "prompt": "{PRISON}. {SIMEON_O}, sits with his back against the wall staring at the floor, and beside him {REUBEN_O}, leans his head back with closed eyes. {TWO}. Medium close view."
+  },
+  {
+   "id": "A17c",
+   "verses": "42:17",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A bare mud-brick wall inside a dark prison room with one small square opening high up, through which a shaft of daylight falls on an empty clay bowl and a straw mat. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A18a",
+   "verses": "42:18",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "{JOSEPH_V}, stands in an open doorway full of plain morning daylight, looking into a dim mud-brick room, his face grave and less hard than before. {ONE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A18b",
+   "verses": "42:18",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Close view of {JOSEPH_V}, his right hand laid on his chest over the gold chain, his eyes lifted for a moment in reverence. Head, shoulders and hand only. {ONE}. {HALLJ}. No halo, no rays, no figure in the light."
+  },
+  {
+   "id": "A19a",
+   "verses": "42:19",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "In {HALLJ}, {JOSEPH_V}, on the right holds up one finger before three standing {BRO}, who listen with bent heads. {FEW}. {ONLYJ}. Medium view."
+  },
+  {
+   "id": "A19b",
+   "verses": "42:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At a cold hearth inside {INTENT}, two thin women in plain wool dresses and head scarves sit with three thin children in wool tunics round one empty clay cooking pot. Exactly five people. Medium view."
+  },
+  {
+   "id": "A19c",
+   "verses": "42:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{STORE}, filled with heaps of golden wheat and rows of full {SACK}, a broad beam of daylight across the grain. No people. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "A20a",
+   "verses": "42:20",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "In {HALLJ}, {JOSEPH_V}, leans forward in his wooden chair, his hands gripping its arms, speaking with hidden longing. {ONE}. Medium close view."
+  },
+  {
+   "id": "A20b",
+   "verses": "42:20",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "In {HALLJ}, {REUBEN_O}, and three {BRO}, bow their heads in consent, their hands clasped before them. {FEW}. Medium view."
+  },
+  {
+   "id": "A21a",
+   "verses": "42:21",
+   "tag": "T",
+   "refs": [
+    "SIMEON_O",
+    "REUBEN_O"
+   ],
+   "prompt": "In {HALLJ}, {SIMEON_O}, {REUBEN_O}, and one of the {BRO}, stand close together with their heads bent toward one another, whispering in guilt and fear. {THREE}. Medium close view."
+  },
+  {
+   "id": "A21b",
+   "verses": "42:21",
+   "tag": "T",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "{MEMORY}. {JOSEPH}, stands at the bottom of a deep dry rock pit and stretches both arms up toward the light, begging, seen from above. {ONE}. No water, no ladder. View from above."
+  },
+  {
+   "id": "A21c",
+   "verses": "42:21",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. Beside {PITMOUTH}, several herdsmen seen as dark faceless silhouettes sit with their backs turned to it and eat bread. No one looks round. Wide view."
+  },
+  {
+   "id": "A21d",
+   "verses": "42:21",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of one of the {BRO}, a man in a dull green tunic, covering his mouth with his hand, his eyes haunted. Head, shoulders and hand only. {ONE}. {HALLJ}."
+  },
+  {
+   "id": "A22a",
+   "verses": "42:22",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "In {HALLJ}, {REUBEN_O}, turns on three {BRO}, with an open accusing hand, his face full of old anger and grief; the three look at the floor. {FEW}. Medium view."
+  },
+  {
+   "id": "A22b",
+   "verses": "42:22",
+   "tag": "T",
+   "refs": [
+    "REUBEN_M"
+   ],
+   "prompt": "{MEMORY}. {REUBEN_M}, stands with both arms spread wide, holding back dark faceless figures of other herdsmen behind whom the round dark mouth of a pit is seen in the rock. No blades, no staffs. Medium wide view."
+  },
+  {
+   "id": "A22c",
+   "verses": "42:22",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "Close view of {REUBEN_O}, looking down at his own two open, empty hands with dread. Head, shoulders and hands only. {ONE}. {HALLJ}. The hands are clean."
+  },
+  {
+   "id": "A23a",
+   "verses": "42:23",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "In {HALLJ}, {INTERP}, stands in the middle between {JOSEPH_V}, on the right and two {BRO}, on the left, turning his head from one side to the other. {FEW}. Medium wide view."
+  },
+  {
+   "id": "A23b",
+   "verses": "42:23",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Close view of {JOSEPH_V}, his head turned a little aside, listening intently to voices behind him and understanding every word, his eyes full of pain. Head and shoulders only. {ONE}. {HALLJ}."
+  },
+  {
+   "id": "A24a",
+   "verses": "42:24",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Behind one dull-red wooden column in {HALLJ}, {JOSEPH_V}, has turned his back on the hall and weeps, his face hidden in both hands, his shoulders bent. {ONE}. Medium view."
+  },
+  {
+   "id": "A24b",
+   "verses": "42:24",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "Close view of {JOSEPH_V}, his face composed again but his eyes red, wiping his cheek with the back of one hand. {ONE}. {HALLJ}."
+  },
+  {
+   "id": "A24c",
+   "verses": "42:24",
+   "tag": "T",
+   "refs": [
+    "SIMEON_O"
+   ],
+   "prompt": "In {HALLJ}, two {GUARDS}, tie the wrists of {SIMEON_O}, in front of him with a plain rope; he stands rigid, his jaw set. {THREE}. No chains, no blows, no weapons. Medium view."
+  },
+  {
+   "id": "A24d",
+   "verses": "42:24",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "In {HALLJ}, {REUBEN_O}, and three {BRO}, look on in horror at something outside the picture at the right, one gripping another's arm. {FEW}. Medium view."
+  },
+  {
+   "id": "A25a",
+   "verses": "42:25",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "In {STORE}, {JOSEPH_V}, on the right speaks in a low voice to {INTERP}, on the left, and gestures toward full sacks of grain behind them. {TWO}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A25b",
+   "verses": "42:25",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {STORE}, three {PORTERS}, pour golden wheat from round baskets into open {SACK}. {THREE}. No tools but the baskets. Medium view."
+  },
+  {
+   "id": "A25c",
+   "verses": "42:25",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HANDS}: an Egyptian servant's reddish-brown hands push {SBAG}, down into the golden wheat at the open mouth of a coarse brown sack. Only one leather bag. Close view."
+  },
+  {
+   "id": "A25d",
+   "verses": "42:25",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two {PORTERS}, hand round flat loaves, dried dates and bulging waterskins to two {BRO}, beside a whitewashed wall in daylight. {FEW}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A26a",
+   "verses": "42:26",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "In a sunlit yard with plain whitewashed walls {REUBEN_O}, and one of the {BRO}, heave one heavy full sack on to the back of a grey donkey. {TWO}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A26b",
+   "verses": "42:26",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a line of {BRO}, and grey donkeys loaded with full brown sacks walk away from us along a desert road, leaving the green river valley and its palms behind at the right. No camels, no pyramids. Wide view."
+  },
+  {
+   "id": "A26c",
+   "verses": "42:26",
+   "tag": "I",
+   "refs": [
+    "SIMEON_O"
+   ],
+   "prompt": "{PRISON}. {SIMEON_O}, sits alone on a straw mat with his bound wrists on his knees and looks up at the small square of daylight. {ONE}. Medium view."
+  },
+  {
+   "id": "A27a",
+   "verses": "42:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{LODGE}. A few {BRO}, sit wrapped in cloaks round the one small fire, and grey donkeys stand in the shadows beside unloaded brown sacks. No tents, no buildings. Wide view."
+  },
+  {
+   "id": "A27b",
+   "verses": "42:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{LODGE}. One of the {BRO}, a man in an ochre tunic, kneels before one full brown sack and unties the cord at its mouth while a grey donkey nudges his shoulder. {ONE}. Medium view."
+  },
+  {
+   "id": "A27c",
+   "verses": "42:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view from above by firelight into the open mouth of a coarse brown sack full of golden wheat: on top of the grain lies {SBAG}, its mouth fallen open and showing {SILVER}. No people, no hands."
+  },
+  {
+   "id": "A28a",
+   "verses": "42:28",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{LODGE}. One of the {BRO}, a man in an ochre tunic, holds up {SBAG}, in his raised hand and calls out to three others, who turn toward him in alarm. {FEW}. Medium view."
+  },
+  {
+   "id": "A28b",
+   "verses": "42:28",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "By the light of a small fire at night {REUBEN_O}, and two {BRO}, look at one another with white, shaken faces, one clutching another's sleeve. {THREE}. Behind them only darkness and a low wall of field stones. Medium close view."
+  },
+  {
+   "id": "A28c",
+   "verses": "42:28",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{LODGE}. Seen from behind and small under an immense starry sky, a few {BRO}, stand together beside their donkeys and look up. No light falls from the sky, no figure. Wide view."
+  },
+  {
+   "id": "A29a",
+   "verses": "42:29",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "In {CAMPDRY}, {JACOB_O}, hurries with open arms from the left toward {BRO}, who arrive from the right leading grey donkeys loaded with full brown sacks. Wide view."
+  },
+  {
+   "id": "A29b",
+   "verses": "42:29",
+   "tag": "T",
+   "refs": [
+    "JACOB_O",
+    "REUBEN_O"
+   ],
+   "prompt": "Inside {INTENT}, {JACOB_O}, on the left sits listening gravely as {REUBEN_O}, on the right, seated, tells him the story with moving hands. {TWO}. Medium view."
+  },
+  {
+   "id": "A30a",
+   "verses": "42:30",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_V"
+   ],
+   "prompt": "{MEMORY}. {JOSEPH_V}, seen from below, tall and severe, points down at the viewer from the shadow of a pillared hall. {ONE}. No writing, no statues. Medium view."
+  },
+  {
+   "id": "A31a",
+   "verses": "42:31",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Inside {INTENT}, two {BRO}, seated on a rug, press their hands to their chests as they repeat what they answered. {TWO}. Medium view."
+  },
+  {
+   "id": "A32a",
+   "verses": "42:32",
+   "tag": "T",
+   "refs": [
+    "BENJAMIN"
+   ],
+   "prompt": "Inside {INTENT}, {BENJAMIN}, sits apart by a tent pole with his arms round his knees and looks up sharply at hearing himself spoken of. {ONE}. Medium close view."
+  },
+  {
+   "id": "A32b",
+   "verses": "42:32",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "Close view of {JACOB_O}, his eyes lowered in old grief, one hand holding a small scrap of old cloth striped in crimson, yellow and blue. Head, shoulders and hand only. {ONE}. {CAMPBG}."
+  },
+  {
+   "id": "A33a",
+   "verses": "42:33",
+   "tag": "T",
+   "refs": [
+    "SIMEON_O"
+   ],
+   "prompt": "{MEMORY}. {SIMEON_O}, his wrists bound with plain rope, stands between two {GUARDS}, and looks back at the viewer. {THREE}. No chains, no blows. Medium view."
+  },
+  {
+   "id": "A33b",
+   "verses": "42:33",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {CAMPDRY}, two thin women in plain wool dresses and head scarves lift the cloth of an open sack and run their fingers through golden wheat, relief on their faces. {TWO}. Medium view."
+  },
+  {
+   "id": "A34a",
+   "verses": "42:34",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O",
+    "BENJAMIN"
+   ],
+   "prompt": "Inside {INTENT}, {REUBEN_O}, on the left lays a hand on the shoulder of {BENJAMIN}, on the right, and speaks to someone outside the picture. {TWO}. Medium view."
+  },
+  {
+   "id": "A34b",
+   "verses": "42:34",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A long empty desert road winds away between dry hills toward a far green valley under evening light. Wide view."
+  },
+  {
+   "id": "A35a",
+   "verses": "42:35",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Inside {INTENT}, three {BRO}, tip golden wheat out of three brown sacks on to cloths on the ground, and out of each sack one small tied leather bag has fallen on to the grain. {THREE}. Medium view."
+  },
+  {
+   "id": "A35b",
+   "verses": "42:35",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view from above: on a spread cloth covered with golden wheat lie several small tied leather bags, one fallen open and showing {SILVER}. No people, no hands."
+  },
+  {
+   "id": "A35c",
+   "verses": "42:35",
+   "tag": "T",
+   "refs": [
+    "JACOB_O",
+    "REUBEN_O"
+   ],
+   "prompt": "Inside {INTENT}, {JACOB_O}, in the middle and {REUBEN_O}, on the left and one of the {BRO}, on the right look down in dismay at a small leather bag of silver on the old man's open palm. {THREE}. Medium view."
+  },
+  {
+   "id": "A36a",
+   "verses": "42:36",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "{JACOB_O}, stands inside {INTENT}, both hands raised beside his head, crying out in grief and reproach toward someone outside the picture. {ONE}. Medium view."
+  },
+  {
+   "id": "A36b",
+   "verses": "42:36",
+   "tag": "T",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "{MEMORY}. {JOSEPH}, walks away from us into golden haze across a dry plain and looks back once over his shoulder. {ONE}. No tents, no animals. Wide view."
+  },
+  {
+   "id": "A36c",
+   "verses": "42:36",
+   "tag": "T",
+   "refs": [
+    "JACOB_O",
+    "BENJAMIN"
+   ],
+   "prompt": "Inside {INTENT}, {JACOB_O}, clasps {BENJAMIN}, tightly to himself with both arms, his cheek against the young man's hair. {TWO}. Medium close view."
+  },
+  {
+   "id": "A37a",
+   "verses": "42:37",
+   "tag": "T",
+   "refs": [
+    "JACOB_O",
+    "REUBEN_O"
+   ],
+   "prompt": "Inside {INTENT}, {REUBEN_O}, on the right kneels before {JACOB_O}, seated on the left, and holds out both open hands to him, pleading and promising. {TWO}. Medium view."
+  },
+  {
+   "id": "A37b",
+   "verses": "42:37",
+   "tag": "T",
+   "refs": [
+    "REUBEN_O"
+   ],
+   "prompt": "Outside a black goat-hair tent {REUBEN_O}, stands behind two boys of about ten and twelve with curly dark-brown hair and plain wool tunics, one hand resting on the shoulder of each. {THREE}. No weapons, no animals. Medium view."
+  },
+  {
+   "id": "A38a",
+   "verses": "42:38",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "Close view of {JACOB_O}, shaking his head, his face set and unyielding, one hand raised in refusal. Head, shoulders and hand only. {ONE}. {CAMPBG}."
+  },
+  {
+   "id": "A38b",
+   "verses": "42:38",
+   "tag": "T",
+   "refs": [
+    "JACOB_O",
+    "BENJAMIN"
+   ],
+   "prompt": "Inside {INTENT}, {JACOB_O}, on the left stands in front of {BENJAMIN}, on the right, with one arm stretched out before him like a barrier. {TWO}. Medium view."
+  },
+  {
+   "id": "A38c",
+   "verses": "42:38",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A lonely stony track runs between dark hills under a heavy dusk sky, and one crow sits on a leafless thorn tree. Wide view."
+  },
+  {
+   "id": "A38d",
+   "verses": "42:38",
+   "tag": "T",
+   "refs": [
+    "JACOB_O"
+   ],
+   "prompt": "At dusk {JACOB_O}, sits alone and bent on the ground at the door of a black goat-hair tent, his silver-grey head bowed into his hand, a small full sack of grain beside him. {ONE}. No animals. Medium wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. Dry grass stems tremble in the hot wind. The tents keep exactly the same shape and do not flap. No dust cloud and no smoke rises. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man shakes his open hand a little and speaks; the three men glance at one another and lower their eyes. The old man's hair stays silver-grey. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01c",
+   "from": "A01c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men stare at each other; one looks down at the empty bowl and slowly back up. Both stay seated. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks low and urgently and nods once. His mouth never opens wide. His hair stays silver-grey. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old hands tilt the bowl very slightly and a few grains slide across its bottom. The amount of grain stays the same and nothing falls out. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02c",
+   "from": "A02c",
+   "duration": 6,
+   "prompt": "Animate this painting. Faint haze drifts over the far green valley. The river stays calm and flat. No smoke, no clouds form. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ten men stand in their two rows; the wind stirs their tunics and one shifts his feet. Exactly ten men from beginning to end; no one leaves the rows and no one joins them. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men and donkeys walk slowly away from us down the track; a little dust stirs at their feet. No one turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man tightens his hand on the young man's arm and draws a slow breath; the young man looks into the distance and then at his father. The old man's hair stays silver-grey. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04b",
+   "from": "A04b",
+   "duration": 6,
+   "prompt": "Animate this painting. He gazes into the distance and slowly lowers his eyes; the wind stirs his hair. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04c",
+   "from": "A04c",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes slowly and his brow tightens; his eyes move a little. His expression stays as painted and his hair stays silver-grey. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The travellers and donkeys walk slowly away from us along the road; a little dust stirs low at their feet. No one turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05b",
+   "from": "A05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The few dead stalks tremble in the wind. Nothing else moves. No dust cloud rises. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05c",
+   "from": "A05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men and the donkey walk slowly forward; the foremost looks about him uneasily. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He moves his hand slowly and speaks; the workers pour wheat into the sacks. The grain flows only from basket to sack. No one else enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands sweep slowly across the top of the measure and a few grains fall into the sack. The silver does not move and does not glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06c",
+   "from": "A06c",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling men stay bowed with their faces to the ground for the whole clip and only breathe; the man in white stands still and looks down at them. No one gets up. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06d",
+   "from": "A06d",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men stay bowed with their foreheads on the floor the whole time; only their backs rise and fall with their breathing. They do not get up. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still; his eyes widen a little and he takes one slow breath. His face stays beardless. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07b",
+   "from": "A07b",
+   "duration": 6,
+   "prompt": "Animate this painting. He jabs his finger once and speaks sternly, then lowers his hand to the arm of the chair. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07c",
+   "from": "A07c",
+   "duration": 6,
+   "prompt": "Animate this painting. The foremost man speaks humbly and lifts his open hands a little; the two behind him nod. All three stay kneeling. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men look at each other; the kneeling man lowers his eyes, the man in white keeps watching him. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08b",
+   "from": "A08b",
+   "duration": 6,
+   "prompt": "Animate this painting. He smiles and the wind stirs his hair; the amber light stays steady. His face stays young and beardless. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The sheaves round the tall one bend very slowly a little lower toward it; the tall sheaf stands upright. No people appear. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09b",
+   "from": "A09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The eleven stars, the sun and the moon glimmer steadily. No star is added, none disappears and none falls. No people appear. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09c",
+   "from": "A09c",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his arm out and speaks sternly, then slowly lowers it. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men shake their heads and open hands and speak anxiously. Mouths never open wide. All stay kneeling. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10b",
+   "from": "A10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands spread the mouth of the empty sack a little wider. The sack stays empty. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He presses his fist to his chest and speaks earnestly. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He shakes his head slowly once and keeps his hand raised. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12b",
+   "from": "A12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The palm fronds stir a little. The buildings do not change. No smoke, no clouds form. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. Both men speak and move their open hands a little; one glances at the other. Mouths never open wide. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13b",
+   "from": "A13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man breaks off a piece of bread and holds it out to the young man, who takes it. The old man's hair stays silver-grey. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13c",
+   "from": "A13c",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still and looks steadily ahead, breathing slowly. His face stays as painted and his head does not move. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14a",
+   "from": "A14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in white lowers his hand firmly and speaks; the three kneeling men bow their heads. No one touches anyone. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his right hand raised and speaks solemnly. The hand and the ring stay as they are. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15b",
+   "from": "A15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two guards stand firm and keep their crossed wooden staffs in place. The staffs stay plain wood. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men look at one another anxiously and one slowly shakes his head. All stay kneeling. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16b",
+   "from": "A16b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly and coldly, his head level. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16c",
+   "from": "A16c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two guards hold the man's arms and lead him one slow step; he looks back. No one strikes anyone. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17a",
+   "from": "A17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men sit still; one rubs his forehead slowly and another lets his head sink. The daylight stays steady. No one stands up and no one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17b",
+   "from": "A17b",
+   "duration": 6,
+   "prompt": "Animate this painting. Both men breathe slowly; the one staring at the floor clasps his hands. Neither gets up. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17c",
+   "from": "A17c",
+   "duration": 6,
+   "prompt": "Animate this painting. The shaft of light on the wall slowly fades a little toward evening. The bowl and the mat do not move. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still, looks into the room and speaks quietly. The daylight stays plain and steady. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18b",
+   "from": "A18b",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his hand on his chest and speaks quietly, then lowers his eyes. The light does not change. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in white holds up one finger and speaks; the three men listen and one nods. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19b",
+   "from": "A19b",
+   "duration": 6,
+   "prompt": "Animate this painting. One woman strokes a child's hair; the children sit still and look at the empty pot. The pot stays empty and no fire appears. Exactly five people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19c",
+   "from": "A19c",
+   "duration": 6,
+   "prompt": "Animate this painting. A thin trickle of grain slides down one heap. Nothing else moves. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20a",
+   "from": "A20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He leans forward and speaks with quiet force; his hands stay on the arms of the chair. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20b",
+   "from": "A20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men slowly bow their heads and stay so. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21a",
+   "from": "A21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men whisper; one shakes his head slowly. Each stays where he stands. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21b",
+   "from": "A21b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stretches his hands up and pleads, looking up. His face stays young. The pit does not change. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21c",
+   "from": "A21c",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark figures sit with their backs to the pit and slowly eat; none turns round. They stay faceless silhouettes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21d",
+   "from": "A21d",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his hand on his mouth and his eyes slowly close and open. His expression stays as painted. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22a",
+   "from": "A22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the slate-blue tunic shakes his open hand and speaks bitterly; the three keep their eyes on the floor. No one touches anyone. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22b",
+   "from": "A22b",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his arms spread and shakes his head; the dark figures stand still. No one touches anyone. The figures stay faceless. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22c",
+   "from": "A22c",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks down at his open hands and slowly closes them. The hands stay clean. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bald interpreter turns his head from the left to the right and speaks; the others listen. Each stays where he stands. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23b",
+   "from": "A23b",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens without moving and swallows once; his eyes shift a little to the side. His expression stays as painted. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24a",
+   "from": "A24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his face hidden in his hands the whole time and his shoulders tremble a little. He does not lower his hands. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24b",
+   "from": "A24b",
+   "duration": 6,
+   "prompt": "Animate this painting. He lowers his hand slowly, straightens and looks ahead calmly. His face stays beardless and dry. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24c",
+   "from": "A24c",
+   "duration": 6,
+   "prompt": "Animate this painting. The guards draw the rope firm round his wrists; he looks aside and stands still. No one strikes anyone. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24d",
+   "from": "A24d",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men stare to the right; one slowly shakes his head. Each stays where he stands. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25a",
+   "from": "A25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in white speaks quietly and the bald man nods. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25b",
+   "from": "A25b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men tip their baskets and wheat runs down into the sacks until the baskets are empty. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25c",
+   "from": "A25c",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands press the leather bag slowly into the grain until it is half hidden, then rest. The bag stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25d",
+   "from": "A25d",
+   "duration": 6,
+   "prompt": "Animate this painting. The two Egyptians hold out the bread and a waterskin and the two bearded men take them. At the end the bearded men hold the food. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A26a",
+   "from": "A26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men settle the heavy sack on the donkey's back and press it firm; the donkey flicks its ears. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A26b",
+   "from": "A26b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men and donkeys walk slowly away along the road; a little dust stirs low at their feet. No one turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A26c",
+   "from": "A26c",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks up at the light and slowly lowers his head. His wrists stay tied with plain rope. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A27a",
+   "from": "A27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The small fire flickers and one man draws his cloak closer. There is only this one small fire: no sparks fly up. The stars shine steadily. No one enters. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A27b",
+   "from": "A27b",
+   "duration": 6,
+   "prompt": "Animate this painting. He loosens the cord and spreads the mouth of the sack; the donkey moves its head a little. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A27c",
+   "from": "A27c",
+   "duration": 6,
+   "prompt": "Animate this painting. The firelight wavers softly over the grain and the silver. The silver stays the same size and does not glow or move. No hand appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A28a",
+   "from": "A28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in ochre holds the bag up and speaks; the three stare at it. Mouths never open wide. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A28b",
+   "from": "A28b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men look slowly from one to another, trembling a little. Each stays where he is. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A28c",
+   "from": "A28c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand still and look up; the stars shine steadily. No shooting stars, no new lights. No one turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A29a",
+   "from": "A29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man walks forward with open arms; the men and donkeys come slowly nearer. The tents keep their shape. The old man's hair stays silver-grey. No new people enter. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A29b",
+   "from": "A29b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in slate-blue speaks and moves his hands; the old man listens without moving. The old man's hair stays silver-grey. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A30a",
+   "from": "A30a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his pointing hand still and speaks harshly. The shadows do not change. His mouth never opens wide. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A31a",
+   "from": "A31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men press their hands to their chests and speak earnestly. Mouths never open wide. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A32a",
+   "from": "A32a",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his head and listens, his eyes moving a little. He stays seated. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A32b",
+   "from": "A32b",
+   "duration": 6,
+   "prompt": "Animate this painting. He closes his fingers slowly round the scrap of cloth and breathes in. The cloth stays small. His expression stays as painted. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A33a",
+   "from": "A33a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks steadily at the viewer; the guards stand still at his sides. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A33b",
+   "from": "A33b",
+   "duration": 6,
+   "prompt": "Animate this painting. The women let a little grain run through their fingers back into the sack and smile at each other. Exactly two women from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A34a",
+   "from": "A34a",
+   "duration": 6,
+   "prompt": "Animate this painting. The older man keeps his hand on the young man's shoulder and speaks; the young man looks at him. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A34b",
+   "from": "A34b",
+   "duration": 6,
+   "prompt": "Animate this painting. The evening light slowly deepens. Nothing else moves. No dust, no clouds form. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A35a",
+   "from": "A35a",
+   "duration": 6,
+   "prompt": "Animate this painting. The last grain runs from the sacks; the three men stop and stare down at the leather bags. The bags stay closed and do not move. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A35b",
+   "from": "A35b",
+   "duration": 6,
+   "prompt": "Animate this painting. The daylight shifts very slightly over the grain. The bags and the silver do not move or glow. No hand appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A35c",
+   "from": "A35c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man's hand trembles a little with the bag on it; the other two stare at it. The bag stays small and closed. Exactly three men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A36a",
+   "from": "A36a",
+   "duration": 6,
+   "prompt": "Animate this painting. He shakes his raised hands and speaks bitterly, then lets them sink. His mouth never opens wide. His hair stays silver-grey. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A36b",
+   "from": "A36b",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly away into the haze and does not turn again. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A36c",
+   "from": "A36c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man holds the young man close and breathes heavily; the young man lays a hand on his father's arm. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A37a",
+   "from": "A37a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling man speaks and holds out his open hands; the old man looks at him without moving. Exactly two men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A37b",
+   "from": "A37b",
+   "duration": 6,
+   "prompt": "Animate this painting. The father keeps his hands on the boys' shoulders and lowers his eyes; the two boys look up at him. The hands do not move away. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A38a",
+   "from": "A38a",
+   "duration": 6,
+   "prompt": "Animate this painting. He shakes his head slowly and keeps his hand raised. His mouth never opens wide. His hair stays silver-grey. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A38b",
+   "from": "A38b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man keeps his arm stretched out before the young man and speaks; the young man bows his head. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A38c",
+   "from": "A38c",
+   "duration": 6,
+   "prompt": "Animate this painting. The crow turns its head once. The dusk slowly deepens. The crow does not fly. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A38d",
+   "from": "A38d",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits bowed and breathes slowly; the evening light fades a little. He does not look up. His hair stays silver-grey. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Silver in the Sacks",
+ "card_notes": [
+  "Every spoken word is Scripture: Genesis 42:1–38, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Genesis 42:1-38 in full, no verses skipped or abridged (38 verses, one beat per verse). Speakers: N narrator, J Jacob, O Joseph, B Joseph's brothers (one voice, also for the one brother of 42:28 and for the words they quote in 42:30-34), U Reuben; the same voices as in s02e04a. Every verse was read in the local BSB snapshot; no slips found.",
+  "Still tags: T = from the text, I = inferred, D = dramatized, REF = character reference sheet (not used in the film, no clip). Ids are A, the verse number and a letter; clips are V-<still id>.",
+  "New sheets, all derived: REF-JACOB-OLD (key JACOB_O, from REF-JACOB-GREY; 42:38 says his hair is gray), REF-REUBEN-MID (REUBEN_O, from REF-REUBEN), REF-SIMEON-MID (SIMEON_O, from REF-SIMEON), REF-BENJAMIN (BENJAMIN, made to resemble Joseph, his full brother, from REF-JOSEPH-YOUTH). Joseph is JOSEPH_V of s02e04c word for word. Looks and ages are I. Benjamin's age is not told here; he is painted as a grown young man, and the word 'boy' in 42:22 is said of Joseph. The other brothers are a description block (BRO) and Judah and Levi are not singled out, since the chapter does not name them.",
+  "The ten brothers of 42:3 are counted only in A03a. Everywhere else some of them are shown, which says nothing about who was absent.",
+  "42:6: where Joseph received the buyers is not told; an audience hall beside the granaries is I (block HALLJ). The brothers bow with their faces to the ground (T). 42:8: why they did not recognize him is not explained; he is shaved and in Egyptian dress (I, from 41:14, 41:42). 42:9: his dreams are the sheaves and the eleven stars of 37:7-9, painted as memories.",
+  "42:15-16: the oath by Pharaoh is spoken as written. 42:21: his pleading from the pit is told only here (37:23-28 does not mention it); it is painted as a memory with the brothers faceless. 42:22: Reuben held them back (37:21-22).",
+  "42:24: Joseph weeps with his face hidden. Simeon is bound with rope, without blows; why Simeon was chosen is not told and not suggested. A26c (Simeon in custody) is I from 42:19 and 42:24. 42:25, 42:27, 42:35: silver is weighed pieces in small leather bags, never coins; where the silver lay in the sacks follows each verse. The text does not say how the finds of 42:27 and 42:35 relate, and the film shows both as written.",
+  "42:28 God is not pictured: the men look up at an ordinary night sky. 42:18 no light effect marks Joseph's words about God. 42:32b (Jacob with a scrap of striped cloth) is D. 42:37: Reuben's offer is spoken as written; his two sons are shown safe under his hands. 42:38: 'Sheol' is spoken as written and not pictured.",
+  "Which Pharaoh and which dynasty is not decided: no pyramids, statues or writing are shown. Narration is not generated in this unit; shots are laid at assembly."
+ ]
+}
