@@ -65,7 +65,7 @@
   "DRUM": "a plain, round hand drum of wood and pale hide, without any metal discs",
   "EPHR": "men of Ephraim: proud, bearded Israelite fighting men with olive-brown skin in knee-length tunics of bright cream wool with broad dark-blue belts and dark-blue cloaks, with bronze-headed spears and rectangular hide shields; no helmets",
   "GILM": "men of Gilead: rough, bearded Israelite fighting men with olive-brown skin in knee-length tunics of dark brown and grey wool, with bronze-headed spears and rectangular hide shields; no helmets",
-  "GRAVEX": "a rock grave in a hillside, its opening completely closed with one great round boulder"
+  "GRAVEX": "a burial cave in a rock face, closed: leaning upright against it one huge, thick, rough, oval slab of grey stone covers its mouth completely like a lid; the rock around the slab is solid, with no dark opening, no gap and no doorway"
  },
  "voices": {
   "EL": "bm_lewis -1",
@@ -1427,7 +1427,7 @@
    "id": "A39b",
    "tag": "I",
    "refs": [],
-   "prompt": "Dusk: {DRUM}, lies alone on the swept ground before the closed, dark wooden door of a stone house. {NOPEOPLE}. No fire. Low, close view."
+   "prompt": "Dusk: {DRUM}, as flat and shallow as a plate, lies alone on the swept ground before the closed door of a stone house, a door of plain, upright dark planks without crossbars. {NOPEOPLE}. No fire. Low, close view."
   },
   {
    "id": "A39c",
@@ -1549,7 +1549,7 @@
    "id": "B07b",
    "tag": "I",
    "refs": [],
-   "prompt": "{EMPTY}. {GRAVEX}, on a green slope of Gilead, a bronze-headed spear leaning against the boulder, last evening light. Wide view."
+   "prompt": "{EMPTY}. {GRAVEX}, on a green slope of Gilead, a bronze-headed spear leaning against the slab, last evening light. Wide view."
   },
   {
    "id": "B08a",
@@ -1891,7 +1891,48 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-JEPHTHAH": 2,
+  "REF-JEPHTHAH-DAUGHTER": 1,
+  "REF-KING-AMMON-JEPHTHAH": 1,
+  "A01b": 1,
+  "A02a": 1,
+  "A02b": 1,
+  "A03a": 1,
+  "A04a": 1,
+  "A05a": 1,
+  "A07b": 1,
+  "A08a": 1,
+  "A10a": 2,
+  "A12b": 1,
+  "A13b": 1,
+  "A23a": 1,
+  "A24a": 1,
+  "A24b": 1,
+  "A27a": 1,
+  "A27b": 1,
+  "A31a": 2,
+  "A32b": 2,
+  "A33a": 2,
+  "A38c": 2,
+  "A40a": 1,
+  "A40b": 2,
+  "B01a": 1,
+  "B03b": 1,
+  "B04b": 1,
+  "B05a": 2,
+  "B05b": 1,
+  "B06a": 2,
+  "B06b": 1,
+  "B06c": 1,
+  "B08a": 1,
+  "B09a": 1,
+  "B09b": 1,
+  "B11a": 2,
+  "B13a": 1,
+  "B14a": 2,
+  "B14b": 1
+ },
  "cues": {},
  "card_title": "The Vow of Jephthah",
  "card_notes": [
@@ -1916,7 +1957,7 @@
    "v": 4,
    "unit": "s04e02e",
    "still": "A17a",
-   "take": 1,
+   "take": 2,
    "clip": null,
    "tag": "T",
    "shows": "AMCAMP, spread wide over GILEAD; AMMON, stream in from all sides and plant their spears in the ground. NOGORE. Wide view."

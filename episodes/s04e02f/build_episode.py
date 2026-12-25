@@ -23,7 +23,7 @@ B.update({
  "DRUM": "a plain, round hand drum of wood and pale hide, without any metal discs",
  "EPHR": "men of Ephraim: proud, bearded Israelite fighting men with olive-brown skin in knee-length tunics of bright cream wool with broad dark-blue belts and dark-blue cloaks, with bronze-headed spears and rectangular hide shields; no helmets",
  "GILM": "men of Gilead: rough, bearded Israelite fighting men with olive-brown skin in knee-length tunics of dark brown and grey wool, with bronze-headed spears and rectangular hide shields; no helmets",
- "GRAVEX": "a rock grave in a hillside, its opening completely closed with one great round boulder",
+ "GRAVEX": "a burial cave in a rock face, closed: leaning upright against it one huge, thick, rough, oval slab of grey stone covers its mouth completely like a lid; the rock around the slab is solid, with no dark opening, no gap and no doorway",
 })
 VO = {"EL": "bm_lewis -1", "BR": "am_echo -1", "EP": "am_onyx", "FU": "am_puck", "GM": "bm_daniel -1"}
 J = 'JDG'
@@ -142,7 +142,7 @@ M('A38b', "On a high, bare mountainside {DAUGHTER}, sits on a rock with her arms
 P('A38c', "Night in the mountains: seven grown Israelite women in long wool dresses and head scarves stand far apart along a dark ridge under the moon with bowed heads, small black silhouettes. {NOHALO}. Very wide view.")
 M('A39a', "{DAUGHTER}, comes back alone up the path to {HOUSEJ}, seen from behind, in the last light, upright, her hands empty; in the doorway far ahead waits the small, dark figure of her father. {TWO}. {GRAVE}. Wide view.",
   "She walks slowly on with small steps, seen from behind; the man in the doorway does not move." + N('two people'))
-M('A39b', "Dusk: {DRUM}, lies alone on the swept ground before the closed, dark wooden door of a stone house. {NOPEOPLE}. No fire. Low, close view.",
+M('A39b', "Dusk: {DRUM}, as flat and shallow as a plate, lies alone on the swept ground before the closed door of a stone house, a door of plain, upright dark planks without crossbars. {NOPEOPLE}. No fire. Low, close view.",
   "A still life: nothing moves; only the dim light stays as it is.", 'I')
 P('A39c', "{JEPHTHAH}, sits alone in a dark room on the floor against a bare stone wall, his head sunk into his hands. {ONE}. {NOHALO}. One cold ray of light on the floor. Medium-wide view.", 'I')
 M('A40a', "Many of {FRIENDS}, walk in a long line up a green mountain path in the early light, seen from the side, some with {DRUM}, hanging silent at their side. {GRAVE}. Wide view.",
@@ -173,7 +173,7 @@ P('B06c', "{EMPTY}. Evening at {FORD}: along the whole stony bank lie dropped da
 # ===== 12:7-15 four judges
 M('B07a', "{JEPHTHAH}, now with white in his hair and beard, sits alone on a stone seat in the gateway of a hill town while a few people wait before him at a distance. {GRAVE}. {NOHALO}. {NOWRITE}. Medium-wide view.",
   "He sits still and looks at the people; the people stand still." + NIN + SHUT)
-P('B07b', "{EMPTY}. {GRAVEX}, on a green slope of Gilead, a bronze-headed spear leaning against the boulder, last evening light. Wide view.", 'I')
+P('B07b', "{EMPTY}. {GRAVEX}, on a green slope of Gilead, a bronze-headed spear leaning against the slab, last evening light. Wide view.", 'I')
 P('B08a', "Ibzan, a stout, dignified Israelite of about sixty with a round, friendly face, a short white beard and a long blue-grey robe, sits judging under a fig tree before a small hill village of fieldstone houses; five people stand before him. {NOHALO}. Medium-wide view.", 'I')
 M('B09a', "A great wedding in the open: under garlands of green branches a very long row of brides in cream dresses with flower wreaths and bearded bridegrooms in festive coloured tunics stands side by side from one edge of the picture to the other. All are grown men and women. {NOHALO}. Wide view.",
   "The brides and bridegrooms stand side by side and look at each other; the garlands sway a little." + NIN)
