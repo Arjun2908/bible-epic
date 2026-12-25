@@ -141,7 +141,7 @@ M('C05b', "{NIGHT}. {WHEAT}, burn in a long, high wall of flame, sparks and heav
 M('C05c', "{NIGHT}. Old olive trees and rows of vines stand black against a wall of orange fire. {NOPEOPLE}. Medium-wide view.", "")
 M('C06a', "In the grey morning {PCIV}, stand in a wide, black, burnt field, furious, and question a frightened farmhand, who points toward the hills. {NOGORE}. Medium-wide view.", "The farmhand points; the others stand still.")
 M('C06b', "Dusk. Far away, behind the dark silhouettes of a crowd of men with torches, seen from behind, one house in a small town burns. No victims are seen. {NOGORE}. Very wide view.", "")
-M('C08a', "Against a dusty red sky, on the crest of a hill: the dark silhouette of one single, broad man with seven long braids, and before him a crowd of small, dark figures with spears flees down the slope. {NOGORE}. No fighting. Wide view.", "The man on the crest stands still; the small figures hurry away.")
+M('C08a', "Against a dusty red sky {SAMSON}, seen from behind and dark against the light, stands on the crest of a hill, his hands empty, and far below him a crowd of small, dark figures with spears flees down the slope. {NOGORE}. No fighting. Wide view.", "The man on the crest stands still; the small figures hurry away.")
 M('C08b', "{ETAM}. {SAMSON}, small, sits alone in the cave mouth, his arms round his knees. {ONE}. Wide view.", "", 1)
 M('C10a', "Three {JUDAH}, stand anxiously before two {PHIL}, whose long column fills the road behind them. {NOGORE}. Medium-wide view, from the side.", "One bearded man speaks with open hands; the soldiers stand still.")
 M('C11a', "{ETAM}. Below it a huge crowd of {JUDAH}, thousands of them, climbs up the slope toward the cave, seen from behind. Very wide view.", "")
