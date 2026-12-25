@@ -64,11 +64,11 @@
   "STREETJ": "a narrow, stepped street in Jerusalem between plain, flat-roofed houses of pale limestone, in warm forenoon light under a pale blue sky; no arches, no domes, no signs",
   "BELOVED": "a young disciple, seen only from behind and from the side so that his face is turned away, with wavy black hair to his ears, in a dull wine-red tunic and an oatmeal-coloured mantle",
   "CHBG": "Behind there is only a plain wall of large pale limestone blocks in dim warm light, out of focus: no windows, no pictures, no writing",
-  "TOMBX": "a tomb cut into a low face of pale limestone in a garden: one low, square, plain doorway, dark inside, a big, thick, round, flat stone like a millstone beside it, old olive trees, low bushes and spring grass around; no cross, no writing, no pillars",
+  "TOMBX": "a tomb cut into a low face of pale limestone in a garden: one low, square, plain doorway, dark inside, a big, thick, round slab of solid stone, smooth and whole without any hole in it, beside it, old olive trees, low bushes and spring grass around; no cross, no writing, no pillars",
   "TOMBIN": "inside a small, bare burial chamber cut into pale limestone, with one long, low stone bench along the wall, lit only by grey daylight that falls through the low doorway; no writing, no pictures, no lamps",
   "LINEN": "long strips and folds of plain white linen cloth",
   "OTHERM": "the other Mary, a Jewish woman of about fifty-five with olive-brown skin, a broad, lined, motherly face and grey hair under a dark-grey head shawl, in an ankle-length dress of dull plum-brown wool",
-  "ANGEL": "an angel in the form of a tall, beardless young man, his whole face shining white like lightning so that its features can hardly be seen, in a plain, long-sleeved, ankle-length robe as white as snow; no wings, no halo, no crown, no weapon",
+  "ANGEL": "an angel in the form of a tall, beardless young man, his calm, grave face bright as lightning with a white radiance, yet its eyes, nose and mouth can clearly be seen, in a plain, long-sleeved, ankle-length robe as white as snow; no wings, no halo, no crown, no weapon",
   "ANGELSW": "two angels in the form of beardless young men with calm, grave faces, in plain, long-sleeved, ankle-length robes of pure white; no wings, no halos",
   "WATCH": "four guards, clean-shaven soldiers in knee-length rust-brown and off-white wool tunics, plain shirts of dull iron mail and simple round iron helmets without any crest or plume",
   "GARDENBG": "Behind there are only olive trees and bushes of a garden in early morning light, out of focus: no buildings",
@@ -1019,7 +1019,7 @@
    "id": "A02a",
    "tag": "T",
    "refs": [],
-   "prompt": "{EMPTY}. {TOMBX}, seen {DAWN}. The big round stone still stands before the doorway and closes it completely; no opening can be seen. The ground is torn by a fresh crack, small stones have fallen. Wide view."
+   "prompt": "{EMPTY}. {TOMBX}, seen {DAWN}. The big, solid round stone stands exactly in front of the doorway and covers it completely, so that no opening, no doorway and no darkness is visible at all, only rock face and stone. The ground is torn by a fresh crack, small stones have fallen. Wide view."
   },
   {
    "id": "A02b",
@@ -1162,7 +1162,7 @@
    "refs": [
     "PETER"
    ],
-   "prompt": "{TOMBIN}: {PETER}, bent under the low roof, has come in from the bright doorway behind him and stares at {LINEN}, that lie on the stone bench. {ONE}: one man. No body. Medium view."
+   "prompt": "{TOMBIN}: {PETER}, bent under the low roof, has come in from the bright doorway behind him, stands two steps away from the stone bench with both arms hanging at his sides and stares at {LINEN}, that lie flat on the bench. He touches nothing: his hands are empty, nobody holds or lifts the cloths. {ONE}: one man. No body. Medium view."
   },
   {
    "id": "B07a",
@@ -1752,7 +1752,36 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-MARY-MAGDALENE": 2,
+  "REF-CLEOPAS": 1,
+  "REF-EMMAUS-COMPANION": 1,
+  "A02b": 1,
+  "A04a": 3,
+  "A07b": 3,
+  "A10a": 2,
+  "B03a": 3,
+  "B04a": 1,
+  "B05a": 3,
+  "B05b": 1,
+  "B07a": 2,
+  "B08a": 1,
+  "B09a": 1,
+  "B10a": 3,
+  "B12a": 1,
+  "B16a": 2,
+  "B17b": 1,
+  "C11a": 1,
+  "C11b": 3,
+  "C12a": 2,
+  "C12b": 3,
+  "C13a": 3,
+  "C13b": 1,
+  "C15a": 1,
+  "D19a": 2,
+  "D19b": 3,
+  "D20a": 2
+ },
  "cues": {},
  "card_title": "He Is Risen",
  "card_notes": [

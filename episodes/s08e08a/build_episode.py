@@ -13,11 +13,11 @@ C['COMP'] = {"name": "the companion of Cleopas", "ref": "refs/REF-EMMAUS-COMPANI
 B = {k: a['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'NOPEOPLE', 'NOHALO', 'SHEETBG', 'FORMLESS', 'IMAGINED', 'MEMORY', 'NOWRITE', 'HILLTOWN']}
 B.update({k: b['blocks'][k] for k in ['EMPTY', 'FOUR']}); B['SOLD'] = s7d['blocks']['SOLD']; B.update({k: s6['blocks'][k] for k in ['COUNCIL', 'CHALL']}); B.update({k: s7['blocks'][k] for k in ['STREETJ', 'BELOVED', 'CHBG']})
 B.update({
- "TOMBX": "a tomb cut into a low face of pale limestone in a garden: one low, square, plain doorway, dark inside, a big, thick, round, flat stone like a millstone beside it, old olive trees, low bushes and spring grass around; no cross, no writing, no pillars",
+ "TOMBX": "a tomb cut into a low face of pale limestone in a garden: one low, square, plain doorway, dark inside, a big, thick, round slab of solid stone, smooth and whole without any hole in it, beside it, old olive trees, low bushes and spring grass around; no cross, no writing, no pillars",
  "TOMBIN": "inside a small, bare burial chamber cut into pale limestone, with one long, low stone bench along the wall, lit only by grey daylight that falls through the low doorway; no writing, no pictures, no lamps",
  "LINEN": "long strips and folds of plain white linen cloth",
  "OTHERM": "the other Mary, a Jewish woman of about fifty-five with olive-brown skin, a broad, lined, motherly face and grey hair under a dark-grey head shawl, in an ankle-length dress of dull plum-brown wool",
- "ANGEL": "an angel in the form of a tall, beardless young man, his whole face shining white like lightning so that its features can hardly be seen, in a plain, long-sleeved, ankle-length robe as white as snow; no wings, no halo, no crown, no weapon",
+ "ANGEL": "an angel in the form of a tall, beardless young man, his calm, grave face bright as lightning with a white radiance, yet its eyes, nose and mouth can clearly be seen, in a plain, long-sleeved, ankle-length robe as white as snow; no wings, no halo, no crown, no weapon",
  "ANGELSW": "two angels in the form of beardless young men with calm, grave faces, in plain, long-sleeved, ankle-length robes of pure white; no wings, no halos",
  "WATCH": "four guards, clean-shaven soldiers in knee-length rust-brown and off-white wool tunics, plain shirts of dull iron mail and simple round iron helmets without any crest or plume",
  "GARDENBG": "Behind there are only olive trees and bushes of a garden in early morning light, out of focus: no buildings",
@@ -38,7 +38,7 @@ REF('REF-MARY-MAGDALENE', CS % 'MAGD'); REF('REF-CLEOPAS', CS % 'CLEO'); REF('RE
 # ===== Matthew 28:1-10
 S('A01a', "Garden path {DAWN}: {MAGD}, on the left and {OTHERM}, on the right walk side by side toward us between old olive trees, grave and silent. {TWO}: two women. Empty hands. Medium-wide view.",
   "The two women walk slowly forward two steps, side by side, and stay fully in the picture. Exactly two women. Lips stay closed." + KEEP)
-S('A02a', "{EMPTY}. {TOMBX}, seen {DAWN}. The big round stone still stands before the doorway and closes it completely; no opening can be seen. The ground is torn by a fresh crack, small stones have fallen. Wide view.",
+S('A02a', "{EMPTY}. {TOMBX}, seen {DAWN}. The big, solid round stone stands exactly in front of the doorway and covers it completely, so that no opening, no doorway and no darkness is visible at all, only rock face and stone. The ground is torn by a fresh crack, small stones have fallen. Wide view.",
   "The whole picture trembles very slightly, as in an earthquake, and a few small pebbles roll. The big stone stays closed before the doorway. No light appears.")
 S('A02b', "{TOMBX}, {DAWN}: the big round stone has been rolled aside and leans beside the open, dark doorway, and on top of the stone sits {ANGEL}. {ONE}. The brightness lights up the rock and the grass. Medium-wide view.",
   "The bright figure sits quite still; his robe hangs still and the brightness stays the same from the first moment to the last. No wings, no rays and no other shape appear." + KEEP)
@@ -76,7 +76,7 @@ S('B04a', "On a path between olive trees in the first light, seen from behind: {
 S('B05a', "Before {TOMBX}, with the stone rolled aside: {BELOVED}, seen from behind, bends down low at the open doorway and looks in, one hand on the rock; he stays outside. {ONE}: one man. Medium view.",
   "He stays bent at the doorway, seen from behind the whole time, and does not go in. Exactly one man." + KEEP)
 S('B05b', "{NOPEOPLE}. {TOMBIN}. On the bench lie {LINEN}, flat and empty, as if the body had gone out of them. Close view.", '')
-S('B06a', "{TOMBIN}: {PETER}, bent under the low roof, has come in from the bright doorway behind him and stares at {LINEN}, that lie on the stone bench. {ONE}: one man. No body. Medium view.",
+S('B06a', "{TOMBIN}: {PETER}, bent under the low roof, has come in from the bright doorway behind him, stands two steps away from the stone bench with both arms hanging at his sides and stares at {LINEN}, that lie flat on the bench. He touches nothing: his hands are empty, nobody holds or lifts the cloths. {ONE}: one man. No body. Medium view.",
   "He stands bent and stares at the cloths, breathing heavily; his hands stay at his sides. The cloths lie still. Exactly one man." + KEEP)
 S('B07a', "{NOPEOPLE}. {TOMBIN}. Close view: on the bare stone bench lies one small, white linen cloth, neatly rolled up, alone by itself at one end; the long linen strips lie apart from it at the other end.", '')
 S('B08a', "{TOMBIN}: {BELOVED}, stands beside the bench, seen from behind, his head bowed, one hand on his breast; {PETER}, stands farther back in the shadow and looks at him. {TWO}: two men. On the bench {LINEN}. No body. Medium view.",
