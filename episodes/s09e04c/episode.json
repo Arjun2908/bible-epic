@@ -55,6 +55,7 @@
   "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
   "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
   "COURTB": "a wide paved court of the temple in Jerusalem, open to the sky, with long colonnades of plain square white limestone pillars; no domes, no statues, no crosses",
+  "EMPTYH": "All hands are empty: no tools, no sticks, no weapons",
   "GRAVE": "Every face is serious; every mouth is closed; nobody smiles and nobody looks at the viewer",
   "CAES": "Caesarea by the sea, a harbour city of pale stone with low, tiled and flat roofs, long stone moles reaching out into the blue sea, in clear daylight; no domes, no minarets, no lighthouse",
   "HALLC": "the audience hall in Herod's Praetorium at Caesarea, with high, plain walls plastered in cream and dull red, a floor of large, pale stone slabs and one broad, square opening with daylight on the left; no statues, no eagles, no pictures, no writing",
@@ -1673,12 +1674,29 @@
    "prompt": "Close view of {TERT}, flattering, one hand laid on his breast, his smile thin and his lips just parted. {ONE}. {HBG}."
   },
   {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [
+    "FELIX"
+   ],
+   "prompt": "Close view of {FELIX}, listening to a flatterer with heavy, half-closed eyes, unmoved, his chin on his fist, his lips closed. {ONE}. {HBG}."
+  },
+  {
    "id": "A05a",
    "tag": "T",
    "refs": [
     "PAUL"
    ],
    "prompt": "{TERT}, points with a stretched-out arm at {PAUL}, who stands on the right, his chained hands before him, and looks at him calmly. {CHAINP}. {TWO}. {HBG}. Medium view."
+  },
+  {
+   "id": "A08a",
+   "tag": "T",
+   "refs": [
+    "FELIX",
+    "PAUL"
+   ],
+   "prompt": "{FELIX}, seated on {SEAT}, turns his head from {TERT}, who stands on the right with one inviting open hand, to {PAUL}, who stands on the left, quiet and upright. {CHAINP}. {THREE}: three men. {HBG}. Medium view."
   },
   {
    "id": "A09a",
@@ -1712,6 +1730,14 @@
    "prompt": "In {COURTB}: {PAUL}, stands alone and quiet in prayer with open hands beside a square white pillar; other worshippers walk past far behind him. No chain. {DAYL}. Medium-wide view."
   },
   {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [
+    "ANANIAS_H"
+   ],
+   "prompt": "In {HALLC}: {ANANIAS_H}, and three {ELDERSJ}, seen from the side in one row, stand silent with closed lips and hard faces and look to the left at a speaker outside the picture. {FOUR}: four men, all empty-handed. {GRAVE}. Medium view."
+  },
+  {
    "id": "A14a",
    "tag": "T",
    "refs": [
@@ -1732,12 +1758,26 @@
    "prompt": "{EMPTY}. First light over a quiet hillside of old rock tombs, their low, square doorways dark, a pale golden strip of dawn at the horizon. {FORMLESS}. No crosses. Wide view."
   },
   {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, silent for a moment, looking straight and openly at the judge outside the picture on the right, one hand laid flat on his own breast. {ONE}. {HBG}."
+  },
+  {
    "id": "A17a",
    "tag": "T",
    "refs": [
     "PAUL"
    ],
    "prompt": "In a plain room in Jerusalem {PAUL}, lays a heavy, closed leather bag into the hands of an old, white-bearded Jewish elder in a brown mantle, while a poor widow in a grey shawl looks on. No chain. {THREE}: three people. A bare whitewashed wall behind. Medium view."
+  },
+  {
+   "id": "A19a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In {HALLC}: a wide, empty stretch of pale stone floor before {SEAT}, where the accusers ought to stand; daylight falls across the empty floor from the left. {NOPEOPLE}. Wide view."
   },
   {
    "id": "A20a",
@@ -1771,6 +1811,14 @@
     "PAUL"
    ],
    "prompt": "In a plain, richly carpeted private room: {FELIX}, reclines on a couch on the right beside his wife Drusilla, a very young, beautiful Jewish woman in a high-necked, long-sleeved rose-coloured gown and a thin veil; before them on the left stands {PAUL}, speaking. {CHAINP}. {THREE}: three people. Plain cream walls. Medium-wide view."
+  },
+  {
+   "id": "A25b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, speaking of the judgment to come, grave and full of urgency, his free hand open before him. {ONE}. Dark, plain wall behind."
   },
   {
    "id": "A25a",
@@ -1829,6 +1877,22 @@
    "prompt": "Close view of {FESTUS}, answering briefly, matter-of-fact, one hand raised to end the talk. {ONE}. A plain limestone wall behind."
   },
   {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [
+    "FESTUS"
+   ],
+   "prompt": "In a plain hall of pale limestone in Jerusalem: {FESTUS}, has risen from a plain chair on the right and holds out his open hand toward the door, as an invitation; three {ELDERSJ}, on the left look at one another, displeased. {FOUR}: four men. {EMPTYH}. Medium view."
+  },
+  {
+   "id": "B06a",
+   "tag": "T",
+   "refs": [
+    "FESTUS"
+   ],
+   "prompt": "In {HALLC}: {FESTUS}, sits upright on {SEAT}, both hands on its arms, and gives an order with a small movement of his head to {CENTC}, who stands before him on the left. {TWO}. Medium view."
+  },
+  {
    "id": "B07a",
    "tag": "T",
    "refs": [
@@ -1853,6 +1917,15 @@
     "PAUL"
    ],
    "prompt": "{FESTUS}, leans forward on {SEAT}, and asks {PAUL}, who stands below him on the left, a question, glancing sideways at the elders whose shoulders are seen at the right edge. {CHAINP}. Medium view."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [
+    "PAUL",
+    "FESTUS"
+   ],
+   "prompt": "In {HALLC}, seen from the side: {PAUL}, stands small and upright on the wide, empty floor and points with his open hand to the judgment seat on the right, on which {FESTUS}, sits. {CHAINP}. {TWO}. Wide view."
   },
   {
    "id": "B11a",
@@ -1905,6 +1978,15 @@
    "prompt": "Close view of {FESTUS}, explaining, one finger laid in his other palm as if naming a rule. {ONE}. A pale sky and a plain white wall behind."
   },
   {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [
+    "AGRIPPA",
+    "BERNICE"
+   ],
+   "prompt": "{AGRIPPA}, and {BERNICE}, sit side by side on a low couch in front of a plain white wall and listen to someone outside the picture on the left; the king leans forward a little. {TWO}. Lips closed. Medium-close view."
+  },
+  {
    "id": "B19a",
    "tag": "T",
    "refs": [
@@ -1920,6 +2002,14 @@
     "AGRIPPA"
    ],
    "prompt": "{FESTUS}, shrugs with open, empty hands, at a loss, while {AGRIPPA}, opposite him, thinks with his hand at his chin. {TWO}. A plain white wall behind. Medium view."
+  },
+  {
+   "id": "B21a",
+   "tag": "I",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In {ROOMC}: {PAUL}, sits on the edge of the low bed in evening light, his folded hands on his knees, and waits. {CHAINP}. {ONE}. Medium view."
   },
   {
    "id": "B22a",
@@ -1959,10 +2049,27 @@
    "prompt": "In {AUD}: {FESTUS}, stands on the platform beside the seated {AGRIPPA}, and {BERNICE}, and points with his open hand to {PAUL}, who stands below on the left. {CHAINP}. {FOUR}: four people in front. Medium-wide view."
   },
   {
+   "id": "B25a",
+   "tag": "T",
+   "refs": [
+    "FESTUS"
+   ],
+   "prompt": "Close view of {FESTUS}, speaking to a great assembly outside the picture, dry and a little embarrassed, one open palm turned upward. {ONE}. {HBG}."
+  },
+  {
    "id": "B26a",
    "tag": "T",
    "refs": [],
    "prompt": "Close view on a plain wooden table: one blank, unrolled sheet of papyrus, quite empty, a reed pen laid beside it and a small, dark inkwell. {NOPEOPLE}. {NOWRITE}: the sheet is completely bare. Soft daylight."
+  },
+  {
+   "id": "B27a",
+   "tag": "T",
+   "refs": [
+    "FESTUS",
+    "AGRIPPA"
+   ],
+   "prompt": "In {AUD}: {FESTUS}, stands beside the gilded chair of {AGRIPPA}, bends to him a little and speaks, one open hand held out; the king listens and strokes his short beard. {TWO} in front. {HBG}. Medium view."
   },
   {
    "id": "C01a",
@@ -1980,6 +2087,14 @@
     "PAUL"
    ],
    "prompt": "Close view of {PAUL}, speaking with warmth and respect, his eyes on the king outside the picture on the right. {ONE}. {HBG}."
+  },
+  {
+   "id": "C03a",
+   "tag": "T",
+   "refs": [
+    "AGRIPPA"
+   ],
+   "prompt": "Close view of {AGRIPPA}, listening attentively, his chin on his hand, his clever eyes on the speaker outside the picture on the left, his lips closed. {ONE}. {HBG}."
   },
   {
    "id": "C04a",
@@ -2071,6 +2186,16 @@
    "prompt": "Close view of {PAUL}, answering calmly and politely, one open palm before him. {ONE}. {HBG}."
   },
   {
+   "id": "C26a",
+   "tag": "T",
+   "refs": [
+    "PAUL",
+    "AGRIPPA",
+    "FESTUS"
+   ],
+   "prompt": "In {AUD}: {PAUL}, stands before the platform on the left and holds his open hand toward {AGRIPPA}, who sits on his gilded chair on the right and suddenly looks down; {FESTUS}, stands behind the king with folded arms. {CHAINP}. {THREE}: three men. Medium-wide view."
+  },
+  {
    "id": "C27a",
    "tag": "T",
    "refs": [
@@ -2107,6 +2232,12 @@
    "prompt": "In {AUD}: {AGRIPPA}, {BERNICE}, and {FESTUS}, have risen and walk away to the right, talking quietly with one another, while far behind them {PAUL}, stands alone beside {SOLDP}. {CHAINP}. Exactly five people. Medium-wide view."
   },
   {
+   "id": "C31a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a plain corridor three of {GRANDEES}, stand with their heads close together and talk quietly, one shaking his head. {THREE}: three men. A plain cream wall behind. Medium view."
+  },
+  {
    "id": "C32a",
    "tag": "T",
    "refs": [
@@ -2136,10 +2267,22 @@
    "prompt": "Animate this painting. He speaks smoothly, his hand on his breast. His head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens without moving; his eyes blink once, slowly. His lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-A05a",
    "from": "A05a",
    "duration": 6,
    "prompt": "Animate this painting. The lawyer speaks accusingly, his arm still; Paul stands upright and silent with closed lips. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The lawyer finishes speaking, his open hand still; the governor slowly turns his eyes to the prisoner. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A09a",
@@ -2160,10 +2303,22 @@
    "prompt": "Animate this painting. He stands quietly in prayer and breathes. The far people are a still painting. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men stand silent; one lowers his eyes to the floor. Their lips stay closed. Exactly four men. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-A14a",
    "from": "A14a",
    "duration": 6,
    "prompt": "Animate this painting. He speaks frankly, his open hand still. His head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still like a portrait, his hand on his breast, and breathes slowly. His lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A17a",
@@ -2194,6 +2349,12 @@
    "from": "A24a",
    "duration": 6,
    "prompt": "Animate this painting. Paul speaks earnestly; the two on the couch listen without moving, their lips closed. Exactly three people. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25b",
+   "from": "A25b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks low and urgently, his open hand still. His head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A25a",
@@ -2238,6 +2399,18 @@
    "prompt": "Animate this painting. He speaks briefly, his hand still. His head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The governor speaks briefly, his open hand held toward the door; the three men look at one another and keep silent. Exactly four men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The governor nods once; the centurion stands upright and listens. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-B07a",
    "from": "B07a",
    "duration": 6,
@@ -2254,6 +2427,12 @@
    "from": "B09a",
    "duration": 6,
    "prompt": "Animate this painting. The governor asks his question; Paul listens with closed lips. Everyone keeps the place he is painted in. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. Paul speaks, his open hand held toward the seat; the governor sits still. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B11a",
@@ -2286,6 +2465,12 @@
    "prompt": "Animate this painting. He explains calmly; his hands stay where they are. His lips barely part: his mouth never opens wide and no teeth show. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two listen without moving; the king's eyes narrow a very little in thought. Their lips stay closed. Exactly two people. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-B19a",
    "from": "B19a",
    "duration": 6,
@@ -2296,6 +2481,12 @@
    "from": "B20a",
    "duration": 6,
    "prompt": "Animate this painting. The governor speaks and lets his hands sink a very little; the king listens. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits quite still and breathes slowly; his lips are closed. The sea outside is a flat painted surface that does not move. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B22a",
@@ -2322,6 +2513,18 @@
    "prompt": "Animate this painting. The governor speaks, his open hand held toward Paul; the others are still. Exactly four people. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks drily, his open palm still. His head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27a",
+   "from": "B27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The governor speaks; the king nods once, slowly. Their faces stay a full arm's length apart. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-C01a",
    "from": "C01a",
    "duration": 6,
@@ -2332,6 +2535,12 @@
    "from": "C02a",
    "duration": 6,
    "prompt": "Animate this painting. He speaks warmly and keeps his eyes on the same place. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03a",
+   "from": "C03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens without moving; only his eyes narrow a very little. His lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C04a",
@@ -2394,6 +2603,12 @@
    "prompt": "Animate this painting. He answers calmly, his palm still. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-C26a",
+   "from": "C26a",
+   "duration": 6,
+   "prompt": "Animate this painting. Paul speaks, his open hand held toward the king; the king looks down and does not move; the governor stands still. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-C27a",
    "from": "C27a",
    "duration": 6,
@@ -2418,6 +2633,12 @@
    "prompt": "Animate this painting. The three in front walk one slow step to the right and talk low; Paul and the soldier are a still painting. Exactly five people. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-C31a",
+   "from": "C31a",
+   "duration": 6,
+   "prompt": "Animate this painting. One man speaks low; another shakes his head once, slowly; each keeps his place. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-C32a",
    "from": "C32a",
    "duration": 6,
@@ -2436,17 +2657,87 @@
   "Text: Acts 24:1-27, 25:1-27 and 26:1-32, every verse of the BSB main text complete, one beat per verse, cut from the BSB by program (pipeline/author.py). Acts 24:7 stands only in a footnote of the BSB and is not spoken. Read verse by verse; no slips found.",
   "Speakers: N narrator, TE Tertullus, PL Paul, FX Felix, FS Festus, AG Agrippa, AL those going out together (26:31). The words of the Lord inside Paul's speech (26:14-18) stay in Paul's voice.",
   "Still ids: A = chapter 24, B = 25, C = 26, then verse and letter; clips V-<still id>. The list 'reuse' borrows pictures of s09e01b, s09e01e, s09e02a and s09e03a for 26:6-23; ids R26_<verse><letter>. Tags: T from the text, I inferred, D dramatized. Lean unit (budget).",
-  "New sheets: FELIX, FESTUS, AGRIPPA, BERNICE, and ANANIAS_H (the high priest of Acts 23-24, taken from s09e04b when that unit has made him). Faces are I. Bernice is painted as Agrippa's sister; the text does not say how they are related, and nothing is suggested. Drusilla is a description only.",
+  "New sheets: FELIX, FESTUS, AGRIPPA, BERNICE, and ANANIAS_H (the high priest of Acts 23-24; s09e04b uses this sheet). Faces are I. Bernice is painted as Agrippa's sister; the text does not say how they are related, and nothing is suggested. Drusilla is a description only.",
   "24:5-6 the accusations are spoken, not pictured as true. 24:26 the hoped-for bribe is a gesture and no money is shown. 25:3 the ambush is men lying in wait, no weapon. The accusers are single leaders; Paul himself is a Jew who speaks of 'our people' (26:7, 26:23). 26:14 the goad is an object. 26:18 darkness and light are painted as spoken, Satan is not shown. 26:23 the resurrection is the empty tomb of s09e01b.",
   "26:14 has 'We all fell to the ground' while 9:7 says the companions stood; both are spoken where they stand, and the borrowed picture of the road shows men staggering. 26:28 may be read as irony or as earnest; the king's face leaves it open."
  ],
  "reuse": [
   {
+   "id": "R24_06a",
+   "v": 6,
+   "unit": "s09e04a",
+   "still": "C28a",
+   "take": 1,
+   "clip": "V-C28a",
+   "tag": "T",
+   "shows": "In TCOURT: PAUL, is held by both arms by two men, while a third, in an ochre mantle, shouts to the crowd with raised arm. UNHURT. TCBG. Medi"
+  },
+  {
+   "id": "R24_11a",
+   "v": 11,
+   "unit": "s09e04a",
+   "still": "C15a",
+   "take": 1,
+   "clip": "V-C15a",
+   "tag": "T",
+   "shows": "Seen from behind: a group of about ten travellers, PAUL, with a plain staff in front, goes up a stony road between dry hills; far ahead on t"
+  },
+  {
+   "id": "R24_18a",
+   "v": 18,
+   "unit": "s09e04a",
+   "still": "C26a",
+   "take": 1,
+   "clip": "V-C26a",
+   "tag": "T",
+   "shows": "In TCOURT: seen from behind, PAUL, and four men with plain linen cloths wound round their heads walk side by side across the wide court towa"
+  },
+  {
+   "id": "R24_21a",
+   "v": 21,
+   "unit": "s09e04b",
+   "still": "B06a",
+   "take": 1,
+   "clip": "V-B06a",
+   "tag": "T",
+   "shows": "In CHALL: on the left sit five SADD, on the right sit five PHAR; PAUL, stands between them in the middle and calls out with one lifted hand."
+  },
+  {
+   "id": "R24_22a",
+   "v": 22,
+   "unit": "s09e04a",
+   "still": "C38a",
+   "take": 1,
+   "clip": "V-C38a",
+   "tag": "T",
+   "shows": "Close view of LYSIAS, asking doubtfully, one brow raised. ONE. FORTBG. Head and shoulders."
+  },
+  {
+   "id": "R25_24a",
+   "v": 24,
+   "unit": "s09e04a",
+   "still": "C34a",
+   "take": 1,
+   "clip": "V-C34a",
+   "tag": "T",
+   "shows": "MOB, close together, shout to one side and the other with open mouths and raised, empty hands. TCBG. EMPTYH. Medium view."
+  },
+  {
+   "id": "R26_05a",
+   "v": 5,
+   "unit": "s09e04b",
+   "still": "A03b",
+   "take": 1,
+   "clip": "V-A03b",
+   "tag": "T",
+   "shows": "Painted as a memory, a little pale: GAMALIEL, sits on a low stone seat on the right with a closed scroll on his knees and teaches; SAUL_T, s"
+  },
+  {
    "id": "R26_06a",
    "v": 6,
    "unit": "s09e01b",
    "still": "B25a",
-   "take": 1,
+   "take": 2,
    "clip": "V-B25a",
    "tag": "T",
    "shows": "Night: ABRAHAM, stands on a hill, seen from the side, and looks up in wonder at a sky full of countless small stars. ONE. No moon. Wide view"
@@ -2466,7 +2757,7 @@
    "v": 10,
    "unit": "s09e02a",
    "still": "A03a",
-   "take": 1,
+   "take": 3,
    "clip": "V-A03a",
    "tag": "T",
    "shows": "In LANE: SAUL_T, stands before a house and points with a stretched-out arm at its door, while two GUARDS, push the plain wooden door open. T"
@@ -2476,7 +2767,7 @@
    "v": 10,
    "unit": "s09e01e",
    "still": "N58b",
-   "take": 1,
+   "take": 2,
    "clip": "V-N58b",
    "tag": "T",
    "shows": "OUTSIDE. Three RAGERS, on the left throw down their heavy wool mantles in a heap on the ground at the feet of SAUL_T, who stands upright on "
@@ -2496,7 +2787,7 @@
    "v": 12,
    "unit": "s09e02a",
    "still": "D02b",
-   "take": 1,
+   "take": 3,
    "clip": "V-D02b",
    "tag": "T",
    "shows": "Seen from the side, SAUL_T, walks fast from right to left at the head of MENT, along a stony road through bare hills, letters in his belt, h"
@@ -2509,14 +2800,14 @@
    "take": 1,
    "clip": "V-D03a",
    "tag": "T",
-   "shows": "Noon on DAMROAD. SAUL_T, and behind him MENT, seen from behind, walk toward the far city. FOUR: four men, all on foot. Wide view."
+   "shows": "Noon on DAMROAD. Seen from the side, all four men walk from left to right along the stony road: at the front, on the right, SAUL_T, in profi"
   },
   {
    "id": "R26_13b",
    "v": 13,
    "unit": "s09e02a",
    "still": "D03b",
-   "take": 1,
+   "take": 2,
    "clip": null,
    "tag": "T",
    "shows": "The road before Damascus in the instant of LIGHT. Four small, dark figures of men on foot throw up their arms before their faces and stagger"
@@ -2526,7 +2817,7 @@
    "v": 14,
    "unit": "s09e02a",
    "still": "D04a",
-   "take": 1,
+   "take": 3,
    "clip": "V-D04a",
    "tag": "T",
    "shows": "SAUL_T, has fallen to the ground on the stony road and lies on his side, propped on one elbow, one arm lifted before his blinded eyes, in LI"
@@ -2539,14 +2830,14 @@
    "take": 1,
    "clip": "V-D05a",
    "tag": "T",
-   "shows": "Close view from above of SAUL_T, his face turned up toward a white-golden brightness, his eyes shut tight against it, his lips parted in a s"
+   "shows": "Close view from above of SAUL_T, lying on his back on the stony road, propped on his elbows, his face turned up to us, his eyes shut tight, "
   },
   {
    "id": "R26_16a",
    "v": 16,
    "unit": "s09e02a",
    "still": "D05b",
-   "take": 1,
+   "take": 2,
    "clip": null,
    "tag": "T",
    "shows": "Very wide view: nothing but LIGHT, over a bare, dark plain, and in the middle, very small, one man lying on his face on a road. ONE."
@@ -2556,7 +2847,7 @@
    "v": 16,
    "unit": "s09e02a",
    "still": "D06a",
-   "take": 1,
+   "take": 2,
    "clip": "V-D06a",
    "tag": "T",
    "shows": "Close view of the two hands of SAUL_T, dug into the dust of the road, three folded letters lying crumpled under one of them, in strong white"
@@ -2586,7 +2877,7 @@
    "v": 18,
    "unit": "s09e02a",
    "still": "E18b",
-   "take": 1,
+   "take": 2,
    "clip": "V-E18b",
    "tag": "T",
    "shows": "At a quiet river between green gardens outside Damascus ANANIAS_D, stands to his waist in the water beside SAUL_T, whose hair and beard are "
@@ -2596,7 +2887,7 @@
    "v": 19,
    "unit": "s09e02a",
    "still": "F20b",
-   "take": 1,
+   "take": 2,
    "clip": "V-F20b",
    "tag": "T",
    "shows": "Close view of SAUL_T, clear-eyed and glad, speaking one short, certain sentence. ONE. SYNBG. NOHALO."
@@ -2616,8 +2907,8 @@
    "v": 20,
    "unit": "s09e02a",
    "still": "F28a",
-   "take": 1,
-   "clip": "V-F28a",
+   "take": 2,
+   "clip": null,
    "tag": "T",
    "shows": "On a street of pale limestone in Jerusalem SAUL_T, walks openly beside PETER, among the people, and both talk with a man who has stopped bef"
   },
@@ -2642,11 +2933,21 @@
    "shows": "In a street of pale stone houses PAUL, and BARNABAS, walk toward us in the middle of about twelve men and women, Jews and Greeks, and talk w"
   },
   {
+   "id": "R26_21a",
+   "v": 21,
+   "unit": "s09e04a",
+   "still": "C30a",
+   "take": 1,
+   "clip": "V-C30a",
+   "tag": "T",
+   "shows": "In front of a pair of high, plain, bronze-covered gate leaves a dense MOB, drags PAUL, by the arms and the mantle away from the gate to the "
+  },
+  {
    "id": "R26_22a",
    "v": 22,
    "unit": "s09e01b",
    "still": "B22a",
-   "take": 1,
+   "take": 3,
    "clip": "V-B22a",
    "tag": "T",
    "shows": "MOSES, stands on a rocky height above a wide desert plain and speaks solemnly, one hand raised, to people far below outside the picture. ONE"
@@ -2656,7 +2957,7 @@
    "v": 22,
    "unit": "s09e01b",
    "still": "B24a",
-   "take": 1,
+   "take": 3,
    "clip": "V-B24a",
    "tag": "T",
    "shows": "SAMUEL_OLD, stands alone at evening before a plain, whitewashed wall, an old prophet with one hand raised, his eyes on something far away. O"
@@ -2666,7 +2967,7 @@
    "v": 23,
    "unit": "s09e01b",
    "still": "B15a",
-   "take": 1,
+   "take": 2,
    "clip": null,
    "tag": "T",
    "shows": "A garden in the first morning light: a low, square doorway cut into a face of pale limestone, a big round stone rolled aside, and inside on "
