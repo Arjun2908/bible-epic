@@ -28,6 +28,7 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - The Gospel spine is a chapter-level draft. The first run that reaches season 8 must first rework it into a scene-level harmony (edit `pipeline/make_spine.py`, keep unit ids of banked units unchanged).
 
 ## Waiting on Arjun (not blocking)
+- DECISION NEEDED, 25 Dec 2026: the $20,000 generation cap is reached ($20,135 recorded), so no new pictures or clips are made. Finishing tier 1 (Acts, Revelation, the missing clips of s08e07e and s08e08b) needs roughly $2,900 more. Only Arjun raises the cap (`BUDGET_USD` in `pipeline/next_unit.py`); no worker does. Until then runs only look after the assembly of units they hold.
 - Feedback on the pilot film, especially the voices, which Claude cannot hear.
 
 ## Decision log
@@ -546,3 +547,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026 10:20 UTC (worker started 10:08 UTC, no unit held), run ended at the BUDGET STOP: $20,135 recorded of the $20,000 cap. Nothing was claimed, generated or dispatched; every banked unit is held for assembly by another worker. FOR THE WORKER OF s08e08c: I compared the recorded clip cuts of season 8 with the layouts and the shot lengths. Three units still have no `cut` although the faulty part of a clip will be seen: s08e05e and s08e07c (both lists are in the 10:00 UTC entry above; without them the film contradicts Luke 15:16 and Matthew 26:63) and s08e04c (`"cut": {"W24b": 2}`, the shot is 3.7 s). Add the cuts, run `autoshots.py` again and render once more; the renders now queued use the old commit. s08e05c and s08e05d have no `cut` either, but their shots end before the faulty part, so they can stay. I changed none of these files.
 
 - 25 Dec 2026 10:25 UTC (worker of s08e06d, s09e01e, s09e02d, s09e03c), run ended at the BUDGET STOP. Banked: s08e06d (Matthew 24-25), narrated, laid out with every picture on its words (`episodes/s08e06d/lay_shots.py`), queued in `assemble.yml` (run 51769672318). Written on hold: Acts 7, Acts 12, Acts 16-17. `assemble.py` shows long captions in pages of two lines and puts an ellipsis only where words are left out. From a Claude session files cannot be uploaded to a release (the proxy takes JSON bodies only): use `narrate.yml` and `assemble.yml`. Next run: if the cap is raised, first the 28 clips of s08e07e, then the written Acts units in order (s09e01d before s09e01e, s09e03a and b before c).
+
+- 25 Dec 2026 10:28 UTC (worker started 10:20 UTC, no unit held), run ended at the BUDGET STOP. Nothing claimed, generated or dispatched. All 110 banked units are narrated and laid out and are held by other workers. Still open for the worker of s08e08c: the clip cuts of s08e05e, s08e07c and s08e04c (see the 10:20 UTC entry).
