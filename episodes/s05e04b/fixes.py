@@ -8,3 +8,7 @@ P('F01a', "Seen from the side on a broad road before a high wall of huge, rough,
 P('E09a', None, "The woman speaks low, her hand on her own breast; the king sits still, looks at her and listens. They do not touch." + LIPS + CAPE)
 P('F13b', None, "The kneeling messenger speaks; the king sits still, his hands on the arms of the chair, and listens." + LIPS + CAPE)
 P('F05a', None, "The long-haired man holds the countryman's hand and keeps him from bowing; both stay where they are.")
+# 'in flight' in the character text made David fly through the air (F34b, P07a t1): the text now says 'driven from his city'
+P('F34b', "Head and shoulders of {DAVID_F}, who stands still and upright, his face quiet and intent, a plan taking shape behind his tired eyes. {ONE}. {OLIVEBG}. {NOHALO}. Close view, only his head and shoulders are seen.")
+P('F30c', "Seen from behind and from below: a long line of {FOLK}, goes up the stony path on {OLIVES}, away from us toward the top; every one of them has a cloth or a mantle drawn over the head and is bowed in grief. The first of them, highest up on the path, is {DAVID_F}, also seen from behind. We see only backs. {ONLYD}. Very wide view.",
+  "The people climb very slowly, away from us, and stay in the picture; all heads stay covered." + BACKS + CALM)
