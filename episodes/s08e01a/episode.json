@@ -1553,7 +1553,8 @@
    "id": "V-B16a",
    "from": "B16a",
    "duration": 6,
-   "prompt": "Animate this painting. The people walk slowly up the narrow path, seen from behind, all keeping their size. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The people walk slowly up the narrow path, seen from behind, all keeping their size. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 2
   },
   {
    "id": "V-B17a",
@@ -1631,7 +1632,8 @@
    "id": "V-B22b",
    "from": "B22b",
    "duration": 6,
-   "prompt": "Animate this painting. He points upward and lays his hand on his lips again. Lips stay closed. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He points upward and lays his hand on his lips again. Lips stay closed. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 1.5
   },
   {
    "id": "V-B23a",
@@ -1796,7 +1798,484 @@
    "prompt": "Animate this painting. She stands quite still, then slowly turns her face to the daylight. Lips stay closed. Nobody comes. The daylight stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 6.9,
+   "art": "A01a",
+   "action": "Nothing but darkness and light: a boundless, still darkness of deepest blue-black fills th",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 6.9,
+   "t1": 10.21,
+   "art": "A02a",
+   "action": "Endless golden-white light fills the whole picture, softly deepening to warm amber at the ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 10.21,
+   "t1": 13.62,
+   "art": "A03a",
+   "action": "Nothing but sky and sea: countless stars and veils of pale starlight in a deep blue-black ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 13.62,
+   "t1": 17.04,
+   "art": "A03b",
+   "action": "A young, untouched earth at sunrise: green mountains, waterfalls, forests in flower, great",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 17.04,
+   "t1": 21.78,
+   "art": "A04a",
+   "action": "Close view: a tiny green seedling with two leaves stands in dark earth, lit by one soft, w",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 21.78,
+   "t1": 27.45,
+   "art": "A05a",
+   "action": "One single small flame of a clay oil lamp burns steadily in an immense darkness that surro",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 27.45,
+   "t1": 31.84,
+   "art": "B05a",
+   "action": "High above Jerusalem in the time of Herod: TEMPLE, in clear early light, the crowded flat ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 31.84,
+   "t1": 36.24,
+   "art": "B05b",
+   "action": "In the doorway of a house of pale field stone in a hill village ZECHARIAH, and ELIZABETH, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 36.24,
+   "t1": 40.63,
+   "art": "B05c",
+   "action": "Close view of ELIZABETH, in soft daylight, dignified and kind. ONE. EHOUSEBG. NOHALO.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 40.63,
+   "t1": 45.05,
+   "art": "B06a",
+   "action": "EHOUSE: at a low table ZECHARIAH, on the left, and ELIZABETH, on the right, sit with bowed",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 45.05,
+   "t1": 49.46,
+   "art": "B06b",
+   "action": "ZECHARIAH, reads by daylight from a leather scroll whose written side is turned away from ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 49.46,
+   "t1": 56.66,
+   "art": "B07a",
+   "action": "ELIZABETH, stands alone at her door in evening light and watches a neighbour's small child",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 56.66,
+   "t1": 64.21,
+   "art": "B08a",
+   "action": "In the wide paved court before the great white sanctuary a long row of PRIESTS, walks in q",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 64.21,
+   "t1": 68.73,
+   "art": "B09a",
+   "action": "In a stone chamber of the temple ZECHARIAH, in the middle, looks up astonished as the othe",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 68.73,
+   "t1": 73.24,
+   "art": "B09b",
+   "action": "ZECHARIAH, small and seen from behind, carrying a plain gold bowl in both hands, walks up ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 73.24,
+   "t1": 76.53,
+   "art": "B10a",
+   "action": "CROWD, seen from the side, stands packed in the wide court before the white sanctuary, pra",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 76.53,
+   "t1": 79.81,
+   "art": "B10b",
+   "action": "Close view of three people praying in the crowd: an old man with a white beard and his man",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 79.81,
+   "t1": 83.96,
+   "art": "B11a",
+   "action": "HOLY: ZECHARIAH, alone and small, lays incense on INCALT, that stands before the curtain; ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 83.96,
+   "t1": 88.11,
+   "art": "B11b",
+   "action": "HOLY: on the right, close beside INCALT, stands GABRIEL, quite still; on the left ZECHARIA",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 88.11,
+   "t1": 93.39,
+   "art": "B12a",
+   "action": "Close view from the chest up of ZECHARIAH, gripped with fear, his eyes wide, one hand befo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 93.39,
+   "t1": 97.55,
+   "art": "B13a",
+   "action": "Medium close view of GABRIEL, one open hand held out in a calming sign, looking kindly to ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 97.55,
+   "t1": 101.7,
+   "art": "B13b",
+   "action": "IMAGINED. ELIZABETH, holds a newborn baby wrapped in cream wool in her arms and looks at h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 101.7,
+   "t1": 105.86,
+   "art": "B13c",
+   "action": "HOLY: ZECHARIAH, has sunk to his knees on the left; GABRIEL, stands before him on the righ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 105.86,
+   "t1": 111.43,
+   "art": "B14a",
+   "action": "IMAGINED. In a village lane neighbours in simple wool clothes, men, women and children, la",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 111.43,
+   "t1": 116.7,
+   "art": "B15a",
+   "action": "IMAGINED. A wiry man with long, uncut dark hair, seen from behind, in a rough garment of c",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 116.7,
+   "t1": 121.96,
+   "art": "B15b",
+   "action": "A plain clay wine cup stands upside down on a stone table beside a bowl of clear water, so",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 121.96,
+   "t1": 127.18,
+   "art": "B16a",
+   "action": "IMAGINED. A long stream of people in wool tunics and mantles, seen from behind, turns off ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 127.18,
+   "t1": 132.0,
+   "art": "B17a",
+   "action": "MEMORY. The prophet Elijah, a rugged old man with wild grey hair in a rough hairy cloak wi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 132.0,
+   "t1": 136.82,
+   "art": "B17b",
+   "action": "IMAGINED. A grey-bearded father in a brown mantle kneels in a lane and takes his grown son",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 136.82,
+   "t1": 141.64,
+   "art": "B17c",
+   "action": "IMAGINED. CROWD, with lifted, expectant faces stands on the bank of a river in early light",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 141.64,
+   "t1": 146.66,
+   "art": "B18a",
+   "action": "Medium close view of ZECHARIAH, on his knees, asking with raised brows and one trembling, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 146.66,
+   "t1": 151.68,
+   "art": "B18b",
+   "action": "Very close view of the thin, spotted, wrinkled hands of an old man, one laid over the othe",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 151.68,
+   "t1": 157.07,
+   "art": "B19a",
+   "action": "Close view, head and shoulders, of GABRIEL, looking straight ahead with great authority. O",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 157.07,
+   "t1": 162.46,
+   "art": "B19b",
+   "action": "A painting of light alone, like a still, bright morning mist: calm golden-white brightness",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 162.46,
+   "t1": 166.3,
+   "art": "B20a",
+   "action": "HOLY: GABRIEL, on the right, lifts one hand toward ZECHARIAH, on the left, who kneels and ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 166.3,
+   "t1": 170.15,
+   "art": "B20b",
+   "action": "Close view, head and shoulders, of ZECHARIAH, trying to speak and finding no voice, his fi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 170.15,
+   "t1": 173.99,
+   "art": "B20c",
+   "action": "Medium close view of GABRIEL, stern but not angry, one finger raised. ONE. HOLYBG. ONLYG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 173.99,
+   "t1": 181.17,
+   "art": "B21a",
+   "action": "CROWD, in the wide court has grown restless; people whisper to one another and look toward",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 181.17,
+   "t1": 186.93,
+   "art": "B22a",
+   "action": "ZECHARIAH, has come out on the white steps before the sanctuary; he opens his mouth and no",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 186.93,
+   "t1": 192.69,
+   "art": "B22b",
+   "action": "Medium close view of ZECHARIAH, making signs: one hand on his lips, the other pointing upw",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 192.69,
+   "t1": 197.71,
+   "art": "B23a",
+   "action": "ZECHARIAH, a bundle on a staff over his shoulder, walks home alone along a road through gr",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 197.71,
+   "t1": 202.19,
+   "art": "B24a",
+   "action": "EHOUSE: ELIZABETH, on the right, holds the hand of ZECHARIAH, on the left, and her other h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 202.19,
+   "t1": 206.66,
+   "art": "B24b",
+   "action": "ELIZABETH, visibly with child under her loose cream dress, sits alone behind a half-closed",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 206.66,
+   "t1": 210.32,
+   "art": "B25a",
+   "action": "Close view, head and shoulders, of ELIZABETH, her face lifted in thankful joy. ONE. EHOUSE",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 210.32,
+   "t1": 213.98,
+   "art": "B25b",
+   "action": "Seen from behind, ELIZABETH, stands at her open door in early light and looks out over qui",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 213.98,
+   "t1": 220.99,
+   "art": "B26a",
+   "action": "NAZARETH, in soft spring morning light, almond trees in flower. NOPEOPLE. Wide view.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 220.99,
+   "t1": 225.9,
+   "art": "B27a",
+   "action": "In an open yard JOSEPH_N, planes a beam of wood on two trestles, shavings at his feet. ONE",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 225.9,
+   "t1": 230.82,
+   "art": "B27b",
+   "action": "MARY, comes up a stony village path in morning light with a clay water jar on her hip. ONE",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 230.82,
+   "t1": 234.56,
+   "art": "B28a",
+   "action": "NROOM: MARY, kneels on the left at the stone hand mill and looks up; on the right stands G",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 234.56,
+   "t1": 238.29,
+   "art": "B28b",
+   "action": "Medium close view of GABRIEL, bowing his head a little in greeting, joy in his grave face,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 238.29,
+   "t1": 244.62,
+   "art": "B29a",
+   "action": "Close view, head and shoulders, of MARY, greatly troubled and thinking hard, soft white li",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 244.62,
+   "t1": 251.4,
+   "art": "B30a",
+   "action": "NROOM: GABRIEL, on the right, holds out an open, reassuring hand; MARY, on the left, has r",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 251.4,
+   "t1": 254.65,
+   "art": "B31a",
+   "action": "IMAGINED. Close view: a newborn baby boy sleeps, wrapped in plain cream swaddling cloth, i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 254.65,
+   "t1": 257.91,
+   "art": "B31b",
+   "action": "Close view, head and shoulders, of GABRIEL, speaking a name with deep reverence. ONE. NROO",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 257.91,
+   "t1": 262.07,
+   "art": "B32a",
+   "action": "MEMORY. King David, an old man with a white beard and a plain gold band, seen from the sid",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 262.07,
+   "t1": 266.24,
+   "art": "B32b",
+   "action": "Medium close view of MARY, listening with her whole soul, her lips a little parted. ONE. N",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 266.24,
+   "t1": 272.46,
+   "art": "B33a",
+   "action": "IMAGINED. An endless, wide land under a great calm dawn: hills, cities and rivers to the f",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 272.46,
+   "t1": 278.31,
+   "art": "B34a",
+   "action": "Medium view of MARY, standing alone, asking simply and honestly, one hand open before her,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 278.31,
+   "t1": 282.3,
+   "art": "B35a",
+   "action": "NROOM: GABRIEL, on the right, points upward with one hand; MARY, on the left, looks up wit",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 282.3,
+   "t1": 286.29,
+   "art": "B35b",
+   "action": "NAZARETH, at evening, small under an immense sky, and over it rests one great, soft, lumin",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 286.29,
+   "t1": 290.28,
+   "art": "B35c",
+   "action": "Close view of MARY, her face lifted and quite still, in a soft, shadowless light. ONE. NRO",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 290.28,
+   "t1": 294.91,
+   "art": "B36a",
+   "action": "IMAGINED. ELIZABETH, six months with child under her loose cream dress, stands in her door",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 294.91,
+   "t1": 299.54,
+   "art": "B36b",
+   "action": "Medium view of GABRIEL, one hand pointing away to the left toward far places, telling good",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 299.54,
+   "t1": 303.2,
+   "art": "B37a",
+   "action": "An old, bare, dry almond branch that has broken into white blossom, close against a clear ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 303.2,
+   "t1": 306.74,
+   "art": "B38a",
+   "action": "NROOM: MARY, kneels upright with bowed head and both open hands held low before her, givin",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 306.74,
+   "t1": 310.29,
+   "art": "B38b",
+   "action": "Close view, head and shoulders, of MARY, quietly certain, saying yes. ONE. NROOMBG. NOHALO",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 310.29,
+   "t1": 313.83,
+   "art": "B38c",
+   "action": "NROOM, now only in ordinary daylight from the open door: MARY, stands alone in the middle ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 313.83,
+   "t1": 320.33,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "REF-JESUS": 3,
   "REF-MARY": 3,
@@ -1872,7 +2351,18 @@
   "B19b": 2,
   "B34a": 3
  },
- "cues": [],
+ "cues": {
+  "tension": [
+   88.11,
+   93.39
+  ],
+  "swell": [
+   251.4,
+   266.24
+  ],
+  "strike": null,
+  "resolve": 303.2
+ },
  "card_title": "The Word Became Flesh",
  "card_notes": [
   "Every spoken word is Scripture: John 1:1–5 and Luke 1:5–38.",
