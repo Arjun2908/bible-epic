@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Builds episodes/s09e02c/episode.json (Acts 11). Run from the repo root. REBUILD before generating: SAUL_T is read from s09e02a (word for word) as soon as that file exists."""
+"""Builds episodes/s09e02c/episode.json (Acts 11). Run from the repo root. REBUILD before generating: SAUL_T is read from s09e01e (word for word) as soon as that file exists."""
 import sys; sys.path.insert(0, 'pipeline')
 from author import *
 ID = 's09e02c'; a = L('s08e01a'); b = L('s08e02b'); m = L('s08e05b'); s1 = L('s09e01a'); s2 = L('s09e01b')
 C = {'PETER': b['characters']['PETER'], 'JOHN_Z': b['characters']['JOHN_Z'], 'JAMES_B': s1['characters']['JAMES_B'], 'BARNABAS': s2['characters']['BARNABAS']}
-try: C['SAUL_T'] = L('s09e02a')['characters']['SAUL_T']
+try: C['SAUL_T'] = L('s09e01e')['characters']['SAUL_T']
 except (OSError, KeyError):
-    C['SAUL_T'] = {"name": "Saul of Tarsus", "ref": "refs/REF-SAUL-TARSUS.jpg", "voice": "", "desc": "Saul of Tarsus"}; print('WARNING: s09e02a has no SAUL_T yet: rebuild before generating')
+    C['SAUL_T'] = {"name": "Saul of Tarsus", "ref": "refs/REF-SAUL-TARSUS.jpg", "voice": "", "desc": "Saul of Tarsus"}; print('WARNING: s09e01e has no SAUL_T yet: rebuild before generating')
 C['AGABUS'] = {"name": "Agabus", "ref": "refs/REF-AGABUS.jpg", "voice": "bm_daniel",
   "desc": "Agabus the prophet, a Judean Jewish man of about fifty-five, small, wiry and weather-beaten, with olive-brown skin, a thin, sharp, deeply lined face with a hooked nose and large, burning dark eyes under heavy grey brows, a bald crown with a fringe of long, thin grey hair and a thin, forked grey beard, in an ankle-length tunic of coarse, dark-brown wool with a wide plain leather belt, a short, faded slate-grey mantle and worn leather sandals"}
 B = {k: a['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'NOPEOPLE', 'NOHALO', 'SHEETBG', 'IMAGINED', 'NOWRITE']}
 B.update({k: m['blocks'][k] for k in ['EMPTY', 'FOUR', 'GRAVE']}); B.update({k: s2['blocks'][k] for k in ['ROOM', 'RBG', 'BELIEVERS']}); B['STREET'] = s1['blocks']['STREET']
 B.update({
  "CIRC": "believers of Jerusalem who hold strictly to the law of Moses: bearded Jewish men between forty and seventy with olive-brown skin, in ankle-length tunics of brown, charcoal and dark green wool with long tasselled mantles and wound head cloths, all with empty hands",
- "SIX": "six plain Jewish men from Joppa, between twenty-five and fifty, with short dark beards, in knee-length tunics of six different colours: brown, grey, ochre, dull green, dull red and dark blue",
+ "SIX": L('s09e02b')['blocks']['SIXJ'],
  "ANTIOCH": "Antioch in Syria in the first century, a great city of pale stone houses with flat and red-tiled roofs spread along a broad, quiet green river at the foot of a long, steep, bare mountain, with one long, straight main street lined with plain round columns; no domes, no minarets, no church, no crosses",
  "ASTREET": "a broad, paved street in Antioch lined with plain, round, pale stone columns under a flat roof, in clear daylight; no statues, no writing, no signs",
  "ABG": "Behind there are only plain, round, pale stone columns in daylight, out of focus: no statues, no writing",
@@ -114,9 +114,10 @@ NOTES = {
 }
 finish(ID, "First Called Christians", "Acts 11", C, B, VO, [k + ': ' + v for k, v in NOTES.items()],
        ["Every spoken word is Scripture: Acts 11, complete.", "The imagery is artistic interpretation."], a['style'])
-# Pictures borrowed from other units (the generator ignores this key). "art" is filled in when that unit has chosen its pictures.
+# Pictures borrowed from other units (the generator ignores this key).
+ART = {'(Acts 10:11)': 'A11a', '(10:12)': 'A12a', '(10:13-14)': 'A13a', '(10:16)': 'A16a', '(10:17-21)': 'A18a', '(10:23-25)': 'A27a', '(10:3, 30)': 'A30b', '(10:44)': 'A44a', '(2:3)': 'B03c', '(1:5)': 'A04a', 'John baptizes in the Jordan': 'A11a', 'Stephen before his accusers': 'N51a'}
 P = f'episodes/{ID}/episode.json'; ep = json.load(open(P))
-ep['borrowed'] = [{"unit": u, "art": "", "shows": w, "beat": f"bact11_{v:02d}"} for u, w, v in [
+ep['borrowed'] = [{"unit": u, "art": next(a for k, a in ART.items() if k in w), "shows": w, "beat": f"bact11_{v:02d}"} for u, w, v in [
  ("s09e02b", "the great sheet let down by its four corners (Acts 10:11)", 5), ("s09e02b", "the animals in the sheet (10:12)", 6), ("s09e02b", "Peter on the roof hears the voice (10:13-14)", 7),
  ("s09e02b", "the sheet taken back up (10:16)", 10), ("s09e02b", "the three men at the gate (10:17-21)", 11), ("s09e02b", "Peter and the brothers enter the house (10:23-25)", 12), ("s09e02b", "the angel before Cornelius (10:3, 30)", 13),
  ("s09e02b", "the Spirit falls on the household (10:44)", 15), ("s09e01a", "the upper room at Pentecost (2:3)", 15), ("s08e08c", "the risen Jesus speaks of the baptism with the Spirit (1:5)", 16), ("s08e02a", "John baptizes in the Jordan", 16), ("s09e01e", "Stephen before his accusers", 19)]]
