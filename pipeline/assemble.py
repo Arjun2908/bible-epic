@@ -138,6 +138,7 @@ def main():
     media = os.path.join(ROOT, 'out', ep['id']); tl = json.load(open(media + '/narr/timeline.json'))
     caps = captions(ep, tl); sel = ep.get('selects', {}); shots = ep['shots']; total = shots[-1]['t1']
     clip_of = {c['from']: f"{media}/clips/{c['id']}.mp4" for c in ep.get('clips', [])}
+    cut = {c['from']: c['cut'] for c in ep.get('clips', []) if c.get('cut')}      # "cut": 4 = only the first 4 seconds of this clip are good; a longer shot falls back to the painting
     tmp = outfile.replace('.mp4', '.silent.mp4')
     enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
@@ -157,7 +158,7 @@ def main():
             if art not in clips and p and os.path.exists(p) and os.path.getsize(p) > 10000: clips[art] = Clip(p); used[art] = 0.0
         a, b = move_for(sh['motion'], use); dur = (n1 - n0) / FPS
         if art in clips:      # keep playing the clip across repeat uses while enough of it is left
-            left = clips[art].n / clips[art].fps - used[art]
+            left = min(clips[art].n / clips[art].fps, cut.get(art, 1e9)) - used[art]
             if left >= 0.72 * dur: clip = clips[art]; off = used[art]; speed = min(1.0, max(left / dur, 0.72)); used[art] += dur * speed
         report.append(f"{sh['t0']:6.1f}-{sh['t1']:6.1f} {art:4s} {'clip' if clip else 'still'}")
         for n in range(n0, n1):

@@ -3,8 +3,9 @@
 usage: autoshots.py EPISODE.json     (needs out/<id>/narr/timeline.json from narrate.py; run the gate afterwards)
 Reads episodes/<id>/layout.json:
   "letters": {"A": "bmat18_", "D": "bluk9_"}   a still id is letter(s) + verse number + letter (A03b); it goes under beat bmat18_03
-  "beat_of": {"A01b": "bmat18_02"}             exceptions, or the whole mapping for ids that do not carry the verse
+  "beat_of": {"A01b": "bmat18_02"}             exceptions, or the whole mapping for ids that do not carry the verse (stills with a "verses" field, as in season 1, need neither)
   "weight": {"E30b": 0.7}                      relative screen time inside its beat (default 1)
+  "cut": {"A58a": 4}                           only the first 4 seconds of this still's clip are good (assemble.py then uses at most those, or the painting)
   "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids, turned into the start times of their shots
 Rules: every still is used once, in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture."""
 import json, os, re, sys
@@ -16,6 +17,9 @@ for s in ep['stills']:
     i = s['id']
     if s.get('tag') == 'REF' or i.startswith('REF-'): continue
     b = lay.get('beat_of', {}).get(i)
+    if not b and s.get('verses') and not lay.get('letters'):                      # '4:12', 'v14-15', '5:3-5': the beat that holds the first verse named
+        m = re.match(r'(?:(\d+):|v)?(\d+)', str(s['verses'])); ch, v = m[1] and int(m[1]), int(m[2])
+        b = next((x['id'] for x in ep['beats'] if (ch is None or x['ref']['ch'] == ch) and x['ref']['v'][0] <= v <= x['ref']['v'][1]), None); assert b, ('no beat for still', i, s['verses'])
     if not b:
         m = re.fullmatch(r'([A-Z]+)(\d+)([a-z]?)', i); assert m and m[1] in lay['letters'], ('no beat for still', i)
         b = f"{lay['letters'][m[1]]}{int(m[2]):02d}"
@@ -37,6 +41,9 @@ for t0, t1, ids in groups:
             shots.append({"t0": round(t, 2), "t1": round(t + p, 2), "art": i, "action": re.sub(r'[{}]', '', prompt[i])[:90], "motion": 'slow push-in' if n == 0 else 'slow push-in, crop'}); t += p
 for a, b in zip(shots, shots[1:]): b['t0'] = a['t1']
 end = shots[-1]['t1']; shots.append({"t0": end, "t1": round(end + END, 2), "art": "END", "action": "End card", "motion": "fade"})
+for c in ep.get('clips', []):
+    c.pop('cut', None)
+    if c['from'] in lay.get('cut', {}): c['cut'] = lay['cut'][c['from']]
 ep['shots'] = shots; c = lay.get('cues', {}); T = lambda v: [at[x] for x in v] if isinstance(v, list) else at[v]
 ep['cues'] = {k: T(v) for k, v in c.items()}
 json.dump(ep, open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
