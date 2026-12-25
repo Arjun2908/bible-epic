@@ -25,7 +25,7 @@ B.update({
  "REMEMBER": "Remembered from long ago, in soft light, with the edges of the picture fading into haze",
  "STANDER": "a dignified Israelite landowner of the old days with a dark beard in a plain wool tunic and mantle",
 })
-VO = {"BO": C['BOAZ'].get('voice') or 'am_onyx', "KR": "am_liam", "EL": "bm_daniel", "WO": "bf_emma"}
+VO = {"BO": C['BOAZ'].get('voice') or 'am_onyx', "KR": "am_liam", "EL": "bm_daniel", "WO": "bf_alice"}
 R_ = 'RUT'
 SP = {(R_, 4, 1): 'BO', (R_, 4, 2): 'BO', (R_, 4, 3): 'BO', (R_, 4, 4): ['BO', 'KR'], (R_, 4, 5): 'BO', (R_, 4, 6): 'KR', (R_, 4, 8): 'KR', (R_, 4, 9): 'BO', (R_, 4, 10): 'BO', (R_, 4, 11): 'EL', (R_, 4, 12): 'EL', (R_, 4, 14): 'WO', (R_, 4, 15): 'WO', (R_, 4, 17): 'WO'}
 n = beats([(R_, 4, 1, 22)], SP)
