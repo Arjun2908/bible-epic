@@ -3,7 +3,7 @@
 import sys; sys.path.insert(0, 'pipeline')
 import author; from author import *
 ID = 's10e01d'; r = L('s10e01a'); q = L('s10e01b')
-C = {'JOHN_OLD': r['characters']['JOHN_OLD'], 'JESUS_R': r['characters']['JESUS_R']}
+C = {'JOHN_OLD': r['characters']['JOHN_OLD'], 'JESUS_R': r['characters']['JESUS_R'], 'LAMB': q['characters']['LAMB']}
 C['BABYLON'] = {"name": "the woman called Babylon", "ref": "refs/REF-BABYLON-WOMAN.jpg", "voice": "",
   "desc": "a proud, splendid, cold woman of about forty-five with olive skin, a long, hard, handsome face with arched black brows and heavy-lidded dark eyes, black hair pinned up high under a net of gold threads, a broad, plain golden band across her forehead, wearing a high-necked, long-sleeved, floor-length dress of deep purple under a heavy scarlet mantle, both covered with gold ornaments, big precious stones and long strings of pearls, and holding a large golden goblet in her right hand"}
 C['SBEAST'] = {"name": "the scarlet beast", "ref": "refs/REF-SCARLET-BEAST.jpg", "voice": "",

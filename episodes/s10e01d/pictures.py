@@ -10,7 +10,7 @@ S('A01b', "{JOHN_OLD}, stands on bare grey rock and looks up, one hand before hi
   "He stands still and looks up; he breathes slowly. Exactly one man. His lips stay closed." + EYES + FR)
 P('A02a', "{EMPTY}. An endless, perfectly flat sea like clear glass, in whose depth a red-golden fire glows and flickers; above it a wide, calm, white-golden brightness. {FORMLESS}. No waves. Very wide view.")
 S('A02b', "On the edge of a flat, transparent sea like glass with a red-golden glow in it stands a long row of {PEOPLEW}, {ROBESW}, each with one small, plain wooden harp in the arms, upright and free. {NOHALO}. {NOWRITE}. Wide view.",
-  "They stand still on the shore and hold their harps; two of them move their fingers a little over the strings. The sea is a still painting." + FR)
+  "They stand still and hold their harps; two of them move their fingers a little over the strings. The sea is a still painting." + FR)
 S('A03a', "Close view of three singers {ROBESW}: a grey-haired, dark-skinned woman, a young, red-haired man and an old, olive-skinned man, each with one small, plain wooden harp, singing with lifted faces, red-golden light from below. {THREE}. {NOHALO}. {GOLDBG}.",
   "The three sing softly, their lips barely open, and their fingers touch the strings a little. Exactly three people, exactly three harps." + EYES + FR)
 R(15, 3, 's03e02c', 'P01a')
@@ -18,7 +18,7 @@ P('A04a', "Seen from high above in clear morning light: over a wide, green land 
 S('A05a', "High in a dark-blue sky stands {TEMPLEH}; its tall doorway is wide open, and clear, golden light streams out of it. {NOPEOPLE}. {FORMLESS}. Wide view.",
   "Nothing moves but the pale cloud under the house, which drifts a very little." + KEEP + FR)
 S('A06a', "Out of the wide, bright doorway of a high, plain house of white-golden stone come {SEVENA}, one behind the other in one line toward the right, seen from the side, with folded hands. {NOWRITE}. Wide view.",
-  "The seven walk slowly and evenly toward the right, one behind the other. Exactly seven." + CLOSED + FR)
+  "The seven stand still in their line, their heads bowed, their hands folded; only their robes stir a very little. Exactly seven." + CLOSED + FR)
 P('A06b', "Close view from the neck to the waist: a long robe of clean, bright white linen in heavy folds, and over the chest a broad, plain golden sash. No face is seen. {ONE}. {NOWRITE}. {GOLDBG}.")
 S('A07a', "{LION}, stands on the left and holds out {BOWL}, in its two front paws to {AG7}, who stands on the right and takes it with both hands; a thin, dark-red smoke lies in the bowl. Exactly one creature and one angel. {SOLEMN}. {DARKV}. Medium view.",
   "The creature and the angel both hold the golden bowl from the first frame to the last. Exactly one creature and exactly one angel. The smoke stays in the bowl." + CLOSED + FR)
@@ -44,7 +44,7 @@ P('B07a', "{ALTAR}, stands alone before a high, golden, formless brightness; a t
 S('B08a', "High in a white-hot sky {AG7}, small and dark against the light, tips {BOWL}, toward a huge, glaring sun; below lies a yellow, scorched plain with cracked earth. {ONE}. Very wide view.",
   "The angel holds the tipped bowl still. The sun stays exactly as large and as bright as it is painted. Exactly one angel." + FR)
 S('B09a', "On a cracked, yellow plain under a glaring, white sky {EARTHLY}, about eight of them, crouch and hide under their cloaks from the heat, their faces streaming with sweat; one man among them stands, stretches his clenched fist to the sky and shouts. Medium-wide view.",
-  "The standing man keeps his fist lifted, his lips pressed together in anger; the others crouch still under their cloaks. No one falls." + FR)
+  "The standing man keeps his fist lifted, his mouth stays as it is painted; the others crouch still under their cloaks. No one falls." + FR)
 P('B10a', "In a black, vast hall stands one high, heavy, empty throne of dark iron and stone; from above {WRATH}, sinks down on it, and one torch after another has gone out. {NOPEOPLE}. {NOWRITE}. Wide view.")
 S('B10b', "Deep darkness in a street of a great city: {EARTHLY}, about ten of them, sit and crouch along a wall with their hands pressed to their mouths in anguish, lit only by a dull, grey gleam. {NOBLOOD}. Medium-wide view.",
   "They crouch still, their hands before their mouths; one rocks a very little. It stays dark." + FR)
@@ -158,7 +158,7 @@ S('D17b', "On the deck of a broad, wooden merchant ship on a calm sea {SAILORS},
   "The six stand still at the side of the ship and look toward the land. The sea is a flat, still painting. Exactly six men." + CLOSED + FR)
 P('D18a', "{EMPTY}. Seen from the sea: many broad, wooden merchant ships with furled, brown sails lie still on dark water, and behind them on the whole horizon a burning city sends one immense, black column of smoke into a red sky. Very wide view.")
 S('D19a', "Close view of two {SAILORS}, on their knees on a beach, dust on their hair and shoulders, their heads bowed in grief; one still holds a handful of dust above his head. {TWO}. {OBG}.",
-  "The two kneel still with bowed heads; the hand stays closed above the head. Exactly two men. No dust falls." + CLOSED + FR)
+  "The two kneel still with bowed heads; the hand stays closed above the head. Exactly two men. The thin dust is a still painting." + CLOSED + FR)
 S('D20a', "High in golden light {PEOPLEW}, {ROBESW}, about fifteen of them, embrace one another and lift their open hands for joy; among them stand grey-bearded prophets and apostles in white robes. {NOHALO}. {NOWRITE}. {GOLDBG}. Medium-wide view.",
   "They stand and hold one another, glad, each in his place, their hands lifted. The golden light stays as it is painted." + CLOSED + FR)
 S('D21a', "On a black cliff {ANGELH}, as tall as a tower, lifts one huge, round, grey millstone high above his head with both hands over a dark sea. {ONE}. Seen from the side. Wide view.",
