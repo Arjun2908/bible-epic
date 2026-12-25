@@ -1,0 +1,2552 @@
+{
+ "id": "s04e03b",
+ "title": "Eyes to See",
+ "passage": "Judges 16-18 (selected verses)",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. The land of Canaan in the time of the judges, more than three thousand years ago: where people are described they are Israelites or Canaanites of that time, fully dressed in simple garments of linen or wool; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "SAMSON": {
+   "name": "Samson",
+   "ref": "refs/REF-SAMSON.jpg",
+   "voice": "am_onyx 1",
+   "desc": "Samson, a young Israelite man of about twenty-five, not a giant but broad, powerful and restless, with warm brown skin, a wide, bold face with a flat, broad nose, thick black eyebrows and laughing dark-brown eyes, coal-black hair that has never been cut, all of it plaited tightly back from the forehead into exactly seven thick braids that hang down his back to his belt, and a full, wild, coal-black beard, wearing a knee-length short-sleeved tunic of rust-orange wool with a broad dark leather belt and leather sandals"
+  },
+  "DAGON": {
+   "name": "the statue of Dagon, which is a stone statue and not a living person,",
+   "ref": "refs/REF-DAGON.jpg",
+   "desc": "the statue of Dagon, a standing idol of pale grey stone a little taller than a man, in the shape of a broad-chested man with a long square curled beard, blank stone eyes, a tall rounded stone cap, a long straight fringed robe carved to the feet, and two thick forearms held out in front of him with open stone hands"
+  },
+  "SAMSON_M": {
+   "name": "Samson at about forty-five",
+   "ref": "refs/REF-SAMSON-MID.jpg",
+   "voice": "am_onyx 1",
+   "desc": "Samson, an Israelite man of about forty-five, not a giant but broad, powerful and heavy-shouldered, with warm brown skin, a wide, bold face with a flat, broad nose, thick black eyebrows and dark-brown eyes with lines round them, coal-black hair with a few grey strands that has never been cut, all of it plaited tightly back from the forehead into exactly seven thick braids that hang down his back to his belt, and a full, wild, coal-black beard with grey at the chin, wearing a knee-length short-sleeved tunic of rust-orange wool with a broad dark leather belt and leather sandals"
+  },
+  "SAMSON_B": {
+   "name": "Samson as a blind prisoner",
+   "ref": "refs/REF-SAMSON-BLIND.jpg",
+   "voice": "am_onyx 1",
+   "desc": "Samson as a prisoner, an Israelite man of about forty-five, not a giant but broad, powerful and heavy-shouldered, with warm brown skin, a wide, bold face with a flat, broad nose, thick black eyebrows, his head shorn, with only a very short, even stubble of black hair all over it and no braids, a full, unkempt black beard with grey at the chin, both eyes completely covered by one broad strip of plain grey linen cloth tied round his head, wearing a knee-length short-sleeved tunic of coarse, dirty grey sackcloth with a rope belt, barefoot, with a broad, dull bronze shackle round each ankle joined by a short bronze chain"
+  },
+  "DELILAH": {
+   "name": "Delilah",
+   "ref": "refs/REF-DELILAH.jpg",
+   "voice": "bf_isabella",
+   "desc": "Delilah, an unmistakably mature adult woman of about thirty-five with light olive skin, a broad, clever face with high, strong cheekbones, a firm jaw, a small, straight nose, fine lines at the corners of her mouth and long, watchful green-brown eyes, dark-brown hair pinned up in a heavy knot at the back of her head under a narrow headband of dark-green cloth, wearing an ankle-length, long-sleeved, high-necked dress of dark-green linen with a wide belt of woven ochre wool and one plain silver bracelet"
+  },
+  "MICAH": {
+   "name": "Micah of Ephraim",
+   "ref": "refs/REF-MICAH-EPHRAIM.jpg",
+   "voice": "am_liam",
+   "desc": "Micah of the hill country of Ephraim, a soft, well-fed Israelite landowner of about forty-five with olive-brown skin, a round face with a small mouth, a short, thick nose and anxious, shifting hazel eyes, thinning brown hair and a trimmed, rounded brown beard, wearing an ankle-length robe of mustard-yellow wool with a brown fringed sash"
+  },
+  "LEVITE_M": {
+   "name": "the young Levite",
+   "ref": "refs/REF-LEVITE-MICAH.jpg",
+   "voice": "am_puck",
+   "desc": "the young Levite from Bethlehem, a slim, grown Israelite man of about twenty-five with olive-brown skin, a narrow, handsome face with a long nose, arched dark brows and quick, ambitious dark eyes, short, wavy black hair and a thin, short black beard, wearing a knee-length tunic of plain cream wool with a broad dark-grey woven belt and leather sandals"
+  }
+ },
+ "blocks": {
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "NOPEOPLE": "No people and no human figures anywhere, not even small or far away",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "GRAVE": "Every face is serious, every mouth is closed, nobody smiles",
+  "HEBREWS": "Israelites: men with warm olive-brown skin, curly dark hair and full dark beards, in knee-length tunics of rough wool in undyed cream, brown and grey, and women in ankle-length long-sleeved wool dresses of dull red, brown and grey-blue with plain linen head scarves",
+  "HILLS": "the stony, brown and olive-green hill country of Canaan, with terraces, scattered oaks and deep, dry valleys",
+  "HILLBG": "Behind there are only pale limestone hills with olive trees, far off and out of focus: no buildings",
+  "VILL": "a small village of low, flat-roofed houses of rough fieldstone and mud plaster; no arches, no domes, no columns",
+  "NOWRITE": "No writing, no letters, no signs and no pictures on anything",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which one dense, even ring of short, stiff, upright reddish-brown feathers rises straight up all round the head like a tall brush with a flat top; no metal helmet, no crest, no plume, no loose long feathers; short-sleeved knee-length tunics of dull red or grey, plain brown leather corselets, long spears and round bronze shields",
+  "PRED": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which one dense, even ring of short, stiff, upright reddish-brown feathers rises straight up all round the head like a tall brush with a flat top; no metal helmet, no crest, no plume, no loose long feathers; short-sleeved knee-length tunics of dull red or grey and plain brown leather corselets",
+  "PCIV": "Philistine townspeople, light olive-skinned, clean-shaven men with short black hair and uncovered heads in knee-length tunics of cream and dull-red striped linen",
+  "NOGORE": "No blood, no wounds and no dead bodies anywhere",
+  "NIGHT": "It is deep night with a dark blue sky",
+  "ROOMBG": "Behind there is only one plain, dim mud-brick wall with nothing on it",
+  "LORDS": "the five rulers of the Philistines, five mature clean-shaven men with olive-brown skin and short dark or grey hair, each with a plain gold band round his head and an ankle-length robe with a fringed hem, side by side: from left to right the first in a crimson robe, the second in a deep-blue robe, the third in an ochre-yellow robe, the fourth in a dark-green robe and the fifth, grey-haired, in a cream robe",
+  "GAZA": "Gaza, a large Philistine town on the flat coastal plain: a thick, high wall of pale mud brick with one deep, square gateway under a straight wooden beam, behind it low, flat-roofed houses and a few palm trees; no domes, no arches, no towers",
+  "GDOORS": "the two tall, heavy wooden door leaves of a city gate, still fastened together side by side by one thick wooden bar, with the two thick, square wooden gateposts still attached at their outer edges",
+  "DROOM": "a dim, cool room with plain mud-brick walls, a woven mat and dark-red wool cushions on the earth floor and one small, flat, open clay lamp in a wall niche; no glass, no chairs, no curtain rods",
+  "SOREK": "the Valley of Sorek, a gentle green valley with vineyards and a dry stream bed between low, pale hills",
+  "LOOM": "a simple ground loom: two smooth wooden beams pegged down to the earth floor a few steps apart, with many tight cream-coloured wool threads stretched flat between them just above the floor and a piece of finished cream cloth at one end",
+  "PRISON": "a dark, low underground room with rough stone walls and one small, barred opening high up through which a little daylight falls",
+  "MILL": "a big, heavy hand mill of two round, rough grey stones one on the other, as high as a man's waist, with one long wooden bar fixed to the upper stone",
+  "TEMPLEG": "the huge, crowded temple of Dagon at Gaza: a wide, dim hall with plain pale plastered mud-brick walls and a flat roof of heavy wooden beams that rests on two thick, round, smooth wooden pillars standing close together in the middle on flat, round stone bases; no arches, no carved capitals, no marble",
+  "PFOLK": "Philistine men and women in a feasting crowd, light olive-skinned, the men clean-shaven with short black hair and uncovered heads in knee-length tunics of striped linen in cream, dull red and dark blue, the women with pinned-up black hair in ankle-length long-sleeved striped dresses",
+  "MHOUSE": "Micah's homestead in the hill country of Ephraim: a few low, flat-roofed houses of rough fieldstone round one yard with a plain, square gateway in a fieldstone wall, on a green hillside with oaks and olive trees; no arches, no domes, no columns",
+  "SHRINE": "a small, windowless room with plain fieldstone walls and one low stone shelf, lit by one small, flat, open clay lamp",
+  "IDOLS": "one carved wooden figure of a bull calf covered with silver, as long as a man's forearm, one cast silver figure of a standing bull calf of the same size and, beside them, a few small, crude clay figures no longer than a finger",
+  "MOTHER": "Micah's mother, a stout Israelite woman of about seventy with a heavy, wrinkled face, sharp dark eyes and white hair under a plain black linen head scarf, in an ankle-length dress of dull-red wool",
+  "FIVE": "five Danite scouts, five hardy, bearded Israelite men between thirty and fifty with olive-brown skin, side by side: the first in a brown tunic, the second in a grey one, the third in a dull-green one, the fourth in a rust-red one and the fifth, the oldest, grey-bearded, in a dark-blue one, each with a leather bag and a short bronze sword in a plain sheath at his belt",
+  "DANITES": "Danite fighting men, bearded Israelite men with olive-brown skin in knee-length wool tunics of brown, grey, dull green and rust with bronze-headed spears and round hide shields, without helmets and without armour",
+  "LAISH": "Laish, a peaceful unwalled town of low, flat-roofed white and tan houses among fruit trees beside a clear, wide stream in a broad green valley, with one great snow mountain behind it; no domes, no arches, no towers"
+ },
+ "voices": {
+  "SA": "am_onyx 1",
+  "DE": "bf_isabella",
+  "LO": "bm_fable -2",
+  "GZ": "am_echo -2",
+  "PE": "am_eric",
+  "MI": "am_liam",
+  "MM": "bf_alice -1",
+  "LV": "am_puck",
+  "DA": "am_fenrir -1",
+  "DB": "bm_daniel"
+ },
+ "beats": [
+  {
+   "id": "bjdg16_01",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "One day Samson went to Gaza, where he saw a prostitute and went in to spend the night with her."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_02",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the Gazites heard that Samson was there, they surrounded that place and lay in wait for him all night at the city gate. They were quiet throughout the night, saying,"
+    },
+    {
+     "sp": "GZ",
+     "text": "Let us wait until dawn; then we will kill him."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_03",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Samson lay there only until midnight, when he got up, took hold of the doors of the city gate and both gateposts, and pulled them out, bar and all. Then he put them on his shoulders and took them to the top of the mountain overlooking Hebron."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_04",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Some time later, Samson fell in love with a woman in the Valley of Sorek, whose name was Delilah."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_05",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The lords of the Philistines went to her and said,"
+    },
+    {
+     "sp": "LO",
+     "text": "Entice him and find out the source of his great strength and how we can overpower him to tie him up and subdue him. Then each one of us will give you eleven hundred shekels of silver."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_06",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Delilah said to Samson,"
+    },
+    {
+     "sp": "DE",
+     "text": "Please tell me the source of your great strength and how you can be tied up and subdued."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_07",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Samson told her,"
+    },
+    {
+     "sp": "SA",
+     "text": "If they tie me up with seven fresh bowstrings that have not been dried, I will become as weak as any other man."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_08",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the lords of the Philistines brought her seven fresh bowstrings that had not been dried, and she tied him up with them."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_09",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "While the men were hidden in her room, she called out,"
+    },
+    {
+     "sp": "DE",
+     "text": "Samson, the Philistines are here!"
+    },
+    {
+     "sp": "N",
+     "text": "But he snapped the bowstrings like a strand of yarn seared by a flame. So the source of his strength remained unknown."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_10",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Delilah said to Samson,"
+    },
+    {
+     "sp": "DE",
+     "text": "You have mocked me and lied to me! Now please tell me how you can be tied up."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_11",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He replied,"
+    },
+    {
+     "sp": "SA",
+     "text": "If they tie me up with new ropes that have never been used, I will become as weak as any other man."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_12",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Delilah took new ropes, tied him up with them, and called out,"
+    },
+    {
+     "sp": "DE",
+     "text": "Samson, the Philistines are here!"
+    },
+    {
+     "sp": "N",
+     "text": "But while the men were hidden in her room, he snapped the ropes off his arms like they were threads."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_13",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Delilah said to Samson,"
+    },
+    {
+     "sp": "DE",
+     "text": "You have mocked me and lied to me all along! Tell me how you can be tied up."
+    },
+    {
+     "sp": "N",
+     "text": "He told her,"
+    },
+    {
+     "sp": "SA",
+     "text": "If you weave the seven braids of my head into the web of a loom and tighten it with a pin, I will become as weak as any other man."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_14",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So while he slept, Delilah took the seven braids of his hair and wove them into the web."
+    },
+    {
+     "sp": "N",
+     "text": "Then she tightened it with a pin and called to him,"
+    },
+    {
+     "sp": "DE",
+     "text": "Samson, the Philistines are here!"
+    },
+    {
+     "sp": "N",
+     "text": "But he awoke from his sleep and pulled out the pin with the loom and the web."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_15",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DE",
+     "text": "How can you say, ‘I love you,’"
+    },
+    {
+     "sp": "N",
+     "text": "she asked,"
+    },
+    {
+     "sp": "DE",
+     "text": "when your heart is not with me? This is the third time you have mocked me and failed to reveal to me the source of your great strength!"
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_16",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Finally, after she had pressed him daily with her words and pleaded until he was sick to death,"
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_17",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Samson told her all that was in his heart:"
+    },
+    {
+     "sp": "SA",
+     "text": "My hair has never been cut, because I have been a Nazirite to God from my mother’s womb. If I am shaved, my strength will leave me, and I will become as weak as any other man."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_18",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Delilah realized that he had revealed to her all that was in his heart, she sent this message to the lords of the Philistines:"
+    },
+    {
+     "sp": "DE",
+     "text": "Come up once more, for he has revealed to me all that is in his heart."
+    },
+    {
+     "sp": "N",
+     "text": "Then the lords of the Philistines came to her, bringing the money in their hands."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_19",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And having lulled him to sleep on her lap, she called a man to shave off the seven braids of his head. In this way she began to subdue him, and his strength left him."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_20",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then she called out,"
+    },
+    {
+     "sp": "DE",
+     "text": "Samson, the Philistines are here!"
+    },
+    {
+     "sp": "N",
+     "text": "When Samson awoke from his sleep, he thought,"
+    },
+    {
+     "sp": "SA",
+     "text": "I will escape as I did before and shake myself free."
+    },
+    {
+     "sp": "N",
+     "text": "But he did not know that the LORD had departed from him."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_21",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the Philistines seized him, gouged out his eyes, and brought him down to Gaza, where he was bound with bronze shackles and forced to grind grain in the prison."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_22",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "However, the hair of his head began to grow back after it had been shaved."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_23",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the lords of the Philistines gathered together to offer a great sacrifice to their god Dagon. They rejoiced and said,"
+    },
+    {
+     "sp": "LO",
+     "text": "Our god has delivered Samson our enemy into our hands."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_24",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when the people saw him, they praised their god, saying:"
+    },
+    {
+     "sp": "PE",
+     "text": "Our god has delivered into our hands our enemy who destroyed our land and multiplied our dead."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_25",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And while their hearts were merry, they said,"
+    },
+    {
+     "sp": "PE",
+     "text": "Call for Samson to entertain us."
+    },
+    {
+     "sp": "N",
+     "text": "So they called Samson out of the prison to entertain them. And they stationed him between the pillars."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_26",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Samson said to the servant who held his hand,"
+    },
+    {
+     "sp": "SA",
+     "text": "Lead me where I can feel the pillars supporting the temple, so I can lean against them."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_27",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the temple was full of men and women; all the lords of the Philistines were there, and about three thousand men and women were on the roof watching Samson entertain them."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_28",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Samson called out to the LORD:"
+    },
+    {
+     "sp": "SA",
+     "text": "O Lord GOD, please remember me. Strengthen me, O God, just once more, so that with one vengeful blow I may pay back the Philistines for my two eyes."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_29",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Samson reached out for the two central pillars supporting the temple. Bracing himself against them with his right hand on one pillar and his left hand on the other,"
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_30",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Samson said,"
+    },
+    {
+     "sp": "SA",
+     "text": "Let me die with the Philistines."
+    },
+    {
+     "sp": "N",
+     "text": "Then he pushed with all his might, and the temple fell on the lords and all the people in it. So in his death he killed more than he had killed in his life."
+    }
+   ]
+  },
+  {
+   "id": "bjdg16_31",
+   "ref": {
+    "book": "JDG",
+    "ch": 16,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Samson’s brothers and his father’s family came down, carried him back, and buried him between Zorah and Eshtaol in the tomb of his father Manoah. And he had judged Israel twenty years."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_01",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now a man named Micah from the hill country of Ephraim"
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_02",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "said to his mother,"
+    },
+    {
+     "sp": "MI",
+     "text": "The eleven hundred shekels of silver that were taken from you and about which I heard you utter a curse—I have the silver here with me; I took it."
+    },
+    {
+     "sp": "N",
+     "text": "Then his mother said,"
+    },
+    {
+     "sp": "MM",
+     "text": "Blessed be my son by the LORD!"
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_03",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when he had returned the eleven hundred shekels of silver to his mother, she said,"
+    },
+    {
+     "sp": "MM",
+     "text": "I wholly dedicate the silver to the LORD for my son’s benefit, to make a graven image and a molten idol. Therefore I will now return it to you."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_04",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So he returned the silver to his mother, and she took two hundred shekels of silver and gave them to a silversmith, who made them into a graven image and a molten idol. And they were placed in the house of Micah."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_05",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now this man Micah had a shrine, and he made an ephod and some household idols, and ordained one of his sons as his priest."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_06",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In those days there was no king in Israel; everyone did what was right in his own eyes."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_07",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And there was a young Levite from Bethlehem in Judah who had been residing within the clan of Judah."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_09",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MI",
+     "text": "Where are you from?"
+    },
+    {
+     "sp": "N",
+     "text": "Micah asked him."
+    },
+    {
+     "sp": "LV",
+     "text": "I am a Levite from Bethlehem in Judah,"
+    },
+    {
+     "sp": "N",
+     "text": "he replied,"
+    },
+    {
+     "sp": "LV",
+     "text": "and I am on my way to settle wherever I can find a place."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_10",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MI",
+     "text": "Stay with me,"
+    },
+    {
+     "sp": "N",
+     "text": "Micah said to him,"
+    },
+    {
+     "sp": "MI",
+     "text": "and be my father and priest, and I will give you ten shekels of silver per year, a suit of clothes, and your provisions."
+    },
+    {
+     "sp": "N",
+     "text": "So the Levite went in"
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_12",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Micah ordained the Levite, and the young man became his priest and lived in his house."
+    }
+   ]
+  },
+  {
+   "id": "bjdg17_13",
+   "ref": {
+    "book": "JDG",
+    "ch": 17,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Micah said,"
+    },
+    {
+     "sp": "MI",
+     "text": "Now I know that the LORD will be good to me, because a Levite has become my priest."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_01",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In those days there was no king in Israel, and the tribe of the Danites was looking for territory to occupy. For up to that time they had not come into an inheritance among the tribes of Israel."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_02",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the Danites sent out five men from their clans, men of valor from Zorah and Eshtaol, to spy out the land and explore it."
+    },
+    {
+     "sp": "DB",
+     "text": "Go and explore the land,"
+    },
+    {
+     "sp": "N",
+     "text": "they told them. The men entered the hill country of Ephraim and came to the house of Micah, where they spent the night."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_05",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then they said to him,"
+    },
+    {
+     "sp": "DA",
+     "text": "Please inquire of God to determine whether we will have a successful journey."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_06",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the priest told them,"
+    },
+    {
+     "sp": "LV",
+     "text": "Go in peace. The LORD is watching over your journey."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_07",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the five men departed and came to Laish, where they saw that the people were living securely, like the Sidonians, tranquil and unsuspecting. There was nothing lacking in the land and no oppressive ruler. And they were far away from the Sidonians and had no alliance with anyone."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_08",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the men returned to Zorah and Eshtaol, their brothers asked them,"
+    },
+    {
+     "sp": "DB",
+     "text": "What did you find?"
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_09",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They answered,"
+    },
+    {
+     "sp": "DA",
+     "text": "Come on, let us go up against them, for we have seen the land, and it is very good. Why would you fail to act? Do not hesitate to go there and take possession of the land!"
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_10",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "When you enter, you will come to an unsuspecting people and a spacious land, for God has delivered it into your hand. It is a place where nothing on earth is lacking."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_11",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So six hundred Danites departed from Zorah and Eshtaol, armed with weapons of war."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_13",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And from there they traveled to the hill country of Ephraim and came to Micah’s house."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_14",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the five men who had gone to spy out the land of Laish said to their brothers,"
+    },
+    {
+     "sp": "DA",
+     "text": "Did you know that one of these houses has an ephod, household gods, a graven image, and a molten idol? Now think about what you should do."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_18",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When they entered Micah’s house and took the graven image, the ephod, the household idols, and the molten idol, the priest said to them,"
+    },
+    {
+     "sp": "LV",
+     "text": "What are you doing?"
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_19",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "Be quiet,"
+    },
+    {
+     "sp": "N",
+     "text": "they told him."
+    },
+    {
+     "sp": "DA",
+     "text": "Put your hand over your mouth and come with us and be a father and a priest to us. Is it better for you to be a priest for the house of one person or a priest for a tribe and family in Israel?"
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_20",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the priest was glad and took the ephod, the household idols, and the graven image, and went with the people."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_22",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After they were some distance from Micah’s house, the men in the houses near Micah’s house mobilized and overtook the Danites."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_23",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When they called out after them, the Danites turned to face them and said to Micah,"
+    },
+    {
+     "sp": "DA",
+     "text": "What is the matter with you that you have called out such a company?"
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_24",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He replied,"
+    },
+    {
+     "sp": "MI",
+     "text": "You took the gods I had made, and my priest, and went away. What else do I have? How can you say to me, ‘What is the matter with you?’"
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_26",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the Danites went on their way, and Micah turned to go back home, because he saw that they were too strong for him."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_27",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After they had taken Micah’s idols and his priest, they went to Laish, to a tranquil and unsuspecting people, and they struck them with their swords and burned down the city."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_30",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The Danites set up idols for themselves, and Jonathan son of Gershom, the son of Moses, and his sons were priests for the tribe of Dan until the day of the captivity of the land."
+    }
+   ]
+  },
+  {
+   "id": "bjdg18_31",
+   "ref": {
+    "book": "JDG",
+    "ch": 18,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they set up for themselves Micah’s graven image, and it was there the whole time the house of God was in Shiloh."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-SAMSON-MID",
+   "tag": "REF",
+   "refs": [
+    "SAMSON"
+   ],
+   "prompt": "Character reference sheet of {SAMSON_M}, twenty years after the attached portrait: a clearly middle-aged man now, heavier, with deep lines on his forehead and round his eyes and a few grey strands in his beard and braids. On the left the whole figure from the hair of the head down to the feet stands completely inside the picture, on the right a head-and-shoulders portrait of the same person. {SHEETBG}."
+  },
+  {
+   "id": "REF-SAMSON-BLIND",
+   "tag": "REF",
+   "refs": [
+    "SAMSON"
+   ],
+   "prompt": "Character reference sheet of {SAMSON_B}, more than twenty years after the attached portrait: his long braids are gone, his head is shorn to a short stubble and the grey linen cloth hides both eyes completely. On the left the whole figure from the hair of the head down to the feet stands completely inside the picture, on the right a head-and-shoulders portrait of the same person. {SHEETBG}."
+  },
+  {
+   "id": "REF-DELILAH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {DELILAH}, standing, her hands folded, her lips closed. On the left the whole figure from the hair of the head down to the feet stands completely inside the picture, on the right a head-and-shoulders portrait of the same person. {SHEETBG}."
+  },
+  {
+   "id": "REF-MICAH-EPHRAIM",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {MICAH}, standing, his lips closed. On the left the whole figure from the hair of the head down to the feet stands completely inside the picture, on the right a head-and-shoulders portrait of the same person. {SHEETBG}."
+  },
+  {
+   "id": "REF-LEVITE-MICAH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {LEVITE_M}, standing, his lips closed. On the left the whole figure from the hair of the head down to the feet stands completely inside the picture, on the right a head-and-shoulders portrait of the same person. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "Evening: {SAMSON_M}, seen from behind, walks alone up the road toward {GAZA}, its gate standing open. {ONE}. Wide view."
+  },
+  {
+   "id": "A01b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Dusk in a narrow earth lane between plain mud-brick houses: a door stands half open and warm lamplight falls on the ground; the long shadow of a broad man lies on the threshold. {NOPEOPLE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NIGHT}. Inside a deep, dark square gateway about ten {PCIV}, crouch silently along both walls with clubs and short bronze swords, one with a finger on his lips. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "A02b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{NIGHT}. Seen from the top of a mud-brick wall: the shut, barred gate of a town, and before it, in the shadows, sleeping and waiting men, a half moon over flat roofs. No face is seen. Wide view."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "{NIGHT}. {SAMSON_M}, stands with his legs planted wide in a square gateway and grips a tall wooden gatepost with both arms; the earth breaks open round its foot, dust and bits of mud brick fall. {ONE}. {NOGORE}. Medium view, from slightly below."
+  },
+  {
+   "id": "A03b",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "{NIGHT}. Seen from the side: {SAMSON_M}, walks bent up a stony hill path and carries on his back and shoulders {GDOORS}, far bigger than himself. {ONE}. Moonlight. Wide view."
+  },
+  {
+   "id": "A03c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Dawn on a bare mountain top: {GDOORS}, lean upright against the rock like a gate to nowhere, and far below lies a wide land of blue hills. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M",
+    "DELILAH"
+   ],
+   "prompt": "{SOREK}, in soft evening light. In front, {SAMSON_M}, on the left, and {DELILAH}, on the right, sit on a low vineyard wall a hand's breadth apart; he looks at her, she looks out over the valley. {TWO}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [
+    "DELILAH"
+   ],
+   "prompt": "In {DROOM}: {LORDS}, stand close together before {DELILAH}, who sits on a cushion and looks up at them. Exactly six people. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "A05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a man's hand with a crimson sleeve pours small, rough, broken lumps of raw silver, uneven like pebbles, from a leather bag into a growing heap on a wooden board. {HANDS}: exactly one hand. {NOWRITE}. No coins."
+  },
+  {
+   "id": "A05c",
+   "tag": "T",
+   "refs": [
+    "DELILAH"
+   ],
+   "prompt": "Close view of {DELILAH}, whose eyes rest on something shining outside the picture, weighing it, silver light on her cheek. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [
+    "DELILAH",
+    "SAMSON_M"
+   ],
+   "prompt": "In {DROOM}: {DELILAH}, on the left leans toward {SAMSON_M}, on the right, one hand laid on his bare forearm, and asks him something in a low voice. Both sit on the mat, fully dressed. {TWO}. Medium view."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "Close view of {SAMSON_M}, telling a tale with a sly, amused look, one brow raised, his lips closed. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "A08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a woman's hands with dark-green sleeves wind long, thin, moist, pale bowstrings of gut round two strong, crossed wrists. {HANDS}: exactly four hands. {NOGORE}."
+  },
+  {
+   "id": "A09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {DROOM}: behind a dark hanging cloth in the corner three {PRED}, stand hidden in the shadow, crowded together, watching. {THREE}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A09b",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "{SAMSON_M}, has sprung up from the mat and throws his arms apart; round his wrists thin, scorched strings snap and curl away like burnt yarn. {ONE}. {NOGORE}. In {DROOM}. Medium view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "DELILAH"
+   ],
+   "prompt": "Close view of {DELILAH}, reproachful, her brows drawn together, looking to the right. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M",
+    "DELILAH"
+   ],
+   "prompt": "{SAMSON_M}, half lying on dark-red cushions, his head propped on his hand, answers calmly without looking at her, while {DELILAH}, stands beside him with folded arms. {TWO}. In {DROOM}. Medium view."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "Close view: {SAMSON_M}, stands with thick, new, pale-yellow ropes wound many times round his arms and chest, and with one jerk of his shoulders the ropes burst and their ends fly loose. {ONE}. {NOGORE}. {ROOMBG}. Medium-close view."
+  },
+  {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [
+    "DELILAH",
+    "SAMSON_M"
+   ],
+   "prompt": "{DELILAH}, stands with her back half turned to {SAMSON_M}, who sits on the mat behind her and looks up at her, wavering. {TWO}. In {DROOM}. Medium view."
+  },
+  {
+   "id": "A13b",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "Close view of {SAMSON_M}, one of his own long black braids lying across his open palm; he looks at it thoughtfully. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "A14a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M",
+    "DELILAH"
+   ],
+   "prompt": "Seen from above: {SAMSON_M}, lies asleep on his back on a mat, his seven long black braids spread out behind his head and woven into the tight threads of {LOOM}; {DELILAH}, kneels beside the loom, a wooden pin in her hand. {TWO}. Dim lamplight. Medium view."
+  },
+  {
+   "id": "A14b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a woman's hands draw a thick black braid of hair through tight, cream-coloured wool threads on a wooden loom. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "A14c",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "{SAMSON_M}, starts up from the floor, and behind him his braids drag with them a torn web of cream cloth and one broken wooden loom beam. {ONE}. {NOGORE}. In {DROOM}. Medium-wide view."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [
+    "DELILAH"
+   ],
+   "prompt": "Close view of {DELILAH}, speaking with wounded tenderness, one hand on her own heart, but her eyes watchful. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M",
+    "DELILAH"
+   ],
+   "prompt": "Many days: by grey morning light {SAMSON_M}, sits bent on the edge of the mat, his face in both hands, and {DELILAH}, stands behind him and talks down at him. {TWO}. In {DROOM}. Medium view."
+  },
+  {
+   "id": "A17a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M"
+   ],
+   "prompt": "Close view of {SAMSON_M}, weary and defenceless, telling the truth at last, both hands at the roots of his long braids, his eyes lowered. {ONE}. {ROOMBG}. {NOHALO}."
+  },
+  {
+   "id": "A17b",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Painted as a memory in soft morning light: a small Israelite boy of about six with seven thin, long black braids runs through high grass before a low fieldstone house. {ONE}. {HILLBG}. Medium-wide view."
+  },
+  {
+   "id": "A18a",
+   "tag": "T",
+   "refs": [
+    "DELILAH"
+   ],
+   "prompt": "{NIGHT}. At the half-open door of a mud-brick house {DELILAH}, whispers to a young, clean-shaven Philistine messenger in a short grey tunic and points down the road. {TWO}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A18b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the grey light before dawn {LORDS}, come one behind the other along a vineyard path, each with a heavy leather bag in his hands. Exactly five men. {GRAVE}. Medium-wide view, from the side."
+  },
+  {
+   "id": "A19a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_M",
+    "DELILAH"
+   ],
+   "prompt": "{SAMSON_M}, fully dressed, sleeps like a child on the mat, his head on the lap of {DELILAH}, who sits upright and very still and beckons with one hand to someone outside the picture. {TWO}. In {DROOM}. Medium view."
+  },
+  {
+   "id": "A19b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a man's hand holds a small, plain bronze knife against a thick, black braid of hair, already half cut through; a few loose strands. {HANDS}: exactly two hands. {NOGORE}. No scissors."
+  },
+  {
+   "id": "A19c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view from above: seven thick, black, cut-off braids of hair lie on an earth floor in dim lamplight, one beside the other. Exactly seven braids. {NOPEOPLE}. {NOGORE}."
+  },
+  {
+   "id": "A20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A broad, middle-aged man with a roughly shorn, black-stubbled head and a black beard with grey at the chin, in a rust-orange tunic, sits up from the mat and feels with one hand for his hair, which is gone, his eyes wide open with dismay. {ONE}. In {DROOM}. {NOGORE}. Medium view."
+  },
+  {
+   "id": "A20b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "An empty, dark room; on the earth floor the cut threads of a rope and one black braid, and through the open door falls a hard, grey dawn light. {NOPEOPLE}. Medium-wide view."
+  },
+  {
+   "id": "A21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: {PHIL}, six of them, drag a broad man in a rust-orange tunic with a shorn head, his arms bound behind his back, out through a doorway into the glaring light. {NOGORE}. Medium-wide view."
+  },
+  {
+   "id": "A21b",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "{SAMSON_B}, stumbles along a dusty road at the end of a rope behind a Philistine rider on a brown horse; far ahead lies {GAZA}. {NOGORE}. Seen from the side. Wide view."
+  },
+  {
+   "id": "A21c",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "In {PRISON}: {SAMSON_B}, pushes with his chest and both arms against the long wooden bar of {MILL}, and turns the stone. {ONE}. {NOGORE}. Medium-wide view."
+  },
+  {
+   "id": "A21d",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two bare feet with broad bronze shackles and a short bronze chain on a stone floor strewn with spilt grain and flour. {HANDS}: no hands, only two feet and shins. {NOGORE}."
+  },
+  {
+   "id": "A22a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "Close view of {SAMSON_B}, sitting on the floor against a stone wall in a thin ray of daylight, one hand on the short, dense black stubble of hair on his head. {ONE}. {NOHALO}. {NOGORE}."
+  },
+  {
+   "id": "A23a",
+   "tag": "T",
+   "refs": [
+    "DAGON"
+   ],
+   "prompt": "Inside a great dim hall {LORDS}, stand before {DAGON}, and lift clay cups of wine toward the statue; smoke rises from a fire bowl. Exactly five living men. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "A24a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {TEMPLEG}: a dense crowd of {PFOLK}, with garlands and cups cheers and points toward something outside the picture. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "A25a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "In {TEMPLEG}: a boy of about twelve in a white tunic leads {SAMSON_B}, by the hand through the laughing crowd of {PFOLK}. {NOGORE}. Medium-wide view."
+  },
+  {
+   "id": "A25b",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "{SAMSON_B}, stands alone, his head bowed, between two thick, round, smooth wooden pillars, and all round him, dimly, the mocking faces of {PFOLK}. {NOGORE}. Medium view."
+  },
+  {
+   "id": "A26a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "Close view: {SAMSON_B}, bends his head down to a boy of about twelve in a white tunic, who holds his hand, and speaks to him quietly. {TWO}. Behind them one thick, round wooden pillar. {NOGORE}."
+  },
+  {
+   "id": "A27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from above: the wide, flat roof of a huge temple, black with thousands of small people who crowd round an open light well in its middle and look down into the hall. {GAZA}, round it. Very wide view."
+  },
+  {
+   "id": "A28a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "Close view of {SAMSON_B}, his covered face lifted, praying, his lips barely parted, a soft, pale light on his forehead from above. {ONE}. {FORMLESS}. {NOHALO}. {NOGORE}. Behind him only darkness."
+  },
+  {
+   "id": "A29a",
+   "tag": "T",
+   "refs": [
+    "SAMSON_B"
+   ],
+   "prompt": "{SAMSON_B}, stands between two thick, round, smooth wooden pillars and lays his right hand flat on one and his left hand flat on the other, his arms stretched out to both sides and bent at the elbows, his legs planted wide. {ONE}. Dark hall behind him. {NOGORE}. Medium view from the front."
+  },
+  {
+   "id": "A29b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: a broad, scarred hand pressed flat against the smooth, round wood of a thick pillar. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "A30a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view from below: the top of a thick wooden pillar tilts, a crack runs through the heavy wooden beam above it, and dust and crumbs of plaster fall through a ray of light. {NOPEOPLE}."
+  },
+  {
+   "id": "A30b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from far outside, over the flat roofs of a town: one enormous cloud of dust rises where the great temple stood, in low evening sun. {NOPEOPLE}. {NOGORE}. Very wide view."
+  },
+  {
+   "id": "A30c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Silence after the fall: an immense field of broken beams, mud brick and one thick, fallen wooden pillar in settling dust; in front lies the broken stone head of a statue. {NOPEOPLE}. {NOGORE}. Wide view."
+  },
+  {
+   "id": "A31a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: six bearded Israelite men in brown and grey wool tunics carry on their shoulders a bier with a body wrapped wholly in cream linen up a path into {HILLS}, in the evening. Exactly six men. All walk away from us. Wide view."
+  },
+  {
+   "id": "A31b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A simple grave cave in a pale rock face, closed completely with one big, rough, round boulder, under an old oak; on the stone lies a small bunch of wild flowers. {NOPEOPLE}. {NOWRITE}. Evening light. Medium view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MHOUSE}, in the morning light, sheep grazing before the wall. {EMPTY}. Wide view."
+  },
+  {
+   "id": "B02a",
+   "tag": "T",
+   "refs": [
+    "MICAH"
+   ],
+   "prompt": "In a plain fieldstone room {MICAH}, stands with lowered eyes and holds out a heavy leather bag to {MOTHER}, who has started up from her seat. {TWO}. Medium view."
+  },
+  {
+   "id": "B02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {MOTHER}, one hand lifted in blessing, her hard face suddenly soft. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "B03a",
+   "tag": "T",
+   "refs": [
+    "MICAH"
+   ],
+   "prompt": "{MOTHER}, sits at a low wooden table with a great heap of small, rough, broken lumps of silver before her and pushes a part of it back toward {MICAH}, who sits across from her. {TWO}. {NOWRITE}. No coins. Medium view."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a smoky workshop an old Israelite silversmith in a leather apron over a brown tunic hammers thin silver onto a small carved wooden figure of a bull calf, lit by a charcoal fire. {ONE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {SHRINE}: on the shelf stand {IDOLS}, and beside them hangs one folded, plain linen priest's garment. {NOPEOPLE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B05b",
+   "tag": "T",
+   "refs": [
+    "MICAH"
+   ],
+   "prompt": "In {SHRINE}: {MICAH}, lays both hands on the shoulders of a grown, embarrassed son of about twenty-two in a white linen garment that is too big for him. {TWO}. Medium view."
+  },
+  {
+   "id": "B06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Evening over {HILLS}: many small villages and single farms, each with its own small fire on its own hill, far apart from each other, and no city anywhere. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "B06b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a village lane two Israelite men shout at each other over a boundary stone, one shoves the stone with his foot, others look away. {FOUR}. {VILL}. Medium view."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "{LEVITE_M}, walks alone with a small bundle on his shoulder along a hill road, looking about him. {ONE}. {HILLS}. Seen from the side. Wide view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [
+    "MICAH",
+    "LEVITE_M"
+   ],
+   "prompt": "Before the gateway in a fieldstone wall {MICAH}, on the left, greets {LEVITE_M}, on the right, who has set down his small bundle. {TWO}. {HILLBG}. Medium view."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [
+    "MICAH",
+    "LEVITE_M"
+   ],
+   "prompt": "At a low table in a plain fieldstone room {MICAH}, lays ten small, rough pieces of silver and a folded new tunic before {LEVITE_M}, who looks at them. {TWO}. {NOWRITE}. No coins. Medium view."
+  },
+  {
+   "id": "B12a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M",
+    "MICAH"
+   ],
+   "prompt": "In {SHRINE}: {LEVITE_M}, now in a long white linen priest's garment, stands before the shelf with {IDOLS}, and {MICAH}, behind him looks on, content. {TWO}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B13a",
+   "tag": "T",
+   "refs": [
+    "MICAH"
+   ],
+   "prompt": "Close view of {MICAH}, in the light of a small clay lamp, deeply satisfied with himself, his hands folded over his belly, his lips closed. {ONE}. {ROOMBG}. {NOHALO}."
+  },
+  {
+   "id": "C01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A crowded, poor camp of low brown tents on a narrow, stony ridge, too many people, thin cattle; {HEBREWS}, look out over a plain that belongs to others. Wide view."
+  },
+  {
+   "id": "C02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{FIVE}, walk in one row along a ridge path into {HILLS}. Exactly five men. Seen from the side. Wide view."
+  },
+  {
+   "id": "C05a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "In the yard of a fieldstone farm {FIVE}, stand in a half circle round {LEVITE_M}, who wears a long white linen priest's garment. Exactly six people. {GRAVE}. {HILLBG}. Medium view."
+  },
+  {
+   "id": "C06a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "Close view of {LEVITE_M}, in a white linen priest's garment, one hand lifted in an easy blessing, sure of himself. {ONE}. {HILLBG}. {NOHALO}."
+  },
+  {
+   "id": "C07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{LAISH}. Children play at the stream, women carry baskets of fruit, an old man sleeps under a fig tree. Warm noon light. Wide view."
+  },
+  {
+   "id": "C07b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: {FIVE}, lie hidden in tall grass on a hilltop and look down on a peaceful, unwalled town beside a stream in a green valley. Exactly five men. Medium-wide view."
+  },
+  {
+   "id": "C08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Among low brown tents a crowd of {HEBREWS}, presses round the returned scouts, five dusty men with leather bags. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "C09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of an older, grey-bearded scout in a dark-blue tunic, his arm stretched out to the north, his eyes burning with eagerness. {ONE}. Behind him blurred brown tents."
+  },
+  {
+   "id": "C10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A broad, green valley full of springs, ripe wheat, vines and fig trees, a white snow mountain above it, in golden light. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "C11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long column of {DANITES}, marches over a hill crest toward us in the first morning light, spears upright. {NOGORE}. Wide view."
+  },
+  {
+   "id": "C13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a great troop of {DANITES}, comes up a green hillside toward {MHOUSE}. {NOGORE}. Wide view."
+  },
+  {
+   "id": "C14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{FIVE}, stand in front of a troop of armed men and point at a low fieldstone farm on the hillside, talking in low voices. {GRAVE}. Medium view."
+  },
+  {
+   "id": "C18a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "In {SHRINE}: the men of {FIVE}, reach for the silver figures of bull calves and the small clay figures on the shelf, and in the doorway stands {LEVITE_M}, in a white linen priest's garment, shocked. {NOGORE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C18b",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "Close view of {LEVITE_M}, in a white linen priest's garment, his hand half lifted in protest, startled. {ONE}. {ROOMBG}."
+  },
+  {
+   "id": "C19a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "Close view: a grey-bearded scout in a dark-blue tunic lays one finger on his own lips and puts his other hand on the shoulder of {LEVITE_M}, who wears a white linen priest's garment. {TWO}. {ROOMBG}."
+  },
+  {
+   "id": "C20a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "{LEVITE_M}, in a white linen priest's garment, walks away gladly in the middle of a troop of {DANITES}, holding wrapped silver figures in both arms. {NOWRITE}. Medium-wide view, from the front."
+  },
+  {
+   "id": "C22a",
+   "tag": "T",
+   "refs": [
+    "MICAH"
+   ],
+   "prompt": "On a hill road {MICAH}, and about ten farmers in brown and grey tunics with sticks run after a great column of armed men far ahead. {NOGORE}. Seen from behind. Wide view."
+  },
+  {
+   "id": "C23a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A front of {DANITES}, has turned round on the road and stands silent and hard, spears upright, looking at someone outside the picture. {GRAVE}. {NOGORE}. Medium view."
+  },
+  {
+   "id": "C24a",
+   "tag": "T",
+   "refs": [
+    "MICAH"
+   ],
+   "prompt": "{MICAH}, stands alone in the road with empty, open hands, out of breath, close to tears, pleading. {ONE}. {HILLBG}. Medium view."
+  },
+  {
+   "id": "C26a",
+   "tag": "T",
+   "refs": [
+    "MICAH"
+   ],
+   "prompt": "Seen from behind: {MICAH}, small and bent, walks back alone along an empty hill road toward the evening. {ONE}. {HILLS}. Very wide view."
+  },
+  {
+   "id": "C27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, on a ridge at first light: the dark silhouettes of a great troop of {DANITES}, look down on a sleeping white town beside a stream in a green valley. {NOGORE}. Wide view."
+  },
+  {
+   "id": "C27b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night-red sky: the peaceful town of low white houses beside the stream burns from end to end, mirrored in the water, a snow mountain pale behind it. {NOPEOPLE}. {NOGORE}. Seen from far away. Very wide view."
+  },
+  {
+   "id": "C27c",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Grey morning: a child's wooden toy animal and an overturned fruit basket lie in the ash beside a clear stream. {NOPEOPLE}. {NOGORE}. Low close view."
+  },
+  {
+   "id": "C30a",
+   "tag": "T",
+   "refs": [
+    "LEVITE_M"
+   ],
+   "prompt": "On a new platform of rough field stones in a rebuilt town of low houses {LEVITE_M}, now older, about forty, with a fuller beard, in a long white linen priest's garment, stands before {IDOLS}, and a crowd of {HEBREWS}, kneels before them. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C31a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Far away on a quiet green hill at dusk one long, low, box-shaped tent covered with brown leather hides stands alone inside a fence of white linen cloth, a thin line of light at its entrance. {NOPEOPLE}. {NOHALO}. {HILLS}. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly on toward the gate, seen from behind the whole time, small steps. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men crouch and wait, breathing; one slowly turns his head to listen. Lips stay closed; nobody smiles and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He strains with all his strength; the post shakes a very little; a few crumbs of earth fall. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He climbs with slow, heavy steps in side view; the wooden doors stay whole on his shoulders and keep their shape. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps looking at her; she looks out over the valley and does not turn. Lips stay closed; nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man in the crimson robe speaks quietly; the others stand still. The woman listens. The lips part only a little; no teeth show. Exactly six people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05c",
+   "from": "A05c",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks down without moving her head; her eyes narrow a very little. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the woman speaks quietly; the man listens and does not move. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. One eyebrow lifts a very little; he looks to the left out of the picture. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman's hands draw the string slowly tight; the wrists hold still. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand motionless in the dark; only their eyes move. Lips stay closed; nobody smiles and no teeth show. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09b",
+   "from": "A09b",
+   "duration": 6,
+   "prompt": "Animate this painting. His arms stay spread; the loose strings fall away. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks quietly with an offended look, her head still. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man speaks, quietly; the woman stands still. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands with tensed shoulders; the torn rope ends sink down. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks over her shoulder; he looks up at her and does not move. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13b",
+   "from": "A13b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks down at the braid in his palm; the hand holds still. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14a",
+   "from": "A14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The sleeping man breathes; the woman presses the pin down slowly. Lips stay closed; nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14b",
+   "from": "A14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands pull the braid slowly on through the threads. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14c",
+   "from": "A14c",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands breathing heavily; the torn cloth hangs from his braids. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks softly, her hand on her heart; her head stays still. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man sits bent and still; only the woman speaks, one hand moving a little. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17a",
+   "from": "A17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly with lowered eyes; his hands stay where they are. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17b",
+   "from": "A17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The grass stirs a little in the wind; the boy stands among it and looks into the distance. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the woman whispers; the messenger nods once. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18b",
+   "from": "A18b",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly on in side view, the bags in their hands. Lips stay closed; nobody smiles and no teeth show. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The sleeping man breathes; the woman holds still, her hand lifted a little. Lips stay closed; nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20a",
+   "from": "A20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his hand on his shorn head and stares; his mouth stays closed. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21b",
+   "from": "A21b",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks on with slow, heavy, uncertain steps behind the horse, in side view. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21c",
+   "from": "A21c",
+   "duration": 6,
+   "prompt": "Animate this painting. He pushes slowly against the bar; the upper stone turns a very little. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22a",
+   "from": "A22a",
+   "duration": 6,
+   "prompt": "Animate this painting. His hand moves slowly over the short hair. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men hold their cups lifted; the stone statue does not move at all. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24a",
+   "from": "A24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd stirs and calls out, each keeping his own posture. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25a",
+   "from": "A25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy and the blind man take slow, small steps; the people beside them laugh and point. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25b",
+   "from": "A25b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands motionless with bowed head; the faces behind him stay dim. Lips stay closed; nobody smiles and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A26a",
+   "from": "A26a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man speaks, very quietly; the boy looks up at him. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A27a",
+   "from": "A27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far, tiny crowd stirs a little on the roof. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A28a",
+   "from": "A28a",
+   "duration": 6,
+   "prompt": "Animate this painting. He prays quietly, his face lifted; the light stays exactly as it is. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A29a",
+   "from": "A29a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands braced between the pillars and draws one deep breath. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A30a",
+   "from": "A30a",
+   "duration": 6,
+   "prompt": "Animate this painting. Dust and a few crumbs trickle down through the light; the crack stays as it is painted. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A31a",
+   "from": "A31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The six men walk slowly on up the path, seen from behind the whole time. Exactly six people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with lowered eyes, the bag in his hands; the old woman listens. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02b",
+   "from": "B02b",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks, her lifted hand trembling a very little. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old woman speaks, her hand resting on the silver; the man listens. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. He taps lightly with the small hammer; the figure stays as it is. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05b",
+   "from": "B05b",
+   "duration": 6,
+   "prompt": "Animate this painting. Micah nods slowly; the son stands still and looks at the floor. Lips stay closed; nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06b",
+   "from": "B06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men glare at each other and breathe hard; nobody takes a step. Lips stay closed; nobody smiles and no teeth show. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly on in side view. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the younger man on the right speaks; the other listens with interest. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only Micah speaks, his open hand over the silver; the young man looks at it. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man stands with bowed head; the other nods slowly. Lips stay closed; nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes out contentedly and nods a very little. Lips stay closed; nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01a",
+   "from": "C01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand and look out; a cloth moves in the wind. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02a",
+   "from": "C02a",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly on in side view. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05a",
+   "from": "C05a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the grey-bearded man in dark blue speaks; the others wait. The lips part only a little; no teeth show. Exactly six people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06a",
+   "from": "C06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks smoothly, his hand lifted; his head stays still. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07a",
+   "from": "C07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The leaves stir a little; the water glitters softly. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07b",
+   "from": "C07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men lie still; the grass stirs a little in the wind. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08a",
+   "from": "C08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people listen, pressing close; one of the dusty men begins to speak. The lips part only a little; no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09a",
+   "from": "C09a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks urgently, his arm stays stretched out. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11a",
+   "from": "C11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The column marches slowly on. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C14a",
+   "from": "C14a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man in the rust-red tunic speaks quietly and points; the others look at the farm. The lips part only a little; no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C18b",
+   "from": "C18b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks, startled, his hand half lifted. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C19a",
+   "from": "C19a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the grey-bearded man speaks, low and persuasive; the young man listens. The lips part only a little; no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C20a",
+   "from": "C20a",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly toward us, the bundle safe in his arms. Lips stay closed; nobody smiles and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C22a",
+   "from": "C22a",
+   "duration": 6,
+   "prompt": "Animate this painting. They hurry on along the road, seen from behind; the far column moves on. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C23a",
+   "from": "C23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand like a wall; only the wind moves their tunics. Lips stay closed; nobody smiles and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24a",
+   "from": "C24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks, breathing hard, his empty hands open before him. The lips part only a little; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C26a",
+   "from": "C26a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly away from us, seen from behind the whole time. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27a",
+   "from": "C27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The silhouettes stand motionless; a little mist lies over the stream. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30a",
+   "from": "C30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd kneels still; the priest stands with lifted hands. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Eyes to See",
+ "card_notes": [
+  "Every spoken word is Scripture: verses from Judges 16–18.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Judges 16:1-31; 17:1-7, 9-10, 12-13; 18:1-2, 5-11, 13-14, 18-20, 22-24, 26-27, 30-31; one beat per verse, every verse whole, cut from the BSB by program. A lite unit (tier 2, 720p clips).",
+  "LEFT OUT: 17:8 (the Levite leaves Bethlehem and comes to Micah's house), 17:11 (he agrees to stay), 18:3-4 (the scouts recognise his voice), 18:12 (the camp at Kiriath-jearim), 18:15-17 (they greet him and take the idols; told again in 18:18), 18:21 (children and livestock in front), 18:25 (the threat to Micah), 18:28-29 (no one to deliver Laish; the city is named Dan).",
+  "Snapshot slip: 16:14 prints 'web.Then' without a space; the words are unchanged and spoken as two segments.",
+  "Speakers: N narrator, SA Samson, DE Delilah, LO the lords of the Philistines, GZ the men of Gaza, PE the people in the temple, MI Micah, MM his mother, LV the Levite, DA the Danites (the scouts), DB their brothers at home.",
+  "Still ids: A = chapter 16, B = 17, C = 18, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
+  "Sheets: REF-SAMSON (s04e03a) and from it REF-SAMSON-MID (about forty-five, because he judged Israel twenty years, 15:20 and 16:31; whether chapter 16 stands at the end of them is I) and REF-SAMSON-BLIND; REF-DELILAH (the text does not say whether she was a Philistine), REF-MICAH-EPHRAIM, REF-LEVITE-MICAH (named Jonathan only in 18:30), all of this unit.",
+  "16:1 is spoken as written and pictured only as a half-open door. 16:21: the blinding is spoken and never shown; from then on a cloth covers his eyes. 16:30: his death and that of the people is spoken; the pictures show his hand on the pillar, a cracking beam, a far cloud of dust and the ruin, no victims. 18:27: Laish is shown whole, then burning from afar, then silent; no one is seen to be killed.",
+  "The silver is weighed, broken silver, no coins. The bull calves of the shrine are I (the text does not say what the idols showed). 16:3: 'the mountain overlooking Hebron' is painted as a height with a wide view. 18:31: the house of God at Shiloh is the tent of the tabernacle seen from afar.",
+  "Several chapters of Judges show what people did when 'everyone did what was right in his own eyes' (17:6); the film does not approve or comment."
+ ]
+}
