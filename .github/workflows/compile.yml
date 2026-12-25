@@ -1,0 +1,49 @@
+name: compile
+run-name: "compile ${{ inputs.part }}"
+# Joins finished sequence films into one part (compile/parts.json). No xAI key, no credits.
+on:
+  workflow_dispatch:
+    inputs:
+      part: {description: "part id from compile/parts.json", required: true}
+permissions:
+  contents: write
+concurrency:
+  group: compile-${{ inputs.part }}
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      PART: ${{ inputs.part }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline\nepisodes\nassets\ncompile\n"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy scipy soundfile Pillow opencv-python-headless && sudo apt-get update -qq && sudo apt-get install -y -q ffmpeg >/dev/null
+      - run: python pipeline/bsb.py build && python pipeline/compile.py "$PART" out/part
+      - name: Store
+        run: |
+          python -c "import json;print(json.load(open('out/part/part.json'))['description'])" > /tmp/notes.txt
+          T=$(python -c "import json;p=json.load(open('out/part/part.json'));print(p['title'],'('+p['passage']+')')")
+          gh release view "$PART" >/dev/null 2>&1 && gh release edit "$PART" --title "$T" --notes-file /tmp/notes.txt || gh release create "$PART" --title "$T" --notes-file /tmp/notes.txt
+          gh release upload "$PART" "out/part/$PART.mp4" --clobber
+      - name: Check frames
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          p = json.load(open('out/part/part.json')); f = f"out/part/{p['id']}.mp4"; os.makedirs('/tmp/f'); n = 0; T = [2.7]
+          for j, s in enumerate(p['joins']): T += ([s - 1.6, s - 0.1] if j else []) + [s + 1.5]
+          T += [p['end'] - 1.8, p['end'] + 4]
+          for t in T: subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(max(t, 0)), '-i', f, '-frames:v', '1', '-vf', 'scale=480:-2', '-q:v', '4', f'/tmp/f/{n:04d}.jpg'], check=True); n += 1
+          subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '1', '-i', '/tmp/f/%04d.jpg', '-vf', 'tile=6x6:padding=4', '-frames:v', '1', '-q:v', '4', '/tmp/joins.jpg'], check=True)
+          PY
+          git config user.name "bible-epic-bot"; git config user.email "bot@users.noreply.github.com"; cp out/part/part.json /tmp/part.json
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p compile/done && cp /tmp/part.json "compile/done/$PART.json" && cp /tmp/joins.jpg "compile/done/$PART.jpg"
+            git add --sparse compile/done && (git commit -q -m "compiled: $PART" || echo same)
+            if git push -q origin HEAD:main; then exit 0; fi; sleep $((RANDOM % 12 + 3))
+          done; exit 1
