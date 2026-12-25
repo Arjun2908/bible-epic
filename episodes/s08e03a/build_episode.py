@@ -89,9 +89,9 @@ S('A34c', 'T', ['JESUS'], "Night in {STREET}: a tormented man in a torn brown tu
   "The standing man keeps his hand raised and still; the crouching man slowly lowers his hands from his ears and breathes out. No shape comes out of him. Exactly two people." + MANT)
 S('A34d', 'I', [], "Late at night in {STREET}, families go home by lamplight: a man carries his own crutches on his shoulder and walks upright beside his laughing wife and child. {THREE}. Medium view.",
   "The man, the woman and the child walk slowly forward two steps, side by side. Exactly three people. Lips closed.")
-S('A35a', 'T', ['JESUS'], "Before dawn, still dark, a few stars: {JESUS}, seen from behind and a little to one side, walks alone up a stony path out of {CAPER}. {ONE}. Wide view.",
-  "He walks slowly up the path away from us and never turns round. The sky stays dark; no cloud appears." + MANT)
-S('A35b', 'T', ['JESUS'], "In a lonely, stony place on a hill in the first grey of dawn: {JESUS}, kneels in prayer with open hands, his face lifted. {ONE}. {FORMLESS}. No buildings. Medium-wide view.",
+S('A35a', 'T', ['JESUS'], "Deep blue darkness long before dawn, a few stars: far below in the background, behind him, lies {CAPER}, asleep and dark; in front {JESUS}, seen from the front, comes up a stony hill path toward us, away from the town. {ONE}. No sun, no dawn light, no bright horizon. Wide view.",
+  "He walks slowly up the path toward us two steps and stays fully in the picture. The sky stays dark; no cloud appears." + MANT)
+S('A35b', 'T', ['JESUS'], "Deep blue night before dawn in a lonely, stony place on a hill: {JESUS}, kneels in prayer with open hands, his face lifted, only faint starlight on him. {ONE}. No sun, no dawn, no bright horizon, no buildings. Medium-wide view.",
   "He kneels quietly and breathes, his face lifted, his lips closed." + MANT + LIGHT)
 S('A36a', 'T', ['PETER', 'ANDREW', 'JOHN_Z'], "Grey early morning on a grassy hillside above the lake: {PETER}, in front, {ANDREW}, and {JOHN_Z}, climb the slope, looking about for someone. {THREE}. {GBG}. Medium-wide view.",
   "The three men climb two slow steps and look about. Exactly three men." + AIR)
@@ -142,7 +142,7 @@ S('B03b', 'T', [], "Close view of the face of {PARA}, looking up at the sky as h
   "The man looks up and breathes; he blinks slowly. His lips stay closed." + EYES)
 S('B04a', 'T', [], "Before the backs of a dense crowd at a doorway {FOURM}, stand with {MAT}, on which {PARA}, lies, and find no way through; one of them points up to the flat roof, to which an outside stair of stone leads. Medium-wide view.",
   "One man keeps pointing up at the roof; the others look up. The man on the mat lies still. The crowd does not turn round.")
-S('B04b', 'T', [], "On the flat roof of a low basalt house: {FOURM}, kneel and with their bare hands lift away dried clay, reeds and branches and lay open a square hole between the beams, from which light and dust rise; beside them on his mat lies {PARA}. The blue lake behind. Medium-wide view.",
+S('B04b', 'T', [], "On the flat roof of a low basalt house: {FOURM}, kneel and with their bare hands lift away dried clay, reeds and branches and lay open a square hole between the beams; the hole is dark, only black shadow is in it: no light, no fire, no glow, no smoke and no dust comes out of it. Bright midday sun. Beside them on his mat lies {PARA}. The blue lake behind. Medium-wide view.",
   "The men lift the reeds away with their hands and lay them aside; the hole stays the same size. The man on the mat lies still. No tools.")
 S('B04c', 'T', [], "Seen from below, from inside a dark, crowded house: a square opening in a ceiling of beams and branches, bright sky in it, and four bearded men look down through it. {PBG}. Exactly four faces. Medium view.",
   "The four men look down through the opening; a few crumbs of clay lie on the beams. Exactly four men. Nothing falls toward us.")
@@ -164,7 +164,7 @@ S('B09b', 'I', [], "Close view of two thin, motionless legs in a cream wool tuni
   "The legs lie completely motionless. Only the light on the straw is alive, very slightly.")
 S('B10a', 'T', ['JESUS'], "{PHOUSE}: {JESUS}, has risen and stands upright beside the mat on the floor in a shaft of daylight from the open roof, and looks from the scribes at the right to {PARA}, who lies at his feet on the left. The crowd holds its breath behind. {TASSEL}. Wide view.",
   "He stands still and turns his face slowly from the right to the man at his feet. Everyone else is quiet." + MANT)
-S('B11a', 'T', ['JESUS'], "Seen from low beside the mat: {JESUS}, looks down toward us and holds out his open hand with the palm up, commanding and kind. {ONE}. Beams, branches and a square of bright sky above him.",
+S('B11a', 'T', ['JESUS'], "Close view from the chest up, seen slightly from below: {JESUS}, looks down toward someone lying at his feet outside the picture and holds out his open hand with the palm up, commanding and kind. {ONE}. {PBG}. No leaves, no trees.",
   "He speaks one firm word and lifts his open hand slightly." + LIPS + MANT + EYES)
 S('B12a', 'T', [], "{PHOUSE}: {PARA}, but now he pushes himself up from the mat with both arms, his feet already flat on the ground, his face full of astonishment. {ONE} near us, the crowd dim behind. Medium view.",
   "The man slowly rises a little higher on his arms and looks down at his own feet. Exactly one man in front.")
