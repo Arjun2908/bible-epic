@@ -8,6 +8,7 @@ Reads episodes/<id>/layout.json:
   "cut": {"A58a": 4}                           only the first 4 seconds of this still's clip are good (assemble.py then uses at most those, or the painting)
   "min_shot": 3.6                              for units with more pictures than words can carry: leaves pictures out until the shots of each beat average this many seconds
   "again": {"b3_16": ["A14a"]}                 earlier pictures of the same unit shown once more at the end of this beat (for a long verse with one picture)
+  "skip": ["A11b"]                            pictures left out, for example where a short verse has more pictures than time
   "anchor": false                              switches off the word timing below
   "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids (or "END", the end card), turned into the start times of their shots
 Rules: every still is used once (unless min_shot leaves it out), in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture.
@@ -19,7 +20,7 @@ tl = json.load(open(os.path.join(ROOT, 'out', ep['id'], 'narr', 'timeline.json')
 order = [b['id'] for b in tl['beats']]; under = {b: [] for b in order}
 for s in ep['stills']:
     i = s['id']
-    if s.get('tag') == 'REF' or i.startswith('REF-'): continue
+    if s.get('tag') == 'REF' or i.startswith('REF-') or i in lay.get('skip', []): continue
     b = lay.get('beat_of', {}).get(i)
     if not b and s.get('verses') and not lay.get('letters'):                      # '4:12', 'v14-15', '5:3-5': the beat that holds the first verse named
         m = re.match(r'(?:(\d+):|v)?(\d+)', str(s['verses'])); ch, v = m[1] and int(m[1]), int(m[2])
