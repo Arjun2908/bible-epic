@@ -71,8 +71,8 @@
   "NOBLOOD": "No blood and no wounds",
   "IMAGINED": "Painted as something spoken of that has not yet happened: in soft, pale golden light, with the edges of the picture fading into haze",
   "HILLBG": "Behind there is only open grassy hillside and sky: no tents, no walls, no buildings, no animals, no jars",
-  "PHIL": "Philistine soldiers, clean-shaven men with tall, stiff headdresses of upright reddish-brown feathers held by a bronze band, knee-length belted kilts and tunics with short sleeves in dull red and grey, leather corselets, round bronze shields and bronze-headed spears",
-  "RULERS": "Philistine rulers, clean-shaven, hard-faced men in long dark-red and blue fringed robes with bronze armlets and tall headdresses of upright reddish-brown feathers",
+  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which one dense, even ring of short, stiff, upright reddish-brown feathers rises straight up all round the head like a tall brush with a flat top; no metal helmet, no crest, no plume, no loose long feathers; short-sleeved knee-length tunics of dull red or grey, plain brown leather corselets, long spears and round bronze shields",
+  "RULERS": "Philistine rulers, clean-shaven, hard-faced men with short dark or grey hair, each with a plain gold band round his head and an ankle-length robe with a fringed hem, one crimson, one deep blue and one ochre-yellow",
   "PEOPLE": "Israelites: men with warm brown skin, curly dark hair and dark beards, in knee-length wool tunics of undyed cream, brown and grey, and women in ankle-length long-sleeved wool dresses of dull red, brown and grey-blue with plain linen head scarves",
   "STAFF": "a plain, straight walking staff of wood, its top end straight and cut off plain, with no crook and no hook",
   "NOLIGHTFIG": "No figure, no face, no hand, no wings and no human shape in the light or in the clouds",
@@ -88,7 +88,7 @@
   "PASS": "a deep, narrow, dry gorge between two steep cliffs of pale, broken limestone that face each other, one on each side",
   "ROCKBG": "Behind there is only pale broken rock and sky: no tents, no walls, no buildings, no animals",
   "OUTPOST": "a small Philistine outpost, a low breastwork of rough stones on the very edge of the clifftop",
-  "PRED": "Philistine soldiers, clean-shaven men with tall, stiff headdresses of upright reddish-brown feathers held by a bronze band, short-sleeved knee-length tunics of dull red and grey and leather corselets",
+  "PRED": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which one dense, even ring of short, stiff, upright reddish-brown feathers rises straight up all round the head like a tall brush with a flat top; no metal helmet, no crest, no plume, no loose long feathers; short-sleeved knee-length tunics of dull red or grey and plain brown leather corselets",
   "POMTREE": "one old, wide pomegranate tree with dark-green leaves and round red fruit",
   "POMBG": "Behind there is only the pomegranate tree and bare hillside: no tents, no walls, no buildings, no animals",
   "FOREST": "an old oak wood on a rocky hillside, with thick grey trunks, dry leaves and warm shafts of afternoon light",
@@ -112,7 +112,9 @@
   "AHINOAM": "Ahinoam, Saul's wife, a dignified, mature woman of about fifty with a kind, lined face and greying hair under a white linen head shawl, in an ankle-length long-sleeved dress of dark-red wool",
   "KISHMAN": "Kish, a tall, thickset man of about sixty with short grey hair and a broad, square grey beard, in an ankle-length robe of russet-brown wool with a dark-green sash",
   "NERMAN": "Ner, a broad, blunt-faced man of about fifty-five with a grizzled black beard, in an ankle-length robe of dark-grey wool with an ochre sash",
-  "ABIELMAN": "Abiel, a very old man of about eighty-five with a long white beard, in an ankle-length robe of undyed cream wool"
+  "ABIELMAN": "Abiel, a very old man of about eighty-five with a long white beard, in an ankle-length robe of undyed cream wool",
+  "ONEPHIL": "one Philistine soldier, a clean-shaven man with olive-brown skin, wearing a feather crown: a plain bronze head band from which one dense, even ring of short, stiff, upright reddish-brown feathers rises straight up all round the head like a tall brush with a flat top; no metal helmet, no crest, no plume, no loose long feathers; a dull-red tunic and a plain brown leather corselet",
+  "INLAND": "Behind there are only bare inland hills of pale rock: no sea, no water"
  },
  "beats": [
   {
@@ -1719,7 +1721,7 @@
    "verses": "13:3",
    "tag": "T",
    "refs": [],
-   "prompt": "In front of a plain cloth tent, a dusty Philistine messenger without a headdress kneels, out of breath, before {RULERS}, who listen with growing anger. No Israelites. Medium-wide view."
+   "prompt": "In front of a plain cloth tent, a dusty, clean-shaven young Philistine messenger in a torn grey tunic, bareheaded with short dark hair, kneels out of breath before three {RULERS}; they sit side by side and listen with growing anger. Exactly four people. Medium-wide view."
   },
   {
    "id": "A03d",
@@ -1763,7 +1765,7 @@
    "verses": "13:5",
    "tag": "T",
    "refs": [],
-   "prompt": "Philistine horsemen in tall headdresses of upright reddish-brown feathers, bronze-headed spears held upright, ride past at a walk in a dense column, brown and black horses shoulder to shoulder, without stirrups. Medium-wide view from the side."
+   "prompt": "A dense column of Philistine horsemen rides past at a walk, without stirrups or saddles: clean-shaven, beardless men, each wearing a feather crown: a plain bronze head band from which one dense, even ring of short, stiff, upright reddish-brown feathers rises straight up all round the head like a tall brush with a flat top; no metal helmet, no crest, no plume, no loose long feathers; dull-red tunics and leather corselets, spears held upright. Brown and black horses shoulder to shoulder. {INLAND}. Medium-wide view from the side."
   },
   {
    "id": "A05c",
@@ -1989,7 +1991,7 @@
    "refs": [
     "SAUL"
    ],
-   "prompt": "The shadow of {SAUL}, falls long over dry cracked ground beside the low stone altar, where the fire has gone out and only grey ash is left. We see only his shadow and the hem of his red mantle. Low close view."
+   "prompt": "{EMPTY}. A low, square altar of rough unhewn field stones on dry, cracked ground, its fire gone out: only grey ash and charred wood ends on top, and the long evening shadow of one standing man falls across the stones; the man himself is outside the picture. No smoke. {GILBG}. Low close view."
   },
   {
    "id": "A15a",
@@ -2073,7 +2075,7 @@
    "verses": "13:19",
    "tag": "T",
    "refs": [],
-   "prompt": "{RULERS}, stand round a table on which lie one bronze sword and one bronze spearhead; the eldest lays his flat hand on them in a gesture of forbidding. Exactly four people. Behind them only the cloth wall of a tent. Medium view."
+   "prompt": "Three {RULERS}, stand round a rough wooden table on which lie one short dull bronze sword and one bronze spearhead; the one in the middle lays his flat hand on them in a gesture of forbidding. Exactly three people. Behind them only a plain cloth tent wall. Medium view."
   },
   {
    "id": "A20a",
@@ -2101,7 +2103,7 @@
    "verses": "13:21",
    "tag": "T",
    "refs": [],
-   "prompt": "On a rough wooden table lie side by side an iron plowshare, a mattock head, a wooden-handled pitchfork, an axe and a long wooden oxgoad with a metal point, all worn and dull. A farmer's brown hand lays two small cut pieces of silver beside them. {HANDS}. Seen from above."
+   "prompt": "Seen from above: on a rough wooden table lie side by side an iron plowshare, a mattock head, a wooden-handled pitchfork, an axe and a long wooden oxgoad with a metal point, all worn and dull, and beside them two small, rough, jagged broken lumps of silver, uneven like gravel, not round and not flat. No hands, no people, no coins."
   },
   {
    "id": "A22a",
@@ -2305,14 +2307,14 @@
    "verses": "14:11",
    "tag": "T",
    "refs": [],
-   "prompt": "{PHIL}, lean over a low stone breastwork on a clifftop and point down, laughing and calling to one another in surprise. Exactly five people, all clean-shaven. {NOBLOOD}. Medium view from below."
+   "prompt": "Exactly five {PHIL}, lean over a low breastwork of rough stones on a clifftop and point down into a dry gorge, laughing and calling to one another in surprise. {NOBLOOD}. {INLAND}. Medium view from below."
   },
   {
    "id": "B11c",
    "verses": "14:11",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view of one Philistine soldier, clean-shaven, with a tall, stiff headdress of upright reddish-brown feathers held by a bronze band and a leather corselet, grinning scornfully and pointing down over the edge of a rough stone wall. {ONE}. Behind him only sky."
+   "prompt": "Close view of {ONEPHIL}, grinning scornfully and pointing down over the edge of a rough stone wall. {ONE}. Behind him only sky."
   },
   {
    "id": "B12a",
@@ -2355,7 +2357,7 @@
    "verses": "14:13",
    "tag": "T",
    "refs": [],
-   "prompt": "View along the clifftop breastwork: the laughter has gone. {PRED}, stumble back in shock from the edge, throwing up their arms. No Israelites. {NOBLOOD}. Medium view."
+   "prompt": "On a clifftop above a dry gorge, behind a low breastwork of rough stones, five {PRED}, stumble back in shock from the edge, their hands thrown up, the laughter gone from their faces. {INLAND}. No Israelites. {NOBLOOD}. Medium view."
   },
   {
    "id": "B13d",
@@ -2374,7 +2376,7 @@
     "JONATHAN",
     "BEARER"
    ],
-   "prompt": "Seen from behind: {JONATHAN}, and {BEARER}, advance side by side across a stony hilltop field while {PRED}, flee before them in panic, some tripping and falling, dropping their spears. {NOBLOOD}. Wide view."
+   "prompt": "Seen from behind: {JONATHAN}, and {BEARER}, advance side by side across a stony hilltop field while {PRED}, flee before them in panic, some tripping and falling, dropping their spears. {NOBLOOD}. {INLAND}. Wide view."
   },
   {
    "id": "B14b",
@@ -2388,7 +2390,7 @@
    "verses": "14:15",
    "tag": "T",
    "refs": [],
-   "prompt": "Panic in {MICHMASH}: {PRED}, run in all directions between the tents, looking over their shoulders in terror. {NOBLOOD}. Wide view."
+   "prompt": "Panic in {MICHMASH}: {PRED}, run in all directions between the tents, looking over their shoulders in terror. {NOBLOOD}. {INLAND}. Wide view."
   },
   {
    "id": "B15b",
@@ -2402,7 +2404,7 @@
    "verses": "14:15",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of the terrified face of one Philistine soldier, clean-shaven, with a tall, stiff headdress of upright reddish-brown feathers, gripping his spear shaft in both hands. {ONE}. Behind him blurred tents and running shapes."
+   "prompt": "Close view of the terrified face of {ONEPHIL}, gripping a wooden spear shaft in both hands, his mouth closed. {ONE}. Behind him blurred cloth tents and running shapes."
   },
   {
    "id": "B15d",
@@ -4209,7 +4211,121 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01a": 2,
+  "A01b": 2,
+  "A02a": 2,
+  "A02c": 2,
+  "A03d": 2,
+  "A03e": 1,
+  "A04a": 1,
+  "A04c": 1,
+  "A05a": 1,
+  "A05c": 2,
+  "A06a": 3,
+  "A06b": 1,
+  "A06c": 3,
+  "A07a": 1,
+  "A07b": 2,
+  "A07c": 2,
+  "A08a": 3,
+  "A08b": 1,
+  "A08c": 3,
+  "A08d": 2,
+  "A09a": 2,
+  "A09b": 2,
+  "A09c": 3,
+  "A11b": 2,
+  "A11c": 1,
+  "A12b": 2,
+  "A13b": 2,
+  "A13c": 2,
+  "A14b": 3,
+  "A15b": 3,
+  "A16b": 3,
+  "A17a": 1,
+  "A17b": 1,
+  "A18b": 1,
+  "A19a": 2,
+  "A20a": 1,
+  "A20b": 1,
+  "A21a": 3,
+  "A22a": 2,
+  "B02a": 3,
+  "B02b": 2,
+  "B03b": 2,
+  "B03c": 1,
+  "B04a": 2,
+  "B04b": 1,
+  "B05a": 3,
+  "B06c": 2,
+  "B12a": 1,
+  "B14b": 1,
+  "B15b": 1,
+  "B15d": 1,
+  "B16a": 2,
+  "B16b": 2,
+  "B17c": 3,
+  "B18a": 3,
+  "B20a": 2,
+  "B20c": 1,
+  "B21a": 2,
+  "B21b": 3,
+  "B22a": 1,
+  "B22b": 2,
+  "B23a": 2,
+  "B24a": 3,
+  "B24b": 1,
+  "B24c": 2,
+  "B25a": 1,
+  "B25b": 1,
+  "B26a": 2,
+  "B26b": 2,
+  "B27b": 1,
+  "B28b": 1,
+  "B30a": 1,
+  "B31a": 2,
+  "B31b": 2,
+  "B32a": 1,
+  "B32b": 1,
+  "B33a": 1,
+  "B33b": 2,
+  "B33c": 1,
+  "B34a": 3,
+  "B34b": 3,
+  "B34c": 2,
+  "B35a": 2,
+  "B35b": 1,
+  "B36a": 3,
+  "B36b": 1,
+  "B37a": 2,
+  "B37b": 2,
+  "B37c": 2,
+  "B38a": 3,
+  "B39a": 1,
+  "B39b": 1,
+  "B40b": 3,
+  "B41a": 2,
+  "B41c": 3,
+  "B42a": 1,
+  "B44a": 3,
+  "B45a": 2,
+  "B45c": 3,
+  "B46a": 3,
+  "B46b": 1,
+  "B47a": 1,
+  "B47b": 1,
+  "B47c": 3,
+  "B47d": 2,
+  "B47e": 1,
+  "B48a": 2,
+  "B48b": 1,
+  "B50a": 2,
+  "B51a": 1,
+  "B52a": 1,
+  "B52b": 2,
+  "B52c": 2
+ },
  "cues": [],
  "card_title": "Saul and Jonathan",
  "card_notes": [

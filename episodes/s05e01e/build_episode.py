@@ -29,7 +29,7 @@ assert not open_q
 def sheet(i, key, extra): return dict(id=i, verses='-', tag='REF', refs=[], prompt="Character reference sheet of {%s}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. Empty hands. No halo. %s {SHEETBG}. The skin is the same colour in both views." % (key, extra))
 stills = [sheet('REF-JONATHAN', 'JONATHAN', 'No crown, no cloak, no spear.'), sheet('REF-ARMOR-BEARER', 'BEARER', 'No sword, no spear, no helmet.'), sheet('REF-AHIJAH', 'AHIJAH', 'No jewels, no breastpiece, no gold, no staff.'),
           sheet('REF-MERAB', 'MERAB', 'A mature adult woman, not a girl. No crown.'), sheet('REF-MICHAL', 'MICHAL', 'A mature adult woman, not a girl. No crown.')]
-clips = []
+clips = []; SELECTS = dict(old.get('selects', {}))
 TAIL = " Keep the oil-painting look and the same faces. No new people or objects appear."
 for i, tag, refs, p, m, fl in S:
     ch = 13 if i[0] == 'A' else 14
@@ -54,7 +54,7 @@ NOTES = [
  "13:3 and 14:13-14: no blow, body or blood is shown. 13:8 the seven pebbles are D. 13:9 the offering is a fire on the altar; the animal is seen alive only. What exactly Saul's wrong was is left to Samuel's words. 13:14 the man after God's own heart is a distant shepherd from behind, not named (I). 13:19-22 only Saul and Jonathan have a sword or spear; the troops carry clubs, slings and farm tools; the armor-bearer carries a shield.",
  "14:3 the ephod is a plain white linen over-garment (I; compare 22:18). 14:18 follows the BSB ('the ark of God'); the Greek has 'the ephod'. 14:15 the earthquake has no light or figure. 14:32 the eating with blood is hunger in the dusk without gore. 14:41-42 the look of Urim and Thummim is unknown: two plain small stones and a closed linen pouch (I). 14:47 the enemies are seen in flight only; the Edomites are red-haired from Genesis 25:25 (I). 14:49-51 Ahinoam, Ishvi, Malchishua, Kish, Ner and Abiel are description blocks; the family is painted as portraits.",
 ]
-ep = dict(id='s05e01e', title="Jonathan's Faith and Saul's Oath", passage='1 Samuel 13-14', translation='BSB', takes=3, style=P['style'], characters=C, blocks=B, beats=beats, stills=stills, clips=clips, shots=[], selects=old.get('selects', {}), cues=[],
+ep = dict(id='s05e01e', title="Jonathan's Faith and Saul's Oath", passage='1 Samuel 13-14', translation='BSB', takes=3, style=P['style'], characters=C, blocks=B, beats=beats, stills=stills, clips=clips, shots=[], selects=SELECTS, cues=[],
   card_title="Saul and Jonathan", card_notes=['Every spoken word is Scripture: 1 Samuel 13:1–14:52, complete.', 'The imagery is artistic interpretation.'],
   voices={'SA': 'bm_lewis', 'JO': 'am_puck -1', 'AB': 'am_liam', 'SM': 'am_michael -1', 'AH': 'am_adam', 'PE': 'am_eric', 'PH': 'am_fenrir', 'SO': 'am_echo'}, notes=NOTES)
 json.dump(ep, open(F, 'w'), indent=1, ensure_ascii=False)
