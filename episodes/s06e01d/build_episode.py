@@ -65,7 +65,7 @@ M('A06a', "Close view: {CAKE}, on the bare, stony ground in soft morning light. 
 M('A06b', "{ELIJAH}, sits on the ground beside a few hot coals and eats a piece of flat bread, a clay jar in his other hand, astonished. {ONE}. {MOUNTBG}. Medium view.", "He chews slowly; his hands stay where they are.", 1)
 M('A07a', "{ANGELB}, kneels beside {ELIJAH}, who has raised himself on one elbow, and points with one hand to the bread and the jar of water on the ground. {TWO}. {NOHALO}. {MOUNTBG}. Medium view.", "Only the man in white speaks, calmly; the other listens." + LIPS, 2)
 M('A08a', "{ELIJAH}, stands upright again in the first sun, wipes his mouth with the back of his hand and looks toward far, blue mountains. {ONE}. {NOHALO}. {WASTE}. Medium-wide view.", "", 1)
-M('A08b', "{ELIJAH}, walks alone with a plain, straight staff over endless, bare ridges at night under countless stars. {ONE}. {NOHALO}. Very wide view.", "He walks slowly on and stays small; the stars stay fixed.", 1)
+M('A08b', "{ELIJAH}, walks alone with a plain, straight staff over endless, bare ridges at night under countless stars. {ONE}. {NOHALO}. Very wide view.", "He walks slowly toward us, his staff in his hand; the stars stay fixed.", 1)
 M('A08c', "{HOREB}. At its foot, tiny, stands one single man with a staff and looks up. {ONE}. Evening light. Very wide view.", "", 1)
 M('A09a', "{ELIJAH}, climbs with his last strength up to {CAVEM}, at nightfall, seen from behind. {ONE}. Wide view.", "", 1)
 M('A09b', "Inside a dark cave {ELIJAH}, sits against the rock wall and suddenly lifts his head, listening; a very faint, pale light falls on his face from the entrance. {ONE}. {NOHALO}. {FORMLESS}. Medium view.", "He listens, motionless; the light stays exactly as it is painted." + SHUT, 1)

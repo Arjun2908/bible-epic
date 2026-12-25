@@ -54,7 +54,7 @@
   "PALACE": "a hall in the palace of Samaria with plain walls of smooth, dressed cream-coloured stone, small panels of carved ivory, square wooden pillars and a low throne of dark wood inlaid with ivory; no arches, no windows, no round columns",
   "PALBG": "Behind there is only a plain wall of cream-coloured stone, out of focus",
   "SERVANT": "his servant, a wiry young man of about twenty with curly black hair and a thin black beard, in a knee-length tunic of plain ochre wool",
-  "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, in knee-length tunics of cream and brown wool with leather corselets, plain round bronze caps, spears and large rectangular hide shields",
+  "JUDAH": "soldiers of Judah, bearded men with olive-brown skin and dark hair, bareheaded or with a plain brown cloth band round the hair, in simple, knee-length, long-sleeved tunics of cream, brown and grey wool with cloth belts, with spears and large rectangular shields of brown hide; no helmets, no armour, no metal",
   "JERUSW": "Jerusalem, a walled city of pale stone on a narrow ridge between two deep valleys, low flat roofs; no arches, no domes, no spires, no columns",
   "POLE": "a tall, thick, upright wooden pole, a plain peeled tree trunk without any carving, without a crossbeam and without branches",
   "GOODLAND": "green hills with stone terraces, vineyards, old olive groves and fields of ripe wheat",
@@ -843,7 +843,7 @@
    "refs": [
     "ELIJAH"
    ],
-   "prompt": "{ELIJAH}, stands in the dark inside {CAVEM}, seen from behind, and looks out at the bare mountain under a strange, waiting sky. {ONE}. {NOHALO}. Wide view."
+   "prompt": "The camera stands deep inside a dark cave and looks out: {ELIJAH}, seen from behind as a dark shape, stands in the cave opening, his back to us, and looks out over the bare, red-brown mountains under a strange, waiting sky; round him the black edges of the cave frame the bright opening. {ONE}. {NOHALO}. Wide view."
   },
   {
    "id": "A11b",
@@ -937,7 +937,7 @@
    "id": "A17a",
    "tag": "I",
    "refs": [],
-   "prompt": "A plain bronze sword lies on a flat, grey stone under a dark red evening sky. {NOPEOPLE}. {NOBLOOD}. Close view."
+   "prompt": "A short, plain, ancient bronze sword lies on a flat, grey stone under a dark red evening sky; its leaf-shaped, dull bronze blade runs straight into a plain wooden grip, no cross-guard, no pommel. {NOPEOPLE}. {NOBLOOD}. Close view."
   },
   {
    "id": "A18a",
@@ -1193,7 +1193,7 @@
    "id": "V-A08b",
    "from": "A08b",
    "duration": 6,
-   "prompt": "Animate this painting. He walks slowly on and stays small; the stars stay fixed. Exactly one person from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He walks slowly toward us, his staff in his hand; the stars stay fixed. Exactly one person from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A09b",
@@ -1347,7 +1347,52 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-ELISHA": 1,
+  "REF-JEHOSHAPHAT": 1,
+  "A02b": 1,
+  "A03a": 1,
+  "A03b": 2,
+  "A04a": 1,
+  "A04b": 1,
+  "A04c": 2,
+  "A05a": 1,
+  "A05b": 2,
+  "A06a": 1,
+  "A06b": 2,
+  "A07a": 2,
+  "A08a": 1,
+  "A08b": 1,
+  "A08c": 2,
+  "A09a": 2,
+  "A09b": 1,
+  "A10a": 2,
+  "A10b": 2,
+  "A10c": 1,
+  "A11b": 1,
+  "A11c": 1,
+  "A11d": 1,
+  "A12a": 2,
+  "A12b": 1,
+  "A12c": 2,
+  "A13a": 1,
+  "A13b": 1,
+  "A14a": 1,
+  "A14b": 2,
+  "A15a": 2,
+  "A15b": 1,
+  "A16a": 2,
+  "A18a": 1,
+  "A18b": 1,
+  "A20c": 2,
+  "B01a": 1,
+  "B05a": 2,
+  "B09a": 1,
+  "B09b": 2,
+  "B10a": 1,
+  "B11b": 1,
+  "B12a": 2
+ },
  "cues": {},
  "card_title": "A Still, Small Voice",
  "card_notes": [
