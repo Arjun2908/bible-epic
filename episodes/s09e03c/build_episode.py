@@ -132,7 +132,7 @@ S('D26a', "Night in the vaulted passage of a prison: the floor has cracked, smal
   "Fine dust sinks slowly from the ceiling. The doors stand open and do not move; nobody comes.", 'T')
 P('D26b', "Very close view on straw: an open iron cuff with a broken-loose chain, and behind it the two long wooden beams of the stocks, sprung apart. {NOPEOPLE}. Dim, dusty light.", 'T')
 S('D27a', "Night, before the wide-open, black doorway of the prison: {JAILER}, just woken, has sunk against the door post and stares into the dark with both empty hands clutched to his head, his face full of horror. {ONE}. No sword, no weapon anywhere. Medium view.",
-  "He stares into the dark doorway and breathes heavily; his empty hands stay at his head." + E1 + SHUT + EYES + FROZEN)
+  "He stares ahead in horror and breathes heavily; his empty hands stay at his head." + E1 + SHUT + EYES + FROZEN)
 S('D28a', "Out of the darkness of an open prison door {PAUL}, {WORN}, calls out with one hand stretched toward us, palm outward. {ONE}. {NOHALO}. Medium-close view.",
   "He calls out urgently and keeps his hand stretched out." + E1 + THEIR + EYES + FROZEN, 'T')
 S('D29a', "In {INNER}, by the light of a torch that a servant holds in the doorway: {JAILER}, has fallen on both knees, trembling, before {PAUL}, and {SILAS}, who stand before him with free feet; his hands are empty. {FOUR}. Medium view.",
@@ -145,8 +145,7 @@ S('D32a', "In {JHOUSE}: {PAUL}, stands and speaks with open hands to {JAILER}, h
   "He speaks warmly; all the others look at him from start to finish." + THEIR + HOLD + FROZEN, 'T')
 S('D33a', "At night beside a stone water basin in a yard: {JAILER}, with a wet cloth, carefully washes the shoulder of {SILAS}, who sits on a bench with his torn tunic drawn over his chest; {PAUL}, sits beside him and waits. {THREE}. No blood, no open wound. Lamplight. Medium view.",
   "The jailer holds the cloth gently on the shoulder; no water drips." + E3 + SHUT + FROZEN, 'T')
-S('D33b', "In the same yard by lamplight: {PAUL}, pours water from a clay jug that he holds over the bowed head of {JAILER}, who kneels with closed eyes at the stone basin, his hair already wet; his wife and his sons wait beside him with wet hair. {NOHALO}. Medium view.",
-  "The pouring is already ending; the kneeling man stays bowed and breathes deeply." + SHUT + HOLD + FROZEN, 'T')
+P('D33b', "In the same yard by lamplight: {PAUL}, pours water from a clay jug that he holds over the bowed head of {JAILER}, who kneels with closed eyes at the stone basin, his hair already wet; his wife and his sons wait beside him with wet hair. {NOHALO}. Medium view.", 'T')
 S('D34a', "In {JHOUSE}: at a table with bread, olives and bowls of soup sit {PAUL}, {SILAS}, and {JAILER}, with his wife and his sons, all with happy, tired faces; the jailer hands Silas a piece of bread. Medium-wide view.",
   "They eat and look at one another with quiet joy, lips closed." + HOLD + FROZEN, 'T')
 # ===== 16:35-40 released
