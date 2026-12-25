@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds episodes/s08e05d/episode.json (John 10:1-18, 27-30; Luke 11:1-13; 12:13-31). Run from the repo root.
-fixes.json: {"stills": {ID: new prompt}, "clips": {ID: new motion -> clip id V-<ID>r}}; selects.json: {ID: take}."""
+fixes.json: {"stills": {ID: new prompt}, "clips": {ID: new motion -> clip id V-<ID>r; a list = later retakes, rr}}; selects.json: {ID: take}."""
 import json, sys, re, os
 sys.path.insert(0, 'pipeline'); import bsb
 HERE = 'episodes/s08e05d/'
@@ -49,7 +49,7 @@ stills = []; clips = []
 def S(i, v, tag, refs, prompt, motion, dur=6):
     stills.append({"id": i, "verses": v, "tag": tag, "refs": refs.split(), "prompt": FIX['stills'].get(i, prompt)})
     r = FIX['clips'].get(i)
-    clips.append({"id": 'V-' + i + ('r' if r else ''), "from": i, "duration": dur, "prompt": "Animate this painting. " + (r or motion) + END})
+    clips.append({"id": 'V-' + i + ('r' * (len(r) if isinstance(r, list) else 1) if r else ''), "from": i, "duration": dur, "prompt": "Animate this painting. " + ((r[-1] if isinstance(r, list) else r) or motion) + END})
 exec(open(HERE + 'stills.py', encoding='utf-8').read())
 for s in stills: s['prompt'] = s['prompt'].replace('}, ,', '},')
 SPK = {('LUK', 11, 1): ['DI'], ('LUK', 12, 13): ['CR']}
