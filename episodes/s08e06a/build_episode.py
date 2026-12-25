@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds episodes/s08e06a/episode.json (John 11:1-53). Run from the repo root."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *
+import author; from author import *
 ID = 's08e06a'; a = L('s08e01a'); b = L('s08e02b'); t = L('s08e03b'); m = L('s08e05b'); d = L('s08e03d')
 C = {'JESUS': a['characters']['JESUS'], **{k: b['characters'][k] for k in ['PETER', 'ANDREW', 'JAMES_Z', 'JOHN_Z', 'PHILIP']}, 'THOMAS': t['characters']['THOMAS'], 'MARTHA': m['characters']['MARTHA'], 'MARY_B': m['characters']['MARY_B']}
 C['LAZARUS'] = {"name": "Lazarus", "ref": "refs/REF-LAZARUS.jpg", "voice": "",
@@ -38,6 +38,7 @@ J = lambda *v: {('JHN', 11, x): 'JS' for x in v}
 SP = {**J(4, 7, 9, 10, 11, 14, 15, 23, 25, 26, 40, 41, 42, 43, 44), **{('JHN', 11, x): 'MT' for x in (3, 21, 22, 24, 27, 28)}, ('JHN', 11, 8): 'DI', ('JHN', 11, 12): 'DI', ('JHN', 11, 16): 'TH', ('JHN', 11, 32): 'MB',
       ('JHN', 11, 34): ['JS', 'JW'], ('JHN', 11, 36): 'JW', ('JHN', 11, 37): 'JX', ('JHN', 11, 39): ['JS', 'MT'], ('JHN', 11, 47): 'PR', ('JHN', 11, 48): 'PR', ('JHN', 11, 49): 'CA', ('JHN', 11, 50): 'CA'}
 beats([('JHN', 11, 1, 53)], SP)
+for b in author._beats: b['pause'] = {'16': 1.4, '27': 1.3, '34': 1.6, '35': 6.0, '42': 1.4, '43': 4.0, '44': 3.4, '45': 1.4}.get(b['id'][-2:], 0.85)      # silences for the assembly
 HER = LIPS.replace('His', 'Her').replace('his', 'her')
 SHAWL = " Her shawl stays over her hair and hangs still."
 WET = " The face stays exactly as wet as it is painted: nothing runs down it."
@@ -233,3 +234,5 @@ NOTES = {
 }
 finish(ID, "Lazarus, Come Out", "John 11:1-53", C, B, VO, [k + ': ' + v for k, v in NOTES.items()],
        ["Every spoken word is Scripture: John 11:1-53, complete.", "The imagery is artistic interpretation."], a['style'])
+if os.path.exists(f'episodes/{ID}/shots.json'):      # laid by pipeline/lay.py
+    p = f'episodes/{ID}/episode.json'; e = json.load(open(p)); e.update(json.load(open(f'episodes/{ID}/shots.json'))); json.dump(e, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

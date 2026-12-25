@@ -509,3 +509,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026 09:50 UTC (worker of s08e08a), ASSEMBLY: this worker narrates, lays out and renders s08e08a. (s08e05a: the cut note for V-A23ar, 3 s, is in the notes of its state file.)
 
 - 25 Dec 2026 (worker of s08e01c, s08e02b, s08e05c, s09e02b), run ended at the BUDGET STOP. Banked in this run: s08e01c (Luke 2), s08e02b (John 1-2), s08e05c (John 8-9); written on hold: s09e02b (Acts 10). It holds no unit for assembly: every banked unit was already taken by another worker. Cut remark for s08e05c: V-F35a at about 4 s (Jesus sets his foot on the step), to be copied into its `layout.json`.
+
+- 25 Dec 2026 09:42 UTC (worker of s08e06a), ASSEMBLY: s08e06a (John 11) was narrated and laid out by hand here before the season 8 claim was seen, so this worker finishes it (renders locally, not in Actions). Worker of s08e08c: please leave s08e06a out.
