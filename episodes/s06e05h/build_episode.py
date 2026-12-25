@@ -47,12 +47,13 @@ P('A05b', "Close view of a little girl and her brother in dusty clothes, holding
 P('A12a', "{ZION}, sits at the edge of a road and lifts her face and one hand to travellers in clean cloaks who ride past on donkeys without stopping. {NOHALO}. Medium-wide view.")
 P('A12b', "Close view of {ZION}, looking straight at us, her eyes full of tears, a question on her lips. {ONE}. {NOHALO}. {RUINBG}.")
 P('A16a', "{ZION}, kneels in the ash and bends over two empty, small sandals of a child that lie in her hands. {ONE}. {RUINBG}. Medium-close view.")
+P('A16b', "A mother of about thirty in a torn brown dress stands at a broken gate and stretches out both arms after her two children, who are led away far down the road by {BABSOL}. {NOBLOOD}. Wide view.")
 P('A18a', "{ZION}, stands upright before a broken wall, one hand flat on her breast, and speaks with lowered eyes, honest and ashamed. {ONE}. {NOHALO}. Medium view.")
 P('A18b', "Seen from the ruined wall: far away, small, a long line of young men and women of Judah is led off into a red evening. Wide view.")
 P('A20a', "Night: {ZION}, crouches bent over, both arms pressed round herself, on a stone floor; cold moonlight through a broken roof. {ONE}. Medium view from above.")
 
 # ===== B: chapter 2
-P('B05a', "{EMPTY}. At night a palace and strong towers of pale stone stand in huge, dark-red flames; roofs fall in. No people. Wide view.")
+P('B05a', "{EMPTY}. Night inside the ancient hill city: a plain, square, flat-roofed palace of big limestone blocks with cedar beams stands in huge, dark-red flames, its flat roof falling in; low, flat-roofed stone houses round it. No towers, no battlements, no arches, no castle. No people. Medium-wide view.")
 P('B05b', "Close view: a heavy, broken roof beam still glows in the ash beside a charred cedar panel and a fallen stone. {NOPEOPLE}. {NOWRITE}.")
 P('B10a', "Six old, white-bearded elders in rough, dark sackcloth sit side by side on the ground before a broken wall, ash on their heads, in utter silence. Exactly six men. {GRAVE}. Wide view.")
 P('B10b', "Three young women in torn grey and dull-red dresses kneel in the ash, their foreheads bowed to the ground, their loose dark hair over their faces. {THREE}. Medium view.")
@@ -71,6 +72,7 @@ P('B19c', "At the corner of {STREET}, three thin children sit close together, on
 # ===== C: chapter 3, the man who has seen affliction
 P('C01a', "{MAN}, sits on a fallen block in the middle of {TRUIN}, bent, and lifts his head to us. {ONE}. {NOHALO}. Grey light. Medium-wide view.")
 P('C02a', "{MAN}, seen from behind, small, gropes his way with one outstretched hand into deep darkness. {ONE}. Wide view.")
+P('C03a', "{MAN}, bent under a sudden storm of dust, shields his face with one arm; it is the same grey place, the same road as before. {ONE}. Medium view.")
 P('C04a', "Close view of the worn, bony hands and forearms of {MAN}, the skin dry and cracked, lying on coarse dark-brown sackcloth. {HANDS}: exactly two hands. {NOBLOOD}.")
 P('C05a', "{MAN}, stands in a narrow ring of high, dark rock walls that lean in on him from all sides. {ONE}. Seen from above. Wide view.")
 P('C06a', "{MAN}, sits in the corner of a pitch-dark stone chamber; only his face is lit by one thin, grey strip of light. {ONE}. Medium view.")
@@ -90,11 +92,13 @@ P('C25a', "{MAN}, kneels in {STREET}, and gives a thin little boy water to drink
 P('C26a', "{MAN}, sits quietly on a stone among the ruins with folded hands and looks toward the bright east, waiting. {ONE}. {NOHALO}. Seen from behind and the side. Wide view.")
 P('C31a', "A father of Judah in a brown tunic lifts his weeping small son from the ash up into his arms and holds him close. {TWO}. Warm light. {RUINBG}. Medium-close view.", 'I')
 P('C32a', "{EMPTY}. After a thunderstorm warm sunlight breaks through dark clouds over wet, green hills; the last rain falls far away. Wide view.")
+P('C33a', "Close view: the wrinkled hand of an old man rests gently on the hair of a sleeping child wrapped in a brown wool cloth. Only the hand and the child are seen. Soft morning light.", 'I')
 P('C40a', "{MAN}, and about ten {THIN}, sit in a circle on the ground among ruins and look at one another honestly, one old man with his hand on his breast. {GRAVE}. {NOHALO}. Medium-wide view.")
-P('C41a', "Twelve {THIN}, stand in {TRUIN}, their faces and open hands lifted to a high, pale sky, seen from the side. {NOHALO}. Wide view.")
+P('C41a', "Nine {THIN}, stand close together in {TRUIN}, seen from the front, both hands of each held low before the chest, palms open upward like empty bowls, their eyes lifted to a high, pale sky. No arm is stretched out. {NOHALO}. Medium-wide view.")
 P('C42a', "Close view of the bowed heads of four {THIN}, praying with closed eyes, tears on one cheek. {FOUR}. {GRAVE}.")
 P('C55a', "Seen from the bottom of a deep, dark, round pit: far above a small circle of pale sky; {MAN}, stands at the bottom, seen from behind, and calls upward. {ONE}. {NOHALO}.")
 P('C56a', "Close view of the lifted face of {MAN}, in the dark pit, mud on his cheeks, listening with held breath; soft light falls on him from far above. {ONE}. {FORMLESS}. {NOHALO}.")
+P('C57a', "Close view of {MAN}, in the dark pit, his eyes closed, all fear gone from his face, his shoulders sunk in relief; soft light from far above. {ONE}. {FORMLESS}. {NOHALO}.")
 P('C58a', "A strong hand from above holds the wrist of {MAN}, and draws him up over the stone edge of a dark pit into bright daylight. Only the hand and forearm of the helper are seen, in a plain brown sleeve. Medium view.")
 
 # ===== D: chapter 4
@@ -112,7 +116,7 @@ P('E02a', "A family of Judah with a small bundle stands outside its own house, i
 P('E03a', "A widow of about thirty-five in a black shawl walks along {STREET}, three children holding on to her dress. {FOUR}. {GRAVE}. Medium view.")
 P('E04a', "Close view: a thin hand lays a small piece of silver into the hand of a soldier in a dull-red sleeve beside a clay jar of water and a bundle of firewood. {HANDS}: exactly two hands. {NOWRITE}.")
 P('E05a', "Exhausted men of Judah with heavy loads of wood on their necks are driven along a dusty road by {BABSOL}. {NOBLOOD}. {GRAVE}. Wide view.")
-P('E14a', "{EMPTY}. The stone benches in an old city gate where the elders used to sit are empty; dry leaves blow over them, a broken wooden lyre leans against the wall. Medium-wide view.")
+P('E14a', "{EMPTY}. A square, roofless gateway of an old city with one straight stone beam over it; the two long stone benches along its walls, where the elders used to sit, are empty; dry leaves blow over them, a broken wooden lyre leans against the wall. No arch. Medium-wide view.")
 P('E15a', "Close view: a small round tambourine lies torn in the dust among ash. {NOPEOPLE}. {NOWRITE}.")
 P('E16a', "Close view: a plain golden circlet lies in the ash between broken stones. {NOPEOPLE}. {NOWRITE}.")
 P('E17a', "Close view of the dim, tired eyes of an old woman of Judah with a wrinkled face under a grey linen scarf. {ONE}. {GRAVE}.")
