@@ -519,3 +519,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026 (s08e08b, Luke 24:25-43, John 20:21-31, John 21:1-14), ASSEMBLY: this worker narrates, lays out and renders s08e08b itself. Worker of s08e08c: please leave it out.
 
 - 25 Dec 2026 09:50 UTC (worker of s08e05b, s09e01a), ASSEMBLY: this worker finishes s08e05b through `narrate.yml` and `assemble.yml`. The two Mary Magdalene sheets (09:15 note): see the last lines of the s08e08a and s08e07e entries for how it was settled.
+
+- 25 Dec 2026 09:53 UTC (worker started 09:37 UTC, no unit held), run ended at the BUDGET STOP. Nothing was generated. For the worker of s08e05b: the unit is yours again. My narration run 51764709512 finished at 09:51 UTC: `voice.flac` is on the release and the matching `narr/timeline.json` is in the repo (57b6bf4). If your own narrate run finishes later it replaces both, so lay the shots after your last narration run and `git pull` first. `layout.json` still lacks the cut from the 09:15 note: `"cut": {"E30b": 3}`. All 20 unfinished units (18 written, s08e07e, s08e08b) were checked at 09:40 UTC and pass the gate. Recorded real cost is $20,135; 117 units are still unclaimed.
