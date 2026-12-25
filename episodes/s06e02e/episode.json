@@ -22,7 +22,7 @@
    "name": "Hazael",
    "ref": "refs/REF-HAZAEL.jpg",
    "voice": "am_fenrir -2",
-   "desc": "Hazael, a high officer of the king of Aram, a tall, sinewy, smooth-mannered man of about forty with olive-brown skin, a long, handsome, cold face with high cheekbones, a hooked nose, thin lips and unblinking light-grey eyes, sleek black hair to his shoulders and a short, square-cut black beard, wearing an ankle-length robe of dark plum-coloured wool with a cream fringe and a wide bronze-studded leather belt, bareheaded"
+   "desc": "Hazael, a high officer of the king of Aram, a tall, sinewy, smooth-mannered man of about forty with olive-brown skin, a long, bony, cold face with a high, bald forehead, sharp cheekbones, a hooked nose, thin lips and unblinking light-grey eyes, very short, close-cropped, grey-flecked black hair and a narrow, black beard only at the chin, with shaven cheeks, wearing an ankle-length robe of dark plum-coloured wool with a cream fringe and a wide bronze-studded leather belt, bareheaded; no long hair"
   },
   "ATHALIAH": {
    "name": "Athaliah the queen",
@@ -46,7 +46,7 @@
    "name": "Joash king of Judah",
    "ref": "refs/REF-JOASH-KING.jpg",
    "voice": "am_liam -1",
-   "desc": "Joash king of Judah, a slender man of about forty with pale olive skin, a narrow, sensitive, uncertain face with a pointed chin, very large dark-brown eyes with shadows under them, a small mole on his left cheek, straight, dark-brown hair to his neck and a short, thin, dark-brown beard, wearing a narrow gold band round his head, an ankle-length robe of cream linen and a long mantle of deep-blue wool with a red border, leather sandals"
+   "desc": "Joash king of Judah, a soft, slightly plump man of about forty with pale olive skin, a round, sensitive, uncertain face with a pointed chin, very large dark-brown eyes with shadows under them, a small mole on his left cheek, short, straight, dark-brown hair cut level above his ears with an even fringe on his forehead, and a clean-shaven face without any beard, wearing a narrow gold band round his head, an ankle-length robe of pale ochre linen and a long mantle of dark crimson wool with a blue border, leather sandals"
   }
  },
  "blocks": {
@@ -1205,14 +1205,18 @@
   {
    "id": "C18a",
    "tag": "T",
-   "refs": [],
-   "prompt": "On a bare hill under a great, dark-leaved tree people in wool robes kneel before one tall, carved wooden post and a small stone altar with smoke; far behind them, small and forsaken, stands a tall, pale stone building on its hill. {NOWRITE}. Evening light. Wide view."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "On a bare hill under a great, dark-leaved tree people in wool robes kneel before one tall, carved wooden post and a small stone altar with smoke; far behind them, small and forsaken on another hill, stands {TEMPLE_P}. {NOWRITE}. Evening light. Wide view."
   },
   {
    "id": "C18b",
    "tag": "I",
-   "refs": [],
-   "prompt": "The great double door overlaid with gold is shut, dry leaves lie before it on the paving, a spider's web hangs across one corner. {NOPEOPLE}. {NOWRITE}. Medium view."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "The front of {TEMPLE_P}, seen close: its great, rectangular double door is shut, dry leaves lie blown in heaps before it on the pale paving, the bronze of the pillars has become dull and green. {NOPEOPLE}. {NOWRITE}. Grey light. Medium view."
   },
   {
    "id": "C19a",
@@ -1317,7 +1321,45 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-ATHALIAH": 1,
+  "REF-JEHOIADA": 1,
+  "REF-JOASH-BOY": 1,
+  "A01c": 1,
+  "A02a": 2,
+  "A02b": 2,
+  "A02c": 2,
+  "A03a": 1,
+  "A03b": 2,
+  "A09a": 1,
+  "A10b": 1,
+  "A11a": 2,
+  "A12c": 2,
+  "A12d": 1,
+  "A16a": 1,
+  "A18a": 1,
+  "A18b": 1,
+  "A20a": 1,
+  "B05a": 2,
+  "B06a": 2,
+  "B09b": 1,
+  "B09c": 1,
+  "B10a": 1,
+  "B11a": 2,
+  "B12a": 2,
+  "B12b": 1,
+  "B15a": 2,
+  "C19a": 1,
+  "C20a": 1,
+  "C20b": 2,
+  "C21b": 1,
+  "C22a": 2,
+  "D17b": 2,
+  "D18b": 2,
+  "D20b": 1,
+  "D21a": 2,
+  "D21b": 2
+ },
  "cues": {},
  "card_title": "The Hidden King",
  "card_notes": [
