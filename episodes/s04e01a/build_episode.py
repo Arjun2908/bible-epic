@@ -30,7 +30,7 @@ B = {
  "JORDANF": "the river Jordan in flood, a wide, brown, full river between flooded reeds and willows on a green plain",
  "BED": "the dry bed of the river Jordan, a broad road of pale stones and firm sand between two green, reed-grown banks, with no water in it at all",
  "HORN": "a ram's horn, one plain, curved, ridged animal horn, brown and cream, no longer than a forearm",
- "COMMANDER": "a tall man in a plain, pale, ankle-length linen robe, seen only from behind, a long, straight, drawn bronze sword held upright in his right hand, his head covered with a plain pale cloth, so that his face is never seen; no wings, no halo, no armour",
+ "COMMANDER": "a tall man in a plain, pale, ankle-length linen robe, seen only from behind, a drawn bronze sword held upright in his right hand, its dull golden-brown, leaf-shaped blade running straight into a plain wooden grip without any cross-guard, his head covered with a plain pale cloth, so that his face is never seen; no wings, no halo, no armour",
 }
 VO = {"G": "bm_george -2", "JO": "am_fenrir", "KJ": "bm_fable -2", "RP": "am_echo", "RA": "af_heart", "SP": "am_puck -1", "CM": "bm_daniel"}
 J = 'JOS'
@@ -106,7 +106,7 @@ M('E08a', "Seen from the side: six bearded Israelite men in cream, brown and gre
 P('E18a', "Seen from the bank: {JORDANF}, runs again, brown and full over its banks, where the dry bed was; on the near side, small, four men in white with a golden chest have just come up onto the grass. Wide view.")
 P('E20a', "On a green plain at evening twelve big, rounded grey stones stand set up on the ground in one ring, each separate from the next, exactly twelve stones; low wool tents far behind. {NOPEOPLE}. Seen a little from above. Wide view.")
 M('E21a', "{JOSHUA}, stands beside a heap of big rounded river stones, one hand on the topmost, and speaks to {HEBREWS}, who sit on the grass before him, seen from behind. {NOHALO}. Evening light. Medium-wide view.", "He speaks, his hand resting on the stone; the people sit still with their backs to us." + LP)
-M('E22a', "Many years later: an old white-bearded Israelite grandfather and a small boy stand hand in hand before big, moss-grown, rounded stones; the boy points at them and looks up at the old man. {TWO}. A river plain behind. Medium view.", "The boy keeps pointing at the stones; the old man looks down at him and speaks quietly. Exactly two people.", 'I')
+M('E22a', "Many years later: an old white-bearded Israelite grandfather and a small boy stand hand in hand before big, moss-grown, rounded stones; the boy points at them and looks up at the old man. {TWO}. A river plain behind. Medium view.", "The boy keeps his arm stretched out; the old man looks down at him and speaks quietly. Exactly two people.", 'I')
 
 # ===== F: Joshua 5
 M('F13a', "At dusk {JOSHUA}, stands alone on a path before the plain of Jericho and looks up, startled, his hand at the grip of his sheathed sword; far behind him a long, high mud-brick wall. {ONE}. {NOHALO}. Medium-wide view.", "He stands still and stares ahead; his hand stays on the grip. The sword stays in its sheath. Exactly one man.")
