@@ -99,7 +99,7 @@
    "name": "Joseph",
    "ref": "refs/REF-JOSEPH-56.jpg",
    "voice": "am_adam 1",
-   "desc": "Joseph in later life, a handsome, well-built, broad-shouldered man who looks about fifty-five, with warm brown skin, fine lines at the eyes and across the brow, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, a completely smooth, beardless face, and short, neatly trimmed curly black hair well streaked with grey that leaves his ears uncovered, bareheaded, wearing a long, ankle-length short-sleeved robe of fine pleated white linen that hides his knees and shins and reaches down to his ankles, with a broad sash of deep blue and gold, a heavy gold chain of large round links around his neck that hangs to the middle of his chest, a gold signet ring on his right hand, and fine leather sandals"
+   "desc": "Joseph in later life, a handsome, well-built, broad-shouldered man of fifty-five who looks his age, with warm brown skin, a fuller heart-shaped face with heavy lines across the forehead, crow’s feet at the eyes and deep folds beside the mouth, large bright dark eyes with long lashes under fine brows, a small straight nose, a completely smooth, beardless face, and short, neatly trimmed curly hair that is more grey than black and leaves his ears uncovered, bareheaded, wearing a long, ankle-length short-sleeved robe of fine pleated white linen that hides his knees and shins and reaches down to his ankles, with a broad sash of deep blue and gold, a heavy gold chain of large round links around his neck that hangs to the middle of his chest, a gold signet ring on his right hand, and fine leather sandals"
   }
  },
  "blocks": {
@@ -117,7 +117,6 @@
   "PORTERS": "Egyptian workers with reddish-brown skin and short black hair, in knee-length white linen tunics with short sleeves that cover the chest",
   "SILOS": "a walled granary yard with a row of tall, round, beehive-shaped grain bins of whitewashed mud brick, each with a small square hatch near its domed top reached by a mud-brick stair",
   "CHARIOT": "a light two-wheeled Egyptian chariot with a low open body of gilded wood and two spoked wheels, drawn by two brown horses in plain leather harness",
-  "HUNGRY": "a crowd of thin, hungry Egyptian men and women with reddish-brown skin and hollow cheeks, in worn white linen tunics and dresses that cover the chest, holding empty baskets, empty clay bowls and empty sacks",
   "SILVER": "small rings and broken pieces of plain silver, weighed out; no coins",
   "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
   "GRAINLAND": "broad, level fields of tall, ripe golden wheat stretching along a blue-green river with date palms, under a clear sky",
@@ -135,6 +134,8 @@
   "ALTAR": "a low square altar built of rough unhewn field stones piled without mortar, about waist high, with no carving and no steps",
   "MEMFACE": "Painted as a memory of long ago: soft, dim and amber, the edges of the picture lost in darkness",
   "NOFIGURE": "The light comes from outside the frame and is only light: no figure, no face, no hand, no shape and no wings in it",
+  "EGFOLK": "Egyptian men and women with reddish-brown skin and hollow cheeks, all with straight black hair, the men clean-shaven without any beard and with hair cut at the jaw, the women with longer hair, all in worn, dusty, plain white linen tunics and dresses with two short sleeves that cover both shoulders and the chest",
+  "EGNOTE": "No Egyptian has a beard, no one has curly hair, and no one has a bare shoulder or a bare chest",
   "NIGHTTENT": "inside a large dim tent of woven black goat-hair cloth at night, with wooden poles and woven rugs on the ground; no animals, no wooden door",
   "ROAD": "a broad dusty track across dry, stony southern plains with dead yellow grass, grey thorn bushes and low bare hills under a pale hot sky; no walls, no buildings, no town",
   "ROADBG": "Behind them there is only the dry pale-yellow plain, low bare hills and a pale sky: no tents, no walls, no buildings",
@@ -1417,7 +1418,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "Character reference sheet of {JOSEPH_56}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. He is clearly a man of fifty-five, with much grey in his short black hair, and has no beard. {SHEETBG}."
+   "prompt": "Character reference sheet of {JOSEPH_56}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The attached portrait shows him as a young man; twenty-five years have passed. Now he is clearly fifty-five: a fuller, heavier face with softening jaw, three heavy lines across his forehead, crow’s feet at his eyes, deep folds beside his mouth, and his short curly hair is more grey than black. He is completely clean-shaven, no beard. {SHEETBG}."
   },
   {
    "id": "A01a",
@@ -1830,7 +1831,7 @@
     "JUDAH_M",
     "JOSEPH_V"
    ],
-   "prompt": "On the whitewashed porch of a large Egyptian house: {JOSEPH_V}, on the right, stretches out his arm and points to the left into the distance, giving directions, and {JUDAH_M}, on the left, follows his hand with his eyes. {TWO}. {ONLYJ}. {NOWRITE}. {NOHALO}. Medium view."
+   "prompt": "On the whitewashed porch of a large Egyptian house, medium view of two men: on the right {JOSEPH_V}, stretches out his left arm toward the right edge of the picture and points into the distance, giving directions; on the left {JUDAH_M}, listens with both arms hanging at his sides and turns his eyes to where Joseph points. Only Joseph points; Judah does not lift a hand. {TWO}. {ONLYJ}. {NOWRITE}. {NOHALO}."
   },
   {
    "id": "A28c",
@@ -1875,7 +1876,7 @@
     "JOSEPH_V",
     "JACOB_O"
    ],
-   "prompt": "{JOSEPH_V}, on the left, has thrown both arms around {JACOB_O}, on the right, and holds him tightly, his face buried in the old man's neck and shoulder; the old man's arms are around his son's back and his eyes are closed. A wooden staff lies in the grass at their feet. {TWO}. {GOSHENBG}. {NOHALO}. Medium view."
+   "prompt": "One single picture: a father and son in each other's arms in the middle of a wide green pasture, the evening sky dull and evenly grey-blue behind them. On the left {JOSEPH_V}, has thrown both arms around {JACOB_O}, on the right, and weeps with his face buried in the old man's neck; both stand. A wooden staff lies in the grass at their feet. Exactly two people in the whole picture, each painted only once, no one else standing anywhere. No halo, no glow and no bright patch in the sky behind their heads. Full-length view."
   },
   {
    "id": "A29e",
@@ -1895,7 +1896,7 @@
     "JACOB_O",
     "JOSEPH_V"
    ],
-   "prompt": "Close view of two men face to face: {JACOB_O}, on the left, holds the face of {JOSEPH_V}, on the right, between both his old brown hands and looks at it as if he could never look enough. {TWO}. {GOSHENBG}. {NOHALO}."
+   "prompt": "Close view of two men face to face: {JACOB_O}, on the left, holds the face of {JOSEPH_V}, on the right, between both his old brown hands and gazes at it with tears of joy, while Joseph looks back at him with a tender smile. The old man's fingers are bare: no ring and no gold on his hands. {TWO}. {GOSHENBG}. {NOHALO}."
   },
   {
    "id": "A30b",
@@ -1946,7 +1947,7 @@
     "JOSEPH_V",
     "JUDAH_M"
    ],
-   "prompt": "{JOSEPH_V}, on the right, leans toward {JUDAH_M}, in the middle, with one finger raised, preparing him for a question, while a second bearded herdsman in a dull green robe on the left listens closely. {THREE}. {ONLYJ}. {GOSHENBG}. {NOHALO}. Medium view."
+   "prompt": "{JOSEPH_V}, on the left, stands with his right hand raised and one finger lifted, instructing two bearded men who stand facing him on the right and listen closely with their arms hanging at their sides: {JUDAH_M}, and behind him a second bearded herdsman in a dull green robe. Only Joseph lifts a hand. {THREE}. {ONLYJ}. {GOSHENBG}. {NOHALO}. Medium view."
   },
   {
    "id": "A34a",
@@ -2234,7 +2235,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "In {HALLJ}, {JOSEPH_V}, stands on the right on a low step, and before him on the left crowds {HUNGRY}, stretching out empty hands and empty bowls to him. {ONLYJ}. Medium wide view."
+   "prompt": "In {HALLJ}, {JOSEPH_V}, stands on the right on a low step, and before him on the left crowd {EGFOLK}, stretching out empty hands, empty baskets and empty clay bowls to him. {EGNOTE}. {ONLYJ}. Medium wide view."
   },
   {
    "id": "B15c",
@@ -2273,7 +2274,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "{JOSEPH_V}, stands on the left beside a low mud-brick wall and watches as {FARMERS}, drive a flock of thin sheep and goats and a few bony cattle through a gap into a walled pen. {ONLYJ}. {NOWRITE}. Medium wide view."
+   "prompt": "{JOSEPH_V}, stands on the left beside a low mud-brick wall and watches as three of {FARMERS}, with wooden sticks drive a flock of thin sheep and goats and a few bony cattle through a gap into a walled pen. {EGNOTE}. {NOWRITE}. Medium wide view."
   },
   {
    "id": "B17c",
@@ -2289,7 +2290,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "A year later in {HALLJ}: a silent crowd of even thinner Egyptian men and women with reddish-brown skin and hollow cheeks, in worn, dusty white linen that covers the chest, stands with empty hanging hands on the left before {JOSEPH_V}, on the right. {ONLYJ}. No animals. Medium wide view."
+   "prompt": "A year later in {HALLJ}: a silent crowd of {EGFOLK}, even thinner than before, stands with empty hanging hands on the left before {JOSEPH_V}, on the right. {EGNOTE}. No animals. Medium wide view."
   },
   {
    "id": "B18b",
@@ -2319,7 +2320,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "In {HALLJ}, many Egyptian men and women in worn white linen that covers the chest kneel with their foreheads to the ground on the left before {JOSEPH_V}, who stands on the right with a troubled, compassionate face. {ONLYJ}. No chains, no ropes, no whips. Wide view."
+   "prompt": "In {HALLJ}, many {EGFOLK}, kneel with their foreheads to the ground on the left before {JOSEPH_V}, who stands on the right with a troubled, compassionate face. Their backs and shoulders are fully covered by their white linen clothes. {EGNOTE}. No chains, no ropes, no whips. Wide view."
   },
   {
    "id": "B19c",
@@ -2335,7 +2336,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "At the edge of a barren field, one of {FARMERS}, on the left, lays a clod of dry earth into the open hands of {JOSEPH_V}, on the right, as a sign that his field is sold, and lowers his eyes; more farmers wait in a line behind him. {ONLYJ}. {NOWRITE}. Medium view."
+   "prompt": "At the edge of a barren field, one of {FARMERS}, on the left, lays a clod of dry earth into the open hands of {JOSEPH_V}, on the right, as a sign that his field is sold, and lowers his eyes; three more such clean-shaven farmers in white linen tunics wait in a line behind him with empty hands. {EGNOTE}. {NOWRITE}. Medium view."
   },
   {
    "id": "B20b",
@@ -2372,7 +2373,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "{JOSEPH_V}, on the right, pours golden seed grain from a wooden bowl into the cloth that an Egyptian farmer in a worn white linen tunic, on the left, holds open with both hands; other men and women in white linen wait behind the farmer. {ONLYJ}. {PLAINWALL}. Medium view."
+   "prompt": "{JOSEPH_V}, on the right, pours golden seed grain from a wooden bowl into the cloth that one of {FARMERS}, on the left, holds open with both hands; behind the farmer wait {EGFOLK}. {EGNOTE}. {PLAINWALL}. Medium view."
   },
   {
    "id": "B23b",
@@ -2409,7 +2410,7 @@
    "refs": [
     "JOSEPH_V"
    ],
-   "prompt": "In {HALLJ}, thankful Egyptian men and women in white linen that covers the chest kneel on the left with lifted faces and hands on their hearts before {JOSEPH_V}, who stands on the right and holds out both hands to raise them. {ONLYJ}. {NOHALO}. Medium wide view."
+   "prompt": "In {HALLJ}, thankful {EGFOLK}, kneel on the left with lifted faces and hands on their hearts before {JOSEPH_V}, who stands on the right and holds out both hands to raise them. {EGNOTE}. {ONLYJ}. {NOHALO}. Medium wide view."
   },
   {
    "id": "B25b",
@@ -2669,7 +2670,7 @@
    "id": "V-A10a",
    "from": "A10a",
    "duration": 6,
-   "prompt": "Animate this painting. The sons pass one bundle along the row from hand to hand toward the donkey. The father holds the halter still. Exactly six people from beginning to end. The donkey stands still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The five sons stand in their row holding their bundles and shift their feet a little; the father holds the donkey's halter still and looks over them. Exactly six people from beginning to end. The bundles stay in their hands. The donkey stands still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A10b",
@@ -3443,7 +3444,39 @@
   "B25b": 1,
   "B26b": 1,
   "B27a": 2,
-  "B27b": 1
+  "B27b": 1,
+  "A26a": 1,
+  "A26b": 2,
+  "A27a": 2,
+  "A28c": 2,
+  "B30a": 1,
+  "B30b": 1,
+  "A10a": 1,
+  "A12a": 2,
+  "A20a": 2,
+  "A20b": 1,
+  "A27b": 2,
+  "A28a": 2,
+  "A29a": 3,
+  "A29b": 3,
+  "A29c": 3,
+  "A29e": 1,
+  "A31a": 2,
+  "A31b": 1,
+  "B01a": 3,
+  "B02a": 3,
+  "B04a": 1,
+  "B05a": 2,
+  "B06a": 3,
+  "B07a": 3,
+  "B11a": 3,
+  "B12a": 1,
+  "B14b": 3,
+  "B16a": 1,
+  "B26a": 2,
+  "REF-LEVI-MID": 1,
+  "REF-DINAH-MID": 3,
+  "REF-JACOB-147": 3
  },
  "cues": [],
  "card_title": "Jacob Goes Down to Egypt",
