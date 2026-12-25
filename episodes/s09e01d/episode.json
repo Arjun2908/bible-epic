@@ -1,0 +1,807 @@
+{
+ "id": "s09e01d",
+ "title": "The Seven",
+ "passage": "Acts 6",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: where people are described they are Jewish people of that land, fully dressed in simple tunics and mantles of wool or linen; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "PETER": {
+   "name": "Simon Peter",
+   "ref": "refs/REF-PETER.jpg",
+   "voice": "am_onyx 1",
+   "desc": "Simon Peter, a first-century Galilean Jewish fisherman of about thirty-five, broad, thickset and strong, with olive-brown, wind-burnt skin, a wide, open, impulsive face with a heavy brow, a short broad nose and lively dark brown eyes, thick, curly dark-brown hair and a full, curly dark-brown beard, wearing a knee-length tunic of rust-brown wool with a wide leather belt, a dark-grey wool mantle over one shoulder and leather sandals"
+  },
+  "ANDREW": {
+   "name": "Andrew",
+   "ref": "refs/REF-ANDREW.jpg",
+   "voice": "am_eric",
+   "desc": "Andrew, a first-century Galilean Jewish fisherman of about thirty, tall and lean, with olive-brown, wind-burnt skin, a long, friendly face with a wide mouth, a slightly crooked nose and warm, eager brown eyes, straight, reddish-brown hair to his ears and a short, thin reddish-brown beard, wearing a knee-length tunic of dull green wool with a rope belt, a light-brown wool mantle and leather sandals"
+  },
+  "JAMES_Z": {
+   "name": "James the son of Zebedee",
+   "ref": "refs/REF-JAMES-ZEBEDEE.jpg",
+   "voice": "am_michael 1",
+   "desc": "James the son of Zebedee, a first-century Galilean Jewish fisherman of about twenty-eight, square-shouldered and muscular, with olive-brown skin, a square, stern face with a strong jaw, thick straight black brows and fierce dark eyes, short, wavy black hair and a dense, short black beard, wearing a knee-length tunic of dark slate-blue wool with a leather belt, a brown wool mantle and leather sandals"
+  },
+  "JOHN_Z": {
+   "name": "John the son of Zebedee",
+   "ref": "refs/REF-JOHN-ZEBEDEE.jpg",
+   "voice": "am_liam",
+   "desc": "John the son of Zebedee, a first-century Galilean Jewish fisherman of about twenty-two, slender and wiry, with olive-brown skin, a narrow, keen, thoughtful face with a pointed chin, a fine straight nose and large, intent dark eyes, wavy black hair to his ears and a first thin black beard, wearing a knee-length tunic of dull wine-red wool with a leather belt, a plain oatmeal-coloured mantle and leather sandals"
+  },
+  "CAIAPHAS": {
+   "name": "Caiaphas",
+   "ref": "refs/REF-CAIAPHAS.jpg",
+   "voice": "bm_fable -2",
+   "desc": "Caiaphas the high priest, a Jewish man of about fifty-five with olive-brown skin, a heavy, square, commanding face with a broad forehead, cool, heavy-lidded grey-brown eyes, a strong hooked nose and a wide, well-combed iron-grey beard to the chest, stout and upright, in an ankle-length robe of fine cream-white linen with a wide sash of dark purple, a long mantle of dark-purple wool and a high, smoothly wound turban of plain white linen; no breastplate, no crown, no gold plate"
+  },
+  "MOSES": {
+   "name": "Moses",
+   "ref": "refs/REF-MOSES.jpg",
+   "voice": "bm_daniel -1",
+   "desc": "Moses at eighty, a tall, upright, sinewy old man who looks about seventy, with sun-darkened olive-brown skin, a long, strong-boned, deeply lined face with a high forehead, a straight nose and deep-set, intense dark eyes under heavy straight grey brows, thick, curly iron-grey hair to his shoulders and a full, long iron-grey beard, wearing a calf-length long-sleeved tunic of undyed tan wool with a brown leather belt, a charcoal-grey wool mantle with one broad crimson stripe along its edge over his shoulders, and worn leather sandals"
+  },
+  "STEPHEN": {
+   "name": "Stephen",
+   "ref": "refs/REF-STEPHEN.jpg",
+   "voice": "am_puck -1",
+   "desc": "Stephen, a Greek-speaking Jewish man of about thirty-two, of middle height and slim, with light olive-brown skin, a clear, open, heart-shaped face with wide-set grey-green eyes, a straight, narrow nose and a calm, friendly mouth, thick, tightly curled dark-blond-brown hair cut short and a short, close, curly beard of the same colour, wearing an ankle-length tunic of pale blue-grey wool with a narrow leather belt, a mantle of warm clay-red wool over the left shoulder and leather sandals"
+  },
+  "PHILIP_E": {
+   "name": "Philip, one of the seven",
+   "ref": "refs/REF-PHILIP-EVANGELIST.jpg",
+   "voice": "am_fenrir 1",
+   "desc": "Philip, one of the seven, a Greek-speaking Jewish man of about thirty-eight, wiry, long-legged and sun-browned, with a long, lively face, a high forehead, a prominent, slightly bent nose, deep smile lines and quick dark brown eyes, straight black hair receding at the temples and a neat black beard that is grey on both sides of the chin, wearing a knee-length tunic of saffron-brown wool with a dark leather belt, a short travelling cloak of dark olive wool and leather sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "CROWD": "a crowd of first-century Jewish men and women with olive-brown skin, the men bearded, in ankle-length tunics and mantles of undyed cream, brown, grey and dull blue wool with tassels at the corners, the women with linen head shawls",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "COURTB": "a wide paved court of the temple in Jerusalem, open to the sky, with long colonnades of plain square white limestone pillars; no domes, no statues, no crosses",
+  "COURTBG": "Behind there are only plain square pillars of white limestone in daylight, out of focus: no statues, no writing",
+  "COUNCIL": "members of the Sanhedrin, grave Jewish men between forty and seventy with full beards, some in plain cream linen robes and wound white turbans, some in dark brown, charcoal and dark-green tunics with long tasselled mantles and wound head cloths, all with empty hands",
+  "CHALL": "a council chamber with plain walls of large pale limestone blocks and one low stone bench running in a half circle along the wall, lit by a few small clay oil lamps on ledges; no windows, no statues, no pictures, no arches",
+  "CHBG": "Behind there is only a plain wall of large pale limestone blocks in dim lamplight, out of focus: no windows, no pictures",
+  "GUARDS": "temple guards, sturdy bearded Jewish men in knee-length brown tunics, plain dark leather jerkins and wound head cloths, with short wooden staffs; no helmets, no armour, no swords",
+  "ROOM": "a large, plain room with bare, smooth, whitewashed walls, a flat ceiling of wooden beams and woven mats on the floor; no windows, no chairs, no pictures, no curtains",
+  "RBG": "Behind there is only a bare, whitewashed wall in warm, dim light, out of focus: no windows, no pictures, no writing",
+  "BELIEVERS": "believers, first-century Jewish men and women of every age with olive-brown skin, the men bearded, in plain tunics and mantles of brown, grey, ochre and dull blue wool, the women with linen head shawls",
+  "NOSMILE": "Their faces are grave and their lips are closed",
+  "YARDJ": "a wide, plain inner courtyard in Jerusalem between flat-roofed houses of pale limestone, paved with worn stone, in clear daylight; no arches, no columns, no trees",
+  "YARDBG": "Behind there is only a plain limestone house wall in soft daylight, out of focus: no windows, no pictures",
+  "WIDOWS": "elderly Jewish widows of sixty to seventy-five with lined faces, in worn, ankle-length dark-grey and dark-brown wool dresses and plain dark head shawls",
+  "GRECIAN": "Greek-speaking Jewish men with short, trimmed hair and short beards, in pale blue, sand-coloured and light-green tunics with neatly draped mantles",
+  "HEBRAIC": "Hebraic Jewish men of Judea with long, full beards and wound head cloths, in brown and undyed cream tunics with tasselled mantles",
+  "TWELVE": "the apostles, twelve bearded men in knee-length wool tunics of rust-brown, dull green, slate-blue, wine-red, ochre, moss-green and grey",
+  "FIVE": "in this order from left to right: a stout man with a round face and a full brown beard in a dark-green tunic, a tall, thin man with a long black beard in a cream tunic, a young, broad man with a short red-brown beard in a dull-purple tunic, a grey-haired man with a square grey beard in an ochre tunic, and a dark-skinned Syrian man with a trimmed black beard in a white tunic with a striped mantle",
+  "SYNG": "the plain, square main room of a synagogue in Jerusalem, with bare limestone walls, stone benches along three sides and square, plain pillars, in grey daylight; no pictures, no statues, no arches, no seven-branched lamp",
+  "SYNBG": "Behind there is only a bare limestone wall in grey daylight, out of focus",
+  "OPPON": "men of the Synagogue of the Freedmen, Jews from Cyrene, Alexandria, Cilicia and Asia between thirty and sixty: one dark-skinned North African in a striped mantle, one lean man in a white linen tunic, one heavy man in a dark-blue mantle, one grey-bearded man in a brown mantle, their beards trimmed short",
+  "LANE": "a narrow street of plain pale limestone houses in Jerusalem under a grey, overcast sky; no arches, no signs",
+  "WITN": "two bearded Jewish men, one thin with a narrow face in a dirty mustard-yellow tunic, one stocky with a pock-marked face in a dark-brown tunic"
+ },
+ "voices": {
+  "PE": "am_onyx 1",
+  "WI": "am_echo -1"
+ },
+ "beats": [
+  {
+   "id": "bact6_01",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In those days when the disciples were increasing in number, the Grecian Jews among them began to grumble against the Hebraic Jews because their widows were being overlooked in the daily distribution of food."
+    }
+   ]
+  },
+  {
+   "id": "bact6_02",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the Twelve summoned all the disciples and said,"
+    },
+    {
+     "sp": "PE",
+     "text": "It is unacceptable for us to neglect the word of God in order to wait on tables."
+    }
+   ]
+  },
+  {
+   "id": "bact6_03",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PE",
+     "text": "Therefore, brothers, select from among you seven men confirmed to be full of the Spirit and wisdom. We will assign this responsibility to them"
+    }
+   ]
+  },
+  {
+   "id": "bact6_04",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PE",
+     "text": "and will devote ourselves to prayer and to the ministry of the word."
+    }
+   ]
+  },
+  {
+   "id": "bact6_05",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "This proposal pleased the whole group. They chose Stephen, a man full of faith and of the Holy Spirit, as well as Philip, Prochorus, Nicanor, Timon, Parmenas, and Nicolas from Antioch, a convert to Judaism."
+    }
+   ]
+  },
+  {
+   "id": "bact6_06",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They presented these seven to the apostles, who prayed and laid their hands on them."
+    }
+   ]
+  },
+  {
+   "id": "bact6_07",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the word of God continued to spread. The number of disciples in Jerusalem grew rapidly, and a great number of priests became obedient to the faith."
+    }
+   ]
+  },
+  {
+   "id": "bact6_08",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Stephen, who was full of grace and power, was performing great wonders and signs among the people."
+    }
+   ]
+  },
+  {
+   "id": "bact6_09",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But resistance arose from what was called the Synagogue of the Freedmen, including Cyrenians, Alexandrians, and men from the provinces of Cilicia and Asia. They disputed with Stephen,"
+    }
+   ]
+  },
+  {
+   "id": "bact6_10",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "but they could not stand up to his wisdom or the Spirit by whom he spoke."
+    }
+   ]
+  },
+  {
+   "id": "bact6_11",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then they prompted some men to say,"
+    },
+    {
+     "sp": "WI",
+     "text": "We heard Stephen speak words of blasphemy against Moses and against God."
+    }
+   ]
+  },
+  {
+   "id": "bact6_12",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they stirred up the people, elders, and scribes and confronted Stephen. They seized him and brought him before the Sanhedrin,"
+    }
+   ]
+  },
+  {
+   "id": "bact6_13",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "where they presented false witnesses who said,"
+    },
+    {
+     "sp": "WI",
+     "text": "This man never stops speaking against this holy place and against the law."
+    }
+   ]
+  },
+  {
+   "id": "bact6_14",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "WI",
+     "text": "For we have heard him say that Jesus of Nazareth will destroy this place and change the customs that Moses handed down to us."
+    }
+   ]
+  },
+  {
+   "id": "bact6_15",
+   "ref": {
+    "book": "ACT",
+    "ch": 6,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "All who were sitting in the Sanhedrin looked intently at Stephen, and they saw that his face was like the face of an angel."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-STEPHEN",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {STEPHEN}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-PHILIP-EVANGELIST",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {PHILIP_E}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {YARDJ}: {BELIEVERS}, stand close together, so many that they fill the whole courtyard and the flat roofs round it. {NOWRITE}. Forenoon. Very wide view from above."
+  },
+  {
+   "id": "A01b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {YARDJ}: at a long, low wooden table two bearded men in brown tunics hand flat loaves of bread to a line of waiting women on the right; on the left, apart and forgotten, two {WIDOWS}, stand with empty wooden bowls and watch. Medium-wide view."
+  },
+  {
+   "id": "A01c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {WIDOWS}: one of them alone, her tired eyes lowered to the empty wooden bowl in her thin, wrinkled hands. {ONE}. {YARDBG}."
+  },
+  {
+   "id": "A01d",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {YARDJ}: on the left three {GRECIAN}, complain with worried, displeased faces, one of them pointing back out of the picture on the left; on the right three {HEBRAIC}, listen with frowns. Exactly six men, a clear gap between the two groups. Medium view."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [
+    "PETER",
+    "ANDREW",
+    "JAMES_Z",
+    "JOHN_Z"
+   ],
+   "prompt": "In {YARDJ}: {PETER}, stands on a low stone step on the left with {ANDREW}, {JAMES_Z}, and {JOHN_Z}, close behind him, and speaks to a great crowd of {BELIEVERS}, seen from behind in the foreground. Wide view."
+  },
+  {
+   "id": "A02b",
+   "tag": "T",
+   "refs": [
+    "PETER"
+   ],
+   "prompt": "Close view of {PETER}, speaking seriously and kindly, one hand on his chest. {ONE}. {YARDBG}."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {YARDJ}: {BELIEVERS}, talk together in small groups; in the middle an old white-bearded man lays his hand on the shoulder of {STEPHEN}, and looks round at the others for their agreement. Medium-wide view."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [
+    "PETER",
+    "JOHN_Z",
+    "JAMES_Z",
+    "ANDREW"
+   ],
+   "prompt": "In {ROOM}: {PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, kneel side by side in prayer with open hands. {FOUR}: four men. {NOHALO}. Grey morning light. Medium view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "Close view of {STEPHEN}, listening to someone outside the picture on the left, clear-eyed, calm and glad, his lips closed. {ONE}. {YARDBG}."
+  },
+  {
+   "id": "A05b",
+   "tag": "T",
+   "refs": [
+    "PHILIP_E"
+   ],
+   "prompt": "Close view of {PHILIP_E}, looking to the right, eager and thoughtful, his lips closed. {ONE}. {YARDBG}."
+  },
+  {
+   "id": "A05c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {YARDJ}: exactly five men stand side by side in one single row and face us, none hidden behind another, {FIVE}. Their hands hang empty at their sides. {NOSMILE}. Exactly five people. Medium view."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN",
+    "PHILIP_E"
+   ],
+   "prompt": "In {ROOM}: seven men kneel in one row, seen from the side, with bowed heads, at the left end {STEPHEN}, next to him {PHILIP_E}; behind them stand {TWELVE}, and lay their hands on the heads and shoulders of the kneeling men. {NOHALO}. Wide view."
+  },
+  {
+   "id": "A06b",
+   "tag": "T",
+   "refs": [
+    "PETER",
+    "STEPHEN"
+   ],
+   "prompt": "Close view: {PETER}, on the right, his eyes closed in prayer, lays both his strong hands on the curly head of {STEPHEN}, who kneels before him on the left with bowed head. {TWO}. {NOHALO}. {RBG}."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [
+    "ANDREW"
+   ],
+   "prompt": "At evening in a street of Jerusalem {ANDREW}, stands in an open doorway and speaks to a dozen {BELIEVERS}, who sit and stand close round the step and listen. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "A07b",
+   "tag": "T",
+   "refs": [
+    "JOHN_Z"
+   ],
+   "prompt": "In {COURTB}: a long line of priests, bearded Jewish men in plain white linen robes with wound white turbans, stands before {JOHN_Z}, on the right; the foremost priest, grey-bearded, bows his head and holds the apostle's hand in both of his. Medium-wide view."
+  },
+  {
+   "id": "B08a",
+   "tag": "I",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {LANE}: {STEPHEN}, kneels beside the mat of a sick young man, who sits up with a clear, astonished face and grasps his arm; an old mother behind them holds both hands before her mouth. {THREE}: two men, one woman. Medium view."
+  },
+  {
+   "id": "B08b",
+   "tag": "I",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {LANE}: {CROWD}, press round {STEPHEN}, in the middle, who helps an old lame man take his first upright steps, his crutch lying on the ground behind him. Medium-wide view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {SYNG}: {STEPHEN}, stands alone on the left; on the right four {OPPON}, have risen from the stone bench and argue against him with sharp gestures. Exactly five men. Wide view."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "{STEPHEN}, answers with quiet authority, one open hand held out before him, his eyes on someone outside the picture on the right. {ONE}. {SYNBG}. {NOHALO}. Medium-close view."
+  },
+  {
+   "id": "B10b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In {SYNG}: four {OPPON}, have sunk back on the stone bench, silent, one staring at the floor, one gripping his own beard, two exchanging a dark look. {FOUR}: four men. Medium view."
+  },
+  {
+   "id": "C11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a dim corner of {LANE}, at dusk: the heavy man in the dark-blue mantle, seen from behind, whispers to {WITN}, who listen with greedy, uneasy eyes. {THREE}: three men. Medium-close view."
+  },
+  {
+   "id": "C12a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {LANE}: an angry crowd of bearded men in brown, grey and blue mantles, among them two old elders with white beards and two scribes with wound white turbans, closes in from the right on {STEPHEN}, who stands alone on the left and does not step back. Every hand is empty: no stones, no sticks. Wide view."
+  },
+  {
+   "id": "C12b",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "Two {GUARDS}, hold {STEPHEN}, by both arms and lead him away to the right along a high limestone wall, his clay-red mantle half fallen from his shoulder, his face calm. {THREE}: three men. {NOSMILE}. Medium view."
+  },
+  {
+   "id": "C12c",
+   "tag": "T",
+   "refs": [
+    "STEPHEN",
+    "CAIAPHAS"
+   ],
+   "prompt": "In {CHALL}: {STEPHEN}, stands alone in the middle of the floor, seen from behind, before the half circle of about twenty seated {COUNCIL}, with {CAIAPHAS}, in the centre facing us. Wide view."
+  },
+  {
+   "id": "C13a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {CHALL}: {WITN}, stand on the right; the thin one points with a stretched-out arm to the left at {STEPHEN}, who stands on the left with his arms hanging at his sides and looks at them quietly. {THREE}: three men in front. Medium view."
+  },
+  {
+   "id": "C13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. The high, plain, square white and gold sanctuary of the temple in Jerusalem rises over its wide, empty court under a heavy grey evening sky. {NOWRITE}. No domes, no towers, no crosses, no statues. Wide view."
+  },
+  {
+   "id": "C13c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: one large, closed old scroll of parchment on two plain wooden rollers, wrapped in a dark-red cloth, lies on a stone ledge in dim lamplight. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "C14b",
+   "tag": "T",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Remembered from long ago: {MOSES}, stands on a rocky height in the desert, seen from the side, and holds two plain, blank stone tablets with straight flat top edges and square corners before his chest. {ONE}. {NOWRITE}. Pale morning sky. Medium view."
+  },
+  {
+   "id": "C15a",
+   "tag": "T",
+   "refs": [
+    "CAIAPHAS"
+   ],
+   "prompt": "Close view of five seated {COUNCIL}, with {CAIAPHAS}, in the middle, who all stare at the same place in front of them, struck silent, the anger gone from their faces. Exactly five men. {CHBG}."
+  },
+  {
+   "id": "C15b",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "Close view of {STEPHEN}, facing us, his face full of deep, untroubled peace. His forehead, cheeks and eyes are lit by a clear, soft brightness, by far the brightest thing in the picture; his hair, beard and clothes are not lit up. The wall behind his head is dark and plain. {ONE}. No halo, no rays, no wings."
+  },
+  {
+   "id": "C15c",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {CHALL}: {STEPHEN}, stands alone in the middle of the dim floor, small and upright, his calm face clear and bright, and round him in the half circle all the seated {COUNCIL}, look at him in silence. Seen from the side. {NOHALO}. Wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand together; here and there one turns his head a little to his neighbour. Everyone stays where he stands. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. A man lays one loaf in the hands of the first woman on the right, who keeps it; the two widows on the left stand quite still with their empty bowls. No one looks at them. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01c",
+   "from": "A01c",
+   "duration": 6,
+   "prompt": "Animate this painting. She stands quite still like a portrait and only breathes; her eyes stay on the empty bowl. The bowl stays empty. Her mouth does not move. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01d",
+   "from": "A01d",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the foremost man on the left speaks, low and displeased; the three on the right listen with closed lips. The gap between the groups stays. Exactly six men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. Peter speaks and lifts one open hand a little; the three behind him stand still with closed lips. The crowd is seen from behind the whole time and no one turns round. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks seriously, his hand resting on his chest. His head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man keeps his hand on the younger man's shoulder and speaks quietly; the younger man stands with lowered eyes and closed lips. The others stay where they stand. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men kneel still and pray, their lips moving a very little. No light grows. Exactly four men. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still like a portrait, breathes and keeps looking to the left. His lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05b",
+   "from": "A05b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still like a portrait, breathes and keeps looking to the right. His lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05c",
+   "from": "A05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The five men stand still in one row and breathe quietly. No one takes a step. Exactly five men from beginning to end. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The standing men keep their hands where they are painted and pray with closed eyes; the kneeling men stay quite still. No one stands up. No light grows. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The standing man prays quietly, both hands resting on the bowed head and staying there; the kneeling man does not move. No light comes from the hands. Exactly two men. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly with one open hand; the listeners look only at him and stay where they are. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07b",
+   "from": "A07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old priest holds the hand of the man on the right in both of his from first to last; the priests behind him stand still. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man sits upright and holds the other's arm, amazed; the old mother stands still. No light appears. Exactly three people. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08b",
+   "from": "B08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stands upright and holds Stephen's hands, looking down at his own feet; the crowd watches and stays where it stands. The crutch stays on the ground. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the foremost of the four on the right speaks, sharply; Stephen listens with closed lips, his arms at his sides. The gap between them stays. Exactly five men. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly and clearly, his open hand still. His head stays as it is painted and the light does not change. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four sit in silence; two exchange a look. No one speaks and no one gets up. Exactly four men. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11a",
+   "from": "C11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man seen from behind speaks low; the two others listen, their lips closed, and exchange one glance. Their hands stay empty and at their sides. Exactly three men. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12a",
+   "from": "C12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd stands and murmurs angrily; Stephen stands upright and looks at them. No one takes a step and no one touches him. Every hand stays empty. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12b",
+   "from": "C12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two guards hold his arms fast; all three stand for a moment and he looks straight ahead. No one strikes. Exactly three men. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12c",
+   "from": "C12c",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands upright and still with his back to us; the seated men look at him. No one gets up. The small lamp flames stay as they are painted. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13a",
+   "from": "C13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The thin man speaks loudly, his arm still; the stocky man beside him keeps his lips closed. Stephen stands quite still. A clear gap stays between them. Exactly three men in front. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15a",
+   "from": "C15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The five men sit quite still and stare straight ahead, their lips closed. No one turns to his neighbour. Exactly five men. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15b",
+   "from": "C15b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still like a portrait and breathes; his face stays exactly as clear and bright the whole time, from the first moment to the last. No ray, no ring and no new light appears. His lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15c",
+   "from": "C15c",
+   "duration": 6,
+   "prompt": "Animate this painting. Nobody moves: all look at the one man in the middle, who stands quite still. The light stays exactly as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Seven",
+ "card_notes": [
+  "Every spoken word is Scripture: Acts 6, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Acts 6:1-15, complete, one beat per verse, cut from the BSB by program (pipeline/author.py). Read verse by verse; no slips found.",
+  "Speakers: N narrator; PE Peter for the words of the Twelve (6:2-4; the text gives them to all twelve, so the choice of Peter is I); WI the false witnesses (6:11, 6:13-14).",
+  "Still ids: A = 6:1-7, B = 6:8-10, C = 6:11-15, then verse and letter; clips V-<still id>. Tags: T from the text, I inferred, D dramatized. Lean unit (budget): pictures of things and places have no clip.",
+  "New sheets: STEPHEN (Acts 7 must reuse him word for word; voice am_puck -1) and PHILIP_E (Philip, one of the seven; Acts 8 and 21:8 must reuse him; he is not PHILIP the apostle of s08e02b). The text describes neither man (I). The other five are the block FIVE in the order Prochorus, Nicanor, Timon, Parmenas, Nicolas.",
+  "6:1 Grecian and Hebraic Jews are told apart only by dress and hair (I); neither group is shown as villains, the widows are overlooked and not driven off. 6:6 it is left open by the text who lays on hands; painted as the apostles (I). 6:7 the obedient priests are a line in the temple court. 6:8 the wonders are not named; two healings are painted (I).",
+  "6:9 whether one synagogue or several is meant is not decided: one room, men from the four places named. Saul is not named before 7:58 and is not shown, although Cilicia was his home province. 6:11-14 the witnesses are ordinary men, and what they say is shown as the text calls it, false. 6:12-15 the council are painted as dignified men; the high priest is Caiaphas as in Acts 4:6 (7:1 does not name him: I).",
+  "6:15 the face like the face of an angel: a clear, calm brightness on his face alone, no halo, no wings (I). C15b and C15c end this unit; Acts 7 opens in the same room."
+ ]
+}
