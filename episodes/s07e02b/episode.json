@@ -27,14 +27,20 @@
   "DANIEL_50": {
    "name": "Daniel at fifty",
    "ref": "refs/REF-DANIEL-FIFTY.jpg",
-   "voice": "bm_lewis",
-   "desc": "Daniel at about fifty, a slender, upright Judean man with olive-brown skin, a long oval face, a high forehead, a slightly aquiline nose, a small mole on the left cheek under the eye, large grey-brown eyes under straight brows, wavy black hair greying at the temples and a short, neat, black beard with grey in it, wearing an ankle-length long-sleeved robe of dark green wool with a cream sash, a plain cream mantle over one shoulder and leather sandals"
+   "voice": "am_michael",
+   "desc": "Daniel at about fifty, a slender, upright Judean man with light olive-brown skin, a long, narrow, oval face with a high forehead, high cheekbones, a slender, straight nose, calm, very attentive brown eyes under level dark brows and a small mole on the left cheek, short, neatly cut, wavy black hair greying at the temples and a short, trimmed, black beard with grey in it, wearing an ankle-length long-sleeved robe of plain dark-blue wool with a narrow silver-grey border, a wide cream sash and simple leather shoes"
   },
   "DANIEL_80": {
-   "name": "Daniel at eighty",
-   "ref": "refs/REF-DANIEL-EIGHTY.jpg",
-   "voice": "bm_lewis -1",
-   "desc": "Daniel at about eighty, a slender, still upright old Judean man with olive-brown, deeply wrinkled skin, a long oval face, a high forehead, a slightly aquiline nose, a small mole on the left cheek under the eye, large, calm grey-brown eyes under straight white brows, wavy white hair to the neck and a white beard to the breast, wearing an ankle-length long-sleeved robe of dark green wool with a cream sash, a plain cream mantle over one shoulder and leather sandals"
+   "name": "Daniel in his old age",
+   "ref": "refs/REF-DANIEL-OLD.jpg",
+   "voice": "am_michael -1",
+   "desc": "Daniel in his old age, a slender, upright Judean man of about eighty with olive skin, a long, oval, finely wrinkled face with a high forehead, a slender, straight nose, calm hazel eyes under level white brows and a small mole on the left cheek, short, neatly cut, snow-white hair and a short, trimmed, snow-white beard, wearing an ankle-length long-sleeved robe of plain dark-blue wool with a narrow silver-grey border, a wide cream sash and simple leather shoes"
+  },
+  "DARIUS": {
+   "name": "King Darius",
+   "ref": "refs/REF-DARIUS-MEDE.jpg",
+   "voice": "bm_daniel -1",
+   "desc": "King Darius, a heavy, dignified man of about sixty-two with light-brown skin, a broad, fleshy, good-natured face with pouches under his dark brown eyes, a strong, curved nose, long grey hair curled at the neck and a long, full, carefully curled grey beard cut straight at the bottom, wearing a low, round, fluted cap of gold-coloured felt, an ankle-length, wide-sleeved robe of deep purple with a broad, plain golden border, and a gold signet ring on his right hand"
   },
   "BELSH": {
    "name": "Belshazzar",
@@ -49,10 +55,10 @@
    "desc": "the queen of Babylon, a tall, composed Mesopotamian woman of about sixty with light-brown skin, a long, proud face with a fine curved nose, arched grey brows and clear, wise dark eyes, silver-grey hair braided round her head under a thin veil of dark violet, wearing an ankle-length, long-sleeved, high-necked robe of dark violet wool with silver fringes and a narrow silver headband"
   },
   "DANIEL": {
-   "name": "Daniel",
-   "ref": "refs/REF-DANIEL.jpg",
-   "voice": "",
-   "desc": "Daniel"
+   "name": "Daniel as a young man",
+   "ref": "refs/REF-DANIEL-YOUNG.jpg",
+   "voice": "am_puck 1",
+   "desc": "Daniel, a slender, upright Judean man of about twenty with light olive-brown skin, a clear, narrow face with high cheekbones, a straight nose and calm, very attentive dark brown eyes, short, wavy black hair and only a first trace of a black beard along the jaw, wearing an ankle-length, long-sleeved tunic of plain cream linen, a deep-red woven sash and leather sandals"
   }
  },
  "blocks": {
@@ -84,8 +90,8 @@
  },
  "voices": {
   "NE": "am_fenrir -2",
-  "DA": "bm_lewis",
-  "DO": "bm_lewis -1",
+  "DA": "am_michael",
+  "DO": "am_michael -1",
   "BE": "am_liam",
   "QU": "bf_emma -1",
   "V": "bm_george -2"
@@ -969,14 +975,6 @@
    "prompt": "Character reference sheet of the same man thirty years older, {DANIEL_50}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The same face, bones and eyes as in the attached portrait, only older. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
   },
   {
-   "id": "REF-DANIEL-EIGHTY",
-   "tag": "REF",
-   "refs": [
-    "DANIEL"
-   ],
-   "prompt": "Character reference sheet of the same man sixty years older, {DANIEL_80}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Unmistakably a very old man: many deep wrinkles, white hair and white beard; the same bones and eyes as in the attached portrait. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
-  },
-  {
    "id": "REF-BELSHAZZAR",
    "tag": "REF",
    "refs": [],
@@ -1446,8 +1444,10 @@
   {
    "id": "G31a",
    "tag": "T",
-   "refs": [],
-   "prompt": "At daybreak an old king of sixty-two with a white, curled beard, in a tall, rounded felt cap and a long, wide-sleeved robe of ochre and brown wool, walks up a broad flight of steps to an empty throne, between rows of soldiers with tall spears. {NOGORE}. {NOHALO}. Wide view."
+   "refs": [
+    "DARIUS"
+   ],
+   "prompt": "At daybreak {DARIUS}, walks up a broad flight of steps to an empty throne, between rows of soldiers with tall spears. {NOGORE}. {NOHALO}. Wide view."
   },
   {
    "id": "G31b",
@@ -1712,7 +1712,7 @@
   "LEFT OUT: the greeting (4:1-3), the wise men who fail (4:6-7), 4:9, 17-18 and 20-21, 23-24 (repeat the dream), 28, 32 (repeats 25), 35; 5:2, 9, 14-15, 19, 21 (repeats chapter 4).",
   "Speakers: N narrator, NE Nebuchadnezzar (tells 4:4-16 and 34-37 himself, as in the text), DA Daniel at about fifty, V the voice from heaven, BE Belshazzar, QU the queen, DO Daniel at about eighty.",
   "Still ids: A = 4:4-16, B = 4:19-27, C = 4:29-37, D = 5:1-8, E = 5:10-16, F = 5:17-28, G = 5:29-31, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
-  "New sheets: NEB_50 and NEB_F (from REF-NEBUCHADNEZZAR of s06e05b), DANIEL_50 and DANIEL_80 (from REF-DANIEL of s07e02a), BELSH, QUEENB. Ages are I: Daniel 4 is not dated, Daniel 5 plays about sixty-six years after his exile.",
+  "New sheets: NEB_50 and NEB_F (from REF-NEBUCHADNEZZAR of s06e05b), DANIEL_50 (from REF-DANIEL-YOUNG of s07e02a); DANIEL_80 is DANIEL_O and DARIUS is that of s07e02c, BELSH, QUEENB. Ages are I: Daniel 4 is not dated, Daniel 5 plays about sixty-six years after his exile.",
   "5:5 the hand is shown without a body and the wall without readable writing: the words are only spoken (5:25). 4:13 the watcher is seen from behind, without wings. 4:33 he is covered by rags. 5:2 'his father' is spoken as written; how the two kings are related is not discussed, nor who the queen and Darius the Mede are. 5:30: no killing is shown. 5:28: how the city fell is not told here; the army at the river is I.",
   "The seven times (4:16, 25) are not counted in the pictures."
  ]
