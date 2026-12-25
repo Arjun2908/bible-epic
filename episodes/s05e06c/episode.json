@@ -87,6 +87,8 @@
   "ELDERS": "elders of Israel, grey-bearded men between fifty and seventy with olive-brown skin in ankle-length wool robes of brown, ochre, dark blue and olive, with plain head cloths",
   "COURT": "the wide, open court of the temple, paved with large pale stone slabs and enclosed by a low, plain wall of dressed stone with a row of cedar beams on top; hills with olive trees beyond",
   "BALTAR": "one huge, square, box-shaped altar of dull bronze, higher than two men, with one short upright horn at each of its four top corners and a broad stone ramp at its back, a steady fire on its top",
+  "INDOOR": "This is deep inside a closed building: golden walls, golden floor and golden ceiling fill the whole picture from edge to edge; no landscape, no sky, no plants, no earth",
+  "WALLED": "The smooth, pale golden stone front wall of the temple fills the whole background from edge to edge and the ground is smooth, pale paving; no landscape, no hills, no rocks, no plants, no ruins",
   "FOUNDRY": "an open-air bronze foundry on a flat, hot clay plain beside a green river: low, dome-shaped clay furnaces with glowing mouths, heaps of charcoal, and wide pits with moulds of brown clay",
   "SMITHBG": "Behind there is only a dark, smoky workshop wall, out of focus",
   "CLOUD": "a thick, dense, luminous cloud, pale gold and pearl grey, soft as wool and lit from within",
@@ -1080,8 +1082,10 @@
   {
    "id": "A23b",
    "tag": "T",
-   "refs": [],
-   "prompt": "Seen steeply from above: the perfectly round, wide, open rim of one gigantic bronze basin, shaped like an open flower, brim-full of still, clear water in which blue sky and one white cloud are mirrored. {NOPEOPLE}. Pale stone paving around it."
+   "refs": [
+    "SEA"
+   ],
+   "prompt": "Seen from high above: {SEA}. It is brim-full of still, clear water in which blue sky and one white cloud are mirrored; the bronze oxen look out from under it on all sides. It stands on a wide, smooth, pale stone pavement that fills the rest of the picture. {NOPEOPLE}."
   },
   {
    "id": "A25a",
@@ -1106,8 +1110,10 @@
   {
    "id": "A26b",
    "tag": "I",
-   "refs": [],
-   "prompt": "Three {LEVITES}, stand on a stone step and pour water from large clay jars over the high rim into one gigantic bronze basin. {THREE}. Bright sky behind. Medium-wide view."
+   "refs": [
+    "SEA"
+   ],
+   "prompt": "{SEA}. Beside it on two short wooden ladders stand two {LEVITES}, and pour water from clay jars over its high rim into the basin. {TWO}. The pale stone paving and the plain wall of a court behind. Wide view."
   },
   {
    "id": "A27a",
@@ -1121,8 +1127,10 @@
   {
    "id": "A39a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Along one long, plain wall of pale golden stone stand exactly five equal bronze stands on wheels, each with a round, open basin of water, in one straight row that leads away from us. {NOPEOPLE}. {NOWRITE}. Warm evening light. Wide view."
+   "refs": [
+    "STAND"
+   ],
+   "prompt": "Three equal bronze stands, each of them {STAND}, stand one behind the other in one straight row along a long, plain wall of pale golden stone, the nearest large in the foreground, the row running on out of the picture on the right; clear water in their basins. {NOPEOPLE}. {NOWRITE}. Smooth paving, warm evening light. Wide view."
   },
   {
    "id": "A39b",
@@ -1156,7 +1164,7 @@
    "id": "A48a",
    "tag": "T",
    "refs": [],
-   "prompt": "In a dim golden room stand, apart from each other, on the left one small, square altar overlaid with gold with a short horn at each corner, and on the right one long golden table, on which twelve flat, round loaves of bread lie in two neat piles. {NOPEOPLE}. {NOWRITE}. Medium-wide view."
+   "prompt": "{GOLDHALL}. In it stand, apart from each other, on the left one small, square altar overlaid with gold with a short horn at each corner, and on the right one long golden table, on which lie exactly two neat piles of flat, round loaves of bread, six loaves in each pile. {INDOOR}. {NOPEOPLE}. {NOWRITE}. Medium-wide view."
   },
   {
    "id": "A48b",
@@ -1232,8 +1240,10 @@
   {
    "id": "B04a",
    "tag": "T",
-   "refs": [],
-   "prompt": "A long, solemn procession climbs a broad, paved road up a hillside from right to left toward a tall, pale golden building at the top: in the middle, small, four {PRIESTS}, carry a golden chest on poles, before and behind them go many men in white linen. {NOWRITE}. Very wide view from the side."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "A long, solemn procession climbs a broad, paved road up a hillside from right to left toward {TEMPLE_P}, that stands small at the top on the left; in the middle of the procession, small, four {PRIESTS}, carry a golden chest on poles, before and behind them go many men in white linen. {NOWRITE}. Very wide view from the side."
   },
   {
    "id": "B04b",
@@ -1270,7 +1280,7 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "{INNER}. In it stand {CHERUBS2}. Exactly in the middle on the floor below their touching wings stands, small, {ARK}. {NOPEOPLE}. Seen straight from the front, quite symmetrical. Wide view."
+   "prompt": "{INNER}. In it stand two gigantic, equal golden statues of cherubim, each a grown, solemn, long-robed figure with long, straight hair, clean-shaven, its two hands folded in front of its body, standing on its feet and three times as tall as a man, side by side, facing us; each has exactly two huge wings stretched straight out sideways, so that the outer wings touch the side walls and the inner wings touch each other in the middle. Exactly in the middle on the floor below their touching wings stands, small, {ARK}. {INDOOR}. {NOPEOPLE}. Seen straight from the front, quite symmetrical. Wide view."
   },
   {
    "id": "B07a",
@@ -1278,13 +1288,13 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "Seen from the floor and very near: {ARK}, in deep golden shadow, and high above it the tips of two huge, golden, feathered wings, one from the left and one from the right, that just touch each other. {NOPEOPLE}. No large faces in the picture."
+   "prompt": "{INDOOR}. Seen from near the golden floor: {ARK}, in deep golden shadow before one plain, smooth wall of gold, and high above it, from the left and from the right, the tips of two huge, separate, golden, feathered wings, that just touch each other in the middle. {NOPEOPLE}."
   },
   {
    "id": "B09a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view from above into the dark inside of a plain wooden chest lined with gold: in it lie side by side two separate, small, rough slabs of grey stone with worn, shallow, unreadable scratches, and nothing else. {NOPEOPLE}."
+   "prompt": "Close view from straight above into the inside of a plain, open chest lined with gold: in it lie side by side two separate, small, rough slabs of grey stone with worn, shallow, unreadable scratches, and nothing else. The gold-lined walls of the chest fill the picture to its edges; all round there is only deep darkness: no landscape, no sky, no plants. {NOPEOPLE}."
   },
   {
    "id": "B09b",
@@ -1296,7 +1306,7 @@
    "id": "B10a",
    "tag": "T",
    "refs": [],
-   "prompt": "Out of a high, dark, open doorway between golden doors come five {PRIESTS}, seen from the front, with wide eyes, and behind them the whole doorway is filled with {CLOUD}. {FORMLESS}. Exactly five people. {NOHALO}. Medium-wide view."
+   "prompt": "Five {PRIESTS}, seen from the front, come out of a high, open doorway between two golden doors, with wide, awed eyes, and behind them the whole doorway is filled with {CLOUD}. {WALLED}. {FORMLESS}. Exactly five people. {NOHALO}. Medium-wide view."
   },
   {
    "id": "B11a",
@@ -1308,7 +1318,7 @@
    "id": "B11b",
    "tag": "T",
    "refs": [],
-   "prompt": "Before the open golden doors six {PRIESTS}, have sunk to their knees on the pale paving and cover their faces with their arms, while {CLOUD}, pours out of the doorway above them. {FORMLESS}. Exactly six people. {NOHALO}. Wide view."
+   "prompt": "Six {PRIESTS}, have sunk to their knees on the smooth paving and cover their faces with their arms before a high, open doorway between two golden doors, out of which {CLOUD}, pours above them. {WALLED}. {FORMLESS}. Exactly six people. {NOHALO}. Wide view."
   },
   {
    "id": "B12a",
@@ -1469,8 +1479,10 @@
   {
    "id": "B43d",
    "tag": "I",
-   "refs": [],
-   "prompt": "Three people of different peoples kneel side by side on pale stone paving, seen from behind: a dark-skinned Cushite in white cotton, an Israelite in a brown tunic, a desert man in a striped cloak. {THREE}. Before them, blurred, stands a tall, pale golden building. Medium view."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "Three people of different peoples kneel side by side on pale stone paving, seen from behind: a dark-skinned Cushite in white cotton, an Israelite in a brown tunic, a desert man in a striped cloak. {THREE}. Before them stands {TEMPLE_P}. Medium view."
   },
   {
    "id": "B46a",
@@ -1505,8 +1517,10 @@
   {
    "id": "B48b",
    "tag": "I",
-   "refs": [],
-   "prompt": "Painted as a dream of home, in soft golden haze: {CITY}, and above it, pale and shining, one tall, long, flat-roofed golden house on the hilltop, olive trees and vines on the slopes. {NOPEOPLE}. Very wide view."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "Painted as a dream of home, in soft golden haze: {TEMPLE_P}, on its rock platform, seen from a hill with olive trees and vines in bloom, small flat-roofed stone houses on the slope below it. {NOPEOPLE}. Very wide view."
   },
   {
    "id": "B48c",
@@ -1628,7 +1642,7 @@
    "id": "B66b",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen from the front: {ISR}, families with children on their shoulders and donkeys with bundles, come toward us down a road between vineyards, glad and singing; far behind them on the hilltop shines a pale golden building. Wide view."
+   "prompt": "Seen from the front: {ISR}, families with children on their shoulders and donkeys with bundles, come toward us down a road between vineyards, glad and singing; far behind them on the hilltop lies, pale and out of focus, a city. Wide view."
   },
   {
    "id": "B66c",
@@ -1702,7 +1716,7 @@
    "id": "V-A26b",
    "from": "A26b",
    "duration": 6,
-   "prompt": "Animate this painting. The water runs from the jars into the basin. Exactly three people from the first frame to the last. Nobody enters the picture and nobody leaves it. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The water runs from the jars into the basin; the oxen are statues and do not move. Exactly two people from the first frame to the last. Nobody enters the picture and nobody leaves it. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A27a",
@@ -2060,7 +2074,61 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-HURAM-CRAFTSMAN": 2,
+  "REF-BRONZE-SEA": 2,
+  "REF-BRONZE-STAND": 2,
+  "A14b": 1,
+  "A15b": 1,
+  "A21a": 1,
+  "A25b": 2,
+  "A26a": 1,
+  "A46a": 1,
+  "A47a": 1,
+  "A48b": 2,
+  "A49a": 1,
+  "A49b": 2,
+  "A51b": 1,
+  "B01a": 1,
+  "B01c": 2,
+  "B03a": 1,
+  "B04b": 2,
+  "B05b": 2,
+  "B06a": 1,
+  "B09b": 2,
+  "B11a": 1,
+  "B23b": 2,
+  "B23c": 2,
+  "B30a": 1,
+  "B30b": 2,
+  "B35a": 1,
+  "B35b": 1,
+  "B36a": 2,
+  "B36b": 1,
+  "B36c": 1,
+  "B41a": 2,
+  "B42a": 2,
+  "B43a": 1,
+  "B43b": 2,
+  "B43c": 1,
+  "B46a": 1,
+  "B46b": 1,
+  "B47a": 2,
+  "B47b": 1,
+  "B48a": 1,
+  "B48c": 2,
+  "B49a": 2,
+  "B50a": 2,
+  "B50b": 1,
+  "B56a": 1,
+  "B57b": 1,
+  "B61a": 2,
+  "B65a": 2,
+  "B65b": 1,
+  "B65c": 1,
+  "B66b": 1,
+  "B66c": 2
+ },
  "cues": {},
  "card_title": "The House and the Cloud",
  "card_notes": [

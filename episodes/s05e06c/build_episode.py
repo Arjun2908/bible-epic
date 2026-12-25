@@ -22,6 +22,8 @@ B.update({
  "ELDERS": "elders of Israel, grey-bearded men between fifty and seventy with olive-brown skin in ankle-length wool robes of brown, ochre, dark blue and olive, with plain head cloths",
  "COURT": "the wide, open court of the temple, paved with large pale stone slabs and enclosed by a low, plain wall of dressed stone with a row of cedar beams on top; hills with olive trees beyond",
  "BALTAR": "one huge, square, box-shaped altar of dull bronze, higher than two men, with one short upright horn at each of its four top corners and a broad stone ramp at its back, a steady fire on its top",
+ "INDOOR": "This is deep inside a closed building: golden walls, golden floor and golden ceiling fill the whole picture from edge to edge; no landscape, no sky, no plants, no earth",
+ "WALLED": "The smooth, pale golden stone front wall of the temple fills the whole background from edge to edge and the ground is smooth, pale paving; no landscape, no hills, no rocks, no plants, no ruins",
  "FOUNDRY": "an open-air bronze foundry on a flat, hot clay plain beside a green river: low, dome-shaped clay furnaces with glowing mouths, heaps of charcoal, and wide pits with moulds of brown clay",
  "SMITHBG": "Behind there is only a dark, smoky workshop wall, out of focus",
  "CLOUD": "a thick, dense, luminous cloud, pale gold and pearl grey, soft as wool and lit from within",
