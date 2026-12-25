@@ -64,7 +64,7 @@
    "name": "the first criminal",
    "ref": "refs/REF-CRIMINAL-MOCKING.jpg",
    "voice": "am_fenrir 1",
-   "desc": "a robber, a gaunt, hard man of about thirty-five with a long, bony face, sunken cheeks, narrow dark eyes, long, tangled brown hair and a ragged brown beard, his shoulders bare"
+   "desc": "a robber, a burly, bull-necked man of about thirty with a wide, coarse face, heavy jaw, small, narrow, pale-brown eyes, a crooked, broken nose, a long old scar down his left cheek, hair cropped to dark stubble on a round head and only rough black stubble on his chin, no long hair and no beard, his shoulders bare"
   },
   "CRIMB": {
    "name": "the second criminal",
@@ -100,6 +100,7 @@
   "BELOVED": "a young disciple, seen only from behind and from the side so that his face is turned away, with wavy black hair to his ears, in a dull wine-red tunic and an oatmeal-coloured mantle",
   "SOLDX": "Roman auxiliary soldiers, clean-shaven men in knee-length rust-brown and off-white wool tunics, plain shirts of dull iron mail, simple round iron helmets without any crest or plume and wide leather belts",
   "THORN": "with a rough ring of twisted thorn twigs round his head",
+  "BEAM": "one long, thick, heavy, rough-hewn wooden beam, the crossbeam of a cross",
   "CROSSX": "a tall, plain cross of two rough, grey-brown wooden beams",
   "HANGS": "a plain, undyed linen cloth wrapped round his waist, his arms stretched out along the beam; no blood, no wounds and no nails are seen",
   "GOLG": "a low, bare, rounded rise of pale rock and thin dry grass outside the walls of Jerusalem",
@@ -116,7 +117,7 @@
   "BODY": "the body of a man, wrapped from head to foot in clean white linen cloths, so that no face, no skin and no hand is seen",
   "EVE": "in soft, clear, golden-grey evening light before sunset under a calm pale sky",
   "MORN": "in cool, clear morning light under a pale blue sky",
-  "SEALED": "the great round stone now stands rolled in front of the doorway and closes it completely",
+  "SEALED": "the doorway in the rock is closed: the great, round, flat stone stands upright directly in front of it, taller than a kneeling man, and covers it completely, so that no opening, no gap and no darkness beside it is seen",
   "SEALM": "a flat cord stretched across the edge of the stone, held to the rock at each end by a small lump of reddish clay"
  },
  "voices": {
@@ -1150,7 +1151,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "In {STREETJ}: {JESUS}, {THORN}, walks bent under {CROSSX}, that lies on his shoulder and drags on the ground behind him, between four {SOLDX}. {TASSEL}. {GRAVE}. No blood. Medium-wide view from the side. {NOHALO}."
+   "prompt": "In {STREETJ}: {JESUS}, {THORN}, walks bent far forward under {BEAM}, that lies across his shoulders behind his neck, his arms holding it; two {SOLDX}, walk in front of him and two behind him, looking straight ahead with hard faces. Exactly five people. {TASSEL}. {GRAVE}. No blood. Medium-wide view from the side. {NOHALO}."
   },
   {
    "id": "L26b",
@@ -1167,7 +1168,7 @@
     "SIMON_C",
     "JESUS"
    ],
-   "prompt": "On a stony road outside a city wall, {FORE}: {SIMON_C}, carries {CROSSX}, on his right shoulder; a few steps in front of him walks {JESUS}, {THORN}, without any load, exhausted. {TWO}. {TASSEL}. {GRAVE}. Medium-wide view from the side. {NOHALO}."
+   "prompt": "On a stony road outside a city wall, {FORE}: {SIMON_C}, carries {BEAM}, on his right shoulder; a few steps in front of him walks {JESUS}, {THORN}, without any load, exhausted. {TWO}. {TASSEL}. {GRAVE}. Medium-wide view from the side. {NOHALO}."
   },
   {
    "id": "L27a",
@@ -1193,7 +1194,7 @@
    "id": "L29a",
    "tag": "I",
    "refs": [],
-   "prompt": "{EMPTY}. A bare, silent, dim room of a stone house with an empty wooden cradle on an earth floor in a strip of cold grey light. {NOPEOPLE}. Medium view."
+   "prompt": "The picture is wholly indoors: a bare, dim room with rough stone walls and an earth floor; on the floor stands one small, empty basket of woven reeds for a baby, lined with a folded wool cloth, in cold, even grey light. No window, no cradle, no other furniture. {NOPEOPLE}. Medium view."
   },
   {
    "id": "L30a",
@@ -1261,7 +1262,7 @@
    "id": "J24b",
    "tag": "I",
    "refs": [],
-   "prompt": "{EMPTY}. Very close view of three small, worn, yellowish bone dice with plain dark dots lying on pale rock beside the hem of a folded, undyed wool tunic. {NOPEOPLE}."
+   "prompt": "Very close view straight down on a flat, pale rock surface that fills the whole picture from edge to edge: three tiny, worn, uneven, yellowish knuckle-bones for casting lots lie beside the plain woven hem of a folded, undyed wool tunic. No sky, no landscape, no horizon. {NOPEOPLE}. Even, pale daylight."
   },
   {
    "id": "L35a",
@@ -1307,7 +1308,7 @@
    "id": "L41a",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen from the ground behind the crosses, from far below, {FORE}: the backs of three tall wooden crosses side by side on top of {GOLG}; the broad beams hide the men on them almost completely; before them, beyond, a watching crowd, small. Exactly three crosses. Wide view."
+   "prompt": "Seen from behind and from far below, {FORE}: on top of {GOLG}, stand three tall wooden crosses side by side with their backs to us; on each of them hangs a man, of whom only the outstretched arms along the beam and a dark, blurred outline behind the post are seen; beyond them the heads of a watching crowd, small. Exactly three crosses. No city, no buildings, no dome. Wide view."
   },
   {
    "id": "L42a",
@@ -1346,7 +1347,7 @@
    "refs": [
     "JESUS_X"
    ],
-   "prompt": "Seen from behind and from far below, {FORE}: in the foreground, seen only from behind, a woman in a madder-red dress with an oatmeal-coloured head shawl and a young man in a wine-red tunic with an oatmeal-coloured mantle stand side by side and look up at {CROSSX}, on which, higher up and farther away, hangs {JESUS_X}, {HANGS}. Exactly three people. {NOHALO}. Wide view."
+   "prompt": "Seen from behind and from far below, {FORE}: in the foreground, seen only from behind, a woman in a madder-red dress with an oatmeal-coloured head shawl and a young man in a wine-red tunic with an oatmeal-coloured mantle stand side by side and look up at {CROSSX}, on which, higher up and farther away, hangs {JESUS_X}, {HANGS}. Exactly three people. {NOHALO}. No city is seen. Wide view."
   },
   {
    "id": "J26b",
@@ -1390,7 +1391,7 @@
    "refs": [
     "JESUS_X"
    ],
-   "prompt": "On {GOLG}, {DARK}: {JESUS_X}, hangs on {CROSSX}, {HANGS}; he is seen from below and from some distance, small and alone against the huge dark sky, his face lifted. {ONE}. {NOHALO}. Wide view."
+   "prompt": "On {GOLG}, {DARK}: {JESUS_X}, hangs on {CROSSX}, {HANGS}; he is seen from below and from some distance, small and alone against the huge dark sky, his face lifted. {ONE}. {NOHALO}. No city is seen. Wide view."
   },
   {
    "id": "M46b",
@@ -1464,7 +1465,7 @@
    "id": "M51b",
    "tag": "T",
    "refs": [],
-   "prompt": "{EMPTY}. In deep dusk great pale limestone rocks on a bare hillside are split by fresh, deep, jagged cracks, small stones lying beside them. Wide view."
+   "prompt": "Close view of great pale limestone rocks that fill the whole picture from edge to edge, split by fresh, deep, jagged cracks, small broken stones and dust lying in the clefts, in dull, brown-grey darkness. No sky, no horizon, no sunset. {NOPEOPLE}."
   },
   {
    "id": "M52a",
@@ -1507,7 +1508,7 @@
     "MAGD",
     "MARY_M"
    ],
-   "prompt": "In dull grey light, far from the hill: {MAGD}, {MARY_M}, and three other {WOMEN}, stand at a distance and look toward {GOLG}, where, very small and far away, three crosses stand. Seen from the side and from behind. {GRAVE}. Wide view."
+   "prompt": "In dull grey light, far from the hill: {MAGD}, {MARY_M}, and three other {WOMEN}, stand at a distance and look toward {GOLG}, where, very small and far away, three crosses stand. No city is seen. Seen from the side and from behind. {GRAVE}. Wide view."
   },
   {
    "id": "J38a",
@@ -1567,7 +1568,7 @@
    "refs": [
     "JOSEPH_A"
    ],
-   "prompt": "In {TOMBG}, {EVE}: {JOSEPH_A}, and two servants in brown tunics lean with their shoulders and hands against the great round stone, which already covers the doorway. {THREE}. {GRAVE}. Medium-wide view."
+   "prompt": "In a quiet garden with olive trees at the foot of a low cliff, {EVE}; {SEALED}: {JOSEPH_A}, and two servants in brown tunics lean with their shoulders and hands against the stone. {THREE}. {GRAVE}. Medium-wide view."
   },
   {
    "id": "J42c",
@@ -1598,7 +1599,7 @@
    "id": "M64a",
    "tag": "I",
    "refs": [],
-   "prompt": "{EMPTY}. The garden before a low cliff, by night, in faint blue moonlight: {SEALED}. Nobody is there. The moon is not in the picture. Medium-wide view."
+   "prompt": "A quiet garden before a low cliff, by night, in even, faint blue light; {SEALED}. {NOPEOPLE}. No moon, no lamps, no warm light. Medium view, straight from the front."
   },
   {
    "id": "M64b",
@@ -1620,13 +1621,13 @@
    "refs": [
     "CAIAPHAS"
    ],
-   "prompt": "In {TOMBG}, {MORN}; {SEALED}: two {SOLDX}, kneel at the edge of the stone and press a lump of reddish clay on a cord, while {CAIAPHAS}, stands by and watches. {THREE}. {GRAVE}. Medium-wide view."
+   "prompt": "A quiet garden before a low cliff, {MORN}; {SEALED}. A thin cord is stretched across the front of the upright stone. On the left and on the right of the stone kneels one of two {SOLDX}, pressing a small lump of reddish clay on the end of the cord against the rock wall; {CAIAPHAS}, stands farther to the right and watches. {THREE}. {GRAVE}. Medium-wide view."
   },
   {
    "id": "M66b",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: {SEALM}. Pale limestone, clear morning light. {NOWRITE}. {NOPEOPLE}."
+   "prompt": "Close view of the smooth, curved rim of a great, round, flat, upright limestone disc standing against a flat rock wall, filling the whole picture: {SEALM}. No sky, no landscape. Clear morning light. {NOWRITE}. {NOPEOPLE}."
   },
   {
    "id": "M66c",
@@ -1670,7 +1671,7 @@
    "id": "V-L28b",
    "from": "L28b",
    "duration": 6,
-   "prompt": "Animate this painting. She holds the child close and looks to the left; her tears stand in her eyes. The child sleeps. Lips stay closed; the face stays as serious as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. She holds the child close with lowered, wet eyes and breathes slowly. The child sleeps and does not move. Lips stay closed; the face stays as serious as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-L32a",
@@ -1685,12 +1686,6 @@
    "prompt": "Animate this painting. They hold one another and tremble a little; the hidden face stays hidden. Exactly three people. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-L33c",
-   "from": "L33c",
-   "duration": 6,
-   "prompt": "Animate this painting. Nothing moves but a few tiny figures at the foot, who stir a little. The three crosses and the men on them do not move. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
-  },
-  {
    "id": "V-L34a",
    "from": "L34a",
    "duration": 6,
@@ -1700,7 +1695,7 @@
    "id": "V-J23a",
    "from": "J23a",
    "duration": 6,
-   "prompt": "Animate this painting. Each man draws one thing toward himself with slow hands. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The men look down at the clothes; one slowly smooths the cloth with his hand. Nobody lifts anything. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-J24a",
@@ -1712,7 +1707,7 @@
    "id": "V-L35a",
    "from": "L35a",
    "duration": 6,
-   "prompt": "Animate this painting. They stand and watch; one man slowly lowers his head. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. They stand and watch and breathe slowly; nobody turns away. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-L35b",
@@ -1787,12 +1782,6 @@
    "prompt": "Animate this painting. He holds her and his face stays turned away; both breathe slowly. Exactly two people. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-L44a",
-   "from": "L44a",
-   "duration": 6,
-   "prompt": "Animate this painting. The darkness over the city deepens a little, evenly everywhere. No light, no moon and no cloud shape appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
-  },
-  {
    "id": "V-M46a",
    "from": "M46a",
    "duration": 6,
@@ -1826,7 +1815,7 @@
    "id": "V-M49a",
    "from": "M49a",
    "duration": 6,
-   "prompt": "Animate this painting. One speaks quietly and keeps his hand lifted; both look up. Exactly two people. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The older man on the left speaks quietly and keeps his hand on the other man's arm; both look up. Exactly two people. Lips barely part: no mouth opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-J30a",
@@ -1839,12 +1828,6 @@
    "from": "L46a",
    "duration": 6,
    "prompt": "Animate this painting. He speaks a few words, then is silent, and his eyes close. Exactly one person. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
-  },
-  {
-   "id": "V-L46b",
-   "from": "L46b",
-   "duration": 6,
-   "prompt": "Animate this painting. Complete stillness: nothing in the picture moves at all, and the sky does not change from the first frame to the last. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-M51a",
@@ -1907,12 +1890,6 @@
    "prompt": "Animate this painting. The two men draw the linen band smooth with slow, careful hands. The wrapped body does not move at all. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-J42a",
-   "from": "J42a",
-   "duration": 6,
-   "prompt": "Animate this painting. Complete stillness: nothing in the picture moves at all; the soft daylight fades a very little, evenly. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
-  },
-  {
    "id": "V-J42b",
    "from": "J42b",
    "duration": 6,
@@ -1962,7 +1939,51 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "L27a": 3,
+  "L28a": 2,
+  "L28b": 2,
+  "L30a": 1,
+  "L31a": 1,
+  "L32a": 1,
+  "L33a": 1,
+  "L33b": 3,
+  "L33c": 2,
+  "J23a": 1,
+  "J23b": 3,
+  "J24a": 2,
+  "L35a": 3,
+  "L35b": 3,
+  "L36a": 3,
+  "L38a": 2,
+  "L43b": 2,
+  "J26b": 3,
+  "J27b": 1,
+  "L44a": 3,
+  "L45a": 1,
+  "M47a": 3,
+  "J29a": 3,
+  "J29b": 1,
+  "M49a": 2,
+  "L46b": 1,
+  "M51a": 1,
+  "M52a": 1,
+  "M53a": 2,
+  "L48a": 2,
+  "J39a": 1,
+  "J40b": 2,
+  "J41a": 1,
+  "J42a": 2,
+  "M63a": 1,
+  "M64b": 3,
+  "M66c": 3,
+  "REF-MARY-MAGDALENE": 3,
+  "REF-SIMON-CYRENE": 1,
+  "REF-CENTURION-CROSS": 2,
+  "REF-JOSEPH-ARIMATHEA": 2,
+  "REF-CRIMINAL-REPENTANT": 1,
+  "REF-JESUS-CROSS": 1
+ },
  "cues": {},
  "card_title": "It Is Finished",
  "card_notes": [
@@ -1975,6 +1996,7 @@
   "Speakers: N narrator, JS Jesus, RU the rulers, SO the soldiers, CA and CB the two criminals, SC the Scripture quoted in John 19:24, BY and B2 bystanders, CE the centurion, CP the chief priests and Pharisees, PI Pilate.",
   "Still ids: L = Luke 23, J = John 19, M = Matthew 27, then verse and letter; clips are V-<still id> (r = retake). Pictures without a clip are held at assembly. Tags: T from the text, I inferred, D dramatized.",
   "The crucifixion is shown with restraint: the nailing is spoken and not pictured in any way (the picture is the empty hill and the faces of those who watch); on the cross no blood, wounds or nails are seen, he wears a linen cloth, and the distance or the framing keeps the body in the background. Assembly must not add anything to it. The ring of thorns is kept on (I: Matthew 27:31 names only the robe as taken off).",
+  "The cross that is carried is painted as its heavy crossbeam, like those of the two criminals (I: the custom of the time; the text says 'the cross').",
   "The inscription (Luke 23:38) is spoken; its board is painted without readable letters, because every written word on screen must be exact. Matthew 27:46: the Father does not answer in the text and nothing is shown. 27:52-53: opened tombs without bodies, and people seen from behind entering the city (I); how and when is left as the text has it.",
   "Those who mock are rulers, soldiers, a robber: named groups, painted without caricature. The mourners, the women, the disciples, Joseph, Nicodemus and Jesus himself are Jews; the sentence and the execution are Rome's. John 19:38 is spoken as written.",
   "John 19:25 is read as four women (I); her sister and Mary the wife of Clopas have description blocks only. The disciple whom Jesus loved is seen only from behind or turned away (block BELOVED of s08e07a), because the text does not name him. The two criminals: which one hung on which side is not told; the penitent is painted on Jesus's right.",
