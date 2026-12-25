@@ -75,7 +75,7 @@ S('B09a', "In a long, dark stone passage: {ANGELM}, walks ahead, far in front an
 S('B09b', "Close view of {PETER}, walking in a dark stone passage, soft light from the front on his face, his eyes wide and dreamy, as if he did not believe what he sees. {ONE}. {NOHALO}. {DCBG}.",
   "He looks ahead in wonder and slowly shakes his head a little." + E1 + SHUT + EYES + FROZEN, 'T')
 S('B10a', "In a dark stone passage two {SOLD}, stand on guard on the right and stare straight ahead without noticing anything, while past them on the left goes {PETER}, behind {ANGELM}. {FOUR}. {NOHALO}. Medium view.",
-  "The two guards stare ahead and do not move; the two others stand beside them. Exactly four people from beginning to end." + SHUT + ROBE + FROZEN, 'T')
+  "The two guards stare ahead and do not move; the two others walk slowly on the spot, always seen from behind, and do not turn round. Exactly four people from beginning to end." + SHUT + ROBE + FROZEN, 'T')
 S('B10b', "Night: {IRONG}, seen from inside a dark yard, stands wide open by itself, both leaves swung outward, nobody touching it, and beyond it lies the moonlit city street. In front of it, small and seen from behind, stand {ANGELM}, and {PETER}. {TWO}. {NOHALO}. Wide view.",
   "The two stand with their backs to us before the open gate; nothing else moves." + E2 + ROBE + FROZEN, 'T')
 S('B10c', "In {ALANE}: {PETER}, stands all alone in the middle of the lane in his dark-grey cloak and looks round him, astonished. {ONE}. {NOHALO}. Wide view.",
@@ -95,7 +95,7 @@ S('C13b', "In a small, dark courtyard at night: {RHODA}, with a small open clay 
 S('C14a', "Close view of {RHODA}, by lamplight, both her eyes wide with sudden joy, one hand flown to her mouth. {ONE}. Behind her only a dark plank gate, shut.",
   "Her eyes widen with joy and she presses her hand to her mouth." + E1 + EYES + FROZEN, 'T')
 S('C14b', "At deep night in {ROOM}, dark except for the glow of a few small clay oil lamps on the floor, no daylight and no window: {RHODA}, has run in on the left, out of breath, and points back behind her with a stretched arm; several kneeling {BELIEVERS}, on the right look up at her, startled. {GRAVE}. Medium view.",
-  "She speaks breathlessly and keeps pointing behind her; the others only look at her, their lips stay closed." + THEIR + HOLD + FROZEN, 'T')
+  "She comes to a stop, speaks breathlessly and keeps pointing behind her; the others only look at her, their lips stay closed." + THEIR + HOLD + FROZEN, 'T')
 S('C15a', "At deep night in {ROOM}, dark except for the glow of a few small clay oil lamps on the floor, no daylight and no window: {MARK}, and a grey-bearded man in brown shake their heads at {RHODA}, who stands before them with both fists pressed to her breast and insists. {THREE}. Medium view.",
   "The grey-bearded man speaks and shakes his head slightly; the woman nods firmly, again and again." + E3 + THEIR + FROZEN, 'T')
 S('C16a', "Close view: a strong, sun-browned fist, coming out of a dark-grey wool sleeve, knocks against the plain upright planks of a shut wooden gate by moonlight. {HANDS}. Exactly one hand.",
