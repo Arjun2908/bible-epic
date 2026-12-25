@@ -3,7 +3,7 @@
 import sys; sys.path.insert(0, 'pipeline')
 import author; from author import *
 ID = 's03e06c'; q = L('s03e06b')
-C = {'MOSES_120': q['characters']['MOSES_120']}
+C = {'MOSES_120': q['characters']['MOSES_120'], 'MOSES': L('s03e03c')['characters']['MOSES']}
 B = {k: q['blocks'][k] for k in ['HANDS', 'EMPTY', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOHALO', 'IMAGINED', 'NOPEOPLE', 'NOWRITE', 'GOODLAND', 'NOBLOOD', 'FORMLESS', 'MOAB', 'MOABBG', 'NEWGEN', 'HOUSE', 'HOUSEBG', 'RICH', 'POOR', 'WIDOW', 'ORPHAN', 'FOREIGN', 'LEVITE', 'FAMILY']}
 B.update({
  "NOSMILE": "Nobody smiles",
@@ -35,7 +35,7 @@ def P(i, prompt, tag='T'): S(i, prompt, '', tag)
 P('A15a', "On {MOAB}: {MOSES_120}, stands on a low rock and speaks to an immense crowd of {NEWGEN}, seen from behind in the foreground. {ONE} on the rock. {NOHALO}. Early morning light. Wide view.")
 P('A15b', "Close view of {MOSES_120}, looking far into the distance over our heads, as if he saw someone coming who is not yet there. {ONE}. {MOABBG}. {NOHALO}.")
 R(18, 16, 's03e03a', 'B18b'); R(18, 16, 's03e03a', 'B19b')
-P('A17a', "Remembered: {MOSES_120}, but forty years younger, with iron-grey hair and beard, kneels on dark rock before a wall of thick cloud lit from inside by formless golden light, and listens. {ONE}. {FORMLESS}. Medium-wide view.")
+P('A17a', "Remembered: {MOSES}, kneels on dark rock before a wall of thick cloud lit from inside by formless golden light, and listens. {ONE}. {FORMLESS}. Medium-wide view.")
 P('A18a', "{IMAGINED}. On a wide, empty road through green hills, far away and small, one single man walks toward us, his face not to be made out, and the light of early morning lies behind him. {ONE}. {NOHALO}. Very wide view.", 'I')
 P('A19a', "Close view of four of {NEWGEN}, an old man, a young mother, a boy and a bearded man, who listen with open, earnest faces. {FOUR}. {MOABBG}. {NOSMILE}.")
 # ===== B: 20:1-4 do not be afraid
