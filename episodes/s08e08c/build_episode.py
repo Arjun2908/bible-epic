@@ -60,7 +60,7 @@ S('A11b', "Close view of {PETER}, and {JOHN_Z}, side by side, their faces lifted
 # ===== Luke 24:52-53
 S('K52a', "Down {OLIVET}, a group of the disciples hurries toward {JERUS}, across the valley, all seen from behind, {PETER}, at their head. {EMPTYH}. Wide view.", "They walk quickly down the path away from us; nobody turns round.")
 S('K53a', "In {TEMPLEC}: {PETER}, {JAMES_Z}, {JOHN_Z}, {THOMAS}, and {MATTHEW}, stand together with lifted, open hands and lifted faces, praising God with joy. Exactly five people in front, a few worshippers far behind. Medium wide view.", "They keep their hands lifted, each in his own posture, and look up. Lips stay closed.")
-HOLD = {'J18a', 'J22a', 'J23a', 'J24a', 'M19b', 'A07a', 'A09b', 'J15c'}   # held as pictures to save credits
+HOLD = {'J18a', 'J22a', 'J23a', 'J24a', 'M19b', 'A07a', 'A09b', 'J15c', 'K53a'}   # held as pictures to save credits
 author._clips[:] = [c for c in author._clips if c['from'] not in HOLD]
 NOTES = ["Text: John 21:15-25, Matthew 28:16-20, Acts 1:3-11, Luke 24:52-53 exactly as listed in the spine, every word spoken, one beat per verse, cut from the BSB by program. The order between the Gospels and Acts is a choice of the season 8 harmony. Luke 24:50-51 tells the ascension from near Bethany, Acts 1:12 names the Mount of Olives; Acts is spoken and nothing is harmonised in words. Speakers: N narrator, JS Jesus, PE Peter, DI a disciple, AW the two men in white.",
  "Still ids: J = John 21, M = Matthew 28, A = Acts 1, K = Luke 24, then verse and letter; clips are V-<still id>. Pictures without a clip are held at assembly. Tags: T from the text, I inferred.",
