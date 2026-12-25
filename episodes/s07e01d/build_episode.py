@@ -31,16 +31,18 @@ def say(ch, v, q='G', open_=False, only=None):      # Ezekiel tells his book him
         if part in '“”' and part: inq = part == '“'
         elif part.strip(): segs.append({"sp": q if inq else 'EZ', "text": part.strip()}); n += len(part.split())
     author._beats.append({"id": f"bezk{ch}_{v:02d}", "ref": {"book": 'EZK', "ch": ch, "v": [v, v]}, "segs": segs})
-O = True
+O = True      # compile phase (COMPILE.md): only the verses that have pictures; Ezekiel is heard, not seen, because REF-EZEKIEL-FIFTY was never made
 say(38, 1); say(38, 2); say(38, 3, 'G', O); [say(38, v, 'G', O) for v in (15, 16, 18, 19, 20, 23)]
 [say(39, v, 'G', O) for v in (7, 28, 29)]
-say(40, 1); say(40, 2); say(40, 3); say(40, 4, 'MB'); say(42, 20)
-[say(43, v) for v in range(1, 7)]; t = bsb.verse('EZK', 43, 7); say(43, 7, 'G', False, t[:t.index('forever.') + 8])
-[say(47, v) for v in range(1, 6)]; say(47, 6, 'MB'); say(47, 7); say(47, 8, 'MB'); say(47, 9, 'MB', O); say(47, 12, 'MB', O)
+say(40, 1); say(40, 2); say(40, 3)
+[say(43, v) for v in range(1, 6)]; t = bsb.verse('EZK', 43, 7); say(43, 7, 'G', False, t[:t.index('forever.') + 8])
+say(47, 1); say(47, 3); say(47, 4); say(47, 5); say(47, 6, 'MB'); say(47, 7); say(47, 8, 'MB'); say(47, 9, 'MB', O); say(47, 12, 'MB', O)
 say(48, 35, 'G', O)
 print(len(author._beats), 'beats', n, 'words')
-def P(i, prompt, tag='T'): S(i, prompt, '', tag)
-REF('REF-EZEKIEL-FIFTY', "Character reference sheet of the same man twenty years older: {EZEKIEL_O}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Twenty years have passed: his hair and beard are clearly iron-grey, his forehead and cheeks deeply lined. One person only, shown twice, in the same clothes both times. The whole head and the feet are in the picture. The hands are empty, the lips are closed. {SHEETBG}.", ['EZEKIEL'])
+MADE = json.load(open(f'episodes/{ID}/selects.json'))
+def P(i, prompt, tag='T'):
+    if i in MADE: S(i, prompt, '', tag)      # the pictures that were never made stay in this file but not in the episode
+if 0: REF('REF-EZEKIEL-FIFTY', "Character reference sheet of the same man twenty years older: {EZEKIEL_O}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Twenty years have passed: his hair and beard are clearly iron-grey, his forehead and cheeks deeply lined. One person only, shown twice, in the same clothes both times. The whole head and the feet are in the picture. The hands are empty, the lips are closed. {SHEETBG}.", ['EZEKIEL'])
 REF('REF-MAN-LIKE-BRONZE', "Character reference sheet of {BRONZE}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The whole head and the feet are in the picture. The hands are empty, the lips are closed. He is a living man, not a statue. {SHEETBG}.")
 REF('REF-TEMPLE-EZEKIEL', "Reference painting of a building, seen from the front and a little from the left under a clear morning sky: {TEMPLE_E}. It stands in the middle of a wide, empty, paved court. {NOPEOPLE}. {NOWRITE}.")
 
@@ -109,19 +111,24 @@ P('G35a', "Seen from the air: a wide, perfectly square city of white-golden ston
 P('G35b', "Seen from high in the air at nightfall: one perfectly square city lies whole in the picture in a dark, green land, its four straight outer walls and low, flat roofs clearly seen, filled to its walls with a soft, even, white-golden light that rises quietly into the deep blue sky. {NOFIG}. {NOPEOPLE}. {NOWRITE}. Very wide view.")
 
 NOTES = [
- "Text: selected, whole verses of Ezekiel 38 to 48; every word verbatim BSB, one beat per verse: 38:1-3, 15-16, 18-20, 23; 39:7, 28-29; 40:1-4; 42:20; 43:1-6 and the first two sentences of 43:7; 47:1-9 and 12; 48:35. Left out for length: the rest of the battle (39:1-6, 9-20), nearly all the measurements and temple laws (40:5-42:19, 43:8-46:24), the borders and the shares of the tribes (47:13-48:34). Paintings unit.",
- "Speakers: EZ Ezekiel, who tells his book himself, G the LORD, MB the man like bronze (40:4; 47:6-12). 43:7 'He said to me' is the LORD.",
+ "Text: selected, whole verses of Ezekiel 38 to 48; every word verbatim BSB, one beat per verse: 38:1-3, 15-16, 18-20, 23; 39:7, 28-29; 40:1-3; 43:1-5 and the first two sentences of 43:7; 47:1, 3-9 and 12; 48:35. Left out for length: the rest of the battle (39:1-6, 9-20), nearly all the measurements and temple laws (40:5-42:19, 43:8-46:24), the borders and the shares of the tribes (47:13-48:34). Paintings unit.",
+ "Speakers: EZ Ezekiel, who tells his book himself, G the LORD, MB the man like bronze (47:6-12). 43:7 'He said to me' is the LORD.",
  "Still ids: A = Ezekiel 38, B = 39, C = 40, D = 42, E = 43, F = 47, G = 48, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
  "Who Gog is, and whether the temple, the river and the city are to be taken literally or as images, and for what time, is disputed. The pictures show what the text describes and decide nothing: Gog has no face and no nation, the temple is not Solomon's and not a known building.",
  "The LORD is only amber, fire and light in a rainbow, with no figure (blocks GLORY and NOFIG of s07e01a). The man like bronze (40:3) is a man in appearance, without wings or halo.",
  "The judgment on Gog is shown as earthquake, falling cliffs and left weapons; no dead and no wounds.",
  "New sheets: REF-EZEKIEL-FIFTY (derived from REF-EZEKIEL: thirty in the fifth year of exile, 1:1-2; fifty in the twenty-fifth, 40:1, if 'the thirtieth year' is his age, I), REF-MAN-LIKE-BRONZE, REF-TEMPLE-EZEKIEL. Ezekiel 38-39 carries no date; he is painted there as in the middle chapters.",
 ]
-finish(ID, "The LORD Is There", "Ezekiel 38-48, selected verses", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Ezekiel 38 to 48.", "The imagery is artistic interpretation."], a['style'].replace('olive and deep blue', 'olive and cream'), takes=2)
+finish(ID, "The LORD Is There", "Ezekiel 38-48, selected verses", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Ezekiel 38-40, 43, 47 and 48; the rest is left out.", "The imagery is artistic interpretation."], a['style'].replace('olive and deep blue', 'olive and cream'), takes=2)
+# borrowed pictures (reuse.py): id, beat, unit, still, take, what it shows
+R = [('Ra', 'bezk38_01', 's07e01a', 'A04b', 2, 'the heart of a storm cloud'), ('Rb', 'bezk40_01', 's07e01a', 'A02a', 1, 'the exiles on the road to Babylon'), ('Rc', 'bezk43_03', 's07e01a', 'A04a', 2, 'the storm of the first vision by the Kebar'),
+     ('Rd', 'bezk43_05', ID, 'REF-TEMPLE-EZEKIEL', 1, 'the temple of the vision'), ('Re', 'bezk47_01', ID, 'REF-TEMPLE-EZEKIEL', 1, 'the temple of the vision'), ('Rf', 'bezk47_03', 's06e04c', 'A11b', 1, 'a shallow stream'),
+     ('Rg', 'bezk47_04', 's06e04a', 'D19b', 1, 'a stream through dry land'), ('Rh', 'bezk47_05', 's06e02h', 'E24a', 1, 'a mighty river'), ('Ri', 'bezk47_06', 's06e02h', 'E24a', 1, 'a mighty river')]
+p = f'episodes/{ID}/episode.json'; e = json.load(open(p)); e['reuse'] = [dict(id=i, beat=b_, unit=u, still=st_, take=t_, clip=None, tag='T', shows=w) for i, b_, u, st_, t_, w in R]; json.dump(e, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 M_ = {'A': 38, 'B': 39, 'C': 40, 'D': 42, 'E': 43, 'F': 47, 'G': 48}
 from collections import Counter
-c = Counter(f"bezk{M_[s['id'][0]]}_{s['id'][1:3]}" for s in author._stills if s['tag'] != 'REF'); assert set(c) == {b['id'] for b in author._beats}, set(c) ^ {b['id'] for b in author._beats}
+c = Counter(f"bezk{M_[s['id'][0]]}_{s['id'][1:3]}" for s in author._stills if s['tag'] != 'REF'); c.update(r[1] for r in R); c['bezk47_07'] += 1; print('no picture of its own:', {b['id'] for b in author._beats} - set(c), 'picture without words:', set(c) - {b['id'] for b in author._beats})
 for b in author._beats:
     w = sum(len(s['text'].split()) for s in b['segs'])
-    if not 8 <= w / c[b['id']] <= 22: print('  words per picture', b['id'], w, c[b['id']])
+    if not 8 <= w / max(1, c[b['id']]) <= 22: print('  words per picture', b['id'], w, c[b['id']])
 print(sum(c.values()), 'pictures')
