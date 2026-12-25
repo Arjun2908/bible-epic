@@ -9,14 +9,19 @@ Reads episodes/<id>/layout.json:
   "min_shot": 3.6                              for units with more pictures than words can carry: leaves pictures out until the shots of each beat average this many seconds
   "again": {"b3_16": ["A14a"]}                 earlier pictures of the same unit shown once more at the end of this beat (for a long verse with one picture)
   "skip": ["A11b"]                            pictures left out, for example where a short verse has more pictures than time
+  "motion": {"A01a": "tilt up", "A02a": ["pan", "eyes"]}   camera words for a picture (a list: first view, second view, ...); see move_for() in assemble.py. Paintings units rotate the moves by themselves
+  "max": 6                                     longest single view in seconds (default 8; 6 in a paintings unit)
   "anchor": false                              switches off the word timing below
   "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids (or "END", the end card), turned into the start times of their shots
 Rules: every still is used once (unless min_shot leaves it out), in the order of the file; a still that would stay longer than MAX seconds is followed by a second view of the same picture (the painting, pulling back).
 Word timing: a still whose prompt opens with words of its verse before a colon ("And pitched his tent: on a grassy hilltop ...") starts when those words are spoken, as long as every shot of the beat keeps at least 2.4 s; otherwise the beat is shared out evenly."""
 import json, os, re, sys, difflib
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MAX = 8.0; END = 6.5
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import art_mode
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); END = 6.5
 path = sys.argv[1]; ep = json.load(open(path, encoding='utf-8')); D = os.path.dirname(os.path.abspath(path))
 tl = json.load(open(os.path.join(ROOT, 'out', ep['id'], 'narr', 'timeline.json'))); lay = json.load(open(D + '/layout.json'))
+PAINT = art_mode.mode(ep['id']) == 'paintings'; MAX = lay.get('max', 6.0 if PAINT else 8.0)
+MOVES = [('slow push-in', 'pan'), ('pan left', 'pull back'), ('pull back', 'eyes'), ('pan', 'slow push-in'), ('slow push-in', 'pan left'), ('crop', 'pull back'), ('pan left', 'slow push-in'), ('pull back', 'pan')]      # paintings units: the camera carries the picture, so no two pictures in a row move alike
 order = [b['id'] for b in tl['beats']]; under = {b: [] for b in order}
 for s in ep['stills']:
     i = s['id']
@@ -43,7 +48,7 @@ for g in groups if MIN else []:      # too many pictures for the words: leave ou
         if x is None: break
         g[2].remove(x); skipped.append(x)
 if skipped: print('left out for pace:', *skipped)
-W = lay.get('weight', {}); prompt = {s['id']: s['prompt'] for s in ep['stills']}; shots = []; at = {}
+nth = 0; W = lay.get('weight', {}); prompt = {s['id']: s['prompt'] for s in ep['stills']}; shots = []; at = {}
 words = lambda s: re.findall(r"[a-z]+", re.sub(r"[’']", '', s.lower()))
 def anchors(ids, t0, t1):       # start times inside one beat, taken from the words each prompt quotes; None = share out evenly
     if lay.get('anchor') is False or len(ids) < 2 or any(i in W for i in ids): return None
@@ -69,10 +74,11 @@ for t0, t1, ids in groups:
     tot = sum(W.get(i, 1) for i in ids); t = t0; an = anchors(ids, t0, t1); synced += an is not None
     for k, i in enumerate(ids):
         d = an[k + 1] - an[k] if an else (t1 - t0) * W.get(i, 1) / tot; at.setdefault(i, round(t, 2))
-        parts = [d] if d <= MAX else [d * 0.55, d * 0.45] if d <= 2 * MAX else None
+        parts = [d] if d <= MAX else [d * 0.55, d * 0.45] if d <= 1.8 * MAX else [d / 2] * 2 if d <= 2 * MAX else [d / 3] * 3 if PAINT and d <= 3 * MAX else None
         assert parts, ('one picture for', round(d, 1), 'seconds', i)
+        mv = lay.get('motion', {}).get(i); mv = [mv] if isinstance(mv, str) else list(mv or []); dm = (*MOVES[nth % len(MOVES)], 'pull back') if PAINT else ('slow push-in', 'pull back'); nth += 1
         for n, p in enumerate(parts):
-            shots.append({"t0": round(t, 2), "t1": round(t + p, 2), "art": i, "action": re.sub(r'[{}]', '', prompt[i])[:90], "motion": 'slow push-in' if n == 0 else 'pull back'}); t += p
+            shots.append({"t0": round(t, 2), "t1": round(t + p, 2), "art": i, "action": re.sub(r'[{}]', '', prompt[i])[:90], "motion": mv[n] if n < len(mv) else dm[n]}); t += p
 for a, b in zip(shots, shots[1:]): b['t0'] = a['t1']
 end = at['END'] = shots[-1]['t1']; shots.append({"t0": end, "t1": round(end + END, 2), "art": "END", "action": "End card", "motion": "fade"})
 for c in ep.get('clips', []):
