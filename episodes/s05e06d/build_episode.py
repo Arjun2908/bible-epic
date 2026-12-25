@@ -170,4 +170,4 @@ J = json.load(open(f'episodes/{ID}/episode.json')); J['reuse'] = _reuse; json.du
 ids = {x['id'] for x in author._beats}; print('no beat', set(ORDER) - ids, '| no picture', sorted(ids - set(ORDER)), '|', len(_reuse), 'borrowed')
 print({x['id'][4:]: round(sum(len(s['text'].split()) for s in x['segs']) / max(len(ORDER.get(x['id'], [])), 1)) for x in author._beats})
 print('stills without a new sheet:', ','.join(s['id'] for s in J['stills'] if not s['refs'] and not s['id'].startswith('REF')))
-json.dump({"letters": {}, "beat_of": {i: k for k, v in ORDER.items() for i in v}, "cues": {"tension": ["A07a", "A09b"], "swell": ["B20b", "B23a"], "strike": "C30a", "resolve": "C36a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
+json.dump({"letters": {}, "beat_of": {i: k for k, v in ORDER.items() for i in v}, "skip": ["A09b", "A09c", "C02a", "R1102b"], "again": {"b1ki9_09": ["A09b", "A09c"], "b1ki11_02": ["C02a"]}, "cues": {"tension": ["A07a", "A08a"], "swell": ["B20b", "B23a"], "strike": "C30a", "resolve": "C36a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
