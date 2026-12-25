@@ -1,0 +1,3217 @@
+{
+ "id": "s10e01d",
+ "title": "Babylon Falls, the Rider on the White Horse",
+ "passage": "Revelation 15-19",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. A vision seen in the first century, two thousand years ago: where people are described they are people of the ancient world, fully dressed in simple tunics, robes and mantles of wool or linen; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "JOHN_OLD": {
+   "name": "John in old age",
+   "ref": "refs/REF-JOHN-OLD.jpg",
+   "voice": "bm_lewis -2",
+   "desc": "John as a very old man of about ninety, thin, frail and a little bent, with deeply wrinkled olive-brown skin, a narrow, keen, thoughtful face with a pointed chin, a fine straight nose and large, intent, still bright dark eyes under white brows, wavy, thin white hair to his ears and a long, thin white beard, wearing an ankle-length, threadbare tunic of undyed grey-brown wool with a rope belt, a patched, dull wine-red mantle and worn leather sandals"
+  },
+  "JESUS_R": {
+   "name": "the risen Jesus in glory",
+   "ref": "refs/REF-JESUS-GLORY.jpg",
+   "voice": "am_adam 1",
+   "desc": "the risen Jesus in glory, as John saw him: the same olive-brown face with short beard as before, but his hair and beard are white as wool and snow, his eyes burn like clear fire, his whole face shines from within like the sun; he wears a long, plain, white robe down to his feet with a broad golden sash around his chest, and his bare feet gleam like polished, glowing bronze"
+  },
+  "BABYLON": {
+   "name": "the woman called Babylon",
+   "ref": "refs/REF-BABYLON-WOMAN.jpg",
+   "voice": "",
+   "desc": "a proud, splendid, cold woman of about forty-five with olive skin, a long, hard, handsome face with arched black brows and heavy-lidded dark eyes, black hair pinned up high under a net of gold threads, a broad, plain golden band across her forehead, wearing a high-necked, long-sleeved, floor-length dress of deep purple under a heavy scarlet mantle, both covered with gold ornaments, big precious stones and long strings of pearls, and holding a large golden goblet in her right hand"
+  },
+  "SBEAST": {
+   "name": "the scarlet beast",
+   "ref": "refs/REF-SCARLET-BEAST.jpg",
+   "voice": "",
+   "desc": "the beast with seven heads, now fiery scarlet-red all over: one huge animal with the lean body of a leopard, the broad, heavy, clawed feet of a bear, and exactly seven heads side by side on seven short necks, every head with the wide mouth of a lion, with ten long, dark, curved horns in all and no crowns"
+  },
+  "JESUS_K": {
+   "name": "Jesus, the rider on the white horse",
+   "ref": "refs/REF-JESUS-RIDER.jpg",
+   "voice": "am_adam 1",
+   "desc": "the risen Jesus as king: the same olive-brown face with short beard as before, his short hair and beard white as wool, his eyes like small, clear, blazing flames, on his head four plain, narrow golden circlets one above another, wearing one long, plain, wide-sleeved robe of deep, dark red with a broad golden sash around his chest"
+  },
+  "DRAGON": {
+   "name": "the great red dragon",
+   "ref": "refs/REF-DRAGON.jpg",
+   "voice": "",
+   "desc": "the great red dragon, one huge, fiery-red, scaled, serpent-like monster with one heavy body, four clawed legs and one very long tail, without wings, and with exactly seven long necks spread like a fan, seven heads in all, on each head one thin, plain golden crown and dark horns, ten horns in all"
+  },
+  "BEAST": {
+   "name": "the beast from the sea",
+   "ref": "refs/REF-BEAST-SEA.jpg",
+   "voice": "",
+   "desc": "the beast out of the sea, one huge animal with the lean, tawny, black-spotted body of a leopard, the broad, heavy, dark-brown, clawed feet of a bear, and exactly seven heads side by side on seven short necks, every head with the wide mouth of a lion, with ten long, dark, curved horns in all, and round every horn one thin golden crown"
+  },
+  "FALSEP": {
+   "name": "the beast from the earth",
+   "ref": "refs/REF-BEAST-EARTH.jpg",
+   "voice": "",
+   "desc": "the second beast, one big, heavy, dark-grey, shaggy animal on four legs with one head, a broad, cold face, narrow yellow eyes and exactly two short, smooth, curved horns like those of a young ram"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "NOSMILE": "Their faces are grave and their lips are closed",
+  "DARKV": "The background is a deep, dark, blue-black space without walls, floor or horizon",
+  "THRONE": "a great, high, simple throne made of clear, white-golden light, on which there is only a glowing radiance in the deep red and honey colours of jasper and carnelian stone, without any figure: no person, no face, no hands, no body is seen in it",
+  "SEA": "before it lies a perfectly flat, still, transparent floor like clear crystal glass, without a wave",
+  "ELDERSR": "elders, old and dignified men with white and grey beards in long, plain white robes with simple, plain golden circlets on their heads",
+  "LION": "a great living creature like a lion with a golden mane, with six long, feathered wings, its body and wings covered with many calm, open, dark eyes",
+  "CALF": "a great living creature like a strong young red-brown bull, with six long, feathered wings, its body and wings covered with many calm, open, dark eyes",
+  "MANF": "a great living creature with the calm, beardless face of a man, wrapped in six long, feathered wings that cover its body, the wings covered with many calm, open, dark eyes",
+  "EAGLE": "a great living creature like a flying golden-brown eagle, with six long, feathered wings, its body and wings covered with many calm, open, dark eyes",
+  "SOLEMN": "Solemn, beautiful and full of awe, not frightening, not a monster",
+  "ROCKBG": "Behind there is only grey-brown rock, out of focus",
+  "NOBLOOD": "No blood, no wounds, no corpse",
+  "ANGELH": "a tall, strong, calm man without age, with short dark hair and a clean-shaven, serious face, in one long, plain, softly shining white robe, without wings and without a halo",
+  "PEOPLEW": "men and women, old and young, of every nation of the earth, dark brown, light, olive-skinned and East Asian, black-haired, grey, red-haired and fair",
+  "ROBESW": "in long, plain, pure white robes",
+  "EARTHLY": "people of the ancient world, in simple tunics and cloaks of brown, grey, green and dull blue",
+  "LANDH": "a wide land of green hills, woods, rivers and a deeply cut coast, seen from a very great height",
+  "ASHSKY": "a low, heavy, dark sky full of brown-grey smoke",
+  "ALTAR": "a plain, square altar of pure gold, as high as a man's chest, with one small, simple horn at each of its four upper corners",
+  "AG7": "a tall, strong, calm man without age, with short dark hair and a clean-shaven, serious face, in one long, plain, long-sleeved robe of clean, bright white linen with a broad golden sash around his chest, without wings and without a halo",
+  "SEVENA": "exactly seven angels, tall, strong, calm men without age with short dark hair and clean-shaven, serious faces, all in long, plain robes of clean, bright white linen with broad golden sashes around their chests, without wings and without haloes, seven in all",
+  "BOWL": "one wide, shallow, plain golden bowl",
+  "WRATH": "a heavy, dark-red, dimly glowing smoke",
+  "TEMPLEH": "a high, plain, square house of pure white-golden stone with one tall, wide doorway, standing on white cloud; no columns, no gable, no dome, no cross",
+  "CITYB": "Babylon, a vast, splendid, ancient city of pale gold and rose-coloured stone, with broad stepped terraces, hanging gardens, wide gates and high, thick walls on both sides of a great river; no domes, no spires, no crosses, no modern things",
+  "MERCH": "merchants of the ancient world, bearded and clean-shaven men of about fifty, light and dark-skinned, in rich, long robes of green, ochre, blue and brown silk and wool with soft, wound head cloths",
+  "KINGSE": "kings of the earth, proud men of about fifty, light and dark-skinned, in long robes of blue, green, ochre and brown with plain golden crowns of different shapes",
+  "SAILORS": "shipmasters and sailors, weather-beaten, sunburnt men, bearded and clean-shaven, in short, faded tunics of brown, grey and dull blue",
+  "BURNING": "on the far horizon, small and dim, a great city burns, and one immense, black-brown column of smoke rises from it into the sky",
+  "WHORSE": "one strong, noble, snow-white horse with a plain leather bridle",
+  "ARMYW": "a vast host of riders on white horses, men and women of every nation, bareheaded, in long, plain, pure white linen robes, with empty hands and no weapons",
+  "OBG": "Behind there is only a plain, dark, smoky brown background, out of focus",
+  "GOLDBG": "Behind there is only plain, soft, formless golden light",
+  "EMPTYH": "Every hand is open and empty"
+ },
+ "voices": {
+  "JN": "bm_lewis -2",
+  "JS": "am_adam 1",
+  "G": "bm_george -2",
+  "EL": "bm_daniel -1",
+  "MU": "af_heart",
+  "MA": "am_fenrir -1",
+  "SG": "bm_fable -1",
+  "AW": "am_echo",
+  "AL": "am_onyx -3",
+  "A7": "am_michael -1",
+  "AB": "am_eric -1",
+  "HV": "bm_george",
+  "KG": "am_puck -2",
+  "MC": "bm_daniel 1",
+  "SM": "am_liam -1",
+  "VT": "am_onyx",
+  "AN": "bm_fable 1"
+ },
+ "beats": [
+  {
+   "id": "brev15_01",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then I saw another great and marvelous sign in heaven: seven angels with the seven final plagues, with which the wrath of God is completed."
+    }
+   ]
+  },
+  {
+   "id": "brev15_02",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And I saw something like a sea of glass mixed with fire, beside which stood those who had conquered the beast and its image and the number of its name. They were holding harps from God,"
+    }
+   ]
+  },
+  {
+   "id": "brev15_03",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "and they sang the song of God’s servant Moses and of the Lamb:"
+    },
+    {
+     "sp": "SG",
+     "text": "Great and wonderful are Your works, O Lord God Almighty! Just and true are Your ways, O King of the nations!"
+    }
+   ]
+  },
+  {
+   "id": "brev15_04",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SG",
+     "text": "Who will not fear You, O Lord, and glorify Your name? For You alone are holy. All nations will come and worship before You, for Your righteous acts have been revealed."
+    }
+   ]
+  },
+  {
+   "id": "brev15_05",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "After this I looked, and the temple—the tabernacle of the Testimony—was opened in heaven."
+    }
+   ]
+  },
+  {
+   "id": "brev15_06",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And out of the temple came the seven angels with the seven plagues, dressed in clean and bright linen and girded with golden sashes around their chests."
+    }
+   ]
+  },
+  {
+   "id": "brev15_07",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then one of the four living creatures gave the seven angels seven golden bowls full of the wrath of God, who lives forever and ever."
+    }
+   ]
+  },
+  {
+   "id": "brev15_08",
+   "ref": {
+    "book": "REV",
+    "ch": 15,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the temple was filled with smoke from the glory of God and from His power; and no one could enter the temple until the seven plagues of the seven angels were completed."
+    }
+   ]
+  },
+  {
+   "id": "brev16_01",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then I heard a loud voice from the temple saying to the seven angels,"
+    },
+    {
+     "sp": "G",
+     "text": "Go, pour out on the earth the seven bowls of God’s wrath."
+    }
+   ]
+  },
+  {
+   "id": "brev16_02",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "So the first angel went and poured out his bowl on the earth, and loathsome, malignant sores broke out on those who had the mark of the beast and worshiped its image."
+    }
+   ]
+  },
+  {
+   "id": "brev16_03",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the second angel poured out his bowl into the sea, and it turned to blood like that of the dead, and every living thing in the sea died."
+    }
+   ]
+  },
+  {
+   "id": "brev16_04",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the third angel poured out his bowl into the rivers and springs of water, and they turned to blood."
+    }
+   ]
+  },
+  {
+   "id": "brev16_05",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And I heard the angel of the waters say:"
+    },
+    {
+     "sp": "AW",
+     "text": "Righteous are You, O Holy One, who is and was, because You have brought these judgments."
+    }
+   ]
+  },
+  {
+   "id": "brev16_06",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AW",
+     "text": "For they have spilled the blood of saints and prophets, and You have given them blood to drink, as they deserve."
+    }
+   ]
+  },
+  {
+   "id": "brev16_07",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And I heard the altar reply:"
+    },
+    {
+     "sp": "AL",
+     "text": "Yes, Lord God Almighty, true and just are Your judgments."
+    }
+   ]
+  },
+  {
+   "id": "brev16_08",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then the fourth angel poured out his bowl on the sun, and it was given power to scorch the people with fire."
+    }
+   ]
+  },
+  {
+   "id": "brev16_09",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the people were scorched by intense heat, and they cursed the name of God, who had authority over these plagues. Yet they did not repent and give Him glory."
+    }
+   ]
+  },
+  {
+   "id": "brev16_10",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the fifth angel poured out his bowl on the throne of the beast, and its kingdom was plunged into darkness, and men began to gnaw their tongues in anguish"
+    }
+   ]
+  },
+  {
+   "id": "brev16_11",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "and curse the God of heaven for their pains and sores. Yet they did not repent of their deeds."
+    }
+   ]
+  },
+  {
+   "id": "brev16_12",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the sixth angel poured out his bowl on the great river Euphrates, and its water was dried up to prepare the way for the kings of the East."
+    }
+   ]
+  },
+  {
+   "id": "brev16_13",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And I saw three unclean spirits that looked like frogs coming out of the mouths of the dragon, the beast, and the false prophet."
+    }
+   ]
+  },
+  {
+   "id": "brev16_14",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "These are demonic spirits that perform signs and go out to all the kings of the earth, to assemble them for battle on the great day of God the Almighty."
+    }
+   ]
+  },
+  {
+   "id": "brev16_15",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Behold, I am coming like a thief. Blessed is the one who remains awake and clothed, so that he will not go naked and let his shame be exposed."
+    }
+   ]
+  },
+  {
+   "id": "brev16_16",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And they assembled the kings in the place that in Hebrew is called Armageddon."
+    }
+   ]
+  },
+  {
+   "id": "brev16_17",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then the seventh angel poured out his bowl into the air, and a loud voice came from the throne in the temple, saying,"
+    },
+    {
+     "sp": "G",
+     "text": "It is done!"
+    }
+   ]
+  },
+  {
+   "id": "brev16_18",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And there were flashes of lightning, and rumblings, and peals of thunder, and a great earthquake the likes of which had not occurred since men were upon the earth—so mighty was the great quake."
+    }
+   ]
+  },
+  {
+   "id": "brev16_19",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "The great city was split into three parts, and the cities of the nations collapsed. And God remembered Babylon the great and gave her the cup of the wine of the fury of His wrath."
+    }
+   ]
+  },
+  {
+   "id": "brev16_20",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then every island fled, and no mountain could be found."
+    }
+   ]
+  },
+  {
+   "id": "brev16_21",
+   "ref": {
+    "book": "REV",
+    "ch": 16,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And great hailstones weighing almost a hundred pounds each rained down on them from above. And men cursed God for the plague of hail, because it was so horrendous."
+    }
+   ]
+  },
+  {
+   "id": "brev17_01",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then one of the seven angels with the seven bowls came and said to me,"
+    },
+    {
+     "sp": "A7",
+     "text": "Come, I will show you the punishment of the great prostitute, who sits on many waters."
+    }
+   ]
+  },
+  {
+   "id": "brev17_02",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "The kings of the earth were immoral with her, and those who dwell on the earth were intoxicated with the wine of her immorality."
+    }
+   ]
+  },
+  {
+   "id": "brev17_03",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the angel carried me away in the Spirit into a wilderness, where I saw a woman sitting on a scarlet beast that was covered with blasphemous names and had seven heads and ten horns."
+    }
+   ]
+  },
+  {
+   "id": "brev17_04",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "The woman was dressed in purple and scarlet, and adorned with gold and precious stones and pearls. She held in her hand a golden cup full of abominations and the impurities of her sexual immorality."
+    }
+   ]
+  },
+  {
+   "id": "brev17_05",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And on her forehead a mysterious name was written: BABYLON THE GREAT, THE MOTHER OF PROSTITUTES AND OF THE ABOMINATIONS OF THE EARTH."
+    }
+   ]
+  },
+  {
+   "id": "brev17_06",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "I could see that the woman was drunk with the blood of the saints and witnesses for Jesus. And I was utterly amazed at the sight of her."
+    }
+   ]
+  },
+  {
+   "id": "brev17_07",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "Why are you so amazed?"
+    },
+    {
+     "sp": "JN",
+     "text": "said the angel."
+    },
+    {
+     "sp": "A7",
+     "text": "I will tell you the mystery of the woman and of the beast that carries her, which has the seven heads and ten horns."
+    }
+   ]
+  },
+  {
+   "id": "brev17_08",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "The beast that you saw—it was, and now is no more, but is about to come up out of the Abyss and go to its destruction. And those who dwell on the earth whose names were not written in the Book of Life from the foundation of the world will marvel when they see the beast that was, and is not, and yet will be."
+    }
+   ]
+  },
+  {
+   "id": "brev17_09",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "This calls for a mind with wisdom. The seven heads are seven mountains on which the woman sits."
+    }
+   ]
+  },
+  {
+   "id": "brev17_10",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "There are also seven kings. Five have fallen, one is, and the other has not yet come. But when he does come, he must remain for only a little while."
+    }
+   ]
+  },
+  {
+   "id": "brev17_11",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "The beast that was, and now is not, is an eighth king, who belongs to the other seven and is going into destruction."
+    }
+   ]
+  },
+  {
+   "id": "brev17_12",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "The ten horns you saw are ten kings who have not yet received a kingdom, but will receive one hour of authority as kings, along with the beast."
+    }
+   ]
+  },
+  {
+   "id": "brev17_13",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "These kings have one purpose: to yield their power and authority to the beast."
+    }
+   ]
+  },
+  {
+   "id": "brev17_14",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "They will make war against the Lamb, and the Lamb will triumph over them, because He is Lord of lords and King of kings; and He will be accompanied by His called and chosen and faithful ones."
+    }
+   ]
+  },
+  {
+   "id": "brev17_15",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then the angel said to me,"
+    },
+    {
+     "sp": "A7",
+     "text": "The waters you saw, where the prostitute was seated, are peoples and multitudes and nations and tongues."
+    }
+   ]
+  },
+  {
+   "id": "brev17_16",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "And the ten horns and the beast that you saw will hate the prostitute. They will leave her desolate and naked, and they will eat her flesh and burn her with fire."
+    }
+   ]
+  },
+  {
+   "id": "brev17_17",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "For God has put it into their hearts to carry out His purpose by uniting to give their kingdom to the beast, until the words of God are fulfilled."
+    }
+   ]
+  },
+  {
+   "id": "brev17_18",
+   "ref": {
+    "book": "REV",
+    "ch": 17,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A7",
+     "text": "And the woman you saw is the great city that rules over the kings of the earth."
+    }
+   ]
+  },
+  {
+   "id": "brev18_01",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "After this I saw another angel descending from heaven with great authority, and the earth was illuminated by his glory."
+    }
+   ]
+  },
+  {
+   "id": "brev18_02",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And he cried out in a mighty voice:"
+    },
+    {
+     "sp": "AB",
+     "text": "Fallen, fallen is Babylon the great! She has become a lair for demons and a haunt for every unclean spirit, every unclean bird, and every detestable beast."
+    }
+   ]
+  },
+  {
+   "id": "brev18_03",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AB",
+     "text": "All the nations have drunk the wine of the passion of her immorality. The kings of the earth were immoral with her, and the merchants of the earth have grown wealthy from the extravagance of her luxury."
+    }
+   ]
+  },
+  {
+   "id": "brev18_04",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then I heard another voice from heaven say:"
+    },
+    {
+     "sp": "HV",
+     "text": "Come out of her, My people, so that you will not share in her sins or contract any of her plagues."
+    }
+   ]
+  },
+  {
+   "id": "brev18_05",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HV",
+     "text": "For her sins are piled up to heaven, and God has remembered her iniquities."
+    }
+   ]
+  },
+  {
+   "id": "brev18_06",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HV",
+     "text": "Give back to her as she has done to others; pay her back double for what she has done; mix her a double portion in her own cup."
+    }
+   ]
+  },
+  {
+   "id": "brev18_07",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HV",
+     "text": "As much as she has glorified herself and lived in luxury, give her the same measure of torment and grief. In her heart she says, ‘I sit as queen; I am not a widow and will never see grief.’"
+    }
+   ]
+  },
+  {
+   "id": "brev18_08",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HV",
+     "text": "Therefore her plagues will come in one day— death and grief and famine— and she will be consumed by fire, for mighty is the Lord God who judges her."
+    }
+   ]
+  },
+  {
+   "id": "brev18_09",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then the kings of the earth who committed sexual immorality and lived in luxury with her will weep and wail at the sight of the smoke rising from the fire that consumes her."
+    }
+   ]
+  },
+  {
+   "id": "brev18_10",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "In fear of her torment, they will stand at a distance and cry out:"
+    },
+    {
+     "sp": "KG",
+     "text": "Woe, woe to the great city, the mighty city of Babylon! For in a single hour your judgment has come."
+    }
+   ]
+  },
+  {
+   "id": "brev18_11",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the merchants of the earth will weep and mourn over her, because there is no one left to buy their cargo—"
+    }
+   ]
+  },
+  {
+   "id": "brev18_12",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "cargo of gold, silver, precious stones, and pearls; of fine linen, purple, silk, and scarlet; of all kinds of citron wood and every article of ivory, precious wood, bronze, iron, and marble;"
+    }
+   ]
+  },
+  {
+   "id": "brev18_13",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "of cinnamon, spice, incense, myrrh, and frankincense; of wine, olive oil, fine flour, and wheat; of cattle, sheep, horses, and carriages; of bodies and souls of slaves."
+    }
+   ]
+  },
+  {
+   "id": "brev18_14",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And they will say:"
+    },
+    {
+     "sp": "MC",
+     "text": "The fruit of your soul’s desire has departed from you; all your luxury and splendor have vanished, never to be seen again."
+    }
+   ]
+  },
+  {
+   "id": "brev18_15",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "The merchants who sold these things"
+    },
+    {
+     "sp": "JN",
+     "text": "will stand at a distance, in fear of her torment. They will weep and mourn,"
+    }
+   ]
+  },
+  {
+   "id": "brev18_16",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "saying:"
+    },
+    {
+     "sp": "MC",
+     "text": "Woe, woe to the great city, clothed in fine linen and purple and scarlet, adorned with gold and precious stones and pearls!"
+    }
+   ]
+  },
+  {
+   "id": "brev18_17",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MC",
+     "text": "For in a single hour such fabulous wealth has been destroyed!"
+    },
+    {
+     "sp": "JN",
+     "text": "Every shipmaster, passenger, and sailor, and all who make their living from the sea, will stand at a distance"
+    }
+   ]
+  },
+  {
+   "id": "brev18_18",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "and cry out at the sight of the smoke rising from the fire that consumes her."
+    },
+    {
+     "sp": "SM",
+     "text": "What city was ever like this great city?"
+    },
+    {
+     "sp": "JN",
+     "text": "they will exclaim."
+    }
+   ]
+  },
+  {
+   "id": "brev18_19",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then they will throw dust on their heads as they weep and mourn and cry out:"
+    },
+    {
+     "sp": "SM",
+     "text": "Woe, woe to the great city, where all who had ships on the sea were enriched by her wealth! For in a single hour she has been destroyed."
+    }
+   ]
+  },
+  {
+   "id": "brev18_20",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Rejoice over her, O heaven, and you saints and apostles and prophets, because God has pronounced for you His judgment against her."
+    }
+   ]
+  },
+  {
+   "id": "brev18_21",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then a mighty angel picked up a stone the size of a great millstone and cast it into the sea, saying:"
+    },
+    {
+     "sp": "MA",
+     "text": "With such violence the great city of Babylon will be cast down, never to be seen again."
+    }
+   ]
+  },
+  {
+   "id": "brev18_22",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MA",
+     "text": "And the sound of harpists and musicians, of flute players and trumpeters, will never ring out in you again. Nor will any craftsmen of any trade be found in you again, nor the sound of a millstone be heard in you again."
+    }
+   ]
+  },
+  {
+   "id": "brev18_23",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MA",
+     "text": "The light of a lamp will never shine in you again, and the voices of a bride and bridegroom will never call out in you again. For your merchants were the great ones of the earth, because all the nations were deceived by your sorcery."
+    }
+   ]
+  },
+  {
+   "id": "brev18_24",
+   "ref": {
+    "book": "REV",
+    "ch": 18,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And there was found in her the blood of prophets and saints, and of all who had been slain on the earth."
+    }
+   ]
+  },
+  {
+   "id": "brev19_01",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "After this I heard a sound like the roar of a great multitude in heaven, shouting:"
+    },
+    {
+     "sp": "MU",
+     "text": "Hallelujah! Salvation and glory and power belong to our God!"
+    }
+   ]
+  },
+  {
+   "id": "brev19_02",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MU",
+     "text": "For His judgments are true and just. He has judged the great prostitute who corrupted the earth with her immorality. He has avenged the blood of His servants that was poured out by her hand."
+    }
+   ]
+  },
+  {
+   "id": "brev19_03",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And a second time they called out:"
+    },
+    {
+     "sp": "MU",
+     "text": "Hallelujah! Her smoke rises forever and ever."
+    }
+   ]
+  },
+  {
+   "id": "brev19_04",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the twenty-four elders and the four living creatures fell down and worshiped God who sits on the throne, saying:"
+    },
+    {
+     "sp": "EL",
+     "text": "Amen, Hallelujah!"
+    }
+   ]
+  },
+  {
+   "id": "brev19_05",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then a voice came from the throne, saying:"
+    },
+    {
+     "sp": "VT",
+     "text": "Praise our God, all you who serve Him, and those who fear Him, small and great alike!"
+    }
+   ]
+  },
+  {
+   "id": "brev19_06",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And I heard a sound like the roar of a great multitude, like the rushing of many waters, and like a mighty rumbling of thunder, crying out:"
+    },
+    {
+     "sp": "MU",
+     "text": "Hallelujah! For the Lord our God the Almighty reigns."
+    }
+   ]
+  },
+  {
+   "id": "brev19_07",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MU",
+     "text": "Let us rejoice and be glad and give Him the glory. For the marriage of the Lamb has come, and His bride has made herself ready."
+    }
+   ]
+  },
+  {
+   "id": "brev19_08",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MU",
+     "text": "She was given clothing of fine linen, bright and pure."
+    },
+    {
+     "sp": "JN",
+     "text": "For the fine linen she wears is the righteous acts of the saints."
+    }
+   ]
+  },
+  {
+   "id": "brev19_09",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then the angel told me to write,"
+    },
+    {
+     "sp": "A7",
+     "text": "Blessed are those who are invited to the marriage supper of the Lamb."
+    },
+    {
+     "sp": "JN",
+     "text": "And he said to me,"
+    },
+    {
+     "sp": "A7",
+     "text": "These are the true words of God."
+    }
+   ]
+  },
+  {
+   "id": "brev19_10",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "So I fell at his feet to worship him. But he told me,"
+    },
+    {
+     "sp": "A7",
+     "text": "Do not do that! I am a fellow servant with you and your brothers who rely on the testimony of Jesus. Worship God! For the testimony of Jesus is the spirit of prophecy."
+    }
+   ]
+  },
+  {
+   "id": "brev19_11",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then I saw heaven standing open, and there before me was a white horse. And its rider is called Faithful and True. With righteousness He judges and wages war."
+    }
+   ]
+  },
+  {
+   "id": "brev19_12",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "He has eyes like blazing fire, and many royal crowns on His head. He has a name written on Him that only He Himself knows."
+    }
+   ]
+  },
+  {
+   "id": "brev19_13",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "He is dressed in a robe dipped in blood, and His name is The Word of God."
+    }
+   ]
+  },
+  {
+   "id": "brev19_14",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "The armies of heaven, dressed in fine linen, white and pure, follow Him on white horses."
+    }
+   ]
+  },
+  {
+   "id": "brev19_15",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And from His mouth proceeds a sharp sword with which to strike down the nations, and He will rule them with an iron scepter. He treads the winepress of the fury of the wrath of God the Almighty."
+    }
+   ]
+  },
+  {
+   "id": "brev19_16",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And He has a name written on His robe and on His thigh: KING OF KINGS AND LORD OF LORDS."
+    }
+   ]
+  },
+  {
+   "id": "brev19_17",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then I saw an angel standing in the sun, and he cried out in a loud voice to all the birds flying overhead,"
+    },
+    {
+     "sp": "AN",
+     "text": "Come, gather together for the great supper of God,"
+    }
+   ]
+  },
+  {
+   "id": "brev19_18",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AN",
+     "text": "so that you may eat the flesh of kings and commanders and mighty men, of horses and riders, of everyone slave and free, small and great."
+    }
+   ]
+  },
+  {
+   "id": "brev19_19",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "Then I saw the beast and the kings of the earth with their armies assembled to wage war against the One seated on the horse, and against His army."
+    }
+   ]
+  },
+  {
+   "id": "brev19_20",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "But the beast was captured along with the false prophet, who on its behalf had performed signs deceiving those who had the mark of the beast and worshiped its image. Both the beast and the false prophet were thrown alive into the fiery lake of burning sulfur."
+    }
+   ]
+  },
+  {
+   "id": "brev19_21",
+   "ref": {
+    "book": "REV",
+    "ch": 19,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JN",
+     "text": "And the rest were killed with the sword that proceeded from the mouth of the One seated on the horse. And all the birds gorged themselves on their flesh."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-BABYLON-WOMAN",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BABYLON}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, fully covered from the neck to the feet. {NOWRITE}. {SHEETBG}."
+  },
+  {
+   "id": "REF-SCARLET-BEAST",
+   "tag": "REF",
+   "refs": [
+    "SEAB"
+   ],
+   "prompt": "Character reference sheet of the same beast in another colour, {SBEAST}: one full-body view, the whole animal in the picture, standing, seen a little from the side, on a plain warm-grey background. One animal only, shown once. Its whole hide is scarlet-red, without spots. Seven heads, no more and no fewer. No rider, no crowns, no fire. {NOWRITE}. {SHEETBG}."
+  },
+  {
+   "id": "REF-JESUS-RIDER",
+   "tag": "REF",
+   "refs": [
+    "JESUS_R"
+   ],
+   "prompt": "Character reference sheet of the same man as king, {JESUS_K}: full-body front view and a head-and-shoulders portrait side by side, plain dark-grey background. One person only, shown twice, in the same dark-red robe, golden sash and golden circlets both times. His hands are empty, his lips are closed. No halo, no wings, no sword, no thorns, no blood, no wounds. The plain dark-grey painted background fills the whole picture from edge to edge: no landscape, no other people anywhere."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "High in a dark-blue sky over a sleeping earth stand {SEVENA}, side by side in one row on a bank of pale cloud, grave and still. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A01b",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "{JOHN_OLD}, stands on bare grey rock and looks up, one hand before his chest, shaken by what he sees; pale light falls on his face from above. {ONE}. {ROCKBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. An endless, perfectly flat sea like clear glass, in whose depth a red-golden fire glows and flickers; above it a wide, calm, white-golden brightness. {FORMLESS}. No waves. Very wide view."
+  },
+  {
+   "id": "A02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On the edge of a flat, transparent sea like glass with a red-golden glow in it stands a long row of {PEOPLEW}, {ROBESW}, each with one small, plain wooden harp in the arms, upright and free. {NOHALO}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three singers {ROBESW}: a grey-haired, dark-skinned woman, a young, red-haired man and an old, olive-skinned man, each with one small, plain wooden harp, singing with lifted faces, red-golden light from below. {THREE}. {NOHALO}. {GOLDBG}."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from high above in clear morning light: over a wide, green land with rivers long lines of small people from every side come walking toward one great, formless, golden brightness on the horizon. {FORMLESS}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "High in a dark-blue sky stands {TEMPLEH}; its tall doorway is wide open, and clear, golden light streams out of it. {NOPEOPLE}. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Out of the wide, bright doorway of a high, plain house of white-golden stone come {SEVENA}, one behind the other in one line toward the right, seen from the side, with folded hands. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view from the neck to the waist: a long robe of clean, bright white linen in heavy folds, and over the chest a broad, plain golden sash. No face is seen. {ONE}. {NOWRITE}. {GOLDBG}."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{LION}, stands on the left and holds out {BOWL}, in its two front paws to {AG7}, who stands on the right and takes it with both hands; a thin, dark-red smoke lies in the bowl. Exactly one creature and one angel. {SOLEMN}. {DARKV}. Medium view."
+  },
+  {
+   "id": "A07b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: exactly seven wide, shallow, plain golden bowls stand in one straight row on a white stone step, each full of {WRATH}. Seven bowls in all. {NOPEOPLE}. {NOWRITE}. Dark background."
+  },
+  {
+   "id": "A08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A high, plain house of white-golden stone, its tall doorway filled to the top with thick, white, glowing smoke that wells out over the threshold; before it, small, stand two angels in white robes without wings, seen from behind, who have stepped back. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from below: out of the bright, smoke-filled doorway of a high, plain house of white-golden stone a strong, clear light falls on {SEVENA}, who stand in one row with golden bowls in their hands and look back toward it. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "B02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{AG7}, stands high on a dark cloud and tips {BOWL}, forward with both hands: {WRATH}, sinks out of it onto a wide, brown land far below. {ONE}. Seen from the side. Wide view."
+  },
+  {
+   "id": "B02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Before a low clay house wall sit four men in rich and in poor tunics, their arms and hands wrapped in cloths, and hold their arms in pain. {FOUR}. {NOBLOOD}. {ASHSKY}. Medium view."
+  },
+  {
+   "id": "B03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{AG7}, seen from behind, stands on a black cliff and pours {WRATH}, out of {BOWL}, down onto a wide, dark-blue sea, which turns dark red where it falls. {ONE}. Wide view."
+  },
+  {
+   "id": "B03b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A dark-red, thick, motionless sea without a wave under a brown sky; on the flat, black shore lie a few empty shells. No ships, no animals. Very wide view."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A mountain valley at evening: a spring among rocks, a brook and a broad river below, all of them running dark red through green meadows. Wide view."
+  },
+  {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{AG7}, stands on a rock in the middle of a broad, dark-red river and lifts his open right hand to the sky, grave and calm. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "B06a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a plain brown cloak, a pair of worn sandals and one closed scroll of parchment lie on empty stone steps in grey morning light. {NOPEOPLE}. {NOBLOOD}. {NOWRITE}."
+  },
+  {
+   "id": "B06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a man's hand in a fine blue sleeve holds a clay cup, and in the cup is dark-red water, at which he has stopped before drinking. {HANDS}: exactly one hand. {OBG}."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ALTAR}, stands alone before a high, golden, formless brightness; a thin, straight thread of white smoke rises from it. {FORMLESS}. {NOPEOPLE}. {DARKV}. Medium view."
+  },
+  {
+   "id": "B08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "High in a white-hot sky {AG7}, small and dark against the light, tips {BOWL}, toward a huge, glaring sun; below lies a yellow, scorched plain with cracked earth. {ONE}. Very wide view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a cracked, yellow plain under a glaring, white sky {EARTHLY}, about eight of them, crouch and hide under their cloaks from the heat, their faces streaming with sweat; one man among them stands, stretches his clenched fist to the sky and shouts. Medium-wide view."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a black, vast hall stands one high, heavy, empty throne of dark iron and stone; from above {WRATH}, sinks down on it, and one torch after another has gone out. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B10b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Deep darkness in a street of a great city: {EARTHLY}, about ten of them, sit and crouch along a wall with their hands pressed to their mouths in anguish, lit only by a dull, grey gleam. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "B11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a man of about fifty in a fine, dark-green robe with his head wrapped in cloths, who looks up into the darkness with hard, bitter eyes and closed lips. {ONE}. {OBG}."
+  },
+  {
+   "id": "B12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Over a very broad river between palm trees and brown hills {AG7}, stands on a cloud and tips {BOWL}: where the dark-red smoke touches the river, its bed lies dry and cracked. {ONE}. Very wide view."
+  },
+  {
+   "id": "B12b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Across the dry, cracked bed of a very broad river comes a long column of kings and horsemen in bright eastern robes and long cloaks out of the red dawn, small, far away, coming toward us. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "B13a",
+   "tag": "T",
+   "refs": [
+    "DRAGON",
+    "BEAST",
+    "FALSEP"
+   ],
+   "prompt": "On a black shore under a dark-red sky stand side by side {DRAGON}, {BEAST}, and {FALSEP}; before their open mouths sit three grey-green, wet, shapeless creatures like frogs. {NOBLOOD}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: exactly three big, grey-green, wet, ugly frogs with cold, yellow eyes sit side by side on black, wet rock in dull red light. Exactly three. {NOPEOPLE}."
+  },
+  {
+   "id": "B14a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a splendid, dark hall by torchlight a king with a golden crown leans forward on his throne and listens spellbound, while on the floor before him, half in shadow, sits one grey-green frog. {ONE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "B15a",
+   "tag": "T",
+   "refs": [
+    "JESUS_R"
+   ],
+   "prompt": "Close view of {JESUS_R}, looking straight at us, urgent and full of love. {ONE}. {DARKV}."
+  },
+  {
+   "id": "B15b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Night in a small, plain house: a man of about thirty in a long brown tunic sits awake and upright beside the closed door, his folded cloak on his knees, a small clay lamp on the floor; behind him two others lie asleep under blankets. {THREE}. Medium view."
+  },
+  {
+   "id": "B16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from a high ridge at evening: from all sides endless dark columns of armies with countless spears move together onto one wide, flat, green-brown plain below a long mountain ridge. {NOWRITE}. {NOBLOOD}. Very wide view."
+  },
+  {
+   "id": "B17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{AG7}, stands high above the clouds and pours {WRATH}, out of {BOWL}, into the empty air, where it spreads like a dark-red veil over the whole sky; on the left a strong, white light breaks from a high, bright doorway. {ONE}. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A black sky torn by many white bolts of lightning at once over a wide land, in which the ground bursts in long, deep, black cracks and hills sink. Very wide, mighty view."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from above: {CITYB}. Two huge, black clefts in the earth run right through it and split it into three parts; walls and terraces lean and break along the clefts. {NOPEOPLE}. Under a dark-red sky. Very wide view."
+  },
+  {
+   "id": "B19b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: one large, golden goblet stands alone on a black stone, full to the brim with dark-red wine that seethes and glows like fire. {NOPEOPLE}. {NOWRITE}. Dark background."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A wide, black, foaming sea under a dark sky, in which the last small, rocky island sinks; on the shore, where mountains stood, there is only a flat, broken plain. Very wide view."
+  },
+  {
+   "id": "B21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Out of a black-green sky huge, white blocks of ice, each as big as a man, fall on a flat, dark land and burst on the ground. Very wide view."
+  },
+  {
+   "id": "B21b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Under the low arch of a heavy stone gate {EARTHLY}, six of them, press together and look out in terror and anger; outside huge, white blocks of ice lie on the ground. Exactly six people. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "C01a",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "{AG7}, stands on the left on bare grey rock, holds {BOWL}, empty in his left arm and beckons with his right hand to {JOHN_OLD}, who stands on the right and looks at him. {TWO}. {ROCKBG}. Medium view."
+  },
+  {
+   "id": "C01b",
+   "tag": "T",
+   "refs": [
+    "BABYLON"
+   ],
+   "prompt": "Very far away, {BABYLON}, sits like a queen on a throne of rock in the middle of a wide water of many rivers and streams that shine in the evening light. {ONE}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "C02a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "At a long evening table in a splendid hall sit {KINGSE}, five of them, fully dressed in heavy robes, with golden cups in their hands, heavy-eyed with wine. Exactly five men. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C02b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a street of an ancient city by torchlight {EARTHLY}, about twelve of them, reel and lean on one another, drunk, with cups in their hands. Everyone is fully dressed. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C03a",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "{AG7}, and {JOHN_OLD}, float side by side, high over a bare, yellow-brown desert at dusk, the angel's hand under the old man's arm, seen from behind. {TWO}. No wings. Very wide view."
+  },
+  {
+   "id": "C03b",
+   "tag": "T",
+   "refs": [
+    "BABYLON",
+    "SBEAST"
+   ],
+   "prompt": "In a bare, dark desert {BABYLON}, sits sideways, upright and proud, on the back of {SBEAST}. Exactly one woman and one beast with seven heads. {NOWRITE}. Seen from the side. Wide view."
+  },
+  {
+   "id": "C04a",
+   "tag": "T",
+   "refs": [
+    "BABYLON"
+   ],
+   "prompt": "Medium view of {BABYLON}, sitting upright, looking down at us with a cold, triumphant look. {ONE}. {NOWRITE}. {OBG}."
+  },
+  {
+   "id": "C04b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a woman's hand with many heavy golden rings, coming from a wide purple sleeve hung with pearls, holds up a large, richly made golden goblet, over whose rim a foul, black, thick liquid creeps. {HANDS}: exactly one hand. {NOWRITE}. {OBG}."
+  },
+  {
+   "id": "C05a",
+   "tag": "T",
+   "refs": [
+    "BABYLON"
+   ],
+   "prompt": "Very close view of the face of {BABYLON}: the broad, plain golden band across her forehead catches the light, her heavy-lidded eyes look down on us. {ONE}. {NOWRITE}. {OBG}."
+  },
+  {
+   "id": "C06a",
+   "tag": "T",
+   "refs": [
+    "BABYLON"
+   ],
+   "prompt": "{BABYLON}, leans back on a high seat, heavy with wine, the golden goblet tilted and empty in her hand, a dark, satisfied smile with closed lips; behind her on the wall fall the long shadows of many people with bound hands. {ONE}. {NOBLOOD}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C06b",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "Close view of {JOHN_OLD}, looking up, utterly amazed, his eyes wide, one hand half lifted before his chest. {ONE}. {ROCKBG}. {NOHALO}."
+  },
+  {
+   "id": "C07a",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "{AG7}, on the left, has laid his hand on the shoulder of {JOHN_OLD}, on the right, and speaks to him, pointing with the other hand out of the picture to the right. {TWO}. Behind them only a dark, bare desert at dusk. Medium view."
+  },
+  {
+   "id": "C08a",
+   "tag": "T",
+   "refs": [
+    "SBEAST"
+   ],
+   "prompt": "{SBEAST}, alone in a dark, empty land, half dissolved in black smoke as if it were fading away. Exactly one beast. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C08b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Out of one huge, round, bottomless black shaft in a dark plain thick smoke rises, and in the smoke, half hidden, many dull red eyes of a great beast shine. {NOPEOPLE}. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "C08c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a hill at night {EARTHLY}, about ten of them, seen from the side, stand close together and stare with open, dazzled faces at a dull red glow on the right, outside the picture. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Exactly seven separate, dark, bare mountains stand side by side in one long row under a red evening sky: seven in all. No buildings. Very wide view."
+  },
+  {
+   "id": "C10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Exactly seven high, plain stone thrones in one row in a dark hall: the five on the left are overthrown and broken, on the sixth sits one king in a purple robe with a golden crown, the seventh, at the right end, stands empty and waits. {ONE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The black silhouette of a great beast with seven heads walks along a bare ridge toward the edge of a deep abyss, from which a dull, red glow comes. {NOPEOPLE}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "C12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a dark hall stand ten princes in two rows, five on the left and five on the right, in robes of blue, green, brown, grey and ochre; none of them wears a crown: before them on a long, low table lie ten plain golden crowns. Exactly ten men. {NOSMILE}. Wide view."
+  },
+  {
+   "id": "C13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{KINGSE}, five of them, kneel on one knee in a dark hall, seen from the side, and hold out their golden crowns toward a huge, dark shadow of many heads on the wall on the right. Exactly five men. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a high, bright, green hill stands one young, strong, snow-white lamb, upright, noble and calm, in clear golden light; behind it a great host of people in white robes; far below in the dark a huge army with spears shrinks back. Exactly one lamb. {NOWRITE}. {NOHALO}. Very wide view."
+  },
+  {
+   "id": "C14b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close together stand {PEOPLEW}, about ten of them, {ROBESW}, faithful and unafraid, side by side, looking to the right into a clear light. {NOHALO}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from high above: a huge, dense crowd of {PEOPLEW}, in the clothes of many ancient lands, moves like broad rivers and waves through a wide, dark plain. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "C16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One high, richly carved, empty throne stands overturned in a bare, dark desert, beside it lie a torn purple dress and a torn scarlet mantle, broken strings of pearls and a dented golden goblet in the dust. {NOPEOPLE}. {NOBLOOD}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C16b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Ten dark horsemen with golden crowns, seen from behind, hold burning torches and look at a great city that stands in flames before them at night. {NOWRITE}. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "C17a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Over a dark land with many small, far-off campfires the night sky opens, and one calm, white-golden, formless brightness stands over everything. {FORMLESS}. Very wide view."
+  },
+  {
+   "id": "C18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Evening light over {CITYB}. {NOWRITE}. Tiny boats on the river, tiny people on the terraces. Very wide view."
+  },
+  {
+   "id": "D01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Down out of a dark-blue night sky comes {ANGELH}, his arms a little spread, his whole robe shining so brightly that the hills, rivers and cities of the wide, dark land below lie in golden light. {ONE}. Very wide view."
+  },
+  {
+   "id": "D02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {ANGELH}, crying out with great earnestness over the land, one hand lifted. {ONE}. {OBG}."
+  },
+  {
+   "id": "D02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An abandoned, half-fallen, splendid palace hall at dusk: owls and ravens sit on broken stone blocks, a jackal stands in the doorway, thistles grow through the floor. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "D03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Exactly three men, a king with a golden crown and two rich merchants in silk robes, lift golden cups to one another at a table heaped with gold, silk and pearls. {THREE}. Everyone is fully dressed. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "D04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Dawn: {PEOPLEW}, about twelve of them, families with small bundles, in simple tunics and cloaks, walk out through the high, open gate of a rich city into the free, green land, coming toward us. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "D04b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a father of about thirty-five with a small, sleeping child on his arm and his wife beside him with a bundle look steadily ahead; behind them, small and out of focus, the golden walls of a city. {THREE}. {NOWRITE}."
+  },
+  {
+   "id": "D05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A dreadful, black heap of dark stones, broken idols, chains and cups is piled up like a mountain out of the middle of a golden city until it touches the low, red clouds. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "D06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a large golden goblet is filled a second time to overflowing with black-red wine out of a big, dark jug that comes in from the edge of the picture; no hand is seen. {NOPEOPLE}. {NOWRITE}. {OBG}."
+  },
+  {
+   "id": "D07a",
+   "tag": "T",
+   "refs": [
+    "BABYLON"
+   ],
+   "prompt": "{BABYLON}, sits on a high throne of gold in a splendid hall, sure of herself, one arm on the arm of the throne, her chin lifted. {ONE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "D07b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The same high golden throne stands empty in the same splendid hall, now in cold, grey light; a black mourning veil lies over its arm. {NOPEOPLE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "D08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night: {CITYB}, stands in flames from one end to the other; fire and smoke are mirrored red in the river. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "D09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a bare hill {KINGSE}, four of them, stand and weep, their hands before their faces or lifted; {BURNING}. {FOUR}. Medium-wide view."
+  },
+  {
+   "id": "D10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of two {KINGSE}, clutching each other's arm in fear and staring to the right, red firelight on their faces. {TWO}. {OBG}."
+  },
+  {
+   "id": "D11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a stone harbour quay {MERCH}, five of them, sit and stand beside great piles of unsold bales, chests and jars and weep; nobody else is there. Exactly five men. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "D12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: on dark cloth lie gold bars, silver bowls, precious stones and strings of white pearls. {NOPEOPLE}. {NOWRITE}. Clear side light."
+  },
+  {
+   "id": "D12b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: folded bolts of white linen, purple wool, shining silk and scarlet cloth lie beside carved ivory boxes, a bronze bowl, an iron ingot and a slab of white marble. {NOPEOPLE}. {NOWRITE}. Clear side light."
+  },
+  {
+   "id": "D13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: open sacks and jars of cinnamon bark, spices, resin grains of incense, a jug of olive oil, a jug of wine and heaps of white flour and golden wheat stand close together. {NOPEOPLE}. {NOWRITE}. Warm side light."
+  },
+  {
+   "id": "D13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a harbour quay stand cattle, sheep and four strong horses before a carriage with two wheels, waiting in the sun. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "D13c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of four people who are to be sold as slaves, a dark-skinned man, a fair-haired young man, an old woman and a mother with an earnest face, standing side by side in plain grey tunics with their hands tied before them; full of dignity, they look straight at us. {FOUR}. {OBG}."
+  },
+  {
+   "id": "D14a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: the hands of a rich man in a green silk sleeve hold an empty, plain silver bowl, in which a single wrinkled, brown fig lies. {HANDS}: exactly two hands. {OBG}."
+  },
+  {
+   "id": "D15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three {MERCH}, seen from behind, stand on a far hill and hold on to one another, afraid to go nearer; {BURNING}. {THREE}. Wide view."
+  },
+  {
+   "id": "D16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A great, golden city in its last splendour by evening light: walls hung with white, purple and scarlet cloth, gates covered with gold and precious stones. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "D17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: melted gold, blackened pearls and burnt, purple cloth lie in grey ash. {NOPEOPLE}. {NOWRITE}. {NOBLOOD}."
+  },
+  {
+   "id": "D17b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On the deck of a broad, wooden merchant ship on a calm sea {SAILORS}, six of them, crowd to the side and look with horror toward the land; {BURNING}. Exactly six men. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "D18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Seen from the sea: many broad, wooden merchant ships with furled, brown sails lie still on dark water, and behind them on the whole horizon a burning city sends one immense, black column of smoke into a red sky. Very wide view."
+  },
+  {
+   "id": "D19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of two {SAILORS}, on their knees on a beach, dust on their hair and shoulders, their heads bowed in grief; one still holds a handful of dust above his head. {TWO}. {OBG}."
+  },
+  {
+   "id": "D20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "High in golden light {PEOPLEW}, {ROBESW}, about fifteen of them, embrace one another and lift their open hands for joy; among them stand grey-bearded prophets and apostles in white robes. {NOHALO}. {NOWRITE}. {GOLDBG}. Medium-wide view."
+  },
+  {
+   "id": "D21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a black cliff {ANGELH}, as tall as a tower, lifts one huge, round, grey millstone high above his head with both hands over a dark sea. {ONE}. Seen from the side. Wide view."
+  },
+  {
+   "id": "D21b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A huge, round millstone has plunged into a dark sea: a high, white ring of water stands up round the place, and the stone is sinking in the deep, green water. Wide view."
+  },
+  {
+   "id": "D22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a plain wooden harp with torn strings, a broken flute and a dented, straight silver trumpet lie in grey ash. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "D22b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An empty, silent craftsmen's lane: an open workshop with a cold hearth, tools lying in the ash and a small millstone that stands still. {NOPEOPLE}. {NOWRITE}. Grey light. Medium-wide view."
+  },
+  {
+   "id": "D23a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dark, empty window niche with one small, cold clay oil lamp without a flame; grey moonlight falls on it. {NOPEOPLE}. {NOWRITE}. Close view."
+  },
+  {
+   "id": "D23b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An empty wedding room at night: a low table, dry flower garlands on the floor and a white bridal veil that hangs over an empty chair. {NOPEOPLE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "D24a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a deserted, burnt hall of a palace long shadows of many people, men, women and old people, fall across the bare floor and the wall, but nobody is there who casts them; worn sandals stand in one long row along the wall. {NOPEOPLE}. {NOBLOOD}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "E01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An immense multitude of {PEOPLEW}, {ROBESW}, too many to count, fills a bright height from edge to edge and to the horizon, their open, empty hands lifted, before a great, white-golden, formless radiance. {FORMLESS}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "E01b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of four people {ROBESW}, shouting for joy with lifted faces: an old, dark-skinned woman, a black-haired East Asian man, a fair-haired girl of twelve and a grey-bearded, olive-skinned man. {FOUR}. {NOHALO}. {GOLDBG}."
+  },
+  {
+   "id": "E02a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "An old man and a young woman {ROBESW}, who have suffered much, hold each other's hands and look up with quiet, comforted faces. {TWO}. {NOHALO}. {NOBLOOD}. {GOLDBG}. Medium-close view."
+  },
+  {
+   "id": "E03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A wide, flat, dark land at daybreak, and on the far horizon one thin, straight column of black smoke that rises without end into the clear, golden sky. Very wide view."
+  },
+  {
+   "id": "E05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{DARKV}; high in the middle stands {THRONE}, and before it, small, on a clear crystal floor, kneel countless people in white robes, seen from behind. Very wide, solemn view."
+  },
+  {
+   "id": "E05b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Side by side kneel a grey-haired king who has laid his crown on the ground, a slave woman in a patched tunic, a small boy and an old shepherd, and look up into a clear light. {FOUR}. {NOHALO}. {GOLDBG}. Medium view."
+  },
+  {
+   "id": "E06a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A mighty, broad waterfall thunders down between dark rocks under a wide sky of golden storm clouds. {FORMLESS}. Very wide view."
+  },
+  {
+   "id": "E06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind and a little above: countless people in white robes with lifted, empty hands before one immense, white-golden radiance that fills the whole sky. {FORMLESS}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "E07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a wide, bright, open hall without walls stands one very long table with a white linen cloth, bread, grapes and golden cups, laid for a wedding feast, in clear morning light; nobody is there yet. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "E08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two hands hold a folded robe of fine, bright, pure white linen, which shines softly in the light. {HANDS}: exactly two hands. {NOWRITE}. {GOLDBG}."
+  },
+  {
+   "id": "E08b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a young woman and an old man hand bread and a blanket to a hungry child and its mother before a poor house. {FOUR}. {NOWRITE}. Warm, clear light."
+  },
+  {
+   "id": "E09a",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "{JOHN_OLD}, sits on a rock and holds a reed pen over a long, blank sheet of papyrus on his knees; on the left beside him stands {AG7}, and points to the sheet. {TWO}. {NOWRITE}. {ROCKBG}. Medium view."
+  },
+  {
+   "id": "E09b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Poor and rich, old and young people of many nations in simple, clean clothes walk together up a green hill toward a great, bright, open hall in golden morning light, seen from behind. {NOHALO}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "E10a",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "{JOHN_OLD}, has fallen on his knees on bare rock on the right, bowed low, before the feet of {AG7}, who stands on the left, bends down to him and holds up one open hand to stop him. {TWO}. {ROCKBG}. Medium-wide view."
+  },
+  {
+   "id": "E10b",
+   "tag": "T",
+   "refs": [
+    "JOHN_OLD"
+   ],
+   "prompt": "{AG7}, on the left, holds {JOHN_OLD}, on the right, by both arms, both standing upright, and points with his face lifted up to a clear, golden light above. {TWO}. {FORMLESS}. {ROCKBG}. Medium view."
+  },
+  {
+   "id": "E11a",
+   "tag": "T",
+   "refs": [
+    "JESUS_K"
+   ],
+   "prompt": "The dark sky stands wide open like a torn curtain of cloud, and in the clear, white-golden brightness of the opening, still small, {JESUS_K}, sits upright on {WHORSE}, coming toward us. Exactly one rider, one horse. No sword, no spear, empty hands. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "E11b",
+   "tag": "T",
+   "refs": [
+    "JESUS_K"
+   ],
+   "prompt": "{JESUS_K}, on {WHORSE}, seen from the side, riding slowly toward the right through golden cloud, upright, just and calm, both hands on the reins. Exactly one rider, one horse. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "E12a",
+   "tag": "T",
+   "refs": [
+    "JESUS_K"
+   ],
+   "prompt": "Close view of {JESUS_K}, looking straight at us, holy and calm. {ONE}. {NOWRITE}. {GOLDBG}."
+  },
+  {
+   "id": "E13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: the long, deep dark-red cloth of a rider's robe falls in heavy folds over the white flank of a horse. No face is seen. {NOBLOOD}. {NOWRITE}. {GOLDBG}."
+  },
+  {
+   "id": "E14a",
+   "tag": "T",
+   "refs": [
+    "JESUS_K"
+   ],
+   "prompt": "Out of the open, bright sky behind {JESUS_K}, on {WHORSE}, follows {ARMYW}. {NOWRITE}. {NOHALO}. Very wide view from in front."
+  },
+  {
+   "id": "E14b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view from the side of four riders on white horses, an old man, a dark-skinned young woman, a red-haired man and a grey-haired woman, in long, plain, pure white linen robes, bareheaded, riding side by side with quiet faces. {FOUR}. {NOWRITE}. {GOLDBG}."
+  },
+  {
+   "id": "E15a",
+   "tag": "T",
+   "refs": [
+    "JESUS_K"
+   ],
+   "prompt": "{JESUS_K}, seen from the side, from the chest up; from his lips there goes out, like a word become visible, one long, straight, slender, double-edged sword of pure, clear light. {ONE}. {NOWRITE}. {DARKV}. Solemn, no blood, no violence."
+  },
+  {
+   "id": "E15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a strong, olive-brown hand coming from a wide, dark-red sleeve holds one long, straight, plain staff of dark iron upright. {HANDS}: exactly one hand. {NOWRITE}. Stormy sky behind."
+  },
+  {
+   "id": "E15c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. One huge, round, stone winepress, brimful with dark-red grapes and their juice, stands alone on a bare hill under a black, stormy sky. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "E16a",
+   "tag": "T",
+   "refs": [
+    "JESUS_K"
+   ],
+   "prompt": "{JESUS_K}, on {WHORSE}, seen from a low point close before him, mighty and near, the open, bright sky behind him, facing us. Exactly one rider, one horse. Empty hands on the reins. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "E17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ANGELH}, stands small, upright, with lifted arms, right in the middle of the huge, pale-golden disc of the sun; before it, dark and far away, circle many big birds. {ONE}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "E18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Hundreds of vultures, eagles, ravens and kites come from every side through a pale-yellow sky and gather over a wide, dark plain. {NOBLOOD}. Very wide view."
+  },
+  {
+   "id": "E18b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: golden crowns, generals' helmets of plain bronze, a broken sword and a horse's bridle lie side by side in the dry grass. {NOPEOPLE}. {NOBLOOD}. {NOWRITE}."
+  },
+  {
+   "id": "E19a",
+   "tag": "T",
+   "refs": [
+    "BEAST"
+   ],
+   "prompt": "On a dark plain under a black sky {BEAST}, towers above a huge army of {KINGSE}, with spears, all turned to the left, where a clear, white light breaks over the hills. {NOWRITE}. {NOBLOOD}. Very wide view."
+  },
+  {
+   "id": "E19b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three {KINGSE}, with spears in their hands, in the first rank of an army, whose faces are lit by a clear, white light from the left and in whom fear begins. {THREE}. {NOWRITE}."
+  },
+  {
+   "id": "E20a",
+   "tag": "T",
+   "refs": [
+    "BEAST",
+    "FALSEP"
+   ],
+   "prompt": "{BEAST}, lies bound with heavy chains on a black plain, its heads bowed to the ground, in a clear, white light from the left; beside it, bound too, {FALSEP}. {NOBLOOD}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "E20b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A huge, round lake of fire with yellow, burning sulphur and black smoke lies in a dark, dead land. Very wide view."
+  },
+  {
+   "id": "E21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A silent, wide battlefield at evening without a single person: abandoned spears, shields and torn banners without signs in the grass, empty as far as the eye can see. {NOBLOOD}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "E21b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Evening: high over a dark, quiet plain great flocks of birds fly in a clear, golden sky, and on a far hill, small, stands one rider in a dark-red robe on a white horse. Exactly one rider. {NOBLOOD}. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The seven angels stand quite still in their row. Exactly seven. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks up; he breathes slowly. Exactly one man. His lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand still on the shore and hold their harps; two of them move their fingers a little over the strings. The sea is a still painting. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three sing softly, their lips barely open, and their fingers touch the strings a little. Exactly three people, exactly three harps. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but the pale cloud under the house, which drifts a very little. The light stays exactly as it is painted: no rays and no figure appear in it. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The seven walk slowly and evenly toward the right, one behind the other. Exactly seven. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The creature and the angel both hold the golden bowl from the first frame to the last. Exactly one creature and exactly one angel. The smoke stays in the bowl. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The white smoke wells slowly and quietly in the doorway. The two angels stand still, seen from behind. No figure appears in the smoke. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the tipped bowl still; the dark-red smoke sinks slowly down. Exactly one angel. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02b",
+   "from": "B02b",
+   "duration": 6,
+   "prompt": "Animate this painting. They sit still and hold their wrapped arms; one of them bows forward a little in pain. Exactly four men. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks solemnly, his hand lifted and still. The river is a still painting. His lips barely part: his mouth never opens wide and no teeth show. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06b",
+   "from": "B06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand holds the cup quite still; nothing is spilled. Exactly one hand. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel holds the tipped bowl still. The sun stays exactly as large and as bright as it is painted. Exactly one angel. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The standing man keeps his fist lifted, his lips pressed together in anger; the others crouch still under their cloaks. No one falls. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. They crouch still, their hands before their mouths; one rocks a very little. It stays dark. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares up, hard and bitter, and does not move; his lips stay pressed together. Exactly one man. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel holds the tipped bowl still; the smoke sinks slowly. The river is a still painting. Exactly one angel. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12b",
+   "from": "B12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The far column rides slowly on. The riders stay small and far away. No dust rises. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king leans forward and listens without moving; the frog sits still. Exactly one man, exactly one frog. His lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly and earnestly and looks straight ahead. His lips barely part: his mouth never opens wide and no teeth show. His face shines exactly as bright as it is painted; his hair stays white. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15b",
+   "from": "B15b",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits awake and listens toward the door; the two others sleep. The small flame stays small. Exactly three people. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel holds the tipped bowl still; the dark-red veil spreads very slowly. The light stays exactly as it is painted: no rays and no figure appear in it. Exactly one angel. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21b",
+   "from": "B21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The six stand pressed together and look out; one of them holds his fist up. Exactly six people. Nothing falls. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01a",
+   "from": "C01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel speaks calmly, his right hand held out; the old man listens with closed lips. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01b",
+   "from": "C01b",
+   "duration": 6,
+   "prompt": "Animate this painting. She sits quite still, far away. The water is a still painting. Exactly one woman. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02a",
+   "from": "C02a",
+   "duration": 6,
+   "prompt": "Animate this painting. They sit heavily at the table; one lets his head sink a little. The cups stay in their hands. Exactly five men. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03a",
+   "from": "C03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two glide slowly on, away from us, side by side, seen from behind the whole time. Exactly two people. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03b",
+   "from": "C03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman sits quite still; the beast stands still and breathes heavily. All its mouths stay closed. Exactly one woman, exactly seven heads. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04a",
+   "from": "C04a",
+   "duration": 6,
+   "prompt": "Animate this painting. She sits quite still like a portrait and looks down coldly. The goblet stays still in her hand. Her lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05a",
+   "from": "C05a",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks down on us and does not move; only her eyelids sink a little. Her lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06b",
+   "from": "C06b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still, amazed, his hand half lifted. His lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07a",
+   "from": "C07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel speaks calmly, his hand resting on the old man's shoulder; the old man listens with closed lips. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08c",
+   "from": "C08c",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand still and stare to the right. The red glow stays as it is painted. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12a",
+   "from": "C12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ten men stand still and look down at the crowns; no one touches them. Exactly ten men. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13a",
+   "from": "C13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The five hold out their crowns and keep still. The shadow on the wall does not move. Exactly five men. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15a",
+   "from": "C15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd moves slowly like water, tiny and far below. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16b",
+   "from": "C16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The horsemen stay where they are, seen from behind; the flames in the distance flicker a little. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C18a",
+   "from": "C18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The tiny boats glide very slowly on the river. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D01a",
+   "from": "D01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel sinks slowly down, upright and calm. The land below stays lit exactly as it is painted. Exactly one angel. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D02a",
+   "from": "D02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He cries out earnestly, his hand lifted and still. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D04a",
+   "from": "D04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly toward us out of the gate, close together. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D04b",
+   "from": "D04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The father and mother breathe and look ahead; the child sleeps. Exactly three people. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D07a",
+   "from": "D07a",
+   "duration": 6,
+   "prompt": "Animate this painting. She sits quite still, sure of herself, and looks straight ahead. Her lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D08a",
+   "from": "D08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The flames burn and the smoke rises slowly. No building falls. The river is a still painting. No sparks fly toward us. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D09a",
+   "from": "D09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four stand still and weep; one bows his head into his hand. The far smoke is a still painting. Exactly four men. No tears run. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D10a",
+   "from": "D10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hold each other's arm and stare to the right. The red light stays as it is painted. Exactly two men. All lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D11a",
+   "from": "D11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The five sit and stand still in their grief; one holds his head in his hands. Exactly five men. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D13c",
+   "from": "D13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The four stand still and look straight at us, grave and full of dignity. Exactly four people. All lips stay closed. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D14a",
+   "from": "D14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hold the bowl quite still. Exactly two hands. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D15a",
+   "from": "D15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three stand still, seen from behind the whole time. The far smoke is a still painting. Exactly three men. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D17b",
+   "from": "D17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The six stand still at the side of the ship and look toward the land. The sea is a flat, still painting. Exactly six men. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D19a",
+   "from": "D19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two kneel still with bowed heads; the hand stays closed above the head. Exactly two men. No dust falls. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D20a",
+   "from": "D20a",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand and hold one another, glad, each in his place, their hands lifted. The golden light stays as it is painted. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D21a",
+   "from": "D21a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the great stone above his head and stands firm. The stone stays in his hands. The sea is a still painting. Exactly one angel. All lips stay closed. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E01a",
+   "from": "E01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The multitude stands with lifted hands; only a gentle movement runs through the far rows. The light stays exactly as it is painted: no rays and no figure appear in it. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E01b",
+   "from": "E01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four look up, full of joy, and call out softly, their lips barely open. Exactly four people. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E02a",
+   "from": "E02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hold each other's hands and look up, comforted. Exactly two people. All lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E05b",
+   "from": "E05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four kneel still and look up. The light stays as it is painted. Exactly four people. All lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E06b",
+   "from": "E06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand with lifted hands, seen from behind. The light stays exactly as it is painted: no rays and no figure appear in it. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E07a",
+   "from": "E07a",
+   "duration": 6,
+   "prompt": "Animate this painting. A still painting: the clear light lies on the table. Nothing moves. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E08a",
+   "from": "E08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hold the folded robe quite still. Exactly two hands. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E09a",
+   "from": "E09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel speaks calmly and points; the old man holds the pen still over the blank sheet and listens with closed lips. Exactly two people. The sheet stays blank. His lips barely part: his mouth never opens wide and no teeth show. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E10a",
+   "from": "E10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stays bowed on his knees; the angel holds up his open hand and speaks. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E10b",
+   "from": "E10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel holds the old man by the arms; both look up. Exactly two people. All lips stay closed. The light stays exactly as it is painted: no rays and no figure appear in it. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E11a",
+   "from": "E11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The white horse comes slowly forward at a walk, the rider upright on it. Exactly one rider, exactly one horse. The light stays exactly as it is painted: no rays and no figure appear in it. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E11b",
+   "from": "E11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The horse walks slowly on toward the right; the rider sits upright and calm. His robe hangs still. Exactly one rider. All lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E12a",
+   "from": "E12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks straight ahead and does not move. His eyes stay exactly as they are painted. His lips stay closed. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E14a",
+   "from": "E14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The riders come slowly forward at a walk, the one in the dark-red robe first and alone in front. Nobody carries anything. The light stays exactly as it is painted: no rays and no figure appear in it. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E14b",
+   "from": "E14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four ride quietly on at a walk, side by side. Exactly four riders. All lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E16a",
+   "from": "E16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The rider sits still and upright; the horse stands and breathes. Exactly one rider. All lips stay closed. Eyes stay natural and do not glow. The light stays exactly as it is painted: no rays and no figure appear in it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E17a",
+   "from": "E17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel stands still with lifted arms; the far birds circle slowly. The sun stays exactly as large and as bright as it is painted. Exactly one angel. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E19b",
+   "from": "E19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three stand still and stare to the left; their spears stay upright. Exactly three men. All lips stay closed. Eyes stay natural and do not glow. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E21b",
+   "from": "E21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The rider stands quite still on the far hill; the birds fly slowly. Exactly one rider. Nobody turns to look at the viewer. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Babylon Falls, the Rider on the White Horse",
+ "card_notes": [
+  "Every spoken word is Scripture: Revelation 15 to 19, complete except one clause of 18:15.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Revelation 15:1 to 19:21, complete, one beat per verse, cut from the BSB by program (pipeline/author.py). 18:15: the local BSB snapshot misprints one clause ('grew gaimed wealth from her'); it is left out (ellipsis on screen), restore it if the snapshot is corrected.",
+  "Speakers: JN John, who tells the book in the first person (voice of s10e01a); SG the conquerors by the sea of glass; G the voice from the temple (16:1, 16:17); AW the angel of the waters; AL the altar; JS Jesus (16:15); A7 one of the seven angels (17:1 to 18, 19:9-10; that 'he' of 19:9 is this angel is the BSB's own wording, 'the angel'); AB the angel of 18:1-3; HV the voice from heaven (18:4-8); KG the kings; MC the merchants; SM the seamen; MA the mighty angel (18:21-23); MU the multitude; EL the elders and living creatures; VT the voice from the throne; AN the angel in the sun. The voices are guesses at character (D).",
+  "Still ids: A = chapter 15, B = 16, C = 17, D = 18, E = 19, then verse and letter; clips V-<still id>. R ids are borrowed pictures ('reuse', fetched at assembly by pipeline/reuse.py). Tags: T from the text, I inferred, D dramatized. Lean unit (budget): things and places have no clip.",
+  "RULE of the unit notes: John's visions are painted as he describes them and no interpretive school is chosen. Babylon is painted as an ancient city that is no known city; the seven mountains (17:9) are seven plain mountains; the kings are nobody known from history; Armageddon (16:16) is a wide plain under a ridge, not a named battle.",
+  "New sheets: BABYLON (the woman of 17:3-6: fully dressed in purple and scarlet with gold, stones and pearls; the name on her forehead is spoken and not painted, because the painter cannot write it: a plain golden band covers the forehead, I), SBEAST (the scarlet beast of 17:3 with seven heads and ten horns, derived from the beast from the sea of s10e01c, whose form 13:1-2 gives; that both are one beast is the usual reading, I; the blasphemous names are spoken and not painted), JESUS_K (the rider of 19:11-16: white hair and face from 1:14 as in JESUS_R, I; eyes like fire, many crowns, a robe dipped in blood, painted as one deep dark-red robe without any stain or drop). The name on robe and thigh is spoken and not painted.",
+  "The false prophet of 16:13 and 19:20 is painted as the second beast of chapter 13, because 19:20 names the same deeds (I). God is only light, voice, smoke and brightness (15:8, 16:1, 16:17, 19:4-5). The Lamb's marriage (19:7-9) is a table and a robe of linen; the bride is not identified.",
+  "Violence: the sores are covered arms and bandages, the sea and rivers turn dark red without bodies, 16:6 and 18:24 are clothes, sandals and shadows, 17:16 is an empty throne, a torn mantle and a burning city, 18:13 slaves are people with bound hands and dignity, 19:17-21 birds in the sky, dropped weapons and an empty field: no corpse, no wound, no feeding birds. 16:15 'naked' is a man who keeps his cloak beside him. The immorality of chapters 17 and 18 is spoken and pictured only as cups, feasting and luxury."
+ ],
+ "reuse": [
+  {
+   "id": "R1503a",
+   "ch": 15,
+   "v": 3,
+   "unit": "s03e02c",
+   "still": "P01a",
+   "take": 1,
+   "clip": "V-P01a",
+   "tag": "T",
+   "shows": "On SHORE: MOSES, stands on a low rock in the middle with both arms lifted toward the open sky, singing, and before him, seen from behind, st"
+  },
+  {
+   "id": "R1618a",
+   "ch": 16,
+   "v": 18,
+   "unit": "s10e01b",
+   "still": "D05b",
+   "take": 1,
+   "clip": null,
+   "tag": "T",
+   "shows": "EMPTY. Over a dark land at night glowing coals fall from the clouds, several white bolts of lightning strike at once, and the ground bursts "
+  },
+  {
+   "id": "R1904a",
+   "ch": 19,
+   "v": 4,
+   "unit": "s10e01b",
+   "still": "A14a",
+   "take": 1,
+   "clip": "V-A14a",
+   "tag": "T",
+   "shows": "Seen from the side: a long row of ELDERSR, lies bowed with their faces to a clear crystal floor that mirrors them, their hands stretched out"
+  },
+  {
+   "id": "R1904b",
+   "ch": 19,
+   "v": 4,
+   "unit": "s10e01a",
+   "still": "G08b",
+   "take": 1,
+   "clip": "V-G08b",
+   "tag": "T",
+   "shows": "Seen from below: the four great winged creatures, the lion, the young bull, the one with a man's face and the eagle, with lifted heads round"
+  }
+ ]
+}
