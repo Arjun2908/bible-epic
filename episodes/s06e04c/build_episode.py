@@ -62,7 +62,7 @@ P('B20a', "At first light {JERU}, on its hill, and on the road below it a few kn
 P('C01a', "Close view of a woman of about forty in a grey dress and head scarf who has sat in the dust; she rises and lifts her face, and a strong, golden morning light falls full upon it. {ONE}. {NOHALO}. {WALLBG}.", 'I')
 P('C02a', "Seen from very high above: thick, black darkness lies over the whole land, and only over one hill with a small walled city a wide, soft, golden brightness rises. {FORMLESS}. {NOPEOPLE}. Very wide view.")
 P('C03a', "Three {KINGS}, at the head of a long train of {NATIONSP}, stop on the crest of a hill at daybreak and shade their eyes from the brightness before them. {NOHALO}. Medium-wide view, from the side.")
-P('C04a', "An old mother stands before a city gate and stretches out both arms, and down the road toward her come many {EXILES}, waving, still far off. {NOHALO}. Wide view, seen from behind her.")
+P('C04a', "In the left foreground, large, seen from behind, stands an old mother with white hair and stretches out both arms; from far down the road a big crowd of {EXILES}, comes toward her and toward us, their faces to us, waving, some running. {NOHALO}. {HILLBG}. Wide view.")
 P('C04b', "Close view: a strong man of about thirty carries a small girl with dark curls on his arm along a dusty road; she looks forward full of joy. {TWO}. {NOHALO}. {HILLBG}.")
 P('C18a', "A wide, quiet street in {JERUB}: children play on the paving, an old man sits in the sun, the big wooden gate stands open and no guard is there. {NOWRITE}. Wide view.")
 P('C19a', "{JERUB}, seen from a hill, filled from within with a soft, even, golden light that comes neither from sun nor moon, under a deep, clear sky without sun and without moon. {FORMLESS}. {NOPEOPLE}. Very wide view.")
@@ -92,7 +92,7 @@ P('G06b', "Close view: a torn, stained, grey rag hangs on a thorn bush in the wi
 P('G08a', "Close view: the wet, strong hands of a potter shape a soft bowl of brown clay on a turning wheel. {HANDS}: exactly two hands. {NOWRITE}.")
 P('G08b', "A family of {EXILES}, father, mother and two children, kneels in the dust among broken walls, their faces and open hands lifted. {FOUR}. {NOHALO}. Medium view.", 'I')
 # ===== H: Isaiah 65
-P('H01a', "People go to and fro on a busy road, all with their backs turned to a wide, warm, golden light that shines behind them over the hills; only one child has turned round to it. {FORMLESS}. {NOHALO}. Wide view.", 'I')
+P('H01a', "A crowd of people comes along a road toward us, away from a wide, warm, golden light that fills the horizon behind their backs; their faces are in shadow, sullen, looking at the ground; only one child in the middle, seen from behind, has turned round and looks back into the light. {FORMLESS}. {NOHALO}. Medium-wide view.", 'I')
 P('H17a', "{EMPTY}. A wholly new morning: a radiant, clear sky over an untouched land of green hills, clear rivers and blossoming trees down to a bright sea. Very wide view, from the air.")
 P('H17b', "{EMPTY}. Dark, old storm clouds roll away to the left and dissolve, and under them an old battlefield of broken shields is already overgrown with fresh grass and flowers. Wide view.", 'I')
 P('H18a', "A crowd of {ISRAELP}, dances in a wide ring, hand in hand, on a green meadow before {JERUB}. {NOHALO}. Wide view, from above.")
