@@ -78,7 +78,7 @@ P('D03c', "{EMPTY}. A stand of huge, old, deep-rooted oaks on a green hill in th
 P('D10a', "Close view: a bridegroom of about twenty-five with a short black beard, in a white robe with an embroidered border and a wound linen headdress, laughing with closed lips for joy. {ONE}. {NOHALO}. {WALLBG}.")
 P('D10b', "A bride, a grown woman of about twenty-five in a long red and gold dress and a cream veil laid back over her hair, fastens a necklace of blue and gold beads, two women friends beside her. {THREE}. {ROOMBG}. Medium view.")
 # ===== E: Isaiah 62
-P('E01a', "Night. {ISAIAH}, stands wide awake on the city wall of Jerusalem and speaks into the dark, one hand on the stones. {ONE}. {NOHALO}. Stars. Medium-wide view.")
+P('E01a', "Night. {ISAIAH}, stands wide awake on the city wall of Jerusalem and speaks into the dark, one hand on the stones. {ONE}. {NOHALO}. Behind him there is only the dark night sky with stars above black, empty hills: no town, no houses, no towers, no lights. Medium view.")
 P('E01b', "At night on a high wall burns one single, big, blazing torch in an iron holder, and its light falls far over the dark land. {NOPEOPLE}. {NOWRITE}. Wide view.")
 P('E04a', "{RUINS}, under a grey sky, a cold wind in the dry grass. {NOPEOPLE}. Wide view.")
 P('E04b', "{EMPTY}. The same hill in spring: green terraces, almond trees in full white blossom, and on top {JERUB}, in clear light. Wide view.")
