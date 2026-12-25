@@ -1,0 +1,2422 @@
+{
+ "id": "s06e01f",
+ "title": "The Death of Ahab; Jehoshaphat's Song",
+ "passage": "1 Kings 22; 2 Chronicles 18-20",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. The kingdom of Israel in the time of King Ahab, almost three thousand years ago: where people are described they are fully dressed in simple garments of wool or linen; tools of wood, stone, clay and bronze; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "AHAB": {
+   "name": "Ahab king of Israel",
+   "ref": "refs/REF-AHAB.jpg",
+   "voice": "am_adam -1",
+   "desc": "Ahab king of Israel, a well-fed man of about forty with light olive skin, a round, handsome but weak face with full lips, a soft chin, restless dark-brown eyes with shadows under them and thin, arched brows, long, oiled, wavy dark-brown hair and a neatly curled, short dark-brown beard, wearing a narrow, plain gold circlet, an ankle-length robe of rich crimson wool with a fringed golden hem and a wide golden sash"
+  },
+  "TEMPLE_P": {
+   "name": "the temple of Solomon with its two bronze pillars",
+   "ref": "refs/REF-TEMPLE-PILLARS.jpg",
+   "voice": "",
+   "desc": "the temple that Solomon built: one tall, long, rectangular, flat-roofed house of smooth, finely dressed, pale golden limestone blocks, three times as long as it is wide; at its narrow front a high, deep, plain, square open porch as wide as the house, and behind it a tall double door overlaid with gold; just in front of the porch stand exactly two gigantic, round, smooth, free-standing pillars of shining bronze, one to the left and one to the right of the doorway, three quarters as high as the house and carrying nothing, each ending in a wide bronze capital in the shape of an open lily; along its two long sides and its back a lower annex of three low storeys of small chambers, half as high as the house; above the annex one row of narrow, high windows; no other pillars or columns, no gable, no arches, no dome, no towers"
+  },
+  "BENHADAD": {
+   "name": "Ben-hadad king of Aram",
+   "ref": "refs/REF-BEN-HADAD.jpg",
+   "voice": "am_onyx 1",
+   "desc": "Ben-hadad, king of Aram, a big-bellied, coarse, loud man of about forty-five with olive-brown skin, a broad, flushed face with a bulbous nose, thick lips and bulging dark eyes, a long, tightly curled black beard and shoulder-length curled black hair under a tall, plain, cone-shaped red felt cap, wearing an ankle-length fringed robe of dark-blue wool with a broad red sash and heavy bronze bracelets"
+  },
+  "JEHOSH": {
+   "name": "Jehoshaphat king of Judah",
+   "ref": "refs/REF-JEHOSHAPHAT.jpg",
+   "voice": "bm_lewis",
+   "desc": "Jehoshaphat king of Judah, a tall, upright man of about fifty with warm olive-brown skin, a long, open, honest face with clear hazel eyes, a straight nose and laugh lines, wavy, shoulder-length brown hair greying at the temples and a full, neatly trimmed brown beard with grey on the chin, wearing a narrow golden crown with low, plain points, an ankle-length robe of deep blue wool with golden borders and a wide white linen sash"
+  },
+  "MICAIAH": {
+   "name": "Micaiah son of Imlah",
+   "ref": "refs/REF-MICAIAH.jpg",
+   "voice": "am_onyx",
+   "desc": "Micaiah the prophet, a spare, upright Israelite man of about fifty-five with sun-browned olive skin, a lean, bony face with a high forehead and calm, deep-set grey-brown eyes, short-cropped iron-grey hair and a short, square iron-grey beard, wearing an ankle-length tunic of coarse, plain dark-brown cloth with a rope belt and worn leather sandals"
+  },
+  "ZEDEKIAH": {
+   "name": "Zedekiah son of Chenaanah",
+   "ref": "refs/REF-ZEDEKIAH-PROPHET.jpg",
+   "voice": "am_fenrir",
+   "desc": "Zedekiah the court prophet, a heavy, broad-shouldered Israelite man of about forty-five with olive skin, a fleshy, proud face with a thick nose and bulging dark eyes, long, oiled black hair and a long black beard in ringlets, wearing an ankle-length cream wool robe with a broad red sash and a dark-red mantle over one shoulder"
+  },
+  "AHAB_D": {
+   "name": "Ahab in disguise",
+   "ref": "refs/REF-AHAB-DISGUISED.jpg",
+   "voice": "am_adam -1",
+   "desc": "Ahab in the battle dress of a common soldier, a well-fed man of about forty with light olive skin, a round face with full lips, a soft chin, restless dark-brown eyes with shadows under them and thin, arched brows, his dark-brown hair hidden under a plain round bronze cap, a neatly curled, short dark-brown beard, wearing a knee-length brown wool tunic, over it a plain corselet of small, dull, overlapping bronze scales, and a coarse grey cloak; no crown, no gold"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "NOPEOPLE": "No people anywhere",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "NOBLOOD": "No blood and no wounds",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "ISR": "Israelites, men with warm olive-brown skin and dark beards in knee-length wool tunics of cream, brown and grey and women in ankle-length long-sleeved dresses of dull red, brown and grey-blue with plain linen head scarves",
+  "GRAVE": "Nobody smiles",
+  "PALACE": "a hall in the palace of Samaria with plain walls of smooth, dressed cream-coloured stone, small panels of carved ivory, square wooden pillars and a low throne of dark wood inlaid with ivory; no arches, no windows, no round columns",
+  "PALBG": "Behind there is only a plain wall of cream-coloured stone, out of focus",
+  "HEAVEN": "a boundless height above all clouds, dark violet-blue and empty, filled from above with one immense, soft, white-golden brightness without centre, disc or rays",
+  "SONS": "the sons of God, a wide, silent half circle of very many tall, still, upright figures, all of plain pale light like soft white flames of a lamp, far away and small, without faces",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "TFLOORS": "a wide, flat, round threshing floor of beaten earth under the open sky, just outside the city wall of Samaria, a high wall of pale dressed stone with one plain, square, open gateway; no arches, no towers, no columns",
+  "WALLBG": "Behind there is only a plain city wall of pale dressed stone in daylight, out of focus",
+  "SAMARIA": "the city of Samaria on top of a round green hill: a strong wall of pale stone with low flat roofs behind it",
+  "THRONES": "two high-backed thrones of dark wood inlaid with ivory, standing side by side",
+  "COURTP": "court prophets, bearded Israelite men of all ages in ankle-length cream wool robes with broad red sashes",
+  "OFFICER": "a young officer of the king, a slim Israelite man of about twenty-five with a short black beard, in a knee-length tunic of dark-yellow wool with a leather belt",
+  "ISOLD": "Israelite soldiers, bearded men with olive-brown skin in knee-length tunics of brown and cream wool with plain round bronze caps, round leather shields and spears; no plumes, no crests",
+  "ARAMS": "Aramean soldiers, bearded men with olive skin in knee-length tunics of dark-green wool with plain, pointed bronze helmets, bows and small round shields; no plumes, no crests",
+  "CHARI": "a light, open, two-wheeled wooden chariot with thin six-spoked wheels, drawn by two brown horses",
+  "DRIVER": "his charioteer, a lean young Israelite man with a short black beard in a plain bronze cap and a knee-length brown tunic",
+  "RAMOTH": "the walled town of Ramoth-gilead, low walls and flat roofs of grey-brown stone on a broad hill in a wide, high, open land of golden grass and scattered oaks",
+  "FIELDBG": "Behind there is only a dusty golden plain in haze, out of focus",
+  "CELL": "a small, dark prison room of rough stone with a low wooden door and straw on the floor; no windows",
+  "JERU": "Jerusalem in the days of the kings, a walled city of pale golden limestone on its hill, flat roofs, and above them the tall, plain, flat-roofed temple; no domes, no arches, no towers",
+  "TCOURT": "a wide, paved court of pale limestone under the open sky, enclosed by a plain, high stone wall; no arches, no columns",
+  "COURTBG": "Behind there is only a plain wall of pale golden limestone in daylight, out of focus",
+  "JUDAH": "people of Judah, men with warm olive-brown skin and dark beards in knee-length wool tunics of cream, brown and grey-green, women in ankle-length long-sleeved dresses of dull red, brown and grey-blue with plain linen head scarves, and their children",
+  "SINGERS": "Levite singers, bearded men in ankle-length robes of plain white linen with white linen head cloths, some with small wooden lyres",
+  "JEHUS": "Jehu the seer, a white-haired, thin Judean man of about seventy with a long white beard and stern, clear eyes, in an ankle-length robe of plain grey wool and a dark-grey mantle, leaning on a staff",
+  "JAHAZIEL": "Jahaziel the Levite, a slender man of about thirty-five with olive-brown skin, a narrow, gentle face, large dark eyes and a short black beard, in an ankle-length robe of plain white linen and a white linen head cloth",
+  "DESERT": "the wilderness of Judah: bare, tawny, folded hills and deep, dry valleys, and far below a pale blue strip of the Salt Sea",
+  "DESBG": "Behind there are only bare, tawny desert hills under the morning sky, out of focus"
+ },
+ "voices": {
+  "AH": "am_adam -1",
+  "JE": "bm_lewis",
+  "MI": "am_onyx",
+  "ZE": "am_fenrir",
+  "PR": "am_eric",
+  "MS": "am_puck",
+  "AK": "am_onyx 1",
+  "CC": "am_liam",
+  "SH": "am_michael",
+  "JS": "bm_fable",
+  "RP": "am_puck -1",
+  "JZ": "am_michael 1",
+  "PE": "am_eric"
+ },
+ "beats": [
+  {
+   "id": "b1ki22_01",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then three years passed without war between Aram and Israel."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_02",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "However, in the third year, Jehoshaphat king of Judah went down to visit the king of Israel,"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_03",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "who said to his servants,"
+    },
+    {
+     "sp": "AH",
+     "text": "Do you not know that Ramoth-gilead is ours, but we have failed to take it from the hand of the king of Aram?"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_04",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So he asked Jehoshaphat,"
+    },
+    {
+     "sp": "AH",
+     "text": "Will you go with me to fight against Ramoth-gilead?"
+    },
+    {
+     "sp": "N",
+     "text": "Jehoshaphat answered the king of Israel,"
+    },
+    {
+     "sp": "JE",
+     "text": "I am as you are, my people are your people, and my horses are your horses."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_05",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Jehoshaphat also said to the king of Israel,"
+    },
+    {
+     "sp": "JE",
+     "text": "Please inquire first for the word of the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_06",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the king of Israel assembled the prophets, about four hundred men, and asked them,"
+    },
+    {
+     "sp": "AH",
+     "text": "Should I go to war against Ramoth-gilead, or should I refrain?"
+    },
+    {
+     "sp": "PR",
+     "text": "Go up,"
+    },
+    {
+     "sp": "N",
+     "text": "they replied,"
+    },
+    {
+     "sp": "PR",
+     "text": "and the Lord will deliver it into the hand of the king."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_07",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Jehoshaphat asked,"
+    },
+    {
+     "sp": "JE",
+     "text": "Is there not still a prophet of the LORD here of whom we can inquire?"
+    }
+   ]
+  },
+  {
+   "id": "b2ch18_07",
+   "ref": {
+    "book": "2CH",
+    "ch": 18,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The king of Israel answered,"
+    },
+    {
+     "sp": "AH",
+     "text": "There is still one man through whom we can inquire of the LORD, but I hate him because he never prophesies anything good for me, but only bad. He is Micaiah son of Imlah."
+    },
+    {
+     "sp": "JE",
+     "text": "The king should not say that!"
+    },
+    {
+     "sp": "N",
+     "text": "Jehoshaphat replied."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_09",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the king of Israel called one of his officials and said,"
+    },
+    {
+     "sp": "AH",
+     "text": "Bring Micaiah son of Imlah at once."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_10",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Dressed in royal attire, the king of Israel and Jehoshaphat king of Judah were sitting on their thrones at the threshing floor by the entrance of the gate of Samaria, with all the prophets prophesying before them."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_11",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Zedekiah son of Chenaanah had made for himself iron horns and declared,"
+    },
+    {
+     "sp": "ZE",
+     "text": "This is what the LORD says: ‘With these you shall gore the Arameans until they are finished off.’"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_12",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And all the prophets were prophesying the same, saying,"
+    },
+    {
+     "sp": "PR",
+     "text": "Go up to Ramoth-gilead and triumph, for the LORD will deliver it into the hand of the king."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_13",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the messenger who had gone to call Micaiah instructed him,"
+    },
+    {
+     "sp": "MS",
+     "text": "Behold now, with one accord the words of the prophets are favorable to the king. So please let your words be like theirs, and speak favorably."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_14",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Micaiah said,"
+    },
+    {
+     "sp": "MI",
+     "text": "As surely as the LORD lives, I will speak whatever the LORD tells me."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_15",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Micaiah arrived, the king asked him,"
+    },
+    {
+     "sp": "AH",
+     "text": "Micaiah, should we go to war against Ramoth-gilead, or should we refrain?"
+    },
+    {
+     "sp": "MI",
+     "text": "Go up and triumph,"
+    },
+    {
+     "sp": "N",
+     "text": "Micaiah replied,"
+    },
+    {
+     "sp": "MI",
+     "text": "for the LORD will deliver it into the hand of the king."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_16",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the king said to him,"
+    },
+    {
+     "sp": "AH",
+     "text": "How many times must I make you swear not to tell me anything but the truth in the name of the LORD?"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_17",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Micaiah declared:"
+    },
+    {
+     "sp": "MI",
+     "text": "I saw all Israel scattered on the hills like sheep without a shepherd. And the LORD said, ‘These people have no master; let each one return home in peace.’"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_18",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king of Israel said to Jehoshaphat,"
+    },
+    {
+     "sp": "AH",
+     "text": "Did I not tell you that he never prophesies good for me, but only bad?"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_19",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Micaiah continued,"
+    },
+    {
+     "sp": "MI",
+     "text": "Therefore hear the word of the LORD: I saw the LORD sitting on His throne, and all the host of heaven standing by Him on His right and on His left."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_20",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MI",
+     "text": "And the LORD said, ‘Who will entice Ahab to march up and fall at Ramoth-gilead?’ And one suggested this, and another that."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_21",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MI",
+     "text": "Then a spirit came forward, stood before the LORD, and said, ‘I will entice him.’ ‘By what means?’ asked the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_22",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MI",
+     "text": "And he replied, ‘I will go out and be a lying spirit in the mouths of all his prophets.’ ‘You will surely entice him and prevail,’ said the LORD. ‘Go and do it.’"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_23",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MI",
+     "text": "So you see, the LORD has put a lying spirit in the mouths of all these prophets of yours, and the LORD has pronounced disaster against you."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_24",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Zedekiah son of Chenaanah went up, struck Micaiah in the face, and demanded,"
+    },
+    {
+     "sp": "ZE",
+     "text": "Which way did the Spirit of the LORD go when He departed from me to speak with you?"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_25",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Micaiah replied,"
+    },
+    {
+     "sp": "MI",
+     "text": "You will soon see, on that day when you go and hide in an inner room."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_26",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the king of Israel declared,"
+    },
+    {
+     "sp": "AH",
+     "text": "Take Micaiah and return him to Amon the governor of the city and to Joash the king’s son,"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_27",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AH",
+     "text": "and tell them that this is what the king says: ‘Put this man in prison and feed him only bread and water until I return safely.’"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_28",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Micaiah replied,"
+    },
+    {
+     "sp": "MI",
+     "text": "If you ever return safely, the LORD has not spoken through me."
+    },
+    {
+     "sp": "N",
+     "text": "Then he added,"
+    },
+    {
+     "sp": "MI",
+     "text": "Take heed, all you people!"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_29",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the king of Israel and Jehoshaphat king of Judah went up to Ramoth-gilead."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_30",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the king of Israel said to Jehoshaphat,"
+    },
+    {
+     "sp": "AH",
+     "text": "I will disguise myself and go into battle, but you wear your royal robes."
+    },
+    {
+     "sp": "N",
+     "text": "So the king of Israel disguised himself and went into battle."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_31",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the king of Aram had ordered his thirty-two chariot commanders,"
+    },
+    {
+     "sp": "AK",
+     "text": "Do not fight with anyone, small or great, except the king of Israel."
+    }
+   ]
+  },
+  {
+   "id": "b2ch18_31",
+   "ref": {
+    "book": "2CH",
+    "ch": 18,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the chariot commanders saw Jehoshaphat, they said,"
+    },
+    {
+     "sp": "CC",
+     "text": "This is the king of Israel!"
+    },
+    {
+     "sp": "N",
+     "text": "So they turned to fight against him, but Jehoshaphat cried out, and the LORD helped him. God drew them away from him."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_33",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when the chariot commanders saw that he was not the king of Israel, they turned back from pursuing him."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_34",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "However, a certain man drew his bow without taking special aim, and he struck the king of Israel between the joints of his armor. So the king said to his charioteer,"
+    },
+    {
+     "sp": "AH",
+     "text": "Turn around and take me out of the battle, for I am badly wounded!"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_35",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The battle raged throughout that day, and the king was propped up in his chariot facing the Arameans. And the blood from his wound ran out onto the floor of the chariot, and that evening he died."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_36",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As the sun was setting, the cry rang out in the army:"
+    },
+    {
+     "sp": "SH",
+     "text": "Every man to his own city, and every man to his own land!"
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_37",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the king died and was brought to Samaria, where they buried him."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_38",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the chariot was washed at the pool of Samaria where the prostitutes bathed, and the dogs licked up Ahab’s blood, according to the word that the LORD had spoken."
+    }
+   ]
+  },
+  {
+   "id": "b1ki22_40",
+   "ref": {
+    "book": "1KI",
+    "ch": 22,
+    "v": [
+     40,
+     40
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Ahab rested with his fathers, and his son Ahaziah reigned in his place."
+    }
+   ]
+  },
+  {
+   "id": "b2ch19_01",
+   "ref": {
+    "book": "2CH",
+    "ch": 19,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Jehoshaphat king of Judah had returned safely to his home in Jerusalem,"
+    }
+   ]
+  },
+  {
+   "id": "b2ch19_02",
+   "ref": {
+    "book": "2CH",
+    "ch": 19,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jehu son of Hanani the seer went out to confront him and said to King Jehoshaphat,"
+    },
+    {
+     "sp": "JS",
+     "text": "Should you help the wicked and love those who hate the LORD? Because of this, the wrath of the LORD is upon you."
+    }
+   ]
+  },
+  {
+   "id": "b2ch19_03",
+   "ref": {
+    "book": "2CH",
+    "ch": 19,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "However, some good is found in you, for you have removed the Asherah poles from the land and have set your heart on seeking God."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_01",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After this, the Moabites and Ammonites, together with some of the Meunites, came to make war against Jehoshaphat."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_02",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then some men came and told Jehoshaphat,"
+    },
+    {
+     "sp": "RP",
+     "text": "A vast army is coming against you from Edom, from beyond the Sea; they are already in Hazazon-tamar"
+    },
+    {
+     "sp": "N",
+     "text": "(that is, En-gedi)."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_03",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jehoshaphat was alarmed and set his face to seek the LORD. And he proclaimed a fast throughout Judah."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_04",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the people of Judah gathered to seek the LORD, and indeed, they came from all the cities of Judah to seek Him."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_05",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jehoshaphat stood in the assembly of Judah and Jerusalem in the house of the LORD in front of the new courtyard"
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_06",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and said,"
+    },
+    {
+     "sp": "JE",
+     "text": "O LORD, God of our fathers, are You not the God who is in heaven, and do You not rule over all the kingdoms of the nations? Power and might are in Your hand, and no one can stand against You."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_12",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JE",
+     "text": "Our God, will You not judge them? For we are powerless before this vast army that comes against us. We do not know what to do, but our eyes are upon You."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_13",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Meanwhile all the men of Judah, with their wives and children and little ones, were standing before the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_14",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the Spirit of the LORD came upon Jahaziel son of Zechariah, the son of Benaiah, the son of Jeiel, the son of Mattaniah, a Levite from Asaph’s descendants, as he stood in the midst of the assembly."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_15",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And he said,"
+    },
+    {
+     "sp": "JZ",
+     "text": "Listen, all you people of Judah and Jerusalem! Listen, King Jehoshaphat! This is what the LORD says: ‘Do not be afraid or discouraged because of this vast army, for the battle does not belong to you, but to God."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_16",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JZ",
+     "text": "Tomorrow you are to march down against them. You will see them coming up the Ascent of Ziz, and you will find them at the end of the valley facing the Wilderness of Jeruel."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_17",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JZ",
+     "text": "You need not fight this battle. Take up your positions, stand firm, and see the salvation of the LORD on your behalf, O Judah and Jerusalem. Do not be afraid or discouraged. Go out and face them tomorrow, for the LORD is with you.’"
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_18",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jehoshaphat bowed facedown, and all the people of Judah and Jerusalem fell down before the LORD to worship Him."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_20",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Early in the morning they got up and left for the Wilderness of Tekoa. As they set out, Jehoshaphat stood up and said,"
+    },
+    {
+     "sp": "JE",
+     "text": "Hear me, O people of Judah and Jerusalem. Believe in the LORD your God, and you will be upheld; believe in His prophets, and you will succeed."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_21",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jehoshaphat consulted with the people and appointed those who would sing to the LORD and praise the splendor of His holiness. As they went out before the army, they were singing:"
+    },
+    {
+     "sp": "PE",
+     "text": "Give thanks to the LORD, for His loving devotion endures forever."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_22",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The moment they began their shouts and praises, the LORD set ambushes against the men of Ammon, Moab, and Mount Seir who had come against Judah, and they were defeated."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_23",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The Ammonites and Moabites rose up against the inhabitants of Mount Seir, devoting them to destruction. And when they had finished off the inhabitants of Seir, they helped to destroy one another."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_24",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the men of Judah came to a place overlooking the wilderness, they looked for the vast army, but there were only corpses lying on the ground; no one had escaped."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_26",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the fourth day they assembled in the Valley of Beracah, where they blessed the LORD. Therefore that place is called the Valley of Beracah to this day."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_27",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then all the men of Judah and Jerusalem, with Jehoshaphat at their head, returned joyfully to Jerusalem, for the LORD had made them rejoice over their enemies."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_28",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they entered Jerusalem and went into the house of the LORD with harps, lyres, and trumpets."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_29",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the fear of God came upon all the kingdoms of the lands when they heard that the LORD had fought against the enemies of Israel."
+    }
+   ]
+  },
+  {
+   "id": "b2ch20_30",
+   "ref": {
+    "book": "2CH",
+    "ch": 20,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jehoshaphat’s kingdom was at peace, for his God had given him rest on every side."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-JEHOSHAPHAT",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {JEHOSH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-MICAIAH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {MICAIAH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-ZEDEKIAH-PROPHET",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ZEDEKIAH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-AHAB-DISGUISED",
+   "tag": "REF",
+   "refs": [
+    "AHAB"
+   ],
+   "prompt": "Character reference sheet of {AHAB_D}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {RAMOTH}, at sunrise, quiet and peaceful. Very wide view."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "Before {SAMARIA}: a small royal train arrives on the road: {JEHOSH}, stands in {CHARI}, and behind him ride a few men of Judah on donkeys. Evening light. Side view, wide."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [
+    "AHAB"
+   ],
+   "prompt": "In {PALACE}: {AHAB}, sits forward on the throne and speaks angrily to three court officials in plain long robes who stand before him. {FOUR}. Medium-wide view."
+  },
+  {
+   "id": "A03b",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Close view: a strong hand with golden rings lies flat on a leather map without writing, over a painted hill with a small walled town. {HANDS}: exactly one hand. {NOWRITE}. Lamplight."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [
+    "AHAB",
+    "JEHOSH"
+   ],
+   "prompt": "At a richly laid table by lamplight {AHAB}, on the left leans over to {JEHOSH}, on the right, and lays a hand on his forearm, asking. {TWO}. {PALBG}. Medium view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "Portrait of the face of {JEHOSH}, grown serious, speaking calmly. {ONE}, only one head and one pair of shoulders. {PALBG}."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {TFLOORS}: a huge crowd of hundreds of {COURTP}, stand closely packed before a man in a crimson robe with a golden circlet, who is seen from behind in front, small. High wide view."
+  },
+  {
+   "id": "A06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of five {COURTP}, side by side, smiling with zeal, their open hands stretched forward, all calling out the same words. Exactly five people. {WALLBG}."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH",
+    "AHAB"
+   ],
+   "prompt": "{JEHOSH}, turns away from a cheering crowd of {COURTP}, blurred behind him, and looks doubtfully at {AHAB}, close beside him. {WALLBG}. Medium view."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [
+    "AHAB"
+   ],
+   "prompt": "Portrait of the face of {AHAB}, speaking with hate, his eyes narrowed, looking away to the side. {ONE}, only one head and one pair of shoulders. {WALLBG}."
+  },
+  {
+   "id": "B07b",
+   "tag": "T",
+   "refs": [
+    "JEHOSH",
+    "AHAB"
+   ],
+   "prompt": "{JEHOSH}, on the right lifts one open hand in protest toward {AHAB}, on the left. {TWO}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "A09a",
+   "tag": "T",
+   "refs": [
+    "AHAB"
+   ],
+   "prompt": "{AHAB}, sitting, points with an outstretched arm to the side and gives an order to {OFFICER}, who bows before him. {TWO}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "AHAB",
+    "JEHOSH"
+   ],
+   "prompt": "On {TFLOORS}: on {THRONES}, sit {AHAB}, on the left and {JEHOSH}, on the right, both in full royal robes, and in a wide half circle before them stand very many {COURTP}, with lifted arms. Wide view."
+  },
+  {
+   "id": "A10b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen between the backs of a crowd of {COURTP}, whose raised hands frame the picture: far off and small two kings on two thrones, one in crimson, one in deep blue, before a pale city wall. Wide view."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [
+    "ZEDEKIAH"
+   ],
+   "prompt": "{ZEDEKIAH}, holds up two long, dark, curved iron horns, like the horns of a bull, one in each fist, and shouts in triumph. {ONE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "A11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two fists thrust two long, pointed, dark iron horns forward toward the lower left. {HANDS}: exactly two fists, exactly two horns. A cream sleeve on each arm. Dramatic side light."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dense crowd of {COURTP}, seen in side view, all faces turned to the right, all right arms stretched out toward the right, calling with one voice. {WALLBG}. Medium-wide view."
+  },
+  {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "In a narrow lane of plain stone houses {OFFICER}, walks beside {MICAIAH}, and speaks to him urgently, with a worried smile and one open hand. {TWO}. Medium view."
+  },
+  {
+   "id": "A14a",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "Portrait of the face of {MICAIAH}, calm and immovable, speaking. {ONE}, only one head and one pair of shoulders. A plain stone wall behind, out of focus. {NOHALO}."
+  },
+  {
+   "id": "A14b",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "{MICAIAH}, seen from behind, walks alone through the dark, square gateway of a city wall toward a bright threshing floor crowded with people. Strong backlight. {NOHALO}. Wide view."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [
+    "MICAIAH",
+    "AHAB",
+    "JEHOSH"
+   ],
+   "prompt": "On {TFLOORS}: {MICAIAH}, small and plain, stands alone in the middle of the open floor before two kings on {THRONES}: {AHAB}, and {JEHOSH}; round them, at a distance, a ring of {COURTP}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "A15b",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "{MICAIAH}, with a dry, mocking look, one hand turned up carelessly, answers. {ONE}. {WALLBG}. {NOHALO}. Medium close view."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "AHAB"
+   ],
+   "prompt": "{AHAB}, half risen from his throne, both hands on its arms, leans forward and demands an answer, his face red. {ONE}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "A17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Many sheep are scattered far apart, lost, over wide, bare hills under a heavy evening sky, going in all directions. {NOPEOPLE}. No shepherd, no dog. Very wide view."
+  },
+  {
+   "id": "A17b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind and high above: soldiers without weapons walk home, each alone, on many different paths over dusky hills. No banner, no leader. {GRAVE}. Very wide view."
+  },
+  {
+   "id": "A17c",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "Portrait of the face of {MICAIAH}, now deeply earnest and sad, his eyes fixed on something far away, speaking. {ONE}, only one head and one pair of shoulders. {WALLBG}. {NOHALO}."
+  },
+  {
+   "id": "A18a",
+   "tag": "T",
+   "refs": [
+    "AHAB",
+    "JEHOSH"
+   ],
+   "prompt": "On {THRONES}, {AHAB}, on the left turns to {JEHOSH}, on the right, with a bitter smile and an open hand; Jehoshaphat looks straight ahead, troubled. {TWO}. {WALLBG}. Medium view."
+  },
+  {
+   "id": "A19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HEAVEN}: in the middle, very high, stands one great, simple throne of clear, white-golden light, on which there is only blinding, empty brightness: no person, no face, no hands, no body. On its right and on its left stand {SONS}. Very wide view."
+  },
+  {
+   "id": "A19b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from low among them: {SONS}, close now, in two long rows like still pale flames, to the right and to the left of an empty, blinding white-golden light. {FORMLESS}. In {HEAVEN}. Wide view."
+  },
+  {
+   "id": "A20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HEAVEN}: many tall, still, upright figures of plain pale light, without faces, lean a little toward one another as if in council, before a great white-golden brightness. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "A20b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {RAMOTH}, under a black storm sky with one dark red strip of light on the horizon. An empty road climbs toward it. Very wide view."
+  },
+  {
+   "id": "A21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HEAVEN}: one single, tall, upright figure of dim, grey light, without a face, has stepped forward out of the wide half circle of pale lights and stands alone before a great, empty, white-golden brightness. {FORMLESS}. Wide view, seen from behind."
+  },
+  {
+   "id": "A22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Over a crowd of {COURTP}, who call out with open mouths and lifted arms at dusk, a cold, grey mist drifts low between their heads. No figure and no face in the mist. {GRAVE}. {WALLBG}. Medium-wide view."
+  },
+  {
+   "id": "A23a",
+   "tag": "T",
+   "refs": [
+    "MICAIAH",
+    "AHAB"
+   ],
+   "prompt": "{MICAIAH}, stretches one arm toward the crowd of {COURTP}, on the left and looks straight at {AHAB}, on the right, who has sunk back in his throne, pale. {WALLBG}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A23b",
+   "tag": "T",
+   "refs": [
+    "AHAB"
+   ],
+   "prompt": "Close portrait of {AHAB}, his face half in shadow, fear in his eyes, his lips pressed together, his fingers on his beard. {ONE}. Dark background."
+  },
+  {
+   "id": "A24a",
+   "tag": "T",
+   "refs": [
+    "ZEDEKIAH",
+    "MICAIAH"
+   ],
+   "prompt": "{ZEDEKIAH}, on the left stands close in front of {MICAIAH}, on the right, his open right hand still lifted after a slap, and shouts at him; Micaiah's face is turned aside, one hand on his own cheek. {TWO}. {NOBLOOD}. {WALLBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A25a",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "Close view of {MICAIAH}, one cheek reddened, looking quietly at someone on the left outside the picture and answering. {ONE}, only one head and one pair of shoulders. {NOBLOOD}. {WALLBG}. {NOHALO}."
+  },
+  {
+   "id": "A25b",
+   "tag": "I",
+   "refs": [
+    "ZEDEKIAH"
+   ],
+   "prompt": "In a dark, windowless inner storeroom {ZEDEKIAH}, crouches in terror behind big clay jars, his hands over his head, a thin line of light under the shut wooden door. {ONE}. Medium view."
+  },
+  {
+   "id": "A26a",
+   "tag": "T",
+   "refs": [
+    "AHAB",
+    "MICAIAH"
+   ],
+   "prompt": "{AHAB}, stands before his throne, his arm stretched out, and gives an order; two {ISOLD}, have seized {MICAIAH}, by the arms. {FOUR}. {WALLBG}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A27a",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "In {CELL}: {MICAIAH}, sits upright on the straw against the wall, beside him one small round bread and one clay cup of water. {ONE}. A single beam of light from the open door. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A27b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: one small, round, dry bread and one plain clay cup of water on a rough stone floor in a narrow beam of light. {NOPEOPLE}."
+  },
+  {
+   "id": "A28a",
+   "tag": "T",
+   "refs": [
+    "MICAIAH"
+   ],
+   "prompt": "{MICAIAH}, held by the arms by two {ISOLD}, turns back and calls out over the crowd of {ISR}, with a clear face. {WALLBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A28b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a silent crowd of {ISR}, who look at something on the right with shocked, thoughtful faces. {GRAVE}. {WALLBG}."
+  },
+  {
+   "id": "A29a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long army of {ISOLD}, and chariots, seen from behind, marches on a road through golden grassland toward {RAMOTH}, far ahead. Very wide view."
+  },
+  {
+   "id": "A30a",
+   "tag": "T",
+   "refs": [
+    "AHAB_D",
+    "JEHOSH"
+   ],
+   "prompt": "In a dim war tent {AHAB_D}, on the left fastens a coarse grey cloak at his shoulder and speaks to {JEHOSH}, on the right, in full royal robes. {TWO}. Medium view."
+  },
+  {
+   "id": "A30b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a hand with golden rings lays a narrow golden circlet on a folded crimson robe with a golden fringe; beside it lies a plain round bronze cap. {HANDS}: exactly one hand. Lamplight."
+  },
+  {
+   "id": "A31a",
+   "tag": "T",
+   "refs": [
+    "BENHADAD"
+   ],
+   "prompt": "On a hill in the first light {BENHADAD}, stands before a half circle of {ARAMS}, and gives them an order with a raised hand; behind them many chariots. Medium-wide view."
+  },
+  {
+   "id": "A31b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long line of chariots, each a light, open, two-wheeled wooden cart with two horses and two {ARAMS}, waits on a ridge against a pale dawn sky. Very wide view."
+  },
+  {
+   "id": "B31a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "On a dusty battlefield {JEHOSH}, stands tall in {CHARI}, his blue robe and golden crown shining in the sun; from the right many chariots with {ARAMS}, race toward him. Wide view."
+  },
+  {
+   "id": "B31b",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "Close view of {JEHOSH}, in a chariot, dust in his hair, crying out to heaven with lifted face, both hands on the chariot rail. {ONE}. {FIELDBG}. {NOHALO}."
+  },
+  {
+   "id": "A33a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind a king in a deep blue robe who stands in a chariot in front: chariots with {ARAMS}, turn round in a wide curve and drive away from him into the dust. Wide view."
+  },
+  {
+   "id": "A34a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One nameless soldier among {ARAMS}, a plain young man with a short beard, draws a wooden bow and aims high into the hazy sky, not looking at anyone. In front one man, blurred others behind. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A34b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. One single arrow flies in a high arc through a dusty golden sky above a wide, hazy battlefield. No other arrow. Wide view."
+  },
+  {
+   "id": "A34c",
+   "tag": "T",
+   "refs": [
+    "AHAB_D"
+   ],
+   "prompt": "In {CHARI}, {AHAB_D}, bends forward in sudden pain, one hand pressed against his side at the lower edge of the scale armour, the other gripping the rail; beside him {DRIVER}, looks at him in shock, the reins in his hands. {TWO}. {NOBLOOD}, no arrow is seen. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A35a",
+   "tag": "T",
+   "refs": [
+    "AHAB_D"
+   ],
+   "prompt": "In the red evening light {AHAB_D}, is propped upright against the side of a standing chariot, wrapped in his grey cloak, his face grey and sunken, his eyes fixed on the far enemy lines; {DRIVER}, holds him up from behind. {TWO}. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "A35b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Far across a wide plain two armies fight in clouds of golden dust, small as ants, under a low sun. {NOBLOOD}. Very wide view from above."
+  },
+  {
+   "id": "A35c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Dusk: a chariot stands still, its two brown horses with lowered heads; in it the dark outline of a man sunk down under a grey cloak, and beside him a standing charioteer with bowed head. {TWO}. Strong backlight of the last sun. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "A36a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At sunset a soldier of {ISOLD}, stands on a rock, his hands at his mouth, and calls out over a wide plain; far below, small, men turn and stream away homeward. Backlight. Wide view."
+  },
+  {
+   "id": "A37a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In evening light {ISOLD}, carry a covered bier with a crimson cloth on their shoulders up the road into the gate of {SAMARIA}, people stand with bowed heads. {GRAVE}. Wide view."
+  },
+  {
+   "id": "A38a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At dusk, beside a square stone pool below a city wall, two servants pour water from clay jars over the floor of an empty, unhitched wooden chariot; the water runs over the paving. {TWO}. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "A38b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three thin, brown street dogs with lowered heads lap at a dark puddle on the paving beside a wooden chariot wheel, in the last light. {NOPEOPLE}. {NOBLOOD}. Low, near view."
+  },
+  {
+   "id": "A40a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In {PALACE}: a pale, sullen young king of about twenty with thin dark hair and hardly any beard, in a crimson robe that is too wide for him, sits alone on the big ivory throne. {ONE}. Evening gloom. Wide view."
+  },
+  {
+   "id": "C01a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "{JEHOSH}, tired and dusty, drives home alone in {CHARI}, up the road toward {JERU}. Seen from behind. Morning. Wide view."
+  },
+  {
+   "id": "C02a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "Before a city gate of pale limestone {JEHUS}, stands in the way and speaks sternly to {JEHOSH}, who has stopped and stands before him with lowered eyes. {TWO}. {COURTBG}. Medium view."
+  },
+  {
+   "id": "C03a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "Close portrait of {JEHOSH}, listening, ashamed and yet comforted, his eyes lifted a little. {ONE}. {COURTBG}."
+  },
+  {
+   "id": "D01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY} close by, only far away: over {DESERT}, a dark, endless column of an army, small as ants, winds up from the shore of the Salt Sea in a haze of dust. Very wide view from above."
+  },
+  {
+   "id": "D02a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "In a plain royal hall three dusty, breathless messengers kneel before {JEHOSH}, who has risen from his chair; the first one points back toward the door. {FOUR}. {COURTBG}. Medium view."
+  },
+  {
+   "id": "D03a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "At night {JEHOSH}, his crown laid beside him on the floor, kneels alone by one small clay lamp and prays with open hands. {ONE}. {COURTBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "D04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "From all sides long lines of {JUDAH}, walk up dusty roads through the hills toward {JERU}. Morning. Very wide view."
+  },
+  {
+   "id": "D05a",
+   "tag": "T",
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "{TEMPLE_P}, in morning light; in the wide paved court before it stands a great crowd of {JUDAH}, seen from behind, and before them on the steps, small, one man in a deep blue robe. Very wide view."
+  },
+  {
+   "id": "D06a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "In {TCOURT}: {JEHOSH}, stands before the people and prays aloud with lifted face and both hands spread out; behind him, out of focus, a silent crowd of {JUDAH}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "D06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A boundless starry sky over a dark, wide land of mountains, valleys and seas, the first light on the horizon. Very wide view."
+  },
+  {
+   "id": "D12a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "Portrait of the face of {JEHOSH}, looking up, helpless and full of trust, tears in his eyes, speaking. {ONE}, only one head and one pair of shoulders. {COURTBG}. {NOHALO}."
+  },
+  {
+   "id": "D13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {TCOURT}: families of {JUDAH}, stand close together in silence: a father with a small boy on his arm, a mother with a baby, an old woman holding a girl's hand, all looking up in the same direction. {GRAVE}. Medium view."
+  },
+  {
+   "id": "D14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Out of a crowd of {JUDAH}, in {TCOURT}, one man has stepped forward: {JAHAZIEL}, his face lifted, one hand on his heart, in a clear, soft daylight. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "D15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{JAHAZIEL}, speaks with a shining, fearless face, both hands stretched out over the people. {ONE}. {COURTBG}. {NOHALO}. Medium close view."
+  },
+  {
+   "id": "D16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A steep, winding path climbs out of a deep, dry valley between bare, tawny cliffs, the Salt Sea far below in blue haze. Early light. Very wide view."
+  },
+  {
+   "id": "D17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of five faces in a crowd of {JUDAH}, two men, two women and one child: fear gives way to hope as they listen. Exactly five people. {COURTBG}."
+  },
+  {
+   "id": "D17b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: a long, quiet row of men of Judah stands side by side on a desert ridge, without weapons in their hands, and looks out over an empty valley in golden morning light. Wide view."
+  },
+  {
+   "id": "D18a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "In {TCOURT}: {JEHOSH}, lies bowed on his knees with his forehead on the paving stones, and behind him a whole great crowd of {JUDAH}, is bowed down in the same way, faces to the ground. {NOHALO}. Wide view."
+  },
+  {
+   "id": "D20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At daybreak a long column of men of Judah, seen from behind, leaves {JERU}, on the road down toward {DESERT}. Very wide view."
+  },
+  {
+   "id": "D20b",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "{JEHOSH}, stands on a rock at the roadside and calls to the men of Judah who have stopped before him, one arm lifted. {DESBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "D21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a desert road at sunrise a choir of {SINGERS}, walks in front, singing with lifted faces, and far behind them follows the army of Judah. {DESBG}. Medium-wide view."
+  },
+  {
+   "id": "D21b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three {SINGERS}, singing with closed eyes and full joy, one with his fingers on the strings of a small wooden lyre. {THREE}. {DESBG}. Golden morning light."
+  },
+  {
+   "id": "D22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Far below in a deep, dusty desert valley a huge army falls into confusion, small, dark figures run in all directions, spears fall; on the ridge above, small in the sun, stand the white singers. {NOBLOOD}. Very wide view."
+  },
+  {
+   "id": "D23a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In thick, yellow dust the dark outlines of warriors with raised shields fight against one another, seen only as silhouettes. {NOBLOOD}, nobody lies on the ground. Medium-wide view."
+  },
+  {
+   "id": "D24a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "Seen from behind: {JEHOSH}, and a few men of Judah stand at the edge of a high cliff and look down, stunned, into a wide valley full of still dust and shadow; nothing moves there. {NOBLOOD}. No bodies are seen. Wide view."
+  },
+  {
+   "id": "D24b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. On the bare desert ground lie only thrown-away round shields, broken spears and bronze helmets, half covered with sand, in silent evening light. {NOBLOOD}. Low view."
+  },
+  {
+   "id": "D26a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "In a green valley {JEHOSH}, and a great crowd of the men of Judah stand with lifted hands and lifted faces and bless God, in warm evening light. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "D27a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "{JEHOSH}, on foot, laughing with joy, walks at the head of the men of Judah along a road toward us, hands lifted, the green hills behind. Medium-wide view."
+  },
+  {
+   "id": "D28a",
+   "tag": "T",
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "Before {TEMPLE_P}, a joyful crowd of {JUDAH}, and {SINGERS}, with small lyres, harps and long, straight silver trumpets comes into the wide paved court in golden light. Wide view."
+  },
+  {
+   "id": "D29a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a foreign palace hall three kings of the nations in different, rich robes listen pale and silent to a kneeling messenger. {FOUR}. {NOWRITE}. {GRAVE}. Lamplight. Medium-wide view."
+  },
+  {
+   "id": "D30a",
+   "tag": "T",
+   "refs": [
+    "JEHOSH"
+   ],
+   "prompt": "In the evening {JEHOSH}, sits at peace under a fig tree on a palace terrace and looks out over {JERU}. {ONE}. Seen half from behind. Wide view."
+  },
+  {
+   "id": "D30b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. The green hills and terraced fields of Judah lie in deep peace in the last golden light, thin smoke over far flat roofs, the first star. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 5,
+   "prompt": "Animate this painting. The horses walk slowly on in side view; the king stands upright and still. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 5,
+   "prompt": "Animate this painting. Ahab speaks and strikes the arm of the throne once with his flat hand; the three men stand still. The lips barely part: the mouth never opens wide and no teeth show. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 5,
+   "prompt": "Animate this painting. Ahab speaks, his hand still on the other's arm; Jehoshaphat looks at him and nods once. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks a few calm words. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 5,
+   "prompt": "Animate this painting. The crowd stands and sways a very little; the king in front stands still. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 5,
+   "prompt": "Animate this painting. All five call out together with their hands stretched forward, each in his place. The lips barely part: the mouth never opens wide and no teeth show. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 5,
+   "prompt": "Animate this painting. Jehoshaphat speaks quietly; Ahab presses his lips together. The lips barely part: the mouth never opens wide and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks through half-closed lips and looks aside. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07b",
+   "from": "B07b",
+   "duration": 5,
+   "prompt": "Animate this painting. Jehoshaphat speaks with his open hand lifted; Ahab shrugs. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 5,
+   "prompt": "Animate this painting. The king keeps his arm stretched out; the young officer bows a little lower. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 5,
+   "prompt": "Animate this painting. The prophets sway with lifted arms, each in his place; the two kings sit still. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 5,
+   "prompt": "Animate this painting. He holds the two horns up high and shouts; the horns stay the same. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 5,
+   "prompt": "Animate this painting. They all call out with stretched-out arms, each in his place. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 5,
+   "prompt": "Animate this painting. The young man speaks with his open hand; Micaiah looks straight ahead. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14a",
+   "from": "A14a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks a few firm words. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 5,
+   "prompt": "Animate this painting. Ahab speaks from his throne; everyone stands still. The lips barely part: the mouth never opens wide and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15b",
+   "from": "A15b",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks with one raised eyebrow and turns his open hand a little. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks harshly, leaning forward, his hands stay on the arms of the throne. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17c",
+   "from": "A17c",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks slowly and sadly. The lips barely part: the mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 5,
+   "prompt": "Animate this painting. Ahab speaks with his open hand; Jehoshaphat keeps looking ahead. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 5,
+   "prompt": "Animate this painting. Micaiah speaks, his arm still; Ahab sits frozen. The lips barely part: the mouth never opens wide and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24a",
+   "from": "A24a",
+   "duration": 5,
+   "prompt": "Animate this painting. Zedekiah speaks furiously, his hand stays where it is; Micaiah slowly turns his face back to him. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25a",
+   "from": "A25a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks quietly and does not look away. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A26a",
+   "from": "A26a",
+   "duration": 5,
+   "prompt": "Animate this painting. The king speaks, his arm still; the two soldiers hold the prophet, who stands upright. The lips barely part: the mouth never opens wide and no teeth show. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A28a",
+   "from": "A28a",
+   "duration": 5,
+   "prompt": "Animate this painting. He calls out a few words; the two soldiers stand still and hold him. The lips barely part: the mouth never opens wide and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A29a",
+   "from": "A29a",
+   "duration": 5,
+   "prompt": "Animate this painting. The column moves slowly away from us, always seen from behind. The air stays clear: no dust, no smoke, no mist. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A30a",
+   "from": "A30a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks and holds the cloak at his shoulder; Jehoshaphat looks at him uneasily. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A31a",
+   "from": "A31a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks with his raised hand; the officers stand still and listen. The lips barely part: the mouth never opens wide and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31b",
+   "from": "B31b",
+   "duration": 5,
+   "prompt": "Animate this painting. He cries out with lifted face; his hands stay on the rail. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A34a",
+   "from": "A34a",
+   "duration": 5,
+   "prompt": "Animate this painting. He holds the bow drawn and does not let go; only his chest breathes. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A34c",
+   "from": "A34c",
+   "duration": 5,
+   "prompt": "Animate this painting. Ahab breathes hard and grips the rail; the charioteer stares at him. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A36a",
+   "from": "A36a",
+   "duration": 5,
+   "prompt": "Animate this painting. He calls with his hands at his mouth; the far men move slowly away. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A38b",
+   "from": "A38b",
+   "duration": 5,
+   "prompt": "Animate this painting. The three dogs lap at the puddle. Exactly three dogs from beginning to end. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01a",
+   "from": "C01a",
+   "duration": 5,
+   "prompt": "Animate this painting. The horses walk slowly up the road, away from us, always seen from behind. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02a",
+   "from": "C02a",
+   "duration": 5,
+   "prompt": "Animate this painting. The old seer speaks, both hands on his staff; the king listens with lowered eyes. The lips barely part: the mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03a",
+   "from": "C03a",
+   "duration": 5,
+   "prompt": "Animate this painting. He breathes out and lifts his eyes slowly. Lips stay closed; the face stays as serious as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D02a",
+   "from": "D02a",
+   "duration": 5,
+   "prompt": "Animate this painting. The first messenger speaks and keeps his arm pointed; the king stands still, alarmed. The lips barely part: the mouth never opens wide and no teeth show. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D03a",
+   "from": "D03a",
+   "duration": 5,
+   "prompt": "Animate this painting. He kneels still, his lips move a very little; the small flame burns quietly. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D06a",
+   "from": "D06a",
+   "duration": 5,
+   "prompt": "Animate this painting. He prays with spread hands, his hands hardly move. The lips barely part: the mouth never opens wide and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D12a",
+   "from": "D12a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks upward in a low voice. The lips barely part: the mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D13a",
+   "from": "D13a",
+   "duration": 5,
+   "prompt": "Animate this painting. They stand still and look up; the mother holds her baby closer. Lips stay closed; the face stays as serious as it is painted. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D14a",
+   "from": "D14a",
+   "duration": 5,
+   "prompt": "Animate this painting. He slowly lifts his face; the people round him turn their eyes to him. Lips stay closed; the face stays as serious as it is painted. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D15a",
+   "from": "D15a",
+   "duration": 5,
+   "prompt": "Animate this painting. He speaks with both hands stretched out. The lips barely part: the mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D17a",
+   "from": "D17a",
+   "duration": 5,
+   "prompt": "Animate this painting. They listen; one woman breathes out and lifts her head. Lips stay closed; the face stays as serious as it is painted. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D18a",
+   "from": "D18a",
+   "duration": 5,
+   "prompt": "Animate this painting. They all stay bowed, faces to the ground; nobody gets up. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D20b",
+   "from": "D20b",
+   "duration": 5,
+   "prompt": "Animate this painting. He calls to them with his arm lifted; the men stand still and look at him. The lips barely part: the mouth never opens wide and no teeth show. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D21a",
+   "from": "D21a",
+   "duration": 5,
+   "prompt": "Animate this painting. The singers walk slowly toward us, singing; the army far behind stays small. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D24a",
+   "from": "D24a",
+   "duration": 5,
+   "prompt": "Animate this painting. They stand still and look down; one man slowly lowers his spear. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D26a",
+   "from": "D26a",
+   "duration": 5,
+   "prompt": "Animate this painting. They stand with lifted hands and speak softly together. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D27a",
+   "from": "D27a",
+   "duration": 5,
+   "prompt": "Animate this painting. They walk slowly toward us with joyful faces, the king in front. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D30a",
+   "from": "D30a",
+   "duration": 5,
+   "prompt": "Animate this painting. He sits still and breathes quietly; a few leaves stir. Lips stay closed; the face stays as serious as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Death of Ahab; Jehoshaphat's Song",
+ "card_notes": [
+  "Every spoken word is Scripture: from 1 Kings 22 and 2 Chronicles 18 to 20, in whole verses.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: 1 Kings 22:1-7, 9-31, 33-38 and 40; 2 Chronicles 18:7 and 18:31 (the parallel verses) stand for 1 Kings 22:8 and 22:32, because the BSB snapshot misprints 22:8 ('through whoe') and 18:31 adds that the LORD helped Jehoshaphat; then 2 Chronicles 19:1-3 and 20:1-6, 12-18, 20-24, 26-30. Whole verses, one beat per verse, cut from the BSB by program.",
+  "Left out: 1 Kings 22:39 and 22:41-53 (closing formulas, the wrecked ships, Ahaziah's reign, which 2 Kings 1 takes up), 2 Chronicles 17, 18:1-3, 19:4-11 (the judges), 20:7-11 (the middle of the prayer), 20:19, 20:25 (the plunder), 20:31-37.",
+  "Speakers: N narrator, AH Ahab, JE Jehoshaphat, MI Micaiah (he also speaks the words he reports from the vision, 22:17-23), ZE Zedekiah, PR the four hundred prophets, MS the messenger, AK the king of Aram, CC the chariot commanders, SH the cry in the army, JS Jehu the seer, RP the men who report, JZ Jahaziel, PE the singers.",
+  "AHAB is the sheet of s06e01c, BENHADAD of s06e01e, TEMPLE_P of s05e06c, word for word. New sheets: REF-JEHOSHAPHAT, REF-MICAIAH, REF-ZEDEKIAH-PROPHET, REF-AHAB-DISGUISED (derived from REF-AHAB). The text gives no looks (I). 1 Kings 22 does not name the king of Aram; he is shown as the Ben-hadad of 1 Kings 20 (I).",
+  "22:19-22 the LORD is shown only as empty light on a throne, the host as faceless pale lights, the spirit of 22:21 as one dimmer light; the picture does not explain the passage. 22:15 Micaiah's first answer is painted as irony, because the king himself does not believe it in 22:16 (I). 22:25 the hiding of Zedekiah is only foretold (I).",
+  "22:34-38 no arrow wound, no blood in any picture; it is spoken. The women who bathed at the pool (22:38) are spoken, not pictured. 2 Chronicles 20:24 the dead are spoken; the picture is a silent valley and thrown-away weapons.",
+  "Still ids: A = 1 Kings 22, B = 2 Chronicles 18, C = 19, D = 20, then verse and letter; clips V-<still id>, 5 s, Lite model."
+ ]
+}
