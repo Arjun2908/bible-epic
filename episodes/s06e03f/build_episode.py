@@ -98,6 +98,7 @@ P('F54b', "{EMPTY}. Seen from very high: green hills, plains, far islands and th
 # ===== G: Micah 6, the LORD's case
 P('G61a', "{MICAH}, stands alone on a rock in a wide valley and calls out to the high mountains round him, both arms spread. {ONE}. {NOHALO}. Wide view.", 'T')
 P('G62a', "{EMPTY}. Ancient, dark, silent mountains stand like a court of witnesses in a half circle round an empty plain under a heavy sky. Very wide view.", 'T')
+P('G62b', "Seen from low down: huge, dark, bare roots of rock, the foundations of a mountain, go down into the earth under a heavy sky; one small olive tree grows at their foot. {NOPEOPLE}. Medium-wide view.", 'T')
 P('G63a', "Close view of the faces of an old man, a young man and a woman of Judah side by side, ashamed, their eyes lowered. {THREE}. {GRAVE}. {WALLB}. Soft light from above.")
 P('G64a', "Seen as a memory with dim edges: a dense crowd of freed Israelite slaves in worn wool tunics streams out through a high gate of mud brick into the red dawn, seen from behind. Wide view.", 'T')
 P('G64b', "Seen as a memory with dim edges: {MOSES}, in the middle, {AARON}, on the left and {MIRIAM}, on the right stand side by side on a desert hill and look ahead. {THREE}. {NOHALO}. Medium view.", 'T')
