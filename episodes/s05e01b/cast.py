@@ -40,5 +40,6 @@ def BLOCKS2(a):
  'HOUSE': "the sanctuary at Shiloh: one long, high tent covered with dark red-brown hides, its entrance framed by two tall squared wooden doorposts with a hanging curtain woven in blue, purple and scarlet",
  'NIGHTELI': "In the night the old man wears only a long, plain white linen robe without a sash, and his head is bare, with thin white hair",
  'INSIDE': a['blocks']['INSIDE'],
+ 'ALTARC': "The altar: a large, square, plain altar covered with dull bronze, chest high, with a small horn at each of its four corners",
     }
     return b

@@ -53,7 +53,7 @@ S('A13a','3:13','T',['HOPHNI','PHINEHAS'],"{MEMORY}: before the sanctuary {HOPHN
   "The two priests grin at each other over the pot; the fork and the meat stay where they are. The old man stands back and lowers his eyes. The fire keeps its size and no smoke rises. " + NC('three'))
 S('A13b','3:13','T',['ELI_OLD'],"{MEMORY}: {ELI_OLD}, stands alone in a doorway with one hand on the doorpost, his face heavy with sorrow, his other hand half raised and then let fall, unable to act. {ONE}. {NOHALO}. Medium view.",
   "His half-raised hand sinks slowly to his side and he bows his head. His face stays dry.")
-S('A14a','3:14','T',[],"A square stone and bronze altar in an open courtyard at night, cold and empty, with only grey ash on it and no fire; a closed linen fence behind it and a dark, clouded sky. {NOPEOPLE}. No smoke. Medium wide view.",
+S('A14a','3:14','T',[],'{ALTARC}, standing cold in a wide earth courtyard at night: only grey ash lies on its top, there is no fire, no glow and no wood on it. Behind it runs a low wall of rough field stones, and above it a dark, clouded sky. {NOPEOPLE}. No smoke. Medium wide view.',
   "Nothing moves on the cold altar: no fire, no spark and no smoke appears. A hem of the linen fence stirs very slightly.")
 S('A14b','3:14','T',['SAMUEL_Y'],"Close view, head and shoulders, at night: {SAMUEL_Y}, lit from in front by a calm, soft white-gold light, listening with a grave and frightened face, his brow drawn together. Behind him there is only deep shadow. {ONE}. {NOHALO}.",
   "He listens, swallows and lowers his eyes. His face stays grave: he does not smile. " + LIGHT + " His eyes stay natural dark brown and do not glow.")
@@ -178,7 +178,7 @@ S('B19a','4:19','T',['PHWIFE'],"In a plain room with stone walls: {PHWIFEP}, sta
 S('B19b','4:19','T',['PHWIFE'],"In a plain room with stone walls: {PHWIFEP}, sinks to her knees beside a wooden table, holding on to its edge with one hand, her eyes shut in pain, and {WOMAN1}, and {WOMAN2}, hurry to hold her up by the arms. Exactly three people in the picture. Medium view.",
   "The two women hold her by the arms and bend over her; she breathes hard with closed eyes. Her dress stays closed, thick cloth. " + NC('three'))
 S('B19c','4:19','I',[],"Outside a low stone house in {SHILOHTOWN}, at night: a line of warm lamplight shows under a plain closed wooden door, and {BGPEOPLE}, three old women, wait beside it with bowed heads. Wide view.",
-  "The old women wait and sway slightly with bowed heads. The door stays closed and the line of light keeps its size.")
+  "The waiting people sway slightly with bowed heads. The door stays closed and the line of light keeps its size.")
 S('B20a','4:20','T',['PHWIFE'],"In a plain lamplit room with stone walls: {PHWIFE}, lies on a low bed covered to the shoulders with a thick wool blanket, very pale, her face turned away toward the wall; {WOMAN1}, kneels beside the bed and holds out to her a newborn baby wrapped in white linen, and {WOMAN2}, stands behind with clasped hands. Exactly three women and one wrapped baby. Medium view.",
   "The kneeling woman speaks gently and holds the wrapped baby close in both arms from beginning to end; the woman in the bed does not turn her head. The baby stays wrapped.")
 S('B20b','4:20','T',['PHWIFE'],"Close view, head and shoulders, in dim lamplight: {PHWIFE}, lying on a cream pillow under a thick wool blanket, exhausted and pale, her loosened black hair damp at the temples, staring past us at nothing and heeding no one. {ONE}. {NOHALO}.",
@@ -189,5 +189,5 @@ S('B21b','4:21','I',['ARK'],"{MEMORY}: seen from far behind, {ARK}, is carried a
   "The far group moves slowly away down the road and grows a little smaller. " + CARRY)
 S('B22a','4:22','T',['PHWIFE'],"Close view, in very dim lamplight: {PHWIFE}, lying on a cream pillow under a thick wool blanket, her eyes nearly closed, whispers her last words with deep sorrow. {ONE}. {NOHALO}.",
   "She whispers a few words and her eyes close slowly. Her lips barely part. Her face stays dry.")
-S('B22b','4:22','I',[],"The empty inner room of the sanctuary at Shiloh: heavy curtains of blue, purple and scarlet stand drawn aside from a bare floor where nothing stands, with four small marks in the dust where something stood; cold grey light. {NOPEOPLE}. No lamp, no table, no chest. Wide view.",
+S('B22b','4:22','I',[],'{HOLY}: the heavy curtain has been drawn aside, and behind it there is only a small, square, bare inner room with walls of upright gilded wooden boards and an empty wooden floor where nothing stands. Cold grey light. {NOPEOPLE}. Indoors: no grass, no rocks, no stone, no sky. No lamp, no table, no chest, no box. Wide view.',
   STILL + " The curtains hang still.")

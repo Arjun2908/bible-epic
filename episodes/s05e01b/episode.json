@@ -143,7 +143,8 @@
   "HOLY": "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards and a hanging curtain woven in blue, purple and scarlet; dim and quiet, no statues, no pictures",
   "HOUSE": "the sanctuary at Shiloh: one long, high tent covered with dark red-brown hides, its entrance framed by two tall squared wooden doorposts with a hanging curtain woven in blue, purple and scarlet",
   "NIGHTELI": "In the night the old man wears only a long, plain white linen robe without a sash, and his head is bare, with thin white hair",
-  "INSIDE": "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards, a hanging curtain woven in blue, purple and scarlet, and one golden lampstand with seven small oil flames; dim and quiet, no statues, no pictures"
+  "INSIDE": "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards, a hanging curtain woven in blue, purple and scarlet, and one golden lampstand with seven small oil flames; dim and quiet, no statues, no pictures",
+  "ALTARC": "The altar: a large, square, plain altar covered with dull bronze, chest high, with a small horn at each of its four corners"
  },
  "voices": {
   "L": "bm_george -2",
@@ -2008,7 +2009,7 @@
    "verses": "3:14",
    "tag": "T",
    "refs": [],
-   "prompt": "A square stone and bronze altar in an open courtyard at night, cold and empty, with only grey ash on it and no fire; a closed linen fence behind it and a dark, clouded sky. {NOPEOPLE}. No smoke. Medium wide view."
+   "prompt": "{ALTARC}, standing cold in a wide earth courtyard at night: only grey ash lies on its top, there is no fire, no glow and no wood on it. Behind it runs a low wall of rough field stones, and above it a dark, clouded sky. {NOPEOPLE}. No smoke. Medium wide view."
   },
   {
    "id": "A14b",
@@ -2559,7 +2560,7 @@
    "verses": "4:22",
    "tag": "I",
    "refs": [],
-   "prompt": "The empty inner room of the sanctuary at Shiloh: heavy curtains of blue, purple and scarlet stand drawn aside from a bare floor where nothing stands, with four small marks in the dust where something stood; cold grey light. {NOPEOPLE}. No lamp, no table, no chest. Wide view."
+   "prompt": "{HOLY}: the heavy curtain has been drawn aside, and behind it there is only a small, square, bare inner room with walls of upright gilded wooden boards and an empty wooden floor where nothing stands. Cold grey light. {NOPEOPLE}. Indoors: no grass, no rocks, no stone, no sky. No lamp, no table, no chest, no box. Wide view."
   },
   {
    "id": "C01a",
@@ -2632,28 +2633,30 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "{TEMPLE}, in cold pale morning light, seen from the platform toward the doorway: in the foreground {ARK}, stands on the platform; on the floor in front of it lies face down the broken stone torso of a statue in a long fringed robe, without a head and without hands, its neck and both forearms ending in rough broken stone. Farther off on the broad flat stone threshold of the doorway lie its stone head with the tall cap and its two stone hands. {NOPEOPLE}. Wide view."
+   "prompt": "{TEMPLE}, seen lengthwise, everything of plain dry stone, plaster and wood, no water anywhere. In the foreground on the left stands {ARK}, on the low platform. On the bare floor in front of it lies a big block of pale grey stone, the torso of a broken statue lying flat on its front: a long straight fringed stone robe, ending at the shoulders in a flat, rough, broken stump where a neck was, and with two short broken stumps instead of forearms; it has no head and no hands. Far behind, on the stone threshold of the bright open doorway, lie its small round stone head and two small stone hands. {NOPEOPLE}. Wide view."
   },
   {
    "id": "C04b",
    "verses": "5:4",
    "tag": "T",
-   "refs": [],
-   "prompt": "Close view of the broad, flat stone threshold of a doorway in cold morning light: on it lie the broken-off head of a pale grey stone statue, a bearded face with blank eyes under a tall rounded cap, and beside it two broken-off stone hands, open, palms up. Everything is dry grey stone, the broken edges rough and grey. {NOPEOPLE}. No blood."
+   "refs": [
+    "DAGON"
+   ],
+   "prompt": "Close view, looking down at the floor of a doorway: a broad, flat grey stone threshold slab is set level into the earth floor between two squared wooden doorposts. On the slab lie the broken-off stone head of a statue, lying on its side, with a long square curled beard, blank stone eyes and a tall rounded stone cap, and beside it two broken-off open stone hands. Everything is dry pale grey stone with rough grey broken edges. {NOPEOPLE}. No blood, no table, no steps, no landscape."
   },
   {
    "id": "C04c",
    "verses": "5:4",
    "tag": "T",
    "refs": [],
-   "prompt": "The dim hall of the temple of Dagon with round wooden pillars: a statue of pale grey stone in a long fringed robe lies face down on the floor, only the torso and the robe; it has no head and no hands, and where the neck and the wrists were there is only rough broken stone. {NOPEOPLE}. No blood. Low close view."
+   "prompt": "{TEMPLE}: on the bare earth floor in the foreground, seen from above and from the side, lies the stone torso of a statue, flat on its front with its back toward us: a heavy, straight, column-like block of pale grey stone carved as a long fringed robe. At the shoulders there is only a flat, rough stump of broken stone, no head; the two forearms end in rough stumps, no hands. It looks like a fallen stone pillar, not like a person. {NOPEOPLE}. No blood. Medium view."
   },
   {
    "id": "C05a",
    "verses": "5:5",
    "tag": "T",
    "refs": [],
-   "prompt": "The doorway of the temple of Dagon in later days, seen from the side at floor level: two {DIVINERS2}, step carefully over the broad, flat stone threshold with one long stride each, not touching it with their feet, holding up the hems of their robes. Medium view."
+   "prompt": "Inside a plain mud-brick doorway with squared wooden doorposts, seen from the side at floor level: a broad, flat grey stone threshold slab lies level in the floor from doorpost to doorpost. {DIVINER1}, holds up the hem of his robe with both hands and takes one very long stride right over the slab: one sandalled foot is still on the earth floor on the left side of the slab, the other is just coming down on the earth floor on its right side, and nothing touches the slab. {ONE}. No carvings, no columns. Medium view."
   },
   {
    "id": "C06a",
@@ -2939,7 +2942,7 @@
    "verses": "6:9",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view of the same five rulers of the Philistines in one row under an open sky, in robes of crimson, deep blue, ochre-yellow, dark green and cream, all staring anxiously at something in the distance out of the picture on the left. Exactly five men."
+   "prompt": "Close view from the waist up, under an open cloudy sky: {RULERS}, all five staring anxiously at something far away out of the picture on the left. Every one of them has a smooth, beardless, clean-shaven face and a plain gold band round his head. No turbans, no belts, no weapons. Exactly five men."
   },
   {
    "id": "D10a",
@@ -2980,7 +2983,7 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "Seen from in front on a road running straight toward us between open fields: {COWS}, walk toward us with raised heads, lowing, pulling {CART}, on which {ARK}, glints in the sun. {NODRIVER}. Medium view."
+   "prompt": "Seen from the front and a little to the left on a straight road between open fields: in the foreground {COWS}, walk toward us, their heads raised and their mouths open, lowing; directly behind them, joined to their yoke by a wooden pole, rolls {CART}, and on it stands {ARK}. The cows are in front of the cart, never beside it. {NODRIVER}. Medium view."
   },
   {
    "id": "D12c",
@@ -3012,7 +3015,7 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "{VALLEY}, seen from among the harvesters, whose backs are in the foreground: along the road between the wheat fields come {COWS}, pulling a small cart with solid wheels on which {ARK}, shines in the sun. {NODRIVER}. Wide view."
+   "prompt": "{VALLEY}, seen over the shoulders of three harvesters who stand in the wheat in the foreground with their backs to us, their raised hands empty: along the road between the wheat fields come {COWS}, pulling a small cart with solid wooden disc wheels on which {ARK}, shines in the sun. The harvesters hold nothing: no tools, no clubs, no boards. {NODRIVER}. Wide view."
   },
   {
    "id": "D14a",
@@ -3021,14 +3024,14 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "In a harvested field in {VALLEY}: {COWS}, stand still before {ROCK}, and behind them {CART}, carries {ARK}. {NODRIVER}. {NOPEOPLE}. Wide view."
+   "prompt": "In a harvested field in {VALLEY}: on the left stands {ROCK}, bare, with nothing on top of it. On the flat ground to the right of the rock stands {CART}, with its wheels on the stubble, and on the cart stands {ARK}; {COWS}, stand still in front of the cart beside the rock. The cart is on the ground and not on the rock. {NODRIVER}. {NOPEOPLE}. Wide view."
   },
   {
    "id": "D14b",
    "verses": "6:14",
    "tag": "T",
    "refs": [],
-   "prompt": "In a stubble field: two bearded Israelite men in brown tunics break up a small cart of pale fresh wood; one solid wooden wheel already lies flat on the ground beside a pile of split planks, and one man holds a plain bronze axe lowered at his side. {TWO}. {NOARK}. Medium view."
+   "prompt": "In a stubble field: two bearded Israelite men in brown tunics have broken up a small cart: on the ground lie split planks of pale fresh wood in a pile and two cart wheels, each a flat, solid round disc of joined planks like a round table top, with no spokes and no openings. One man lays a plank on the pile; the other holds a plain dull bronze axe lowered at his side. No other cart anywhere. {TWO}. {NOARK}. Medium view."
   },
   {
    "id": "D14c",
@@ -3069,7 +3072,7 @@
    "verses": "6:16",
    "tag": "T",
    "refs": [],
-   "prompt": "On a low ridge above the valley, against an evening sky: {RULERSB}, turn away and start back along the road toward the coastal plain, seen from behind; the last one, in the cream robe, looks back once over his shoulder. Wide view."
+   "prompt": "On a low ridge above the valley, against an evening sky: {RULERSB}, start back along the road toward the coastal plain. All five are seen only from behind and no face is visible. Exactly five men. Wide view."
   },
   {
    "id": "D17a",
@@ -3113,7 +3116,7 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "In a harvested field at dusk: seen from behind, a crowd of men of Beth-shemesh in brown and grey tunics press close round {ROCK}, on which stands {ARK}, and stretch out their hands to its golden lid, leaning over it with curious heads. The chest is closed. Medium view."
+   "prompt": "In a harvested field at dusk: {ARK}, stands on a low, flat rock no higher than a man's knee, and five men of Beth-shemesh in brown and grey tunics stand close behind and beside it, bending over it with curious, greedy faces, their hands laid on the edge of its golden lid as if to lift it; more men push up behind them to see. The lid is still closed. No tools, no jars. Medium view."
   },
   {
    "id": "D19b",
@@ -3704,7 +3707,7 @@
    "id": "V-B19c",
    "from": "B19c",
    "duration": 6,
-   "prompt": "Animate this painting. The old women wait and sway slightly with bowed heads. The door stays closed and the line of light keeps its size. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The waiting people sway slightly with bowed heads. The door stays closed and the line of light keeps its size. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B20a",
@@ -3806,7 +3809,7 @@
    "id": "V-C05a",
    "from": "C05a",
    "duration": 6,
-   "prompt": "Animate this painting. One man finishes a long, careful step over the threshold and puts his foot down on the floor beyond it. No foot ever touches the flat threshold stone. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The man finishes his long, careful step and stands on the floor beyond the slab. No foot ever touches the flat threshold stone. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C06a",
@@ -4058,7 +4061,7 @@
    "id": "V-D12a",
    "from": "D12a",
    "duration": 6,
-   "prompt": "Animate this painting. The two cows walk steadily to the right and the solid wheels turn slowly. The golden chest keeps its exact shape and stays level on the cart, and the two small golden figures on its lid stay motionless metal. No person appears. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two cows walk steadily forward in the direction they already face and the solid wheels turn slowly. The golden chest keeps its exact shape and stays level on the cart, and the two small golden figures on its lid stay motionless metal. No person appears. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-D12b",
@@ -4130,7 +4133,7 @@
    "id": "V-D16a",
    "from": "D16a",
    "duration": 6,
-   "prompt": "Animate this painting. The five men walk slowly away from us; the last one looks back and then follows. Exactly five people from beginning to end. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The five men walk slowly away from us and never turn round. Exactly five people from beginning to end. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-D17a",
@@ -4166,7 +4169,7 @@
    "id": "V-D19a",
    "from": "D19a",
    "duration": 6,
-   "prompt": "Animate this painting. The men lean closer with outstretched hands, their backs to us. The lid stays closed. The golden chest stays exactly as it is painted: it does not move, open, change shape or glow, and the two small golden figures on its lid stay motionless metal. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The men lean closer over the chest, their hands resting on the edge of the lid. The lid stays closed. The golden chest stays exactly as it is painted: it does not move, open, change shape or glow, and the two small golden figures on its lid stay motionless metal. Camera holds perfectly steady, no zoom. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-D19b",
@@ -4212,7 +4215,125 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-ARK": 1,
+  "REF-DAGON": 1,
+  "REF-BENJAMITE": 1,
+  "REF-PHINEHAS-WIFE": 1,
+  "A01b": 2,
+  "A03c": 3,
+  "A11b": 2,
+  "A20a": 3,
+  "A20b": 1,
+  "B01a": 1,
+  "B01b": 2,
+  "B01c": 1,
+  "B01d": 1,
+  "B02a": 3,
+  "B02b": 2,
+  "B02c": 2,
+  "B03a": 3,
+  "B03b": 1,
+  "B03c": 1,
+  "B03d": 3,
+  "B04a": 2,
+  "B04c": 1,
+  "B05a": 2,
+  "B05b": 3,
+  "B06a": 2,
+  "B06b": 1,
+  "B07a": 1,
+  "B07b": 3,
+  "B08a": 2,
+  "B08b": 2,
+  "B09a": 3,
+  "B09b": 2,
+  "B10a": 2,
+  "B10b": 3,
+  "B10c": 2,
+  "B11a": 2,
+  "B11b": 2,
+  "B12a": 1,
+  "B12b": 1,
+  "B13c": 3,
+  "B17a": 2,
+  "B18b": 3,
+  "B19a": 2,
+  "B19b": 3,
+  "B19c": 1,
+  "B20a": 1,
+  "B20b": 3,
+  "B21a": 2,
+  "B21b": 2,
+  "B22a": 2,
+  "C01a": 2,
+  "C01b": 2,
+  "C02a": 2,
+  "C02b": 1,
+  "C03a": 2,
+  "C03b": 2,
+  "C03c": 1,
+  "C06a": 2,
+  "C06b": 2,
+  "C07a": 3,
+  "C07b": 2,
+  "C08a": 1,
+  "C08b": 1,
+  "C08c": 1,
+  "C09a": 2,
+  "C09b": 2,
+  "C09c": 3,
+  "C10a": 3,
+  "C10b": 1,
+  "C11a": 1,
+  "C11b": 3,
+  "C11c": 1,
+  "C12a": 3,
+  "D01a": 2,
+  "D02a": 2,
+  "D02b": 2,
+  "D03a": 2,
+  "D03b": 3,
+  "D03c": 2,
+  "D04a": 1,
+  "D04b": 1,
+  "D04c": 2,
+  "D05a": 2,
+  "D05b": 3,
+  "D05c": 1,
+  "D06a": 3,
+  "D06b": 1,
+  "D07a": 1,
+  "D07b": 2,
+  "D08a": 2,
+  "D08b": 2,
+  "D08c": 2,
+  "D09a": 3,
+  "D09b": 2,
+  "D10a": 1,
+  "D11a": 3,
+  "D11b": 1,
+  "D12a": 1,
+  "D12c": 1,
+  "D13a": 1,
+  "D13b": 3,
+  "D14c": 2,
+  "D15a": 2,
+  "D15b": 3,
+  "D15c": 2,
+  "D17a": 1,
+  "D17b": 1,
+  "D18a": 1,
+  "D18b": 2,
+  "D18c": 2,
+  "D19b": 1,
+  "D19c": 2,
+  "D20a": 1,
+  "D20b": 2,
+  "D21a": 3,
+  "D21b": 3,
+  "D21c": 3
+ },
  "cues": {},
  "card_title": "The Ark Among the Philistines",
  "card_notes": [
