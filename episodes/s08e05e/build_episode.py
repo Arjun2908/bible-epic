@@ -149,7 +149,7 @@ S('E12a', "In a plain, spacious room of a farmhouse: {YSONRICH}, stands on the r
 S('E12b', "Close view on a wooden table: the old hands of a man in cream sleeves push one of two equal heaps of rough silver pieces across the table. {HANDS}. Exactly two hands and two heaps.",
   "The old hands rest beside the heap and draw back slowly. The silver does not move and does not spill. Exactly two hands.")
 S('E13a', "On the straight road that leads away from {HOMESTEAD}: {YSONRICH}, seen from behind, goes away with a laden brown donkey and does not look back; far behind at the gate, very small, stands his father. {TWO}. Wide view.",
-  "He walks slowly away from us and does not turn round. The small far figure at the gate stands still." + E2 + FROZEN)
+  "He takes one or two slow steps and stays the same size, fully in the picture; he does not look back. The house and the tiny figure behind him are a still painting." + E2 + FROZEN)
 S('E13b', "Night in a distant country: at a table in a lamplit hall {YSONRICH}, lifts a cup among six laughing men in bright foreign robes and pours out silver from a purse with the other hand. Everyone is fully dressed. Medium-wide view.",
   "The men lift their cups and lean toward him; he holds his cup up. The silver lies still. No mouth opens wide. No one new comes." + FROZEN)
 S('E14a', "Morning in the same hall: the table is bare, cups lie overturned, the lamps are out, and an empty leather purse lies open in the grey light. {NOPEOPLE}. Medium view.", STILL, 'D')
