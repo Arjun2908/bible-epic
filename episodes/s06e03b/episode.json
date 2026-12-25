@@ -62,7 +62,7 @@
   "ASSYR": "Assyrian soldiers, men with olive-brown skin and long, black, curled beards, in tall, pointed, cone-shaped bronze helmets, knee-length tunics of dark-red wool under shirts of small bronze scales, with long spears and big round bronze-faced shields; no plumes, no crests",
   "OFFIC": "two other high Assyrian officers in ankle-length fringed tunics of dark blue and ochre wool with long, curled, black hair and beards",
   "SHEB": "Shebnah the scribe, a short, stout, clean-dressed Judean man of about forty-five with a round face and a short black beard, in an ankle-length ochre robe with a small wooden writing case at his belt",
-  "JOAH": "Joah the recorder, a thin, stooping Judean man of about sixty with a sparse white beard, in an ankle-length grey robe",
+  "JOAH": "Joah the keeper of the royal records, a thin, stooping Judean man of about sixty with a sparse white beard, in an ankle-length grey robe",
   "WALLJ": "the high, thick city wall of Jerusalem of rough, pale golden limestone blocks with a walkway on top; no round towers, no arches",
   "WALLBG": "Behind there is only the rough, pale limestone of a city wall, out of focus",
   "AQUED": "a long, shallow stone water channel beside a road of trodden earth, in a dry valley under the high city wall of Jerusalem",
@@ -1000,6 +1000,14 @@
    "prompt": "In {THRONEJ}: {HEZEKIAH}, sits for the first time on the simple cedar seat, very upright and serious; {JUDP}, about ten of them, bow before him. {NOHALO}. Medium-wide view."
   },
   {
+   "id": "A02b",
+   "tag": "I",
+   "refs": [
+    "HEZEKIAH"
+   ],
+   "prompt": "An old Judean queen mother of about fifty in a dark-blue dress and a cream head shawl lays both hands gently on the head of {HEZEKIAH}, who kneels before her. {TWO}. {HALLBG}. Medium view."
+  },
+  {
    "id": "A03a",
    "tag": "T",
    "refs": [
@@ -1068,6 +1076,12 @@
    "prompt": "Close view of {HEZEKIAH}, speaking with great earnestness, one hand on his heart. {ONE}. {NOHALO}. Behind him only a plain pale stone wall, out of focus."
   },
   {
+   "id": "B05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: dust and cobwebs lie thick on a tall golden lampstand with seven branches, whose lamps are all dark. {NOPEOPLE}. {NOWRITE}. Dim light from the side."
+  },
+  {
    "id": "B10a",
    "tag": "T",
    "refs": [],
@@ -1118,6 +1132,12 @@
    "tag": "T",
    "refs": [],
    "prompt": "In a village street of the north a young courier in a short brown tunic stands with an open letter, whose writing is not seen, before a crowd of {JUDP}, who laugh at him and point their fingers. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C10b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three laughing, scornful faces of village men of the north, one spreading his hands mockingly. {THREE}: three men. A stone house wall behind, out of focus."
   },
   {
    "id": "C11a",
@@ -1210,6 +1230,12 @@
    "prompt": "Two craftsmen in brown tunics on a wooden scaffold pry thin gold plates with bronze chisels from a huge, tall double door; bare dark wood shows beneath. {HEZEKIAH}, stands below with bowed head, his hand on the doorpost. {THREE}: three men. {NOWRITE}. Medium-wide view."
   },
   {
+   "id": "D16b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long train of loaded donkeys with leather sacks, led by men of Judah with bowed heads, goes away from {JERU}, down a road toward the southwest, guarded by {ASSYR}. {NOWRITE}. Wide view."
+  },
+  {
    "id": "E02a",
    "tag": "T",
    "refs": [
@@ -1298,7 +1324,7 @@
    "refs": [
     "ELIAKIM"
    ],
-   "prompt": "Out of a small gate in the city wall come {ELIAKIM}, in the middle, on the left {SHEB}, and on the right {JOAH}. {THREE}: three men. {GRAVE}. Medium-wide view."
+   "prompt": "Out of a small gate in the city wall come {ELIAKIM}, in the middle, on the left {SHEB}, and on the right {JOAH}. {THREE}: three men, all with empty hands. No musical instrument. {GRAVE}: all three are pale and tense. Medium-wide view."
   },
   {
    "id": "F19a",
@@ -1324,10 +1350,22 @@
    "prompt": "Close view: a man's hand leans on a staff of split, splintered reed; the reed has broken and its sharp ends stand against the palm. {HANDS}: exactly one hand. {NOBLOOD}. Dry ground behind."
   },
   {
+   "id": "F21b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "An Egyptian king with a smooth, bored, clean-shaven face, a plain blue-and-white striped head cloth and a white linen robe sits far away in a dim hall and looks aside. {ONE}. {NOWRITE}. Medium view."
+  },
+  {
    "id": "F22a",
    "tag": "T",
    "refs": [],
    "prompt": "On a green hilltop lies a destroyed shrine: a low stone platform torn apart, all its standing stones overthrown and broken in pieces on the grass, and a long, dead wooden pole lying flat on the ground, sawn in two. Nothing stands upright any more. Behind, small and far away, the pale temple of Jerusalem on its hill. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "F22b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {TCOURT}, a great crowd of {JUDP}, bows down before one single, large, square bronze altar with a quiet fire. {NOWRITE}. Wide view."
   },
   {
    "id": "F23a",
@@ -1375,6 +1413,12 @@
    "prompt": "Close view of {RABSH}, throwing back his head in a scornful laugh. {ONE}. {WALLBG}."
   },
   {
+   "id": "G27b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of hungry, frightened faces of {JUDP}, looking down over the edge of a stone wall: an old woman, a thin man and a girl of ten. {THREE}. {GRAVE}. Open sky behind."
+  },
+  {
    "id": "G28a",
    "tag": "T",
    "refs": [
@@ -1401,10 +1445,22 @@
    "prompt": "In warm evening light a man of Judah sits with his wife and two small children under his own vine beside a fig tree and a stone well, and eats grapes. {FOUR}. Medium-wide view."
   },
   {
+   "id": "G31b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: clear water is drawn up in a leather bucket out of a stone cistern in evening light, figs and grapes on its edge. {HANDS}: exactly two hands."
+  },
+  {
    "id": "G32a",
    "tag": "T",
    "refs": [],
    "prompt": "Under a grey sky a long line of captives, {JUDP}, with bundles walks away from their land along an endless road, guarded by {ASSYR}. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "G32b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A strange, wide, flat land with broad rivers, endless fields of ripe grain, vineyards and olive trees in golden light. Very wide view."
   },
   {
    "id": "G33a",
@@ -1462,6 +1518,12 @@
    "from": "A02a",
    "duration": 6,
    "prompt": "Animate this painting. The young king sits still and breathes in deeply; the others stay bowed. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. Her hands rest on his head and stay there; he kneels still. Their lips stay closed. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A03a",
@@ -1554,6 +1616,12 @@
    "prompt": "Animate this painting. The people laugh; the courier stands still and lowers the letter. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-C10b",
+   "from": "C10b",
+   "duration": 6,
+   "prompt": "Animate this painting. They laugh; one shakes his head slowly. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-C11a",
    "from": "C11a",
    "duration": 6,
@@ -1624,6 +1692,12 @@
    "from": "D16a",
    "duration": 6,
    "prompt": "Animate this painting. The craftsmen work slowly; the king below stands still with bowed head. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D16b",
+   "from": "D16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The donkeys walk slowly on in the direction they already face. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-E02a",
@@ -1716,6 +1790,18 @@
    "prompt": "Animate this painting. The reed bends a little further; the hand lets go of it. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-F21b",
+   "from": "F21b",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits still and slowly turns his eyes away. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F22b",
+   "from": "F22b",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd stays bowed; the smoke rises quietly. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-F23a",
    "from": "F23a",
    "duration": 6,
@@ -1746,6 +1832,12 @@
    "prompt": "Animate this painting. The men on the wall do not move; they look down. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-G27b",
+   "from": "G27b",
+   "duration": 6,
+   "prompt": "Animate this painting. They look down and do not move; the woman draws the girl closer. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-G28a",
    "from": "G28a",
    "duration": 6,
@@ -1770,10 +1862,22 @@
    "prompt": "Animate this painting. The children eat grapes; the father leans back. Everyone keeps his place. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-G31b",
+   "from": "G31b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands lift the full bucket a little higher; the water stays in it. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-G32a",
    "from": "G32a",
    "duration": 6,
    "prompt": "Animate this painting. The line walks slowly on in the direction it already faces. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G32b",
+   "from": "G32b",
+   "duration": 6,
+   "prompt": "Animate this painting. The ripe grain moves slowly in the wind. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-G35a",
@@ -1847,7 +1951,20 @@
   "G33a": 1,
   "G34a": 1,
   "G36a": 1,
-  "G36b": 1
+  "G36b": 1,
+  "REF-HEZEKIAH": 2,
+  "F22a": 2,
+  "D13c": 1,
+  "D14b": 1,
+  "F17b": 2,
+  "F19a": 2,
+  "F20a": 2,
+  "F24a": 1,
+  "F25a": 1,
+  "G26a": 1,
+  "G27a": 1,
+  "G28a": 2,
+  "G35a": 1
  },
  "cues": {},
  "card_title": "In Whom Are You Trusting?",
