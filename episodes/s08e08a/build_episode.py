@@ -2,6 +2,7 @@
 """Builds episodes/s08e08a/episode.json (Matthew 28:1-10; John 20:1-18; Matthew 28:11-15; Luke 24:13-24). Run from the repo root."""
 import sys; sys.path.insert(0, 'pipeline')
 from author import *
+import author
 ID = 's08e08a'; a = L('s08e01a'); b = L('s08e02b'); s7 = L('s08e07a'); s7d = L('s08e07d'); s6 = L('s08e06a')
 C = {'JESUS': a['characters']['JESUS'], 'PETER': b['characters']['PETER'], 'CAIAPHAS': s6['characters']['CAIAPHAS']}
 C['MAGD'] = {"name": "Mary Magdalene", "ref": "refs/REF-MARY-MAGDALENE.jpg", "voice": "af_sarah",
@@ -31,6 +32,8 @@ VO = {"JS": b['voices']['JS'], "AN": "am_michael -1", "MM": "af_sarah", "CP": "b
 SP = {**{('MAT', 28, v): 'AN' for v in (5, 6, 7)}, ('MAT', 28, 9): 'JS', ('MAT', 28, 10): 'JS', ('MAT', 28, 13): 'CP', ('MAT', 28, 14): 'CP', ('JHN', 20, 2): 'MM', ('JHN', 20, 13): ['AN', 'MM'], ('JHN', 20, 15): ['JS', 'JS', 'MM'],
       ('JHN', 20, 16): ['JS', 'MM', 'N'], ('JHN', 20, 17): 'JS', ('JHN', 20, 18): 'MM', ('LUK', 24, 17): 'JS', ('LUK', 24, 18): 'CL', ('LUK', 24, 19): ['JS', 'CL'], **{('LUK', 24, v): 'CL' for v in range(20, 25)}}
 beats([('MAT', 28, 1, 10), ('JHN', 20, 1, 18), ('MAT', 28, 11, 15), ('LUK', 24, 13, 24)], SP)
+for x in author._beats:      # the evangelist's aside is one sentence of the narrator: (which means “Teacher”).
+    if x['id'] == 'bjhn20_16': x['segs'] = x['segs'][:-3] + [{"sp": "N", "text": "(which means “Teacher”)."}]
 KEEP = " Everything else in the picture is a still painting and stays exactly as it is painted, the sky too."
 CS = "Character reference sheet of {%s}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, with empty hands. {SHEETBG}."
 REF('REF-MARY-MAGDALENE', CS % 'MAGD'); REF('REF-CLEOPAS', CS % 'CLEO'); REF('REF-EMMAUS-COMPANION', CS % 'COMP')
