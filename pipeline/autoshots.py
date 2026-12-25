@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); END = 6.5
 path = sys.argv[1]; ep = json.load(open(path, encoding='utf-8')); D = os.path.dirname(os.path.abspath(path))
 tl = json.load(open(os.path.join(ROOT, 'out', ep['id'], 'narr', 'timeline.json'))); lay = json.load(open(D + '/layout.json'))
 PAINT = art_mode.mode(ep['id']) == 'paintings'; MAX = lay.get('max', 6.0 if PAINT else 8.0)
-MOVES = [('slow push-in', 'pan'), ('pan left', 'pull back'), ('pull back', 'eyes'), ('pan', 'slow push-in'), ('slow push-in', 'pan left'), ('crop', 'pull back'), ('pan left', 'slow push-in'), ('pull back', 'pan')]      # paintings units: the camera carries the picture, so no two pictures in a row move alike
+MOVES = [('slow push-in', 'pan'), ('pan left', 'pull back'), ('pull back', 'slow push-in'), ('pan', 'slow push-in'), ('slow push-in', 'pan left'), ('crop', 'pull back'), ('pan left', 'slow push-in'), ('pull back', 'pan')]      # paintings units: the camera carries the picture, so no two pictures in a row move alike
 order = [b['id'] for b in tl['beats']]; under = {b: [] for b in order}
 for s in ep['stills']:
     i = s['id']

@@ -110,11 +110,11 @@ def rect_frame(im, cx, cy, zoom):
 
 def move_for(motion, use):
     """(cx0, cy0, z0) -> (cx1, cy1, z1) from the shot's motion words; `use` varies repeat uses of the same art."""
-    m = motion.lower(); a = [0.5, 0.5, 1.03]; b = [0.5, 0.5, 1.13]
-    if 'pull back' in m: a, b = [0.5, 0.5, 1.22], [0.5, 0.5, 1.03]
+    m = motion.lower(); a = [0.5, 0.5, 1.03]; b = [0.5, 0.47, 1.13]      # every close-in view sits a little high: heads near the top edge must stay whole
+    if 'pull back' in m: a, b = [0.5, 0.45, 1.22], [0.5, 0.5, 1.03]
     if 'tilt up' in m: a, b = [0.5, 0.66, 1.22], [0.5, 0.36, 1.22]
     if 'tilt down' in m: a, b = [0.5, 0.36, 1.2], [0.5, 0.62, 1.2]
-    if 'pan' in m: a, b = [0.34, 0.5, 1.3], [0.66, 0.5, 1.3]
+    if 'pan' in m: a, b = [0.36, 0.41, 1.25], [0.64, 0.41, 1.25]
     if 'pan left' in m: a, b = b, a
     if 'crop' in m:
         a[1] = b[1] = 0.0; a[2], b[2] = 1.16, 1.27      # closer, held at the top edge and centred: the old off-centre crop cut off heads and the second person of a pair (cy 0 is clipped to the top of the picture)
