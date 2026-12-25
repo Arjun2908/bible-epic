@@ -151,7 +151,7 @@ M('F09a', "Grey morning on the plain beside the camp: long rows of low, fresh ea
 M('F11a', "{PHINEHAS}, kneels with lowered head before {TENTM}, his empty hands open on his knees, in a soft, white-golden brightness from the upper left; {MOSES}, stands behind him, one hand lifted in blessing. {TWO}. {FORMLESS}. {NOHALO}. Medium view.", "The young man kneels still; Moses speaks quietly, his hand still. The brightness stays exactly as it is painted.", 2)
 
 # ===== G: chapter 26, the new generation
-M('G01a', "{MOSES}, and {ELEAZAR_H}, stand side by side before {TENTM}, and speak to a half circle of twelve {LEADERS}. {CAMPBG}. Wide view.", "Moses speaks with one lifted hand; all the others stand still and listen.")
+M('G01a', "{MOSES}, and {ELEAZAR_H}, stand side by side before {TENTM}, and speak to a half circle of twelve {LEADERS}. {CAMPBG}. Wide view.", "")
 M('G02a', "Long, straight rows of young {MEN}, stand on a green plain before low tents, and {LEADERS}, go along the rows and count them with outstretched hands. Wide view.", "The young men stand still in their rows; one leader slowly points from one man to the next.")
 M('G02b', "Close view: an old man's hand lays one small pebble after another into a big, almost full clay bowl of pebbles. {HANDS}: exactly one hand.", "The hand lays one pebble into the bowl and rests on its edge.", 0, 'I')
 M('G51a', "An immense multitude of young {MEN}, stands shoulder to shoulder, tribe by tribe, on {PLAINM}, to the horizon, in golden evening light. {NOWRITE}, no banners. Very wide view from a height.", "")
