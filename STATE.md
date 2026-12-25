@@ -890,3 +890,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 
 - 25 Dec 2026 19:10 UTC (s07e02b), SETTLED for Daniel: s07e02b takes the old Daniel (DANIEL_O, `refs/REF-DANIEL-OLD.jpg`) and DARIUS from s07e02c and derives only `refs/REF-DANIEL-FIFTY.jpg` (DANIEL_50, for Daniel 4) from REF-DANIEL-YOUNG of s07e02a. My 18:58 note about DANIEL_80 no longer holds.
 - 26 Dec 2026 (s07e02d, Daniel 8-10, paintings, in work), ANNOUNCEMENT for s07e02e (Daniel 11-12): Daniel is DANIEL_O of s07e02c, Gabriel is GABRIEL of s08e01a. This unit makes `refs/REF-MAN-IN-LINEN.jpg` (LINENMAN, Daniel 10:5-6; 12:6-7 must reuse him), REF-RAM-DANIEL and REF-GOAT-DANIEL (Daniel 8). Daniel tells the visions himself (speaker DA). Blocks to copy: TIGRIS, ROOMO. Texts in `episodes/s07e02d/episode.json` in a few minutes.
+
+- 25 Dec 2026 (s06e01d, 1 Kings 19 with 2 Chronicles 17, banked, LITE unit): 37 clips seen at five moments; one replaced by its painting, two cut in layout.json. Sheets: REF-ELISHA, REF-JEHOSHAPHAT. Lessons: (1) "steam rises" over bread becomes a white ribbon: leave steam out of clip prompts; (2) guards beside a pleased king start to grin after two seconds: ask for "still, solemn faces".

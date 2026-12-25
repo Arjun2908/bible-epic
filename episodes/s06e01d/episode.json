@@ -1173,7 +1173,8 @@
    "id": "V-A06a",
    "from": "A06a",
    "duration": 6,
-   "prompt": "Animate this painting. The coals glow quietly; a very thin thread of steam rises from the bread. No person appears. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The coals glow quietly; a very thin thread of steam rises from the bread. No person appears. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 0.1
   },
   {
    "id": "V-A06b",
@@ -1263,7 +1264,8 @@
    "id": "V-A20a",
    "from": "A20a",
    "duration": 6,
-   "prompt": "Animate this painting. The younger man runs on toward the older one. Exactly two people from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The younger man runs on toward the older one. Exactly two people from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 3
   },
   {
    "id": "V-A20b",
@@ -1299,7 +1301,8 @@
    "id": "V-B01b",
    "from": "B01b",
    "duration": 6,
-   "prompt": "Animate this painting. The three hold still. All lips stay closed; nobody smiles. Exactly three people from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The three hold still. All lips stay closed; nobody smiles. Exactly three people from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 1.5
   },
   {
    "id": "V-B03a",
@@ -1332,7 +1335,484 @@
    "prompt": "Animate this painting. He stands still; the light stays as it is painted. Exactly one person from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 4.76,
+   "art": "A01a",
+   "action": "In PALACE, AHAB, still wet from rain, a dark cloak over his arm, stands on the left and re",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 4.76,
+   "t1": 9.53,
+   "art": "A01b",
+   "action": "Close view of JEZEBEL, listening, her eyes narrowing with cold fury. ONE. PALBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 9.53,
+   "t1": 15.61,
+   "art": "A02a",
+   "action": "JEZEBEL, has risen and speaks with one lifted hand to a messenger in a short brown tunic, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 15.61,
+   "t1": 21.68,
+   "art": "A02b",
+   "action": "Dusk. A messenger in a short brown tunic stands before ELIJAH, under a city wall and has d",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 21.68,
+   "t1": 26.02,
+   "art": "A03a",
+   "action": "Night. ELIJAH, runs with SERVANT, along a dark country road, his shaggy mantle flying, loo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 26.02,
+   "t1": 30.35,
+   "art": "A03b",
+   "action": "Morning at the edge of a small desert town of flat mud-brick houses. ELIJAH, lays his hand",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 30.35,
+   "t1": 35.91,
+   "art": "A04a",
+   "action": "ELIJAH, tiny, alone, seen from behind, walks away from us into WASTE. ONE. Glaring light. ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 35.91,
+   "t1": 41.48,
+   "art": "A04b",
+   "action": "ELIJAH, has sunk down in the thin shade of BROOM, in WASTE, his back bent, his forehead on",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 41.48,
+   "t1": 47.04,
+   "art": "A04c",
+   "action": "Close view of ELIJAH, exhausted, his cracked lips half open, his eyes empty, speaking up t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 47.04,
+   "t1": 51.51,
+   "art": "A05a",
+   "action": "ELIJAH, lies on his side on the ground under BROOM, asleep, wrapped in his shaggy mantle. ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 51.51,
+   "t1": 55.98,
+   "art": "A05b",
+   "action": "Dawn. Under BROOM, ANGELB, bends down over ELIJAH, who lies on the ground asleep, and touc",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 55.98,
+   "t1": 61.68,
+   "art": "A06a",
+   "action": "Close view: CAKE, on the bare, stony ground in soft morning light. NOPEOPLE. No basket, no",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 61.68,
+   "t1": 67.38,
+   "art": "A06b",
+   "action": "ELIJAH, sits on the ground beside a few hot coals and eats a piece of flat bread, a clay j",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 67.38,
+   "t1": 72.42,
+   "art": "A07a",
+   "action": "ANGELB, kneels beside ELIJAH, who has raised himself on one elbow, and points with one han",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 72.42,
+   "t1": 76.55,
+   "art": "A07a",
+   "action": "ANGELB, kneels beside ELIJAH, who has raised himself on one elbow, and points with one han",
+   "motion": "pull back"
+  },
+  {
+   "t0": 76.55,
+   "t1": 80.32,
+   "art": "A08a",
+   "action": "ELIJAH, stands upright again in the first sun, wipes his mouth with the back of his hand a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 80.32,
+   "t1": 84.08,
+   "art": "A08b",
+   "action": "ELIJAH, walks alone with a plain, straight staff over endless, bare ridges at night under ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 84.08,
+   "t1": 87.85,
+   "art": "A08c",
+   "action": "HOREB. At its foot, tiny, stands one single man with a staff and looks up. ONE. Evening li",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 87.85,
+   "t1": 92.96,
+   "art": "A09a",
+   "action": "ELIJAH, climbs with his last strength up to CAVEM, at nightfall, seen from behind. ONE. Wi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 92.96,
+   "t1": 98.07,
+   "art": "A09b",
+   "action": "Inside a dark cave ELIJAH, sits against the rock wall and suddenly lifts his head, listeni",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 98.07,
+   "t1": 103.31,
+   "art": "A10a",
+   "action": "Close view of ELIJAH, speaking with passion and bitterness into the darkness, one fist on ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 103.31,
+   "t1": 108.55,
+   "art": "A10b",
+   "action": "Painted as a memory: a plain altar of rough field stones lies torn down on a hilltop, its ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 108.55,
+   "t1": 113.79,
+   "art": "A10c",
+   "action": "ELIJAH, sits small and alone in the middle of a huge, dark, empty cave. ONE. NOHALO. Wide ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 113.79,
+   "t1": 119.44,
+   "art": "A11a",
+   "action": "The camera stands deep inside a dark cave and looks out: ELIJAH, seen from behind as a dar",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 119.44,
+   "t1": 125.09,
+   "art": "A11b",
+   "action": "EMPTY. A mighty storm tears over HOREB; great blocks of rock split off and crash down the ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 125.09,
+   "t1": 130.75,
+   "art": "A11c",
+   "action": "Close view: a massive wall of granite bursts apart in a jagged crack, splinters of stone f",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 130.75,
+   "t1": 136.4,
+   "art": "A11d",
+   "action": "EMPTY. An earthquake: the whole, bare mountainside heaves, deep, black clefts run through ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 136.4,
+   "t1": 139.4,
+   "art": "A12a",
+   "action": "EMPTY. A wall of fire sweeps over the bare, dark ridges of HOREB, against a black sky. Ver",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 139.4,
+   "t1": 142.41,
+   "art": "A12b",
+   "action": "ELIJAH, crouches at the back of a cave, his arm before his face, in the red glow of a grea",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 142.41,
+   "t1": 145.41,
+   "art": "A12c",
+   "action": "EMPTY. After the storm: complete silence. The bare mountain lies in clear, soft, silver-gr",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 145.41,
+   "t1": 151.92,
+   "art": "A13a",
+   "action": "Close view of ELIJAH, who lifts his head and listens to something very soft, awe and tremb",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 151.92,
+   "t1": 158.43,
+   "art": "A13b",
+   "action": "ELIJAH, stands at CAVEM, and has drawn his shaggy, blackish-brown goat-hair mantle over hi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 158.43,
+   "t1": 166.29,
+   "art": "A14a",
+   "action": "Close view of the hands of an old man, who holds a shaggy, dark goat-hair cloak closed bef",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 166.29,
+   "t1": 174.15,
+   "art": "A14b",
+   "action": "ELIJAH, on his knees at the edge of a high, bare cliff, his mantle over his head, speaks i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 174.15,
+   "t1": 180.23,
+   "art": "A15a",
+   "action": "ELIJAH, upright now, his face uncovered, stands before the cave and listens, attentive and",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 180.23,
+   "t1": 186.31,
+   "art": "A15b",
+   "action": "Seen from high above: a long, lonely road runs from red mountains north through desert and",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 186.31,
+   "t1": 192.25,
+   "art": "A16a",
+   "action": "Painted as something that has not yet happened, in soft, pale light: a hard-faced Aramean ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 192.25,
+   "t1": 197.11,
+   "art": "A16a",
+   "action": "Painted as something that has not yet happened, in soft, pale light: a hard-faced Aramean ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 197.11,
+   "t1": 202.4,
+   "art": "A17a",
+   "action": "A short, plain, ancient bronze sword lies on a flat, grey stone under a dark red evening s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 202.4,
+   "t1": 206.73,
+   "art": "A17a",
+   "action": "A short, plain, ancient bronze sword lies on a flat, grey stone under a dark red evening s",
+   "motion": "pull back"
+  },
+  {
+   "t0": 206.73,
+   "t1": 211.53,
+   "art": "A18a",
+   "action": "At dawn many ISR, men and women, old and young, stand upright, scattered over a wide hills",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 211.53,
+   "t1": 216.34,
+   "art": "A18b",
+   "action": "In a dim, simple room an old Israelite couple stand side by side with folded hands, their ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 216.34,
+   "t1": 220.99,
+   "art": "A19a",
+   "action": "Seen from a hill: FIELD. Twelve pairs of reddish-brown oxen, one pair behind another in on",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 220.99,
+   "t1": 225.63,
+   "art": "A19b",
+   "action": "ELISHA, walks behind TEAM, both hands on the plough handle, sweat on his forehead. ONE. FI",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 225.63,
+   "t1": 230.28,
+   "art": "A19c",
+   "action": "ELIJAH, in his brown tunic, strides past ELISHA, and throws his shaggy, dark goat-hair man",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 230.28,
+   "t1": 235.53,
+   "art": "A20a",
+   "action": "ELISHA, a shaggy, dark goat-hair mantle in his arms, runs over the furrows after ELIJAH, w",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 235.53,
+   "t1": 240.79,
+   "art": "A20b",
+   "action": "ELISHA, out of breath, speaks to ELIJAH, who has stopped and looks at him over his shoulde",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 240.79,
+   "t1": 246.04,
+   "art": "A20c",
+   "action": "Close view of ELIJAH, looking at someone with stern kindness, his lips just parted. ONE. H",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 246.04,
+   "t1": 252.03,
+   "art": "A21a",
+   "action": "ELISHA, breaks up a wooden yoke and plough beside a bright fire on the field, on which a l",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 252.03,
+   "t1": 258.02,
+   "art": "A21b",
+   "action": "ELISHA, hands out steaming bowls to ISR, farm people, who sit on the edge of a field in th",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 258.02,
+   "t1": 264.01,
+   "art": "A21c",
+   "action": "Evening. ELIJAH, walks ahead on a hill road, a plain straight staff in his hand, and ELISH",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 264.01,
+   "t1": 267.67,
+   "art": "B01a",
+   "action": "JERUSW, in clear morning sun, seen from a hill. NOPEOPLE. Very wide view.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 267.67,
+   "t1": 271.34,
+   "art": "B01b",
+   "action": "In HALLJ, JEHOSH, sits on a plain cedar throne, two JUDAH, beside him, and looks ahead, yo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 271.34,
+   "t1": 276.47,
+   "art": "B03a",
+   "action": "JEHOSH, kneels alone in a quiet, plain stone chamber in early light, his circlet laid on t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 276.47,
+   "t1": 280.67,
+   "art": "B03a",
+   "action": "JEHOSH, kneels alone in a quiet, plain stone chamber in early light, his circlet laid on t",
+   "motion": "pull back"
+  },
+  {
+   "t0": 280.67,
+   "t1": 286.0,
+   "art": "B05a",
+   "action": "A long line of ISR, brings baskets of grain, jars and sheep up a road toward the open gate",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 286.0,
+   "t1": 290.37,
+   "art": "B05a",
+   "action": "A long line of ISR, brings baskets of grain, jars and sheep up a road toward the open gate",
+   "motion": "pull back"
+  },
+  {
+   "t0": 290.37,
+   "t1": 295.51,
+   "art": "B06a",
+   "action": "On a wooded hilltop workmen of Judah pull down POLE, with ropes; it leans, half fallen; JE",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 295.51,
+   "t1": 299.71,
+   "art": "B06a",
+   "action": "On a wooded hilltop workmen of Judah pull down POLE, with ropes; it leans, half fallen; JE",
+   "motion": "pull back"
+  },
+  {
+   "t0": 299.71,
+   "t1": 304.68,
+   "art": "B09a",
+   "action": "In a village square under a fig tree OFFIC, sit in a half circle and hold up an open leath",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 304.68,
+   "t1": 309.66,
+   "art": "B09b",
+   "action": "Close view of a boy of about eight and his grandfather, side by side, listening with open,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 309.66,
+   "t1": 315.29,
+   "art": "B10a",
+   "action": "A strong, quiet fortress town of pale stone on a hill at evening, its gate standing open, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 315.29,
+   "t1": 319.9,
+   "art": "B10a",
+   "action": "A strong, quiet fortress town of pale stone on a hill at evening, its gate standing open, ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 319.9,
+   "t1": 327.04,
+   "art": "B11a",
+   "action": "In HALLJ, clean-shaven Philistine envoys in striped linen and bearded Arab herdsmen in lon",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 327.04,
+   "t1": 334.18,
+   "art": "B11b",
+   "action": "Endless flocks of white rams and black goats fill a wide valley and stream along a road be",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 334.18,
+   "t1": 338.76,
+   "art": "B12a",
+   "action": "Workmen build a high wall of pale stone blocks round a hill town, with wooden scaffolding ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 338.76,
+   "t1": 343.35,
+   "art": "B12b",
+   "action": "JEHOSH, stands on the top of a city wall, seen from behind, and looks out over GOODLAND, i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 343.35,
+   "t1": 349.85,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "REF-ELISHA": 1,
   "REF-JEHOSHAPHAT": 1,
@@ -1397,7 +1877,18 @@
   "A19a": 2,
   "B11a": 1
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   9.53,
+   41.48
+  ],
+  "swell": [
+   145.41,
+   151.92
+  ],
+  "strike": 119.44,
+  "resolve": 258.02
+ },
  "card_title": "A Still, Small Voice",
  "card_notes": [
   "Every spoken word is Scripture: 1 Kings 19 and verses of 2 Chronicles 17.",
