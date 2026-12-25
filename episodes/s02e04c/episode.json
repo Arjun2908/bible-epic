@@ -12,6 +12,12 @@
    "voice": "am_adam 1",
    "desc": "Joseph, a handsome, well-built youth of seventeen with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing a plain knee-length short-sleeved tunic of undyed cream wool with a narrow brown cloth belt, and simple leather sandals"
   },
+  "JOSEPH_S": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-SERVANT.jpg",
+   "voice": "am_adam 1",
+   "desc": "Joseph, a handsome, well-built young man in his early twenties with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing a knee-length short-sleeved tunic of plain white linen with a dark-blue woven belt, and simple leather sandals"
+  },
   "JOSEPH_P": {
    "name": "Joseph",
    "ref": "refs/REF-JOSEPH-PRISON.jpg",
@@ -22,13 +28,13 @@
    "name": "Joseph",
    "ref": "refs/REF-JOSEPH-COURT.jpg",
    "voice": "am_adam 1",
-   "desc": "Joseph, a handsome, well-built man of thirty with warm brown skin, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, a freshly shaved, completely smooth, beardless face, and short, neatly trimmed curly black hair that leaves his ears uncovered, wearing a clean knee-length short-sleeved tunic of plain white linen with a plain white linen belt, and simple leather sandals"
+   "desc": "Joseph, a handsome, well-built, broad-shouldered grown man of thirty with a firm jaw with warm brown skin, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, a freshly shaved, completely smooth, beardless face, and short, neatly trimmed curly black hair that leaves his ears uncovered, wearing a clean knee-length short-sleeved tunic of plain white linen with a plain white linen belt, and simple leather sandals"
   },
   "JOSEPH_V": {
    "name": "Joseph",
    "ref": "refs/REF-JOSEPH-VIZIER.jpg",
    "voice": "am_adam 1",
-   "desc": "Joseph, a handsome, well-built man of thirty with warm brown skin, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, a completely smooth, beardless face, and short, neatly trimmed curly black hair that leaves his ears uncovered, bareheaded, wearing an ankle-length short-sleeved robe of fine pleated white linen with a broad sash of deep blue and gold, a heavy gold chain of large round links around his neck that hangs to the middle of his chest, a gold signet ring on his right hand, and fine leather sandals"
+   "desc": "Joseph, a handsome, well-built, broad-shouldered grown man of thirty with a firm jaw with warm brown skin, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, a completely smooth, beardless face, and short, neatly trimmed curly black hair that leaves his ears uncovered, bareheaded, wearing a long, ankle-length short-sleeved robe of fine pleated white linen that hides his knees and shins and reaches down to his ankles, with a broad sash of deep blue and gold, a heavy gold chain of large round links around his neck that hangs to the middle of his chest, a gold signet ring on his right hand, and fine leather sandals"
   },
   "PHARAOH": {
    "name": "Pharaoh",
@@ -1136,18 +1142,18 @@
    "verses": "ref",
    "tag": "REF",
    "refs": [
-    "JOSEPH"
+    "JOSEPH_S"
    ],
-   "prompt": "Character reference sheet of {JOSEPH_K}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same person as in the attached portrait thirteen years older, a grown man of thirty with the same face and eyes; his chin, lips and cheeks are freshly shaved and completely smooth, with no beard, no stubble and no moustache, and his curly black hair is cut short. He is clean and healthy."
+   "prompt": "Character reference sheet of {JOSEPH_K}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same man as in the attached portrait about eight years older: a mature man of thirty, not a boy and not a teenager, with the same eyes, nose and hair but a stronger jaw, a broader neck and shoulders and faint lines at the corners of his eyes; his chin, lips and cheeks are freshly shaved and completely smooth, with no beard, no stubble and no moustache, and his curly black hair is cut short. He is clean and healthy."
   },
   {
    "id": "REF-JOSEPH-VIZIER",
    "verses": "ref",
    "tag": "REF",
    "refs": [
-    "JOSEPH"
+    "JOSEPH_S"
    ],
-   "prompt": "Character reference sheet of {JOSEPH_V}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same person as in the attached portrait thirteen years older, a grown man of thirty with the same face and eyes; his chin, lips and cheeks are completely smooth, with no beard, no stubble and no moustache, and his curly black hair is cut short. He wears no headcloth, no crown, no wig and no cobra: his head is bare."
+   "prompt": "Character reference sheet of {JOSEPH_V}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same man as in the attached portrait about eight years older: a mature man of thirty, not a boy and not a teenager, with the same eyes, nose and hair but a stronger jaw, a broader neck and shoulders and faint lines at the corners of his eyes; his chin, lips and cheeks are completely smooth, with no beard, no stubble and no moustache, and his curly black hair is cut short. In the full-body view his long white robe falls all the way to his ankles, so that only his feet show below the hem. He wears no headcloth, no crown, no wig and no cobra: his head is bare."
   },
   {
    "id": "REF-ASENATH",
@@ -2668,7 +2674,9 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-ASENATH": 3
+ },
  "cues": {},
  "card_title": "Set over Egypt",
  "card_notes": [
@@ -2678,7 +2686,7 @@
  "notes": [
   "Text: Genesis 41:1-57 in full, no verses skipped or abridged (57 verses, one beat per verse). Speakers: N narrator, P Pharaoh (41:15, 17-24, 38-41, 44, 55), C the chief cupbearer (41:9-13), J Joseph (41:16, 25-36, 51-52), X the men calling out before the chariot (41:43, 'Bow the knee!'). Every verse was read in the local BSB snapshot; no slips found.",
   "Still tags: T = from the text, I = inferred, D = dramatized, REF = character reference sheet (not used in the film, no clip). Still 'verses' are chapter:verse; clips are V-<still id>.",
-  "Faces: Pharaoh, the chief cupbearer and the bearded Joseph of the prison use the sheets and description text of s02e04b word for word (REF-PHARAOH-JOSEPH, REF-CUPBEARER, REF-JOSEPH-PRISON). New sheets in this unit, both derived from REF-JOSEPH-YOUTH: REF-JOSEPH-COURT (key JOSEPH_K: Joseph at thirty, shaved, in a clean plain linen tunic, 41:14-42) and REF-JOSEPH-VIZIER (key JOSEPH_V: the same man in fine linen with the gold chain and signet ring of 41:42, bareheaded; Genesis 42-50 must reuse it). REF-ASENATH (key ASENATH) is new; Potiphera, Manasseh and Ephraim are description blocks (POTIPHERA, BABY, TODDLER). All looks, costumes and colours are I; the ring, the fine linen, the gold chain and the chariot are T.",
+  "Faces: Pharaoh, the chief cupbearer and the bearded Joseph of the prison use the sheets and description text of s02e04b word for word (REF-PHARAOH-JOSEPH, REF-CUPBEARER, REF-JOSEPH-PRISON). New sheets in this unit, both derived from REF-JOSEPH-SERVANT of s02e04b (a first try from REF-JOSEPH-YOUTH came out as a boy of seventeen): REF-JOSEPH-COURT (key JOSEPH_K: Joseph at thirty, shaved, in a clean plain linen tunic, 41:14-42) and REF-JOSEPH-VIZIER (key JOSEPH_V: the same man in fine linen with the gold chain and signet ring of 41:42, bareheaded; Genesis 42-50 must reuse it). REF-ASENATH (key ASENATH) is new; Potiphera, Manasseh and Ephraim are description blocks (POTIPHERA, BABY, TODDLER). All looks, costumes and colours are I; the ring, the fine linen, the gold chain and the chariot are T.",
   "41:14 'shaved': his beard is shaved and his hair cut short (I); whether his head was shaved in the Egyptian way is not decided, and he keeps short hair so that he stays recognisable. Pharaoh sleeps in his headcloth (D) for the same reason.",
   "The dreams (41:1-7, 17-24) are painted as dreams (block VISION). B1 and C1 must show exactly seven cows, E2 and F1 exactly seven ears on one stalk; every other dream picture shows the cows or ears only in part so that no other number can be counted. 'Devoured' and 'swallowed up' are painted without gore: the fat cows and ears fade into mist where the thin ones touch them (D). Pharaoh's retelling adds details (41:19, 21) that are pictured only where he says them.",
   "41:8 the magicians and wise men are robed men with scrolls and staffs; no rites, amulets or writing are shown. 41:10-13 the cupbearer's story is painted as memory (block MEMORY, faceless silhouettes); the baker's hanging is not shown.",
