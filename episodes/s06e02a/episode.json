@@ -1802,7 +1802,8 @@
    "id": "V-A09a",
    "from": "A09a",
    "duration": 6,
-   "prompt": "Animate this painting. The old man sits still; the soldiers far below climb slowly. Nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The old man sits still; the soldiers far below climb slowly. Nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 4.5
   },
   {
    "id": "V-A09b",
@@ -1850,7 +1851,8 @@
    "id": "V-B01a",
    "from": "B01a",
    "duration": 6,
-   "prompt": "Animate this painting. The two walk slowly on, away from us; the cloud stays as it is painted. Exactly two people from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two walk slowly on, away from us; the cloud stays as it is painted. Exactly two people from the first frame to the last; nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 1.2
   },
   {
    "id": "V-B02a",
@@ -2135,7 +2137,799 @@
    "prompt": "Animate this painting. The column moves slowly on, away from us. Nobody enters and nobody leaves the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 4.61,
+   "art": "A02a",
+   "action": "Night. From a broken wooden lattice high up in a palace wall splinters of wood fall down i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 4.61,
+   "t1": 8.38,
+   "art": "A02a",
+   "action": "Night. From a broken wooden lattice high up in a palace wall splinters of wood fall down i",
+   "motion": "pull back"
+  },
+  {
+   "t0": 8.38,
+   "t1": 12.99,
+   "art": "A02b",
+   "action": "AHAZ, lies injured in BEDR, bandaged with plain linen, and gives an order with a weak hand",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 12.99,
+   "t1": 16.76,
+   "art": "A02b",
+   "action": "AHAZ, lies injured in BEDR, bandaged with plain linen, and gives an order with a weak hand",
+   "motion": "pull back"
+  },
+  {
+   "t0": 16.76,
+   "t1": 21.71,
+   "art": "A03a",
+   "action": "On a hill road ELIJAH, turns his head toward ANGELB, who stands beside him in the evening ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 21.71,
+   "t1": 25.77,
+   "art": "A03a",
+   "action": "On a hill road ELIJAH, turns his head toward ANGELB, who stands beside him in the evening ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 25.77,
+   "t1": 30.72,
+   "art": "A03b",
+   "action": "ELIJAH, stands in the middle of a road with raised hand and stops MESS, who shrink back. F",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 30.72,
+   "t1": 34.77,
+   "art": "A03b",
+   "action": "ELIJAH, stands in the middle of a road with raised hand and stops MESS, who shrink back. F",
+   "motion": "pull back"
+  },
+  {
+   "t0": 34.77,
+   "t1": 40.14,
+   "art": "A04a",
+   "action": "Close view of ELIJAH, speaking a hard word, his grey eyes fixed on someone. ONE. HILLBG. N",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 40.14,
+   "t1": 45.5,
+   "art": "A04b",
+   "action": "ELIJAH, walks away along a hill road in the dusk, seen from behind, his shaggy mantle on h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 45.5,
+   "t1": 51.93,
+   "art": "A07a",
+   "action": "MESS, stand with lowered heads before the bed of AHAZ, who has raised himself on one elbow",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 51.93,
+   "t1": 56.78,
+   "art": "A08a",
+   "action": "Close view of AHAZ, who understands, fear and anger in his feverish face. ONE. PALBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 56.78,
+   "t1": 61.62,
+   "art": "A08b",
+   "action": "Close view: a wide, plain leather belt round the waist of a man in a shaggy, blackish-brow",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 61.62,
+   "t1": 68.96,
+   "art": "A09a",
+   "action": "ELIJAH, sits alone and calm on HILLT. Far below, on a path, CAPT, comes up with a long row",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 68.96,
+   "t1": 76.3,
+   "art": "A09b",
+   "action": "CAPT, stands below the hilltop and calls up a harsh command, one arm stretched out; behind",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 76.3,
+   "t1": 81.04,
+   "art": "A10a",
+   "action": "Close view of ELIJAH, sitting, who lifts his face and one hand to a darkening sky. ONE. NO",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 81.04,
+   "t1": 85.78,
+   "art": "A10b",
+   "action": "A broad, blinding sheet of fire falls from a dark sky on the slope of a hill and covers it",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 85.78,
+   "t1": 90.52,
+   "art": "A10c",
+   "action": "Thin smoke drifts over a scorched, black slope; a round bronze cap lies in the ash. NOPEOP",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 90.52,
+   "t1": 95.17,
+   "art": "A13a",
+   "action": "CAPT, leads a third row of SOLDI, slowly up a path beside a black, scorched slope; all loo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 95.17,
+   "t1": 98.97,
+   "art": "A13a",
+   "action": "CAPT, leads a third row of SOLDI, slowly up a path beside a black, scorched slope; all loo",
+   "motion": "pull back"
+  },
+  {
+   "t0": 98.97,
+   "t1": 103.62,
+   "art": "A13b",
+   "action": "On HILLT, CAPT, has laid down his cap and spear and kneels with folded hands before ELIJAH",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 103.62,
+   "t1": 107.42,
+   "art": "A13b",
+   "action": "On HILLT, CAPT, has laid down his cap and spear and kneels with folded hands before ELIJAH",
+   "motion": "pull back"
+  },
+  {
+   "t0": 107.42,
+   "t1": 112.65,
+   "art": "A14a",
+   "action": "Close view of CAPT, bareheaded, short black hair, his eyes wet, pleading for his life and ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 112.65,
+   "t1": 117.88,
+   "art": "A14b",
+   "action": "Behind a kneeling captain, seen from behind, wait frightened SOLDI, on the slope beside a ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 117.88,
+   "t1": 124.17,
+   "art": "A15a",
+   "action": "ELIJAH, has risen and walks down the hill beside CAPT, the soldiers following at a respect",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 124.17,
+   "t1": 129.32,
+   "art": "A15a",
+   "action": "ELIJAH, has risen and walks down the hill beside CAPT, the soldiers following at a respect",
+   "motion": "pull back"
+  },
+  {
+   "t0": 129.32,
+   "t1": 133.79,
+   "art": "A17a",
+   "action": "The empty, unmade bed in BEDR, a narrow gold circlet lying on the dark-red cover in cold m",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 133.79,
+   "t1": 137.44,
+   "art": "A17a",
+   "action": "The empty, unmade bed in BEDR, a narrow gold circlet lying on the dark-red cover in cold m",
+   "motion": "pull back"
+  },
+  {
+   "t0": 137.44,
+   "t1": 141.91,
+   "art": "A17b",
+   "action": "In PALACE, JORAM, sits down on the throne, his hands on the armrests, his eyes watchful. O",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 141.91,
+   "t1": 145.57,
+   "art": "A17b",
+   "action": "In PALACE, JORAM, sits down on the throne, his hands on the armrests, his eyes watchful. O",
+   "motion": "pull back"
+  },
+  {
+   "t0": 145.57,
+   "t1": 150.35,
+   "art": "B01a",
+   "action": "ELIJAH, and ELISHA, walk side by side along a high road, seen from behind, and before them",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 150.35,
+   "t1": 154.26,
+   "art": "B01a",
+   "action": "ELIJAH, and ELISHA, walk side by side along a high road, seen from behind, and before them",
+   "motion": "pull back"
+  },
+  {
+   "t0": 154.26,
+   "t1": 158.84,
+   "art": "B02a",
+   "action": "At a fork in the road ELIJAH, holds up one hand to make ELISHA, stay behind. TWO. HILLBG. ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 158.84,
+   "t1": 162.59,
+   "art": "B02a",
+   "action": "At a fork in the road ELIJAH, holds up one hand to make ELISHA, stay behind. TWO. HILLBG. ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 162.59,
+   "t1": 167.16,
+   "art": "B02b",
+   "action": "Close view of ELISHA, shaking his head, faithful and determined. ONE. HILLBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 167.16,
+   "t1": 170.91,
+   "art": "B02b",
+   "action": "Close view of ELISHA, shaking his head, faithful and determined. ONE. HILLBG.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 170.91,
+   "t1": 175.58,
+   "art": "B06a",
+   "action": "ELIJAH, stands before a small town among palms and points toward a far, green river line, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 175.58,
+   "t1": 179.4,
+   "art": "B06a",
+   "action": "ELIJAH, stands before a small town among palms and points toward a far, green river line, ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 179.4,
+   "t1": 184.07,
+   "art": "B06b",
+   "action": "The two, ELIJAH, and ELISHA, walk down a dusty path toward the green valley of the Jordan.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 184.07,
+   "t1": 187.89,
+   "art": "B06b",
+   "action": "The two, ELIJAH, and ELISHA, walk down a dusty path toward the green valley of the Jordan.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 187.89,
+   "t1": 194.21,
+   "art": "B07a",
+   "action": "On a rise stand many SONSP, in a long row, seen from behind, and look down at two tiny men",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 194.21,
+   "t1": 199.38,
+   "art": "B07a",
+   "action": "On a rise stand many SONSP, in a long row, seen from behind, and look down at two tiny men",
+   "motion": "pull back"
+  },
+  {
+   "t0": 199.38,
+   "t1": 205.18,
+   "art": "B08a",
+   "action": "ELIJAH, stands on the bank of JORDR, and strikes the water with his mantle, rolled up like",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 205.18,
+   "t1": 210.98,
+   "art": "B08b",
+   "action": "ELIJAH, and ELISHA, small, walk between DRYBED. TWO. NOHALO. Seen from behind. Wide view.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 210.98,
+   "t1": 217.69,
+   "art": "B09a",
+   "action": "On a dry plain ELIJAH, has stopped and turns to ELISHA, one hand on his shoulder. TWO. MOU",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 217.69,
+   "t1": 224.39,
+   "art": "B09b",
+   "action": "Close view of ELISHA, asking, humble and earnest, his eyes wet. ONE. MOUNTBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 224.39,
+   "t1": 230.39,
+   "art": "B10a",
+   "action": "Close view of ELIJAH, thoughtful, his look going past us into the distance, the wind in hi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 230.39,
+   "t1": 236.4,
+   "art": "B10b",
+   "action": "ELIJAH, and ELISHA, walk side by side over a dry plain, deep in talk, a bank of dark cloud",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 236.4,
+   "t1": 240.85,
+   "art": "B11a",
+   "action": "Out of a dark sky FIRECH, storms down between two men on a bare plain, tiny in the foregro",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 240.85,
+   "t1": 245.29,
+   "art": "B11b",
+   "action": "FIRECH. It rushes past close to us through a dark sky full of sparks and wind and fills th",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 245.29,
+   "t1": 249.74,
+   "art": "B11c",
+   "action": "A mighty whirlwind of dark cloud and golden light reaches from the plain up into the sky, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 249.74,
+   "t1": 256.57,
+   "art": "B12a",
+   "action": "ELISHA, stands on the plain with arms stretched up and cries out to the sky, golden light ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 256.57,
+   "t1": 263.41,
+   "art": "B12b",
+   "action": "Close view of ELISHA, on his knees, weeping, as he tears the front of his olive-green tuni",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 263.41,
+   "t1": 267.86,
+   "art": "B13a",
+   "action": "Close view from above: a heavy, empty, dark-brown cloak of rough, shaggy cloth lies flat a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 267.86,
+   "t1": 272.3,
+   "art": "B13b",
+   "action": "ELISHA, stands alone on the bank of JORDR, the shaggy, dark goat-hair mantle in both hands",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 272.3,
+   "t1": 276.89,
+   "art": "B14a",
+   "action": "ELISHA, strikes the water of JORDR, with the rolled-up, dark, shaggy mantle and calls out.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 276.89,
+   "t1": 280.64,
+   "art": "B14a",
+   "action": "ELISHA, strikes the water of JORDR, with the rolled-up, dark, shaggy mantle and calls out.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 280.64,
+   "t1": 285.23,
+   "art": "B14b",
+   "action": "ELISHA_P, walks alone toward us between DRYBED. ONE. NOHALO. Wide view.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 285.23,
+   "t1": 288.98,
+   "art": "B14b",
+   "action": "ELISHA_P, walks alone toward us between DRYBED. ONE. NOHALO. Wide view.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 288.98,
+   "t1": 296.1,
+   "art": "B15a",
+   "action": "On the river bank many SONSP, bow down to the ground before ELISHA_P, who stands before th",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 296.1,
+   "t1": 303.22,
+   "art": "B15b",
+   "action": "Close view of three SONSP, side by side, looking in awe at someone on the right. THREE. GR",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 303.22,
+   "t1": 308.85,
+   "art": "B19a",
+   "action": "Before JERIC, three elders of the city in long brown robes show ELISHA_P, a dried-up field",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 308.85,
+   "t1": 314.48,
+   "art": "B19b",
+   "action": "Close view: a woman's hand lets cloudy, brownish water run back out of a clay cup beside a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 314.48,
+   "t1": 321.56,
+   "art": "B20a",
+   "action": "Close view: a man's hands pour coarse white salt into a new, clean, reddish clay bowl. HAN",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 321.56,
+   "t1": 327.47,
+   "art": "B21a",
+   "action": "ELISHA_P, stands at a spring under palms and casts white salt from a clay bowl into the wa",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 327.47,
+   "t1": 333.37,
+   "art": "B21b",
+   "action": "Very close view: coarse white salt sinks into a dark spring pool, and round it the water g",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 333.37,
+   "t1": 340.45,
+   "art": "B22a",
+   "action": "Clear, fresh water runs from a spring through green gardens with palms, vegetables and flo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 340.45,
+   "t1": 346.75,
+   "art": "B23a",
+   "action": "ELISHA_P, walks alone up a stony hill road beside a dark oak wood; far behind him, before ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 346.75,
+   "t1": 353.05,
+   "art": "B23b",
+   "action": "A noisy crowd of half-grown youths of about sixteen in short tunics, mocking, one of them ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 353.05,
+   "t1": 357.39,
+   "art": "B24a",
+   "action": "ELISHA_P, has turned round on the road and looks back, his face dark and grave, one hand l",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 357.39,
+   "t1": 361.72,
+   "art": "B24b",
+   "action": "Exactly two big, full-grown brown bears of the same size stand side by side at the edge of",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 361.72,
+   "t1": 366.06,
+   "art": "B24c",
+   "action": "The empty, stony road before a town in dull light, a few sandals and a stick lost in the d",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 366.06,
+   "t1": 372.46,
+   "art": "C01a",
+   "action": "JORAM, stands on the battlements of a hill city of cream-coloured stone and looks over his",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 372.46,
+   "t1": 377.7,
+   "art": "C01a",
+   "action": "JORAM, stands on the battlements of a hill city of cream-coloured stone and looks over his",
+   "motion": "pull back"
+  },
+  {
+   "t0": 377.7,
+   "t1": 383.64,
+   "art": "C04a",
+   "action": "MESHA, stands on a hill among countless white sheep and rams that cover the hills of Moab ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 383.64,
+   "t1": 389.59,
+   "art": "C04b",
+   "action": "Close view: great, full sacks of white wool are loaded on kneeling donkeys and camels by s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 389.59,
+   "t1": 396.33,
+   "art": "C05a",
+   "action": "MESHA, sits on a plain stone seat and with a hard face breaks a clay tablet over his knee.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 396.33,
+   "t1": 401.65,
+   "art": "C07a",
+   "action": "JORAM, and JEHOSH, stand facing each other in a stone hall and clasp each other by the for",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 401.65,
+   "t1": 406.0,
+   "art": "C07a",
+   "action": "JORAM, and JEHOSH, stand facing each other in a stone hall and clasp each other by the for",
+   "motion": "pull back"
+  },
+  {
+   "t0": 406.0,
+   "t1": 411.32,
+   "art": "C07b",
+   "action": "In a wide valley long rows of SOLDI, on the left and JUDAH, on the right march together to",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 411.32,
+   "t1": 415.67,
+   "art": "C07b",
+   "action": "In a wide valley long rows of SOLDI, on the left and JUDAH, on the right march together to",
+   "motion": "pull back"
+  },
+  {
+   "t0": 415.67,
+   "t1": 420.21,
+   "art": "C09a",
+   "action": "ARMY3, winds through DESERT. At its head ride three kings on brown horses, tiny, one in wi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 420.21,
+   "t1": 424.74,
+   "art": "C09b",
+   "action": "Close view: a soldier turns an empty leather water bag upside down over his open hand; not",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 424.74,
+   "t1": 429.28,
+   "art": "C09c",
+   "action": "Exhausted cattle and donkeys lie on cracked, dry ground with hanging heads; soldiers sit b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 429.28,
+   "t1": 434.09,
+   "art": "C10a",
+   "action": "JORAM, throws up both hands in despair before JEHOSH, and EDOMK. THREE. DESERT. Medium-wid",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 434.09,
+   "t1": 438.02,
+   "art": "C10a",
+   "action": "JORAM, throws up both hands in despair before JEHOSH, and EDOMK. THREE. DESERT. Medium-wid",
+   "motion": "pull back"
+  },
+  {
+   "t0": 438.02,
+   "t1": 442.77,
+   "art": "C11a",
+   "action": "Close view of JEHOSH, dusty, calm, asking, one finger raised. ONE. DESERT.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 442.77,
+   "t1": 446.66,
+   "art": "C11a",
+   "action": "Close view of JEHOSH, dusty, calm, asking, one finger raised. ONE. DESERT.",
+   "motion": "pull back"
+  },
+  {
+   "t0": 446.66,
+   "t1": 451.42,
+   "art": "C11b",
+   "action": "A young servant with uncovered, tousled hair, in a short, dusty grey tunic, stands in the ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 451.42,
+   "t1": 455.31,
+   "art": "C11b",
+   "action": "A young servant with uncovered, tousled hair, in a short, dusty grey tunic, stands in the ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 455.31,
+   "t1": 461.45,
+   "art": "C12a",
+   "action": "The three kings, JORAM, JEHOSH, and EDOMK, come on foot to a plain, brown tent in the dese",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 461.45,
+   "t1": 466.48,
+   "art": "C12a",
+   "action": "The three kings, JORAM, JEHOSH, and EDOMK, come on foot to a plain, brown tent in the dese",
+   "motion": "pull back"
+  },
+  {
+   "t0": 466.48,
+   "t1": 473.51,
+   "art": "C14a",
+   "action": "Close view of ELISHA_P, looking sternly at someone on the left. ONE. NOHALO. DESERT.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 473.51,
+   "t1": 480.54,
+   "art": "C14b",
+   "action": "JORAM, on the left, has lowered his eyes, stung; JEHOSH, beside him, looks up quietly. TWO",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 480.54,
+   "t1": 487.62,
+   "art": "C15a",
+   "action": "At dusk before a brown tent a white-bearded musician sits on a stone and plays a small woo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 487.62,
+   "t1": 493.22,
+   "art": "C16a",
+   "action": "By torchlight many soldiers dig long ditches with wooden spades and hoes in the dry bottom",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 493.22,
+   "t1": 498.43,
+   "art": "C17a",
+   "action": "Night. A dry valley full of long, empty, dark ditches lies under a clear, still, starry sk",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 498.43,
+   "t1": 502.69,
+   "art": "C17a",
+   "action": "Night. A dry valley full of long, empty, dark ditches lies under a clear, still, starry sk",
+   "motion": "pull back"
+  },
+  {
+   "t0": 502.69,
+   "t1": 509.46,
+   "art": "C18a",
+   "action": "Close view of ELISHA_P, speaking with quiet certainty, starlight and the glow of a fire on",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 509.46,
+   "t1": 514.19,
+   "art": "C20a",
+   "action": "First light in a dry, bare desert valley between red cliffs: broad, shining water comes fl",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 514.19,
+   "t1": 518.92,
+   "art": "C20b",
+   "action": "Soldiers, cattle and donkeys kneel and stand side by side at a ditch full of clear water a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 518.92,
+   "t1": 523.62,
+   "art": "C22a",
+   "action": "Sunrise over a desert valley: the still water in all the ditches shines blood-red in the r",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 523.62,
+   "t1": 528.31,
+   "art": "C22b",
+   "action": "MOABS, seen from behind and the side, stand on a ridge at sunrise, shade their eyes with t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 528.31,
+   "t1": 532.93,
+   "art": "C23a",
+   "action": "MOABS, run shouting down a slope, without order, some throwing away their shields to have ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 532.93,
+   "t1": 536.71,
+   "art": "C23a",
+   "action": "MOABS, run shouting down a slope, without order, some throwing away their shields to have ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 536.71,
+   "t1": 543.27,
+   "art": "C24a",
+   "action": "From behind a low rise before a camp of tents rows of SOLDI, stand up all at once with lev",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 543.27,
+   "t1": 549.83,
+   "art": "C24b",
+   "action": "Seen from far away: a scattered crowd of small figures flees through clouds of dust over t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 549.83,
+   "t1": 555.51,
+   "art": "C26a",
+   "action": "MESHA, on the wall of a hill fortress of rough stone, looks down, beset, at the campfires ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 555.51,
+   "t1": 561.19,
+   "art": "C26b",
+   "action": "A close troop of MOABS, seen from behind, stands in a dark gateway, pushed back, their swo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 561.19,
+   "t1": 566.77,
+   "art": "C27a",
+   "action": "Seen from very far away at nightfall: a lonely hill fortress of dark stone against a red s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 566.77,
+   "t1": 572.34,
+   "art": "C27b",
+   "action": "Close view of the faces of three SOLDI, looking up at something out of the picture, horrif",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 572.34,
+   "t1": 577.92,
+   "art": "C27c",
+   "action": "A long, silent column of soldiers goes home through a grey, empty valley in the rain, seen",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 577.92,
+   "t1": 584.42,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "REF-JORAM-ISRAEL": 1,
   "A02a": 2,
@@ -2226,7 +3020,18 @@
   "C22b": 2,
   "C11b": 1
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   523.62,
+   566.77
+  ],
+  "swell": [
+   236.4,
+   249.74
+  ],
+  "strike": 81.04,
+  "resolve": 572.34
+ },
  "card_title": "The Chariot of Fire",
  "card_notes": [
   "Every spoken word is Scripture: selected verses of 2 Kings 1 to 3.",
