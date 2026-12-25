@@ -41,6 +41,12 @@
    "ref": "refs/REF-ELIAKIM.jpg",
    "voice": "bm_lewis",
    "desc": "Eliakim son of Hilkiah, the palace administrator of Judah, a tall, calm, dignified Judean man of about fifty-five with olive-brown skin, a long, deeply lined face with a straight nose, a neatly trimmed, silver-grey beard and short silver-grey hair, wearing an ankle-length robe of dark-green wool with a wide cream sash and a plain dark-green cap"
+  },
+  "HEZSICK": {
+   "name": "Hezekiah in his illness",
+   "ref": "refs/REF-HEZEKIAH-SICK.jpg",
+   "voice": "",
+   "desc": "Hezekiah, the king of Judah, a well-built, upright Judean man of about thirty with deep olive-brown skin, a round, open, sensitive face with full cheeks, a broad, straight nose, thick black eyebrows and large, serious dark-brown eyes, very short, tightly curled black hair and a short, dense, evenly trimmed black beard, now ill: bareheaded, his cheeks fallen in, his skin damp with fever, dark rings under his eyes, wearing only one plain, long-sleeved cream linen undertunic to below the knees, barefoot, no robe, no gold band and no belt"
   }
  },
  "blocks": {
@@ -63,7 +69,6 @@
   "SHEBNA": "Shebnah the scribe, a short, stout, clean-dressed Judean man of about forty-five with a round face and a short black beard, in an ankle-length ochre robe with a small wooden writing case at his belt",
   "JERUSW": "the high, thick city wall of Jerusalem of rough, pale golden limestone blocks with a walkway on top; no round towers, no arches",
   "HEZSACK": "Hezekiah, the king of Judah, a well-built, upright Judean man of about thirty with deep olive-brown skin, a round, open, sensitive face with full cheeks, a broad, straight nose, thick black eyebrows and large, serious dark-brown eyes, very short, tightly curled black hair and a short, dense, evenly trimmed black beard, bareheaded, barefoot, wearing one coarse, shapeless, dark-brown sackcloth tunic to the shins, grey with ash",
-  "HEZSICK": "Hezekiah, the king of Judah, a well-built, upright Judean man of about thirty with deep olive-brown skin, a round, open, sensitive face with full cheeks, a broad, straight nose, thick black eyebrows and large, serious dark-brown eyes, very short, tightly curled black hair and a short, dense, evenly trimmed black beard, bareheaded, pale and sweating with fever, in a plain cream linen undertunic",
   "HOLYH": "the main hall of the temple by the light of a few small oil lamps: a deep, high room whose walls are panelled all over with plain dark cedar and gold, empty floor, a dark blue and purple curtain without figures at the far end",
   "PHALL": "a room of the king's palace with plain walls of smooth cream plaster and a floor of stone slabs",
   "PALBG": "Behind there is only one plain wall of smooth cream plaster with nothing hanging on it",
@@ -873,6 +878,14 @@
    "prompt": "Character reference sheet of {ISAIAH}. On the left the whole figure from the top of his head down to his feet stands completely inside the picture, small enough that there is empty background above his head and below his feet; on the right the head-and-shoulders portrait of the same man. Plain warm-grey background. One person only, shown twice. The lips are closed. {SHEETBG}."
   },
   {
+   "id": "REF-HEZEKIAH-SICK",
+   "tag": "REF",
+   "refs": [
+    "HEZEKIAH"
+   ],
+   "prompt": "Character reference sheet of Hezekiah, the king of Judah, a well-built, upright Judean man of about thirty with deep olive-brown skin, a round, open, sensitive face with full cheeks, a broad, straight nose, thick black eyebrows and large, serious dark-brown eyes, very short, tightly curled black hair and a short, dense, evenly trimmed black beard, now ill: bareheaded, his cheeks fallen in, his skin damp with fever, dark rings under his eyes, wearing only one plain, long-sleeved cream linen undertunic to below the knees, barefoot, no robe, no gold band and no belt. On the left the whole standing figure from head to feet, on the right the head-and-shoulders portrait of the same man. Plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
    "id": "A01a",
    "tag": "T",
    "refs": [
@@ -900,10 +913,9 @@
    "id": "A03a",
    "tag": "T",
    "refs": [
-    "ELIAKIM",
     "ISAIAH"
    ],
-   "prompt": "In {IROOM}: {ELIAKIM}, in dark sackcloth, on the left, speaks with folded hands to {ISAIAH}, who sits on the stool on the right and listens. {TWO}: two men. Medium view."
+   "prompt": "In {IROOM}: on the left a tall, calm man of about fifty-five with short silver-grey hair and a neatly trimmed silver-grey beard, bareheaded, in one coarse, shapeless, dark-brown sackcloth tunic, speaks with folded hands to {ISAIAH}, who sits on the stool on the right and listens. {TWO}: two men. Medium view."
   },
   {
    "id": "A03b",
@@ -931,7 +943,7 @@
    "refs": [
     "ISAIAH"
    ],
-   "prompt": "In {IROOM}: {ISAIAH}, has risen from his stool and stands tall and calm before four men in dark sackcloth who look at him with hope. Exactly five men. Medium view."
+   "prompt": "In {IROOM}: {ISAIAH}, stands with both feet on the floor, calm and upright, on the right; four bearded men in coarse dark-brown sackcloth stand on the left at the same height and look at him with hope. All five men are equally tall and stand on the same floor. Exactly five men. Medium view."
   },
   {
    "id": "A06a",
@@ -1120,6 +1132,7 @@
    "id": "B01a",
    "tag": "T",
    "refs": [
+    "HEZSICK",
     "ISAIAH"
    ],
    "prompt": "In {BEDR}: {HEZSICK}, lies on the bed under the blanket, his eyes sunken; {ISAIAH}, stands at the foot of the bed, grave and sorrowful. {TWO}: two men. Medium view."
@@ -1127,13 +1140,17 @@
   {
    "id": "B02a",
    "tag": "T",
-   "refs": [],
+   "refs": [
+    "HEZSICK"
+   ],
    "prompt": "In {BEDR}: {HEZSICK}, has turned on his side with his face close to the wall, his back to us, one hand flat on the plaster. {ONE}. Medium view."
   },
   {
    "id": "B03a",
    "tag": "T",
-   "refs": [],
+   "refs": [
+    "HEZSICK"
+   ],
    "prompt": "Close view of {HEZSICK}, his face against a cream plaster wall, weeping bitterly. {ONE}. {NOHALO}."
   },
   {
@@ -1170,6 +1187,7 @@
    "id": "B06a",
    "tag": "T",
    "refs": [
+    "HEZSICK",
     "ISAIAH"
    ],
    "prompt": "In {BEDR}: {HEZSICK}, has half sat up in bed and stares at {ISAIAH}, who bends to him and holds his hand; first hope lights the sick face. {TWO}: two men. {NOHALO}. Medium view."
@@ -1190,6 +1208,7 @@
    "id": "B07b",
    "tag": "T",
    "refs": [
+    "HEZSICK",
     "ISAIAH"
    ],
    "prompt": "In {BEDR}: a grey-bearded servant lays a folded linen cloth on the side of the neck of {HEZSICK}, who closes his eyes in relief; {ISAIAH}, looks on. {THREE}: three men. Medium view."
@@ -1198,14 +1217,17 @@
    "id": "B09a",
    "tag": "T",
    "refs": [
-    "ISAIAH"
+    "ISAIAH",
+    "HEZSICK"
    ],
    "prompt": "{ISAIAH}, on the left points through a wide window opening to {STAIR}, and {HEZSICK}, on the right, wrapped in a blanket, looks out. {TWO}: two men. Medium view."
   },
   {
    "id": "B10a",
    "tag": "T",
-   "refs": [],
+   "refs": [
+    "HEZSICK"
+   ],
    "prompt": "Close view of {HEZSICK}, wrapped in a brown blanket, who thinks and then speaks with a spark in his eyes. {ONE}. {PALBG}."
   },
   {
@@ -1603,7 +1625,27 @@
   "B17b": 1,
   "B20a": 2,
   "B20b": 2,
-  "B21a": 1
+  "B21a": 1,
+  "A01b": 1,
+  "A02a": 2,
+  "A04a": 2,
+  "A06a": 1,
+  "A07a": 2,
+  "A10a": 2,
+  "A10b": 1,
+  "A18a": 1,
+  "A22a": 2,
+  "A28a": 1,
+  "A33a": 1,
+  "A36a": 2,
+  "A37a": 2,
+  "B04a": 2,
+  "B05a": 1,
+  "B11a": 1,
+  "B11b": 1,
+  "B11c": 1,
+  "B16a": 1,
+  "B17a": 2
  },
  "cues": {},
  "card_title": "I Have Heard Your Prayer",

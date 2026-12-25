@@ -11,7 +11,6 @@ B.update({'ASSYR': h['blocks']['ASSYR'], 'ACAMP': h['blocks']['ACAMP'], 'SHEBNA'
 PLAIN = C['HEZEKIAH']['desc'].split(', wearing an ankle-length')[0]
 B.update({
  "HEZSACK": PLAIN + ", bareheaded, barefoot, wearing one coarse, shapeless, dark-brown sackcloth tunic to the shins, grey with ash",
- "HEZSICK": PLAIN + ", bareheaded, pale and sweating with fever, in a plain cream linen undertunic",
  "HOLYH": "the main hall of the temple by the light of a few small oil lamps: a deep, high room whose walls are panelled all over with plain dark cedar and gold, empty floor, a dark blue and purple curtain without figures at the far end",
  "PHALL": "a room of the king's palace with plain walls of smooth cream plaster and a floor of stone slabs",
  "PALBG": "Behind there is only one plain wall of smooth cream plaster with nothing hanging on it",
@@ -23,6 +22,7 @@ B.update({
  "TREAS": "the king's treasure house, a stone vault with shelves of silver bowls, golden cups, jars of oil and heaps of spices",
  "FOREST": "dark, giant cedars on the snowy slopes of Lebanon",
 })
+C['HEZSICK'] = {"name": "Hezekiah in his illness", "ref": "refs/REF-HEZEKIAH-SICK.jpg", "voice": "", "desc": PLAIN + ", now ill: bareheaded, his cheeks fallen in, his skin damp with fever, dark rings under his eyes, wearing only one plain, long-sleeved cream linen undertunic to below the knees, barefoot, no robe, no gold band and no belt"}
 VO = {"HE": "am_michael 1", "IS": "bm_daniel -1", "SE": "bm_fable -2", "EK": "bm_lewis", "G": "bm_george -2"}
 def b(ch, x, y, **sp): beats([('2KI', ch, x, y)], {('2KI', ch, int(k[1:])): v for k, v in sp.items()})
 def say(ch, x, y, who):
@@ -39,6 +39,8 @@ def M(i, prompt, motion='', k=None, tag='T'):
 F = " Their mouths stay closed."; LP = " The lips barely part."
 for k in K['characters']:
     REF(C[k]['ref'][5:-4], "Character reference sheet of {" + k + "}. On the left the whole figure from the top of his head down to his feet stands completely inside the picture, small enough that there is empty background above his head and below his feet; on the right the head-and-shoulders portrait of the same man. Plain warm-grey background. One person only, shown twice. The lips are closed. {SHEETBG}.")
+
+REF('REF-HEZEKIAH-SICK', "Character reference sheet of " + C['HEZSICK']['desc'] + ". On the left the whole standing figure from head to feet, on the right the head-and-shoulders portrait of the same man. Plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}.", ['HEZEKIAH'])
 
 # ===== A: 19
 M('A01a', "{HEZEKIAH}, tears his dark wine-red robe from the neck downward with both hands, his face full of horror. {ONE}. {PALBG}. Medium view.", "He grips the torn edges of the robe with both fists and trembles; his head sinks a little." + F, 1)
