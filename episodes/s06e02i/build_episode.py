@@ -106,7 +106,7 @@ P('H09a', "Rainy evening light: a small village lies unharmed in a valley, and t
 P('I06a', "{HOSEA}, holds out both open hands toward us, pleading, evening light on his face. {ONE}. {NOHALO}. {HILLBG}. Medium-close view.", 'T')
 P('J04a', "Painted as a memory in soft golden light: seen from very high above, a tiny, endless line of people crosses a huge, yellow desert, and far in front of them stands one tall column of bright cloud. {FORMLESS}. Very wide view.", 'T')
 P('J05a', "Painted as a memory in soft golden light: thirsty families kneel at a stream of clear water that runs out of a cleft rock in the desert and drink. {NOHALO}. Medium-wide view.", 'T')
-P('J06a', "{EPHR}, lies full and content on cushions among laden tables and yawns, and does not see the open door and the bright evening sky behind him. {ONE}. {NOWRITE}. Medium view.", 'T')
+P('J06a', "{EPHR}, lies full and content on cushions among laden low tables, his eyes almost shut, his lips closed in a self-satisfied smile, one hand on his belly, and does not see the open door and the bright evening sky behind him. {ONE}. {NOWRITE}. Medium view.", 'T')
 P('J14a', "{EMPTY}. View from inside a deep, dark burial cave toward its open mouth: outside the first golden morning light breaks over the hills and falls in along the bare rock floor. Quite empty: no bodies, no bones.", 'T')
 # ===== K: 14:1-9 return
 P('K01a', "{GOMER}, stands at evening before the open, lamplit door of a small fieldstone house, hesitating on the threshold; inside {HOSEA}, has risen and holds out his hand to her. {TWO}. {NOHALO}. Medium-wide view.")
