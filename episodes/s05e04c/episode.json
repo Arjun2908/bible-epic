@@ -1,0 +1,4326 @@
+{
+ "id": "s05e04c",
+ "title": "David, Bathsheba and Absalom, part 3 of 6: The revolt and the death of Absalom",
+ "passage": "2 Samuel 16–18",
+ "translation": "Berean Standard Bible",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. The hill country of Israel in the early Iron Age, about three thousand years ago: everyone fully dressed in simple garments of wool or linen, undyed or dyed in earth colours, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no modern objects.",
+ "characters": {
+  "DAVID_50": {
+   "name": "David",
+   "ref": "refs/REF-DAVID-FIFTY.jpg",
+   "voice": "am_puck",
+   "desc": "King David at about fifty, of middle height, still strong but heavier, with a ruddy, weathered complexion, a handsome, lined face with clear eyes and deep lines on the brow and beside the mouth, curly auburn hair half turned grey to the nape of his neck and a short, full auburn beard streaked with much grey, a plain narrow gold band round his head, wearing an ankle-length long-sleeved robe of fine undyed cream wool with a dark-blue woven border, a wide brown leather belt, a long dark-blue wool mantle fastened at his right shoulder with a plain gold pin, and leather sandals"
+  },
+  "JOAB_50": {
+   "name": "Joab",
+   "ref": "refs/REF-JOAB-FIFTY.jpg",
+   "voice": "bm_fable -1",
+   "desc": "Joab the son of Zeruiah at about fifty-five, a broad-chested, powerful, battle-hardened Israelite commander with weathered, scarred olive-brown skin, a hard, lean, deeply lined face with a hooked nose, a cleft chin and cold, calculating black eyes under thick brows, short iron-grey hair and a full, short, thick iron-grey beard, wearing a knee-length tunic of dark slate-grey wool, a plain corselet of thick brown leather, a wide black leather belt with a short bronze sword in a plain leather sheath, and leather sandals laced to the shin; bareheaded, no cloak"
+  },
+  "ABSALOM": {
+   "name": "Absalom",
+   "ref": "refs/REF-ABSALOM.jpg",
+   "voice": "am_adam",
+   "desc": "Absalom, David's third son, a strikingly handsome, tall, well-built man of about twenty-seven with flawless warm olive skin, a noble, regular face with a straight nose, a strong chin and proud, bright grey-green eyes under dark brows, a very great mass of long, thick, heavy, wavy black-brown hair that falls over his shoulders to the middle of his back, and a short, neat black-brown beard, wearing an ankle-length long-sleeved robe of fine white wool with a broad crimson border, a crimson sash with a dagger in a gilded sheath, and leather sandals"
+  },
+  "ABISHAI": {
+   "name": "Abishai",
+   "ref": "refs/REF-ABISHAI.jpg",
+   "voice": "am_fenrir",
+   "desc": "Abishai the son of Zeruiah, a tall, wiry, fierce Israelite warrior of about thirty with weathered olive-brown skin, a lean, sharp face with a hooked nose, a cleft chin and burning black eyes under thick brows that nearly meet, straight black hair tied back with a leather thong and a short, pointed black beard, wearing a knee-length tunic of dark rust-red wool, a wide black leather belt with a dagger in its sheath, a short brown cloak and leather sandals laced to the shin"
+  },
+  "ZIBA": {
+   "name": "Ziba",
+   "ref": "refs/REF-ZIBA.jpg",
+   "desc": "Ziba, the old servant of Saul's house, a well-fed, square-built Israelite man of about fifty-five with sun-browned skin, a broad, smooth, shrewd face with small, quick dark eyes under heavy grey brows, short grey hair and a carefully trimmed grey beard, wearing an ankle-length robe of good brown wool with a wide ochre-yellow sash, and leather sandals"
+  },
+  "HUSHAI": {
+   "name": "Hushai",
+   "ref": "refs/REF-HUSHAI.jpg",
+   "voice": "",
+   "desc": "PENDING"
+  },
+  "AHITHOPHEL": {
+   "name": "Ahithophel",
+   "ref": "refs/REF-AHITHOPHEL.jpg",
+   "voice": "",
+   "desc": "PENDING"
+  },
+  "ITTAI": {
+   "name": "Ittai",
+   "ref": "refs/REF-ITTAI.jpg",
+   "voice": "",
+   "desc": "PENDING"
+  },
+  "AHIMAAZ": {
+   "name": "Ahimaaz",
+   "ref": "refs/REF-AHIMAAZ.jpg",
+   "voice": "",
+   "desc": "PENDING"
+  },
+  "JONATHAN_A": {
+   "name": "Jonathan",
+   "ref": "refs/REF-JONATHAN-PRIEST.jpg",
+   "voice": "",
+   "desc": "PENDING"
+  },
+  "ZADOK_50": {
+   "name": "Zadok",
+   "ref": "refs/REF-ZADOK-FIFTY.jpg",
+   "voice": "",
+   "desc": "PENDING"
+  },
+  "ABIATHAR_50": {
+   "name": "Abiathar",
+   "ref": "refs/REF-ABIATHAR-FIFTY.jpg",
+   "voice": "",
+   "desc": "PENDING"
+  },
+  "ABISHAI_50": {
+   "name": "Abishai",
+   "ref": "refs/REF-ABISHAI-FIFTY.jpg",
+   "voice": "am_fenrir",
+   "desc": "Abishai the son of Zeruiah at about fifty, a tall, wiry, fierce Israelite warrior with weathered, scarred olive-brown skin, a lean, sharp, lined face with a hooked nose, a cleft chin and burning black eyes under thick brows that nearly meet, long straight iron-grey hair tied back with a leather thong and a short, pointed grey beard, wearing a knee-length tunic of dark rust-red wool, a wide black leather belt with a dagger in its sheath, a short brown cloak and leather sandals laced to the shin"
+  },
+  "SHIMEI": {
+   "name": "Shimei",
+   "ref": "refs/REF-SHIMEI.jpg",
+   "voice": "bm_lewis 1",
+   "desc": "Shimei the son of Gera, a gaunt, bony Benjamite man of about fifty-five with sallow olive skin, a long, bitter face with a crooked nose, sunken cheeks and pale, angry brown eyes, wild, thin, shoulder-length grey hair and a straggling, uneven grey beard, wearing an ankle-length robe of dusty mustard-yellow wool with a frayed hem, a rope belt and worn leather sandals"
+  },
+  "AMASA": {
+   "name": "Amasa",
+   "ref": "refs/REF-AMASA.jpg",
+   "voice": "",
+   "desc": "Amasa, commander of Absalom's army, a big, heavy-shouldered, confident man of about forty-five with olive-brown skin, a broad face with a flat, broken nose, full lips and heavy-lidded dark eyes, thick, curly, chestnut-brown hair and a full, curly chestnut-brown beard, wearing a knee-length tunic of dark green wool, a corselet of overlapping brown leather scales, a wide red leather belt with a bronze sword in a leather sheath, and leather sandals laced to the shin"
+  },
+  "BARZILLAI": {
+   "name": "Barzillai",
+   "ref": "refs/REF-BARZILLAI.jpg",
+   "voice": "am_onyx -1",
+   "desc": "Barzillai the Gileadite, a very old, wealthy, kindly man of eighty, tall but bent, with sun-browned, deeply wrinkled skin, a long, gentle face with a large nose and small, bright, merry dark eyes under bushy white brows, a bald crown with long white hair at the sides and a long, full white beard, wearing an ankle-length robe of soft grey wool with a wide dark-red border, a sheepskin mantle over his shoulders and leather sandals, leaning on a thick wooden staff"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "NOBLOOD": "No blood and no wounds",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "OPENBG": "Behind there are only bare limestone hills, dry grass and sky: no tents, no walls, no buildings, no animals",
+  "CITY": "the City of David: a small walled town on a narrow, steep ridge between two deep valleys, with low flat-roofed houses of pale stone behind a high wall of huge, rough boulders, and stepped stone terraces down its slope; no domes, no arches, no pointed roofs, no battlements, no flags, no great temple",
+  "PALACE": "David's new house: a large, plain two-storey house of smooth, squared pale stone with beams, posts and doors of red-brown cedar wood; no columns of marble, no arches, no domes, no carving",
+  "PALROOM": "a plain, spacious room with walls of smooth pale stone and a ceiling and posts of red-brown cedar wood; no carving, no pictures, no writing, no arches",
+  "PALBG": "Behind there are only a smooth pale stone wall and one cedar-wood post in soft shadow: indoors, no windows, no animals, no tents",
+  "NOSWORD": "No drawn weapon anywhere",
+  "STREETBG": "Behind there are only plain walls of low flat-roofed stone houses: no arches, no columns, no writing",
+  "MIGHTY": "Israelite soldiers, weather-beaten bearded men with warm olive-brown skin and dark hair, in knee-length tunics of cream, brown and grey wool with plain brown leather corselets, each with a plain blue-grey cloth band round his forehead, with bronze-tipped spears and round wooden shields faced with plain hide, without helmets and without cloaks",
+  "NODEAD": "No dead or wounded people, no blood and no bodies are to be seen anywhere",
+  "ROOF": "the flat roof terrace of David's house, a plain floor of smooth pale stone with a low, plain parapet, high above the flat roofs of a small walled town",
+  "IMAGINED": "Painted as something only spoken of: in soft, pale light, the edges of the picture fading into haze",
+  "MULES": "dark-brown mules with plain leather bridles and folded wool blankets on their backs",
+  "LAMB": "one small, clean white ewe lamb",
+  "NOPEOPLE": "No people anywhere",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOWRITE": "No writing, no letters and no signs on anything",
+  "FLEE": "King David is on the run: he is bareheaded except for a fold of his dark-blue mantle drawn over his head, without any gold band, barefoot, dusty and tired",
+  "DESERT": "the dry, steep eastern slopes of the Mount of Olives, bare pale limestone hills with thorn bushes falling away toward a far desert",
+  "FOLLOW": "David's followers, a long, weary line of Israelite men, women and children on foot in dusty wool clothes of cream, brown and grey, with bundles on their backs",
+  "ISRAELMEN": "men of Israel, bearded men with warm olive-brown skin in ankle-length and knee-length wool clothes of brown, cream, blue-grey and dull red",
+  "ELDERS": "elders of Israel, old men with warm olive-brown skin and grey or white beards, in ankle-length wool robes of brown, grey, cream and dull red",
+  "ASOLD": "Absalom's soldiers, bearded Israelite men in knee-length tunics of brown and dull red wool with leather belts, each with a plain red cloth band round his forehead, with bronze-tipped spears and round hide shields, without helmets",
+  "JORDAN": "the river Jordan: a narrow, fast, muddy-green river between banks thick with willows, tamarisks and reeds, with bare pale hills beyond",
+  "BAHURIM": "the walled courtyard of a small, plain village house of field stones, with a packed earth floor, a clay oven and a round well mouth level with the ground",
+  "WWIFE": "a sturdy, quick-witted Israelite housewife of about forty-five with warm olive-brown skin and a strong, lined face, in an ankle-length long-sleeved dress of brown wool with a cream linen head scarf",
+  "MAHAN": "Mahanaim, a small, strong walled town of rough brown stone on a green hill in Gilead, with one deep gateway between two square towers; no domes, no arches, no flags",
+  "GATE": "the deep gateway of a walled town, built of rough brown stone, with an outer gate and an inner gate of heavy timber and a small open space with a stone bench between them, and a flat roof above",
+  "FOREST": "the forest of Ephraim: a dense, dark, tangled wood of huge old oaks with low, thick, twisting branches, undergrowth, thorns and hidden rocky ravines",
+  "OAK": "a huge old oak with low, thick, twisting branches",
+  "CUSH": "a Cushite runner, a tall, lean, long-legged man of about thirty with very dark brown skin, a shaved head and a short black beard, in a knee-length tunic of plain white linen with a red leather belt, barefoot",
+  "WATCH": "a watchman, a bearded man of about forty in a knee-length grey wool tunic and a brown cloak, a ram's horn hanging at his belt",
+  "SOLDIER": "an honest-faced Israelite soldier of about thirty with a short dark beard, in a knee-length brown wool tunic and a plain brown leather corselet, with a plain blue-grey cloth band round his forehead",
+  "SHOBI": "Shobi the Ammonite, a slim, dignified man of about forty with light brown skin and a pointed black beard, in an ankle-length robe of dull yellow wool with a fringed hem and a stiff, round, dark felt cap",
+  "MACHIR": "Machir, a stout, cheerful man of about sixty with a round face and a short grey beard, in an ankle-length robe of blue wool",
+  "ONLYD": "David is the only man in a dark-blue mantle",
+  "ONLYAB": "Absalom is the only man with very long hair and the only one in white with a crimson border",
+  "COUNCIL": "a plain, spacious council room with walls of smooth pale stone and a ceiling and posts of red-brown cedar wood; indoors, no carving, no pictures, no writing",
+  "WOODBG": "Behind there are only dark tree trunks and leaves, out of focus: no walls, no buildings, no tents",
+  "PICTURED": "Painted as something only spoken of: in soft, dim light, the edges of the picture fading into shadow"
+ },
+ "voices": {
+  "D": "am_puck",
+  "Z": "bm_daniel",
+  "SH": "bm_lewis 1",
+  "AI": "am_fenrir",
+  "AB": "am_adam",
+  "HU": "bm_george 1",
+  "AH": "am_onyx",
+  "J": "bm_fable -1",
+  "AM": "am_liam",
+  "SV": "am_echo",
+  "WO": "bf_emma",
+  "FR": "am_onyx -1",
+  "PE": "am_echo -1",
+  "MA": "am_michael",
+  "CU": "am_fenrir 1",
+  "WA": "am_eric"
+ },
+ "beats": [
+  {
+   "id": "b16_01",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When David had gone a little beyond the summit, Ziba the servant of Mephibosheth was there to meet him. He had a pair of saddled donkeys loaded with two hundred loaves of bread, a hundred clusters of raisins, a hundred summer fruits, and a skin of wine."
+    }
+   ]
+  },
+  {
+   "id": "b16_02",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "Why do you have these?"
+    },
+    {
+     "sp": "N",
+     "text": "asked the king. Ziba replied,"
+    },
+    {
+     "sp": "Z",
+     "text": "The donkeys are for the king’s household to ride, the bread and summer fruit are for the young men to eat, and the wine is to refresh those who become exhausted in the wilderness."
+    }
+   ]
+  },
+  {
+   "id": "b16_03",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "Where is your master’s grandson?"
+    },
+    {
+     "sp": "N",
+     "text": "asked the king. And Ziba answered,"
+    },
+    {
+     "sp": "Z",
+     "text": "Indeed, he is staying in Jerusalem, for he has said, ‘Today, the house of Israel will restore to me the kingdom of my grandfather.’"
+    }
+   ]
+  },
+  {
+   "id": "b16_04",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the king said to Ziba,"
+    },
+    {
+     "sp": "D",
+     "text": "All that belongs to Mephibosheth is now yours!"
+    },
+    {
+     "sp": "Z",
+     "text": "I humbly bow before you,"
+    },
+    {
+     "sp": "N",
+     "text": "said Ziba."
+    },
+    {
+     "sp": "Z",
+     "text": "May I find favor in your eyes, my lord the king!"
+    }
+   ]
+  },
+  {
+   "id": "b16_05",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As King David approached Bahurim, a man from the family of the house of Saul was just coming out. His name was Shimei son of Gera, and as he approached, he kept yelling out curses."
+    }
+   ]
+  },
+  {
+   "id": "b16_06",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He threw stones at David and at all the servants of the king, though the troops and all the mighty men were on David’s right and left."
+    }
+   ]
+  },
+  {
+   "id": "b16_07",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And as he yelled curses, Shimei said,"
+    },
+    {
+     "sp": "SH",
+     "text": "Get out, get out, you worthless man of bloodshed!"
+    }
+   ]
+  },
+  {
+   "id": "b16_08",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SH",
+     "text": "The LORD has paid you back for all the blood of the house of Saul, in whose place you have reigned, and the LORD has delivered the kingdom into the hand of your son Absalom. See, you have come to ruin because you are a man of bloodshed!"
+    }
+   ]
+  },
+  {
+   "id": "b16_09",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Abishai son of Zeruiah said to the king,"
+    },
+    {
+     "sp": "AI",
+     "text": "Why should this dead dog curse my lord the king? Let me go over and cut off his head!"
+    }
+   ]
+  },
+  {
+   "id": "b16_10",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the king replied,"
+    },
+    {
+     "sp": "D",
+     "text": "What have I to do with you, O sons of Zeruiah? If he curses me because the LORD told him, ‘Curse David,’ who can ask, ‘Why did you do this?’"
+    }
+   ]
+  },
+  {
+   "id": "b16_11",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David said to Abishai and to all his servants,"
+    },
+    {
+     "sp": "D",
+     "text": "Behold, my own son, my own flesh and blood, seeks my life. How much more, then, this Benjamite! Leave him alone and let him curse me, for the LORD has told him so."
+    }
+   ]
+  },
+  {
+   "id": "b16_12",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "Perhaps the LORD will see my affliction and repay me with good for the cursing I receive today."
+    }
+   ]
+  },
+  {
+   "id": "b16_13",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David and his men proceeded along the road as Shimei went along the ridge of the hill opposite him. As Shimei went, he yelled curses, threw stones, and flung dust at David."
+    }
+   ]
+  },
+  {
+   "id": "b16_14",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Finally, the king and all the people with him arrived, exhausted. And there he refreshed himself."
+    }
+   ]
+  },
+  {
+   "id": "b16_15",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Absalom and all the men of Israel came to Jerusalem, and Ahithophel was with him."
+    }
+   ]
+  },
+  {
+   "id": "b16_16",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And David’s friend Hushai the Archite went to Absalom and said to him,"
+    },
+    {
+     "sp": "HU",
+     "text": "Long live the king! Long live the king!"
+    }
+   ]
+  },
+  {
+   "id": "b16_17",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AB",
+     "text": "Is this the loyalty you show your friend?"
+    },
+    {
+     "sp": "N",
+     "text": "Absalom replied."
+    },
+    {
+     "sp": "AB",
+     "text": "Why did you not go with your friend?"
+    }
+   ]
+  },
+  {
+   "id": "b16_18",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "Not at all,"
+    },
+    {
+     "sp": "N",
+     "text": "Hushai answered."
+    },
+    {
+     "sp": "HU",
+     "text": "For the one chosen by the LORD, by this people, and by all the men of Israel—his I will be, and with him I will remain."
+    }
+   ]
+  },
+  {
+   "id": "b16_19",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "Furthermore, whom should I serve if not his son? As I served in your father’s presence, so also I will serve in yours."
+    }
+   ]
+  },
+  {
+   "id": "b16_20",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Absalom said to Ahithophel,"
+    },
+    {
+     "sp": "AB",
+     "text": "Give me counsel. What should we do?"
+    }
+   ]
+  },
+  {
+   "id": "b16_21",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Ahithophel replied,"
+    },
+    {
+     "sp": "AH",
+     "text": "Sleep with your father’s concubines, whom he has left to take care of the palace. When all Israel hears that you have become a stench to your father, then the hands of all who are with you will be strengthened."
+    }
+   ]
+  },
+  {
+   "id": "b16_22",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they pitched a tent for Absalom on the roof, and he slept with his father’s concubines in the sight of all Israel."
+    }
+   ]
+  },
+  {
+   "id": "b16_23",
+   "ref": {
+    "book": "2SA",
+    "ch": 16,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now in those days the advice of Ahithophel was like the consultation of the word of God. Such was the regard that both David and Absalom had for Ahithophel’s advice."
+    }
+   ]
+  },
+  {
+   "id": "b17_01",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Furthermore, Ahithophel said to Absalom,"
+    },
+    {
+     "sp": "AH",
+     "text": "Let me choose twelve thousand men and set out tonight in pursuit of David."
+    }
+   ]
+  },
+  {
+   "id": "b17_02",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AH",
+     "text": "I will attack him while he is weak and weary; I will throw him into a panic, and all the people with him will flee; I will strike down only the king"
+    }
+   ]
+  },
+  {
+   "id": "b17_03",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AH",
+     "text": "and bring all the people back to you as a bride returning to her husband. You seek the life of only one man; then all the people will be at peace."
+    }
+   ]
+  },
+  {
+   "id": "b17_04",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "This proposal seemed good to Absalom and all the elders of Israel."
+    }
+   ]
+  },
+  {
+   "id": "b17_05",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Absalom said,"
+    },
+    {
+     "sp": "AB",
+     "text": "Summon Hushai the Archite as well, and let us hear what he too has to say."
+    }
+   ]
+  },
+  {
+   "id": "b17_06",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Hushai came to Absalom, who told him,"
+    },
+    {
+     "sp": "AB",
+     "text": "Ahithophel has spoken this proposal. Should we carry it out? If not, what do you say?"
+    }
+   ]
+  },
+  {
+   "id": "b17_07",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Hushai replied,"
+    },
+    {
+     "sp": "HU",
+     "text": "This time the advice of Ahithophel is not sound."
+    }
+   ]
+  },
+  {
+   "id": "b17_08",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He continued,"
+    },
+    {
+     "sp": "HU",
+     "text": "You know your father and his men. They are mighty men, and as fierce as a wild bear robbed of her cubs. Moreover, your father is a man of war who will not spend the night with the troops."
+    }
+   ]
+  },
+  {
+   "id": "b17_09",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "Surely by now he is hiding in a cave or some other location. If some of your troops fall first, whoever hears of it will say, ‘There has been a slaughter among the troops who follow Absalom.’"
+    }
+   ]
+  },
+  {
+   "id": "b17_10",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "Then even the most valiant soldier with the heart of a lion will melt with fear, because all Israel knows that your father is a mighty man who has valiant men with him."
+    }
+   ]
+  },
+  {
+   "id": "b17_11",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "Instead, I advise that all Israel from Dan to Beersheba—a multitude like the sand on the seashore—be gathered to you, and that you yourself lead them into battle."
+    }
+   ]
+  },
+  {
+   "id": "b17_12",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "Then we will attack David wherever we find him, and we will descend on him like dew on the ground. And of all the men with him, not even one will remain."
+    }
+   ]
+  },
+  {
+   "id": "b17_13",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "If he retreats to a city, all Israel will bring ropes to that city, and we will drag it down to the valley until not even a pebble can be found there."
+    }
+   ]
+  },
+  {
+   "id": "b17_14",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Absalom and all the men of Israel said,"
+    },
+    {
+     "sp": "AB",
+     "text": "The advice of Hushai the Archite is better than that of Ahithophel."
+    },
+    {
+     "sp": "N",
+     "text": "For the LORD had purposed to thwart the good counsel of Ahithophel in order to bring disaster on Absalom."
+    }
+   ]
+  },
+  {
+   "id": "b17_15",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Hushai told Zadok and Abiathar, the priests,"
+    },
+    {
+     "sp": "HU",
+     "text": "This is what Ahithophel has advised Absalom and the elders of Israel, and this is what I have advised."
+    }
+   ]
+  },
+  {
+   "id": "b17_16",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HU",
+     "text": "Now send quickly and tell David, ‘Do not spend the night at the fords of the wilderness, but be sure to cross over. Otherwise the king and all the people with him will be swallowed up.’"
+    }
+   ]
+  },
+  {
+   "id": "b17_17",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Jonathan and Ahimaaz were staying at En-rogel, where a servant girl would come and pass along information to them. They in turn would go and inform King David, for they dared not be seen entering the city."
+    }
+   ]
+  },
+  {
+   "id": "b17_18",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But a young man did see them and told Absalom. So the two left quickly and came to the house of a man in Bahurim. He had a well in his courtyard, and they climbed down into it."
+    }
+   ]
+  },
+  {
+   "id": "b17_19",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the man’s wife took a covering and spread it over the mouth of the well, and scattered grain over it so nobody would know a thing."
+    }
+   ]
+  },
+  {
+   "id": "b17_20",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Absalom’s servants came to the woman at the house, they asked,"
+    },
+    {
+     "sp": "SV",
+     "text": "Where are Ahimaaz and Jonathan?"
+    },
+    {
+     "sp": "WO",
+     "text": "They have crossed over the brook,"
+    },
+    {
+     "sp": "N",
+     "text": "she replied. The men searched but did not find them, so they returned to Jerusalem."
+    }
+   ]
+  },
+  {
+   "id": "b17_21",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After the men had gone, Ahimaaz and Jonathan climbed up out of the well and went to inform King David, saying,"
+    },
+    {
+     "sp": "AM",
+     "text": "Get up and cross over the river at once, for Ahithophel has given this advice against you."
+    }
+   ]
+  },
+  {
+   "id": "b17_22",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David and all the people with him got up and crossed the Jordan. By daybreak, there was no one left who had not crossed the Jordan."
+    }
+   ]
+  },
+  {
+   "id": "b17_23",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Ahithophel saw that his advice had not been followed, he saddled his donkey and set out for his house in his hometown. He put his affairs in order and hanged himself. So he died and was buried in his father’s tomb."
+    }
+   ]
+  },
+  {
+   "id": "b17_24",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David went to Mahanaim, and Absalom crossed the Jordan with all the men of Israel."
+    }
+   ]
+  },
+  {
+   "id": "b17_25",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Absalom had appointed Amasa over the army in place of Joab. Amasa was the son of a man named Ithra, the Ishmaelite who had married Abigail, the daughter of Nahash and sister of Zeruiah the mother of Joab."
+    }
+   ]
+  },
+  {
+   "id": "b17_26",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the Israelites and Absalom camped in the land of Gilead."
+    }
+   ]
+  },
+  {
+   "id": "b17_27",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When David came to Mahanaim, he was met by Shobi son of Nahash from Rabbah of the Ammonites, Machir son of Ammiel from Lo-debar, and Barzillai the Gileadite from Rogelim."
+    }
+   ]
+  },
+  {
+   "id": "b17_28",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They brought beds, basins, and earthen vessels, as well as wheat, barley, flour, roasted grain, beans, lentils,"
+    }
+   ]
+  },
+  {
+   "id": "b17_29",
+   "ref": {
+    "book": "2SA",
+    "ch": 17,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "honey, curds, sheep, and cheese from the herd for David and his people to eat. For they said,"
+    },
+    {
+     "sp": "FR",
+     "text": "The people have become hungry, exhausted, and thirsty in the wilderness."
+    }
+   ]
+  },
+  {
+   "id": "b18_01",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David reviewed his troops and appointed over them commanders of thousands and of hundreds."
+    }
+   ]
+  },
+  {
+   "id": "b18_02",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He sent out the troops, a third under Joab, a third under Joab’s brother Abishai son of Zeruiah, and a third under Ittai the Gittite. And the king said to the troops,"
+    },
+    {
+     "sp": "D",
+     "text": "I will surely march out with you as well."
+    }
+   ]
+  },
+  {
+   "id": "b18_03",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the people pleaded,"
+    },
+    {
+     "sp": "PE",
+     "text": "You must not go out! For if we have to flee, they will pay no attention to us. Even if half of us die, they will not care; but you are worth ten thousand of us. It is better for now if you support us from the city."
+    }
+   ]
+  },
+  {
+   "id": "b18_04",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "I will do whatever seems best to you,"
+    },
+    {
+     "sp": "N",
+     "text": "the king replied. So he stood beside the gate, while all the troops marched out by hundreds and by thousands."
+    }
+   ]
+  },
+  {
+   "id": "b18_05",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the king had commanded Joab, Abishai, and Ittai,"
+    },
+    {
+     "sp": "D",
+     "text": "Treat the young man Absalom gently for my sake."
+    },
+    {
+     "sp": "N",
+     "text": "And all the people heard the king’s orders to each of the commanders regarding Absalom."
+    }
+   ]
+  },
+  {
+   "id": "b18_06",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David’s army marched into the field to engage Israel in the battle, which took place in the forest of Ephraim."
+    }
+   ]
+  },
+  {
+   "id": "b18_07",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "There the people of Israel were defeated by David’s servants, and the slaughter was great that day—twenty thousand men."
+    }
+   ]
+  },
+  {
+   "id": "b18_08",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The battle spread over the whole countryside, and that day the forest devoured more people than the sword."
+    }
+   ]
+  },
+  {
+   "id": "b18_09",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Absalom was riding on his mule when he met the servants of David, and as the mule went under the thick branches of a large oak, Absalom’s head was caught fast in the tree. The mule under him kept going, so that he was suspended in midair."
+    }
+   ]
+  },
+  {
+   "id": "b18_10",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When one of the men saw this, he told Joab,"
+    },
+    {
+     "sp": "MA",
+     "text": "I just saw Absalom hanging in an oak tree!"
+    }
+   ]
+  },
+  {
+   "id": "b18_11",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "J",
+     "text": "You just saw him!"
+    },
+    {
+     "sp": "N",
+     "text": "Joab exclaimed."
+    },
+    {
+     "sp": "J",
+     "text": "Why did you not strike him to the ground right there? I would have given you ten shekels of silver and a warrior’s belt!"
+    }
+   ]
+  },
+  {
+   "id": "b18_12",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The man replied,"
+    },
+    {
+     "sp": "MA",
+     "text": "Even if a thousand shekels of silver were weighed out into my hands, I would not raise my hand against the son of the king. For we heard the king command you and Abishai and Ittai, ‘Protect the young man Absalom for my sake.’"
+    }
+   ]
+  },
+  {
+   "id": "b18_13",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MA",
+     "text": "If I had jeopardized my own life—and nothing is hidden from the king—you would have abandoned me."
+    }
+   ]
+  },
+  {
+   "id": "b18_14",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Joab declared,"
+    },
+    {
+     "sp": "J",
+     "text": "I am not going to wait like this with you!"
+    },
+    {
+     "sp": "N",
+     "text": "And he took three spears in his hand and thrust them through the heart of Absalom while he was still alive in the oak tree."
+    }
+   ]
+  },
+  {
+   "id": "b18_15",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And ten young men who carried Joab’s armor surrounded Absalom, struck him, and killed him."
+    }
+   ]
+  },
+  {
+   "id": "b18_16",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joab blew the ram’s horn, and the troops broke off their pursuit of Israel because Joab had restrained them."
+    }
+   ]
+  },
+  {
+   "id": "b18_17",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They took Absalom, cast him into a large pit in the forest, and piled a huge mound of stones over him. Meanwhile, all the Israelites fled, each to his home."
+    }
+   ]
+  },
+  {
+   "id": "b18_18",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "During his lifetime, Absalom had set up for himself a pillar in the King’s Valley, for he had said,"
+    },
+    {
+     "sp": "AB",
+     "text": "I have no son to preserve the memory of my name."
+    },
+    {
+     "sp": "N",
+     "text": "So he gave the pillar his name, and to this day it is called Absalom’s Monument."
+    }
+   ]
+  },
+  {
+   "id": "b18_19",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Ahimaaz son of Zadok said,"
+    },
+    {
+     "sp": "AM",
+     "text": "Please let me run and tell the king the good news that the LORD has avenged him of his enemies."
+    }
+   ]
+  },
+  {
+   "id": "b18_20",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Joab replied,"
+    },
+    {
+     "sp": "J",
+     "text": "You are not the man to take good news today. You may do it another day, but you must not do so today, because the king’s son is dead."
+    }
+   ]
+  },
+  {
+   "id": "b18_21",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joab said to a Cushite,"
+    },
+    {
+     "sp": "J",
+     "text": "Go, tell the king what you have seen."
+    },
+    {
+     "sp": "N",
+     "text": "The Cushite bowed to Joab and took off running."
+    }
+   ]
+  },
+  {
+   "id": "b18_22",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Ahimaaz son of Zadok, however, persisted and said to Joab,"
+    },
+    {
+     "sp": "AM",
+     "text": "No matter what, please let me also run behind the Cushite!"
+    },
+    {
+     "sp": "J",
+     "text": "My son,"
+    },
+    {
+     "sp": "N",
+     "text": "Joab replied,"
+    },
+    {
+     "sp": "J",
+     "text": "why do you want to run, since you will not receive a reward?"
+    }
+   ]
+  },
+  {
+   "id": "b18_23",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AM",
+     "text": "No matter what, I want to run!"
+    },
+    {
+     "sp": "N",
+     "text": "he replied."
+    },
+    {
+     "sp": "J",
+     "text": "Then run!"
+    },
+    {
+     "sp": "N",
+     "text": "Joab told him. So Ahimaaz ran by way of the plain and outran the Cushite."
+    }
+   ]
+  },
+  {
+   "id": "b18_24",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now David was sitting between the two gates when the watchman went up to the roof of the gateway by the wall, looked out, and saw a man running alone."
+    }
+   ]
+  },
+  {
+   "id": "b18_25",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So he called out and told the king."
+    },
+    {
+     "sp": "D",
+     "text": "If he is alone,"
+    },
+    {
+     "sp": "N",
+     "text": "the king replied,"
+    },
+    {
+     "sp": "D",
+     "text": "he bears good news."
+    },
+    {
+     "sp": "N",
+     "text": "As the first runner drew near,"
+    }
+   ]
+  },
+  {
+   "id": "b18_26",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "the watchman saw another man running, and he called out to the gatekeeper,"
+    },
+    {
+     "sp": "WA",
+     "text": "Look! Another man is running alone!"
+    },
+    {
+     "sp": "D",
+     "text": "This one also brings good news,"
+    },
+    {
+     "sp": "N",
+     "text": "said the king."
+    }
+   ]
+  },
+  {
+   "id": "b18_27",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The watchman said,"
+    },
+    {
+     "sp": "WA",
+     "text": "The first man appears to me to be running like Ahimaaz son of Zadok."
+    },
+    {
+     "sp": "D",
+     "text": "This is a good man,"
+    },
+    {
+     "sp": "N",
+     "text": "said the king."
+    },
+    {
+     "sp": "D",
+     "text": "He comes with good news."
+    }
+   ]
+  },
+  {
+   "id": "b18_28",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Ahimaaz called out to the king,"
+    },
+    {
+     "sp": "AM",
+     "text": "All is well!"
+    },
+    {
+     "sp": "N",
+     "text": "And he bowed facedown before the king. He continued,"
+    },
+    {
+     "sp": "AM",
+     "text": "Blessed be the LORD your God! He has delivered up the men who raised their hands against my lord the king."
+    }
+   ]
+  },
+  {
+   "id": "b18_29",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The king asked,"
+    },
+    {
+     "sp": "D",
+     "text": "Is the young man Absalom all right?"
+    },
+    {
+     "sp": "N",
+     "text": "And Ahimaaz replied,"
+    },
+    {
+     "sp": "AM",
+     "text": "When Joab sent the king’s servant and your servant, I saw a great tumult, but I do not know what it was."
+    }
+   ]
+  },
+  {
+   "id": "b18_30",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "D",
+     "text": "Move aside,"
+    },
+    {
+     "sp": "N",
+     "text": "said the king,"
+    },
+    {
+     "sp": "D",
+     "text": "and stand here."
+    },
+    {
+     "sp": "N",
+     "text": "So he stepped aside."
+    }
+   ]
+  },
+  {
+   "id": "b18_31",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Just then the Cushite came and said,"
+    },
+    {
+     "sp": "CU",
+     "text": "May my lord the king hear the good news: Today the LORD has avenged you of all who rose up against you!"
+    }
+   ]
+  },
+  {
+   "id": "b18_32",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The king asked the Cushite,"
+    },
+    {
+     "sp": "D",
+     "text": "Is the young man Absalom all right?"
+    },
+    {
+     "sp": "N",
+     "text": "And the Cushite replied,"
+    },
+    {
+     "sp": "CU",
+     "text": "May the enemies of my lord the king and all who rise up against you to harm you be like that young man."
+    }
+   ]
+  },
+  {
+   "id": "b18_33",
+   "ref": {
+    "book": "2SA",
+    "ch": 18,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The king was shaken and went up to the chamber over the gate and wept. And as he walked, he cried out,"
+    },
+    {
+     "sp": "D",
+     "text": "O my son Absalom! My son, my son Absalom! If only I had died instead of you, O Absalom, my son, my son!"
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-ABISHAI-FIFTY",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "ABISHAI"
+   ],
+   "prompt": "Character reference sheet of {ABISHAI_50}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The attached portrait shows him twenty years younger. Now he is clearly fifty: a lined, scarred face, and his hair and beard have turned iron-grey. {SHEETBG}."
+  },
+  {
+   "id": "REF-AMASA",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {AMASA}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "REF-BARZILLAI",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BARZILLAI}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "REF-SHIMEI",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {SHIMEI}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "verses": "16:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "On {DESERT}: {DAVID_50}, leads {FOLLOW}, down a stony track. {FLEE}. Wide view."
+  },
+  {
+   "id": "A01b",
+   "verses": "16:1",
+   "tag": "T",
+   "refs": [
+    "ZIBA"
+   ],
+   "prompt": "{ZIBA}, stands waiting at the side of a stony hill track holding the halters of two saddled grey donkeys that are heavily loaded with baskets of round loaves, bunches of dark raisins, summer fruit and one bulging wineskin. {ONE}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "A02a",
+   "verses": "16:2",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "ZIBA"
+   ],
+   "prompt": "{DAVID_50}, on the left, points with a questioning look at two loaded donkeys; {ZIBA}, on the right, spreads his hands and explains. {FLEE}. {TWO}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "A02b",
+   "verses": "16:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of baskets heaped with round loaves of bread, clusters of dark raisins and yellow and red summer fruit, and one goatskin of wine, tied on a donkey's back. {NOPEOPLE}."
+  },
+  {
+   "id": "A03a",
+   "verses": "16:3",
+   "tag": "T",
+   "refs": [
+    "ZIBA"
+   ],
+   "prompt": "Close view of {ZIBA}, speaking smoothly with a hand on his chest, his small eyes sliding aside. {ONE}. {OPENBG}."
+  },
+  {
+   "id": "A03b",
+   "verses": "16:3",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Close view of {DAVID_50}, hearing painful news, his brow tightening. {FLEE}. {ONE}. {OPENBG}."
+  },
+  {
+   "id": "A04a",
+   "verses": "16:4",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "ZIBA"
+   ],
+   "prompt": "{ZIBA}, bows very low from the waist before {DAVID_50}, who stretches out a hand over him in a hasty grant. {FLEE}. {TWO}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "A04b",
+   "verses": "16:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A quiet stone farmhouse among ripe fields and olive trees, with no one at its door. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "A05a",
+   "verses": "16:5",
+   "tag": "T",
+   "refs": [
+    "SHIMEI"
+   ],
+   "prompt": "{SHIMEI}, comes striding out from a small village of low stone houses on a hillside, his arm flung up and his face twisted with hate. {ONE}. Medium wide view."
+  },
+  {
+   "id": "A05b",
+   "verses": "16:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A wide view of a stony valley road: far below {FOLLOW}, pass along it, and on the ridge above them stands one lone, thin man in a mustard-yellow robe with his arms raised. No houses near."
+  },
+  {
+   "id": "A06a",
+   "verses": "16:6",
+   "tag": "T",
+   "refs": [
+    "SHIMEI"
+   ],
+   "prompt": "{SHIMEI}, on a hillside above a road, swings his arm back with a stone in his hand. {ONE}. {OPENBG}. Medium view from below."
+  },
+  {
+   "id": "A06b",
+   "verses": "16:6",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, walks on with bowed head along a stony road, closely surrounded on his right and left by {MIGHTY}, who lift their round shields to cover him. {FLEE}. {ONLYD}. Medium wide view."
+  },
+  {
+   "id": "A07a",
+   "verses": "16:7",
+   "tag": "T",
+   "refs": [
+    "SHIMEI"
+   ],
+   "prompt": "Close view of {SHIMEI}, cursing, his thin grey hair blown about, his eyes burning with old hatred. {ONE}. {OPENBG}."
+  },
+  {
+   "id": "A08a",
+   "verses": "16:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. An empty wooden throne with a long, broken spear leaning against it in a dark, dusty hall with cobwebs. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "A08b",
+   "verses": "16:8",
+   "tag": "T",
+   "refs": [
+    "SHIMEI"
+   ],
+   "prompt": "{SHIMEI}, stands on a rock and points down with an outstretched arm in accusation, dark clouds behind him. {ONE}. Medium view from below."
+  },
+  {
+   "id": "A08c",
+   "verses": "16:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A narrow gold band lies in the dust of a stony road. {NOPEOPLE}. {NOWRITE}. Close view."
+  },
+  {
+   "id": "A09a",
+   "verses": "16:9",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "ABISHAI_50"
+   ],
+   "prompt": "{ABISHAI_50}, burning with anger, turns to {DAVID_50}, and grips the hilt of the sheathed dagger at his belt, pointing up at the hillside with the other hand. {FLEE}. {TWO}. {OPENBG}. {NOSWORD}. Medium view."
+  },
+  {
+   "id": "A10a",
+   "verses": "16:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "ABISHAI_50"
+   ],
+   "prompt": "{DAVID_50}, lays a restraining hand on the arm of {ABISHAI_50}, and shakes his head. {FLEE}. {TWO}. {OPENBG}. {NOSWORD}. Medium close view."
+  },
+  {
+   "id": "A10b",
+   "verses": "16:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Close view of {DAVID_50}, looking up toward the sky with grief and humble surrender. {FLEE}. {ONE}. {NOHALO}. Plain pale sky behind."
+  },
+  {
+   "id": "A11a",
+   "verses": "16:11",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, stands among a group of {MIGHTY}, and speaks to them with an open hand, sorrowful and calm. {FLEE}. {ONLYD}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "A11b",
+   "verses": "16:11",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{IMAGINED}. King David as a younger father in a dark-blue mantle, seen from behind, holds the hand of a small boy with very thick, long black-brown hair and walks with him through a sunlit field. {TWO}."
+  },
+  {
+   "id": "A12a",
+   "verses": "16:12",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, walks alone in front of the others, his face lifted a little, bearing the shame with quiet hope. {FLEE}. {ONE}. {OPENBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A13a",
+   "verses": "16:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two lines side by side on a bare hillside: below on the road {FOLLOW}, trudge along, and above them on the ridge a lone thin man in a mustard-yellow robe keeps pace, throwing up handfuls of dust. Wide view."
+  },
+  {
+   "id": "A13b",
+   "verses": "16:13",
+   "tag": "T",
+   "refs": [
+    "SHIMEI"
+   ],
+   "prompt": "Close view of {SHIMEI}, bending to scoop up a handful of dry dust and small stones from the hillside. {ONE}. {OPENBG}."
+  },
+  {
+   "id": "A14a",
+   "verses": "16:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At evening {FOLLOW}, have sunk down exhausted on the ground near a clump of tamarisk trees by a shallow stream; some drink from their hands. Wide view."
+  },
+  {
+   "id": "A14b",
+   "verses": "16:14",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, sits on the ground against a tree in the dusk and drinks water from a plain clay bowl held in both hands. {FLEE}. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A15a",
+   "verses": "16:15",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "{ABSALOM}, rides on a dark-brown mule up the steep road into {CITY}, at the head of a great crowd of {ISRAELMEN}. {ONLYAB}. Wide view."
+  },
+  {
+   "id": "A15b",
+   "verses": "16:15",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "AHITHOPHEL"
+   ],
+   "prompt": "In the street of a small stone town {AHITHOPHEL}, walks close beside {ABSALOM}, speaking to him in a low voice. {TWO} in front; blurred men behind. {STREETBG}. Medium view."
+  },
+  {
+   "id": "A15c",
+   "verses": "16:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The empty gate of {CITY}, standing wide open at evening, as a dark crowd approaches far below on the road. Wide view."
+  },
+  {
+   "id": "A16a",
+   "verses": "16:16",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "HUSHAI"
+   ],
+   "prompt": "{PALROOM}: {HUSHAI}, on the left, bows low with his hand on his heart before {ABSALOM}, who sits on a plain cedar chair on the right. {TWO}. Medium wide view."
+  },
+  {
+   "id": "A17a",
+   "verses": "16:17",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "Close view of {ABSALOM}, with one eyebrow raised, mocking and suspicious, looking at someone outside the frame. {ONE}. {PALBG}."
+  },
+  {
+   "id": "A18a",
+   "verses": "16:18",
+   "tag": "T",
+   "refs": [
+    "HUSHAI"
+   ],
+   "prompt": "Medium close view of {HUSHAI}, answering calmly with open hands, his face giving nothing away. {ONE}. {PALBG}."
+  },
+  {
+   "id": "A18b",
+   "verses": "16:18",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "Close view of {ABSALOM}, listening, his suspicion slowly turning to vanity, one hand stroking his short beard. {ONE}. {PALBG}."
+  },
+  {
+   "id": "A19a",
+   "verses": "16:19",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "HUSHAI"
+   ],
+   "prompt": "{HUSHAI}, stands with folded hands before the seated {ABSALOM}, who leans back, pleased and flattered. {TWO}. {PALROOM}. Medium view."
+  },
+  {
+   "id": "A20a",
+   "verses": "16:20",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "AHITHOPHEL"
+   ],
+   "prompt": "{COUNCIL}: {ABSALOM}, leans forward on his chair and holds out an open hand, asking counsel of {AHITHOPHEL}, who stands before him. {TWO}. Medium view."
+  },
+  {
+   "id": "A21a",
+   "verses": "16:21",
+   "tag": "T",
+   "refs": [
+    "AHITHOPHEL"
+   ],
+   "prompt": "Close view of {AHITHOPHEL}, speaking with cold, clear certainty, one finger raised. {ONE}. {PALBG}."
+  },
+  {
+   "id": "A21b",
+   "verses": "16:21",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long, dim corridor of smooth pale stone with one closed cedar-wood door at its end and a small oil lamp on the floor. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "A22a",
+   "verses": "16:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ROOF}. In the middle of it stands one plain, square tent of cream-white cloth, its curtain tightly closed, in hard evening light. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "A22b",
+   "verses": "16:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a narrow street of low stone houses a silent crowd of {ISRAELMEN}, seen from behind, looks up toward a high roof far above, where only the top of a pale tent shows. Some turn their faces away in shame. Wide view from below."
+  },
+  {
+   "id": "A23a",
+   "verses": "16:23",
+   "tag": "T",
+   "refs": [
+    "AHITHOPHEL"
+   ],
+   "prompt": "{COUNCIL}: {AHITHOPHEL}, sits in the middle, and a half circle of {ELDERS}, bends toward him, listening as if to an oracle. {NOHALO}. Medium wide view."
+  },
+  {
+   "id": "B01a",
+   "verses": "17:1",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "AHITHOPHEL"
+   ],
+   "prompt": "{COUNCIL}, at night by oil lamps: {AHITHOPHEL}, stands and lays out his plan with a hand spread over the table; {ABSALOM}, listens with shining interest. {TWO}. Medium view."
+  },
+  {
+   "id": "B01b",
+   "verses": "17:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A vast column of soldiers with spears marches at night along a valley road under a half moon, seen from a height. Very wide view."
+  },
+  {
+   "id": "B02a",
+   "verses": "17:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. At night weary people sleep on the ground round one dying fire, while on the dark ridge behind them the black outlines of many spears appear. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "B02b",
+   "verses": "17:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. One lone man in a dark-blue mantle, seen from behind, stands alone on a dark hillside while small groups of people run away from him in all directions. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "B03a",
+   "verses": "17:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A bride in a long crimson veil that covers her hair walks home at evening over a green field to a man who waits with open arms at the door of a stone house. {TWO}. Wide view."
+  },
+  {
+   "id": "B03b",
+   "verses": "17:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A great peaceful crowd of men, women and children streams through an open city gate in soft evening light. Wide view."
+  },
+  {
+   "id": "B04a",
+   "verses": "17:4",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "{COUNCIL}: {ABSALOM}, in the middle, nods, pleased, among a half circle of {ELDERS}, who nod with him. {ONLYAB}. Medium wide view."
+  },
+  {
+   "id": "B05a",
+   "verses": "17:5",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "{ABSALOM}, lifts one hand and sends a servant in a plain brown tunic running to the door of the council room. {TWO}. {PALROOM}. Medium wide view."
+  },
+  {
+   "id": "B06a",
+   "verses": "17:6",
+   "tag": "T",
+   "refs": [
+    "HUSHAI"
+   ],
+   "prompt": "{HUSHAI}, enters the council room through a cedar-wood door with a calm face, seen from the front. {ONE}. {PALBG}. Medium view."
+  },
+  {
+   "id": "B07a",
+   "verses": "17:7",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "HUSHAI",
+    "AHITHOPHEL"
+   ],
+   "prompt": "{COUNCIL}: {HUSHAI}, stands in the middle and shakes his head gravely; on the left {AHITHOPHEL}, turns and stares at him; on the right {ABSALOM}, sits and listens. {THREE}. Medium wide view."
+  },
+  {
+   "id": "B08a",
+   "verses": "17:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One huge brown bear stands reared up on its hind legs before the mouth of a rocky den on a wild mountainside, raging. {NOPEOPLE}. {NOBLOOD}."
+  },
+  {
+   "id": "B08b",
+   "verses": "17:8",
+   "tag": "T",
+   "refs": [
+    "HUSHAI"
+   ],
+   "prompt": "Medium close view of {HUSHAI}, painting a danger with both hands, his eyes wide. {ONE}. {PALBG}."
+  },
+  {
+   "id": "B09a",
+   "verses": "17:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. The dark mouth of a cave in a wild rock face at night, with the glint of two eyes and the shoulder of a man in a dark mantle just inside. {ONE}. No light effect."
+  },
+  {
+   "id": "B09b",
+   "verses": "17:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A troop of soldiers runs back in panic along a dark ravine, looking over their shoulders. They are {ASOLD}. {NOBLOOD}. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "B10a",
+   "verses": "17:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One great lion with a dark mane stands on a rock in the wilderness and lifts its head. {NOPEOPLE}. {OPENBG}."
+  },
+  {
+   "id": "B10b",
+   "verses": "17:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a strong, bearded soldier with a plain red cloth band round his forehead, whose face loses its courage, his eyes wide and his spear shaking. {ONE}. Dark background."
+  },
+  {
+   "id": "B11a",
+   "verses": "17:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A countless multitude of armed men covers hills and plain as far as the sea, seen from a great height. Very wide view."
+  },
+  {
+   "id": "B11b",
+   "verses": "17:11",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "Medium view of {ABSALOM}, imagining himself at the head of an army, his chin lifted, his hand on the sheath at his belt, his eyes bright with vanity. {ONE}. {PALBG}."
+  },
+  {
+   "id": "B12a",
+   "verses": "17:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of early-morning dew lying in clear drops on every blade of grass over a whole meadow. {NOPEOPLE}. No buildings."
+  },
+  {
+   "id": "B12b",
+   "verses": "17:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A silent host of small dark figures comes down over all the hills at once at dawn, surrounding one small valley. Very wide view from above."
+  },
+  {
+   "id": "B13a",
+   "verses": "17:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A great crowd of men hauls on long, thick ropes tied round the stones of a town wall on the edge of a deep valley. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B13b",
+   "verses": "17:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A bare, empty valley slope of dry earth where not one stone and not one wall is left, under a grey sky. Wide view."
+  },
+  {
+   "id": "B14a",
+   "verses": "17:14",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "HUSHAI"
+   ],
+   "prompt": "{COUNCIL}: {ABSALOM}, stands and claps {HUSHAI}, on the shoulder with approval, while a half circle of {ELDERS}, nods. {ONLYAB}. Medium wide view."
+  },
+  {
+   "id": "B14b",
+   "verses": "17:14",
+   "tag": "T",
+   "refs": [
+    "AHITHOPHEL"
+   ],
+   "prompt": "Close view of {AHITHOPHEL}, standing alone in half shadow, his face stony: he has understood that he is not heard. {ONE}. {PALBG}."
+  },
+  {
+   "id": "B14c",
+   "verses": "17:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A great, still night sky full of stars over the dark roofs of a small walled town on a ridge. No figure and no face in the sky. Very wide view."
+  },
+  {
+   "id": "B15a",
+   "verses": "17:15",
+   "tag": "T",
+   "refs": [
+    "HUSHAI",
+    "ZADOK_50",
+    "ABIATHAR_50"
+   ],
+   "prompt": "At night in a dark courtyard {HUSHAI}, whispers urgently to two priests in white linen: {ZADOK_50}, and {ABIATHAR_50}. {THREE}. One small oil lamp. Medium view."
+  },
+  {
+   "id": "B16a",
+   "verses": "17:16",
+   "tag": "T",
+   "refs": [
+    "HUSHAI"
+   ],
+   "prompt": "Close view of {HUSHAI}, whispering, one hand raised in urgent warning, lit from below by a small lamp. {ONE}. Dark background."
+  },
+  {
+   "id": "B16b",
+   "verses": "17:16",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A shallow ford of a river at night, pale stones and dark water under a half moon, dry hills behind. Wide view."
+  },
+  {
+   "id": "B17a",
+   "verses": "17:17",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ",
+    "JONATHAN_A"
+   ],
+   "prompt": "By a spring among rocks and olive trees outside a high city wall a servant woman of about thirty, in a brown wool dress and cream head scarf with a water jar on her shoulder, whispers to two young men: {AHIMAAZ}, and {JONATHAN_A}. {THREE}. Medium view."
+  },
+  {
+   "id": "B17b",
+   "verses": "17:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A servant woman of about thirty, in a brown wool dress and cream head scarf, walks out through a small gate in a high stone wall with an empty water jar, glancing back. {ONE}. Medium wide view."
+  },
+  {
+   "id": "B18a",
+   "verses": "17:18",
+   "tag": "T",
+   "refs": [],
+   "prompt": "From behind the corner of a stone wall a boy of about sixteen in a grey tunic secretly watches two young men who are talking far off by a spring. The boy is in the foreground. Medium wide view."
+  },
+  {
+   "id": "B18b",
+   "verses": "17:18",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ",
+    "JONATHAN_A"
+   ],
+   "prompt": "{AHIMAAZ}, and {JONATHAN_A}, run side by side along a stony path between low hills, looking back over their shoulders. {TWO}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "B18c",
+   "verses": "17:18",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ",
+    "JONATHAN_A"
+   ],
+   "prompt": "In {BAHURIM}: {JONATHAN_A}, is already down in the round well up to his shoulders, and {AHIMAAZ}, climbs in after him, holding on to the rim. {TWO}. Medium view."
+  },
+  {
+   "id": "B18d",
+   "verses": "17:18",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "A boy of about sixteen in a grey tunic kneels before {ABSALOM}, and points back toward the door, telling what he has seen. {TWO}. {PALROOM}. Medium wide view."
+  },
+  {
+   "id": "B19a",
+   "verses": "17:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {BAHURIM}: {WWIFE}, spreads a large, coarse brown cloth over the round mouth of the well so that it is hidden. {ONE}. Medium view."
+  },
+  {
+   "id": "B19b",
+   "verses": "17:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a woman's two hands, coming from long brown wool sleeves, scattering golden grain from a basket over a coarse brown cloth on the ground. {HANDS}."
+  },
+  {
+   "id": "B20a",
+   "verses": "17:20",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {BAHURIM}, where a brown cloth covered with grain lies on the ground: {WWIFE}, faces four armed men and points calmly away over the wall. The men are {ASOLD}. Exactly five people. Medium wide view."
+  },
+  {
+   "id": "B20b",
+   "verses": "17:20",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four soldiers of Absalom with plain red head bands walk away empty-handed along a road toward {CITY}, seen from behind. {FOUR}. Wide view."
+  },
+  {
+   "id": "B20c",
+   "verses": "17:20",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Looking up from the bottom of a dark, dry well: two young men press close against the stone wall in the darkness and hold their breath, thin threads of light falling through a cloth above. {TWO}. {NOHALO}."
+  },
+  {
+   "id": "B21a",
+   "verses": "17:21",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "AHIMAAZ"
+   ],
+   "prompt": "{AHIMAAZ}, kneels breathless on one knee before {DAVID_50}, at night by a small fire and speaks urgently, pointing toward a river. {FLEE}. {TWO}. Medium view."
+  },
+  {
+   "id": "B21b",
+   "verses": "17:21",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ",
+    "JONATHAN_A"
+   ],
+   "prompt": "In {BAHURIM}: {AHIMAAZ}, climbs up out of the round well and reaches a hand down to {JONATHAN_A}, whose head and shoulders are just appearing. {TWO}. Evening. Medium view."
+  },
+  {
+   "id": "B22a",
+   "verses": "17:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "By night {FOLLOW}, wade in a long line through the shallow ford of {JORDAN}, holding children and bundles high; a half moon above. Wide view."
+  },
+  {
+   "id": "B22b",
+   "verses": "17:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "First grey daylight on {JORDAN}: the whole people stands safe on the far, green bank, and the near bank lies empty. Very wide view."
+  },
+  {
+   "id": "B22c",
+   "verses": "17:22",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, stands knee-deep in the shallow ford of a dark river at night and helps an old woman across with a steady arm. {FLEE}. {TWO}. Medium view."
+  },
+  {
+   "id": "B23a",
+   "verses": "17:23",
+   "tag": "T",
+   "refs": [
+    "AHITHOPHEL"
+   ],
+   "prompt": "{AHITHOPHEL}, tightens the girth of a saddled grey donkey in a small stone yard at dawn, his face empty of hope. {ONE}. Medium view."
+  },
+  {
+   "id": "B23b",
+   "verses": "17:23",
+   "tag": "T",
+   "refs": [
+    "AHITHOPHEL"
+   ],
+   "prompt": "{AHITHOPHEL}, seen from behind, rides slowly away on a grey donkey along a lonely road through bare hills. {ONE}. Very wide view."
+  },
+  {
+   "id": "B23c",
+   "verses": "17:23",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A tidy, dim room: a table with neatly folded clothes, a ring and a bunch of wooden keys laid out in order, an empty chair, and a closed door. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "B23d",
+   "verses": "17:23",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A family tomb: a low, square opening cut in a pale rock face, closed by a heavy stone, under two old cypress trees at evening. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "B24a",
+   "verses": "17:24",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, and his men walk up a green hill toward {MAHAN}. {ONLYD}. Wide view."
+  },
+  {
+   "id": "B24b",
+   "verses": "17:24",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "{ABSALOM}, on a dark-brown mule, crosses the shallow ford of {JORDAN}, by day at the head of a great host. The host is {ASOLD}. {ONLYAB}. Wide view."
+  },
+  {
+   "id": "B25a",
+   "verses": "17:25",
+   "tag": "T",
+   "refs": [
+    "ABSALOM",
+    "AMASA"
+   ],
+   "prompt": "{ABSALOM}, on the left, lays his hand on the shoulder of {AMASA}, on the right, and appoints him commander before a row of soldiers. {TWO} in front. {OPENBG}. Medium view."
+  },
+  {
+   "id": "B25b",
+   "verses": "17:25",
+   "tag": "T",
+   "refs": [
+    "AMASA"
+   ],
+   "prompt": "Close view of {AMASA}, looking ahead with heavy, confident calm. {ONE}. {OPENBG}."
+  },
+  {
+   "id": "B25c",
+   "verses": "17:25",
+   "tag": "I",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "{JOAB_50}, stands alone on a hill at dusk, his arms folded, looking across a valley at the far camp of an enemy army. {ONE}. No flags. Wide view."
+  },
+  {
+   "id": "B26a",
+   "verses": "17:26",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A great army camp of hundreds of plain, low brown tents spreads over the wooded green hills of Gilead at dusk. Very wide view from a height. No flags."
+  },
+  {
+   "id": "B27a",
+   "verses": "17:27",
+   "tag": "T",
+   "refs": [
+    "BARZILLAI"
+   ],
+   "prompt": "Before {MAHAN}, three men come to welcome the king: {SHOBI}; {MACHIR}; and {BARZILLAI}. They stand side by side with open hands. {THREE}. Medium wide view."
+  },
+  {
+   "id": "B27b",
+   "verses": "17:27",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "BARZILLAI"
+   ],
+   "prompt": "{BARZILLAI}, holds both hands of {DAVID_50}, and looks at him with great kindness. {TWO}. {ONLYD}. Medium close view. Behind them only a rough brown stone wall."
+  },
+  {
+   "id": "B27c",
+   "verses": "17:27",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Medium view of {DAVID_50}, dusty and worn, looking with moved, grateful eyes at people who come toward him with gifts. {ONE}. Behind him only a rough brown stone wall."
+  },
+  {
+   "id": "B28a",
+   "verses": "17:28",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Servants in plain tunics carry rolled sleeping mats, bronze basins and clay jars and sacks of wheat and barley through a town gate. Medium wide view."
+  },
+  {
+   "id": "B28b",
+   "verses": "17:28",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of open sacks and clay bowls side by side: wheat, barley, flour, roasted grain, beans and red lentils. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "B29a",
+   "verses": "17:29",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Hungry, weary people sit on the grass and eat bread, honey, curds and cheese that kind townspeople hand to them; a child bites into bread; sheep stand behind. Medium wide view."
+  },
+  {
+   "id": "C01a",
+   "verses": "18:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, stands on the steps of a town gate and reviews long rows of {MIGHTY}. {ONLYD}. Wide view."
+  },
+  {
+   "id": "C02a",
+   "verses": "18:2",
+   "tag": "T",
+   "refs": [
+    "JOAB_50",
+    "ITTAI",
+    "ABISHAI_50"
+   ],
+   "prompt": "Three commanders stand side by side before the king's army: {JOAB_50}; {ABISHAI_50}; and {ITTAI}. {THREE}. {OPENBG}. {NOSWORD}. Medium view."
+  },
+  {
+   "id": "C02b",
+   "verses": "18:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three great columns of soldiers with spears march out side by side over green hills, parting toward three directions, seen from a height. Very wide view."
+  },
+  {
+   "id": "C02c",
+   "verses": "18:2",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Medium view of {DAVID_50}, his hand on his chest, declaring that he will march with them. {ONE}. Behind him only a rough brown stone wall."
+  },
+  {
+   "id": "C03a",
+   "verses": "18:3",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "A group of {MIGHTY}, crowds round {DAVID_50}, holding out their open hands to stop him, their faces full of love and worry. {ONLYD}. Medium wide view."
+  },
+  {
+   "id": "C03b",
+   "verses": "18:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a grey-bearded soldier with a plain blue-grey cloth band round his forehead, speaking to his king with rough love. {ONE}. Behind him only a rough brown stone wall."
+  },
+  {
+   "id": "C03c",
+   "verses": "18:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. One tall cedar stands unbroken on a hill, while round it lie many small fallen trees. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "C04a",
+   "verses": "18:4",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, stands alone beside a great town gate of timber and brown stone, while endless ranks of {MIGHTY}, march out past him. {ONLYD}. Wide view."
+  },
+  {
+   "id": "C05a",
+   "verses": "18:5",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "JOAB_50"
+   ],
+   "prompt": "{DAVID_50}, grips the arm of {JOAB_50}, and begs him, his face full of a father's fear. {TWO}. Behind them only a rough brown stone wall. Medium close view."
+  },
+  {
+   "id": "C05b",
+   "verses": "18:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the faces of three soldiers who have heard the king's order and look at one another. {THREE}. They have plain blue-grey cloth bands round their foreheads. Blurred stone wall behind."
+  },
+  {
+   "id": "C05c",
+   "verses": "18:5",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Medium close view of {DAVID_50}, facing three commanders, of whom only the shoulders are seen from behind, one hand stretched out in entreaty. {ONLYD}. Behind him only a rough brown stone wall."
+  },
+  {
+   "id": "C06a",
+   "verses": "18:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Lines of soldiers advance over a meadow toward the dark edge of {FOREST}. Wide view."
+  },
+  {
+   "id": "C07a",
+   "verses": "18:7",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At the edge of a dark wood two lines of men push against each other, shield against shield: on the left {MIGHTY}, on the right {ASOLD}. {NOBLOOD}. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "C07b",
+   "verses": "18:7",
+   "tag": "T",
+   "refs": [],
+   "prompt": "After the battle, at the edge of the forest: abandoned round shields, spears and red cloth bands lie scattered in trampled grass under a dull red evening sky. {NOPEOPLE}. {NODEAD}."
+  },
+  {
+   "id": "C08a",
+   "verses": "18:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Fleeing men stumble through {FOREST}, tearing themselves loose from thorns and roots. The men are {ASOLD}. {NOBLOOD}. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "C08b",
+   "verses": "18:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A steep, dark ravine hidden under thorns and fallen branches in the depth of an old oak forest, one lost shield caught on a branch. Wide view."
+  },
+  {
+   "id": "C09a",
+   "verses": "18:9",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "{ABSALOM}, rides fast on a dark-brown mule under the low branches of {OAK}, looking back over his shoulder, his great mass of hair flying. {ONE}. {WOODBG}. Medium wide view."
+  },
+  {
+   "id": "C09b",
+   "verses": "18:9",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "{ABSALOM}, is caught fast in {OAK}: his head and his great mass of hair are wedged in the fork of two thick branches, and he holds on to the bough above him with both hands, struggling to free himself. He is seen from the chest up, alive and awake, among dense leaves. No rope anywhere. {ONE}. {NOBLOOD}."
+  },
+  {
+   "id": "C09c",
+   "verses": "18:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dark-brown riderless mule with an empty saddle blanket trots away between the trunks of a dark oak forest. {NOPEOPLE}."
+  },
+  {
+   "id": "C10a",
+   "verses": "18:10",
+   "tag": "T",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "{SOLDIER}, comes running to {JOAB_50}, in the forest and points back between the trees with wide eyes. {TWO}. {WOODBG}. Medium view."
+  },
+  {
+   "id": "C11a",
+   "verses": "18:11",
+   "tag": "T",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "Close view of {JOAB_50}, leaning forward, angry and amazed. {ONE}. {WOODBG}."
+  },
+  {
+   "id": "C11b",
+   "verses": "18:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a hard, scarred hand holding out ten small, rough lumps of silver and a wide leather warrior's belt. {HANDS}. {WOODBG}. No coins."
+  },
+  {
+   "id": "C12a",
+   "verses": "18:12",
+   "tag": "T",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "{SOLDIER}, stands upright and refuses, his open, empty hands held up, before {JOAB_50}. {TWO}. {WOODBG}. Medium view."
+  },
+  {
+   "id": "C12b",
+   "verses": "18:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PICTURED}. A large pair of scales heaped with small rough lumps of silver, and behind it, in shadow, a king's hand raised in command. {NOWRITE}. No coins."
+  },
+  {
+   "id": "C13a",
+   "verses": "18:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {SOLDIER}, looking the commander straight in the eye, afraid but steady. {ONE}. {WOODBG}."
+  },
+  {
+   "id": "C14a",
+   "verses": "18:14",
+   "tag": "T",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "{JOAB_50}, turns away impatiently in the dark forest with three short spears gripped upright in one hand, his face like stone. {ONE}. {WOODBG}. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "C14b",
+   "verses": "18:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The great oak seen from far off in a dim forest clearing: one dark, distant figure of a man with spears held upright walks toward it, everything in deep shadow. {NOBLOOD}. Very wide view."
+  },
+  {
+   "id": "C15a",
+   "verses": "18:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a dark forest a ring of ten young armour-bearers, seen from behind, stands close round the trunk of a huge oak, so that nothing in their midst can be seen. {NOBLOOD}. Medium wide view."
+  },
+  {
+   "id": "C16a",
+   "verses": "18:16",
+   "tag": "T",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "{JOAB_50}, blows a long, curved ram's horn at the edge of the forest. {ONE}. {WOODBG}. Medium view."
+  },
+  {
+   "id": "C16b",
+   "verses": "18:16",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MIGHTY}, halt between the trees and lower their spears, turning their heads toward a sound. Medium wide view. {WOODBG}. {NODEAD}."
+  },
+  {
+   "id": "C17a",
+   "verses": "18:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A huge heap of rough grey stones, higher than a man, in a gloomy forest clearing; a few soldiers lay the last stones on it. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "C17b",
+   "verses": "18:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Beaten men in torn tunics walk home alone, each on his own way, over wide evening hills, seen from a height. Very wide view."
+  },
+  {
+   "id": "C18a",
+   "verses": "18:18",
+   "tag": "T",
+   "refs": [
+    "ABSALOM"
+   ],
+   "prompt": "{IMAGINED}. {ABSALOM}, stands beside a tall, plain, unhewn standing stone in a green valley and lays his hand on it. {ONE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C18b",
+   "verses": "18:18",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One tall, plain, weathered standing stone alone in a green valley below bare hills at sunset. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C19a",
+   "verses": "18:19",
+   "tag": "T",
+   "refs": [
+    "JOAB_50",
+    "AHIMAAZ"
+   ],
+   "prompt": "{AHIMAAZ}, eager and flushed, begs {JOAB_50}, with clasped hands to let him run. {TWO}. {WOODBG}. Medium view."
+  },
+  {
+   "id": "C20a",
+   "verses": "18:20",
+   "tag": "T",
+   "refs": [
+    "JOAB_50",
+    "AHIMAAZ"
+   ],
+   "prompt": "{JOAB_50}, shakes his head and lays a heavy hand on the shoulder of {AHIMAAZ}. {TWO}. {WOODBG}. Medium close view."
+  },
+  {
+   "id": "C20b",
+   "verses": "18:20",
+   "tag": "T",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "Close view of {JOAB_50}, looking down for a moment, the weight of what he has done in his face. {ONE}. {WOODBG}."
+  },
+  {
+   "id": "C21a",
+   "verses": "18:21",
+   "tag": "T",
+   "refs": [
+    "JOAB_50"
+   ],
+   "prompt": "{CUSH}, bows before {JOAB_50}, at the edge of the forest. {TWO}. Medium wide view."
+  },
+  {
+   "id": "C21b",
+   "verses": "18:21",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{CUSH}, runs with long, steady strides over open green hills. {ONE}. No buildings. Wide view from the side."
+  },
+  {
+   "id": "C22a",
+   "verses": "18:22",
+   "tag": "T",
+   "refs": [
+    "JOAB_50",
+    "AHIMAAZ"
+   ],
+   "prompt": "{AHIMAAZ}, catches hold of the arm of {JOAB_50}, and asks again, his eyes burning. {TWO}. {WOODBG}. Medium close view."
+  },
+  {
+   "id": "C22b",
+   "verses": "18:22",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ"
+   ],
+   "prompt": "Close view of {AHIMAAZ}, determined, out of breath with eagerness. {ONE}. {WOODBG}."
+  },
+  {
+   "id": "C23a",
+   "verses": "18:23",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ"
+   ],
+   "prompt": "{AHIMAAZ}, runs with all his strength along a flat green river plain, his tunic flying. {ONE}. Wide view from the side."
+  },
+  {
+   "id": "C23b",
+   "verses": "18:23",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two far runners on a wide landscape seen from a height: one on the flat plain, already ahead, the other behind on the hill path. {TWO}. Very wide view."
+  },
+  {
+   "id": "C24a",
+   "verses": "18:24",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "In {GATE}: {DAVID_50}, sits on the stone bench between the two gates, bent forward, his hands clasped, waiting. {ONE}. Medium wide view."
+  },
+  {
+   "id": "C24b",
+   "verses": "18:24",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{WATCH}, stands on the flat roof above a town gate and shades his eyes, looking out over the plain. {ONE}. Medium view."
+  },
+  {
+   "id": "C24c",
+   "verses": "18:24",
+   "tag": "T",
+   "refs": [],
+   "prompt": "View from a high wall over a wide, empty plain in late light: one tiny figure of a runner far away on the road. {ONE}. Very wide view."
+  },
+  {
+   "id": "C25a",
+   "verses": "18:25",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{WATCH}, leans over the edge of the gate roof and calls down. {ONE}. Seen from below. Medium view."
+  },
+  {
+   "id": "C25b",
+   "verses": "18:25",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Close view of {DAVID_50}, lifting his head, hope and dread in his eyes. {ONE}. Dark stone wall behind."
+  },
+  {
+   "id": "C26a",
+   "verses": "18:26",
+   "tag": "T",
+   "refs": [],
+   "prompt": "View from a high wall over a wide plain: two tiny runners far apart on the road, one behind the other. {TWO}. Very wide view."
+  },
+  {
+   "id": "C27a",
+   "verses": "18:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{WATCH}, on the gate roof turns toward someone below and describes the runner with a pointing hand; far off on the plain one small running figure. Medium wide view."
+  },
+  {
+   "id": "C27b",
+   "verses": "18:27",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Medium view of {DAVID_50}, standing up from the stone bench in the gateway, one hand on the wall, trying to believe in good news. {ONE}."
+  },
+  {
+   "id": "C28a",
+   "verses": "18:28",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "AHIMAAZ"
+   ],
+   "prompt": "In {GATE}: {AHIMAAZ}, has thrown himself facedown on the ground before {DAVID_50}, who stands over him. {TWO}. Medium wide view."
+  },
+  {
+   "id": "C28b",
+   "verses": "18:28",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ"
+   ],
+   "prompt": "Medium close view of {AHIMAAZ}, on his knees in a gateway, lifting his face to give thanks, his hands open. {ONE}. {NOHALO}. Dark stone wall behind."
+  },
+  {
+   "id": "C29a",
+   "verses": "18:29",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Close view of {DAVID_50}, asking one question with his whole heart in his eyes. {ONE}. Dark stone wall behind."
+  },
+  {
+   "id": "C29b",
+   "verses": "18:29",
+   "tag": "T",
+   "refs": [
+    "AHIMAAZ"
+   ],
+   "prompt": "Close view of {AHIMAAZ}, who cannot meet the king's eyes, looking down and aside. {ONE}. Dark stone wall behind."
+  },
+  {
+   "id": "C30a",
+   "verses": "18:30",
+   "tag": "T",
+   "refs": [
+    "DAVID_50",
+    "AHIMAAZ"
+   ],
+   "prompt": "{AHIMAAZ}, stands aside against the wall of a gateway with lowered head, while {DAVID_50}, looks out past him through the open gate. {TWO}. Medium view."
+  },
+  {
+   "id": "C31a",
+   "verses": "18:31",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "In {GATE}: {CUSH}, stands breathing hard before {DAVID_50}, and gives his message with an open hand. {TWO}. Medium view."
+  },
+  {
+   "id": "C32a",
+   "verses": "18:32",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the Cushite runner, a lean man of about thirty with very dark brown skin, a shaved head and a short black beard, speaking gravely with lowered eyes. {ONE}. Dark stone wall behind."
+  },
+  {
+   "id": "C32b",
+   "verses": "18:32",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Close view of {DAVID_50}, at the moment he understands: his face breaks. {ONE}. Dark stone wall behind."
+  },
+  {
+   "id": "C33a",
+   "verses": "18:33",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "{DAVID_50}, climbs a narrow, dark stone stair inside a gate tower, seen from behind, one hand on the wall to hold himself up. {ONE}."
+  },
+  {
+   "id": "C33b",
+   "verses": "18:33",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "In a bare, dim stone room above a gate {DAVID_50}, has sunk down on his knees and weeps, his face buried in both hands, his gold band lying on the floor beside him. {ONE}. {NOHALO}. Medium wide view."
+  },
+  {
+   "id": "C33c",
+   "verses": "18:33",
+   "tag": "T",
+   "refs": [
+    "DAVID_50"
+   ],
+   "prompt": "Close view of {DAVID_50}, crying out in grief, his eyes shut, one fist pressed against his chest, a single shaft of grey light on his face. {ONE}. {NOHALO}. Dark background."
+  },
+  {
+   "id": "C33d",
+   "verses": "18:33",
+   "tag": "I",
+   "refs": [],
+   "prompt": "The gate tower of a small walled town at nightfall, seen from outside: one small upper window dimly lit, and below it soldiers standing silent with lowered heads. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king and the people walk slowly on down the track. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands waiting and bows his head; the donkeys flick their ears. The loads stay in place. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The servant explains with open hands; the king listens and looks at the donkeys. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The donkey breathes and shifts its weight a little. The bread, the fruit and the wineskin stay in place. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks smoothly and his eyes slide to the side for a moment. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens, his brow tightens and he slowly lowers his eyes. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The servant stays bowed low; the king lowers his hand slowly to his side. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04b",
+   "from": "A04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The ripe grain and the olive leaves stir a little in the wind. The door stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He strides forward, shaking his raised fist. He stays at the same distance. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05b",
+   "from": "A05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The line of people moves slowly on; the lone man shakes his raised arms. He stays small and far. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He shakes the stone in his raised hand and shouts; he keeps hold of the stone. The hillside stays still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly on together with the shields held up. The king keeps his head bowed. No stone is seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He curses with a harsh, bitter face, pointing down with one bony finger. His face stays natural. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves except the faint light on the floor. The throne stays empty. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08b",
+   "from": "A08b",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps pointing and speaks in anger. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08c",
+   "from": "A08c",
+   "duration": 6,
+   "prompt": "Animate this painting. A little dust drifts past the gold band. The band does not move. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The warrior speaks angrily, his hand on the hilt; the dagger stays in its sheath. The king looks at him sadly. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds the warrior's arm and slowly shakes his head; the warrior lowers his eyes. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10b",
+   "from": "A10b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks up, breathes in slowly and lowers his eyes. His face stays dry and his mouth closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly with his open hand; the men listen with lowered weapons. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11b",
+   "from": "A11b",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly on hand in hand, seen from behind. The light stays soft. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly toward us, staying about the same size, his face calm and tired. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk on below; the lone man above walks along the ridge in the same direction, a little dust falling from his hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13b",
+   "from": "A13b",
+   "duration": 6,
+   "prompt": "Animate this painting. He closes his bony hand round the dust and lifts it, glaring down. A little dust runs through his fingers. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14a",
+   "from": "A14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The tired people rest and drink; a mother draws her child close. No smoke rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14b",
+   "from": "A14b",
+   "duration": 6,
+   "prompt": "Animate this painting. He drinks slowly, lowers the bowl and closes his eyes for a moment. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The rider and the crowd move slowly forward toward the city in the direction they already face. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15b",
+   "from": "A15b",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly on side by side; the old counsellor speaks and the younger man listens. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15c",
+   "from": "A15c",
+   "duration": 6,
+   "prompt": "Animate this painting. The far crowd moves slowly up the road. The gate stands open and empty. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old friend straightens a little from his bow and speaks warmly; the prince watches him with narrowed eyes. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17a",
+   "from": "A17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He tilts his head and speaks with a cool half-smile. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He answers calmly, his open hands moving a little. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18b",
+   "from": "A18b",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens and slowly strokes his beard; a faint smile appears. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man inclines his head; the prince leans back and nods slowly. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20a",
+   "from": "A20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The prince asks with an open hand; the old counsellor strokes his beard and thinks. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21a",
+   "from": "A21a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly and coldly, the finger still. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21b",
+   "from": "A21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The lamp flame wavers. The door stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22a",
+   "from": "A22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The tent stands quite still with its curtain closed. The light fades a little. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22b",
+   "from": "A22b",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd stands silent; one man lowers his head and turns away. The tent does not move. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old counsellor speaks quietly; the elders listen without moving. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The counsellor speaks and moves his hand over the bare table; the prince leans closer. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01b",
+   "from": "B01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark column moves slowly forward. The moon stays as it is. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The sleepers lie still; the small fire glows. The spears on the ridge do not move. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02b",
+   "from": "B02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The far people run away into the dark; the lone man stands still. No weapon is seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks slowly toward him and he holds out his arms. The light stays soft. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03b",
+   "from": "B03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly in through the gate. The light stays soft. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The prince nods slowly and the elders murmur and nod. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The prince points to the door and the servant hurries toward it. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks in with quiet steps and bows his head slightly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the middle shakes his head and speaks; the old counsellor stares at him, his jaw tight. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bear growls, sways on its hind legs and swings its head. It stays where it is. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08b",
+   "from": "B08b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks vividly, both hands moving slowly in the air. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but the grass at the cave mouth. The man stays hidden in the dark. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09b",
+   "from": "B09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men hurry back along the ravine, looking behind them. No one falls. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The lion breathes, turns its head slowly and looks out over the land. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. He swallows, his eyes widen and the hand on the spear trembles. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The vast multitude stirs slightly, like sand in the wind. All figures stay tiny. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11b",
+   "from": "B11b",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his chin and a proud smile comes slowly to his face. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The grass stirs very slightly and the drops shine softly. No drop falls. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12b",
+   "from": "B12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The far figures move slowly down the slopes. They stay tiny. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men strain backward on the ropes. The wall stays standing and no stone falls. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13b",
+   "from": "B13b",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything lies still under the grey sky. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The prince nods and speaks with approval; the elders nod. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14b",
+   "from": "B14b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands without moving, then slowly lowers his eyes. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14c",
+   "from": "B14c",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything is still. The stars stay exactly as they are. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the middle whispers urgently; the two priests listen and exchange a look. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16a",
+   "from": "B16a",
+   "duration": 6,
+   "prompt": "Animate this painting. He whispers urgently, his hand trembling slightly. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16b",
+   "from": "B16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark water glides quietly over the stones: no waves, no foam. The moon stays as it is. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman whispers quickly and looks over her shoulder; the two young men listen closely. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17b",
+   "from": "B17b",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks on calmly with the jar and glances back once. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy draws back a little behind the corner and keeps watching. The far men do not notice him. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18b",
+   "from": "B18b",
+   "duration": 6,
+   "prompt": "Animate this painting. They run on side by side, staying about the same size in the picture. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18c",
+   "from": "B18c",
+   "duration": 6,
+   "prompt": "Animate this painting. One young man lowers himself carefully into the well after the other. Both hold on to the rim. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18d",
+   "from": "B18d",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy speaks and points; the prince rises from his chair. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. She pulls the cloth smooth over the well mouth and pats it flat. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19b",
+   "from": "B19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands scatter the grain evenly over the cloth. The grain stays on the cloth. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman points away over the wall and speaks calmly; the soldiers look where she points. No one steps on the cloth. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20b",
+   "from": "B20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men walk slowly away along the road. We see only their backs. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20c",
+   "from": "B20c",
+   "duration": 6,
+   "prompt": "Animate this painting. They keep quite still and look up, hardly breathing. The light stays faint. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man speaks quickly and points; the king rises a little from his seat, alarmed. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21b",
+   "from": "B21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man pulls his friend up by the hand out of the well. Both hold on firmly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people wade slowly on through the shallow water. The water stays calm: no waves, no foam. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22b",
+   "from": "B22b",
+   "duration": 6,
+   "prompt": "Animate this painting. The far people rest and stir a little. The river glides quietly; the near bank stays empty. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22c",
+   "from": "B22c",
+   "duration": 6,
+   "prompt": "Animate this painting. The king leads the old woman slowly through the shallow water. The water stays calm. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. He pulls the strap tight and rests his hand on the donkey's neck, his head bowed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23b",
+   "from": "B23b",
+   "duration": 6,
+   "prompt": "Animate this painting. The rider moves slowly away along the road. We see only his back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23c",
+   "from": "B23c",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves; the daylight on the table fades a little. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23d",
+   "from": "B23d",
+   "duration": 6,
+   "prompt": "Animate this painting. The cypresses stir a little in the wind. The stone does not move. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24a",
+   "from": "B24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king and his men walk slowly up toward the gate. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24b",
+   "from": "B24b",
+   "duration": 6,
+   "prompt": "Animate this painting. The mule steps slowly through the shallow water and the host follows. The water stays calm: no waves. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The prince speaks and nods; the commander bows his head and lays his fist on his chest. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25b",
+   "from": "B25b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks ahead and slowly nods once. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25c",
+   "from": "B25c",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands without moving and looks across the valley. The far camp lies still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B26a",
+   "from": "B26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The camp lies quiet; tiny figures move among the tents. No smoke rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27a",
+   "from": "B27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men bow a little and hold out their hands in welcome. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27b",
+   "from": "B27b",
+   "duration": 6,
+   "prompt": "Animate this painting. The very old man presses the king's hands and speaks kindly; the king's face softens. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27c",
+   "from": "B27c",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks at them, moved, and slowly lays a hand on his heart. His face stays dry. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B28a",
+   "from": "B28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The servants walk slowly on with their loads. Nothing is dropped. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B28b",
+   "from": "B28b",
+   "duration": 6,
+   "prompt": "Animate this painting. The light moves very faintly over the full sacks. Nothing else moves. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B29a",
+   "from": "B29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people eat gratefully; a woman hands a bowl to a child. The sheep graze. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01a",
+   "from": "C01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king looks slowly along the rows; the soldiers stand still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02a",
+   "from": "C02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three commanders stand firm and look ahead; one nods slightly. Their mouths stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02b",
+   "from": "C02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three columns move slowly forward. All figures stay small. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02c",
+   "from": "C02c",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks firmly with his hand on his chest. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03a",
+   "from": "C03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers plead with open hands and shake their heads; the king looks from one to another. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03b",
+   "from": "C03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks earnestly and shakes his head. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03c",
+   "from": "C03c",
+   "duration": 6,
+   "prompt": "Animate this painting. The great tree stirs a little in the wind and stands firm. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04a",
+   "from": "C04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ranks march slowly out past the king, who stands still and watches them. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05a",
+   "from": "C05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks pleadingly and holds the arm tight; the commander looks at him without expression. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05b",
+   "from": "C05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men look at one another and one nods slowly. Their mouths stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05c",
+   "from": "C05c",
+   "duration": 6,
+   "prompt": "Animate this painting. He pleads with his hand stretched out, looking from one to the next. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06a",
+   "from": "C06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The lines move slowly forward toward the trees. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07a",
+   "from": "C07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two shield lines press and strain against each other. No blow lands and no one falls. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07b",
+   "from": "C07b",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but the grass, which stirs a little. The shields lie still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08a",
+   "from": "C08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men struggle on through the thorns, looking back. No one falls. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08b",
+   "from": "C08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The leaves tremble a little. The shield stays caught on the branch. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09a",
+   "from": "C09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The mule moves forward under the branches; the rider looks back. His hair streams behind him. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09b",
+   "from": "C09b",
+   "duration": 6,
+   "prompt": "Animate this painting. He strains with both hands on the bough and tries to pull free; the leaves shake. He stays alive and awake. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09c",
+   "from": "C09c",
+   "duration": 6,
+   "prompt": "Animate this painting. The mule trots slowly away between the trees, its reins trailing. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C10a",
+   "from": "C10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldier points back and speaks breathlessly; the commander turns his head sharply. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11a",
+   "from": "C11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks in hard anger and shakes his head once. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11b",
+   "from": "C11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand holds the silver and the belt out and slowly closes. Nothing falls. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12a",
+   "from": "C12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldier shakes his head firmly, his hands open and empty; the commander glares. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12b",
+   "from": "C12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The scale sways very slightly. The hand stays raised. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13a",
+   "from": "C13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks steadily and does not look away. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C14a",
+   "from": "C14a",
+   "duration": 6,
+   "prompt": "Animate this painting. He turns and strides away between the trees, the three spears held upright. No blow is struck. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C14b",
+   "from": "C14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The far dark figure walks slowly toward the great tree. The picture grows a little darker. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15a",
+   "from": "C15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand close together with their backs to us and do not move. Nothing in their midst is seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16a",
+   "from": "C16a",
+   "duration": 6,
+   "prompt": "Animate this painting. He blows the horn, his cheeks tense, then slowly lowers it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16b",
+   "from": "C16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers stop, lower their spears and look round. No one runs on. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C17a",
+   "from": "C17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers set the last stones on the heap and step back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C17b",
+   "from": "C17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The scattered figures walk slowly away in different directions. They stay small. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C18a",
+   "from": "C18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks up at the stone and lets his hand rest on it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C18b",
+   "from": "C18b",
+   "duration": 6,
+   "prompt": "Animate this painting. The grass stirs round the stone. The stone stays plain. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C19a",
+   "from": "C19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man pleads eagerly; the commander looks at him gravely. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C20a",
+   "from": "C20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander shakes his head slowly and speaks low; the young man's face falls. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C20b",
+   "from": "C20b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks down, breathes out slowly and lifts his eyes again. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C21a",
+   "from": "C21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The runner bows, then straightens; the commander points out over the open land. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C21b",
+   "from": "C21b",
+   "duration": 6,
+   "prompt": "Animate this painting. He runs on with long, even strides, staying about the same size in the picture. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C22a",
+   "from": "C22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man pleads once more; the commander sighs and looks away. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C22b",
+   "from": "C22b",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes quickly and nods with determination. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C23a",
+   "from": "C23a",
+   "duration": 6,
+   "prompt": "Animate this painting. He runs on fast, staying about the same size in the picture. No dust rises. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C23b",
+   "from": "C23b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two tiny runners move slowly on; the one on the plain stays ahead. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24a",
+   "from": "C24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits and waits, his clasped hands tightening, and looks toward the outer gate. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24b",
+   "from": "C24b",
+   "duration": 6,
+   "prompt": "Animate this painting. He leans forward and looks out under his hand. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24c",
+   "from": "C24c",
+   "duration": 6,
+   "prompt": "Animate this painting. The tiny runner comes slowly nearer but stays far away. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C25a",
+   "from": "C25a",
+   "duration": 6,
+   "prompt": "Animate this painting. He calls down and points out over the plain. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C25b",
+   "from": "C25b",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his head and speaks quietly, his eyes searching. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C26a",
+   "from": "C26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two tiny runners come slowly nearer but stay far away and apart. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27a",
+   "from": "C27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The watchman points and speaks; the far runner moves on. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27b",
+   "from": "C27b",
+   "duration": 6,
+   "prompt": "Animate this painting. He rises slowly, his hand on the wall, and nods to himself. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C28a",
+   "from": "C28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man stays bowed with his face to the ground; the king bends a little toward him. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C28b",
+   "from": "C28b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks, still kneeling, breathing fast, his hands open. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29a",
+   "from": "C29a",
+   "duration": 6,
+   "prompt": "Animate this painting. He asks, his voice low, and waits without breathing. His face stays dry. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29b",
+   "from": "C29b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks haltingly and looks down and aside. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30a",
+   "from": "C30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man steps back against the wall and lowers his head; the king keeps looking out. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31a",
+   "from": "C31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The runner speaks, breathing hard; the king steps toward him. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C32a",
+   "from": "C32a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks gravely and lowers his head. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C32b",
+   "from": "C32b",
+   "duration": 6,
+   "prompt": "Animate this painting. His eyes widen, then close, and his head sinks. His face stays dry and his mouth closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33a",
+   "from": "C33a",
+   "duration": 6,
+   "prompt": "Animate this painting. He climbs slowly, step by step, leaning on the wall. We see only his back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33b",
+   "from": "C33b",
+   "duration": 6,
+   "prompt": "Animate this painting. His shoulders shake as he weeps behind his hands. His hands stay over his face; no drops or streams of water are seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33c",
+   "from": "C33c",
+   "duration": 6,
+   "prompt": "Animate this painting. He rocks slowly forward and back, his fist on his chest, his lips forming a name. His face stays dry. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33d",
+   "from": "C33d",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers stand silent with lowered heads. The dim light in the window stays the same. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": [],
+ "card_title": "O My Son Absalom",
+ "card_notes": [
+  "Every spoken word is Scripture: 2 Samuel 16:1–18:33, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: 2 Samuel 16:1-23, 17:1-29 and 18:1-33 in full, no verse skipped or abridged (85 verses, one beat per verse), cut from the BSB text by program with a check that every word is spoken. Psalm 3 is spoken in s05e04b; 1 Chronicles has no parallel to these chapters. Speakers: N narrator, D David, Z Ziba, SH Shimei, AI Abishai, HU Hushai, AB Absalom, AH Ahithophel, J Joab, AM Ahimaaz (also for both runners in 17:21), SV Absalom's servants, WO the woman of Bahurim, FR the three friends (17:29), PE the people, MA the man in the forest, CU the Cushite, WA the watchman. Read verse by verse in the local snapshot; no slips found.",
+  "Still ids: A = chapter 16, B = chapter 17, C = chapter 18, then verse number and a letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized, REF character sheet (not used in the film, no clip).",
+  "New sheets: REF-ABISHAI-FIFTY (ABISHAI_50, from REF-ABISHAI), REF-SHIMEI, REF-AMASA, REF-BARZILLAI (80 years old, 19:32). DAVID_50, JOAB_50 and ABSALOM are the sheets of s05e04a; HUSHAI, AHITHOPHEL, ITTAI, AHIMAAZ, JONATHAN_A, ZADOK_50 and ABIATHAR_50 those of s05e04b; ZIBA that of s05e03e. All looks are I, except Absalom's hair (14:26).",
+  "16:1-14 David has his head covered and is barefoot as in 15:30. 16:3-4 whether Ziba tells the truth is not decided (19:24-30 gives Mephibosheth's answer). 16:3 'your master's grandson' follows the BSB main text. 16:6 no stone is seen hitting anyone.",
+  "16:21-22 is spoken as written and only implied: a closed door, a closed tent on the roof and a crowd that looks up or turns away. The women are not shown; nothing is suggested about any will of theirs.",
+  "17:8 bear, 17:10 lion, 17:12 dew and 17:3 the bride are the text's own images. 17:23 Ahithophel's death is spoken and not shown: he saddles his donkey, rides home, leaves a room in order, and a closed tomb. No means of death is pictured. 17:25 follows the BSB main text (Ithra the Ishmaelite).",
+  "18:9 the text says his head was caught fast; that his hair was tangled with it is I (from 14:26). He is shown from the chest up, alive, holding the bough. 18:14-15 the killing is spoken and not shown: Joab with the spears upright, a far figure in shadow, a ring of backs. 18:6 the place of the forest of Ephraim is not decided. 18:7-8 shields pushing, flight, abandoned weapons; no dead and no blood.",
+  "18:18 the pillar is a plain unhewn stone and is not the later monument in the Kidron valley. That Absalom says he has no son stands beside 14:27 (three sons) without explanation. 18:21 the Cushite is a man of Cush, south of Egypt; his name is not given.",
+  "Narration is not generated in this unit; shots are laid at assembly."
+ ]
+}
