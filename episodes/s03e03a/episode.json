@@ -69,7 +69,8 @@
   "STONED": "No stone is thrown and nobody and no animal is hurt in the picture",
   "SILVER": "small rings and broken pieces of plain silver, weighed out; no coins",
   "SHADOW": "Painted as a dark warning: dim, bluish light, with the edges of the picture lost in shadow",
-  "EVERYDAY": "Plain, warm daylight"
+  "EVERYDAY": "Plain, warm daylight",
+  "VEILED": "Mount Sinai almost completely hidden: from its foot to its top the whole mountain is wrapped in thick, rolling, dark grey smoke, so that only the lowest rocks at its base can be seen and its summit and outline are lost in the smoke; deep inside the smoke, spread wide and soft, glows the red-golden light of a great fire. It is not a volcano: no crater, no cone with a flame on top, no eruption, no lava and no sparks. No figure, no face and no human shape in the fire or the smoke"
  },
  "voices": {
   "G": "bm_george -2",
@@ -1680,7 +1681,7 @@
    "verses": "19:4",
    "tag": "T",
    "refs": [],
-   "prompt": "One great eagle with wide-spread dark-brown wings glides through a bright sky above bare desert mountains, with one half-grown young eagle flying close above its broad back. {NOPEOPLE}. No other birds."
+   "prompt": "{EMPTY}. Looking up into a bright, wide sky: one great eagle with wide-spread dark-brown wings glides across the middle of the picture, with one half-grown young eagle flying close above its broad back. Only sky and clouds behind them and the tops of far bare mountains at the lower edge. Exactly two birds, no ground in the foreground, no people."
   },
   {
    "id": "A05a",
@@ -1899,21 +1900,21 @@
    "verses": "19:17",
    "tag": "T",
    "refs": [],
-   "prompt": "A huge {CROWD}, seen from behind, stands at the foot of the mountain behind {BOUND}, and in front of them towers {CLOUDMT}. Very wide view."
+   "prompt": "Seen from behind the people: a huge {CROWD}, stands on the near side, in the foreground, facing away from us. In front of them, beyond the first row of people, a long low line of rough stones runs across the ground, and on the far side of the stones there is only empty bare ground, without a single person, rising to {CLOUDMT}. Nobody stands between the stones and the mountain. Wide view from a little above."
   },
   {
    "id": "A18a",
    "verses": "19:18",
    "tag": "T",
    "refs": [],
-   "prompt": "{EMPTY}. {SMOKEMT}. Very wide view under a black sky."
+   "prompt": "{EMPTY}. {VEILED}. A black stormy sky and an empty dark plain in front. Very wide view."
   },
   {
    "id": "A18b",
    "verses": "19:18",
    "tag": "T",
    "refs": [],
-   "prompt": "{EMPTY}. A bare granite mountainside shakes: loose stones and small boulders roll down its clefts, with dark smoke above and red firelight on the rock. Medium wide view."
+   "prompt": "{EMPTY}. Close to the foot of a bare granite mountainside that shakes: loose stones and small boulders tumble down between grey rock ledges, and thick dark smoke hides everything above; a dim red glow in the smoke high up. No flames, no lava and no glowing rock. Medium wide view."
   },
   {
    "id": "A18c",
@@ -1936,7 +1937,7 @@
    "verses": "19:19",
    "tag": "T",
    "refs": [],
-   "prompt": "{EMPTY}. Rolling black thunderclouds, lit from inside by {LIGHTNING}, over a dark granite summit burning with red-golden fire. No figure, no face and no shape in the clouds. Wide view."
+   "prompt": "{EMPTY}. {VEILED}. Rolling black thunderclouds above, lit from inside by {LIGHTNING}. Wide view."
   },
   {
    "id": "A20a",
@@ -2026,7 +2027,7 @@
    "verses": "20:1",
    "tag": "T",
    "refs": [],
-   "prompt": "{SMOKEMT}, and before it on the dark plain a great silent multitude, tiny, seen from behind. {LIGHTNING}. Very wide view."
+   "prompt": "{VEILED}. Before it, far off on the dark plain, a great silent multitude, tiny, seen from behind. {LIGHTNING}. Very wide view."
   },
   {
    "id": "B02a",
@@ -2047,7 +2048,7 @@
    "verses": "20:3",
    "tag": "T",
    "refs": [],
-   "prompt": "A great {CROWD}, has fallen on its knees before the fiery mountain, all faces to the ground, red-golden light over them. Nobody stands. Wide view from the side."
+   "prompt": "A great {CROWD}, has fallen on its knees, all faces to the ground; nobody stands. Behind them {VEILED}. Wide view from the side."
   },
   {
    "id": "B03b",
@@ -2061,7 +2062,7 @@
    "verses": "20:4",
    "tag": "T",
    "refs": [],
-   "prompt": "One eagle circles high in a wide evening sky where the first stars and a thin moon appear, above a dark mountain ridge. {NOPEOPLE}."
+   "prompt": "{EMPTY}. Looking up into a wide evening sky, deep blue above and pale gold low down, with the first stars and one thin crescent moon: one eagle circles high on spread wings. Only the dark outline of a mountain ridge at the lower edge. No people, no tents, no fire."
   },
   {
    "id": "B04b",
@@ -2229,14 +2230,14 @@
    "verses": "20:18",
    "tag": "T",
    "refs": [],
-   "prompt": "The people draw back in terror: a great {CROWD}, moves backward away from the burning mountain, some with arms raised before their faces; behind them {LIGHTNING}, and dark smoke. Wide view."
+   "prompt": "The people draw back in terror: a great {CROWD}, moves backward away from the mountain, some with arms raised before their faces. Behind them {VEILED}. {LIGHTNING}. Wide view."
   },
   {
    "id": "B18b",
    "verses": "20:18",
    "tag": "T",
    "refs": [],
-   "prompt": "A very wide view: the multitude stands far off on the plain, a long way from {SMOKEMT}, with a great stretch of empty ground between them."
+   "prompt": "A very wide view: the multitude stands far off on the plain at the left, tiny, and between them and the mountain at the right lies a great stretch of empty ground. The mountain: {VEILED}."
   },
   {
    "id": "B19a",
@@ -2605,7 +2606,7 @@
    "verses": "21:26",
    "tag": "T",
    "refs": [],
-   "prompt": "{SERV}, now with a clean linen cloth tied over one eye, walks out free through the door of {HOUSE}, while {MASTER}, stands beside the door with lowered head. {TWO}. {NOBLOOD}. Medium view."
+   "prompt": "{SERV}, walks out free through the door of {HOUSE}. A narrow strip of clean linen is tied slantwise over his left eye only, like an eye patch; his right eye is uncovered, open and clearly seen, looking ahead. {MASTER}, stands beside the door with lowered head. {TWO}. {NOBLOOD}. Medium view from the front."
   },
   {
    "id": "C27a",
@@ -2942,13 +2943,13 @@
    "id": "V-A18a",
    "from": "A18a",
    "duration": 6,
-   "prompt": "Animate this painting. The thick dark smoke pours slowly upward from the mountain and the fire on the summit glows and pulses. No figure, no face and no shape appears in the fire or the smoke. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The thick dark smoke rolls slowly upward round the whole mountain and the wide red glow deep inside it brightens and dims softly. No flame, no lava and no figure appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A18b",
    "from": "A18b",
    "duration": 6,
-   "prompt": "Animate this painting. Stones and small rocks tumble slowly down the slope; the red light flickers on the rock and dark smoke drifts across the top. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. Stones and small rocks tumble slowly down the slope and the dark smoke drifts above. No flames and no lava appear. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A18c",
@@ -2960,13 +2961,13 @@
    "id": "V-A19a",
    "from": "A19a",
    "duration": 6,
-   "prompt": "Animate this painting. He speaks upward, then listens with lifted face. The red-golden light flickers on him. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He speaks upward, then listens with lifted face, his hand firm on his staff. The mantle hangs still. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A19b",
    "from": "A19b",
    "duration": 6,
-   "prompt": "Animate this painting. Lightning flickers inside the clouds and they churn slowly. No figure, no face and no shape appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. Lightning flickers inside the black clouds; the smoke rolls slowly round the mountain and the red glow inside it brightens and dims. No figure and no lava appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A20a",
@@ -3032,7 +3033,7 @@
    "id": "V-B01a",
    "from": "B01a",
    "duration": 6,
-   "prompt": "Animate this painting. The smoke churns slowly and the fire on the summit pulses. The people stand perfectly still. No figure appears in the fire. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The smoke rolls slowly round the mountain and the red glow inside it brightens and dims. The people stand perfectly still. No lava and no figure appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B02a",
@@ -3212,7 +3213,7 @@
    "id": "V-B18b",
    "from": "B18b",
    "duration": 6,
-   "prompt": "Animate this painting. The far crowd stands still. The smoke churns slowly and the fire pulses on the summit. No figure appears in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The far crowd stands still. The smoke rolls slowly round the mountain and the red glow inside it brightens and dims. No lava and no figure appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B19a",
@@ -3470,7 +3471,7 @@
    "id": "V-C21a",
    "from": "C21a",
    "duration": 6,
-   "prompt": "Animate this painting. He pushes himself slowly up from the bed with his hand on the wall and stands. His face stays calm. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He leans on the wall with his hand and takes one slow, careful step. His face stays calm. The wall and the bed do not change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C22a",
@@ -3572,7 +3573,7 @@
    "id": "V-C33a",
    "from": "C33a",
    "duration": 6,
-   "prompt": "Animate this painting. He walks slowly away with the spade on his shoulder. The dark pit stays open behind him. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He steps up out of the pit onto the path with the spade in his hand and looks away down the path. The dark pit stays open behind him. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C33b",
@@ -3612,7 +3613,146 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01a": 2,
+  "A01b": 2,
+  "A02a": 2,
+  "A02b": 1,
+  "A03a": 1,
+  "A03b": 2,
+  "A04a": 1,
+  "A05a": 1,
+  "A05b": 1,
+  "A06a": 3,
+  "A06b": 2,
+  "A07a": 1,
+  "A07b": 3,
+  "A08a": 1,
+  "A08b": 1,
+  "A08c": 2,
+  "A09a": 2,
+  "A09b": 2,
+  "A10a": 2,
+  "A10b": 2,
+  "A11a": 3,
+  "A11b": 3,
+  "A12a": 3,
+  "A12b": 2,
+  "A13a": 2,
+  "A13b": 2,
+  "A13c": 2,
+  "A14a": 3,
+  "A14b": 2,
+  "A15a": 1,
+  "A15b": 1,
+  "A16a": 1,
+  "A16b": 1,
+  "A16c": 2,
+  "A17a": 1,
+  "A18c": 2,
+  "A19a": 3,
+  "A20a": 1,
+  "A20b": 3,
+  "A21a": 2,
+  "A21b": 3,
+  "A22a": 2,
+  "A23a": 2,
+  "A23b": 2,
+  "A24a": 1,
+  "A24b": 2,
+  "A25a": 1,
+  "B02a": 2,
+  "B02b": 2,
+  "B03b": 2,
+  "B04b": 1,
+  "B04c": 1,
+  "B04d": 2,
+  "B05a": 1,
+  "B05b": 3,
+  "B06a": 2,
+  "B06b": 3,
+  "B07a": 1,
+  "B07b": 2,
+  "B08a": 3,
+  "B09a": 1,
+  "B10a": 2,
+  "B10b": 1,
+  "B11a": 2,
+  "B11b": 2,
+  "B12a": 1,
+  "B12b": 3,
+  "B13a": 2,
+  "B14a": 1,
+  "B15a": 2,
+  "B16a": 2,
+  "B17a": 2,
+  "B17b": 1,
+  "B19a": 2,
+  "B19b": 2,
+  "B20a": 2,
+  "B20b": 3,
+  "B21a": 3,
+  "B21b": 2,
+  "B22a": 2,
+  "B22b": 1,
+  "B23a": 1,
+  "B24a": 2,
+  "B24b": 2,
+  "B25a": 2,
+  "B25b": 3,
+  "B26a": 2,
+  "C01a": 1,
+  "C02a": 2,
+  "C02b": 2,
+  "C03a": 2,
+  "C04a": 3,
+  "C04b": 2,
+  "C05a": 2,
+  "C06a": 1,
+  "C06b": 1,
+  "C07a": 1,
+  "C08a": 3,
+  "C08b": 3,
+  "C09a": 2,
+  "C10a": 2,
+  "C11a": 2,
+  "C12a": 3,
+  "C13a": 3,
+  "C13b": 3,
+  "C14a": 3,
+  "C14b": 3,
+  "C15a": 3,
+  "C16a": 2,
+  "C17a": 2,
+  "C18a": 1,
+  "C18b": 2,
+  "C19a": 2,
+  "C19b": 2,
+  "C20a": 2,
+  "C21a": 1,
+  "C22a": 2,
+  "C22b": 3,
+  "C22c": 2,
+  "C23a": 2,
+  "C24a": 2,
+  "C24b": 3,
+  "C25a": 2,
+  "C27a": 2,
+  "C28a": 1,
+  "C28b": 1,
+  "C29a": 2,
+  "C29b": 3,
+  "C30a": 1,
+  "C31a": 1,
+  "C32a": 3,
+  "C33a": 3,
+  "C33b": 1,
+  "C34a": 1,
+  "C35a": 2,
+  "C35b": 3,
+  "C36a": 2,
+  "C36b": 2
+ },
  "cues": [],
  "card_title": "The Words at Sinai",
  "card_notes": [
