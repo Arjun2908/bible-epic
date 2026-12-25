@@ -56,7 +56,7 @@ P('A16b', "An old shepherd and his grandchild stand among their sheep before an 
 P('A18a', "The whole sky over the mountains of Israel glows deep red and gold, burning clouds rolled up like a wave above a tiny, dark army. {NOFIG}. Very wide view.")
 P('A19a', "The ground of a wide valley breaks open in long, deep cracks, rocks leap, dust shoots up, and small riders are thrown into confusion. {NOBLOOD}. Wide view, from above.")
 P('A20a', "A whole mountain side collapses and thunders down into a valley, cliffs falling, huge flocks of birds fleeing in the air. {NOPEOPLE}. Very wide view.")
-P('A20b', "Deer, wolves, foxes and wild goats run side by side in panic over a trembling hillside, none hunting the other. {NOPEOPLE}. {NOBLOOD}. Medium-wide view, from the side.")
+P('A20b', "A purely animal scene: deer, wolves, foxes and wild goats run side by side in panic over a trembling, cracking hillside, none hunting the other. Only wild animals: no shepherd, no herdsman, no human being anywhere. Medium-wide view, from the side.")
 P('A20c', "A high, thick wall of huge stone blocks breaks apart and falls, great blocks in the air, clouds of dust. {NOPEOPLE}. Medium-wide view.")
 P('A23a', "People of many nations, seen from behind, stand scattered on far hills and shield their eyes from an immense, white-golden light that fills the sky after the storm. {NOFIG}. {NOHALO}. Very wide view.")
 # ===== B: Ezekiel 39
@@ -75,7 +75,7 @@ P('C03b', "Close view of the grave, calm, bronze-coloured face of {BRONZE}, look
 P('C04a', "{BRONZE}, stands on the left with his long measuring rod and points with his open hand into the wide court; {EZEKIEL_O}, stands on the right and follows the hand with wide eyes. {TWO}. {WALLBG}. {NOHALO}. Medium-wide view, from the side.")
 P('C04b', "Close view of {EZEKIEL_O}, taking in every detail, awe in his large eyes. {ONE}. {WALLBG}. {NOHALO}.")
 P('D20a', "Seen straight from above, like an eagle: {PRECINCT}, its four outer sides exactly equal in length, and along the foot of the wall two tiny figures, one in white, one in dark brown. Very wide view.")
-P('D20b', "Close view: a long, straight wooden measuring rod is laid along the foot of a smooth, white-golden stone wall by two bronze-coloured hands. {HANDS}: exactly two hands. {NOWRITE}.")
+P('D20b', "Close view: a long, straight wooden measuring rod is laid along the foot of a smooth, white-golden stone wall by two hands that gleam like polished bronze, in wide sleeves of clean white linen. {HANDS}: exactly two hands. {NOWRITE}.")
 # ===== E: Ezekiel 43, the glory returns
 P('E01a', "{BRONZE}, walks ahead with his rod toward {GATEE}, and {EZEKIEL_O}, follows him, both seen from behind, their backs to us. {TWO}. {NOHALO}. Wide view.")
 P('E02a', "Over dark eastern hills comes {GLORY}, immense, and the whole land below shines with it, every hill, every stone. {NOFIG}. {NOPEOPLE}. Very wide view.")
@@ -87,7 +87,7 @@ P('E05a', "{TEMPLE_E}, filled with light: from its open porch and from every ope
 P('E05b', "{EZEKIEL_O}, stands small in the wide, bright, paved court, half lifted from the ground by {WIND}, both hands raised before the brightness. {ONE}. {NOHALO}. Wide view.")
 P('E06a', "Close view of {EZEKIEL_O}, on his knees, listening, his face lit from the front by strong, white-golden light; behind him, out of focus, stands {BRONZE}, motionless. {TWO}. {NOHALO}. {WALLBG}.")
 P('E07a', "Looking up the ten broad steps of {TEMPLE_E}, into the high, open doorway, in which there is nothing but deep, living, golden light. {NOFIG}. {NOPEOPLE}. Medium-wide view, from below.")
-P('E07b', "At dawn a wide, peaceful land of {VILLAGES}, and high over it on its mountain, far off, one steady, white-golden brightness. {NOFIG}. {NOPEOPLE}. Very wide view.", 'I')
+P('E07b', "At dawn a wide, peaceful land of {VILLAGES}, and far off, high on a flat-topped green mountain, small, {PRECINCT}, shining with one steady, soft, white-golden brightness. Not a volcano, no snow, no peak. {NOPEOPLE}. Very wide view.", 'I')
 # ===== F: Ezekiel 47, the river
 P('F01a', "Close view: from under the smooth stone threshold of a great doorway clear water wells up and runs in a thin, bright sheet over the pavement. {NOPEOPLE}. {NOWRITE}.")
 P('F01b', "{TEMPLE_E}, and from under the right end of its threshold a small, bright stream runs down the steps and across the wide, paved court toward us. {NOPEOPLE}. Wide view.")
@@ -103,10 +103,10 @@ P('F09a', "Under clear water: great swarms of silver and golden fish of many siz
 P('F09b', "On the banks of {RIVER}, in the middle of the desert everything swarms with life: herons, deer that drink, butterflies, tall fresh grass and flowers. {NOPEOPLE}. Wide view.")
 P('F12a', "Close view: one branch bends under ripe fruit of the tree beside fresh, bright-green leaves and white blossom, all at the same time, the shining river out of focus behind it. {NOPEOPLE}.")
 P('F12b', "Under the trees by the river a mother gives a ripe fruit to her child, and an old woman lays a big green leaf on the sore hand of an old man. Exactly four people. {NOHALO}. {NOBLOOD}. Medium view.", 'I')
-P('F12c', "{RTREES}, and {RIVER}, in the golden light of evening, and far off on the horizon, high on its mountain, the white-golden walls from which the water comes. {NOPEOPLE}. Very wide view.")
+P('F12c', "{RTREES}, and {RIVER}, in the golden light of evening, and far off, on a broad, flat-topped mountain, one long, low, plain, perfectly straight white-golden wall, from which the river comes. No castle, no towers, no houses. {NOPEOPLE}. Very wide view.")
 # ===== G: Ezekiel 48:35
 P('G35a', "Seen from the air: a wide, perfectly square city of white-golden stone with low, flat roofs and gardens, with three open, square gates in each of its straight walls, in a green land. {NOPEOPLE}. {NOWRITE}. No domes, no towers, no arches. Very wide view.")
-P('G35b', "The same square city at nightfall, no lamp in it and yet filled to its walls with a soft, even, white-golden light that rises quietly into the deep blue sky. {NOFIG}. {NOPEOPLE}. {NOWRITE}. Very wide view.")
+P('G35b', "Seen from high in the air at nightfall: one perfectly square city lies whole in the picture in a dark, green land, its four straight outer walls and low, flat roofs clearly seen, filled to its walls with a soft, even, white-golden light that rises quietly into the deep blue sky. {NOFIG}. {NOPEOPLE}. {NOWRITE}. Very wide view.")
 
 NOTES = [
  "Text: selected, whole verses of Ezekiel 38 to 48; every word verbatim BSB, one beat per verse: 38:1-3, 15-16, 18-20, 23; 39:7, 28-29; 40:1-4; 42:20; 43:1-6 and the first two sentences of 43:7; 47:1-9 and 12; 48:35. Left out for length: the rest of the battle (39:1-6, 9-20), nearly all the measurements and temple laws (40:5-42:19, 43:8-46:24), the borders and the shares of the tribes (47:13-48:34). Paintings unit.",
