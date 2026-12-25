@@ -96,7 +96,10 @@
   "LOAVES": "exactly five small, round, flat, brown barley loaves and two small dried fish",
   "GRASS": "a wide, sloping, grassy hillside above the lake in spring, thick green grass and wild flowers",
   "NIGHTLAKE": "the Lake of Galilee at night in a strong wind: rough black-blue water with steep short waves under torn, racing clouds and a pale, hidden moon; no shore, no buildings",
-  "CALMLAKE": "the Lake of Galilee before dawn, perfectly calm, smooth, dark silver-blue water under a clearing sky with a few last stars"
+  "CALMLAKE": "the Lake of Galilee before dawn, perfectly calm, smooth, dark silver-blue water under a clearing sky with a few last stars",
+  "WATERONLY": "Dark lake water fills the whole lower part of the picture from edge to edge, right up to and under their feet: there is no shore, no beach, no sand, no rock and no ground anywhere in the picture",
+  "INPAL": "The picture is wholly inside a rich palace room with smooth, plain dark-red plastered walls and purple hangings: no tools, no knives, no jars, no rough walls, no workshop things",
+  "OILLAMPS": "The only lights are small open clay and bronze oil lamps with a bare flame: no glass, no lantern, no candle"
  },
  "voices": {
   "JS": "am_adam 1",
@@ -1102,7 +1105,7 @@
     "PETER",
     "ANDREW"
    ],
-   "prompt": "{JESUS} lays one hand on the shoulder of {PETER} and the other on the shoulder of {ANDREW}, who stand side by side before him. {THREEP}. {HILLBG}. {NOHALO}."
+   "prompt": "Seen from the side, {PETER} and {ANDREW} stand next to each other on the right, facing left, their heads bowed; {JESUS} stands on the left, facing them, and has laid one hand on the shoulder of each. They do not look at the viewer. They are grave: lips closed, no smile. {THREEP}. {HILLBG}. {NOHALO}."
   },
   {
    "id": "K08a",
@@ -1126,7 +1129,7 @@
     "JOHN_Z",
     "JAMES_Z"
    ],
-   "prompt": "Evening in {VILLAGE}. An old Galilean couple stands in the open door of a small house and welcomes two dusty travellers, {JAMES_Z} and {JOHN_Z}, with open arms. Exactly four people."
+   "prompt": "Evening in {VILLAGE}. On the right, in the open door of a small house, an old grey-bearded man in a brown tunic and his old wife in a grey dress and linen head shawl hold out their open hands in welcome. On the left, seen from the side, two dusty travellers stand before them with walking staffs, their free arms hanging at their sides: {JAMES_Z} and {JOHN_Z}. Exactly four people."
   },
   {
    "id": "K11a",
@@ -1135,7 +1138,7 @@
    "refs": [
     "PHILIP"
    ],
-   "prompt": "{PHILIP} stands on a stony road outside a village and shakes the dust from his sandal, which he holds in one hand; behind him two villagers stand in a closed gateway with folded arms."
+   "prompt": "{PHILIP} stands on a stony road, wearing both his sandals, bends down with a grave face and beats the dust off the front of his sandal and shin with one open hand; his hands are otherwise empty. A little dust falls. Behind him, some way off, two villagers stand in a closed wooden gateway with folded arms. {THREEP}. No tools and no jars anywhere."
   },
   {
    "id": "K12a",
@@ -1278,7 +1281,7 @@
    "refs": [
     "HEROD_A"
    ],
-   "prompt": "{PALACE}, bright with lamps for a feast. {HEROD_A} reclines at the head of a long, low table with bread, grapes and gold cups; along it recline {NOBLES}."
+   "prompt": "{PALACE}. {OILLAMPS}. Seen from the side, Herod's guests recline on low cushioned couches round a low table with bread, grapes and gold cups, leaning on their left elbows: at the left end, on the highest couch, {HEROD_A}, lifting a gold cup; next to him and across the table seven {NOBLES}. No chairs and no high table."
   },
   {
    "id": "K21b",
@@ -1287,7 +1290,7 @@
    "refs": [
     "HERODIAS"
    ],
-   "prompt": "{HERODIAS} stands in a dark doorway and looks into the bright hall, her face lit by the lamps, a thin smile beginning. {ONE}."
+   "prompt": "{HERODIAS} stands in the dark beside a heavy purple curtain that she holds a little aside with one hand, and looks past it to the right, warm lamplight on her face, a thin smile beginning with closed lips. {ONE}. {INPAL}. What she looks at is outside the picture."
   },
   {
    "id": "K22a",
@@ -1330,7 +1333,7 @@
    "refs": [
     "HERODIAS"
    ],
-   "prompt": "Very close view of {HERODIAS}, whispering, half her face in shadow, her eyes cold as glass. {ONE}. Dark background."
+   "prompt": "Very close view of {HERODIAS}, whispering to someone outside the picture, half her face in shadow, her eyes cold as glass. {ONE}. {PALBG}. {INPAL}."
   },
   {
    "id": "K25a",
@@ -1346,7 +1349,7 @@
    "refs": [
     "HEROD_A"
    ],
-   "prompt": "{HEROD_A} sits stricken on his chair, his cup sunk in his hand, his face grey, while all around him {NOBLES} turn and look at him, waiting."
+   "prompt": "{PALACE}. {OILLAMPS}. {HEROD_A} sits stricken on his cushioned chair, a gold cup sunk in his hand, his face grey, looking down; on both sides of him {NOBLES} have turned and look at him in silence, waiting. No jars, no knives and no tools anywhere."
   },
   {
    "id": "K27a",
@@ -1355,14 +1358,14 @@
    "refs": [
     "HEROD_A"
    ],
-   "prompt": "{HEROD_A} turns his face away and lifts one hand in a weak sign of command to one of the {SOLDIERS}, who stands beside his chair. {TWO}. {PALBG}."
+   "prompt": "{HEROD_A} sits on a chair at the left and turns his face away to the left; his right arm is stretched out low toward the right in a weak sign of command, the open hand pointing down. On the right stands one soldier with bowed head, a clean-shaven man in a plain knee-length off-white wool tunic with a wide leather belt, bareheaded, his arms hanging at his sides. {TWO}. {PALBG}. {NOWEAPON}. No helmet and no armour."
   },
   {
    "id": "K27b",
    "verses": "MRK 6:27",
    "tag": "T",
    "refs": [],
-   "prompt": "One of the {SOLDIERS}, seen from behind, goes down a narrow, dark stone stairway with a torch in his hand. {ONE}. {NOWEAPON}."
+   "prompt": "One man, seen from behind, goes down a narrow, dark stone stairway: the steps lead downward, away from us, into darkness below him, and we look down on his head and shoulders. He is bareheaded, in a plain, clean, knee-length grey wool tunic with a wide leather belt, and carries a small burning torch in his right hand; his left hand is empty and touches the wall. {ONE}. {NOWEAPON}. The tunic is one plain grey colour without any spot or patch."
   },
   {
    "id": "K27c",
@@ -1387,7 +1390,7 @@
    "refs": [
     "HERODIAS"
    ],
-   "prompt": "{HERODIAS} sits alone in a dim room, very still, her hands folded in her lap, looking down at something below the edge of the picture; her triumph is cold and empty. {ONE}. {NOBLOOD}."
+   "prompt": "{HERODIAS} sits alone on a cushioned chair in a dim palace room, very still, her empty hands folded in her lap, looking straight ahead of her at nothing; her triumph is cold and empty. {ONE}. {INPAL}. {PALBG}."
   },
   {
    "id": "K29a",
@@ -1401,7 +1404,7 @@
    "verses": "MRK 6:29",
    "tag": "T",
    "refs": [],
-   "prompt": "{TWOD}, kneel with bowed heads before the closed round stone of a tomb cut in a rock face, in grey morning light. {TWO}."
+   "prompt": "{TWOD}, kneel with bowed heads before a tomb cut in a rock face, in grey morning light. The tomb is closed: a big, flat, round grey stone stands upright in front of the opening and covers it completely, so that no dark opening and no gap is visible anywhere. {TWO}."
   },
   {
    "id": "K30a",
@@ -1432,10 +1435,8 @@
    "id": "K32a",
    "verses": "MRK 6:32",
    "tag": "T",
-   "refs": [
-    "JESUS"
-   ],
-   "prompt": "{BOAT}, with {JESUS} and a group of bearded men in it, glides away from the shore over a calm blue lake in golden afternoon light, seen from the beach."
+   "refs": [],
+   "prompt": "Seen from behind and a little above, from the shore: {BOAT} is already far out on a calm blue lake, small in the picture, going away from us in golden afternoon light; in it sit eight or nine bearded men, all with their backs to us, and in the middle, in an undyed tunic and cream mantle, one man. {LAKEBG}. Wide view."
   },
   {
    "id": "J05a",
@@ -1444,7 +1445,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "{JESUS} sits on a green hillside and lifts his eyes; far below an immense crowd of people streams up toward him from the lake. {GALILEE}."
+   "prompt": "{JESUS} sits on a green hillside at the left, seen from the side, and looks down the slope to the right, his face turned a little downward; far below him in the valley an immense crowd of tiny people streams up from the blue lake toward the hill. {GALILEE}. The crowd is small and far away."
   },
   {
    "id": "J05b",
@@ -1690,7 +1691,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "{JESUS} stands on the dark water and beckons with one outstretched hand. {ONE}. {NIGHTLAKE}. {NOHALO}."
+   "prompt": "{JESUS} stands on the surface of the dark lake among short waves, and beckons with one outstretched hand. {WATERONLY}. {ONE}. Night, a wide lake in a strong wind under torn clouds. {NOHALO}."
   },
   {
    "id": "W29b",
@@ -1699,7 +1700,7 @@
    "refs": [
     "PETER"
    ],
-   "prompt": "{PETER} climbs over the side of the wooden boat at night and sets one foot on the surface of the dark water, gripping the edge with both hands. {ONE} outside the boat, dim figures in it."
+   "prompt": "Night on a wide lake. {PETER} has climbed over the side of a plain, open wooden rowing boat: he sits on its edge with both legs outside, gripping the edge with both hands, and both his sandalled feet rest flat on the surface of the dark water, not under it. {ONE} outside the boat; a few dim men crouch in it. {WATERONLY}. An open boat without a roof or cabin; no lantern, no lamp, no light in it, no stones, no jars."
   },
   {
    "id": "W29c",
@@ -1709,7 +1710,7 @@
     "JESUS",
     "PETER"
    ],
-   "prompt": "Side view on the dark lake: at the left {PETER} walks on the surface of the water with outstretched arms, his eyes fixed ahead; at the right, a few steps away, stands {JESUS}. {TWO}. Behind them, dim, the boat. {NOHALO}."
+   "prompt": "Side view, night, in the middle of a wide lake: at the left {PETER} walks from left to right on the surface of the water with outstretched arms, his eyes fixed on the other man; at the right, a few steps away, {JESUS} stands on the surface of the water, seen from the side, facing him, one hand held out. {TWO}. {WATERONLY}. Far behind them, dim, an open fishing boat. {NOHALO}."
   },
   {
    "id": "W30a",
@@ -1751,10 +1752,11 @@
    "verses": "MAT 14:32",
    "tag": "T",
    "refs": [
-    "JESUS",
-    "PETER"
+    "PETER",
+    "ANDREW",
+    "JESUS"
    ],
-   "prompt": "{JESUS} and {PETER} climb over the side into {BOAT}; hands reach out to help them; the sea around is suddenly going smooth."
+   "prompt": "Just before dawn: {PETER}, soaked, climbs over the side into an open fishing boat; {ANDREW}, sitting in the boat, holds him by the arm; {JESUS} is already in the boat, standing behind him with one hand on his shoulder. {THREEP}. The water around the boat is perfectly smooth. No loose hands or arms: every hand belongs to one of the three men. {NOHALO}."
   },
   {
    "id": "W32b",
@@ -1812,13 +1814,13 @@
    "id": "V-K10a",
    "from": "K10a",
    "duration": 6,
-   "prompt": "Animate this painting. The old man beckons them in with one hand. The two travellers bow their heads a little. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The old man beckons them in with one hand. The two travellers bow their heads a little, their arms hanging still. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K11a",
    "from": "K11a",
    "duration": 6,
-   "prompt": "Animate this painting. He shakes the sandal once, slowly. The two villagers do not move. The air stays clear: no dust cloud rises. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He brushes once more over his sandal with his open hand and stays bent. The two villagers do not move. The air stays clear: no dust cloud rises. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K12a",
@@ -1920,7 +1922,7 @@
    "id": "V-K21b",
    "from": "K21b",
    "duration": 6,
-   "prompt": "Animate this painting. She stands still and slowly smiles with closed lips. Her face stays exactly as it is painted, and her eyes stay natural dark brown and do not glow. The light stays the same. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. She stands still and slowly smiles with closed lips. The curtain hangs still in her hand. Her eyes stay as they are painted and do not glow. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K22a",
@@ -1968,13 +1970,13 @@
    "id": "V-K27a",
    "from": "K27a",
    "duration": 6,
-   "prompt": "Animate this painting. The ruler lets his hand sink, his face turned away. The soldier bows his head. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The ruler lets his hand sink a little, his face turned away. The soldier bows his head and does not move his arms. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K27b",
    "from": "K27b",
    "duration": 6,
-   "prompt": "Animate this painting. He walks slowly down the stairs, away from us. The torch burns steadily at the same size. We see only his back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He goes slowly one step further down, away from us. We see only his back. The torch flame stays the same small size. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K27c",
@@ -1992,7 +1994,7 @@
    "id": "V-K28b",
    "from": "K28b",
    "duration": 6,
-   "prompt": "Animate this painting. She sits without moving and slowly lifts her chin. Lips stay closed, no teeth show and no one looks into the camera. Her face stays exactly as it is painted, and her eyes stay natural dark brown and do not glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. She sits without moving; only her breath moves her shoulders. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-K29a",
@@ -2028,13 +2030,13 @@
    "id": "V-K32a",
    "from": "K32a",
    "duration": 6,
-   "prompt": "Animate this painting. The boat glides slowly away. The water stays calm: no waves, no foam. Everyone stays in his place at the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The small boat glides slowly further away. The water stays calm: no waves, no foam. Nobody turns round. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-J05a",
    "from": "J05a",
    "duration": 6,
-   "prompt": "Animate this painting. He slowly lifts his head and looks at the crowd. The far crowd moves slowly up the slope. Lips stay closed, no teeth show and no one looks into the camera. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He sits still and slowly turns his head a little toward the crowd. The far, tiny crowd hardly moves and stays small and far away. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-J05b",
@@ -2082,7 +2084,7 @@
    "id": "V-J10a",
    "from": "J10a",
    "duration": 6,
-   "prompt": "Animate this painting. He holds his arm out and slowly lowers it. The men walk down among the people. Lips stay closed, no teeth show and no one looks into the camera. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He holds his arm out and slowly lowers it. The seated people look at him; a few nod. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-J10b",
@@ -2214,7 +2216,7 @@
    "id": "V-W29b",
    "from": "W29b",
    "duration": 6,
-   "prompt": "Animate this painting. He slowly sets his second foot on the water and stands, still holding the edge. His feet do not sink. No splash. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He slowly lets go with one hand and leans forward; his feet stay flat on the surface of the water and do not sink. No splash. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-W29c",
@@ -2250,7 +2252,7 @@
    "id": "V-W32a",
    "from": "W32a",
    "duration": 6,
-   "prompt": "Animate this painting. The two men step slowly down into the boat. The water around it lies smooth: no waves, no foam. Lips stay closed, no teeth show and no one looks into the camera. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The man in the brown tunic lets himself down into the boat, breathing hard; the others keep their hands where they are. The water lies smooth. Lips stay closed, no teeth show and no one looks into the camera. Everyone stays in his place at the same size. All clothes and mantles hang still and do not blow, lift or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-W32b",
@@ -2274,7 +2276,71 @@
  "shots": [],
  "selects": {
   "REF-HEROD-ANTIPAS": 2,
-  "REF-HERODIAS": 2
+  "REF-HERODIAS": 2,
+  "K07a": 2,
+  "K08a": 2,
+  "K09a": 3,
+  "K12a": 1,
+  "K13a": 3,
+  "K13b": 1,
+  "K14a": 2,
+  "K14b": 2,
+  "K15a": 2,
+  "K16a": 2,
+  "K16b": 3,
+  "K17a": 2,
+  "K17b": 3,
+  "K18a": 1,
+  "K18b": 3,
+  "K19a": 1,
+  "K20a": 1,
+  "K20b": 2,
+  "K22a": 1,
+  "K22b": 1,
+  "K23a": 3,
+  "K24a": 1,
+  "K25a": 2,
+  "K27c": 1,
+  "K28a": 1,
+  "K29a": 2,
+  "K30a": 2,
+  "K31a": 2,
+  "K31b": 2,
+  "J05b": 3,
+  "J06a": 3,
+  "J07a": 1,
+  "J07b": 1,
+  "J08a": 2,
+  "J09a": 2,
+  "J09b": 1,
+  "J10a": 1,
+  "J10b": 2,
+  "J11a": 2,
+  "J11b": 2,
+  "J11c": 1,
+  "J11d": 2,
+  "J12a": 2,
+  "J13a": 3,
+  "J14a": 1,
+  "J15a": 2,
+  "J15b": 3,
+  "W22a": 1,
+  "W23a": 1,
+  "W24a": 3,
+  "W24b": 2,
+  "W25a": 2,
+  "W25b": 2,
+  "W26a": 1,
+  "W26b": 1,
+  "W27a": 3,
+  "W28a": 3,
+  "W30a": 3,
+  "W30b": 2,
+  "W31a": 2,
+  "W31b": 1,
+  "W32b": 2,
+  "W33a": 3,
+  "W33b": 3
  },
  "cues": [],
  "card_title": "Parables and Wonders",
