@@ -1,0 +1,52 @@
+name: narrate
+# Records the narration of banked episodes with the open Kokoro voice model (pipeline/narrate.py). Uses no xAI key and costs no credits.
+on:
+  workflow_dispatch:
+    inputs:
+      episodes: {description: "episode ids, separated by spaces", required: true}
+permissions:
+  contents: write
+concurrency:
+  group: narrate-${{ inputs.episodes }}
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      EPS: ${{ inputs.episodes }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline\nepisodes\n"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy scipy soundfile kokoro-onnx requests
+      - uses: actions/cache@v4
+        with: {path: tts, key: kokoro-v1.0}
+      - name: Voice model
+        run: |
+          mkdir -p tts
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -s "tts/$f" ] || curl -fsSL --retry 4 -o "tts/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
+          done
+      - name: Gate, narrate, store
+        run: |
+          python pipeline/bsb.py build
+          git config user.name "bible-epic-bot"; git config user.email "bot@users.noreply.github.com"
+          for e in $EPS; do
+            [ -f "episodes/$e/episode.json" ] || { echo "::error::no episode $e"; exit 1; }
+            python pipeline/gate.py "episodes/$e/episode.json"
+            python pipeline/narrate.py "episodes/$e/episode.json" | tail -1
+            python -c "import soundfile as s,sys; d,r=s.read(sys.argv[1]); s.write(sys.argv[2],d,r,subtype='PCM_16')" "out/$e/narr/voice.wav" "/tmp/voice.flac"
+            gh release view "$e" >/dev/null 2>&1 || gh release create "$e" --title "$e media" --notes "Generated art for $e"
+            gh release upload "$e" /tmp/voice.flac --clobber      # not a zip, so the generate workflow leaves it alone
+            for i in 1 2 3 4 5 6 7 8; do
+              git fetch -q origin main && git reset -q --hard origin/main
+              mkdir -p "episodes/$e/narr" && cp "out/$e/narr/timeline.json" "episodes/$e/narr/timeline.json"
+              git add "episodes/$e/narr/timeline.json" && (git commit -q -m "narration timeline: $e" || echo "nothing to commit")
+              if git push -q origin HEAD:main; then break; fi
+              [ $i = 8 ] && { echo "::error::could not push the timeline of $e"; exit 1; }
+              sleep $((RANDOM % 12 + 3))
+            done
+          done
