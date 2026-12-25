@@ -39,3 +39,16 @@ def save(f, out, vig=.45):
     f = f + np.random.default_rng(1).normal(0, 1.6, (H, W, 1)); os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True); cv2.imwrite(out, np.clip(f, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 91])
 def close(p, z, cx=.5): im, a = p; h, w = a.shape; hh = int(h / z); return im[:hh], a[:hh]      # the upper part only: head and collar, for a close view
 def put(bg, p, out, blur=9, dark=.65, crop=None, vig=.45, **k): save(over(back(bg, crop, blur, dark), p, **k), out, vig)
+def run(P, out, figs='out/cut/'):
+    """P = {still id: (background, crop or None, blur, dark, [(figure, zoom, options), ...])}, figures from back to front. zoom 1 = head and shoulders fill the height, 1.3 = closer. options as in over(); also
+    side='L' stand him flipped at the left edge (then two people face each other), side='l' the same without the flip, whole=True a full figure with feet (zoom = his height), up=.1 lifts it, shade=True only a dark silhouette (a person without a sheet: his face is never shown)."""
+    C = {}
+    for i, (bg, crop, blur, dark, who) in P.items():
+        f = back(bg, crop, blur, dark)
+        for n, z, o in who:
+            o = dict(o); C.setdefault(n, None); C[n] = C[n] or cut(f'{figs}{n}.cut.png'); side = o.pop('side', 'R'); whole = o.pop('whole', False); up = o.pop('up', .03)
+            if side == 'L': o['flip'] = True
+            if side == 'l': o['left'] = True
+            if o.pop('shade', False): o['light'] = .075; o['tint'] = (1.1, .95, 1.0)
+            f = over(f, C[n], height=z, drop=-up, **o) if whole else over(f, C[n], height=z * .96, drop=max(0, z * .96 - .96), **o)
+        save(f, f'{out}{i}_t1.jpg')
