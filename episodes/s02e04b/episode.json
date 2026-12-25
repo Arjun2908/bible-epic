@@ -16,13 +16,13 @@
    "name": "Joseph",
    "ref": "refs/REF-JOSEPH-SERVANT.jpg",
    "voice": "am_adam 1",
-   "desc": "Joseph, a handsome, well-built young man in his early twenties with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing a knee-length short-sleeved tunic of plain white linen with a dark-blue woven belt, and simple leather sandals"
+   "desc": "Joseph, a handsome, well-built grown man of twenty-five, broad-shouldered, with warm brown skin, a strong jaw, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, short-cropped curly black hair and a clean-shaven chin with a faint dark shadow of beard, wearing a knee-length short-sleeved tunic of plain white linen with a dark-blue woven belt, and simple leather sandals"
   },
   "JOSEPH_C": {
    "name": "Joseph",
    "ref": "refs/REF-JOSEPH-CLOAK.jpg",
    "voice": "am_adam 1",
-   "desc": "Joseph, a handsome, well-built young man in his early twenties with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing over his knee-length white linen tunic a long saffron-yellow wool cloak that hangs from both shoulders to his calves and is fastened at the breast with a small bronze pin, and simple leather sandals"
+   "desc": "Joseph, a handsome, well-built grown man of twenty-five, broad-shouldered, with warm brown skin, a strong jaw, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, short-cropped curly black hair and a clean-shaven chin with a faint dark shadow of beard, wearing over his knee-length white linen tunic a long saffron-yellow wool cloak that hangs from both shoulders to his calves and is fastened at the breast with a small bronze pin, and simple leather sandals"
   },
   "JOSEPH_P": {
    "name": "Joseph",
@@ -52,7 +52,7 @@
    "name": "the chief cupbearer",
    "ref": "refs/REF-CUPBEARER.jpg",
    "voice": "bm_fable",
-   "desc": "the chief cupbearer, a slim Egyptian man of about forty with reddish-brown skin, a narrow clean-shaven face with a long thin nose and anxious dark eyes, neat chin-length straight black hair, wearing an ankle-length short-sleeved robe of white linen with a deep-blue sash, and leather sandals"
+   "desc": "the chief cupbearer, a slim Egyptian man of about forty with reddish-brown skin, a narrow clean-shaven face with a long thin nose and anxious dark eyes, neat chin-length straight black hair, wearing an ankle-length short-sleeved robe of white linen with a deep-blue sash that crosses his chest from his left shoulder, and leather sandals"
   },
   "BAKER": {
    "name": "the chief baker",
@@ -1016,18 +1016,18 @@
    "verses": "ref",
    "tag": "REF",
    "refs": [
-    "JOSEPH"
+    "JOSEPH_P"
    ],
-   "prompt": "Character reference sheet of {JOSEPH_S}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same person as in the attached portrait about five years older, now a grown young man with the same face and curly black hair and a completely smooth, beardless chin; he wears white linen."
+   "prompt": "Character reference sheet of {JOSEPH_S}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same grown man as in the attached portrait, with the same face, clearly an adult of twenty-five with broad shoulders and a strong jaw, but now shaved, with only a faint shadow of beard, and with his curly hair cropped short; he wears a white linen tunic."
   },
   {
    "id": "REF-JOSEPH-CLOAK",
    "verses": "ref",
    "tag": "REF",
    "refs": [
-    "JOSEPH"
+    "JOSEPH_P"
    ],
-   "prompt": "Character reference sheet of {JOSEPH_C}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same person as in the attached portrait about five years older, now a grown young man with the same face and curly black hair and a completely smooth, beardless chin; he wears a long saffron-yellow cloak."
+   "prompt": "Character reference sheet of {JOSEPH_C}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same grown man as in the attached portrait, with the same face, clearly an adult of twenty-five with broad shoulders and a strong jaw, but now shaved, with only a faint shadow of beard, and with his curly hair cropped short; he wears a long saffron-yellow cloak."
   },
   {
    "id": "REF-JOSEPH-PRISON",
@@ -2517,7 +2517,31 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-POTIPHAR": 2,
+  "REF-POTIPHARS-WIFE": 1,
+  "REF-WARDEN": 1,
+  "REF-CUPBEARER": 3,
+  "REF-BAKER": 1,
+  "REF-PHARAOH-JOSEPH": 2,
+  "REF-JOSEPH-PRISON": 3,
+  "A01a": 3,
+  "A01c": 3,
+  "A03b": 2,
+  "A05a": 1,
+  "A05c": 2,
+  "A11b": 3,
+  "A13a": 2,
+  "A14b": 2,
+  "A15a": 1,
+  "A19b": 3,
+  "B10a": 1,
+  "B10b": 2,
+  "B11a": 3,
+  "B13c": 1,
+  "B17a": 1,
+  "B19b": 1
+ },
  "cues": {},
  "card_title": "Potiphar's House; The Cupbearer and the Baker",
  "card_notes": [
