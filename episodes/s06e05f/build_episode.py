@@ -11,7 +11,7 @@ C = {'JEREMIAH_O': EX['JEREMIAH_O'], 'BARUCH': EX['BARUCH'],
 B = {k: b5['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOHALO', 'FORMLESS', 'NOPEOPLE', 'NOWRITE', 'SHEETBG', 'EMPTY', 'GRAVE', 'NOBLOOD', 'JERU', 'BABYLON', 'JUDAH', 'GUARDJ', 'BABSOL', 'BABOFF', 'EXILESJ', 'INNERP', 'ROOMBG']}
 B.update({k: c5['blocks'][k] for k in ['WALLJ', 'SIEGE', 'MIZPAH']})
 B.update({
- "OFFICS": "four officials of Judah, well-fed, bearded men between forty and sixty in ankle-length robes of dark red, dark green, ochre and grey-blue wool with plain wound head cloths",
+ "OFFICS": "four officials of Judah, well-fed, bearded men between forty and sixty in ankle-length robes of dark red, dark green, ochre and grey-blue wool with clean, plain linen turbans",
  "IRIJAH": "Irijah, a captain of the guard, a thick-set man of about thirty-five with a black beard in a brown wool tunic with a leather corselet and a pointed bronze cap",
  "GATEB": "a square city gate of pale golden stone with heavy wooden doors",
  "GCOURT": "a small, bare courtyard of trodden earth between high walls of pale stone, with a narrow roofed passage along one side; no plants",
@@ -20,7 +20,7 @@ B.update({
  "JOHANAN": "Johanan son of Kareah, a hard, weather-beaten commander of about forty with a short, brown beard and a scar across his eyebrow in a dark-brown tunic with a worn leather corselet",
  "COMM": "commanders of the last troops of Judah, dusty, bearded men in brown and grey wool tunics with worn leather corselets",
  "SCROLLB": "a plain leather scroll on wooden rollers, turned away from us so that only its blank back is seen",
- "SERAIAH": "Seraiah, a dignified man of about fifty with a grey-black beard in a dark-green robe with a wound head cloth",
+ "SERAIAH": "Seraiah, a dignified man of about fifty with a grey-black beard in a dark-green robe with a clean cream linen turban",
 })
 VO = {"JR": C['JEREMIAH_O']['voice'], "G": "bm_george -2", "IR": "am_fenrir", "ZE": c5['characters']['ZEDEK_32']['voice'], "OF": "bm_fable -1", "EB": C['EBED']['voice'], "NZ": "am_onyx -1", "NN": "am_fenrir -2", "PE": "am_eric", "JH": "am_liam -1"}
 n = 0
@@ -73,7 +73,7 @@ P('B01a', "{OFFICS}, stand close together in a doorway and listen with angry fac
 P('B02a', "In {GCOURT}, {JEREMIAH_O}, stands on a stone step and speaks with lifted hand to {JUDAH}, who crowd at a low wooden gate and listen, thin and frightened. {NOHALO}. Wide view.")
 P('B02b', "{SIEGE}. In the middle on its hill {JERU}, under a dark, smoky sky. {EMPTY}. Very wide view.")
 P('B04a', "In a palace hall {OFFICS}, stand before {ZEDEK_32}, who sits on a plain throne, and press him, one pointing back toward the door. Exactly five people. {INNERP}. Medium-wide view, from the side.")
-P('B04b', "Close view of one official of Judah of about fifty in a dark-red robe with a wound head cloth, speaking with hard, narrow eyes. {ONE}. {ROOMBG}.")
+P('B04b', "Close view of one official of Judah of about fifty in a dark-red robe with a clean cream linen turban, speaking with hard, narrow eyes. {ONE}. {ROOMBG}.")
 P('B05a', "Close view of {ZEDEK_32}, helpless, lifting both empty hands, his eyes turned away. {ONE}. {ROOMBG}.")
 P('B06a', "In {GCOURT}, four men in brown and grey tunics let {JEREMIAH_O}, down on ropes into a round, dark opening in the ground; only his head and shoulders are still seen. Exactly five people. {GRAVE}. Medium-wide view.")
 P('B06b', "{CIST}. {JEREMIAH_O}, stands up to his knees in the mud, small, his face lifted to the light high above. {ONE}. {NOHALO}. Wide view, from the side.")
