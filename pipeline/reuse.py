@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""Fetch pictures and clips that an episode borrows from units already banked (list "reuse" in episode.json), before assembly.
+usage: reuse.py EPISODE.json [--units s01e01a,...]   (needs gh; copies files, generates nothing, costs nothing)
+Writes out/<id>/stills/<reuse id>_t1.jpg and out/<id>/clips/V-<reuse id>.mp4, and out/<id>/episode.json: the episode with an ordinary still and clip entry for every borrowed picture.
+Lay the shots in that copy (or copy the shots back) and give it to gate.py, mix.py and assemble.py. Never give it to generate.py."""
+import sys, os, json, subprocess, zipfile, tempfile
+REPO = 'Arjun2908/bible-epic'
+def gh(*a): return subprocess.run(['gh', 'api', *a], check=True, capture_output=True).stdout
+def main():
+    path = sys.argv[1]; ep = json.load(open(path, encoding='utf-8')); root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(path))))
+    only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 and sys.argv[2] == '--units' else None
+    out = os.path.join(root, 'out', ep['id']); os.makedirs(out + '/stills', exist_ok=True); os.makedirs(out + '/clips', exist_ok=True); missing = []
+    for unit in dict.fromkeys(r['unit'] for r in ep.get('reuse', [])):
+        if only and unit not in only: continue
+        want = {}
+        for r in ep['reuse']:
+            if r['unit'] != unit: continue
+            want[f"stills/{r['still']}_t{r['take']}.jpg"] = f"{out}/stills/{r['id']}_t1.jpg"
+            if r['clip']: want[f"clips/{r['clip']}.mp4"] = f"{out}/clips/V-{r['id']}.mp4"
+        want = {k: v for k, v in want.items() if not (os.path.exists(v) and os.path.getsize(v))}
+        for asset in json.loads(gh(f'repos/{REPO}/releases/tags/{unit}'))['assets'] if want else []:
+            if not asset['name'].endswith('.zip') or not want: continue
+            if asset['name'] == 'media.zip' and not any(k.startswith('stills/') for k in want): continue
+            if asset['name'].startswith('clips-') and not any(k.startswith('clips/') for k in want): continue
+            with tempfile.TemporaryDirectory(dir=out) as tmp:
+                z = os.path.join(tmp, 'a.zip')
+                for _ in range(4):                                   # downloads break off now and then
+                    with open(z, 'wb') as f: subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream', f"repos/{REPO}/releases/assets/{asset['id']}"], stdout=f)
+                    if os.path.getsize(z) == asset['size']: break
+                else: raise SystemExit(f"could not download {unit} {asset['name']}")
+                with zipfile.ZipFile(z) as f:
+                    for n in f.namelist():
+                        if n in want: open(want.pop(n), 'wb').write(f.read(n))
+        missing += [f'{unit}: {k}' for k in want]; print(unit, 'done', flush=True)
+    for r in ep.get('reuse', []):
+        ep['stills'].append({'id': r['id'], 'tag': r['tag'], 'refs': [], 'prompt': f"(borrowed from {r['unit']} {r['still']})"}); ep['selects'][r['id']] = 1
+        if r['clip']: ep['clips'].append({'id': 'V-' + r['id'], 'from': r['id'], 'duration': 6, 'prompt': f"(borrowed from {r['unit']} {r['clip']})"})
+    json.dump(ep, open(out + '/episode.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print('missing:', missing or 'nothing'); return 1 if missing else 0
+if __name__ == '__main__': sys.exit(main())

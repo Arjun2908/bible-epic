@@ -1,0 +1,2350 @@
+{
+ "id": "s09e01e",
+ "title": "Heaven Open",
+ "passage": "Acts 7",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: where people are described they are Jewish people of that land, fully dressed in simple tunics and mantles of wool or linen; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "STEPHEN": {
+   "name": "Stephen",
+   "ref": "refs/REF-STEPHEN.jpg",
+   "voice": "am_puck -1",
+   "desc": "Stephen, a Greek-speaking Jewish man of about thirty-two, of middle height and slim, with light olive-brown skin, a clear, open, heart-shaped face with wide-set grey-green eyes, a straight, narrow nose and a calm, friendly mouth, thick, tightly curled dark-blond-brown hair cut short and a short, close, curly beard of the same colour, wearing an ankle-length tunic of pale blue-grey wool with a narrow leather belt, a mantle of warm clay-red wool over the left shoulder and leather sandals"
+  },
+  "CAIAPHAS": {
+   "name": "Caiaphas",
+   "ref": "refs/REF-CAIAPHAS.jpg",
+   "voice": "bm_fable -2",
+   "desc": "Caiaphas the high priest, a Jewish man of about fifty-five with olive-brown skin, a heavy, square, commanding face with a broad forehead, cool, heavy-lidded grey-brown eyes, a strong hooked nose and a wide, well-combed iron-grey beard to the chest, stout and upright, in an ankle-length robe of fine cream-white linen with a wide sash of dark purple, a long mantle of dark-purple wool and a high, smoothly wound turban of plain white linen; no breastplate, no crown, no gold plate"
+  },
+  "JESUS": {
+   "name": "Jesus",
+   "ref": "refs/REF-JESUS.jpg",
+   "voice": "am_adam 1",
+   "desc": "Jesus, a first-century Galilean Jewish man of about thirty, average height and lean from manual work, olive-brown skin, dark brown eyes, black hair cut fairly short and a short trimmed beard, an ordinary unremarkable face, wearing a knee-length undyed wool tunic, a plain cream mantle with tassels at its corners, a leather belt and simple sandals; no halo, no long flowing hair, no white or blue robes"
+  },
+  "ABRAM": {
+   "name": "Abram",
+   "ref": "refs/REF-ABRAM.jpg",
+   "voice": "",
+   "desc": "Abram, a tall, strong, upright man who looks about sixty, with warm brown weathered skin, thick wavy dark hair heavily streaked with grey reaching his collar, a full grey-streaked beard, a strong straight nose and steady, thoughtful dark eyes, wearing an ankle-length long-sleeved tunic of undyed cream wool with a brown leather belt and a deep russet-red wool mantle draped over his left shoulder, and simple leather sandals"
+  },
+  "MOSES_E": {
+   "name": "Moses",
+   "ref": "refs/REF-MOSES-EGYPT.jpg",
+   "voice": "bm_daniel -1",
+   "desc": "Moses at about forty, a tall, strong, broad-shouldered man with warm olive-brown skin, a long, strong-boned, clean-shaven face with a high forehead, a straight nose and deep-set, intense dark eyes under heavy straight brows, and thick, curly black hair cropped at the jaw, wearing a knee-length short-sleeved tunic of fine white linen that covers the chest, a deep-blue woven sash, a narrow collar of blue and gold beads and leather sandals"
+  },
+  "JOSHUA": {
+   "name": "Joshua",
+   "ref": "refs/REF-JOSHUA.jpg",
+   "voice": "",
+   "desc": "Joshua son of Nun, a strong, broad-shouldered Israelite man of about thirty with warm olive-brown skin, a square, earnest face with a short straight nose, steady dark eyes under level black brows, short curly black hair and a short, neat black beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a wide dark-brown leather belt, a rust-red wool cloak fastened on his left shoulder, a short bronze sword in a plain leather sheath at his belt, and leather sandals; no helmet and no armour"
+  },
+  "ARK": {
+   "name": "the ark of the covenant, which is a golden chest and not a person,",
+   "ref": "refs/REF-ARK.jpg",
+   "desc": "the ark of the covenant, a rectangular wooden chest about four feet long, a little over two feet wide and a little over two feet high, overlaid all over with plain warm gold, with a narrow gold moulding round its top edge, four small gold feet with a gold ring at each foot, and two long straight carrying poles covered in gold that pass through the rings low along its two long sides and stick out at both ends; its lid is a flat slab of gold on which two small cherubim of hammered gold kneel, one at each end of the lid, facing each other with bowed heads, their wings spread upward and forward over the lid until the wing tips almost meet"
+  },
+  "SAUL_T": {
+   "name": "Saul of Tarsus",
+   "ref": "refs/REF-SAUL-TARSUS.jpg",
+   "voice": "bm_george 1",
+   "desc": "Saul of Tarsus, a young Jewish man of about twenty-eight, rather short and compact, with olive skin, a strong, narrow face with a high forehead, joined thick black brows, a long, slightly hooked nose and piercing dark-brown eyes, short, straight black hair already thin at the temples and a full, pointed black beard, wearing an ankle-length tunic of fine dark-grey wool with a black woven belt, a long mantle of deep plum-brown wool with tassels at its corners and leather sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "COUNCIL": "members of the Sanhedrin, grave Jewish men between forty and seventy with full beards, some in plain cream linen robes and wound white turbans, some in dark brown, charcoal and dark-green tunics with long tasselled mantles and wound head cloths, all with empty hands",
+  "CHALL": "a council chamber with plain walls of large pale limestone blocks and one low stone bench running in a half circle along the wall, lit by a few small clay oil lamps on ledges; no windows, no statues, no pictures, no arches",
+  "CHBG": "Behind there is only a plain wall of large pale limestone blocks in dim lamplight, out of focus: no windows, no pictures",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "COURTB": "a wide paved court of the temple in Jerusalem, open to the sky, with long colonnades of plain square white limestone pillars; no domes, no statues, no crosses",
+  "GRAVE": "Nobody smiles and nobody looks at the viewer",
+  "UR": "the city of Ur: a great walled city of tan mud brick, crowded with flat-roofed houses, standing beside a broad river with reed boats drawn up on its bank and date palms along the water; no domes, no arches, no columns, no statues",
+  "HALL": "a pillared hall of the royal palace, with tall wooden columns painted red, blue and green, a floor of polished stone and linen hangings; no statues, no hieroglyphs or writing anywhere",
+  "OUTSIDE": "a bare, stony, sloping place outside the high city wall of Jerusalem, a wall of large pale limestone blocks, in hard grey afternoon light under a dull, cloudy sky; no crosses, no towers, no trees",
+  "OUTBG": "Behind there is only a bare, stony slope and a dull grey sky, out of focus: no buildings, no crosses",
+  "RAGERS": "bearded Jewish men in tunics of brown, grey and charcoal wool, their mantles laid off, with furious faces",
+  "TABERNACLE": "the tabernacle: a plain, long, low, flat-topped rectangular tent covered with dark hides, standing in a rectangular courtyard fenced with a straight, waist-high-to-shoulder-high wall of white linen hangings between bronze posts, before its entrance a square bronze altar",
+  "TEMPLES": "the temple of Solomon: a tall, plain, narrow, rectangular house of smooth cream-coloured stone with a flat roof, a dark, high doorway in its short front side and one tall, free-standing bronze pillar on each side of the doorway, exactly two pillars; no dome, no gable, no arches, no rows of columns",
+  "WILDC": "low cloth shelters of an Israelite desert camp on a wide, stony plain"
+ },
+ "voices": {
+  "HP": "bm_fable -2",
+  "ST": "am_puck -1"
+ },
+ "beats": [
+  {
+   "id": "bact7_01",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the high priest asked Stephen,"
+    },
+    {
+     "sp": "HP",
+     "text": "Are these charges true?"
+    }
+   ]
+  },
+  {
+   "id": "bact7_02",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Stephen declared:"
+    },
+    {
+     "sp": "ST",
+     "text": "Brothers and fathers, listen to me! The God of glory appeared to our father Abraham while he was still in Mesopotamia, before he lived in Haran,"
+    }
+   ]
+  },
+  {
+   "id": "bact7_03",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "and told him, ‘Leave your country and your kindred and go to the land I will show you.’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_04",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "So Abraham left the land of the Chaldeans and settled in Haran. After his father died, God brought him out of that place and into this land where you are now living."
+    }
+   ]
+  },
+  {
+   "id": "bact7_05",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "He gave him no inheritance here, not even a foot of ground. But God promised to give possession of the land to Abraham and his descendants, even though he did not yet have a child."
+    }
+   ]
+  },
+  {
+   "id": "bact7_06",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "God told him that his descendants would be foreigners in a strange land, and that they would be enslaved and mistreated four hundred years."
+    }
+   ]
+  },
+  {
+   "id": "bact7_07",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "‘But I will punish the nation that enslaves them,’ God said, ‘and afterward they will come forth and worship Me in this place.’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_08",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Then God gave Abraham the covenant of circumcision, and Abraham became the father of Isaac and circumcised him on the eighth day. And Isaac became the father of Jacob, and Jacob of the twelve patriarchs."
+    }
+   ]
+  },
+  {
+   "id": "bact7_09",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Because the patriarchs were jealous of Joseph, they sold him as a slave into Egypt. But God was with him"
+    }
+   ]
+  },
+  {
+   "id": "bact7_10",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "and rescued him from all his troubles. He granted Joseph favor and wisdom in the sight of Pharaoh king of Egypt, who appointed him ruler over Egypt and all his household."
+    }
+   ]
+  },
+  {
+   "id": "bact7_11",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Then famine and great suffering swept across Egypt and Canaan, and our fathers could not find food."
+    }
+   ]
+  },
+  {
+   "id": "bact7_12",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "When Jacob heard that there was grain in Egypt, he sent our fathers on their first visit."
+    }
+   ]
+  },
+  {
+   "id": "bact7_13",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "On their second visit, Joseph revealed his identity to his brothers, and his family became known to Pharaoh."
+    }
+   ]
+  },
+  {
+   "id": "bact7_14",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Then Joseph sent for his father Jacob and all his relatives, seventy-five in all."
+    }
+   ]
+  },
+  {
+   "id": "bact7_15",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "So Jacob went down to Egypt, where he and our fathers died."
+    }
+   ]
+  },
+  {
+   "id": "bact7_16",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Their bones were carried back to Shechem and placed in the tomb that Abraham had bought from the sons of Hamor at Shechem for a price he paid in silver."
+    }
+   ]
+  },
+  {
+   "id": "bact7_17",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "As the time drew near for God to fulfill His promise to Abraham, our people in Egypt increased greatly in number."
+    }
+   ]
+  },
+  {
+   "id": "bact7_18",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Then another king, who knew nothing of Joseph, arose over Egypt."
+    }
+   ]
+  },
+  {
+   "id": "bact7_19",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "He exploited our people and oppressed our fathers, forcing them to abandon their infants so they would die."
+    }
+   ]
+  },
+  {
+   "id": "bact7_20",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "At that time Moses was born, and he was beautiful in the sight of God. For three months he was nurtured in his father’s house."
+    }
+   ]
+  },
+  {
+   "id": "bact7_21",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "When he was set outside, Pharaoh’s daughter took him and brought him up as her own son."
+    }
+   ]
+  },
+  {
+   "id": "bact7_22",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "So Moses was educated in all the wisdom of the Egyptians and was powerful in speech and action."
+    }
+   ]
+  },
+  {
+   "id": "bact7_23",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "When Moses was forty years old, he decided to visit his brothers, the children of Israel."
+    }
+   ]
+  },
+  {
+   "id": "bact7_24",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "And when he saw one of them being mistreated, Moses went to his defense and avenged him by striking down the Egyptian who was oppressing him."
+    }
+   ]
+  },
+  {
+   "id": "bact7_25",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "He assumed his brothers would understand that God was using him to deliver them, but they did not."
+    }
+   ]
+  },
+  {
+   "id": "bact7_26",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "The next day he came upon two Israelites who were fighting, and he tried to reconcile them, saying, ‘Men, you are brothers. Why are you mistreating each other?’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_27",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "But the man who was abusing his neighbor pushed Moses aside and said, ‘Who made you ruler and judge over us?"
+    }
+   ]
+  },
+  {
+   "id": "bact7_28",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Do you want to kill me as you killed the Egyptian yesterday?’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_29",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "At this remark, Moses fled to the land of Midian, where he lived as a foreigner and had two sons."
+    }
+   ]
+  },
+  {
+   "id": "bact7_30",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "After forty years had passed, an angel appeared to Moses in the flames of a burning bush in the desert near Mount Sinai."
+    }
+   ]
+  },
+  {
+   "id": "bact7_31",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "When Moses saw it, he marveled at the sight. As he approached to look more closely, the voice of the Lord came to him:"
+    }
+   ]
+  },
+  {
+   "id": "bact7_32",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "‘I am the God of your fathers, the God of Abraham, Isaac, and Jacob.’ Moses trembled with fear and did not dare to look."
+    }
+   ]
+  },
+  {
+   "id": "bact7_33",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Then the Lord said to him, ‘Take off your sandals, for the place where you are standing is holy ground."
+    }
+   ]
+  },
+  {
+   "id": "bact7_34",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "I have indeed seen the oppression of My people in Egypt. I have heard their groaning and have come down to deliver them. Now come, I will send you back to Egypt.’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_35",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "This Moses, whom they had rejected with the words, ‘Who made you ruler and judge?’ is the one whom God sent to be their ruler and redeemer through the angel who appeared to him in the bush."
+    }
+   ]
+  },
+  {
+   "id": "bact7_36",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "He led them out and performed wonders and signs in the land of Egypt, at the Red Sea, and for forty years in the wilderness."
+    }
+   ]
+  },
+  {
+   "id": "bact7_37",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "This is the same Moses who told the Israelites, ‘God will raise up for you a prophet like me from among your brothers.’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_38",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "He was in the assembly in the wilderness with the angel who spoke to him on Mount Sinai, and with our fathers. And he received living words to pass on to us."
+    }
+   ]
+  },
+  {
+   "id": "bact7_39",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     39,
+     39
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "But our fathers refused to obey him. Instead, they rejected him and in their hearts turned back to Egypt."
+    }
+   ]
+  },
+  {
+   "id": "bact7_40",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     40,
+     40
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "They said to Aaron, ‘Make us gods who will go before us! As for this Moses who led us out of the land of Egypt, we do not know what has happened to him.’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_41",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     41,
+     41
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "At that time they made a calf and offered a sacrifice to the idol, rejoicing in the works of their hands."
+    }
+   ]
+  },
+  {
+   "id": "bact7_42",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     42,
+     42
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "But God turned away from them and gave them over to the worship of the host of heaven, as it is written in the book of the prophets: ‘Did you bring Me sacrifices and offerings forty years in the wilderness, O house of Israel?"
+    }
+   ]
+  },
+  {
+   "id": "bact7_43",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     43,
+     43
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "You have taken along the tabernacle of Molech and the star of your god Rephan, the idols you made to worship. Therefore I will send you into exile beyond Babylon.’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_44",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     44,
+     44
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Our fathers had the tabernacle of the Testimony with them in the wilderness. It was constructed exactly as God had directed Moses, according to the pattern he had seen."
+    }
+   ]
+  },
+  {
+   "id": "bact7_45",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     45,
+     45
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "And our fathers who received it brought it in with Joshua when they dispossessed the nations God drove out before them. It remained until the time of David,"
+    }
+   ]
+  },
+  {
+   "id": "bact7_46",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     46,
+     46
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "who found favor in the sight of God and asked to provide a dwelling place for the God of Jacob."
+    }
+   ]
+  },
+  {
+   "id": "bact7_47",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     47,
+     47
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "But it was Solomon who built the house for Him."
+    }
+   ]
+  },
+  {
+   "id": "bact7_48",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     48,
+     48
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "However, the Most High does not dwell in houses made by human hands. As the prophet says:"
+    }
+   ]
+  },
+  {
+   "id": "bact7_49",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     49,
+     49
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "‘Heaven is My throne and the earth is My footstool. What kind of house will you build for Me, says the Lord, or where will My place of repose be?"
+    }
+   ]
+  },
+  {
+   "id": "bact7_50",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     50,
+     50
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Has not My hand made all these things?’"
+    }
+   ]
+  },
+  {
+   "id": "bact7_51",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     51,
+     51
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "You stiff-necked people with uncircumcised hearts and ears! You always resist the Holy Spirit, just as your fathers did."
+    }
+   ]
+  },
+  {
+   "id": "bact7_52",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     52,
+     52
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Which of the prophets did your fathers fail to persecute? They even killed those who foretold the coming of the Righteous One. And now you are His betrayers and murderers—"
+    }
+   ]
+  },
+  {
+   "id": "bact7_53",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     53,
+     53
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "you who received the law ordained by angels, yet have not kept it."
+    }
+   ]
+  },
+  {
+   "id": "bact7_54",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     54,
+     54
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On hearing this, the members of the Sanhedrin were enraged, and they gnashed their teeth at him."
+    }
+   ]
+  },
+  {
+   "id": "bact7_55",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     55,
+     55
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Stephen, full of the Holy Spirit, looked intently into heaven and saw the glory of God and Jesus standing at the right hand of God."
+    }
+   ]
+  },
+  {
+   "id": "bact7_56",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     56,
+     56
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ST",
+     "text": "Look,"
+    },
+    {
+     "sp": "N",
+     "text": "he said,"
+    },
+    {
+     "sp": "ST",
+     "text": "I see heaven open and the Son of Man standing at the right hand of God."
+    }
+   ]
+  },
+  {
+   "id": "bact7_57",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     57,
+     57
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At this they covered their ears, cried out in a loud voice, and rushed together at him."
+    }
+   ]
+  },
+  {
+   "id": "bact7_58",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     58,
+     58
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They dragged him out of the city and began to stone him. Meanwhile the witnesses laid their garments at the feet of a young man named Saul."
+    }
+   ]
+  },
+  {
+   "id": "bact7_59",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     59,
+     59
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "While they were stoning him, Stephen appealed,"
+    },
+    {
+     "sp": "ST",
+     "text": "Lord Jesus, receive my spirit."
+    }
+   ]
+  },
+  {
+   "id": "bact7_60",
+   "ref": {
+    "book": "ACT",
+    "ch": 7,
+    "v": [
+     60,
+     60
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Falling on his knees, he cried out in a loud voice,"
+    },
+    {
+     "sp": "ST",
+     "text": "Lord, do not hold this sin against them."
+    },
+    {
+     "sp": "N",
+     "text": "And when he had said this, he fell asleep."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-SAUL-TARSUS",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {SAUL_T}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes and colours both times. His hands are empty. A stern, intent look. {SHEETBG}."
+  },
+  {
+   "id": "N01a",
+   "tag": "T",
+   "refs": [
+    "CAIAPHAS",
+    "STEPHEN"
+   ],
+   "prompt": "In {CHALL}: {CAIAPHAS}, sits in the centre of the bench among seated {COUNCIL}, and leans forward with one finger pointed at {STEPHEN}, who stands alone in the foreground on the left, seen from behind. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "N02a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {CHALL}: {STEPHEN}, stands alone in the middle of the floor facing us, upright and calm, and opens both empty hands to the men who sit round him, seen from behind in the foreground. {NOHALO}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "N02b",
+   "tag": "T",
+   "refs": [
+    "ABRAM"
+   ],
+   "prompt": "At dusk before {UR}, small in the distance across the river: {ABRAM}, has fallen to his knees in the tall grass of the river bank and lifts his face into a flood of soft golden-white light that pours from above the picture. {FORMLESS}. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "N22a",
+   "tag": "T",
+   "refs": [
+    "MOSES_E"
+   ],
+   "prompt": "In {HALL}: {MOSES_E}, stands on the left, one hand open, and speaks with quiet power; three old Egyptian scholars, clean-shaven men with reddish-brown skin and short, straight, uncovered grey hair in ankle-length white linen robes, stand on the right and listen with respect. {FOUR}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "N25a",
+   "tag": "T",
+   "refs": [
+    "MOSES_E"
+   ],
+   "prompt": "In a hot, dusty brickyard: {MOSES_E}, stands on the left and holds out one open hand; three Israelite workmen with dark beards and mud-stained brown tunics on the right turn their backs or lower their eyes and draw away from him. {FOUR}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "N26b",
+   "tag": "I",
+   "refs": [
+    "MOSES_E"
+   ],
+   "prompt": "In a hot, dusty brickyard: {MOSES_E}, stands in the middle with one empty hand on the chest of each of two angry Israelite workmen in mud-stained tunics, the left one in brown, the right one in grey, and holds them apart, looking from one to the other, pleading. {THREE}. Medium view."
+  },
+  {
+   "id": "N35a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "Close view of {STEPHEN}, in {CHALL}, his voice rising, one hand lifted, looking from one side of the room to the other. {ONE}. {CHBG}. {NOHALO}."
+  },
+  {
+   "id": "N42a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night over {WILDC}: a crowd of Israelite men and women in wool clothes, seen from behind, kneels on the ground and lifts empty hands toward a black sky crowded with countless small stars and a thin crescent moon. No fire. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "N43a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the shadow between two dark tents at night, half hidden under a cloth, stands a small, old, crude idol of dull bronze, a squat seated figure with a bull's head, no higher than a man's knee, and beside it on a short wooden pole a plain, flat, dull-gold star shape with eight points. {NOPEOPLE}. No fire. {NOWRITE}. Medium-close view."
+  },
+  {
+   "id": "N43b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long, bowed column of captives, Israelite men, women and children in torn brown and grey wool clothes with small bundles, all seen from behind, goes away from us along a dusty road over an endless, flat, empty plain toward a hazy evening horizon. No soldiers close by, no weapons. Very wide view."
+  },
+  {
+   "id": "N44a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. On a wide, stony desert plain at the foot of bare, red-brown mountains stands {TABERNACLE}. Clear morning light, a single soft white cloud above the tent. {NOWRITE}. Wide view from a low hill."
+  },
+  {
+   "id": "N45a",
+   "tag": "T",
+   "refs": [
+    "ARK",
+    "JOSHUA"
+   ],
+   "prompt": "Four bearded priests in ankle-length white linen robes and wound white linen caps carry {ARK}, by its two long poles on their shoulders, from left to right over a grassy ridge; in front of them on the right strides {JOSHUA}, looking out over green hills. Exactly five men. Medium-wide view."
+  },
+  {
+   "id": "N47a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a king in a long robe of deep blue with a plain gold band on his dark hair stands small in the foreground and looks up at {TEMPLES}, new and shining in morning light, with a paved, empty court before it. {ONE}. His face is not seen. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "N48a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {CHALL}: {STEPHEN}, seen from the side on the left, points upward with one hand, past the walls and the roof; on the right three seated {COUNCIL}, stiffen and stare at him. {FOUR}. {NOHALO}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "N51a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "Close view of {STEPHEN}, stern and grieved, speaking straight at the men before him, who are out of the picture. {ONE}. {CHBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "N52a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Remembered from long ago: an old prophet with a long white beard and a shaggy, dark hair cloak, his hands tied in front of him with a rope, is led away through a narrow stone gateway with a straight, flat lintel by two guards in brown tunics, seen from behind, while people turn their faces away. No blood, no weapons. Medium-wide view."
+  },
+  {
+   "id": "N52b",
+   "tag": "T",
+   "refs": [
+    "CAIAPHAS"
+   ],
+   "prompt": "Close view of {CAIAPHAS}, in the middle and one of the {COUNCIL}, on each side of him, seated, their faces turned to stone, one gripping his own robe with his hand. {THREE}. {CHBG}."
+  },
+  {
+   "id": "N54a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {CHALL}: about ten {COUNCIL}, have half risen from the stone bench, leaning forward with clenched teeth and clenched, empty fists, their faces dark with rage, all looking to the left. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "N55a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "Close view of {STEPHEN}, his face lifted, looking intently upward past the top of the picture with wonder and great peace; soft, clear light from above lies on his forehead and cheeks. {ONE}. {CHBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "N55b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Seen from below through a wide opening in dark, heavy clouds: heaven is filled with one deep, even, golden-white glory without any shape, and on the left side of that glory, some distance away and full length, stands {JESUS}, upright, his face turned down toward us with love, his open hands at his sides. {ONE}. The glory on the right beside him is only light: no figure, no face, no throne, no hand, no wings. No clouds touch him. Wide view. {NOHALO}."
+  },
+  {
+   "id": "N56a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {CHALL}: {STEPHEN}, stands in the middle and points upward with a stretched arm, his face full of joy; behind him the seated {COUNCIL}, stare at him in horror. {NOHALO}. Medium view."
+  },
+  {
+   "id": "N57a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {CHALL}: about eight {COUNCIL}, press both hands over their ears and cry out with twisted faces; the first ones start forward toward the left. No weapons. Medium view."
+  },
+  {
+   "id": "N57b",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "In {CHALL}: a crowd of {COUNCIL}, seen from behind, has closed in from all sides round {STEPHEN}, whose calm, uplifted face is seen in the middle above their shoulders; hands grip his clay-red mantle. No weapons. {NOHALO}. Medium view."
+  },
+  {
+   "id": "N58a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "Under a dull grey sky: {RAGERS}, about ten of them, drag {STEPHEN}, by both arms out through a tall, square city gate under one straight stone lintel, in a high wall of large pale limestone blocks, toward us. No weapons, no blood. {NOHALO}. Wide view."
+  },
+  {
+   "id": "N58b",
+   "tag": "T",
+   "refs": [
+    "SAUL_T"
+   ],
+   "prompt": "{OUTSIDE}. Three {RAGERS}, on the left throw down their heavy wool mantles in a heap on the ground at the feet of {SAUL_T}, who stands upright on the right with folded arms and looks past them. {FOUR}. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "N58c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view of the ground outside a city wall: a heap of folded and crumpled wool mantles, brown, grey, dark blue, lies before the sandalled feet of a man in a long dark-grey tunic and a plum-brown mantle; only his feet and the hems are seen. No faces, no stones. Dull grey light."
+  },
+  {
+   "id": "N58d",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the hands and forearms of several men in rough wool sleeves, each hand gripping a grey stone as large as a fist, held low at their sides, against a dull grey sky. {HANDS}. No blood."
+  },
+  {
+   "id": "N59a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "{OUTSIDE}. {STEPHEN}, stands alone in the middle, bent a little, dusty, his mantle fallen from his shoulder, and lifts his face and both open hands to the sky in prayer; stones lie on the ground round him. In the near foreground, dark and out of focus, the backs of a few men. No blood, no wounds, no stone in the air. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "N60a",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "{OUTBG}. {STEPHEN}, has sunk to both knees on the stony ground, his hands open before him, his dusty face lifted, his eyes shining with compassion, praying aloud. {ONE}. No blood, no wounds, no stone in the air. {NOHALO}. Close view from the waist up."
+  },
+  {
+   "id": "N60b",
+   "tag": "T",
+   "refs": [
+    "SAUL_T"
+   ],
+   "prompt": "Close view of {SAUL_T}, watching something below him that is out of the picture, his face hard, but his eyes caught by it and unable to look away. {ONE}. {OUTBG}. Head and shoulders."
+  },
+  {
+   "id": "N60c",
+   "tag": "T",
+   "refs": [
+    "STEPHEN"
+   ],
+   "prompt": "{OUTSIDE}, now empty and quiet: far from us and small, {STEPHEN}, lies on his side on the ground as if asleep, his face peaceful, one hand under his cheek, his clay-red mantle over him like a blanket; one soft patch of clear light lies on the ground around him. {ONE}. No blood, no wounds. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-N01a",
+   "from": "N01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The high priest speaks and keeps his finger pointed; the others only watch, their lips stay closed. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N02a",
+   "from": "N02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly with his open hands held still; the seated men in the foreground do not move. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. His clay-red mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N02b",
+   "from": "N02b",
+   "duration": 6,
+   "prompt": "Animate this painting. He kneels and looks up, breathing deeply; the light stays exactly as it is painted. Exactly one person from beginning to end. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. His mantle hangs still. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N22a",
+   "from": "N22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the left speaks with his hand held open; the three scholars listen, their lips stay closed. Exactly four people from beginning to end. Lips barely part: no mouth opens wide and no teeth show. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N25a",
+   "from": "N25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the left slowly lets his hand sink; the workmen keep their faces turned away. Exactly four people from beginning to end. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N35a",
+   "from": "N35a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with growing urgency; the lifted hand stays where it is. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. His clay-red mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N42a",
+   "from": "N42a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling people stay exactly as they are painted; every star stays exactly where it is. Only the edge of one shawl in the foreground stirs a very little. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N43b",
+   "from": "N43b",
+   "duration": 6,
+   "prompt": "Animate this painting. The column stays small and seen from behind, the people take slow, weary steps on the spot; no one turns round and no one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N45a",
+   "from": "N45a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four priests stand still with the poles on their shoulders; the man in front looks out over the land. The golden chest stays exactly as it is painted. Exactly five men from beginning to end. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N47a",
+   "from": "N47a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stands with his back to us and looks up; he never turns round. Exactly one person from beginning to end. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N48a",
+   "from": "N48a",
+   "duration": 6,
+   "prompt": "Animate this painting. The standing man speaks and keeps his hand pointed upward; the three seated men stare, their lips stay closed. Exactly four people from beginning to end. Lips barely part: no mouth opens wide and no teeth show. His clay-red mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N51a",
+   "from": "N51a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks firmly, with grief in his eyes. Exactly one person from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. His clay-red mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N52a",
+   "from": "N52a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man lifts his head and looks back once; the guards hold his arms. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N52b",
+   "from": "N52b",
+   "duration": 6,
+   "prompt": "Animate this painting. The middle man's eyes narrow; the hand grips the robe harder. Exactly three men from beginning to end. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N54a",
+   "from": "N54a",
+   "duration": 6,
+   "prompt": "Animate this painting. They lean forward with clenched teeth and shaking fists; each stays in his place. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N55a",
+   "from": "N55a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks upward without blinking and breathes in slowly; the light stays exactly as it is painted. He never lowers or throws back his head. Exactly one person from beginning to end. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. His clay-red mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N55b",
+   "from": "N55b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks down with a grave and kind face, his lips closed. The light beside him is only empty light and stays exactly as it is painted; no shape of any kind ever appears in it. Exactly one person from beginning to end. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N56a",
+   "from": "N56a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks and keeps his arm pointed upward; the men behind him do not move. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. His clay-red mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N57a",
+   "from": "N57a",
+   "duration": 6,
+   "prompt": "Animate this painting. They press their hands to their ears and shake their heads a little; each stays in his place. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N57b",
+   "from": "N57b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands pull at the mantle; his face stays calm and lifted. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N58a",
+   "from": "N58a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men hold him by the arms and lean forward; he does not resist. All stay on the same spot. Lips stay closed; the face stays as serious as it is painted. His clay-red mantle hangs still; it does not blow, lift or spread. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N58b",
+   "from": "N58b",
+   "duration": 6,
+   "prompt": "Animate this painting. The mantles lie on the ground; the man on the right stands with folded arms and does not move. Exactly four men from beginning to end. Lips stay closed; the face stays as serious as it is painted. No one takes a step, no one new enters from any side. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N58d",
+   "from": "N58d",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands tighten round the stones; no hand is raised and no stone is thrown. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N59a",
+   "from": "N59a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks in prayer with his face lifted; the dark backs in the foreground stay still. No stone flies. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N60a",
+   "from": "N60a",
+   "duration": 6,
+   "prompt": "Animate this painting. He cries out in prayer, then his face grows quiet. Exactly one person from beginning to end. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N60b",
+   "from": "N60b",
+   "duration": 6,
+   "prompt": "Animate this painting. He watches without moving; one muscle tightens in his cheek. Exactly one person from beginning to end. Lips stay closed; the face stays as serious as it is painted. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N60c",
+   "from": "N60c",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but a little dry grass in the foreground. He lies still as if asleep. The light stays exactly as it is painted. Exactly one person from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Heaven Open",
+ "card_notes": [
+  "Every spoken word is Scripture: Acts 7, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Acts 7 complete, 60 verses, every word spoken, one beat per verse, cut from the BSB by program (pipeline/author.py). Speakers: N narrator, HP the high priest, ST Stephen (also everything he quotes, the words of God included, because he is the one who tells it).",
+  "REUSED ART: Stephen retells Genesis, Exodus, David and the creation, so the verses 3-50 are carried mostly by pictures and clips that are already banked in earlier units. They are listed in \"reuse\" (id R<verse><letter>, the unit, its still, the chosen take and its clip) and cost nothing. Before assembly run `python pipeline/reuse.py episodes/s09e01e/episode.json`: it fetches them from the releases and writes out/s09e01e/episode.json, in which they have ordinary still and clip entries; lay the shots there.",
+  "New still ids: N + verse + letter; clips are V-<still id>. Pictures without a clip are held with a slow move at assembly. Tags: T from the text, I inferred, D dramatized.",
+  "New sheet: REF-SAUL-TARSUS (key SAUL_T; the text says only 'a young man named Saul', all else is I). Paul in Acts 9 and later must reuse this face; older stages are derived from it. REF-STEPHEN is made by s09e01d.",
+  "Where Stephen's account differs from Genesis it is spoken as written and not harmonised: the appearing in Mesopotamia before Haran (7:2, new picture N02b at Ur), seventy-five persons (7:14, no count is shown), the tomb at Shechem that Abraham bought from the sons of Hamor (7:16; Genesis 33:19 tells of Jacob): shown are Shechem and weighed silver in unnamed hands.",
+  "7:8 circumcision is not pictured beyond God's covenant and the newborn child. 7:19 no child is harmed in any picture. 7:43 Molech and Rephan are one small idol and a plain star shape, without explanation. 7:44 and 7:47 the tabernacle and Solomon's temple are plain views: the units of Exodus 25-40 and 1 Kings 6-8 design them in detail.",
+  "7:55-56: the glory of God is formless light; Jesus stands at its right hand, which is the left side of the picture because he faces us. He is the one JESUS sheet in ordinary clothes.",
+  "7:57-60: no stone is shown in flight, no blow, no wound, no blood; the dead man lies as if asleep, because the text says 'he fell asleep'. The council and the men with the stones are Jews, and so are Stephen, Saul and the whole church in Jerusalem: nothing marks one side as another people. Whether the witnesses acted by judgment or in a riot is not decided.",
+  "Narration is not generated in this unit; shots are laid at assembly."
+ ],
+ "reuse": [
+  {
+   "id": "R03a",
+   "v": 3,
+   "unit": "s01e03b",
+   "still": "W1",
+   "take": 2,
+   "clip": "V-W1",
+   "tag": "T",
+   "shows": "Terah took his son Abram, his grandson Lot and his daughter-in-law Sarai: at dawn four people walk out of the gate of a walled city of tan m"
+  },
+  {
+   "id": "R03b",
+   "v": 3,
+   "unit": "s01e03b",
+   "still": "W2",
+   "take": 3,
+   "clip": "V-W2",
+   "tag": "T",
+   "shows": "They set out from Ur of the Chaldeans: seen from behind and high up, CARAVAN, with four small figures on foot, travels away from us along a "
+  },
+  {
+   "id": "R04a",
+   "v": 4,
+   "unit": "s01e03b",
+   "still": "W6",
+   "take": 2,
+   "clip": "V-W6",
+   "tag": "T",
+   "shows": "But when they arrived in Haran: seen from behind, four dusty travellers on foot with CARAVAN, come over a low rise and stop, looking ahead a"
+  },
+  {
+   "id": "R04b",
+   "v": 4,
+   "unit": "s01e03b",
+   "still": "X2",
+   "take": 3,
+   "clip": "V-X2",
+   "tag": "T",
+   "shows": "And he died in Haran: on a grassy rise outside a walled mud-brick town at evening, three people stand with bowed heads before GRAVE, on whic"
+  },
+  {
+   "id": "R04c",
+   "v": 4,
+   "unit": "s02e01a",
+   "still": "E3",
+   "take": 2,
+   "clip": "V-E3",
+   "tag": "T",
+   "shows": "When they came to the land of Canaan: seen from behind, a small group of travellers on foot with CARAVAN, come over a rocky pass and stop, l"
+  },
+  {
+   "id": "R05a",
+   "v": 5,
+   "unit": "s02e01a",
+   "still": "F3",
+   "take": 3,
+   "clip": "V-F3",
+   "tag": "T",
+   "shows": "At that time the Canaanites were in the land: in the foreground three CANAANITES, straighten up from hoeing a terraced field with wooden hoe"
+  },
+  {
+   "id": "R05b",
+   "v": 5,
+   "unit": "s02e01a",
+   "still": "AH3",
+   "take": 1,
+   "clip": "V-AH3",
+   "tag": "T",
+   "shows": "All the land that you see, I will give to you and your offspring forever: seen from above and behind, ABRAM, stands small on the very top of"
+  },
+  {
+   "id": "R05c",
+   "v": 5,
+   "unit": "s02e01c",
+   "still": "B2",
+   "take": 2,
+   "clip": "V-B2",
+   "tag": "T",
+   "shows": "Since I remain childless: at dusk, SARAI, sits alone on a rug at the open door of TENT, her hands lying idle and empty in her lap, looking q"
+  },
+  {
+   "id": "R06a",
+   "v": 6,
+   "unit": "s02e01c",
+   "still": "M1",
+   "take": 1,
+   "clip": "V-M1",
+   "tag": "T",
+   "shows": "Your descendants will be strangers in a land that is not their own: a long column of families on foot, men, women and children with bundles,"
+  },
+  {
+   "id": "R06b",
+   "v": 6,
+   "unit": "s02e01c",
+   "still": "M2",
+   "take": 3,
+   "clip": "V-M2",
+   "tag": "T",
+   "shows": "And they will be enslaved and mistreated: rows of bent men and women carry heavy baskets and stacks of mud bricks on their shoulders and bac"
+  },
+  {
+   "id": "R07a",
+   "v": 7,
+   "unit": "s02e01c",
+   "still": "N1",
+   "take": 2,
+   "clip": "V-N1",
+   "tag": "T",
+   "shows": "But I will judge the nation they serve as slaves: over a great walled city of mud brick beside a river on a flat plain, a vast, towering sto"
+  },
+  {
+   "id": "R07b",
+   "v": 7,
+   "unit": "s02e01c",
+   "still": "P1",
+   "take": 3,
+   "clip": "V-P1r",
+   "tag": "T",
+   "shows": "In the fourth generation your descendants will return here: seen from behind, a great crowd of men, women and children with flocks and bundl"
+  },
+  {
+   "id": "R08a",
+   "v": 8,
+   "unit": "s02e01e",
+   "still": "K2",
+   "take": 1,
+   "clip": "V-K2",
+   "tag": "T",
+   "shows": "A sign of the covenant between Me and you: a wide view of HILL. On the far left, small, ABRAHAM, kneels in side view facing right. On the fa"
+  },
+  {
+   "id": "R08b",
+   "v": 8,
+   "unit": "s02e02c",
+   "still": "C1",
+   "take": 3,
+   "clip": "V-C1",
+   "tag": "T",
+   "shows": "At the door of a black goat-hair tent in clear morning light, ABRAHAM, holds up in both his hands, level with his own face, BABY, and looks "
+  },
+  {
+   "id": "R08c",
+   "v": 8,
+   "unit": "s02e03a",
+   "still": "A26b",
+   "take": 3,
+   "clip": "V-A26b",
+   "tag": "T",
+   "shows": "So he was named Jacob. And Isaac was sixty years old when the twins were born: INTENT. ISAAC_ELDER, sits on the rugs holding one wrapped new"
+  },
+  {
+   "id": "R08d",
+   "v": 8,
+   "unit": "s02e03f",
+   "still": "B22c",
+   "take": 2,
+   "clip": "V-B22c",
+   "tag": "T",
+   "shows": "Morning on open grass before one dark tent: JACOB_G, stands in the middle holding BABY. On his left stand five grown young men and on his ri"
+  },
+  {
+   "id": "R09a",
+   "v": 9,
+   "unit": "s02e04a",
+   "still": "A11a",
+   "take": 3,
+   "clip": "V-A11a",
+   "tag": "T",
+   "shows": "Five BROS, sit close together round a low campfire at night, muttering, their faces dark with jealousy. Exactly five men in the picture. The"
+  },
+  {
+   "id": "R09b",
+   "v": 9,
+   "unit": "s02e04a",
+   "still": "A28d",
+   "take": 3,
+   "clip": "V-A28dx",
+   "tag": "T",
+   "shows": "JOSEPH, his wrists tied in front of him with a rope, walks beside a tan camel among TRADERS, looking back over his shoulder toward us with g"
+  },
+  {
+   "id": "R10a",
+   "v": 10,
+   "unit": "s02e04c",
+   "still": "AM1",
+   "take": 3,
+   "clip": "V-AM1",
+   "tag": "T",
+   "shows": "Very close view of hands: the broad reddish-brown hands of an older man, coming from long sleeves of fine pleated white linen, slide a heavy"
+  },
+  {
+   "id": "R10b",
+   "v": 10,
+   "unit": "s02e04c",
+   "still": "AN1",
+   "take": 3,
+   "clip": "V-AN1",
+   "tag": "T",
+   "shows": "On STREET, JOSEPH_V, stands upright in CHARIOT, one hand on its rail, beside a driver in a white linen tunic who holds the reins; the chario"
+  },
+  {
+   "id": "R11a",
+   "v": 11,
+   "unit": "s02e04c",
+   "still": "AA1",
+   "take": 2,
+   "clip": "V-AA1",
+   "tag": "T",
+   "shows": "EMPTY. DRYLAND. Along the edge of the plain stand the bare trunks of dead date palms. Wide view from a little above."
+  },
+  {
+   "id": "R11b",
+   "v": 11,
+   "unit": "s02e04d",
+   "still": "A02a",
+   "take": 2,
+   "clip": "V-A02a",
+   "tag": "T",
+   "shows": "Close view of the head and shoulders of JACOB_O, speaking urgently, his eyes intent. ONE. CAMPBG."
+  },
+  {
+   "id": "R12a",
+   "v": 12,
+   "unit": "s02e04d",
+   "still": "A03b",
+   "take": 2,
+   "clip": "V-A03b",
+   "tag": "T",
+   "shows": "Seen from behind, a line of BRO, walk away from us down a stony track with grey donkeys that carry only empty folded sacks, through DRYHILLS"
+  },
+  {
+   "id": "R13a",
+   "v": 13,
+   "unit": "s02e04f",
+   "still": "A04b",
+   "take": 2,
+   "clip": "V-A04b",
+   "tag": "T",
+   "shows": "HOUSE: on the left stands JOSEPH_V, with his hands held out, and from the right five of BROS, come toward him with slow, fearful steps, thei"
+  },
+  {
+   "id": "R13b",
+   "v": 13,
+   "unit": "s02e04f",
+   "still": "A16a",
+   "take": 3,
+   "clip": "V-A16a",
+   "tag": "T",
+   "shows": "HALL. On THRONE, on the right, sits PHARAOH, bending forward with interest, and on the left before the steps a young Egyptian messenger in a"
+  },
+  {
+   "id": "R14a",
+   "v": 14,
+   "unit": "s02e04f",
+   "still": "A24a",
+   "take": 2,
+   "clip": "V-A24a",
+   "tag": "T",
+   "shows": "In front of a wide gateway in a whitewashed wall, in morning light: JOSEPH_V, stands on the left with one hand raised in farewell; on the ri"
+  },
+  {
+   "id": "R14b",
+   "v": 14,
+   "unit": "s02e05a",
+   "still": "A01b",
+   "take": 1,
+   "clip": "V-A01b",
+   "tag": "T",
+   "shows": "Wide view from a low hill over ROAD: a long line of people on foot, loaded donkeys and ox-drawn wagons with solid wooden wheels, and beside "
+  },
+  {
+   "id": "R15a",
+   "v": 15,
+   "unit": "s02e05a",
+   "still": "A05c",
+   "take": 3,
+   "clip": "V-A05c",
+   "tag": "T",
+   "shows": "ROAD. JACOB_O, sits upright on folded blankets in WAGON, that rolls along the track from right to left, seen from the side, one hand on the "
+  },
+  {
+   "id": "R15b",
+   "v": 15,
+   "unit": "s02e05b",
+   "still": "B33b",
+   "take": 1,
+   "clip": "V-B33b",
+   "tag": "T",
+   "shows": "Close view from the side of JACOB_147, lying on his back in bed with his white head on a pillow, his eyes closed and his face at peace, his "
+  },
+  {
+   "id": "R16a",
+   "v": 16,
+   "unit": "s02e05c",
+   "still": "A25c",
+   "take": 1,
+   "clip": "V-A25c",
+   "tag": "T",
+   "shows": "IMAGINED. Four men in plain mantles, seen from behind, carry COFFIN, by two long poles on their shoulders across a wide empty desert toward "
+  },
+  {
+   "id": "R16b",
+   "v": 16,
+   "unit": "s02e03e",
+   "still": "B18b",
+   "take": 2,
+   "clip": "V-B18b",
+   "tag": "T",
+   "shows": "EMPTY. A wide view across a green valley in the hill country of Canaan, in clear afternoon light: SHECHEM. Fields of young grain and olive t"
+  },
+  {
+   "id": "R16c",
+   "v": 16,
+   "unit": "s02e03e",
+   "still": "B19b",
+   "take": 2,
+   "clip": "V-B19b",
+   "tag": "T",
+   "shows": "A very close view of hands over a spread cloth of undyed wool on the grass: the hands of a man in a sand-yellow wool sleeve pour SILVER, fro"
+  },
+  {
+   "id": "R17a",
+   "v": 17,
+   "unit": "s03e01a",
+   "still": "A05a",
+   "take": 3,
+   "clip": "V-A05a",
+   "tag": "T",
+   "shows": "A large family of Israelites, HEBREWS, old and young, with many children, sits and stands together for a meal under spreading sycamore trees"
+  },
+  {
+   "id": "R17b",
+   "v": 17,
+   "unit": "s03e01a",
+   "still": "A07a",
+   "take": 2,
+   "clip": "V-A07a",
+   "tag": "T",
+   "shows": "VILLAGE, now grown so large that the houses run on to the horizon, and everywhere there are HEBREWS, and above all children, playing, carryi"
+  },
+  {
+   "id": "R18a",
+   "v": 18,
+   "unit": "s03e01a",
+   "still": "A08a",
+   "take": 3,
+   "clip": "V-A08a",
+   "tag": "T",
+   "shows": "In HALL: PHARAOH_O, seated on THRONE, leans back and looks out coldly over the hall, while two rows of OFFICIALS, bow low before him from bo"
+  },
+  {
+   "id": "R19a",
+   "v": 19,
+   "unit": "s03e01a",
+   "still": "A11c",
+   "take": 3,
+   "clip": "V-A11c",
+   "tag": "T",
+   "shows": "On an earth ramp against a half-built mud-brick wall: a long file of SLAVES, climbs toward the top, each man bent under a load of mud bricks"
+  },
+  {
+   "id": "R19b",
+   "v": 19,
+   "unit": "s03e01a",
+   "still": "A22c",
+   "take": 2,
+   "clip": "V-A22c",
+   "tag": "T",
+   "shows": "At night in a dark mud-brick house: a frightened Israelite mother in a grey-blue dress crouches in a corner behind large clay jars, hugging "
+  },
+  {
+   "id": "R19c",
+   "v": 19,
+   "unit": "s03e01a",
+   "still": "A22b",
+   "take": 1,
+   "clip": "V-A22b",
+   "tag": "T",
+   "shows": "EMPTY. The Nile at dusk: the broad, dark river slides past silent papyrus reeds under a blood-red evening sky, empty and threatening. No boa"
+  },
+  {
+   "id": "R20a",
+   "v": 20,
+   "unit": "s03e01a",
+   "still": "B02a",
+   "take": 1,
+   "clip": "V-B02a",
+   "tag": "T",
+   "shows": "HUT, by the light of one small clay oil lamp: MOTHER, sits on a reed mat holding NEWBORN, and gazes at his face in wonder, while FATHER, kne"
+  },
+  {
+   "id": "R20b",
+   "v": 20,
+   "unit": "s03e01a",
+   "still": "B02b",
+   "take": 2,
+   "clip": "V-B02b",
+   "tag": "T",
+   "shows": "HUT: MOTHER, kneels in a dark corner and lowers a woven reed mat like a curtain in front of a small niche in the mud-brick wall in which BAB"
+  },
+  {
+   "id": "R21a",
+   "v": 21,
+   "unit": "s03e01a",
+   "still": "B03c",
+   "take": 3,
+   "clip": "V-B03c",
+   "tag": "T",
+   "shows": "At the edge of NILE, in early morning light: MOTHER, stands knee-deep in the shallow water among tall papyrus reeds, bending down with both "
+  },
+  {
+   "id": "R21b",
+   "v": 21,
+   "unit": "s03e01a",
+   "still": "B06b",
+   "take": 1,
+   "clip": "V-B06b",
+   "tag": "T",
+   "shows": "Close view: PDAUGHTER, holds BABY, against her shoulder and looks down at him with tender compassion. Exactly one woman and one baby. Behind"
+  },
+  {
+   "id": "R23a",
+   "v": 23,
+   "unit": "s03e01a",
+   "still": "B11a",
+   "take": 2,
+   "clip": "V-B11a",
+   "tag": "T",
+   "shows": "From the top of an earth bank MOSES_E, seen from behind and a little to one side, looks out over BRICKYARD, full of SLAVES, toiling in the g"
+  },
+  {
+   "id": "R24a",
+   "v": 24,
+   "unit": "s03e01a",
+   "still": "B11b",
+   "take": 3,
+   "clip": "V-B11b",
+   "tag": "T",
+   "shows": "Behind a mud-brick wall in the hot light: EGYPTIAN, stands over an Israelite workman, a thin bearded man in a mud-stained brown tunic, who c"
+  },
+  {
+   "id": "R24b",
+   "v": 24,
+   "unit": "s03e01a",
+   "still": "B12b",
+   "take": 3,
+   "clip": "V-B12b",
+   "tag": "T",
+   "shows": "Seen as shadows only: on a sunlit mud-brick wall fall the long dark shadows of two men, one with his arm raised over the other, who sinks ba"
+  },
+  {
+   "id": "R26a",
+   "v": 26,
+   "unit": "s03e01a",
+   "still": "B13a",
+   "take": 2,
+   "clip": "V-B13a",
+   "tag": "T",
+   "shows": "In the brickyard the next day: two Israelite workmen in mud-stained tunics, one in brown and one in grey, grip each other by the clothes, st"
+  },
+  {
+   "id": "R27a",
+   "v": 27,
+   "unit": "s03e01a",
+   "still": "B14a",
+   "take": 2,
+   "clip": "V-B14ar",
+   "tag": "T",
+   "shows": "Close view: an angry Israelite workman of about thirty-five with a dark beard and a mud-stained brown tunic, on the left, throws his words i"
+  },
+  {
+   "id": "R28a",
+   "v": 28,
+   "unit": "s03e01a",
+   "still": "B14b",
+   "take": 1,
+   "clip": "V-B14b",
+   "tag": "T",
+   "shows": "Close view, head and shoulders, of MOSES_E, out of doors, suddenly afraid, his eyes wide and his face drained, small beads of sweat on his f"
+  },
+  {
+   "id": "R29a",
+   "v": 29,
+   "unit": "s03e01a",
+   "still": "B15b",
+   "take": 2,
+   "clip": "V-B15b",
+   "tag": "T",
+   "shows": "At night, under a sky full of stars: MOSES_E, wrapped in a brown travelling cloak over his white tunic, hurries toward us over low dunes of "
+  },
+  {
+   "id": "R29b",
+   "v": 29,
+   "unit": "s03e01a",
+   "still": "B22a",
+   "take": 1,
+   "clip": "V-B22a",
+   "tag": "T",
+   "shows": "In the shade of a black goat-hair tent: ZIPPORAH, sits on a striped rug holding NEWBORN, and MOSES_E, kneels beside her and lays his hand li"
+  },
+  {
+   "id": "R30a",
+   "v": 30,
+   "unit": "s03e01a",
+   "still": "C01c",
+   "take": 1,
+   "clip": "V-C01c",
+   "tag": "T",
+   "shows": "HOREB. At its foot, tiny, MOSES, with his staff and FLOCK, comes round a spur of rock into its shadow. ONE. OPENBG. Very wide view, solemn l"
+  },
+  {
+   "id": "R30b",
+   "v": 30,
+   "unit": "s03e01a",
+   "still": "C02a",
+   "take": 3,
+   "clip": "V-C02a",
+   "tag": "T",
+   "shows": "On the stony slope of a bare red-brown mountain in blue dusk: BUSH. NOLIGHTFIG. No people, no animals. Medium view."
+  },
+  {
+   "id": "R31a",
+   "v": 31,
+   "unit": "s03e01a",
+   "still": "C02b",
+   "take": 3,
+   "clip": "V-C02b",
+   "tag": "T",
+   "shows": "On a stony slope in blue dusk: MOSES, stands on the left, small, with his staff, stopped in mid-step and staring at BUSH, which stands on th"
+  },
+  {
+   "id": "R31b",
+   "v": 31,
+   "unit": "s03e01a",
+   "still": "C03b",
+   "take": 2,
+   "clip": "V-C03b",
+   "tag": "T",
+   "shows": "Seen from behind: MOSES, leaves his flock in the foreground and climbs with his staff up over the rocks toward the golden light of a small b"
+  },
+  {
+   "id": "R32a",
+   "v": 32,
+   "unit": "s03e01a",
+   "still": "C06b",
+   "take": 1,
+   "clip": "V-C06b",
+   "tag": "T",
+   "shows": "Painted as a memory of long ago: three scenes of old men fade into one another from left to right against a starry night: an old man beside "
+  },
+  {
+   "id": "R32b",
+   "v": 32,
+   "unit": "s03e01a",
+   "still": "C06a",
+   "take": 1,
+   "clip": "V-C06ar",
+   "tag": "T",
+   "shows": "Barefoot on the stony ground: MOSES, has fallen to his knees and hides his face completely in the crook of his arm and a fold of his charcoa"
+  },
+  {
+   "id": "R33a",
+   "v": 33,
+   "unit": "s03e01a",
+   "still": "C05b",
+   "take": 3,
+   "clip": "V-C05b",
+   "tag": "T",
+   "shows": "Close view of an old man's sun-browned bare feet on dark stony ground, golden firelight falling on them from the right; beside them stands a"
+  },
+  {
+   "id": "R34a",
+   "v": 34,
+   "unit": "s03e01a",
+   "still": "C07a",
+   "take": 2,
+   "clip": "V-C07a",
+   "tag": "T",
+   "shows": "Seen from above: in BRICKYARD, in hard light, SLAVES, stagger under baskets and bricks while two MASTERS, stand among them. NOBLOOD. Wide vi"
+  },
+  {
+   "id": "R34b",
+   "v": 34,
+   "unit": "s03e01a",
+   "still": "C09a",
+   "take": 1,
+   "clip": "V-C09a",
+   "tag": "T",
+   "shows": "At night in Egypt: a crowd of SLAVES, sits crowded together on the bare ground behind a high mud-brick wall, some asleep against one another"
+  },
+  {
+   "id": "R34c",
+   "v": 34,
+   "unit": "s03e01a",
+   "still": "C10a",
+   "take": 1,
+   "clip": "V-C10a",
+   "tag": "T",
+   "shows": "Seen from behind and below: MOSES, kneeling barefoot, small and dark, before BUSH, whose golden light fills the whole mountainside. ONE. NOL"
+  },
+  {
+   "id": "R35a",
+   "v": 35,
+   "unit": "s03e01a",
+   "still": "C22c",
+   "take": 1,
+   "clip": "V-C22c",
+   "tag": "T",
+   "shows": "In the last glow of the burning bush: MOSES, stands barefoot, very small, before BUSH, both of them alone on the flank of a huge dark mounta"
+  },
+  {
+   "id": "R36a",
+   "v": 36,
+   "unit": "s03e01e",
+   "still": "J23c",
+   "take": 2,
+   "clip": "V-J23cr",
+   "tag": "T",
+   "shows": "EMPTY. HAIL, beats down slantwise out of a black sky over green fields and into a channel of water. No buildings. Wide view."
+  },
+  {
+   "id": "R36b",
+   "v": 36,
+   "unit": "s03e02b",
+   "still": "M29a",
+   "take": 3,
+   "clip": "V-M29a",
+   "tag": "T",
+   "shows": "Seen as a memory of the night, in golden light: HOST, walks toward us over the dry sand between WALLS. Wide view."
+  },
+  {
+   "id": "R36c",
+   "v": 36,
+   "unit": "s03e02b",
+   "still": "L21a",
+   "take": 2,
+   "clip": "V-L21a",
+   "tag": "T",
+   "shows": "Seen from behind, HOST, walks across WILD, and far ahead of them stands PILLARC. Only one pillar. Very wide view in clear daylight."
+  },
+  {
+   "id": "R37a",
+   "v": 37,
+   "unit": "s03e03a",
+   "still": "A25a",
+   "take": 1,
+   "clip": "V-A25a",
+   "tag": "T",
+   "shows": "MOSES, stands before the people at the foot of the smoking mountain and speaks to them with both hands lifted, seen from the side; a great C"
+  },
+  {
+   "id": "R38a",
+   "v": 38,
+   "unit": "s03e03a",
+   "still": "B21a",
+   "take": 3,
+   "clip": "V-B21a-2",
+   "tag": "T",
+   "shows": "MOSES, seen from behind, walks alone up toward a towering wall of thick, black darkness that lies on the mountain, while far behind and belo"
+  },
+  {
+   "id": "R38b",
+   "v": 38,
+   "unit": "s03e03e",
+   "still": "A28d",
+   "take": 3,
+   "clip": "V-A28d-2",
+   "tag": "T",
+   "shows": "Close view of MOSES, his lined face bent over TABLETS, which he holds upright before him with both hands, soft light on his brow. Exactly tw"
+  },
+  {
+   "id": "R39a",
+   "v": 39,
+   "unit": "s03e03d",
+   "still": "A01b",
+   "take": 3,
+   "clip": "V-A01b",
+   "tag": "T",
+   "shows": "Seen from behind, a crowd of HEBREWS, stand at the edge of their camp and look up at the empty, stony path that leads up into the cloud on t"
+  },
+  {
+   "id": "R40a",
+   "v": 40,
+   "unit": "s03e03d",
+   "still": "A01c",
+   "take": 2,
+   "clip": "V-A01c",
+   "tag": "T",
+   "shows": "AARON, stands in the middle of a pressing ring of impatient Israelite men with curly dark hair and full dark beards, in wool tunics of brown"
+  },
+  {
+   "id": "R40b",
+   "v": 40,
+   "unit": "s03e03d",
+   "still": "A02a",
+   "take": 1,
+   "clip": "V-A02ar",
+   "tag": "T",
+   "shows": "AARON, speaks to the men before him with one open hand held out, palm up, asking for something; the men are seen only as shoulders and backs"
+  },
+  {
+   "id": "R41a",
+   "v": 41,
+   "unit": "s03e03d",
+   "still": "A04e",
+   "take": 2,
+   "clip": "V-A04e",
+   "tag": "T",
+   "shows": "CROWD, stand around CALF, and lift their empty hands to it FESTIVE. NOSWORD. CAMPBG. Wide view."
+  },
+  {
+   "id": "R41b",
+   "v": 41,
+   "unit": "s03e03d",
+   "still": "A06d",
+   "take": 2,
+   "clip": "V-A06d",
+   "tag": "T",
+   "shows": "Late in the day: a crowd of Israelite men and women in long wool clothes of dull red, brown, cream and grey-blue dance wildly in a ring, han"
+  },
+  {
+   "id": "R42a",
+   "v": 42,
+   "unit": "s03e01a",
+   "still": "C18b",
+   "take": 3,
+   "clip": "V-C18b",
+   "tag": "I",
+   "shows": "IMAGINED. EMPTY. In the wide, silent wilderness, three days from anywhere, stands a low square altar of rough unhewn stones, with nothing on"
+  },
+  {
+   "id": "R45a",
+   "v": 45,
+   "unit": "s05e03d",
+   "still": "A18b",
+   "take": 3,
+   "clip": "V-A18b",
+   "tag": "T",
+   "shows": "TENTIN: DAVID_K, sits on the bare ground, small and quiet, with folded legs, a few paces before ARK. Only one person. ARKSMALL. NOHALO. Wide"
+  },
+  {
+   "id": "R46a",
+   "v": 46,
+   "unit": "s05e03d",
+   "still": "A02a",
+   "take": 3,
+   "clip": "V-A02ar",
+   "tag": "T",
+   "shows": "In PALROOM: DAVID_K, on the left, speaks with a troubled face and points with one open hand to the cedar-wood beams above; NATHAN, on the ri"
+  },
+  {
+   "id": "R49a",
+   "v": 49,
+   "unit": "s01e01a",
+   "still": "E7",
+   "take": 2,
+   "clip": "V-E7",
+   "tag": "T",
+   "shows": "The stars: a clear night sky crowded with countless stars and the glowing band of the Milky Way arching over a dark silhouette of hills and "
+  },
+  {
+   "id": "R49b",
+   "v": 49,
+   "unit": "s01e01a",
+   "still": "E8",
+   "take": 3,
+   "clip": "V-E8",
+   "tag": "T",
+   "shows": "View from a high mountainside across a great green land of forests, rivers and plains running to the sea, the sun set high in a blue sky and"
+  },
+  {
+   "id": "R50a",
+   "v": 50,
+   "unit": "s01e01a",
+   "still": "D10",
+   "take": 3,
+   "clip": "V-D10",
+   "tag": "T",
+   "shows": "A lush green valley of meadows, flowering plants and groves of fruit trees running down to a blue sea, hills clothed in forest behind. NOSUN"
+  },
+  {
+   "id": "R53a",
+   "v": 53,
+   "unit": "s03e03e",
+   "still": "A32a",
+   "take": 3,
+   "clip": "V-A32a",
+   "tag": "T",
+   "shows": "Under a dull, dark grey sky MOSES, stands on a low flat rock and holds two rectangular slabs of grey stone upright against his chest, one in"
+  }
+ ]
+}
