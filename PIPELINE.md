@@ -45,6 +45,7 @@
 - The local BSB copy is a 2025 snapshot with known slips (for example a typo at 1 Samuel 17:23). Read every used verse once for obvious typos.
 - Visual details are tagged in the episode notes as T (from the text), I (inferred from text, history or archaeology) or D (dramatized). Nothing may contradict the text. Visuals follow the text's own order of events (no sun before day four).
 - God the Father is never shown with a face: light, voice, cloud, fire.
+  This includes parables and images: where God speaks as "I" (Isaiah 54:7, Ezekiel 18:23), do not show a fatherly old man with open arms; viewers will take him for God.
 - Disputed questions (Exodus dating, Job's placement, Gospel order, Revelation readings): show what the text says, do not resolve the debate, log the choice in `STATE.md`.
 
 **Pacing**
