@@ -25,3 +25,10 @@ for s in stills:
     if s['id'] in NEWSTILL: s['prompt'] = NEWSTILL[s['id']]
 for c in clips:
     if c['from'] in RE: c['id'] += 'r'; c['prompt'] = "Animate this painting. " + RE[c['from']] + ST + T
+RE2 = {
+ 'M21c': "The long furrow in the middle of the water stays exactly where it is, as deep and as clear from beginning to end as it is painted, and the two ridges beside it stay standing. Only small dark ripples run along the ridges away from us." + FROZEN,
+ 'M27c': "Only the tiny chariots, horses and men move: they hurry forward along the sand and stay tiny. The great wave behind them is a still painting: it stands exactly as it is painted, with the same shape, the same dark colours and the same brush strokes." + FROZEN,
+}
+for c in clips:
+    if c['from'] in RE2: c['id'] += '2'; c['prompt'] = "Animate this painting. " + RE2[c['from']] + ST + T
+NOTES.append("Clips to cut short at assembly: V-M27br is good to about 4 s (then the water turns bright turquoise), V-M17b to about 4.5 s (then the horses turn to face us). Rejected first takes stay in the release zips: use only the clips listed here.")
