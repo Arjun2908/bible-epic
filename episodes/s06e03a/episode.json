@@ -34,7 +34,7 @@
    "name": "Tiglath-pileser king of Assyria",
    "ref": "refs/REF-TIGLATH-PILESER.jpg",
    "voice": "",
-   "desc": "Tiglath-pileser, the king of Assyria, a massive, bull-necked man of about fifty-five with brown skin, a hard, broad face with a big curved nose, heavy eyelids and cold black eyes, black hair in rows of tight curls to his shoulders and a very long, square-cut black beard in rows of tight curls with grey in it, wearing a tall, flat-topped, slightly tapering red felt cap with a white band, and an ankle-length robe of dark-blue wool with long white and gold fringes wound slantwise round his body, and gold arm rings"
+   "desc": "Tiglath-pileser, the king of Assyria, a massive, bull-necked man of about fifty-five with brown skin, a hard, broad face with a big curved nose, heavy eyelids and cold black eyes, black hair in rows of tight curls to his shoulders and a very long, square-cut black beard in rows of tight curls with grey in it, wearing a tall, stiff, cream-coloured felt cap that tapers upward like a cone with its top cut off, wound with two narrow bands of gold and ending in one small, short spike, and an ankle-length robe of dark-blue wool with long white and gold fringes wound slantwise round his body, and gold arm rings"
   },
   "HOSHEA": {
    "name": "Hoshea king of Israel",
@@ -90,7 +90,8 @@
   "SETTL": "settlers from the east, men with curled dark beards in striped, fringed robes of ochre, blue and red and women in striped shawls",
   "NEWALT": "a tall, stepped, square altar of new, sharp-edged grey stone with four pointed stone horns, as high as two men",
   "BRALT": "an old, square, box-shaped altar of dull bronze with one short horn at each top corner",
-  "IDOLS": "bronze bull statuettes, stone heads with long square beards and upright clay pillars with tall pointed caps; none looks like a doll or a baby"
+  "IDOLS": "bronze bull statuettes, stone heads with long square beards and upright clay pillars with tall pointed caps; none looks like a doll or a baby",
+  "CAPNO": "The cap is pale cream with gold bands: not red, no white fur, no fez"
  },
  "voices": {
   "AZ": "bm_lewis -1",
@@ -973,7 +974,7 @@
    "id": "REF-TIGLATH-PILESER",
    "tag": "REF",
    "refs": [],
-   "prompt": "Character reference sheet of {TIGLATH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+   "prompt": "Character reference sheet of {TIGLATH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}. {CAPNO}."
   },
   {
    "id": "REF-HOSHEA-KING",
@@ -1122,8 +1123,10 @@
   {
    "id": "A21b",
    "tag": "I",
-   "refs": [],
-   "prompt": "Seen from a small dark window: far off across the roofs of the city the temple stands in golden evening light; in the foreground, dark, the wrapped hand of an old man rests on the stone sill. No face is seen. {NOPEOPLE} in the city."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "Seen from inside a dark, bare stone room through a small, square window: far off across the flat roofs of the city stands {TEMPLE_P}, small, in golden evening light; in the foreground, dark, the hand of an old man wrapped in grey cloth rests on the stone sill. No face is seen. No other temple, no row of columns."
   },
   {
    "id": "B13a",
@@ -1141,13 +1144,13 @@
    "id": "B14a",
    "tag": "T",
    "refs": [],
-   "prompt": "At dusk {MENAHEM}, with a drawn bronze sword leads a band of {ISOLD}, up a steep road toward the city wall of Samaria. {NOBLOOD}. Wide view."
+   "prompt": "Seen from behind: {MENAHEM}, with a drawn bronze sword climbs at dusk at the head of a band of {ISOLD}, up a steep road toward the closed gate and wall of Samaria high above them; all have their backs to us and walk away from us, uphill. No boots, no trousers. {NOBLOOD}. Wide view."
   },
   {
    "id": "B14b",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view: a plain gold circlet lies alone on a floor of pale stone slabs beside the overturned corner of a red cloth, in cold light from a door; the long shadow of a man with a sword falls across the floor. {NOPEOPLE}. {NOBLOOD}."
+   "prompt": "A king's gold circlet, as wide as a man's head, lies alone on the floor of a throne hall beside an overturned low wooden throne, in cold light from an open door; the long shadow of a man with a short sword falls across the pale stone slabs. {NOPEOPLE}. {NOBLOOD}. Medium view."
   },
   {
    "id": "B19a",
@@ -1167,7 +1170,7 @@
    "id": "B20a",
    "tag": "T",
    "refs": [],
-   "prompt": "Rich men of Israel, bearded, in fine wool robes of blue, red and ochre, stand in a row before a low stone table and lay small bags and rough lumps of silver on a pair of hanging scales, with bitter faces; soldiers stand behind them. {NOWRITE}. {PALBG}. Medium view."
+   "prompt": "Six rich men of Israel, bearded, bareheaded or with simple head cloths, in fine wool robes of blue, red and ochre, stand in a row before a low stone table and lay small bags and rough lumps of silver on a pair of hanging bronze scales, with bitter faces. No soldiers, no helmets, no armour. {NOWRITE}. {PALBG}. Medium view."
   },
   {
    "id": "B20b",
@@ -1191,7 +1194,7 @@
    "id": "B25b",
    "tag": "T",
    "refs": [],
-   "prompt": "In {PALACE}, at night: a hard-faced, grey-bearded army officer in a leather corselet and a dark cloak lowers himself slowly onto the throne, his sword across his knees; the hall is empty. {ONE}. {NOBLOOD}. Low lamplight. Medium-wide view."
+   "prompt": "In {PALACE}, at night: a hard-faced, grey-bearded Israelite army officer in a knee-length dark-brown wool tunic, a plain brown leather corselet, a dark wool cloak and sandals, his lower legs bare, lowers himself slowly onto the throne, a short bronze sword across his knees; the hall is empty. No metal armour, no boots, no trousers. {ONE}. {NOBLOOD}. Low lamplight. Medium-wide view."
   },
   {
    "id": "B29a",
@@ -1388,8 +1391,10 @@
   {
    "id": "C11a",
    "tag": "T",
-   "refs": [],
-   "prompt": "In {COURT}: stonecutters in short tunics build {NEWALT}, half finished; {URIAHP}, stands beside them, compares a small clay model in his hands with it and nods. Behind them the front of the temple with its two bronze pillars. {NOHALO}. Medium-wide view."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "On the paved court stonecutters in short tunics build {NEWALT}, half finished; {URIAHP}, stands beside them, compares a small clay model in his hands with it and nods. Behind them, farther off, {TEMPLE_P}. {NOHALO}. Medium-wide view."
   },
   {
    "id": "C20a",
@@ -1538,7 +1543,60 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-UZZIAH": 1,
+  "REF-AZARIAH-CHIEF-PRIEST": 2,
+  "REF-AHAZ": 1,
+  "REF-HOSHEA-KING": 1,
+  "REF-ODED": 2,
+  "A03a": 1,
+  "A03b": 2,
+  "A05a": 2,
+  "A09a": 2,
+  "A10a": 1,
+  "A15a": 2,
+  "A15b": 1,
+  "A21a": 2,
+  "B13a": 1,
+  "B13b": 1,
+  "B19a": 2,
+  "B20b": 2,
+  "B22a": 2,
+  "B25a": 2,
+  "B29a": 2,
+  "B29c": 1,
+  "C05a": 2,
+  "C05b": 2,
+  "D08a": 2,
+  "D08b": 1,
+  "D10a": 1,
+  "D10b": 1,
+  "D14a": 2,
+  "D15a": 2,
+  "D15b": 1,
+  "D15c": 2,
+  "C10c": 2,
+  "C20a": 1,
+  "C20b": 1,
+  "E04a": 2,
+  "E05a": 1,
+  "E05b": 2,
+  "E06a": 2,
+  "E06b": 1,
+  "E06c": 2,
+  "E13a": 1,
+  "E13b": 2,
+  "E14a": 2,
+  "E18a": 1,
+  "E24a": 2,
+  "E25a": 1,
+  "E25b": 2,
+  "E26a": 1,
+  "E27a": 2,
+  "E28a": 1,
+  "E41a": 2,
+  "E41b": 1
+ },
  "cues": {},
  "card_title": "The Fall of Israel",
  "card_notes": [
