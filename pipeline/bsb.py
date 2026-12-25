@@ -22,7 +22,10 @@ def build():
     import subprocess
     os.makedirs(ROOT, exist_ok=True)
     if not os.path.isdir(os.path.join(ROOT, 'src1')):
-        subprocess.run(['git', 'clone', '-q', '--depth', '1', SRC_REPO, os.path.join(ROOT, 'src1')], check=True)
+        import shutil, time
+        for attempt in range(6):      # GitHub sometimes answers 403 when many runs clone at once: wait and try again; the last failure still stops the run
+            if subprocess.run(['git', 'clone', '-q', '--depth', '1', SRC_REPO, os.path.join(ROOT, 'src1')], check=attempt == 5).returncode == 0: break
+            shutil.rmtree(os.path.join(ROOT, 'src1'), ignore_errors=True); time.sleep(15 * (attempt + 1))
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'src1', '*.usfm'))):
         book = os.path.basename(f)[2:5]; out[book] = {}
