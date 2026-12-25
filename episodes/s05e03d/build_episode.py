@@ -16,6 +16,7 @@ B = {k: p['blocks'][k] for k in ['HANDS', 'NOHALO', 'ONE', 'TWO', 'THREE', 'NOBL
      'CITY', 'BUILDERS', 'PALACE', 'PALROOM', 'PALBG', 'CROWD', 'LEVITES', 'NOHANDS', 'TENT', 'TENTIN', 'NOBODY', 'NOSWORD', 'ARKSMALL']}
 for k in ['HOST', 'PILLARC', 'CAMP', 'WALLS']: B[k] = sea['blocks'][k]
 B.update({
+ "TENTIN": "inside a large, plain tent: walls of heavy cream-white cloth hanging from wooden poles, and overhead a ceiling of the same heavy cloth from wall to wall, so that no sky is seen; a floor of clean earth, no lamps, no furniture, no animals",
  "TABERN": "the tent of the LORD in the wilderness: one long, plain, flat-roofed tent covered with dark goat-hair cloth, standing in an open court fenced with a row of plain white linen curtains on wooden posts",
  "NATROOM": "a small, bare room with rough stone walls, a low bed of plain planks with a wool blanket and one small clay oil lamp",
  "TENTBG": "Behind there is only heavy cream-white tent cloth hanging in folds, out of focus: no lamps, no furniture, no animals",
@@ -110,7 +111,7 @@ S('A07a', 'I', [], "{MEMORY}: an old Israelite leader with a white beard and a p
   "The old leader speaks quietly and lifts one hand a little; the people sit and listen." + LIPS)
 S('A07b', 'I', [], "The bare trunk of a great cut cedar tree lies in a mountain forest, its cut end showing red-brown rings, nobody near it, tall dark-green cedars standing behind. {NOMAN}. Medium-wide view.",
   "The far branches sway very slightly." + FROZEN)
-S('A08a', 'T', ['DAVID'], "{MEMORY}: {DAVID}, walks behind a flock of white and brown sheep across a green hill pasture at sunrise, a plain wooden staff in his hand. {ONE}. {OPENBG}. Wide view.",
+S('A08a', 'T', ['DAVID'], "{MEMORY}: seen from behind, {DAVID}, follows his flock up a green hill pasture at sunrise, a plain wooden staff in his hand: all the white and brown sheep walk ahead of him, away from us, and we see only their backs and his back. No sheep is behind him. {ONE}. {OPENBG}. Wide view.",
   "The youth walks slowly after the sheep, which move on in the direction they already face; he stays fully in the picture." + AIR)
 S('A08b', 'I', [], "{MEMORY}: Close view of a youth's strong brown hand resting on the thick wool of a sheep's back. {HANDS}. Green pasture behind, out of focus.",
   "The hand strokes the wool slowly. One hand only.")
@@ -118,7 +119,7 @@ S('A08c', 'T', ['DAVID_K'], "{DAVID_K}, stands on the steps before {PALACE}, and
   "The king stands still and looks over his people; they look up to him." + MANT)
 S('A09a', 'I', ['DAVID'], "{MEMORY}: {DAVID}, stands alone on a stony valley floor with a sling hanging from one hand, small under a huge sky, and looks up. {ONE}. No giant, no soldiers. {FORMLESS}. {OPENBG}. Wide view.",
   "The youth stands still and breathes; the sling hangs quietly." + LIGHT)
-S('A09b', 'I', [], "{MEMORY}: far below in a dry valley a long, broken line of tiny {PHIL}, flees away toward the plain. {NOBLOOD}. {NODEAD}. Very wide view from a height.",
+S('A09b', 'I', [], "{MEMORY}: far below in a dry valley many tiny {PHIL}, run away from us in every direction, scattered and disordered, not in a line, some shields thrown away on the ground. {NOBLOOD}. {NODEAD}. Very wide view from a height.",
   "The tiny figures hurry on away from us and stay tiny." + FROZEN)
 S('A09c', 'T', ['DAVID_K'], "{DAVID_K}, stands on a hilltop at sunrise and looks out over endless ranges of hills with many far towns. He is seen from behind and a little to one side. {ONE}. {OPENBG}. Very wide view.",
   "The king stands still and looks out; he never turns round." + MANT + LIGHT)
@@ -177,7 +178,7 @@ S('A19b', 'T', [], "{IMAGINED}: an endless road runs over hill after hill into a
   "The far figures walk slowly on and stay small." + LIGHT)
 S('A20a', 'T', ['DAVID_K'], "Close view of {DAVID_K}, silent, his eyes closed and his hand laid over his mouth, words failing him. {ONE}. {TENTBG}. {NOHALO}.",
   "The king keeps his hand over his mouth and his eyes closed, and breathes slowly.")
-S('A21a', 'I', [], "Close view of the two small kneeling cherubim of plain warm gold on a flat gold lid, facing each other with bowed heads, their wing tips almost meeting, in soft dim light. {NOMAN}. Behind them only cream-white tent cloth.",
+S('A21a', 'I', ['ARK'], "Close view of the lid of {ARK}. Only the flat rectangular gold lid and the upper edge of the chest are in the frame. The two small figures wear long robes of hammered gold that cover them to the feet. Soft dim light. {NOMAN}. {TENTBG}.",
   "Nothing in the picture moves; only the soft light on the gold changes very slightly. The golden figures are lifeless metal and never move.")
 S('A21b', 'T', ['DAVID_K'], "{DAVID_K}, bows forward from where he sits until his forehead almost touches the ground, his hands flat on the earth. {ONE}. {TENTIN}. {NOHALO}. Medium-wide view.",
   "The king stays bowed low, his hands on the ground, and breathes." + MANT)
@@ -237,7 +238,7 @@ S('B04b', 'T', [], "After the battle: a great number of empty {CHARIOTS}, withou
   "The men walk slowly among the chariots; the chariots stay still." + AIR)
 S('B04c', 'T', [], "A great column of captured {ARAM}, unarmed, their hands empty, walks across the plain between a few {DMEN}, with upright spears. {NOBLOOD}. Wide view.",
   "The column walks slowly on in the direction it already faces; every spear stays upright." + AIR)
-S('B04d', 'I', [], "Evening on the plain: many brown and grey horses without harness stand quietly together with hanging heads, and one bearded Israelite man in a cream wool tunic strokes the neck of the nearest one with a sorrowful face. No wounds, {NOBLOOD}. Exactly one man. Wide view.",
+S('B04d', 'I', [], "Evening on the plain: many brown and grey horses without harness stand quietly together with hanging heads, and one Israelite soldier with short black hair, a blue-grey cloth band round his forehead and a short, knee-length brown wool tunic with a leather belt strokes the neck of the nearest one with a sorrowful face. No wounds, {NOBLOOD}. Exactly one man. Wide view.",
   "The horses stand still with hanging heads; the man strokes the neck of the horse slowly.")
 S('B05a', 'T', [], "The army of the Arameans of Damascus marches out of the gate of an oasis town of pale mud brick among green orchards and poplars: {ARAM}, with long spears held upright and round wicker shields. {NOROME}. {NOTEMPLE}. Wide view.",
   "The men march slowly forward in the direction they already face; every spear stays upright." + AIR)
@@ -249,7 +250,7 @@ S('B06b', 'T', [], "{ARAM}, lead a line of loaded donkeys with bales and jars al
   "The men and donkeys walk slowly on up the road in the direction they already face." + AIR)
 S('B06c', 'T', ['DAVID_K'], "{DAVID_K}, kneels alone on one knee on a stony height at sunrise after battle with bowed head, his sheathed sword laid on the ground before him. {ONE}. {FORMLESS}. {OPENBG}. {NOHALO}. Medium-wide view.",
   "The king kneels with bowed head and breathes; he does not touch the sword." + MANT + LIGHT)
-S('B07a', 'T', [], "Eight {DMEN}, carry {SHIELDS}, one in each man's arms, up the road to the gate of {CITY}, while {ISRAEL}, watch from the roadside. {NOTEMPLE}. Medium-wide view.",
+S('B07a', 'T', [], "Seen from behind and from the side: a line of {DMEN}, climbs the road away from us up to the open gate of {CITY}, and each man carries on his back or in his arms one of {SHIELDS}. {ISRAEL}, watch from the roadside. The men walk toward the town, not away from it. {NOTEMPLE}. Medium-wide view.",
   "The men walk slowly on with the golden shields in their arms and stay fully in the picture; the people watch." + AIR)
 S('B07b', 'T', [], "Close view of five {SHIELDS}, leaning against a pale stone wall in warm light. {NOMAN}. {NOSCRIPT}. Close view.",
   "Nothing moves; the soft light on the gold changes very slightly." + FROZEN)
