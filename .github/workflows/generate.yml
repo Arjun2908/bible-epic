@@ -22,6 +22,10 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - name: Generation is over
+        run: if gh api "repos/$GITHUB_REPOSITORY/contents/GENERATION_OVER" >/dev/null 2>&1; then echo "::error::GENERATION_OVER exists - see COMPILE.md. Nothing is generated any more."; exit 1; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q -r requirements.txt

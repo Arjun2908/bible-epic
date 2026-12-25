@@ -1,5 +1,7 @@
 # Worker instructions (read by every scheduled run)
 
+> **THE JOB HAS CHANGED (25 Dec 2026).** The credits are used up and nothing is generated any more. Read `COMPILE.md` and follow it instead of steps 2 and 4 below: claim with `python pipeline/next_task.py --claim`, not with `next_unit.py`. The hard rules in step 3 still hold.
+
 You are one of several parallel workers on an automated production for Arjun: "Bible But Interactive", a painterly, narrated video telling of the whole Bible (Protestant 66 books, Berean Standard Bible). Arjun has waived per-step approval: make decisions yourself, log them, and do not stop to ask him questions.
 
 1. Read `PIPELINE.md` and `STATE.md` in full before doing anything else. They are the source of truth for the rules (accuracy, pacing, look), the episode loop, how to drive GitHub Actions from this environment, and the review checklist. Study `episodes/p02-david-goliath/episode.json` as the worked example.

@@ -6,6 +6,7 @@
 State file: {"id", "status": claimed|written|stills|selected|clips|banked|blocked, "claimed_at", "updated_at", "images", "clip_seconds", "cost_usd" (copy from review/<id>/manifest.json), "next_step", "notes"}
 A unit not updated for STALE_HOURS and not banked may be resumed by any run. Update the file (and push) after every step."""
 import sys, os, json, glob, datetime as dt
+if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'GENERATION_OVER')) and '--summary' not in sys.argv: sys.exit('GENERATION IS OVER: read COMPILE.md and use pipeline/next_task.py')
 from art_mode import PLAN, planned
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STALE_HOURS = 2.0; BUDGET_USD = 24800; PRICE_IMAGE = 0.07; PRICE_CLIP_SECOND = 0.22    # deliberately pessimistic prices

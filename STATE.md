@@ -1,4 +1,8 @@
-# BLOCKED (25 Dec 2026, 19:03 UTC = 26 Dec 00:33 India time): xAI refuses all generation, credits or monthly limit used up
+# COMPILE PHASE (25 Dec 2026, 19:30 UTC, Arjun: "Not adding more money, let's find the best way to compile what we have")
+
+Generation is over; read `COMPILE.md`. Nothing is blocked: all remaining work is free. The notes below about the refused requests are kept only for their lists of missing pictures. Do not test xAI again.
+
+# History: xAI refused all generation from 19:03 UTC on 25 Dec 2026
 
 - Since 19:03:11 UTC every image and video request, in every unit, ends with: `403 {"code":"permission-denied","error":"Your team ... has either used all available credits or reached its monthly spending limit. To continue making API requests, please purchase more credits or raise your spending limit."}` Seen in runs 51832134075 (s07e02d, 49 of 49 failed, $0.00) and 51831826990 (s07e02c, the last 8 of 42 failed). The last requests that worked were at about 19:03:10 UTC. Our own counter stood at about $23,848 of the $24,800 cap, so the cap in `next_unit.py` was not the cause.
 - FOR ARJUN: in the xAI console (Billing) either buy credits or raise the monthly spending limit; the message does not say which of the two it is. Nothing in the repo has to change.
