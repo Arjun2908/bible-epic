@@ -158,7 +158,7 @@ S('A16a', 'T', [], "{IMAGINED}: a long line of kings, one behind the other, fath
 S('A16b', 'T', [], "{THRONE}, stands alone on a hilltop under an endless sky full of quiet stars. {NOMAN}. {NOTEMPLE}. Wide view.",
   "Every star stays exactly where it is; no streak and no trail of light crosses the sky." + FROZEN)
 S('A17a', 'T', ['NATHAN'], "First morning light in the stepped lanes of a small stone town: {NATHAN}, hurries up the steps toward {PALACE}. {ONE}. Medium-wide view.",
-  "The prophet climbs three or four steps and stays fully in the picture. His cloak hangs still." + AIR)
+  "The prophet comes quickly down two more steps before the house and stays fully in the picture; he does not turn round. His cloak hangs still." + AIR)
 S('A17b', 'T', ['DAVID_K', 'NATHAN'], "In {PALROOM}: {NATHAN}, on the right, stands and speaks earnestly with both open hands held out; {DAVID_K}, on the left, has risen from {THRONE}, and listens without moving. {TWO}. Medium-wide view.",
   "The prophet speaks quietly, his open hands held out; the king listens with closed lips." + LIPS + MANT)
 S('A17c', 'T', ['DAVID_K'], "Close view from the chest up of {DAVID_K}, listening, amazed, his eyes wide and moist, lips closed. {ONE}. {PALBG}. {NOHALO}.",
