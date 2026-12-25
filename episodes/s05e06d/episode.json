@@ -42,12 +42,6 @@
    "voice": "bm_daniel -1",
    "desc": "Ahijah the Shilonite, a prophet of the LORD, a tall, bony Israelite man of about fifty-five with brown, weathered skin, a narrow, deeply lined face with a high-bridged nose, deep-set, piercing light-brown eyes under bushy grey brows, long, thin, straight iron-grey hair to his shoulders and a long, straight, iron-grey beard, wearing an ankle-length robe of undyed cream wool with a rope belt and worn leather sandals"
   },
-  "THRONEI": {
-   "name": "the great throne of Solomon, which is a throne and not a person,",
-   "ref": "refs/REF-IVORY-THRONE.jpg",
-   "voice": "",
-   "desc": "the great throne of Solomon: one high seat of pale ivory overlaid with shining gold, its tall back rounded at the top, a straight armrest on each side and beside each armrest one standing golden lion; it stands at the top of a straight stair of exactly six broad golden steps, and on every step stand exactly two golden lions as big as real ones, one at the left end and one at the right end of the step, so that six lions go up on the left side and six on the right side, with an empty way between them"
-  },
   "SOLOMON": {
    "name": "Solomon as a young king",
    "ref": "refs/REF-SOLOMON-YOUNG.jpg",
@@ -86,6 +80,7 @@
   "CAPTIVES": "Israelite captives, tired men, women and children with olive-brown skin and dark hair in torn, dusty wool tunics and dresses of cream, brown and faded blue, barefoot, with small bundles",
   "PALBG": "Behind there are only a smooth pale stone wall and one cedar-wood post in soft shadow: indoors, no windows, no animals",
   "FACE": "Only one head and one pair of shoulders in the picture; no full figure anywhere",
+  "THRONEI": "the upper part of the great throne of Solomon: one high seat of pale ivory overlaid with shining gold, its tall back rounded at the top, a straight armrest on each side and beside each armrest one golden lion statue on its four feet; before the seat the topmost golden steps of a stair with one golden lion statue at the left end and one at the right end of each step; the lower part of the stair lies outside the picture",
   "RUIN": "a great heap of rubble on a hilltop: broken, tumbled blocks of pale golden limestone, split and burnt cedar beams, thistles and dry grass growing between them, no wall left standing",
   "SHEBANS": "the servants of the queen of Sheba, South Arabian men and women with dark brown skin and black hair, all alike in ankle-length robes of indigo-blue and white striped cloth with plain white head cloths",
   "CARAVAN": "a very large caravan of tall, light-brown camels with loaded saddlebags, wooden chests and woven bags hung with red tassels",
@@ -1032,12 +1027,6 @@
    "prompt": "Character reference sheet of {AHIJAH_S}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, empty hands, lips closed. {SHEETBG}."
   },
   {
-   "id": "REF-IVORY-THRONE",
-   "tag": "REF",
-   "refs": [],
-   "prompt": "Reference painting of {THRONEI}. Seen straight from the front and a little from above, quite symmetrical, complete in the picture. The stair is a pyramid of only six steps, each step as high as a man's knee and narrower than the one below. On the left the lions stand one behind and above the other, six of them, one on each of the six steps; on the right just the same, six of them: twelve lions on the stair. The two lions beside the armrests stand higher up beside the seat, two more. Every lion stands on its four feet, facing us. {SHEETBG}. {NOPEOPLE}. {NOWRITE}."
-  },
-  {
    "id": "A01a",
    "tag": "T",
    "refs": [
@@ -1193,7 +1182,7 @@
    "refs": [
     "SHEBA"
    ],
-   "prompt": "{SHEBA}, walks slowly, small and astonished, with her head lifted, through a long, high palace hall with rows of tall, thick, plain posts of red-brown cedar like a forest. {ONE}. {NOWRITE}. No arches. Wide view."
+   "prompt": "Indoors: {SHEBA}, walks slowly with lifted head through a long, splendid palace hall with a polished pale stone floor, two rows of tall, smooth, square, planed posts of red-brown cedar, plain dressed stone walls and a flat cedar ceiling; daylight falls in from small, high windows. {ONE}. Quite empty: no jars, no baskets, no tools, no trees. {NOWRITE}. No arches. Wide view."
   },
   {
    "id": "B05a",
@@ -1288,10 +1277,8 @@
   {
    "id": "B18a",
    "tag": "T",
-   "refs": [
-    "THRONEI"
-   ],
-   "prompt": "{THRONEI}, stands empty in the middle of a high hall with plain cedar posts, shining in the half-dark. Seen straight from the front, quite symmetrical. {NOPEOPLE}. {NOWRITE}. Wide view."
+   "refs": [],
+   "prompt": "{THRONEI}. It stands empty, shining in the half-dark. Indoors: dark cedar panels fill the whole background from edge to edge, no sky, no landscape. Seen straight from the front, symmetrical. {NOPEOPLE}. {NOWRITE}."
   },
   {
    "id": "B20a",
@@ -1303,10 +1290,9 @@
    "id": "B20b",
    "tag": "T",
    "refs": [
-    "SOLOMON_45",
-    "THRONEI"
+    "SOLOMON_45"
    ],
-   "prompt": "{SOLOMON_45}, sits upright, small and alone, on {THRONEI}. {ONE}. {NOHALO}. {NOWRITE}. Seen straight from the front. Wide view."
+   "prompt": "{SOLOMON_45}, sits upright and still in the middle of {THRONEI}. {ONE}. {NOHALO}. Indoors: dark cedar panels fill the whole background from edge to edge, no sky, no landscape. Seen straight from the front. Medium-wide view."
   },
   {
    "id": "B22a",
@@ -1558,10 +1544,9 @@
    "id": "C34a",
    "tag": "T",
    "refs": [
-    "SOLOMON_OLD",
-    "THRONEI"
+    "SOLOMON_OLD"
    ],
-   "prompt": "{SOLOMON_OLD}, sits small, heavy and lonely in the dark hall on {THRONEI}. {ONE}. {NOHALO}. {NOWRITE}. Late, low light. Wide view from the front."
+   "prompt": "{SOLOMON_OLD}, sits heavy and lonely, his head sunk, on {THRONEI}. {ONE}. {NOHALO}. Indoors: dark cedar panels fill the whole background from edge to edge, no sky, no landscape. Late, low light. Seen from the front. Medium-wide view."
   },
   {
    "id": "C35a",
@@ -1641,10 +1626,8 @@
   {
    "id": "C43b",
    "tag": "I",
-   "refs": [
-    "THRONEI"
-   ],
-   "prompt": "Seen from behind: a grown prince of about forty with curly brown hair, in a fine blue robe, walks slowly and alone up to {THRONEI}. {ONE}. His face is not seen. {NOWRITE}. Wide view."
+   "refs": [],
+   "prompt": "Seen from behind: a grown prince of about forty with curly brown hair, in a fine blue robe, stands alone and looks up at an empty throne: {THRONEI}. {ONE}. His face is not seen. Indoors: dark cedar panels fill the whole background from edge to edge, no sky, no landscape. Medium-wide view."
   }
  ],
  "clips": [],
@@ -1682,7 +1665,30 @@
   "C43a": 1,
   "REF-QUEEN-SHEBA": 2,
   "REF-JEROBOAM": 1,
-  "REF-AHIJAH-SHILONITE": 2
+  "REF-AHIJAH-SHILONITE": 2,
+  "REF-SOLOMON-FORTYFIVE": 1,
+  "REF-SOLOMON-OLD": 1,
+  "B01a": 1,
+  "B05d": 1,
+  "B07a": 1,
+  "B09a": 1,
+  "B13b": 1,
+  "B20a": 1,
+  "C03a": 2,
+  "C26a": 1,
+  "C28a": 1,
+  "C29a": 2,
+  "C29b": 1,
+  "C29c": 1,
+  "C30a": 2,
+  "C31a": 1,
+  "C31b": 1,
+  "C33c": 1,
+  "C35a": 1,
+  "C38a": 2,
+  "C39a": 1,
+  "C40b": 1,
+  "C40c": 2
  },
  "cues": {},
  "card_title": "The Divided Heart",
@@ -1695,7 +1701,7 @@
   "LEFT OUT: 9:10-28 (the twenty towns given to Hiram, the forced labor, the store cities, the fleet of Ezion-geber); 10:8, 11-12, 14-17, 19, 21, 25 and 27-29 (the queen's word to his servants, the almug wood, the weight of gold, the shields, the form of the seat, the tribute and the horse trade); 11:5 and 10 (repeated in 33 and 9), 15-25 (how Hadad and Rezon became enemies), 27, 32, 37 and 41.",
   "Speakers: N narrator, G the LORD, Q the queen of Sheba, AH Ahijah (he speaks the LORD's words). Solomon says nothing in these chapters.",
   "Still ids: A = 1 Kings 9, B = 10, C = 11, then verse and letter. BORROWED ART: ids R<chapter><verse><letter>. Tags: T from the text, I inferred, D dramatized.",
-  "New sheets: REF-SOLOMON-FORTYFIVE (9-10; twenty years of building after his fourth year, 9:10) and REF-SOLOMON-OLD (11:4 'when Solomon grew old'), both derived from REF-SOLOMON-YOUNG; REF-QUEEN-SHEBA, REF-JEROBOAM (also for 1 Kings 12-14), REF-AHIJAH-SHILONITE (also for 1 Kings 14, there blind with age), REF-IVORY-THRONE (10:18-20). Their looks are I.",
+  "New sheets: REF-SOLOMON-FORTYFIVE (9-10; twenty years of building after his fourth year, 9:10) and REF-SOLOMON-OLD (11:4 'when Solomon grew old'), both derived from REF-SOLOMON-YOUNG; REF-QUEEN-SHEBA, REF-JEROBOAM (also for 1 Kings 12-14), REF-AHIJAH-SHILONITE (also for 1 Kings 14, there blind with age). Their looks are I. The throne of 10:18-20 is never shown whole, because no take kept twelve lions on six steps: the pictures show its upper part or one side of the stair.",
   "The home of the queen is not told; she is painted as a South Arabian (I). Nothing is hinted between her and Solomon beyond the text. His age is not given anywhere; the wives are grown women, shown fully dressed; no worship of Molech beyond smoke and stone is shown. The idols are unnamed blocks of stone, because the text does not describe them.",
   "God is voice and formless light only. The ruin of 9:7-8 and the exile are pictured as things not yet happened. Rehoboam is seen only from behind (his sheet belongs to 1 Kings 12). In 11:29-31 the new cloak is Ahijah's own; the BSB says 'Ahijah had wrapped himself in a new cloak'."
  ],
