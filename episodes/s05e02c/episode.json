@@ -100,8 +100,8 @@
   "SANCT": "the priests' holy place at Nob, a plain, high room with bare walls of pale field stone, a floor of flat stones and, across its far end, one great heavy curtain woven in broad bands of blue, purple and scarlet; no altar, no statues, no pictures, no arches",
   "SANCTBG": "Behind there are only a bare pale stone wall and the edge of a blue, purple and scarlet curtain in shadow: indoors, no windows, no animals",
   "HOLYBREAD": "large, round, flat loaves of golden-brown bread",
-  "GOLDTABLE": "a small, plain table overlaid with gold",
-  "EPHOD": "a priest's ephod, a sleeveless over-garment woven in stripes of gold, blue, purple, scarlet and white, hanging on a simple wooden stand",
+  "GOLDTABLE": "a small, solid, low table covered with smooth plates of beaten gold, bare metal, with no cloth on it",
+  "EPHOD": "a priest's ephod, a sleeveless over-garment woven in stripes of gold, blue, purple, scarlet and white, lies folded over a waist-high wooden rail between two posts, with no hanger and no hook",
   "GSWORD": "a giant's sword, far bigger than an ordinary sword: a very long, broad, straight blade of dull grey metal with a heavy bronze hilt",
   "WRAPPED": "a very long, heavy sword-shaped bundle wrapped from end to end in thick dark-brown cloth",
   "GATH": "Gath: a large Philistine city on a broad, pale hill above a green plain, with a high wall of tawny mud brick on a base of big stones and flat-roofed houses behind it; no towers with domes, no arches",
@@ -1790,7 +1790,7 @@
     "ABNER",
     "JONATHAN"
    ],
-   "prompt": "In {SHALL}: a long low table, {FEAST}. On the far side, with his back to the rough stone wall, sits {SAUL}, in the middle; beside him on the right sits {ABNER}. On the near side, opposite the king and seen from the side, sits {JONATHAN}. Next to Jonathan is one empty wooden stool. {THREEP}. Two small clay oil lamps. Wide view."
+   "prompt": "In {SHALL}: a long low table, {FEAST}. In the front of the picture, nearest to us, in the middle of the near side of the table, stands one EMPTY wooden stool with a folded sheepskin on it, clearly seen, with nobody on it. On the far side, with his back to the rough stone wall, sits {SAUL}, looking at the empty stool; beside him at the right end sits {ABNER}. At the left end sits {JONATHAN}, his eyes lowered. {THREEP}. Two small open clay saucer lamps, no glass. Wide view"
   },
   {
    "id": "A25b",
@@ -1947,7 +1947,7 @@
    "refs": [
     "JONATHAN"
    ],
-   "prompt": "The instant after: {JONATHAN}, has thrown himself aside, one arm up, and behind him {SPEAR}, stands quivering in the wooden post where he had been standing, its bronze head sunk in the wood. He is unhurt. {ONE}. {NOBLOOD}. {SHALLBG}. Medium view."
+   "prompt": "In a stone hall: on the right side of the picture {SPEAR}, sticks out of a thick wooden post, its bronze head buried in the wood, its shaft pointing to the right edge. On the left side, well away from the spear, {JONATHAN}, has just thrown himself out of its way: he crouches with one hand on the floor and the other raised before him, staring back at the spear in shock and horror, his mouth shut, not smiling. A wide empty gap lies between him and the spear. He is unhurt. {ONE}. {NOBLOOD}. {SHALLBG}. Medium wide view"
   },
   {
    "id": "A33c",
@@ -2306,7 +2306,7 @@
    "verses": "21:6",
    "tag": "T",
    "refs": [],
-   "prompt": "{GOLDTABLE}, stands before a heavy curtain of blue, purple and scarlet: on it exactly two tall, even stacks of thin, large, round, flat loaves, side by side, each stack six loaves high, twelve loaves in all, and nothing else on the table. {EMPTY}. {SANCTBG}. Medium close view"
+   "prompt": "Very close view: the tops of two neat stacks of {HOLYBREAD}, side by side on {GOLDTABLE}, the lower loaves cut off by the bottom edge of the picture, soft daylight on the crusts, and behind them a heavy curtain of blue, purple and scarlet that fills the whole background. {EMPTY}. Indoors: no window, no landscape, no sky"
   },
   {
    "id": "B06c",
@@ -2315,7 +2315,7 @@
    "refs": [
     "AHIM"
    ],
-   "prompt": "As a memory of the same day: {AHIM}, in side view, sets a fresh round loaf on {GOLDTABLE}, before the great curtain of blue, purple and scarlet. {ONE}. {MEMORY}. Medium view."
+   "prompt": "As a memory of the same day: {AHIM}, in side view, lays a fresh flat loaf on top of a stack of {HOLYBREAD}, on {GOLDTABLE}, before a great heavy curtain of blue, purple and scarlet that fills the whole background. {ONE}. {MEMORY}. Indoors: no landscape, no sky. Medium view"
   },
   {
    "id": "B07a",
@@ -2363,7 +2363,7 @@
    "refs": [
     "AHIM"
    ],
-   "prompt": "In {SANCT}: {AHIM}, points with an open hand to {EPHOD}, and behind it, leaning against the wall in shadow, {WRAPPED}. {ONE}. Medium wide view."
+   "prompt": "In {SANCT}: {AHIM}, stands on the right and points with an open hand to the left, where {EPHOD}; behind the ephod, leaning against the wall in shadow, {WRAPPED}. The priest is the only person in the room: nobody wears the ephod. Medium wide view"
   },
   {
    "id": "B09b",
@@ -3453,12 +3453,48 @@
   "B02c": 2,
   "B04b": 3,
   "B05b": 2,
-  "B06b": 2,
   "B09b": 2,
   "B09c": 2,
   "B10b": 2,
   "B11b": 3,
-  "B11c": 1
+  "B11c": 1,
+  "A02a": 1,
+  "A02b": 2,
+  "A08b": 2,
+  "A12b": 2,
+  "A13a": 1,
+  "A20a": 1,
+  "A21a": 3,
+  "A26b": 2,
+  "A27c": 1,
+  "A28a": 3,
+  "A29b": 3,
+  "A30b": 3,
+  "A30c": 3,
+  "A32a": 2,
+  "A33c": 2,
+  "A34a": 1,
+  "A34b": 2,
+  "A35a": 2,
+  "A36a": 2,
+  "A36b": 1,
+  "A36c": 2,
+  "A37a": 2,
+  "A37b": 3,
+  "A38a": 1,
+  "A38b": 1,
+  "A39a": 2,
+  "A40a": 2,
+  "A40b": 1,
+  "A42d": 2,
+  "B01c": 2,
+  "B04a": 1,
+  "B07a": 3,
+  "B07c": 2,
+  "B11a": 1,
+  "B13c": 1,
+  "B14a": 2,
+  "B15a": 2
  },
  "cues": {},
  "card_title": "The Arrows Beyond",
