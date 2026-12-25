@@ -1,0 +1,2596 @@
+{
+ "id": "s03e05e",
+ "title": "The Donkey and the Star",
+ "passage": "Numbers 21-26",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. The time of Moses in the desert, more than three thousand years ago: where people are described they are fully dressed in simple garments of wool or linen; tools of wood, stone, clay and bronze; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "MOSES": {
+   "name": "Moses",
+   "ref": "refs/REF-MOSES.jpg",
+   "voice": "bm_daniel -1",
+   "desc": "Moses at eighty, a tall, upright, sinewy old man who looks about seventy, with sun-darkened olive-brown skin, a long, strong-boned, deeply lined face with a high forehead, a straight nose and deep-set, intense dark eyes under heavy straight grey brows, thick, curly iron-grey hair to his shoulders and a full, long iron-grey beard, wearing a calf-length long-sleeved tunic of undyed tan wool with a brown leather belt, a charcoal-grey wool mantle with one broad crimson stripe along its edge over his shoulders, and worn leather sandals"
+  },
+  "JOSHUA": {
+   "name": "Joshua",
+   "ref": "refs/REF-JOSHUA.jpg",
+   "voice": "",
+   "desc": "Joshua son of Nun, a strong, broad-shouldered Israelite man of about thirty with warm olive-brown skin, a square, earnest face with a short straight nose, steady dark eyes under level black brows, short curly black hair and a short, neat black beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a wide dark-brown leather belt, a rust-red wool cloak fastened on his left shoulder, a short bronze sword in a plain leather sheath at his belt, and leather sandals; no helmet and no armour"
+  },
+  "CALEB": {
+   "name": "Caleb son of Jephunneh",
+   "ref": "refs/REF-CALEB.jpg",
+   "voice": "am_michael",
+   "desc": "Caleb son of Jephunneh, a tough, compact, wide-shouldered Israelite man of forty with sun-browned olive skin, a broad, open, fearless face with high cheekbones, a crooked, once-broken nose and lively amber-brown eyes under thick dark brows, thick, wavy dark-brown hair tied back at the nape with a leather cord and a full, dense, dark-brown beard, wearing a knee-length long-sleeved tunic of ochre-yellow wool with a wide dark-brown leather belt, a dark-green wool mantle rolled over one shoulder, and leather sandals"
+  },
+  "ELEAZAR_H": {
+   "name": "Eleazar in the high priest's garments",
+   "ref": "refs/REF-ELEAZAR-HIGH-PRIEST.jpg",
+   "voice": "",
+   "desc": "Eleazar, the third son of Aaron, a sturdy, calm Israelite man of about forty with warm olive-brown skin, a square, open face with a rounded nose, straight dark brows and steady dark brown eyes, short, straight black hair and a full, evenly trimmed, round black beard, now in the holy garments of the high priest: an ankle-length tunic of white linen whose long, wide sleeves cover both arms down to the wrists; over it a plain sleeveless robe entirely of blue cloth that reaches below his knees, and only at the lower hem of this blue robe hangs a row of small woven pomegranates and small golden bells in turn; over that an ephod, a short, sleeveless, closed, apron-like garment from the shoulders to the upper thighs, woven of gold, blue, purple, scarlet and white threads, with a straight plain lower edge without bells, held by a woven waistband of the same work, with one dark onyx stone set in gold on each shoulder; on his chest one square breastpiece with exactly twelve different gemstones in four rows of three, hung on two golden chains; on his head a wound turban of white linen with one narrow plate of plain gold tied to its front by a blue cord; barefoot"
+  },
+  "BALAAM": {
+   "name": "Balaam son of Beor",
+   "ref": "refs/REF-BALAAM.jpg",
+   "voice": "bm_fable",
+   "desc": "Balaam son of Beor, a famous seer from the Euphrates, about sixty, tall and stooping, with light olive skin, a long, narrow, heavy-lidded face with a big hooked nose, deep folds beside his mouth and restless pale-brown eyes, a bald forehead with long, oiled, dark-grey hair behind and a long, two-pointed grey beard, wearing an ankle-length robe of dull purple-brown wool with a fringed hem, a fringed saffron-yellow shawl over one shoulder and leather sandals"
+  },
+  "BALAK": {
+   "name": "Balak king of Moab",
+   "ref": "refs/REF-BALAK.jpg",
+   "voice": "am_onyx -2",
+   "desc": "Balak son of Zippor, king of Moab, a broad, short-necked man of about forty-five with reddish-brown skin, a wide, nervous face with a flat nose, full lips and dark, quick eyes, thick black hair to his collar held by a plain bronze band round his forehead and a dense, square-cut black beard, wearing an ankle-length wrapped robe of deep green wool with a broad ochre fringe, bronze arm rings and leather sandals"
+  },
+  "PHINEHAS": {
+   "name": "Phinehas son of Eleazar",
+   "ref": "refs/REF-PHINEHAS-ELEAZAR.jpg",
+   "voice": "",
+   "desc": "Phinehas, the son of Eleazar the priest, a lean, tall young man of about twenty-five with warm olive-brown skin, a square face with a rounded nose, straight dark brows and burning dark brown eyes, short, straight black hair and a short, thin black beard, wearing an ankle-length long-sleeved tunic of plain white linen, a wide woven sash of blue, purple and scarlet, a close-wound, plain white linen headband cap, and bare feet"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "HEBREWS": "Israelites: men with warm olive-brown skin, curly dark hair and full dark beards, in knee-length tunics of rough wool in undyed cream, brown and grey, and women in ankle-length long-sleeved wool dresses of dull red, brown and grey-blue with plain linen head scarves",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "NOPEOPLE": "No people anywhere",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "NOBLOOD": "No blood and no wounds",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "NOSMILE": "Nobody smiles",
+  "TENTM": "the Tent of Meeting, one long, box-shaped, flat-roofed tent with straight sides, wholly covered with plain brown leather hides, its narrow front closed by one curtain woven in blue, purple and scarlet",
+  "LEADERS": "leaders of the tribes, dignified Israelite men between forty and sixty with warm olive-brown skin and full dark or greying beards, in ankle-length robes of plain rust-brown, ochre, olive-green and dark-blue wool, each with one tall, plain wooden staff",
+  "MEN": "Israelite men between twenty and fifty with warm olive-brown skin, curly dark hair and dark beards, in knee-length wool tunics of cream, brown and grey",
+  "CAMP": "the great camp of the Israelites: a great many low tents and shelters of plain cream, brown and grey wool cloth pitched close together on a stony desert plain; no walls, no buildings",
+  "CAMPBG": "Behind there are only low cream and brown cloth tents, far off and out of focus, on an empty, pale gravel plain: no walls, no buildings",
+  "PLAINBG": "Behind there is only the empty, pale gravel desert plain with low, bare tan hills, out of focus",
+  "GRAVE": "Every face is grave, the lips closed; nobody smiles",
+  "TENTBG": "Behind there is only the plain brown leather side of a large tent, out of focus",
+  "SNAKE": "slender, sand-brown desert vipers with flat, triangular heads",
+  "BSNAKE": "one single snake of shining, hammered bronze, coiled once round the top of one tall, straight, plain wooden pole, its head lifted; the pole has no crossbeam",
+  "PRINCES": "princes of Moab, bearded men between forty and sixty with reddish-brown skin, in ankle-length wrapped robes of dark red, brown and ochre wool with fringed hems and bronze arm rings",
+  "AMOR": "Amorite warriors, bearded men in knee-length tunics of dark-blue and brown wool with round bronze caps, bronze-headed spears and round hide shields",
+  "ISW": "Israelite fighting men, bearded men in knee-length wool tunics of cream, brown and grey with bronze-headed spears and round hide shields, without helmets and without armour",
+  "DONKEY": "one grey-brown female donkey with a pale muzzle, long ears, a plain woven saddle cloth and a rope halter",
+  "SERV": "two young, short-bearded servants in plain, undyed knee-length tunics, on foot",
+  "ANGELS1": "the angel of the LORD, a very tall, grave, clean-shaven man without age with short dark hair, in a long, plain, softly shining white robe, without wings and without a halo, holding one long, straight, drawn bronze sword upright in his right hand",
+  "VINE": "a narrow lane between two green vineyards with a waist-high wall of rough field stones on the left and another on the right",
+  "HEIGHT": "on a bare, rocky, wind-swept mountain top high above a wide river plain",
+  "PLAINM": "the plains of Moab, a wide, flat, green and tan river plain with palm trees along the Jordan, blue hills far behind",
+  "ALTARS": "exactly seven simple altars of rough, unhewn field stones side by side in one straight row, seven in all, on each a small, quiet fire with thin smoke",
+  "TRIBES": "the camp of Israel far below: hundreds and hundreds of low cream and brown tents in straight, ordered rows on a green plain, in four great groups round one small, open space with one single brown tent in the middle",
+  "ROCKB": "Behind there is only bare, brown rock and a wide sky, out of focus"
+ },
+ "voices": {
+  "PE": "am_echo",
+  "MO": "bm_daniel -1",
+  "G": "bm_george -2",
+  "ME": "am_eric",
+  "BK": "am_onyx -2",
+  "BM": "bm_fable",
+  "DO": "af_sarah -1",
+  "AN": "am_michael -1",
+  "PR": "am_liam"
+ },
+ "beats": [
+  {
+   "id": "bnum21_04",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then they set out from Mount Hor along the route to the Red Sea, in order to bypass the land of Edom. But the people grew impatient on the journey"
+    }
+   ]
+  },
+  {
+   "id": "bnum21_05",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and spoke against God and against Moses:"
+    },
+    {
+     "sp": "PE",
+     "text": "Why have you led us up out of Egypt to die in the wilderness? There is no bread or water, and we detest this wretched food!"
+    }
+   ]
+  },
+  {
+   "id": "bnum21_06",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the LORD sent venomous snakes among the people, and many of the Israelites were bitten and died."
+    }
+   ]
+  },
+  {
+   "id": "bnum21_07",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the people came to Moses and said,"
+    },
+    {
+     "sp": "PE",
+     "text": "We have sinned by speaking against the LORD and against you. Intercede with the LORD so He will take the snakes away from us."
+    },
+    {
+     "sp": "N",
+     "text": "So Moses interceded for the people."
+    }
+   ]
+  },
+  {
+   "id": "bnum21_08",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD said to Moses,"
+    },
+    {
+     "sp": "G",
+     "text": "Make a fiery serpent and mount it on a pole. When anyone who is bitten looks at it, he will live."
+    }
+   ]
+  },
+  {
+   "id": "bnum21_09",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Moses made a bronze snake and mounted it on a pole. If anyone who was bitten looked at the bronze snake, he would live."
+    }
+   ]
+  },
+  {
+   "id": "bnum21_21",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Israel sent messengers to Sihon king of the Amorites, saying,"
+    }
+   ]
+  },
+  {
+   "id": "bnum21_22",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ME",
+     "text": "Let us pass through your land. We will not turn aside into any field or vineyard, or drink water from any well. We will stay on the King’s Highway until we have passed through your territory."
+    }
+   ]
+  },
+  {
+   "id": "bnum21_23",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Sihon would not let Israel pass through his territory. Instead, he gathered his whole army and went out to confront Israel in the wilderness. When he came to Jahaz, he fought against Israel."
+    }
+   ]
+  },
+  {
+   "id": "bnum21_24",
+   "ref": {
+    "book": "NUM",
+    "ch": 21,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Israel put him to the sword and took possession of his land, from the Arnon to the Jabbok—but only up to the border of the Ammonites, because it was fortified."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_01",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the Israelites traveled on and camped in the plains of Moab near the Jordan, across from Jericho."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_02",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Balak son of Zippor saw all that Israel had done to the Amorites,"
+    }
+   ]
+  },
+  {
+   "id": "bnum22_03",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and Moab was terrified of the people because they were numerous. Indeed, Moab dreaded the Israelites."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_04",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the Moabites said to the elders of Midian,"
+    },
+    {
+     "sp": "PR",
+     "text": "This horde will devour everything around us, as an ox licks up the grass of the field."
+    },
+    {
+     "sp": "N",
+     "text": "Since Balak son of Zippor was king of Moab at that time,"
+    }
+   ]
+  },
+  {
+   "id": "bnum22_05",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "he sent messengers to summon Balaam son of Beor at Pethor, which is by the Euphrates in the land of his people."
+    },
+    {
+     "sp": "BK",
+     "text": "Behold, a people has come out of Egypt,"
+    },
+    {
+     "sp": "N",
+     "text": "said Balak."
+    },
+    {
+     "sp": "BK",
+     "text": "They cover the face of the land and have settled next to me."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_06",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BK",
+     "text": "So please come now and put a curse on this people, because they are too mighty for me. Perhaps I may be able to defeat them and drive them out of the land; for I know that those you bless are blessed, and those you curse are cursed."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_07",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The elders of Moab and Midian departed with the fees for divination in hand. They came to Balaam and relayed to him the words of Balak."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_08",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "Spend the night here,"
+    },
+    {
+     "sp": "N",
+     "text": "Balaam replied,"
+    },
+    {
+     "sp": "BM",
+     "text": "and I will give you the answer that the LORD speaks to me."
+    },
+    {
+     "sp": "N",
+     "text": "So the princes of Moab stayed with Balaam."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_12",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But God said to Balaam,"
+    },
+    {
+     "sp": "G",
+     "text": "Do not go with them. You are not to curse this people, for they are blessed."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_13",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Balaam got up the next morning and said to Balak’s princes,"
+    },
+    {
+     "sp": "BM",
+     "text": "Go back to your homeland, because the LORD has refused to let me go with you."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_15",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Balak sent other princes, more numerous and more distinguished than the first messengers."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_18",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Balaam replied to the servants of Balak,"
+    },
+    {
+     "sp": "BM",
+     "text": "If Balak were to give me his house full of silver and gold, I could not do anything small or great to go beyond the command of the LORD my God."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_20",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "That night God came to Balaam and said,"
+    },
+    {
+     "sp": "G",
+     "text": "Since these men have come to summon you, get up and go with them, but you must only do what I tell you."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_21",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So in the morning Balaam got up, saddled his donkey, and went with the princes of Moab."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_22",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then God’s anger was kindled because Balaam was going along, and the angel of the LORD stood in the road to oppose him. Balaam was riding his donkey, and his two servants were with him."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_23",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the donkey saw the angel of the LORD standing in the road with a drawn sword in his hand, she turned off the path and went into a field. So Balaam beat her to return her to the path."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_24",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the angel of the LORD stood in a narrow passage between two vineyards, with walls on either side."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_25",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the donkey saw the angel of the LORD and pressed herself against the wall, crushing Balaam’s foot against it. So he beat her once again."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_26",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the angel of the LORD moved on ahead and stood in a narrow place where there was no room to turn to the right or left."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_27",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the donkey saw the angel of the LORD, she lay down under Balaam, and he became furious and beat her with his staff."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_28",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD opened the donkey’s mouth, and she said to Balaam,"
+    },
+    {
+     "sp": "DO",
+     "text": "What have I done to you that you have beaten me these three times?"
+    }
+   ]
+  },
+  {
+   "id": "bnum22_29",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Balaam answered the donkey,"
+    },
+    {
+     "sp": "BM",
+     "text": "You have made a fool of me! If I had a sword in my hand, I would kill you right now!"
+    }
+   ]
+  },
+  {
+   "id": "bnum22_30",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the donkey said to Balaam,"
+    },
+    {
+     "sp": "DO",
+     "text": "Am I not the donkey you have ridden all your life until today? Have I ever treated you this way before?"
+    },
+    {
+     "sp": "BM",
+     "text": "No,"
+    },
+    {
+     "sp": "N",
+     "text": "he replied."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_31",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD opened Balaam’s eyes, and he saw the angel of the LORD standing in the road with a drawn sword in his hand. And Balaam bowed low and fell facedown."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_32",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The angel of the LORD asked him,"
+    },
+    {
+     "sp": "AN",
+     "text": "Why have you beaten your donkey these three times? Behold, I have come out to oppose you, because your way is perverse before me."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_33",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AN",
+     "text": "The donkey saw me and turned away from me these three times. If she had not turned away, then by now I would surely have killed you and let her live."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_34",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "I have sinned,"
+    },
+    {
+     "sp": "N",
+     "text": "Balaam said to the angel of the LORD,"
+    },
+    {
+     "sp": "BM",
+     "text": "for I did not realize that you were standing in the road to confront me. And now, if this is displeasing in your sight, I will go back home."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_35",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the angel of the LORD said to Balaam,"
+    },
+    {
+     "sp": "AN",
+     "text": "Go with the men, but you are to speak only what I tell you."
+    },
+    {
+     "sp": "N",
+     "text": "So Balaam went with the princes of Balak."
+    }
+   ]
+  },
+  {
+   "id": "bnum22_41",
+   "ref": {
+    "book": "NUM",
+    "ch": 22,
+    "v": [
+     41,
+     41
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The next morning, Balak took Balaam and brought him up to Bamoth-baal. From there he could see the outskirts of the camp of the people."
+    }
+   ]
+  },
+  {
+   "id": "bnum23_01",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Balaam said to Balak,"
+    },
+    {
+     "sp": "BM",
+     "text": "Build for me seven altars here, and prepare for me seven bulls and seven rams."
+    }
+   ]
+  },
+  {
+   "id": "bnum23_02",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Balak did as Balaam had instructed, and Balak and Balaam offered a bull and a ram on each altar."
+    }
+   ]
+  },
+  {
+   "id": "bnum23_07",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Balaam lifted up an oracle, saying:"
+    },
+    {
+     "sp": "BM",
+     "text": "Balak brought me from Aram, the king of Moab from the mountains of the east. ‘Come,’ he said, ‘put a curse on Jacob for me; come and denounce Israel!’"
+    }
+   ]
+  },
+  {
+   "id": "bnum23_08",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "How can I curse those whom God has not cursed? How can I denounce those whom the LORD has not denounced?"
+    }
+   ]
+  },
+  {
+   "id": "bnum23_09",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "For I see them from atop the rocky cliffs, and I watch them from the hills. Behold, a people dwelling apart, not reckoning themselves among the nations."
+    }
+   ]
+  },
+  {
+   "id": "bnum23_10",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "Who can count the dust of Jacob or number even a fourth of Israel? Let me die the death of the righteous; let my end be like theirs!"
+    }
+   ]
+  },
+  {
+   "id": "bnum23_11",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Balak said to Balaam,"
+    },
+    {
+     "sp": "BK",
+     "text": "What have you done to me? I brought you here to curse my enemies, and behold, you have only blessed them!"
+    }
+   ]
+  },
+  {
+   "id": "bnum23_12",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Balaam replied,"
+    },
+    {
+     "sp": "BM",
+     "text": "Should I not speak exactly what the LORD puts in my mouth?"
+    }
+   ]
+  },
+  {
+   "id": "bnum23_19",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill?"
+    }
+   ]
+  },
+  {
+   "id": "bnum23_20",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "I have indeed received a command to bless; He has blessed, and I cannot change it."
+    }
+   ]
+  },
+  {
+   "id": "bnum23_21",
+   "ref": {
+    "book": "NUM",
+    "ch": 23,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "He considers no disaster for Jacob; He sees no trouble for Israel. The LORD their God is with them, and the shout of the King is among them."
+    }
+   ]
+  },
+  {
+   "id": "bnum24_01",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when Balaam saw that it pleased the LORD to bless Israel, he did not seek omens as on previous occasions, but he turned his face toward the wilderness."
+    }
+   ]
+  },
+  {
+   "id": "bnum24_02",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Balaam looked up and saw Israel encamped tribe by tribe, the Spirit of God came upon him,"
+    }
+   ]
+  },
+  {
+   "id": "bnum24_05",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "How lovely are your tents, O Jacob, your dwellings, O Israel!"
+    }
+   ]
+  },
+  {
+   "id": "bnum24_06",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "They spread out like palm groves, like gardens beside a stream, like aloes the LORD has planted, like cedars beside the waters."
+    }
+   ]
+  },
+  {
+   "id": "bnum24_09",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "He crouches, he lies down like a lion; like a lioness, who dares to rouse him? Blessed are those who bless you and cursed are those who curse you."
+    }
+   ]
+  },
+  {
+   "id": "bnum24_10",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Balak’s anger burned against Balaam, and he struck his hands together and said to Balaam,"
+    },
+    {
+     "sp": "BK",
+     "text": "I summoned you to curse my enemies, but behold, you have persisted in blessing them these three times."
+    }
+   ]
+  },
+  {
+   "id": "bnum24_11",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BK",
+     "text": "Therefore, flee at once to your home! I said I would reward you richly, but instead the LORD has denied your reward."
+    }
+   ]
+  },
+  {
+   "id": "bnum24_15",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Balaam lifted up an oracle, saying,"
+    },
+    {
+     "sp": "BM",
+     "text": "This is the prophecy of Balaam son of Beor, the prophecy of a man whose eyes are open,"
+    }
+   ]
+  },
+  {
+   "id": "bnum24_17",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BM",
+     "text": "I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth."
+    }
+   ]
+  },
+  {
+   "id": "bnum24_25",
+   "ref": {
+    "book": "NUM",
+    "ch": 24,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Balaam arose and returned to his homeland, and Balak also went on his way."
+    }
+   ]
+  },
+  {
+   "id": "bnum25_01",
+   "ref": {
+    "book": "NUM",
+    "ch": 25,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "While Israel was staying in Shittim, the men began to indulge in sexual immorality with the daughters of Moab,"
+    }
+   ]
+  },
+  {
+   "id": "bnum25_03",
+   "ref": {
+    "book": "NUM",
+    "ch": 25,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Israel joined in worshiping Baal of Peor, and the anger of the LORD burned against them."
+    }
+   ]
+  },
+  {
+   "id": "bnum25_06",
+   "ref": {
+    "book": "NUM",
+    "ch": 25,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Just then an Israelite man brought to his family a Midianite woman in the sight of Moses and the whole congregation of Israel while they were weeping at the entrance to the Tent of Meeting."
+    }
+   ]
+  },
+  {
+   "id": "bnum25_07",
+   "ref": {
+    "book": "NUM",
+    "ch": 25,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On seeing this, Phinehas son of Eleazar, the son of Aaron the priest, got up from the assembly, took a spear in his hand,"
+    }
+   ]
+  },
+  {
+   "id": "bnum25_08",
+   "ref": {
+    "book": "NUM",
+    "ch": 25,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "followed the Israelite into his tent, and drove the spear through both of them—through the Israelite and on through the belly of the woman. So the plague against the Israelites was halted,"
+    }
+   ]
+  },
+  {
+   "id": "bnum25_09",
+   "ref": {
+    "book": "NUM",
+    "ch": 25,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "but those who died in the plague numbered 24,000."
+    }
+   ]
+  },
+  {
+   "id": "bnum25_11",
+   "ref": {
+    "book": "NUM",
+    "ch": 25,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Phinehas son of Eleazar, the son of Aaron the priest, has turned My wrath away from the Israelites; for he was zealous for My sake among them, so that I did not consume the Israelites in My zeal."
+    }
+   ]
+  },
+  {
+   "id": "bnum26_01",
+   "ref": {
+    "book": "NUM",
+    "ch": 26,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After the plague had ended, the LORD said to Moses and Eleazar son of Aaron the priest,"
+    }
+   ]
+  },
+  {
+   "id": "bnum26_02",
+   "ref": {
+    "book": "NUM",
+    "ch": 26,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Take a census of the whole congregation of Israel by the houses of their fathers—all those twenty years of age or older who can serve in the army of Israel."
+    }
+   ]
+  },
+  {
+   "id": "bnum26_51",
+   "ref": {
+    "book": "NUM",
+    "ch": 26,
+    "v": [
+     51,
+     51
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "These men of Israel numbered 601,730 in all."
+    }
+   ]
+  },
+  {
+   "id": "bnum26_64",
+   "ref": {
+    "book": "NUM",
+    "ch": 26,
+    "v": [
+     64,
+     64
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Among all these, however, there was not one who had been numbered by Moses and Aaron the priest when they counted the Israelites in the Wilderness of Sinai."
+    }
+   ]
+  },
+  {
+   "id": "bnum26_65",
+   "ref": {
+    "book": "NUM",
+    "ch": 26,
+    "v": [
+     65,
+     65
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "For the LORD had told them that they would surely die in the wilderness. Not one was left except Caleb son of Jephunneh and Joshua son of Nun."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-BALAAM",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BALAAM}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-BALAK",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BALAK}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-PHINEHAS-ELEAZAR",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {PHINEHAS}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long line of {HEBREWS}, with bundles, donkeys and children, drags itself through a burning, stony desert valley between bare red mountains, tired and sullen. {NOSMILE}. Wide view from the side."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands on the left and listens with a grave face, while an angry crowd of {HEBREWS}, on the right shout at him; one man holds out a clay bowl of tiny white flakes in disgust. {CAMPBG}. Medium-wide view."
+  },
+  {
+   "id": "A05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a woman's hand lets tiny white flakes, as fine as frost, fall back from her palm into a plain clay bowl. {HANDS}: exactly one hand. {PLAINBG}."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of bare, stony ground between tent ropes: exactly three {SNAKE}, glide out from under stones in the hot light. {NOPEOPLE}."
+  },
+  {
+   "id": "A06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {CAMP}, {HEBREWS}, flee and lift their children up from the ground; in front a young man sits on the ground and holds his ankle in pain, his wife beside him; a brown viper creeps away. {NOBLOOD}. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Five grey-bearded elders of Israel in plain wool robes, have fallen on their knees before {MOSES}, and stretch out their hands to him, ashamed. Exactly six men. {CAMPBG}. Medium-wide view."
+  },
+  {
+   "id": "A07b",
+   "tag": "T",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, kneels alone before a wide desert sky at evening, his face lifted, his hands open. {ONE}. {NOHALO}. {PLAINBG}. Medium view."
+  },
+  {
+   "id": "A08a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a craftsman's strong hands with a stone hammer shape a long snake of glowing red-hot bronze on a flat stone, sparks and smoke. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "A09a",
+   "tag": "T",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands on a low rise and holds up {BSNAKE}, high above {CAMP}; the bronze flashes in the sun. {ONE} in front. {NOHALO}. Wide view from below."
+  },
+  {
+   "id": "A09b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a sick young woman of about thirty with grey lips in a dull-red dress, whose head her husband holds up in his arm: she opens her eyes and looks up to the right, and the colour comes back into her face. {TWO}. {CAMPBG}."
+  },
+  {
+   "id": "A09c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind and below: a crowd of sick and well {HEBREWS}, sitting and lying on the ground, all look up at {BSNAKE}, which stands against a bright sky. Wide view."
+  },
+  {
+   "id": "A21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two Israelite messengers in dusty cream tunics with walking staffs stand before a heavy, black-bearded Amorite king in a dark-blue robe on a plain stone seat; four {AMOR}, behind him. Exactly seven men. A plain tan stone wall behind. Medium-wide view."
+  },
+  {
+   "id": "A22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A straight, stony road runs between green vineyards, ripe grain fields and a stone well through a wide, high plain. Clear morning light. Wide view."
+  },
+  {
+   "id": "A23a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{AMOR}, in great number march out over a dry plain in dense rows, their spears upright, led by a heavy, black-bearded king in a dark-blue robe. No horses, no chariots. {NOWRITE}, no banners. Wide view."
+  },
+  {
+   "id": "A24a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ISW}, stand as victors at evening on the flat roofs and in the open gateway of a plain, tan stone hill town and look out over a wide land between two river gorges. {NOBLOOD}. No dead. Wide view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{TRIBES}, on {PLAINM}, in evening light. Very wide view from a height."
+  },
+  {
+   "id": "B02a",
+   "tag": "I",
+   "refs": [
+    "BALAK"
+   ],
+   "prompt": "A dusty, breathless Moabite scout kneels before {BALAK}, in a bare stone hall and points behind him with a stretched-out arm; the king has started up from his seat. {TWO}. Medium view."
+  },
+  {
+   "id": "B03a",
+   "tag": "T",
+   "refs": [
+    "BALAK"
+   ],
+   "prompt": "{BALAK}, stands on a high rocky edge with three {PRINCES}, and stares down in fear at a plain full of tents. Exactly four men. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a big brown ox licks up fresh green grass in a meadow with its long tongue, the earth behind it bare. {NOPEOPLE}."
+  },
+  {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [
+    "BALAK"
+   ],
+   "prompt": "{BALAK}, sits on a plain wooden seat in a bare stone hall and speaks urgently, leaning forward, to four {PRINCES}, who stand before him. Exactly five men. Medium view."
+  },
+  {
+   "id": "B06a",
+   "tag": "I",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Seen faintly as in a rumour, with soft, hazy edges: {BALAAM}, stands on a rock with both arms stretched out over a crowd that lies on its knees before him in fear and hope. {NOHALO}, no magic light. Wide view."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Before a mud-brick house by a broad, slow, brown river lined with date palms, {BALAAM}, stands in the doorway, and four {PRINCES}, dusty from the road, bow and hold out small leather bags to him. Exactly five men. Medium-wide view."
+  },
+  {
+   "id": "B08a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Night. {BALAAM}, lies awake on a mat in a dark room and lifts himself on one elbow; a soft, white-golden brightness falls on him from the upper left, outside the picture. {ONE}. {FORMLESS}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B12a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Close view of {BALAAM}, sitting upright on his mat at night, listening with wide eyes to a voice, one hand on his breast, a soft, white-golden brightness on his face from the upper left. {ONE}. {FORMLESS}. {NOHALO}."
+  },
+  {
+   "id": "B13a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Early morning: {BALAAM}, stands in his doorway and sends four {PRINCES}, away with a lifted, open hand; they turn to their donkeys, displeased. Exactly five men. Medium-wide view."
+  },
+  {
+   "id": "B15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long, splendid train of {PRINCES}, more than fifteen, rides on donkeys along a river road under date palms, with gifts in chests and rolled carpets. Wide view."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{BALAAM}, on the left, looks with a side glance at an open chest full of silver and gold cups, which two {PRINCES}, on the right hold out to him, and lifts both hands in refusal. {THREE}: three men. A mud-brick wall behind. Medium view."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Close view of the face of {BALAAM}, at night, lit softly from the upper left, his eyes open, listening with greed and fear. {ONE}. {NOHALO}. Dark background."
+  },
+  {
+   "id": "C21a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Morning: {BALAAM}, rides on {DONKEY}, along a country road between green fields, {SERV}, walk behind him; far ahead, small, ride the princes. {THREE} in front: three men. Seen from the side. Wide view."
+  },
+  {
+   "id": "C22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ANGELS1}, stands in the middle of a dusty country road between green fields, facing us, terrible and still. {ONE}. Medium-wide view."
+  },
+  {
+   "id": "C23a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{DONKEY}, with {BALAAM}, on her back, has turned off the road into a green field and runs with wide, frightened eyes; Balaam pulls at the halter and lifts his plain wooden staff. {ONE}. Seen from the side. Medium-wide view."
+  },
+  {
+   "id": "C24a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {VINE}, {ANGELS1}, stands and bars the way. {ONE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C25a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "In {VINE}, {DONKEY}, presses herself with her whole side against the stone wall on the right and crushes the foot of {BALAAM}, who sits on her back and cries out in pain. {ONE}. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "C26a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ANGELS1}, stands in a deep, narrow cleft between two high walls of rock, just as wide as he is, and fills the way. {ONE}. Seen from the front. Medium-wide view."
+  },
+  {
+   "id": "C27a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "In a narrow rock pass {DONKEY}, has lain down on the ground with folded legs; {BALAAM}, stands over her, red with rage, his staff lifted high in his fist. {ONE}. Medium view."
+  },
+  {
+   "id": "C28a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the head of {DONKEY}, lying on the ground, looking up with large, dark, wise, sad eyes, her mouth a little open. {NOPEOPLE}. Rock behind."
+  },
+  {
+   "id": "C29a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{BALAAM}, bends down on the right, furious, and shouts at {DONKEY}, who lies on the ground on the left and looks up at him. {ONE}. A rock wall behind. Medium view."
+  },
+  {
+   "id": "C30a",
+   "tag": "I",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "A memory in warm evening light: {BALAAM}, some years younger, his hair and beard still black, sits at ease on {DONKEY}, who carries him patiently over a stony ford. {ONE}. Medium-wide view."
+  },
+  {
+   "id": "C30b",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Close view of {BALAAM}, at a loss, his anger gone, looking down at someone low on the left. {ONE}. A rock wall behind."
+  },
+  {
+   "id": "C31a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{BALAAM}, has turned his head and stares, white with terror, his staff falling from his hand, at a clear, cold light that falls on him from the left, from outside the picture. {ONE}. {DONKEY}, lies behind him. A rock wall behind. Medium view."
+  },
+  {
+   "id": "C31b",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "In a narrow rock pass {BALAAM}, lies face down on the ground on the right, his arms stretched out, before {ANGELS1}, on the left. {TWO}. {DONKEY}, stands behind him. Wide view."
+  },
+  {
+   "id": "C32a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {ANGELS1}, speaking severely and looking down to the right. {ONE}. A rock wall behind."
+  },
+  {
+   "id": "C33a",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Close view: the hand of a man in a wide white sleeve rests gently on the forehead of {DONKEY}, who has closed her eyes. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "C34a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{BALAAM}, on his knees, his face grey with dust and fear, lifts both hands and speaks to someone who stands over him on the left, outside the picture. {ONE}. A rock wall behind. Medium view."
+  },
+  {
+   "id": "C35a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{BALAAM}, rides on, bent and silent, on {DONKEY}, toward a far train of riders in the evening light, {SERV}, behind him. {THREE}: three men. Seen from behind. Wide view."
+  },
+  {
+   "id": "D41a",
+   "tag": "T",
+   "refs": [
+    "BALAK",
+    "BALAAM"
+   ],
+   "prompt": "Sunrise: {BALAK}, leads {BALAAM}, by the arm up the last steps of a rocky height and points with an outstretched arm down at a wide plain, on which many tents stand far away. {TWO}. Wide view."
+  },
+  {
+   "id": "D01a",
+   "tag": "T",
+   "refs": [
+    "BALAK",
+    "BALAAM"
+   ],
+   "prompt": "{HEIGHT} stand {ALTARS}; beside them, small, {BALAK}, and {BALAAM}. {TWO}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "D02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HEIGHT} men of Moab lead seven brown bulls and seven white rams on ropes in one long row toward stone altars. Wide view."
+  },
+  {
+   "id": "D07a",
+   "tag": "T",
+   "refs": [
+    "BALAAM",
+    "BALAK"
+   ],
+   "prompt": "{BALAAM}, stands at the edge of a height with lifted head and one lifted hand and speaks as if against his will; behind him {BALAK}, waits, full of tense hope. {TWO}. {ROCKB}. Medium view."
+  },
+  {
+   "id": "D07b",
+   "tag": "T",
+   "refs": [
+    "BALAK"
+   ],
+   "prompt": "Close view of {BALAK}, listening with a greedy, expectant smile that is just going out. {ONE}. {ROCKB}."
+  },
+  {
+   "id": "D08a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Close view of {BALAAM}, speaking, surprised at his own words, his pale eyes wide. {ONE}. {ROCKB}."
+  },
+  {
+   "id": "D09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{TRIBES}, seen far down between two rocky cliffs in clear morning light. {NOPEOPLE} near us. Very wide view."
+  },
+  {
+   "id": "D09b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the camp of Israel at morning {HEBREWS}, go quietly about their work between long rows of low cream and brown tents, and far above them on a cliff at the horizon stand, tiny, a few men, unnoticed. Wide view."
+  },
+  {
+   "id": "D10a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a man's open hand lets fine, golden dust run through its fingers in the wind, endless grains. {HANDS}: exactly one hand. A wide plain behind, out of focus."
+  },
+  {
+   "id": "D11a",
+   "tag": "T",
+   "refs": [
+    "BALAK",
+    "BALAAM"
+   ],
+   "prompt": "{BALAK}, on the left, has seized {BALAAM}, on the right, by the shawl and speaks to him, beside himself with anger. {TWO}. {ROCKB}. Medium-close view."
+  },
+  {
+   "id": "D12a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Close view of {BALAAM}, lifting his shoulders and both open hands helplessly. {ONE}. {ROCKB}."
+  },
+  {
+   "id": "E19a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{HEIGHT}, {BALAAM}, stands small before an immense sky with great, bright clouds, his face and hands lifted. {ONE}. {FORMLESS}. {NOHALO}. Very wide view from below."
+  },
+  {
+   "id": "E20a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Close view of {BALAAM}, shaking his head, both open hands lifted before him as if he held something he cannot change. {ONE}. {ROCKB}."
+  },
+  {
+   "id": "E21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night over {TRIBES}; over the one brown tent in the middle stands a tall, calm pillar of soft golden fire that lights the whole camp. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "E01a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "{BALAAM}, has turned his back on the smoking stone altars and on the men of Moab and looks out toward the wilderness, his arms hanging down. {ONE} in front. {HEIGHT}. Medium-wide view."
+  },
+  {
+   "id": "E02a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Close view of {BALAAM}, his face lifted and quite changed, his eyes wide open and clear, a soft, warm light on it from the upper left. {ONE}. {FORMLESS}. {NOHALO}. {ROCKB}."
+  },
+  {
+   "id": "E05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Morning in the camp of Israel, seen from near: rows of low cream and brown tents in the green plain, {HEBREWS}, at their doors, children playing between the tents, a woman pours water from a jar. Wide view."
+  },
+  {
+   "id": "E06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Tall, green palm groves and gardens along a wide, clear stream, and behind them mighty dark cedars. Golden morning light. Wide view."
+  },
+  {
+   "id": "E09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A great, golden lion lies at rest on a rock in the evening light, his head lifted, beside him a lioness; both look at us calmly. Exactly two animals. {NOPEOPLE}. Medium view."
+  },
+  {
+   "id": "E10a",
+   "tag": "T",
+   "refs": [
+    "BALAK",
+    "BALAAM"
+   ],
+   "prompt": "{BALAK}, strikes his two hands together in burning anger and shouts at {BALAAM}, who stands on the right quite calm. {TWO}. {ROCKB}. Medium view."
+  },
+  {
+   "id": "E11a",
+   "tag": "T",
+   "refs": [
+    "BALAK",
+    "BALAAM"
+   ],
+   "prompt": "{BALAK}, on the left, points with a hard, outstretched arm into the distance and sends {BALAAM}, on the right, away; at his feet a closed chest of silver, which a servant carries off. {THREE}: three men. {ROCKB}. Medium-wide view."
+  },
+  {
+   "id": "E15a",
+   "tag": "T",
+   "refs": [
+    "BALAAM"
+   ],
+   "prompt": "Dusk. {BALAAM}, stands alone at the edge of the height, one hand stretched out into the distance, his eyes on something far away. {ONE}. Dark blue sky. {NOHALO}. Medium-wide view, from the side."
+  },
+  {
+   "id": "E17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. One single, clear, bright star stands in a deep-blue night sky over the dark hills beyond the Jordan. Only one star in the whole sky, a small point without rays. Very wide view."
+  },
+  {
+   "id": "E17b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as something far away in time, with soft, hazy edges: close view of one strong hand that holds upright one plain, straight royal sceptre of gold before a dark-blue sky. {HANDS}: exactly one hand. {NOWRITE}."
+  },
+  {
+   "id": "E25b",
+   "tag": "T",
+   "refs": [
+    "BALAAM",
+    "BALAK"
+   ],
+   "prompt": "Two roads part on the bare height at evening: {BALAAM}, on {DONKEY}, rides away to the left, and {BALAK}, with his princes walks away to the right; between them the stone altars smoke. Wide view."
+  },
+  {
+   "id": "F01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At the edge of {CAMP}, at evening, young Israelite men follow laughing Moabite women in long, colourful dresses with garlands, who lead them by the hand toward the lights of a feast on a hill. Everyone is fully dressed. Wide view."
+  },
+  {
+   "id": "F03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night: before a tall, rough, blank standing stone on a hill, lit by torches, {MEN}, and people of Moab bow down to the ground with food and cups before them. {NOWRITE}: the stone is blank. Wide view."
+  },
+  {
+   "id": "F06a",
+   "tag": "T",
+   "refs": [
+    "MOSES",
+    "ELEAZAR_H"
+   ],
+   "prompt": "Before {TENTM}, {MOSES}, {ELEAZAR_H}, and many {HEBREWS}, sit on the ground and weep, their faces in their hands. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "F06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In front, seen from behind, a proud Israelite man in a fine cream robe leads a Midianite woman in a long crimson dress and veil by the hand past weeping people, who lift their heads, horrified. {CAMPBG}. Medium-wide view."
+  },
+  {
+   "id": "F07a",
+   "tag": "T",
+   "refs": [
+    "PHINEHAS"
+   ],
+   "prompt": "{PHINEHAS}, has stood up among the seated, weeping people, his face burning with zeal, and takes in his hand one plain spear that leans at a tent pole. {CAMPBG}. Medium view."
+  },
+  {
+   "id": "F08a",
+   "tag": "T",
+   "refs": [
+    "PHINEHAS"
+   ],
+   "prompt": "Seen from outside at dusk: {PHINEHAS}, the spear in his hand, seen from behind, goes in through the dark opening of a single brown tent. {ONE}. No one else is seen. Medium-wide view."
+  },
+  {
+   "id": "F08b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: one plain bronze-headed spear lies on the trodden earth before the closed door flap of a brown tent in cold, grey light. {NOPEOPLE}. {NOBLOOD}."
+  },
+  {
+   "id": "F09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Grey morning on the plain beside the camp: long rows of low, fresh earth graves without number, and among them mourning {HEBREWS}, with covered heads. No bodies. {NOWRITE}, no crosses. Very wide view."
+  },
+  {
+   "id": "F11a",
+   "tag": "T",
+   "refs": [
+    "PHINEHAS",
+    "MOSES"
+   ],
+   "prompt": "{PHINEHAS}, kneels with lowered head before {TENTM}, his empty hands open on his knees, in a soft, white-golden brightness from the upper left; {MOSES}, stands behind him, one hand lifted in blessing. {TWO}. {FORMLESS}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "G01a",
+   "tag": "T",
+   "refs": [
+    "MOSES",
+    "ELEAZAR_H"
+   ],
+   "prompt": "{MOSES}, and {ELEAZAR_H}, stand side by side before {TENTM}, and speak to a half circle of twelve {LEADERS}. {CAMPBG}. Wide view."
+  },
+  {
+   "id": "G02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Long, straight rows of young {MEN}, stand on a green plain before low tents, and {LEADERS}, go along the rows and count them with outstretched hands. Wide view."
+  },
+  {
+   "id": "G02b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: an old man's hand lays one small pebble after another into a big, almost full clay bowl of pebbles. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "G51a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An immense multitude of young {MEN}, stands shoulder to shoulder, tribe by tribe, on {PLAINM}, to the horizon, in golden evening light. {NOWRITE}, no banners. Very wide view from a height."
+  },
+  {
+   "id": "G64b",
+   "tag": "I",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Close view of {MOSES}, very grave, looking over endless rows of young faces and searching for the old ones, who are not there. {ONE}. {CAMPBG}."
+  },
+  {
+   "id": "G64a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A wide, silent, empty desert at dusk: countless small, low heaps of stones, old graves, half buried by sand, to the horizon. {NOWRITE}, no crosses. Very wide view."
+  },
+  {
+   "id": "G65a",
+   "tag": "T",
+   "refs": [
+    "CALEB",
+    "JOSHUA"
+   ],
+   "prompt": "Two men who have grown older stand side by side on a hill and look across the Jordan to the green hills of Canaan in the first light: {CALEB}, his hair and beard now streaked with grey, and {JOSHUA}, his hair and beard now streaked with grey. {TWO}. Medium view."
+  },
+  {
+   "id": "G65b",
+   "tag": "I",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Close view of {MOSES}, looking after the two men on the hill with love and longing, the evening light on his face. {ONE}. {NOHALO}. {PLAINBG}."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly and heavily on in the direction they already face. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man with the bowl speaks angrily; Moses stands still with closed lips. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05b",
+   "from": "A05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The last flakes fall into the bowl; the hand stays open and still. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three snakes glide a hand's breadth on over the stones; none leaves the picture and no other comes. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man holds his ankle and breathes hard; his wife holds his shoulders. The others stand still in fright. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The foremost elder speaks, his hands stretched out; Moses looks down at them. Nobody smiles and no teeth show. Exactly six people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07b",
+   "from": "A07b",
+   "duration": 6,
+   "prompt": "Animate this painting. He prays quietly, his lips barely moving, his hands still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hammer rests on the bronze; the metal glows quietly. No new hand appears. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the pole upright with both hands and stands still. The bronze snake does not move. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09b",
+   "from": "A09b",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks up to the right and breathes more deeply; her husband looks at her with rising hope. Their lips stay closed. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09c",
+   "from": "A09c",
+   "duration": 6,
+   "prompt": "Animate this painting. The people look up; two of them slowly raise themselves on their elbows. The bronze snake on the pole does not move. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21a",
+   "from": "A21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The foremost messenger speaks with an open hand; the king listens coldly with closed lips. Exactly seven people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The rows march slowly on in the direction they already face, their spears upright. No dust cloud. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24a",
+   "from": "A24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand still and look out over the land. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. Thin smoke of a few cooking fires stands quietly over the tents. Nothing else moves. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The scout speaks breathlessly; the king stands and grips the arm of his seat, his lips closed. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king's hand closes round the edge of the rock; the others stand still and look down. Nobody smiles and no teeth show. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ox slowly tears off a mouthful of grass and chews. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the king speaks, one hand on his knee; the four others listen with closed lips. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands with outstretched arms; the people kneel still. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four hold the bags out and wait; the man in the doorway looks at the bags and does not take them. Nobody smiles and no teeth show. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his head and listens, his lips closed. The brightness stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens, quite still, and his eyes sink. The brightness stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. Balaam speaks and holds his hand lifted; the others stand still. Nobody smiles and no teeth show. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The riders move slowly on in the direction they already face. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks and holds his hands lifted; his eyes stay on the open chest. Nobody touches the silver. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens, quite still, his lips closed. The light stays exactly as it is painted. Eyes stay natural and do not glow. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C21a",
+   "from": "C21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The donkey walks slowly on in the direction it already faces; the two servants walk behind. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C22a",
+   "from": "C22a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still; the sword stays upright and does not move. The robe hangs still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C23a",
+   "from": "C23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The donkey takes two quick steps into the field; the rider holds the staff lifted and does not strike. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24a",
+   "from": "C24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still in the lane; the sword stays upright. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C25a",
+   "from": "C25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The donkey presses against the wall and trembles; the rider holds his leg with both hands. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C26a",
+   "from": "C26a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still and fills the narrow way; the sword stays upright. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27a",
+   "from": "C27a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands over her with lifted staff, shaking with rage; the staff stays lifted and does not come down. The donkey lies still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C28a",
+   "from": "C28a",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks up and moves her lips a little; her ears turn slowly. She stays an ordinary donkey. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29a",
+   "from": "C29a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks angrily, one fist at his side; the donkey looks up at him, quite still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30a",
+   "from": "C30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The donkey sets one careful step in the shallow water in the direction she already faces; the rider sits at ease. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30b",
+   "from": "C30b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks one single, short word and lowers his eyes. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31a",
+   "from": "C31a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands frozen and stares to the left; his mouth opens a very little. The light stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31b",
+   "from": "C31b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the ground does not move; the angel stands still, the sword upright. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C32a",
+   "from": "C32a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly and severely, his lips barely parted. The sword stays still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33a",
+   "from": "C33a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand rests on the donkey's forehead; she breathes quietly. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C34a",
+   "from": "C34a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks low and fearful, his hands lifted and still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C35a",
+   "from": "C35a",
+   "duration": 6,
+   "prompt": "Animate this painting. They go slowly on, away from us, seen from behind. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D41a",
+   "from": "D41a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds his arm stretched out and speaks; the other looks down at the plain. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D01a",
+   "from": "D01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The seven small fires burn quietly; the two men stand still. Exactly seven altars. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D02a",
+   "from": "D02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men and the animals walk slowly on in the direction they already face. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D07a",
+   "from": "D07a",
+   "duration": 6,
+   "prompt": "Animate this painting. Balaam speaks loudly and solemnly, his hand still; the king behind him listens with closed lips. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D07b",
+   "from": "D07b",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens; his face slowly grows dark. His lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D08a",
+   "from": "D08a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly; his lips barely part. His head stays as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D09b",
+   "from": "D09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people in front go on with their work on their places. The tiny men on the cliff stand still. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D10a",
+   "from": "D10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The fine dust runs quietly from the hand and drifts away to the right. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D11a",
+   "from": "D11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks angrily and holds the shawl fast; the other stands still with closed lips. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D12a",
+   "from": "D12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly, his hands open and still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E19a",
+   "from": "E19a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands with lifted hands and speaks. The sky is a still painting. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E20a",
+   "from": "E20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks gravely, his hands still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E21a",
+   "from": "E21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The pillar of soft fire stands quite still and lights the tents. Nothing else moves. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E01a",
+   "from": "E01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks out into the distance; his shawl hangs still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E02a",
+   "from": "E02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks into the distance and breathes in deeply. The light stays exactly as it is painted. Eyes stay natural and do not glow. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E05a",
+   "from": "E05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The children play; the woman pours water into a bowl. Everyone stays on his place. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E06a",
+   "from": "E06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The water flows quietly; the palm leaves stir a little. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E09a",
+   "from": "E09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The lion breathes and slowly turns his head a very little; the lioness lies still. Their mouths stay closed. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E10a",
+   "from": "E10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds his hands pressed together and speaks in rage; the other stands still with closed lips. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E11a",
+   "from": "E11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds his arm stretched out and speaks; Balaam looks after the chest. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E15a",
+   "from": "E15a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly, his hand stretched out and still. The sky does not change. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E25b",
+   "from": "E25b",
+   "duration": 6,
+   "prompt": "Animate this painting. Both go slowly on in the directions they already face; the distance between them grows. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F01a",
+   "from": "F01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly on toward the hill in the direction they already face. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F03a",
+   "from": "F03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stay bowed to the ground; the torches burn quietly. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F06a",
+   "from": "F06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people weep quietly, their heads bowed; Moses sits still with his hand before his eyes. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F06b",
+   "from": "F06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two walk slowly on, seen from behind; the weeping people look after them. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F07a",
+   "from": "F07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He closes his hand round the spear and stands upright; the people round him sit still. The spear stays upright. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F08a",
+   "from": "F08a",
+   "duration": 6,
+   "prompt": "Animate this painting. He takes one step toward the dark opening and stands, seen from behind. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F11a",
+   "from": "F11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man kneels still; Moses speaks quietly, his hand still. The brightness stays exactly as it is painted. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G01a",
+   "from": "G01a",
+   "duration": 6,
+   "prompt": "Animate this painting. Moses speaks with one lifted hand; all the others stand still and listen. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G02a",
+   "from": "G02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young men stand still in their rows; one leader slowly points from one man to the next. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G02b",
+   "from": "G02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand lays one pebble into the bowl and rests on its edge. No person appears. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G64b",
+   "from": "G64b",
+   "duration": 6,
+   "prompt": "Animate this painting. He slowly moves his eyes along the row. His lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G65a",
+   "from": "G65a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two stand still and look across the river; one lays his hand on the other's shoulder and keeps it there. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G65b",
+   "from": "G65b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks into the distance and breathes slowly. His lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Donkey and the Star",
+ "card_notes": [
+  "Every spoken word is Scripture: selected verses of Numbers 21 to 26.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: selected whole verses of Numbers 21-26, one beat per verse, cut from the BSB by program: 21:4-9, 21:21-24, 22:1-8, 22:12-13, 22:15, 22:18, 22:20-35, 22:41, 23:1-2, 23:7-12, 23:19-21, 24:1-2, 24:5-6, 24:9-11, 24:15, 24:17, 24:25, 25:1, 25:3, 25:6-9, 25:11, 26:1-2, 26:51, 26:64-65. Left out: the war with Arad and with Og, the well and the Song of Heshbon, Balak's second and third places, the rest of the oracles, the executions of 25:4-5, the clan lists of chapter 26.",
+  "Speakers: N narrator; G the LORD; MO Moses; PE the people; ME the messengers to Sihon; BK Balak; PR his princes; BM Balaam; DO the donkey; AN the angel of the LORD.",
+  "Still ids: A = chapter 21, B = 22:1-20, C = 22:21-35, D = 22:41 to 23:12, E = 23:19 to 24:25, F = 25, G = 26, then verse and letter; clips V-<still id>. Tags: T from the text, I inferred, D dramatized (Lite clips).",
+  "21:9 the snake is on a plain pole without a crossbeam. 22:23 the angel of the LORD is painted as a man with a drawn sword, because the text says he stood there with a sword; no wings are named, so none are shown. 22:28 the donkey stays an ordinary donkey. Whether Balaam knew the LORD or only used His name is not decided.",
+  "24:17 the star and the sceptre are painted as a star and a sceptre and not explained. 25:1-3 the immorality is only spoken; everyone is dressed. 25:8 the killing is not shown: Phinehas goes into the tent. 25:9 graves, no bodies. 26:65 Joshua and Caleb are the sheets of s03e05c, greyer by forty years.",
+  "23:19 to 23:21 and other verses out of the middle of an oracle keep their speaker although the opening quotation mark stands in a verse that is left out."
+ ]
+}
