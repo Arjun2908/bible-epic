@@ -53,7 +53,7 @@ SP.update({('LUK', 17, 13): 'LE', ('MAT', 19, 16): 'RY', ('MAT', 19, 18): ['RY',
 _v = bsb.verse      # the parable of Luke 16:19-31 stands inside a speech whose opening quotation mark is in an unlisted verse: open it here (the mark itself is never spoken)
 bsb.verse = lambda b, c, v: ('“' if (b, c, v) == ('LUK', 16, 19) else '') + _v(b, c, v)
 beats([('LUK', 16, 19, 31), ('LUK', 17, 11, 19), ('LUK', 18, 9, 17), ('MAT', 19, 16, 26), ('MAT', 20, 1, 16)], SP)
-def P(i, prompt, tag='I'): S(i, prompt, '', tag); author._clips.pop()       # a picture without a clip
+def P(i, prompt, tag='I'): S(i, prompt, '', tag)       # a picture without a clip
 REST = " Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted."
 def K(i, prompt, motion, tag='T', dur=6): S(i, prompt, motion + REST, tag, dur)
 F = " His lips barely part: his mouth never opens wide and no teeth show."
