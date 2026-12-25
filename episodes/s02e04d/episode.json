@@ -64,7 +64,6 @@
   "HANDS": "Only hands and forearms are in the frame, no faces",
   "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
   "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
-  "EGYPT": "the land of Egypt: a broad, slow, blue-green river fringed with papyrus reeds and date palms, with bright green fields on both banks and tawny desert cliffs beyond; no pyramids, no sphinx, no obelisks",
   "GUARDS": "Egyptian guards, clean-shaven men with reddish-brown skin and short black hair, in knee-length belted white linen tunics with short sleeves that cover the chest, and brown leather belts",
   "SILOS": "a walled granary yard with a row of tall, round, beehive-shaped grain bins of whitewashed mud brick, each with a small square hatch near its domed top reached by a mud-brick stair",
   "STORE": "inside a long, dim storehouse with thick mud-brick walls and a roof of palm logs, lit by daylight from the open door",
@@ -87,7 +86,8 @@
   "SBAG": "a small tied leather bag of silver",
   "MEMORY": "Painted as a memory: soft, dim and amber, the edges of the picture lost in darkness",
   "FEW": "Exactly four men in the picture, no one else",
-  "ONLYJ": "Joseph is the only one without a beard and the only one in white linen and gold"
+  "ONLYJ": "Joseph is the only one without a beard and the only one in white linen and gold",
+  "EGYPTDRY": "the valley of the Nile in a famine: a shrunken, slow brown river between wide banks of cracked mud, a few dusty date palms, bare brown fields where nothing grows, and tawny desert cliffs beyond; no green fields, no pyramids, no sphinx, no obelisks"
  },
  "voices": {
   "J": "am_michael -1",
@@ -932,7 +932,7 @@
    "verses": "42:2",
    "tag": "I",
    "refs": [],
-   "prompt": "{EMPTY}. A distant view of {EGYPT}, seen across a dry desert from the top of a rocky ridge, a far green ribbon beneath a hazy sky. Wide view."
+   "prompt": "{EMPTY}. A distant view from the top of a rocky desert ridge of {EGYPTDRY}. On the near bank stands {SILOS}, small and white in the distance. Wide view."
   },
   {
    "id": "A03a",
@@ -981,7 +981,7 @@
    "verses": "42:5",
    "tag": "T",
    "refs": [],
-   "prompt": "On a dusty desert road {NATIONS}, stream toward a distant green valley with date palms, many small groups of travellers one behind another, seen from behind. Among them are some {BRO}. No pyramids, no city. Wide view."
+   "prompt": "On a dusty desert road {NATIONS}, travel toward {EGYPTDRY}, many small groups of travellers one behind another, seen from behind. Among them are some {BRO}. No city. Wide view."
   },
   {
    "id": "A05b",
@@ -1089,7 +1089,7 @@
    "verses": "42:9",
    "tag": "T",
    "refs": [],
-   "prompt": "{MEMORY}. In a deep blue-violet night sky over dark empty hills hang a pale round sun, a thin crescent moon and exactly eleven bright stars, set low and bending downward in an arc: eleven stars in all and no more. No other stars, no people. Wide view."
+   "prompt": "The whole picture is only a deep blue-violet night sky painted as a dream, with nothing below it: no ground, no hills, no people, no tents, no fire. At the top left hangs a pale round sun and at the top right a thin crescent moon. Below them are eleven large bright stars in two level rows and no more: exactly six stars in the upper row and exactly five stars in the lower row, evenly spaced, each clearly separate. The rest of the sky is plain and dark without any other star."
   },
   {
    "id": "A09c",
@@ -1137,7 +1137,7 @@
    "verses": "42:12",
    "tag": "D",
    "refs": [],
-   "prompt": "{EMPTY}. Seen from a dry ridge: {SILOS}, standing unguarded at the edge of a green river valley with date palms. No pyramids, no city walls. Wide view."
+   "prompt": "{EMPTY}. Seen from a dry ridge: {SILOS}, standing unguarded beside {EGYPTDRY}. No city walls. Wide view."
   },
   {
    "id": "A13a",
@@ -1434,7 +1434,7 @@
    "verses": "42:25",
    "tag": "T",
    "refs": [],
-   "prompt": "{HANDS}: an Egyptian servant's reddish-brown hands push {SBAG}, down into the golden wheat at the open mouth of a coarse brown sack. Only one leather bag. Close view."
+   "prompt": "{HANDS}: an Egyptian servant's reddish-brown hands push one small bag of plain dull brown leather, tied shut with a cord, down into loose threshed wheat kernels at the open mouth of a coarse brown sack. The sack is full of smooth loose golden kernels only: no ears, no stalks and no straw. The bag is closed and no silver is seen. Close view."
   },
   {
    "id": "A25d",
@@ -1457,7 +1457,7 @@
    "verses": "42:26",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen from behind, a line of {BRO}, and grey donkeys loaded with full brown sacks walk away from us along a desert road, leaving the green river valley and its palms behind at the right. No camels, no pyramids. Wide view."
+   "prompt": "Seen from behind, a line of {BRO}, and grey donkeys loaded with full brown sacks walk away from us along a desert road. Low down at the right lies {EGYPTDRY}. No camels. Wide view."
   },
   {
    "id": "A26c",
@@ -1494,7 +1494,7 @@
    "verses": "42:28",
    "tag": "T",
    "refs": [],
-   "prompt": "{LODGE}. One of the {BRO}, a man in an ochre tunic, holds up {SBAG}, in his raised hand and calls out to three others, who turn toward him in alarm. {FEW}. Medium view."
+   "prompt": "{LODGE}. One of the {BRO}, a man in an ochre tunic, holds up in his raised hand one small bag of plain dull brown leather and calls out to three others, who turn toward him in alarm. The bag is dark brown leather, not white and not shiny. {FEW}. Medium view."
   },
   {
    "id": "A28b",
@@ -1596,7 +1596,7 @@
    "verses": "42:34",
    "tag": "I",
    "refs": [],
-   "prompt": "{EMPTY}. A long empty desert road winds away between dry hills toward a far green valley under evening light. Wide view."
+   "prompt": "{EMPTY}. A long empty desert road winds away between dry hills toward {EGYPTDRY}, far off under evening light. Wide view."
   },
   {
    "id": "A35a",
@@ -1610,7 +1610,7 @@
    "verses": "42:35",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view from above: on a spread cloth covered with golden wheat lie several small tied leather bags, one fallen open and showing {SILVER}. No people, no hands."
+   "prompt": "Close view from above: on a spread plain cream cloth covered with loose threshed golden wheat kernels lie several small bags of plain dull brown leather tied with cords, one of them fallen open and showing {SILVER}. Loose kernels only: no ears, no stalks and no straw. No people, no hands."
   },
   {
    "id": "A35c",
@@ -1740,7 +1740,7 @@
    "id": "V-A02c",
    "from": "A02c",
    "duration": 6,
-   "prompt": "Animate this painting. Faint haze drifts over the far green valley. The river stays calm and flat. No smoke, no clouds form. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. Faint haze drifts over the far valley. The river stays calm and flat. No smoke, no clouds form. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A03a",
@@ -1890,7 +1890,7 @@
    "id": "V-A12b",
    "from": "A12b",
    "duration": 6,
-   "prompt": "Animate this painting. The palm fronds stir a little. The buildings do not change. No smoke, no clouds form. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. A few palm fronds stir a little. The buildings do not change. No smoke, no clouds form. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A13a",
@@ -2296,7 +2296,41 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-JACOB-OLD": 3,
+  "REF-REUBEN-MID": 1,
+  "REF-BENJAMIN": 3,
+  "A01a": 2,
+  "A01c": 1,
+  "A02b": 2,
+  "A03a": 2,
+  "A03b": 2,
+  "A05b": 1,
+  "A06b": 2,
+  "A06d": 3,
+  "A09a": 2,
+  "A10a": 2,
+  "A10b": 2,
+  "A15b": 2,
+  "A16a": 2,
+  "A16c": 3,
+  "A17a": 2,
+  "A17c": 3,
+  "A19b": 1,
+  "A19c": 3,
+  "A21c": 2,
+  "A21d": 1,
+  "A25b": 1,
+  "A25d": 2,
+  "A27a": 1,
+  "A27b": 2,
+  "A27c": 2,
+  "A28c": 2,
+  "A31a": 1,
+  "A33b": 2,
+  "A35a": 2,
+  "A38c": 2
+ },
  "cues": {},
  "card_title": "The Silver in the Sacks",
  "card_notes": [
