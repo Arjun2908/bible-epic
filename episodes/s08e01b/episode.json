@@ -4,31 +4,37 @@
  "passage": "Luke 1:39-58, 62-66, 76-80; Matthew 1:18-25",
  "translation": "Berean Standard Bible",
  "takes": 3,
- "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the days of King Herod, about two thousand years ago: everyone fully dressed in simple garments of linen or wool, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no borders, no watermark, no modern objects.",
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: Jewish people of that land, everyone fully dressed in simple tunics and mantles of wool or linen, tools of wood, stone, clay and iron, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
  "characters": {
   "MARY": {
-   "name": "MARY",
-   "ref": "refs/REF-WAIT-MARY.jpg",
-   "voice": "",
-   "desc": "MARY"
+   "name": "Mary",
+   "ref": "refs/REF-MARY.jpg",
+   "voice": "af_heart",
+   "desc": "Mary, a grown young Galilean Jewish woman of about twenty-two with olive-brown skin, a calm oval face with a firm chin, a straight nose, dark straight brows and large, clear, serious dark brown eyes, black hair pinned up under a plain head shawl of undyed oatmeal-coloured linen that leaves her whole face seen, wearing an ankle-length long-sleeved dress of dull madder-red wool closed to the neck, with a plain dark-brown woven belt, and simple leather sandals; no blue robe, no veil, no jewelry"
   },
   "JOSEPH": {
-   "name": "JOSEPH",
-   "ref": "refs/REF-WAIT-JOSEPH.jpg",
-   "voice": "",
-   "desc": "JOSEPH"
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-NAZARETH.jpg",
+   "voice": "am_michael",
+   "desc": "Joseph of Nazareth, a Galilean Jewish builder and carpenter of about thirty with olive-brown skin, a square, quiet, honest face with a broad nose, kind dark eyes under thick brows, short curly dark-brown hair and a full, short dark-brown beard, strong, scarred hands, wearing a knee-length tunic of brown-grey wool with a leather belt, a plain dark-brown wool cloak and leather sandals"
   },
   "ZECH": {
-   "name": "ZECH",
-   "ref": "refs/REF-WAIT-ZECH.jpg",
-   "voice": "",
-   "desc": "ZECH"
+   "name": "Zechariah",
+   "ref": "refs/REF-ZECHARIAH-HOME.jpg",
+   "voice": "bm_fable -1",
+   "desc": "Zechariah, an old Judean Jewish man of about seventy, thin and slightly bent, with olive-brown, deeply wrinkled skin, a long, gentle, scholarly face with a high forehead, a hooked nose and bright, tired brown eyes under bushy white brows, thin white hair, and a long, thin, wavy white beard, in his ordinary clothes: an ankle-length long-sleeved tunic of warm grey-brown wool with a plain cream wool belt, an olive-green wool mantle with tassels at its corners over his shoulders, a small plain cream linen head cloth and simple leather sandals"
   },
   "ELIZ": {
-   "name": "ELIZ",
-   "ref": "refs/REF-WAIT-ELIZ.jpg",
-   "voice": "",
-   "desc": "ELIZ"
+   "name": "Elizabeth",
+   "ref": "refs/REF-ELIZABETH.jpg",
+   "voice": "bf_alice",
+   "desc": "Elizabeth, an old Judean Jewish woman of about sixty-five, upright and slender, with olive-brown, finely wrinkled skin, a warm, dignified face with high cheekbones, a narrow nose and lively grey-brown eyes, white hair under a head shawl of soft grey-blue wool that leaves her whole face seen, wearing an ankle-length long-sleeved dress of cream wool with a dark-blue woven belt and simple leather sandals"
+  },
+  "ZECH_P": {
+   "name": "Zechariah",
+   "ref": "refs/REF-ZECHARIAH.jpg",
+   "voice": "bm_fable -1",
+   "desc": "Zechariah the priest, an old Judean Jewish man of about seventy, thin and slightly bent, with olive-brown, deeply wrinkled skin, a long, gentle, scholarly face with a high forehead, a hooked nose and bright, tired brown eyes under bushy white brows, and a long, thin, wavy white beard, wearing priestly dress: an ankle-length long-sleeved robe of plain white linen, a long woven sash of white, blue, purple and scarlet, and a wound turban of white linen, barefoot"
   }
  },
  "blocks": {
@@ -36,6 +42,7 @@
   "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
   "NOWRITE": "No writing, no letters, no signs and no pictures on anything",
   "IMAGINED": "Painted as something spoken of that has not yet happened: in soft, pale golden light, with the edges of the picture fading into haze",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
   "NOHALO": "No halo, no rays and no glow around any person",
   "ONE": "Exactly one person in the picture, no one else",
   "TWO": "Exactly two people in the picture, no one else",
@@ -57,9 +64,9 @@
   "DESERT": "the wilderness of Judea: bare, steep, pale-yellow hills and deep dry gorges, with the far-off, dull blue line of the Dead Sea; no buildings, no trees"
  },
  "voices": {
-  "EL": "bf_emma",
+  "EL": "bf_alice",
   "MA": "af_heart",
-  "ZE": "bm_daniel -1",
+  "ZE": "bm_fable -1",
   "PE": "am_eric",
   "AN": "bm_lewis 1",
   "PR": "am_onyx -1"
@@ -750,6 +757,15 @@
  ],
  "stills": [
   {
+   "id": "REF-ZECHARIAH-HOME",
+   "verses": "LUK ref",
+   "tag": "REF",
+   "refs": [
+    "ZECH_P"
+   ],
+   "prompt": "Character reference sheet of {ZECH}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. Empty hands. He is the same man as in the attached portrait, now in his ordinary clothes at home. No white priestly robe, no coloured sash, no turban, no staff. {NOHALO}. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
    "id": "A39a",
    "verses": "LUK 1:39",
    "tag": "T",
@@ -1003,7 +1019,7 @@
    "verses": "LUK 1:63",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of an old man's hands in white-grey wool sleeves holding a small wooden writing tablet filled with dark wax, seen from behind so that its written side is hidden, and pressing a thin bronze stylus to it. {HANDS}. {NOWRITE}. {ROOMBG}."
+   "prompt": "Close view of an old man's hands in warm grey-brown wool sleeves holding a small wooden writing tablet filled with dark wax, seen from behind so that its written side is hidden, and pressing a thin bronze stylus to it. {HANDS}. {NOWRITE}. {ROOMBG}."
   },
   {
    "id": "A63b",
@@ -1624,7 +1640,7 @@
  "shots": [],
  "selects": {},
  "cues": [],
- "card_title": "Jesus",
+ "card_title": "The Word Became Flesh",
  "card_notes": [
   "Every spoken word is Scripture: Luke 1:39–58, 62–66, 76–80; Matthew 1:18–25.",
   "The imagery is artistic interpretation."
@@ -1633,7 +1649,7 @@
   "Text: Luke 1:39-58, 1:62-66 and 1:76-80 and Matthew 1:18-25 (38 verses, one beat per verse, each verse in full), the verses set by the season 8 spine. Not spoken: Luke 1:59-61 (the eighth day and the dispute about the name) and 1:67-75 (the first part of Zechariah's prophecy). Beats are cut from the BSB text by program and the build checks that every word is spoken. Speakers: N narrator; EL Elizabeth; MA Mary; ZE Zechariah (also the words he writes, 1:63); PE the people; AN the angel; PR the prophet quoted in Matthew 1:23. Read verse by verse; no slips found.",
   "The order between the Gospels is a choice, not a claim about chronology: Luke's account of the visit and of John's birth is told first, then Matthew's account of Joseph.",
   "Still ids: A = Luke 1, M = Matthew 1, then verse number and letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized.",
-  "Mary, Joseph, Zechariah and Elizabeth are the sheets of s08e01a. No new sheets. John as a boy (1:80) is only a block (JBOY), and as a man he is seen only from behind: s08e02a designs him.",
+  "Mary, Joseph, Zechariah and Elizabeth are the sheets of s08e01a. New sheet: refs/REF-ZECHARIAH-HOME.jpg (key ZECH, derived from REF-ZECHARIAH), Zechariah at home in ordinary clothes, because the priestly garments were worn only for service (I). John as a boy (1:80) is only a block (JBOY), and as a man he is seen only from behind: s08e02a designs him.",
   "The baby's leap (1:41) is told by Elizabeth's hands on the cloth of her dress. The Holy Spirit is formless light on her face. Mary's song and Zechariah's prophecy are told over pictures of what is sung (block SONG). The 'arm' of 1:51 is not pictured. Whether Mary was there at John's birth is left open: she leaves in 1:56 and is not shown in 1:57-66.",
   "1:63 the tablet is a wooden board with wax, seen only from behind: no writing is painted. Zechariah's silence (1:20) ends at 1:64; the signs made to him (1:62) are shown.",
   "Matthew 1:18 the betrothal scene, the ring and the cup are I. The conception is never pictured. 1:19 the disgrace Joseph wants to spare her is shown as something only thought of. 1:20 the angel in the dream is formless light and a voice; the text describes no figure. 1:22-23 the prophet is Isaiah (Isaiah 7:14), not named because the text does not name him. 1:25 'no union' is two separate sleeping places; the birth itself belongs to s08e01c, so only the naming is shown."
