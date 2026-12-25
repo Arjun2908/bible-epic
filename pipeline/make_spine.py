@@ -56,6 +56,65 @@ ep(9, 'Ephesus to Rome', [('ACT 19-28', 4, ''), ('1CO 1-16, 2CO 1-13, ROM 1-16',
 ep(9, 'The Last Letters', [('EPH 1-6, PHP 1-4, COL 1-4, PHM 1', 2, ''), ('1TI 1-6, TIT 1-3, 2TI 1-4, HEB 1-13', 2, ''), ('1PE 1-5, 2PE 1-3, 1JN 1-5, 2JN 1, 3JN 1, JUD 1', 2, '')])
 ep(10, 'The Revelation', [('REV 1-22', 5, 'Show what John says he saw, without choosing an interpretive school.')])
 
+# Season 8 (reworked 25 Dec 2026): a scene-level harmony of the four Gospels. Each event is told once, from the Gospel(s) named. Each entry is
+# (episode title, [(verse passages, note), ...]). The order between the Gospels is a logged decision, not a claim about chronology.
+H=[
+('The Word Became Flesh',[
+ ('JHN 1:1-5, LUK 1:5-38','Prologue, Zechariah in the temple, the angel and Mary.'),
+ ('LUK 1:39-58, LUK 1:62-66, LUK 1:76-80, MAT 1:18-25','Mary and Elizabeth, the birth of John, Joseph\'s dream.'),
+ ('LUK 2:1-40','The birth of Jesus, the shepherds, Simeon and Anna.'),
+ ('MAT 2:1-23, LUK 2:41-52, JHN 1:14','The Magi, the flight to Egypt, the boy in the temple.')]),
+('Baptism, Temptation, First Disciples',[
+ ('MAT 3:1-17, MAT 4:1-11, JHN 1:29-34','John the Baptist, the baptism, the temptation.'),
+ ('JHN 1:35-51, JHN 2:1-22','The first disciples, Cana, the first Passover (John places a cleansing of the temple here; Matthew\'s is in s08e06c. Both are shown where the text puts them).'),
+ ('JHN 3:1-21, JHN 3:26-30, JHN 4:3-26','Nicodemus; the woman at the well.'),
+ ('JHN 4:27-30, JHN 4:39-42, LUK 4:14-30, LUK 5:1-11, MRK 1:21-28','Samaria believes, Nazareth rejects him, the great catch of fish, Capernaum.')]),
+('The Sermon on the Mount and Galilee',[
+ ('MRK 1:29-45, MRK 2:1-17, MRK 3:1-6','Healings in Capernaum, the leper, the paralytic, Levi, the withered hand.'),
+ ('LUK 6:12-16, MAT 5:1-20, MAT 5:38-48, MAT 6:1-4','The Twelve; the Sermon on the Mount, first half.'),
+ ('MAT 6:5-15, MAT 6:19-34, MAT 7:1-14, MAT 7:24-29','The Sermon on the Mount, second half.'),
+ ('MAT 8:5-13, LUK 7:11-23, LUK 7:36-50','The centurion, the widow of Nain, John\'s question, the woman who loved much.')]),
+('Parables and Wonders',[
+ ('MAT 12:22-28, MRK 3:31-35, MAT 13:1-9, MAT 13:18-33, MAT 13:44-50','Beelzebul, his mother and brothers, the parables by the lake.'),
+ ('MRK 4:35-41, MRK 5:1-43','The storm, Legion, the woman who touched his cloak, Jairus\'s daughter.'),
+ ('MRK 6:7-32, JHN 6:5-15, MAT 14:22-33','The Twelve sent out, the death of John the Baptist (never shown), the five thousand, walking on the water.'),
+ ('JHN 5:1-18, JHN 6:24-40, JHN 6:60-69, MAT 15:21-31','The pool of Bethesda (John ties it to an unnamed feast), the bread of life, the Canaanite woman.')]),
+('Who Do You Say I Am',[
+ ('MRK 8:22-26, MAT 16:13-28, MAT 17:1-20','The blind man of Bethsaida, Peter\'s confession, the transfiguration (follow the text\'s own description), the boy healed.'),
+ ('MAT 18:1-5, MAT 18:10-14, MAT 18:21-35, LUK 9:51-62, LUK 10:25-42','Greatness, the lost sheep, the unforgiving servant, the road to Jerusalem, the good Samaritan, Mary and Martha.'),
+ ('JHN 8:2-12, JHN 8:31-36, JHN 9:1-17, JHN 9:24-38','The woman accused (BSB prints 7:53-8:11 with a note that early manuscripts lack it: log this in the notes), the light of the world, the man born blind.'),
+ ('JHN 10:1-18, JHN 10:27-30, LUK 11:1-13, LUK 12:13-31','The good shepherd, teaching on prayer, the rich fool, the ravens and the lilies.'),
+ ('LUK 13:10-17, LUK 14:15-24, LUK 15:1-32','The bent woman, the great banquet, the lost sheep, the lost coin, the lost son.'),
+ ('LUK 16:19-31, LUK 17:11-19, LUK 18:9-17, MAT 19:16-26, MAT 20:1-16','The rich man and Lazarus, ten lepers, the Pharisee and the tax collector, the children, the rich young man, the vineyard workers.')]),
+('Lazarus and the Road to Jerusalem',[
+ ('JHN 11:1-53','The raising of Lazarus.'),
+ ('MAT 20:17-28, LUK 18:35-43, LUK 19:1-10, JHN 12:1-8, LUK 19:28-44','The third warning, Bartimaeus, Zacchaeus, the anointing at Bethany, the entry into Jerusalem.'),
+ ('MRK 11:12-19, MAT 21:33-46, MAT 22:15-22, MAT 22:34-40, MRK 12:41-44, MAT 23:1-12, MAT 23:37-39','The fig tree, the temple cleared, the tenants, taxes to Caesar, the greatest commandment, the widow\'s coins, the lament over Jerusalem.'),
+ ('MAT 24:1-14, MAT 24:29-42, MAT 25:1-13, MAT 25:31-46','The Mount of Olives. Show what the words say; do not choose an interpretive school.')]),
+('The Upper Room to the Cross',[
+ ('MAT 26:3-5, MAT 26:14-16, LUK 22:7-20, JHN 13:1-30','Judas, the Passover prepared, the supper, the washing of feet.'),
+ ('JHN 13:31-38, JHN 14:1-14, JHN 15:1-13, JHN 16:32-33, JHN 17:1-5, JHN 17:20-26','The farewell words and the prayer.'),
+ ('MAT 26:36-75, LUK 22:49-51','Gethsemane, the arrest, the council, Peter\'s denial.'),
+ ('MAT 27:1-10, JHN 18:28-40, LUK 23:6-12, JHN 19:1-16','Judas (his death is spoken, never pictured), Pilate, Herod, the sentence. Flogging implied, never shown.'),
+ ('LUK 23:26-49, JHN 19:23-30, MAT 27:45-54, JHN 19:38-42, MAT 27:62-66','The crucifixion and burial, with restraint: no gore, no nails going in.')]),
+('He Is Risen',[
+ ('MAT 28:1-10, JHN 20:1-18, MAT 28:11-15, LUK 24:13-24','The empty tomb, Mary Magdalene, the guards, the road to Emmaus begins.'),
+ ('LUK 24:25-43, JHN 20:21-31, JHN 21:1-14','Emmaus, the upper room, Thomas, the lakeshore. After the resurrection the wounds of John 20:27 are visible.'),
+ ('JHN 21:15-25, MAT 28:16-20, ACT 1:3-11, LUK 24:52-53','Peter restored, the commission, the ascension.')]),
+]
+GNOTE = 'Speak only the listed verses (they are chosen, not to be widened): about 13 spoken words per still, at most about 85 stills.'
+def harmony(units):
+    out = []
+    for e, (title, us) in enumerate(H, 1):
+        for k, (p, n) in enumerate(us):
+            ps, v = p.split(', '), 0
+            for x in ps:
+                b, c, a, z = re.match(r'(\w+) (\d+):(\d+)(?:-(\d+))?$', x).groups()
+                v += len([i for i in range(int(a), int(z or a) + 1) if str(i) in bsb.db()[b][c]])
+            out.append(dict(id=f's08e{e:02d}{chr(97 + k)}', season=8, season_title=S[8], episode=e, episode_title=title, part=f'{k + 1}/{len(us)}', passages=ps, verses=v, also='', notes=n + ' ' + GNOTE))
+    i = next(i for i, u in enumerate(units) if u['season'] == 8)
+    return units[:i] + out + [u for u in units[i:] if u['season'] != 8]
+
 def chapters(spans):
     out = []
     for sp in [x.strip() for x in spans.split(',')]:
@@ -81,6 +140,7 @@ for season, title, parts, also in E:
     for passages, note, verses in seqs:
         units.append(dict(id=f's{season:02d}e{ecount[season]:02d}{chr(97 + k)}', season=season, season_title=S[season], episode=ecount[season], episode_title=title,
                           part=f'{k + 1}/{len(seqs)}', passages=passages, verses=verses, also=also, notes=note)); k += 1
+units = harmony(units)
 # Arjun, 11 Nov 2026: keep 1080p clips and cover fewer books. The credits pay for about 150 sequences, so the core story is queued
 # first, in story order; everything else follows and is generated only if budget remains.
 def core(u):
