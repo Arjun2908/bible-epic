@@ -744,7 +744,7 @@
    "verses": "50:5",
    "tag": "T",
    "refs": [],
-   "prompt": "{CAVE}, in {FIELD}, in soft daylight. The mouth of the cave is closed by one big rough round boulder that fills the whole opening. {EMPTY}. Medium wide view."
+   "prompt": "At the end of {FIELD}, a ledge of natural grey limestone hillside under an old oak, in soft daylight. In the ledge is the low mouth of a natural cave, and the mouth is completely blocked by one big rough round boulder that fills the whole opening from edge to edge, so that no dark opening and no black gap is visible at all. The rock is a natural hillside ledge: not a hut, not a doorway, no stone beams. {EMPTY}. Medium wide view."
   },
   {
    "id": "A05c",
@@ -1159,8 +1159,10 @@
    "id": "A26a",
    "verses": "50:26",
    "tag": "T",
-   "refs": [],
-   "prompt": "{DEATHROOM}: a very old man with short white hair and no beard lies dead on the bed, his eyes closed and his face at peace, a white linen sheet up to his chest; {OLDBROS}, stand round him with bowed heads. {NOHALO}. Medium wide view."
+   "refs": [
+    "JOSEPH_110"
+   ],
+   "prompt": "{DEATHROOM}: {JOSEPH_110}, lies dead on his back in the bed, his eyes closed and his beardless face at peace, fully dressed, a white linen sheet up to his chest. {OLDBROS}, stand round him with bowed heads. {ONLYJ110}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A26b",
@@ -1583,7 +1585,47 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01c": 3,
+  "A02b": 1,
+  "A02c": 1,
+  "A03b": 3,
+  "A03c": 3,
+  "A03d": 1,
+  "A06a": 2,
+  "A07b": 2,
+  "A08a": 1,
+  "A08b": 2,
+  "A09a": 3,
+  "A09b": 2,
+  "A10a": 3,
+  "A10b": 2,
+  "A10d": 3,
+  "A11a": 3,
+  "A11b": 3,
+  "A12a": 3,
+  "A13a": 3,
+  "A13c": 1,
+  "A13d": 3,
+  "A14a": 3,
+  "A15a": 1,
+  "A15b": 2,
+  "A15c": 2,
+  "A16a": 3,
+  "A18b": 1,
+  "A18c": 2,
+  "A20a": 1,
+  "A20b": 1,
+  "A20c": 2,
+  "A22a": 3,
+  "A24c": 3,
+  "A24d": 1,
+  "A25b": 3,
+  "A25c": 1,
+  "A26b": 3,
+  "A26c": 2,
+  "A26d": 3
+ },
  "cues": [],
  "card_title": "The Coffin in Egypt",
  "card_notes": [
