@@ -13,3 +13,8 @@ P('F34b', "Head and shoulders of {DAVID_F}, who stands still and upright, his fa
 P('F30c', "Seen from behind and from below: a long line of {FOLK}, goes up the stony path on {OLIVES}, away from us toward the top; every one of them has a cloth or a mantle drawn over the head and is bowed in grief. The first of them, highest up on the path, is {DAVID_F}, also seen from behind. We see only backs. {ONLYD}. Very wide view.",
   "The people climb very slowly, away from us, and stay in the picture; all heads stay covered." + BACKS + CALM)
 P('E01c', None, "Only his chest moves a little as he breathes. His long hair hangs straight down and does not stir. Everything else in the picture, land, sea and sky, is a still painting and stays exactly as it is painted." + SHUT)
+# clip retakes after review of batches 2 and 3
+P('E28b', None, "A still life: nothing moves. The whole picture, the door, the steps, the tree, the path and the sky, is a still painting and does not change at all from the first frame to the last. Nothing falls and nothing flows.")
+P('E30b', None, "The two men kneel and hold their torches still. The two small painted fires stay exactly as they are painted, each joined to its own torch, the same size and in the same place; no new flame appears anywhere.")
+P('E22a', None, "Only the king's head moves a very little as he looks down. His mantle and both men's clothes are still painted cloth and do not move at all. The commander stays facedown on the floor.")
+P('F28a', None, "A still life: nothing moves. The whole picture, hills, river, reeds, stones and sky, is a still painting and does not change at all from the first frame to the last. The river is a flat painted surface.")
