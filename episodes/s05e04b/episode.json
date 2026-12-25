@@ -141,6 +141,7 @@
   "FARM": "a small Israelite hill village of low flat-roofed stone houses among terraces of vines, fig trees, olive trees and small wheat fields",
   "TENTIN": "inside a large, plain tent: walls of heavy cream-white cloth hanging from wooden poles, and overhead a ceiling of the same heavy cloth from wall to wall, so that no sky is seen; a floor of clean earth, no lamps, no furniture, no animals",
   "HEBRON": "Hebron: an old hill town of low, flat-roofed houses of pale rough field stone behind a thick stone wall, among terraces of vines and olive trees in the high hills of Judah; no towers, no domes, no arches, no flags",
+  "YMEN": "Absalom's young men, strong, short-bearded Israelite servants of about twenty-five in knee-length tunics of dark grey wool with leather belts, each with a sheathed dagger at his belt",
   "UNARMED": "No one holds a weapon or a pole",
   "THRONEB": "Behind there are only a smooth pale stone wall and a plain, high-backed chair of red-brown cedar wood: indoors, no windows, no animals, no pictures",
   "CLAN": "angry Israelite kinsmen, bearded men of thirty to sixty with warm olive-brown skin, in knee-length wool tunics of brown, grey and ochre",
@@ -150,7 +151,6 @@
   "AROOM": "a plain, rich room with walls of smooth pale stone, a crimson woven rug and low cushions; no carving, no pictures, no writing",
   "AROOMBG": "Behind there is only a smooth pale stone wall with a crimson woven cloth hanging on it: indoors, no windows, no pictures, no writing",
   "BARLEY": "a wide field of ripe, pale-gold barley with a low wall of field stones along one side, on a hillside under the open sky",
-  "YMEN": "Absalom's young men, strong, short-bearded Israelite servants of about twenty-five in knee-length tunics of dark grey wool with leather belts, each with a sheathed dagger at his belt",
   "GATE": "the gate of the city: one plain, heavy timber gate standing open in a high wall of huge, rough, pale boulders, without arch and without towers",
   "ROADBG": "Behind there are only a high wall of huge, rough, pale boulders and a dusty road, out of focus: no arches, no columns",
   "CHARIOT": "one light two-wheeled chariot of dark wood with spoked wheels, drawn by two brown horses in plain leather harness",
@@ -2017,7 +2017,7 @@
    "refs": [
     "ABSALOM"
    ],
-   "prompt": "{MEMORY}. {ABSALOM}, stands alone at a foreign city's low wall of black basalt stones at evening, his back half turned to us, looking toward far-off hills. {ONE}. {NOHALO}. Wide view."
+   "prompt": "{MEMORY}. {ABSALOM}, stands alone at evening beside a low wall of black basalt stones on a bare hilltop, his back half turned to us, looking toward empty far-off hills. {ONE}. No town, no tower, no buildings and no cloths anywhere. {NOHALO}. Wide view."
   },
   {
    "id": "E14a",
@@ -2278,7 +2278,7 @@
    "refs": [
     "ABSALOM"
    ],
-   "prompt": "{ABSALOM}, standing now, one open hand held out, answers with cool insistence someone outside the picture. {ONE}. {AROOMBG}. {NOHALO}. Medium view."
+   "prompt": "One single scene, one man seen only once: {ABSALOM}, stands in the middle of the picture, from the waist up, one open hand held out, answering with cool insistence. {ONE}: he is not shown a second time and there is no other figure. Behind him there is only one bare, smooth, pale stone wall. {NOHALO}. Medium view."
   },
   {
    "id": "E32b",
@@ -2321,7 +2321,7 @@
    "refs": [
     "ABSALOM"
    ],
-   "prompt": "{ABSALOM}, stands upright in {CHARIOT}, holding the reins, on a broad road before a high wall of huge, rough, pale boulders; {RUNNERS}, run ahead of him. Exactly one chariot. Very wide view, from the side."
+   "prompt": "Seen from the side on a broad road before a high wall of huge, rough, pale boulders, everything moves from left to right. On the right half of the picture, in front of the horses, {RUNNERS}, run ahead and lead the way. On the left half, behind the runners, comes {CHARIOT}, and in it stands {ABSALOM}, holding the reins. Nobody is behind the chariot: the road on the left of it is empty. Exactly one chariot. Very wide view."
   },
   {
    "id": "F01b",
@@ -3136,7 +3136,7 @@
    "id": "V-E09a",
    "from": "E09a",
    "duration": 6,
-   "prompt": "Animate this painting. The woman speaks low, her hand on her own breast; the king stands still and listens. They do not touch. Lips barely part: no mouth opens wide and no teeth show. The blue mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The woman speaks low, her hand on her own breast; the king sits still, looks at her and listens. They do not touch. Lips barely part: no mouth opens wide and no teeth show. The blue mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-E10a",
@@ -3478,7 +3478,7 @@
    "id": "V-F05a",
    "from": "F05a",
    "duration": 6,
-   "prompt": "Animate this painting. The long-haired man holds the countryman by the arm and keeps him from bowing; both stay where they are. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The long-haired man holds the countryman's hand and keeps him from bowing; both stay where they are. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-F05b",
@@ -3598,7 +3598,7 @@
    "id": "V-F13b",
    "from": "F13b",
    "duration": 6,
-   "prompt": "Animate this painting. The kneeling messenger speaks; the king stands still, his hand on the arm of the chair. Lips barely part: no mouth opens wide and no teeth show. The blue mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The kneeling messenger speaks; the king sits still, his hands on the arms of the chair, and listens. Lips barely part: no mouth opens wide and no teeth show. The blue mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-F13c",
@@ -4047,7 +4047,81 @@
   "F32b": 1,
   "F35a": 1,
   "F36a": 1,
-  "F37a": 2
+  "F37a": 2,
+  "FLIGHT": 3,
+  "E01a": 2,
+  "E01b": 2,
+  "E01c": 2,
+  "E02b": 2,
+  "E03a": 2,
+  "E04a": 2,
+  "E05a": 2,
+  "E08a": 2,
+  "E09a": 2,
+  "E10a": 1,
+  "E11c": 1,
+  "E12a": 2,
+  "E13b": 2,
+  "E17a": 2,
+  "E18a": 2,
+  "E19a": 3,
+  "E19c": 3,
+  "E20a": 2,
+  "E21a": 2,
+  "E22a": 3,
+  "E22b": 3,
+  "E23a": 3,
+  "E23b": 1,
+  "E24a": 2,
+  "E24b": 2,
+  "E24c": 3,
+  "E25a": 3,
+  "E25b": 2,
+  "E26a": 3,
+  "E27a": 3,
+  "E28a": 2,
+  "E29a": 2,
+  "E29b": 3,
+  "E30a": 1,
+  "E31a": 1,
+  "E32b": 2,
+  "E33a": 3,
+  "E33b": 2,
+  "E33c": 2,
+  "F01c": 2,
+  "F02a": 2,
+  "F02b": 2,
+  "F03a": 2,
+  "F04a": 2,
+  "F05a": 1,
+  "F05b": 2,
+  "F06a": 3,
+  "F06b": 2,
+  "F07a": 3,
+  "F07b": 3,
+  "F08a": 1,
+  "F09a": 1,
+  "F09b": 1,
+  "F10a": 1,
+  "F12a": 2,
+  "F12c": 1,
+  "F13b": 1,
+  "F13c": 1,
+  "F14a": 2,
+  "F15a": 1,
+  "F16a": 3,
+  "F17a": 2,
+  "F18a": 1,
+  "F19a": 2,
+  "F19b": 2,
+  "F20b": 3,
+  "F21b": 1,
+  "F23b": 1,
+  "F25a": 3,
+  "F26a": 1,
+  "F34a": 2,
+  "F37b": 2,
+  "F37c": 2
  },
  "cues": [],
  "card_title": "The King in Flight",

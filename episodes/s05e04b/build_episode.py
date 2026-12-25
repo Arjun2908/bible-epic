@@ -4,12 +4,9 @@ import json, sys, re, os
 sys.path.insert(0, 'pipeline'); import bsb
 ID = 's05e04b'; path = f'episodes/{ID}/episode.json'
 a = lambda i: json.load(open(f'episodes/{i}/episode.json'))
-f = a('s05e04a'); cc = a('s05e03c'); dd = a('s05e03d'); aa = a('s05e03a'); g = a('s05e02d')
-old = json.load(open(path)) if os.path.exists(path) else {}
-
-# ---------- characters
-C = {k: f['characters'][k] for k in ['DAVID_50', 'JOAB_50', 'ABSALOM']}
-C['ARK'] = cc['characters']['ARK']; C['ZADOK'] = cc['characters']['ZADOK']; C['ABIATHAR'] = g['characters']['ABIATHAR']
+old = json.load(open(path))     # characters and blocks taken from other units on 25 Dec are frozen in this unit's own episode file
+g = json.load(open(f'episodes/{ID}/shared.json'))
+C = dict(g['characters']); f = g
 def N(k, name, ref, voice, desc): C[k] = {"name": name, "ref": f"refs/{ref}.jpg", "voice": voice, "desc": desc}
 N('TEKOA', 'the wise woman of Tekoa', 'REF-WOMAN-TEKOA', 'bf_emma', "the wise woman of Tekoa, an unmistakably mature Israelite woman of about fifty-five with weathered olive-brown skin, a long, clever, deeply lined face with high cheekbones, a strong nose and keen, watchful dark-brown eyes, grey-streaked black hair partly seen under a frayed black wool head shawl, wearing an ankle-length long-sleeved mourning dress of coarse, faded black wool with a rope belt, barefoot, without any jewelry")
 N('HUSHAI', 'Hushai the Archite', 'REF-HUSHAI', 'bm_daniel', "Hushai the Archite, the king's friend, a stout, short-necked Israelite man of about sixty with warm olive-brown skin, a round, wrinkled, good-humoured face with a broad nose, bushy grey brows and shrewd, kind brown eyes, a bald crown with a ring of curly grey hair and a wide, curly grey beard, wearing an ankle-length long-sleeved robe of dull brick-red wool with a cream sash, a grey-brown wool mantle and leather sandals")
@@ -21,10 +18,7 @@ N('ABIATHAR_50', 'Abiathar the priest', 'REF-ABIATHAR-FIFTY', 'am_liam 1', "Abia
 N('AHIMAAZ', 'Ahimaaz', 'REF-AHIMAAZ', 'am_michael', "Ahimaaz the son of Zadok, a tall, long-legged, lean Israelite man of about twenty-five, a runner, with warm olive-brown skin, a broad brow, an eager, open face with bright dark eyes and a straight nose, short black hair and a short, thin black beard, wearing a knee-length long-sleeved tunic of white linen with a blue cord belt, bareheaded, and leather sandals")
 N('JONATHAN_A', 'Jonathan son of Abiathar', 'REF-JONATHAN-PRIEST', 'am_echo 1', "Jonathan the son of Abiathar, a slight, wiry Israelite man of about twenty-five with light olive-brown skin, a narrow, watchful face with large dark eyes under thin arched brows, thick curly black hair and a short, soft black beard, wearing a knee-length long-sleeved tunic of cream wool with a brown leather belt, a short brown cloak, bareheaded, and leather sandals")
 N('DAVID_F', 'David', 'REF-DAVID-FLIGHT', 'am_puck', "King David in flight, a man of about fifty with a ruddy, weathered, deeply lined face, clear eyes red with weeping and a short, full auburn beard streaked with much grey, his head covered with the fold of his long dark-blue wool mantle drawn over his curly half-grey hair like a hood, without the gold band and without any gold, wearing an ankle-length long-sleeved robe of undyed cream wool with a dark-blue woven border and a wide brown leather belt, barefoot, his feet dusty")
-B = {k: f['blocks'][k] for k in ['HANDS', 'NOHALO', 'ONE', 'TWO', 'THREE', 'NOBLOOD', 'EMPTY', 'SHEETBG', 'MEMORY', 'IMAGINED', 'OPENBG', 'CITY', 'PALACE', 'PALROOM', 'PALBG', 'WINDOW', 'TENT', 'NOSWORD', 'COURT', 'STREETBG', 'MIGHTY', 'NODEAD', 'SERVK', 'CHAMBERBG']}
-B.update({k: cc['blocks'][k] for k in ['FORMLESS', 'ALTAR', 'LEVITES', 'NOHANDS', 'ARKSMALL', 'GODLIGHT', 'MAIDS']})
-B.update({k: dd['blocks'][k] for k in ['THRONE', 'GUARDSD', 'NOROME', 'ISRAEL', 'FARM', 'TENTIN']})
-B['HEBRON'] = aa['blocks']['HEBRON']
+B = dict(g['blocks'])
 B.update({
  "UNARMED": "No one holds a weapon or a pole",
  "THRONEB": "Behind there are only a smooth pale stone wall and a plain, high-backed chair of red-brown cedar wood: indoors, no windows, no animals, no pictures",
@@ -35,7 +29,7 @@ B.update({
  "AROOM": "a plain, rich room with walls of smooth pale stone, a crimson woven rug and low cushions; no carving, no pictures, no writing",
  "AROOMBG": "Behind there is only a smooth pale stone wall with a crimson woven cloth hanging on it: indoors, no windows, no pictures, no writing",
  "BARLEY": "a wide field of ripe, pale-gold barley with a low wall of field stones along one side, on a hillside under the open sky",
- "YMEN": f['blocks']['YMEN'],
+ "YMEN": g['blocks']['YMEN'],
  "GATE": "the gate of the city: one plain, heavy timber gate standing open in a high wall of huge, rough, pale boulders, without arch and without towers",
  "ROADBG": "Behind there are only a high wall of huge, rough, pale boulders and a dusty road, out of focus: no arches, no columns",
  "CHARIOT": "one light two-wheeled chariot of dark wood with spoked wheels, drawn by two brown horses in plain leather harness",

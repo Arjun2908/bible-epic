@@ -1,0 +1,10 @@
+# prompts changed after review (executed by build_episode.py)
+def P(i, prompt=None, motion=None):
+    if prompt: next(s for s in stills if s['id'] == i)['prompt'] = prompt
+    if motion: next(c for c in clips if c['from'] == i)['prompt'] = "Animate this painting. " + motion + ST + T
+P('E13c', "{MEMORY}. {ABSALOM}, stands alone at evening beside a low wall of black basalt stones on a bare hilltop, his back half turned to us, looking toward empty far-off hills. {ONE}. No town, no tower, no buildings and no cloths anywhere. {NOHALO}. Wide view.")
+P('E32a', "One single scene, one man seen only once: {ABSALOM}, stands in the middle of the picture, from the waist up, one open hand held out, answering with cool insistence. {ONE}: he is not shown a second time and there is no other figure. Behind him there is only one bare, smooth, pale stone wall. {NOHALO}. Medium view.")
+P('F01a', "Seen from the side on a broad road before a high wall of huge, rough, pale boulders, everything moves from left to right. On the right half of the picture, in front of the horses, {RUNNERS}, run ahead and lead the way. On the left half, behind the runners, comes {CHARIOT}, and in it stands {ABSALOM}, holding the reins. Nobody is behind the chariot: the road on the left of it is empty. Exactly one chariot. Very wide view.")
+P('E09a', None, "The woman speaks low, her hand on her own breast; the king sits still, looks at her and listens. They do not touch." + LIPS + CAPE)
+P('F13b', None, "The kneeling messenger speaks; the king sits still, his hands on the arms of the chair, and listens." + LIPS + CAPE)
+P('F05a', None, "The long-haired man holds the countryman's hand and keeps him from bowing; both stay where they are.")
