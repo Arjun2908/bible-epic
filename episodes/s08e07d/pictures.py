@@ -53,3 +53,7 @@ S('K14a', "On {PAVE}: {PILATE}, sits on {SEAT}, and points with an outstretched 
 S('K15a', "Faces of three {LEADERS}, with {CAIAPHAS}, in the middle, shouting, their arms flung out to push someone away. Exactly four people. {YBG}. No smile. Close view.", "They shout and keep their arms stretched out.")
 S('K15b', "Close view of {PILATE}, sitting, his chin on his hand, looking down, defeated. {ONE}. {YBG}.", "He looks down and closes his eyes for a moment." + SHUT)
 S('K16a', "Seen from behind: {JESUS}, with tied wrists, again in his own cream mantle, is led away by {SOLD}, through a tall, square, dark gateway toward daylight; we see only backs. {TASSEL}. {NOHALO}. {GRAVE}. Wide view.", "They walk slowly away from us through the gateway; nobody turns round." + MANT)
+
+# held as pictures to save credits (25 Dec 2026)
+HOLD = {'M04b', 'M06a', 'M08a', 'J31a', 'J35a', 'K10a', 'K15b', 'L12a'}
+author._clips[:] = [c for c in author._clips if c['from'] not in HOLD]
