@@ -224,7 +224,7 @@ S('W04b', '23:4', 'T', ['DAVID_M'], "Close view of {DAVID_M}, looking up, sure n
   "He looks up, breathes in slowly and nods once." + SHUT + EYES + LIGHT)
 S('W05a', '23:5', 'T', ['DAVID_M'], "At daybreak: {DAVID_M}, strides downhill at the head of his men, a plain spear upright in his hand; behind him come {BAND}. {SPEARS}. {ONLYD}. {HILLSJ}. Wide view.",
   "The men stride slowly toward us and stay at almost the same distance. All spears stay upright." + SHUT + AIR)
-S('W05b', '23:5', 'T', ['DAVID_M'], "From behind and above: {DAVID_M}, with a round leather shield on his arm, leads {BAND}, running down a dry slope toward {PHIL}, who turn in surprise beside heaps of grain far below. {ONLYD}. {NOBLOOD}. {NODEAD}. Wide view.",
+S('W05b', '23:5', 'T', ['DAVID_M'], "In the foreground, seen from behind, {DAVID_M}, with a round leather shield on his left arm, runs down a dry slope away from us at the head of about ten Israelite men with bare heads of dark curly hair, in brown, grey and green wool tunics, also seen from behind, carrying wooden clubs. These Israelites wear nothing on their heads: no feathers. Far below, small, on the valley floor beside heaps of golden grain, stand the enemies: {PHIL}. {NOBLOOD}. {NODEAD}. Wide view.",
   "The men run on down the slope away from us; the far soldiers below turn. Nobody is struck and nobody falls." + AIR)
 S('W05c', '23:5', 'T', [], "{PHIL}, flee away from us across a dry plain in disorder, seen from behind; dropped round shields and a few feathered headdresses lie on the ground in the foreground. {NOBLOOD}. {NODEAD}. Wide view.",
   "The far soldiers run on away from us and grow smaller; the things on the ground lie still." + AIR + SAME)
@@ -278,11 +278,11 @@ S('W16c', '23:16', 'T', ['JONATHAN', 'DAVID_M'], "Close view: {JONATHAN}, on the
   "The one on the left speaks quietly and holds the other's hand firmly; the hands stay clasped from start to finish." + LIPS + SAME)
 S('W17a', '23:17', 'T', ['JONATHAN'], "Close view of {JONATHAN}, among trees, speaking warmly and with certainty, looking at someone outside the picture on the right. {ONE}. {NOHALO}. {WOODBG}.",
   "He speaks a few warm, quiet words." + LIPS + EYES + SAME)
-S('W17b', '23:17', 'I', ['DAVID_M', 'JONATHAN'], "What is hoped for: {DAVID_M}, sits on a plain wooden throne with a simple gold circlet on his hair, and at his right hand stands {JONATHAN}, glad. {TWO}. {IMAGINED}. Behind them there is only golden haze.",
+S('W17b', '23:17', 'I', ['DAVID_M', 'JONATHAN'], "What is hoped for: {DAVID_M}, sits on a plain wooden throne with a simple gold circlet on his hair, calm and grave, and at his right hand stands {JONATHAN}, with a quiet, contented face, his lips closed. Both look into the distance to the right, not at us. {TWO}. {IMAGINED}. Behind them there is only golden haze.",
   "The two men look ahead calmly and breathe. The golden haze stays as it is." + SHUT + LIGHT)
 S('W17c', '23:17', 'T', ['DAVID_M'], "Close view of {DAVID_M}, listening among trees, new courage coming into his tired face. {ONE}. {NOHALO}. {WOODBG}.",
   "He listens, breathes in, and slowly lifts his head." + SHUT + EYES + SAME)
-S('W18a', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, stand facing each other, their right hands clasped and their left hands lifted, making a covenant before the LORD, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
+S('W18a', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, stand facing each other and swear an oath: each grips the other's right forearm firmly with his right hand, and each lifts his left hand high, open, toward the sky. {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
   "The two men stand still with clasped right hands and lifted left hands and look at each other." + SHUT + LIGHT)
 S('W18b', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "Evening at the edge of the wood: in the foreground on the right {DAVID_M}, stands under an oak, seen from behind, his hand lifted in farewell; far off, small on the stony path, {JONATHAN}, looks back once. {TWO}. {OPENBG}. Wide view.",
   "The far man stands and looks back; the one in front holds up his hand and lowers it slowly." + SHUT + AIR + SAME)
@@ -314,7 +314,7 @@ S('W25a', '23:25', 'T', ['SAUL'], "Through a dry ravine of {MAON}: {SAUL}, strid
   "The king and his soldiers stride slowly toward us and stay at almost the same distance. All spears stay upright." + SHUT + AIR)
 S('W25b', '23:25', 'T', ['DAVID_M'], "{DAVID_M}, climbs down a steep, bare rock face into a shadowed desert ravine, and his men climb down after him: {BAND}. {ONLYD}. No ropes. Wide view.",
   "The men climb slowly down, hands on the rock. Nobody falls and no stones fall." + SHUT + AIR + SAME)
-S('W25c', '23:25', 'T', ['DAVID_M'], "At the foot of a huge, lonely crag of tawny rock: {DAVID_M}, stands with one hand on the stone among a few of his men and listens to a lookout, a lean young man in a rust-coloured tunic who points back along the ravine. {ONLYD}. Exactly six men. Medium-wide view.",
+S('W25c', '23:25', 'T', ['DAVID_M'], "At the foot of a huge, lonely crag of tawny rock: {DAVID_M}, stands on the right with one hand on the stone and listens to a lookout, a lean man of about thirty with black hair and a short black beard in a dark-brown tunic, who stands on the left and points back along the ravine. Behind them wait three more dark-haired, bearded men in grey and green wool tunics. All hands are empty: no weapons, no tools, no jars. {ONLYD}. Exactly five men. Medium-wide view.",
   "The lookout speaks quietly and points back; the others turn their heads and look." + LIPS + SAME)
 S('W26a', '23:26', 'T', [], "Seen from high above: {MOUNTAIN}, runs through the middle of the picture from the foreground to the horizon. On its left side a long column of soldiers with spears moves forward; on its right side, hidden from them by the ridge, a smaller band of men hurries the same way. {MAON}. No tents, no trees. Very wide view.",
   "Both tiny columns move slowly forward, each on its own side of the ridge; they never cross it and never meet." + AIR + SAME)
