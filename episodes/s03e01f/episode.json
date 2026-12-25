@@ -1,0 +1,2107 @@
+{
+ "id": "s03e01f",
+ "title": "Moses and the Plagues, part 6 of 6: the locusts, the darkness and the last warning",
+ "passage": "Exodus 10-11",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. The time of Moses in ancient Egypt and the deserts beside it, more than three thousand years ago: everyone fully dressed in simple garments of linen or wool, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no hieroglyphs, no borders, no watermark, no modern objects.",
+ "characters": {
+  "MOSES": {
+   "name": "Moses",
+   "ref": "refs/REF-MOSES.jpg",
+   "voice": "bm_daniel -1",
+   "desc": "Moses at eighty, a tall, upright, sinewy old man who looks about seventy, with sun-darkened olive-brown skin, a long, strong-boned, deeply lined face with a high forehead, a straight nose and deep-set, intense dark eyes under heavy straight grey brows, thick, curly iron-grey hair to his shoulders and a full, long iron-grey beard, wearing a calf-length long-sleeved tunic of undyed tan wool with a brown leather belt, a charcoal-grey wool mantle with one broad crimson stripe along its edge over his shoulders, and worn leather sandals"
+  },
+  "AARON": {
+   "name": "Aaron",
+   "ref": "refs/REF-AARON.jpg",
+   "voice": "bm_lewis",
+   "desc": "Aaron at eighty-three, a sturdy old man of middle height who looks about seventy-five, with warm olive-brown skin, a broad, open, kindly face with a rounded nose, full cheeks and warm dark brown eyes under white brows, short, wavy, snow-white hair and a neatly trimmed square white beard that reaches only his collarbones, wearing an ankle-length long-sleeved robe of undyed cream wool with a dark-blue woven sash, an olive-green wool mantle over his shoulders and simple leather sandals"
+  },
+  "PHARAOH_X": {
+   "name": "Pharaoh",
+   "ref": "refs/REF-PHARAOH-EXODUS.jpg",
+   "voice": "am_adam -2",
+   "desc": "Pharaoh, king of Egypt, a powerful, thick-necked man of about forty-five with reddish-brown skin, a broad, square, clean-shaven face, a heavy jaw, a short straight nose, full, scornful lips and large, heavy-lidded dark eyes lined with black kohl, wearing a royal headcloth of deep-blue and gold stripes that covers all his hair and falls to his shoulders, held by a gold band with a small gold cobra at the brow, a broad collar of gold and carnelian-red beads, a long robe of fine pleated white linen with long sleeves, a wide scarlet sash and gilded leather sandals"
+  },
+  "PRINCE": {
+   "name": "Pharaoh's firstborn son",
+   "ref": "refs/REF-PHARAOHS-SON.jpg",
+   "desc": "Pharaoh's firstborn son, a slim boy of about nine with reddish-brown skin, a round, serious, clean-featured face, dark eyes lined with black kohl, a shaved head with one thick black plaited side-lock hanging over his right ear, wearing an ankle-length long-sleeved robe of fine pleated white linen, a narrow blue sash, a small collar of gold and blue beads and small leather sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "HALL": "a pillared hall of the royal palace, with tall wooden columns painted red, blue and green, a floor of polished stone and linen hangings; no statues, no hieroglyphs or writing anywhere",
+  "INDOORS": "Indoors: no animals, no statues, no pictures and no writing on the walls",
+  "THRONE": "a high-backed throne of gilded wood standing on a low stone platform of three steps",
+  "OFFICIALS": "Pharaoh's officials, clean-shaven Egyptian men with reddish-brown skin and shoulder-length black hair, wearing ankle-length sleeved robes of pleated white linen and broad collars of coloured beads",
+  "CITYFOLK": "Egyptian townspeople with reddish-brown skin and straight black hair, the men clean-shaven in knee-length white linen tunics with short sleeves that cover the chest, the women in long, plain, sleeved white linen dresses",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "IMAGINED": "Painted as something spoken of that has not yet happened: in soft, pale golden light, with the edges of the picture fading into haze",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "HALLBG": "Behind there are only tall wooden columns painted red, blue and green and pale linen hangings, out of focus: indoors, no statues, no pictures and no writing",
+  "PLAINWALL": "Behind there is only a plain whitewashed wall: no windows, no statues, no pictures and no writing",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "HEBREWS": "Israelites: men with warm olive-brown skin, curly dark hair and full dark beards, in knee-length tunics of rough wool in undyed cream, brown and grey, and women in ankle-length long-sleeved wool dresses of dull red, brown and grey-blue with plain linen head scarves",
+  "GUARDS": "Egyptian soldiers, clean-shaven men with reddish-brown skin and short black hair, in knee-length belted white linen tunics with short sleeves that cover the chest, carrying bronze-headed spears held upright",
+  "STAFF": "a plain, crooked wooden shepherd's staff as tall as his shoulder",
+  "OPENBG": "No tents, no walls, no buildings and no town",
+  "NOBLOOD": "No blood and no wounds",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "THREE": "Exactly three people in the picture, no one else",
+  "HAILED": "the land of Egypt after the great hail: brown fields of flattened barley and flax, trees with torn leaves and snapped branches, and between them wide strips of low, fresh green wheat that survived; beyond them a broad, slow river and tawny desert cliffs; no pyramids, no temples, no obelisks",
+  "LOCUSTS": "tawny-brown locusts of ordinary natural size, no longer than a man's finger",
+  "SWARM": "a vast, dense swarm of locusts, seen from afar only as a long, dark brown cloud made of countless tiny specks",
+  "BARE": "the land of Egypt after the locusts: bare brown earth and gnawed stubble, grey trees and palms stripped to naked trunks and branches without one leaf, nothing green anywhere; no pyramids, no temples, no obelisks",
+  "PALACEH": "the royal palace of Egypt: a long, high, whitewashed mud-brick wall with one tall gateway framed in painted wood; no pyramids, no sphinx, no statues, no obelisks",
+  "BAREBG": "Behind there are only bare brown earth and an open sky: no tents, no walls, no buildings, no animals, nothing green",
+  "DARK": "Almost the whole picture is black: a thick, heavy, total darkness. No lamp, no fire, no moon, no stars and no window light",
+  "DUSKHALL": "Behind there are only tall wooden columns in deep shadow, out of focus: indoors, no statues, no pictures and no writing",
+  "HOUSE": "the inside of a small Israelite house with tan mud-brick walls, a low wooden roof and a few clay pots; no animals, no pictures and no writing",
+  "GOSHEN": "a scattered settlement of the family of Israel in Goshen: low, flat-roofed houses of tan mud brick with open doorways among bare earth yards; no pyramids, no temples, no palace",
+  "NODEAD": "Nobody is dead or hurt"
+ },
+ "voices": {
+  "G": "bm_george -2",
+  "MO": "bm_daniel -1",
+  "PH": "am_adam -2",
+  "OF": "am_michael"
+ },
+ "beats": [
+  {
+   "id": "b10_01",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD said to Moses,"
+    },
+    {
+     "sp": "G",
+     "text": "Go to Pharaoh, for I have hardened his heart and the hearts of his officials, that I may perform these miraculous signs of Mine among them,"
+    }
+   ]
+  },
+  {
+   "id": "b10_02",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "and that you may tell your children and grandchildren how severely I dealt with the Egyptians when I performed miraculous signs among them, so that all of you may know that I am the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b10_03",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Moses and Aaron went to Pharaoh and told him,"
+    },
+    {
+     "sp": "MO",
+     "text": "This is what the LORD, the God of the Hebrews, says: ‘How long will you refuse to humble yourself before Me? Let My people go, so that they may worship Me."
+    }
+   ]
+  },
+  {
+   "id": "b10_04",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "But if you refuse to let My people go, I will bring locusts into your territory tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "b10_05",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "They will cover the face of the land so that no one can see it. They will devour whatever is left after the hail and eat every tree that grows in your fields."
+    }
+   ]
+  },
+  {
+   "id": "b10_06",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "They will fill your houses and the houses of all your officials and every Egyptian—something neither your fathers nor your grandfathers have seen since the day they came into this land.’"
+    },
+    {
+     "sp": "N",
+     "text": "Then Moses turned and left Pharaoh’s presence."
+    }
+   ]
+  },
+  {
+   "id": "b10_07",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Pharaoh’s officials asked him,"
+    },
+    {
+     "sp": "OF",
+     "text": "How long will this man be a snare to us? Let the people go, so that they may worship the LORD their God. Do you not yet realize that Egypt lies in ruins?"
+    }
+   ]
+  },
+  {
+   "id": "b10_08",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Moses and Aaron were brought back to Pharaoh."
+    },
+    {
+     "sp": "PH",
+     "text": "Go, worship the LORD your God,"
+    },
+    {
+     "sp": "N",
+     "text": "he said."
+    },
+    {
+     "sp": "PH",
+     "text": "But who exactly will be going?"
+    }
+   ]
+  },
+  {
+   "id": "b10_09",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "We will go with our young and old,"
+    },
+    {
+     "sp": "N",
+     "text": "Moses replied."
+    },
+    {
+     "sp": "MO",
+     "text": "We will go with our sons and daughters, and with our flocks and herds, for we must hold a feast to the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b10_10",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Pharaoh told them,"
+    },
+    {
+     "sp": "PH",
+     "text": "May the LORD be with you if I ever let you go with your little ones. Clearly you are bent on evil."
+    }
+   ]
+  },
+  {
+   "id": "b10_11",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PH",
+     "text": "No, only the men may go and worship the LORD, since that is what you have been requesting."
+    },
+    {
+     "sp": "N",
+     "text": "And Moses and Aaron were driven from Pharaoh’s presence."
+    }
+   ]
+  },
+  {
+   "id": "b10_12",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD said to Moses,"
+    },
+    {
+     "sp": "G",
+     "text": "Stretch out your hand over the land of Egypt, so that the locusts may swarm over it and devour every plant in the land—everything that the hail has left behind."
+    }
+   ]
+  },
+  {
+   "id": "b10_13",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Moses stretched out his staff over the land of Egypt, and throughout that day and night the LORD sent an east wind across the land. By morning the east wind had brought the locusts."
+    }
+   ]
+  },
+  {
+   "id": "b10_14",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The locusts swarmed across the land and settled over the entire territory of Egypt. Never before had there been so many locusts, and never again will there be."
+    }
+   ]
+  },
+  {
+   "id": "b10_15",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They covered the face of all the land until it was black, and they consumed all the plants on the ground and all the fruit on the trees that the hail had left behind. Nothing green was left on any tree or plant in all the land of Egypt."
+    }
+   ]
+  },
+  {
+   "id": "b10_16",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Pharaoh quickly summoned Moses and Aaron and said,"
+    },
+    {
+     "sp": "PH",
+     "text": "I have sinned against the LORD your God and against you."
+    }
+   ]
+  },
+  {
+   "id": "b10_17",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PH",
+     "text": "Now please forgive my sin once more and appeal to the LORD your God, that He may remove this death from me."
+    }
+   ]
+  },
+  {
+   "id": "b10_18",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Moses left Pharaoh’s presence and appealed to the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b10_19",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the LORD changed the wind to a very strong west wind that carried off the locusts and blew them into the Red Sea. Not a single locust remained anywhere in Egypt."
+    }
+   ]
+  },
+  {
+   "id": "b10_20",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the LORD hardened Pharaoh’s heart, and he would not let the Israelites go."
+    }
+   ]
+  },
+  {
+   "id": "b10_21",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD said to Moses,"
+    },
+    {
+     "sp": "G",
+     "text": "Stretch out your hand toward heaven, so that darkness may spread over the land of Egypt—a palpable darkness."
+    }
+   ]
+  },
+  {
+   "id": "b10_22",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Moses stretched out his hand toward heaven, and total darkness covered all the land of Egypt for three days."
+    }
+   ]
+  },
+  {
+   "id": "b10_23",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "No one could see anyone else, and for three days no one left his place. Yet all the Israelites had light in their dwellings."
+    }
+   ]
+  },
+  {
+   "id": "b10_24",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Pharaoh summoned Moses and said,"
+    },
+    {
+     "sp": "PH",
+     "text": "Go, worship the LORD. Even your little ones may go with you; only your flocks and herds must stay behind."
+    }
+   ]
+  },
+  {
+   "id": "b10_25",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Moses replied,"
+    },
+    {
+     "sp": "MO",
+     "text": "You must also provide us with sacrifices and burnt offerings to present to the LORD our God."
+    }
+   ]
+  },
+  {
+   "id": "b10_26",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "Even our livestock must go with us; not a hoof will be left behind, for we will need some of them to worship the LORD our God, and we will not know how we are to worship the LORD until we arrive."
+    }
+   ]
+  },
+  {
+   "id": "b10_27",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the LORD hardened Pharaoh’s heart, and he was unwilling to let them go."
+    }
+   ]
+  },
+  {
+   "id": "b10_28",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PH",
+     "text": "Depart from me!"
+    },
+    {
+     "sp": "N",
+     "text": "Pharaoh said to Moses."
+    },
+    {
+     "sp": "PH",
+     "text": "Make sure you never see my face again, for on the day you see my face, you will die."
+    }
+   ]
+  },
+  {
+   "id": "b10_29",
+   "ref": {
+    "book": "EXO",
+    "ch": 10,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "As you say,"
+    },
+    {
+     "sp": "N",
+     "text": "Moses replied,"
+    },
+    {
+     "sp": "MO",
+     "text": "I will never see your face again."
+    }
+   ]
+  },
+  {
+   "id": "b11_01",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD said to Moses,"
+    },
+    {
+     "sp": "G",
+     "text": "I will bring upon Pharaoh and Egypt one more plague. After that, he will allow you to leave this place. And when he lets you go, he will drive you out completely."
+    }
+   ]
+  },
+  {
+   "id": "b11_02",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Now announce to the people that men and women alike should ask their neighbors for articles of silver and gold."
+    }
+   ]
+  },
+  {
+   "id": "b11_03",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the LORD gave the people favor in the sight of the Egyptians. Moreover, Moses himself was highly regarded in Egypt by Pharaoh’s officials and by the people."
+    }
+   ]
+  },
+  {
+   "id": "b11_04",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Moses declared,"
+    },
+    {
+     "sp": "MO",
+     "text": "This is what the LORD says: ‘About midnight I will go throughout Egypt,"
+    }
+   ]
+  },
+  {
+   "id": "b11_05",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "and every firstborn son in the land of Egypt will die, from the firstborn of Pharaoh who sits on his throne, to the firstborn of the servant girl behind the hand mill, as well as the firstborn of all the cattle."
+    }
+   ]
+  },
+  {
+   "id": "b11_06",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "Then a great cry will go out over all the land of Egypt. Such an outcry has never been heard before and will never be heard again."
+    }
+   ]
+  },
+  {
+   "id": "b11_07",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "But among all the Israelites, not even a dog will snarl at man or beast.’ Then you will know that the LORD makes a distinction between Egypt and Israel."
+    }
+   ]
+  },
+  {
+   "id": "b11_08",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MO",
+     "text": "And all these officials of yours will come and bow before me, saying, ‘Go, you and all the people who follow you!’ After that, I will depart."
+    },
+    {
+     "sp": "N",
+     "text": "And hot with anger, Moses left Pharaoh’s presence."
+    }
+   ]
+  },
+  {
+   "id": "b11_09",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The LORD said to Moses,"
+    },
+    {
+     "sp": "G",
+     "text": "Pharaoh will not listen to you, so that My wonders may be multiplied in the land of Egypt."
+    }
+   ]
+  },
+  {
+   "id": "b11_10",
+   "ref": {
+    "book": "EXO",
+    "ch": 11,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Moses and Aaron did all these wonders before Pharaoh, but the LORD hardened Pharaoh’s heart so that he would not let the Israelites go out of his land."
+    }
+   ],
+   "pause": 1.2
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-PHARAOHS-SON",
+   "refs": [],
+   "prompt": "Character reference sheet of {PRINCE}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. Empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "J01a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands alone on a low rise of bare ground at first light, his face lifted, listening; soft clear light from the open sky outside the picture falls on his face. {ONE}. {FORMLESS}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "J01b",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "{PHARAOH_X}, sits on {THRONE}, with a face like stone, and on each side of the throne stands one of {OFFICIALS}, with a closed, unfriendly face. {THREE}. {HALL}. Medium view."
+  },
+  {
+   "id": "J01c",
+   "refs": [],
+   "prompt": "The wide land seen from a height in grey morning light: {HAILED}. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "J02a",
+   "refs": [],
+   "prompt": "Many years later an aged Israelite grandfather with a long white beard and a brown wool tunic sits on a mat and tells a story to four children who sit before him and listen, by the warm light of one small clay oil lamp. {HOUSE}. Exactly five people in the picture: one old man and four children. Medium view."
+  },
+  {
+   "id": "J02b",
+   "refs": [],
+   "prompt": "Close view of the faces of an Israelite boy and girl of about eight with curly dark hair, in plain wool tunics, looking up with wide, wondering eyes in warm lamplight. Head and shoulders only. Exactly two children in the picture. Behind them there is only a dark mud-brick wall."
+  },
+  {
+   "id": "J02c",
+   "refs": [],
+   "prompt": "An Israelite father and mother, an old woman and two children, {HEBREWS}, stand close together at the doorway of a mud-brick house at evening and lift their faces to a clear, quiet sky. Exactly five people in the picture. {FORMLESS}. Medium view."
+  },
+  {
+   "id": "J03a",
+   "refs": [
+    "MOSES",
+    "AARON"
+   ],
+   "prompt": "{MOSES}, and {AARON}, walk side by side, seen from behind, along a road between broken, hail-torn palm trees toward {PALACEH}. The white-haired man in the olive-green mantle carries {STAFF}; the other carries nothing. {TWO}. Wide view."
+  },
+  {
+   "id": "J03b",
+   "refs": [
+    "MOSES",
+    "AARON",
+    "PHARAOH_X"
+   ],
+   "prompt": "{MOSES}, and {AARON}, stand side by side on the left before {PHARAOH_X}, who sits on {THRONE}, on the right. The white-haired man holds {STAFF}. {THREE}. {HALL}. Wide view."
+  },
+  {
+   "id": "J03c",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Close view of the face of {MOSES}, speaking with stern, sorrowful authority, looking straight at someone out of the picture. Head and shoulders only. {ONE}. {HALLBG}. {NOHALO}."
+  },
+  {
+   "id": "J03d",
+   "refs": [],
+   "prompt": "Many {HEBREWS}, bow down in worship on wide open desert ground before bare hills, with a clear light over them. {IMAGINED}. {FORMLESS}. {OPENBG}. Wide view."
+  },
+  {
+   "id": "J04a",
+   "refs": [],
+   "prompt": "{HAILED}; and far away along the whole eastern horizon, under a pale morning sky, a thin, low, dark brown band has appeared. {EMPTY}. {IMAGINED}. Very wide view."
+  },
+  {
+   "id": "J04b",
+   "refs": [
+    "AARON",
+    "MOSES"
+   ],
+   "prompt": "{AARON}, stands on the left holding {STAFF}, and watches with a worried face while {MOSES}, beside him on the right points with one outstretched arm toward the east door of the hall. {TWO}. {HALLBG}. Medium view."
+  },
+  {
+   "id": "J05a",
+   "refs": [],
+   "prompt": "Close view of one single tawny-brown locust sitting on a blade of fresh green wheat, the field soft and green behind it. No people. Close view."
+  },
+  {
+   "id": "J05b",
+   "refs": [],
+   "prompt": "The ground of a field completely covered with {LOCUSTS}, side by side like a living carpet, so that no earth can be seen between them. No people. Low, close view."
+  },
+  {
+   "id": "J05c",
+   "refs": [],
+   "prompt": "A fig tree with torn green leaves on hail-broken branches, its trunk and boughs crusted thick with {LOCUSTS}, eating the leaves. No people. Medium view."
+  },
+  {
+   "id": "J06a",
+   "refs": [],
+   "prompt": "The room of an Egyptian house with a low table, a bed and clay jars, all overrun with {LOCUSTS}, on the floor, the bed, the table and the walls. No people. {PLAINWALL}. {IMAGINED}. Medium view."
+  },
+  {
+   "id": "J06b",
+   "refs": [],
+   "prompt": "An aged, white-haired Egyptian man in a long white linen robe sits on a bench before a whitewashed wall between his grown son and his grandson, a boy; the old man slowly shakes his head: he has never seen such a thing. {THREE}, all with reddish-brown skin and dressed in white linen. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "J06c",
+   "refs": [
+    "MOSES",
+    "PHARAOH_X"
+   ],
+   "prompt": "{MOSES}, has turned his back on the king and walks toward us out of the hall with a grave face; behind him, smaller, {PHARAOH_X}, sits on {THRONE}, and looks after him. {TWO}. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "J07a",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "Three {OFFICIALS}, lean toward {PHARAOH_X}, on {THRONE}, and plead with him with open, empty hands; the king looks away from them, frowning. Exactly four people in the picture. {HALL}. Medium view."
+  },
+  {
+   "id": "J07b",
+   "refs": [],
+   "prompt": "Close view of the face of a worried old Egyptian official with reddish-brown skin, a clean-shaven lined face, shoulder-length grey-black hair and a broad collar of coloured beads over white linen, speaking earnestly. Head and shoulders only. {ONE}. {HALLBG}."
+  },
+  {
+   "id": "J07c",
+   "refs": [],
+   "prompt": "Two {OFFICIALS}, seen from behind, stand on a high palace terrace and look out over the ruined country below: {HAILED}. {TWO}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "J08a",
+   "refs": [
+    "MOSES",
+    "AARON"
+   ],
+   "prompt": "Two {OFFICIALS}, lead {MOSES}, and {AARON}, back between tall painted columns into the hall; the two old brothers walk upright and calm in the middle, and the white-haired one carries {STAFF}. Exactly four people in the picture. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "J08b",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "{PHARAOH_X}, leans forward on {THRONE}, one hand on his knee, and asks a question with narrowed, suspicious eyes. {ONE}. {HALL}. Medium view."
+  },
+  {
+   "id": "J09a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, answers with his head high and one open, empty hand held out before him. {ONE}. {HALLBG}. Medium view."
+  },
+  {
+   "id": "J09b",
+   "refs": [],
+   "prompt": "{HEBREWS}, old and young together, walk along an open road: white-haired old men and women leaning on sticks, mothers with babies, fathers with small children on their shoulders. {IMAGINED}. {OPENBG}. Medium-wide view."
+  },
+  {
+   "id": "J09c",
+   "refs": [],
+   "prompt": "Israelite boys and girls in wool tunics walk among a great flock of white and brown sheep and goats and a few long-horned cattle across open ground. {IMAGINED}. {OPENBG}. Wide view."
+  },
+  {
+   "id": "J10a",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "{PHARAOH_X}, sits back on {THRONE}, with a bitter, mocking smile, lips closed, and lifts one hand in scorn. {ONE}. {HALL}. Medium view."
+  },
+  {
+   "id": "J10b",
+   "refs": [],
+   "prompt": "Three small Israelite children in plain wool tunics sit together on the doorstep of a mud-brick house and look at us with serious dark eyes. Exactly three children in the picture and no one else. Medium-close view."
+  },
+  {
+   "id": "J11a",
+   "refs": [],
+   "prompt": "A column of only grown men, bearded Israelites in knee-length wool tunics, walks away from us along a road, while far behind at the roadside the women and children stand and watch them go. {IMAGINED}. {OPENBG}. Wide view."
+  },
+  {
+   "id": "J11b",
+   "refs": [
+    "MOSES",
+    "AARON"
+   ],
+   "prompt": "Four {GUARDS}, drive {MOSES}, and {AARON}, before them out through the tall doorway of the hall, their spears held upright; the two old brothers walk ahead with straight backs. The white-haired one carries {STAFF}. Exactly six people in the picture. {HALL}. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "J12a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands on a stony hill above the river land with bowed head, listening, {STAFF}, in his hand; soft clear light from outside the picture falls on his shoulders. {ONE}. {FORMLESS}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "J12b",
+   "refs": [],
+   "prompt": "What the hail has left behind: a strip of low, fresh green wheat, and beside it a pomegranate tree with broken branches, some green leaves and a few red fruits. {EMPTY}. No buildings. Medium view."
+  },
+  {
+   "id": "J12c",
+   "refs": [],
+   "prompt": "Seen from a high hill, the broad land lies open and unsuspecting in the afternoon light, green strips among the brown: {HAILED}. {EMPTY}. No buildings. Very wide view."
+  },
+  {
+   "id": "J13a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, seen from the side, stands on a hilltop and stretches out {STAFF}, in his right hand over the wide land below: {HAILED}. {ONE}. No buildings. Wide view."
+  },
+  {
+   "id": "J13b",
+   "refs": [],
+   "prompt": "A strong wind blows across the fields beside the river at evening: the date palms with torn fronds and the green wheat all bend hard in one direction, from right to left, under a dull yellow-grey sky. {EMPTY}. No buildings. Wide view."
+  },
+  {
+   "id": "J13c",
+   "refs": [],
+   "prompt": "Deep night over an Egyptian town of flat-roofed mud-brick houses: one bent palm tree and a few linen cloths on a roof line stream in a strong wind, dim starlight. {EMPTY}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "J13d",
+   "refs": [],
+   "prompt": "Early morning: from the eastern horizon {SWARM}, comes over the desert cliffs toward the green strips of the river land, darkening a pale sky. {EMPTY}. No buildings, no sun disc. Very wide view."
+  },
+  {
+   "id": "J14a",
+   "refs": [],
+   "prompt": "{SWARM}, fills the whole sky above a broad river and its banks, turning the daylight brown. {EMPTY}. No buildings. Very wide view."
+  },
+  {
+   "id": "J14b",
+   "refs": [],
+   "prompt": "{LOCUSTS}, pour down out of the air onto a strip of green wheat, thousands of them already clinging to the stalks. No people. Low, medium view."
+  },
+  {
+   "id": "J14c",
+   "refs": [],
+   "prompt": "Five {CITYFOLK}, stand in a street of plain mud-brick houses with their arms raised over their heads and stare up at a sky dark with {SWARM}. Exactly five people in the picture. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "J15a",
+   "refs": [],
+   "prompt": "A wide plain beside the river, black from edge to edge with locusts that cover all the ground, the paths and the flat roofs of a small town, under a brown sky. {EMPTY}. No pyramids. Very wide view from above."
+  },
+  {
+   "id": "J15b",
+   "refs": [],
+   "prompt": "Close view of a branch with three red pomegranates half eaten away by {LOCUSTS}, that cling to the fruits and to the last torn leaves. No people. Close view."
+  },
+  {
+   "id": "J15c",
+   "refs": [],
+   "prompt": "An Egyptian farmer in a knee-length white linen tunic with short sleeves and his wife in a long white dress beat at the {LOCUSTS}, on their last green rows with cloths, in vain. {TWO}. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "J15d",
+   "refs": [],
+   "prompt": "One great tree, stripped completely bare, every leaf and all bark of the twigs gnawed away, stands grey against an empty sky; at its foot the ground is naked brown earth. {EMPTY}. Nothing green anywhere, no buildings. Medium-wide view."
+  },
+  {
+   "id": "J15e",
+   "refs": [],
+   "prompt": "{BARE}. {EMPTY}. A dull river winds through it under a heavy sky. Very wide view from above."
+  },
+  {
+   "id": "J16a",
+   "refs": [
+    "MOSES",
+    "AARON",
+    "PHARAOH_X"
+   ],
+   "prompt": "{PHARAOH_X}, has risen from his throne and comes down its steps with both hands held out toward {MOSES}, and {AARON}, who have just come in on the left and stand still; a few {LOCUSTS}, crawl on the floor. {THREE}. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "J16b",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "Close view of the face of {PHARAOH_X}, humbled and frightened for a moment, his eyes lowered, speaking low. Head and shoulders only. {ONE}. {HALLBG}."
+  },
+  {
+   "id": "J17a",
+   "refs": [
+    "PHARAOH_X",
+    "MOSES"
+   ],
+   "prompt": "{PHARAOH_X}, stands on the right with bowed head and one hand on his chest, asking for forgiveness, before {MOSES}, who stands on the left and looks at him gravely. {TWO}. {HALL}. Medium view."
+  },
+  {
+   "id": "J17b",
+   "refs": [],
+   "prompt": "On the polished stone floor of the hall and on the steps of the gilded throne sit many {LOCUSTS}, and beside them stands an empty offering bowl. No people. {HALLBG}. Low, close view."
+  },
+  {
+   "id": "J18a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, kneels alone on bare, gnawed ground at evening with both open hands lifted, praying toward the sky. {ONE}. {BAREBG}. {FORMLESS}. Medium-wide view."
+  },
+  {
+   "id": "J19a",
+   "refs": [],
+   "prompt": "A mighty wind sweeps {SWARM}, up from the bare brown land and carries it away toward the horizon on the right, leaving a clear pale sky behind it on the left. {EMPTY}. Nothing green, no buildings. Very wide view."
+  },
+  {
+   "id": "J19b",
+   "refs": [],
+   "prompt": "{SWARM}, blows out over the open Red Sea, deep-blue wind-driven water between bare tawny shores, and sinks down toward the waves. {EMPTY}. No boats. Very wide view."
+  },
+  {
+   "id": "J19c",
+   "refs": [],
+   "prompt": "A bare, swept earth courtyard before a plain whitewashed house in clean, clear morning light: not one insect anywhere, only a dead, leafless tree and its thin shadow. {EMPTY}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "J20a",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "{PHARAOH_X}, sits upright again on {THRONE}, in his clean, quiet hall, his jaw set, his face closed and hard, one palm raised in refusal. {ONE}. There are no insects. {HALL}. Medium view."
+  },
+  {
+   "id": "J21a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands on a bare rise at noon and lifts his eyes, listening; soft clear light from outside the picture on his face. {ONE}. {BAREBG}. {FORMLESS}. Medium-close view."
+  },
+  {
+   "id": "J21b",
+   "refs": [],
+   "prompt": "{BARE}, under a wide sky from which the light is being drawn away: a deep, even blackness closes in over the land from every side of the sky. {EMPTY}. No storm clouds, no lightning. Very wide view."
+  },
+  {
+   "id": "J22a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, seen from behind and a little from the side, stands on bare ground and stretches one open hand up toward a sky that is turning black above him. {ONE}. {BAREBG}. Medium-wide view."
+  },
+  {
+   "id": "J22b",
+   "refs": [],
+   "prompt": "Blackness rolls over a town of flat-roofed mud-brick houses at midday: half the town is already swallowed in total darkness, the other half still lies in a last dull grey light. {EMPTY}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "J22c",
+   "refs": [],
+   "prompt": "{DARK}, over a whole land; only the faintest dark-grey line shows where a river bank and the edge of a roof might be. {EMPTY}. Wide view."
+  },
+  {
+   "id": "J23a",
+   "refs": [],
+   "prompt": "{DARK}. Only very faint dark-grey outlines show an Egyptian man, woman and child who sit on the floor of a room, close together, holding on to one another, their eyes open and seeing nothing. {THREE}. {NODEAD}. Medium view."
+  },
+  {
+   "id": "J23b",
+   "refs": [],
+   "prompt": "{DARK}. Only the faintest dark-grey light shows an outstretched hand and forearm in a white linen sleeve that feels its way along a rough mud-brick wall. {HANDS}: exactly one hand. Close view."
+  },
+  {
+   "id": "J23c",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "{DARK}. Only very faint dark-grey outlines show {PHARAOH_X}, who sits alone on his throne, unmoving, one hand gripping the arm of the seat, staring into the blackness. {ONE}. Medium view."
+  },
+  {
+   "id": "J23d",
+   "refs": [],
+   "prompt": "{HOUSE}, full of warm, golden light: an Israelite father, mother, grandmother and two children sit round a low mat with bread and bowls and look at one another's bright faces. {HEBREWS}. Exactly five people in the picture. Medium view."
+  },
+  {
+   "id": "J23e",
+   "refs": [],
+   "prompt": "{GOSHEN}: warm light shines out of every open doorway and window of the houses, while beyond them, at the edge of the settlement, stands a wall of total blackness. {EMPTY}. Wide view."
+  },
+  {
+   "id": "J24a",
+   "refs": [
+    "PHARAOH_X",
+    "MOSES"
+   ],
+   "prompt": "In a dim, shadowy hall {PHARAOH_X}, sits heavily on {THRONE}, on the right, tired and hollow-eyed, and speaks to {MOSES}, who stands alone before him on the left. {TWO}. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "J24b",
+   "refs": [],
+   "prompt": "Israelite mothers and fathers, {HEBREWS}, walk along an open road holding small children by the hand; behind them there is not a single animal. {IMAGINED}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "J24c",
+   "refs": [],
+   "prompt": "A large flock of sheep and goats and some long-horned cattle stand shut in behind the closed wooden gate of a rough stone fold and look out over the wall. No people. Nothing green anywhere. Medium view."
+  },
+  {
+   "id": "J25a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands upright and answers with a firm, steady look and one empty hand laid flat against his own chest. {ONE}. {DUSKHALL}. Medium view."
+  },
+  {
+   "id": "J25b",
+   "refs": [],
+   "prompt": "A rough altar of unhewn stones stands ready on open desert ground, with a pile of cut firewood beside it and three white sheep and one brown bull standing near. No fire, no slaughter, no people. {IMAGINED}. {OPENBG}. Medium-wide view."
+  },
+  {
+   "id": "J26a",
+   "refs": [],
+   "prompt": "Close, low view of the hooves and legs of many sheep, goats and cattle walking together over dry, bare ground. No people. Low view."
+  },
+  {
+   "id": "J26b",
+   "refs": [],
+   "prompt": "Israelite herdsmen, bearded men in brown wool tunics with long wooden staffs, lead a great mixed herd of cattle, sheep and goats across a wide, bare plain toward far hills. {IMAGINED}. {OPENBG}. Wide view."
+  },
+  {
+   "id": "J26c",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Close view of the face of {MOSES}, unyielding and calm, looking straight ahead at someone out of the picture. Head and shoulders only. {ONE}. {DUSKHALL}. {NOHALO}."
+  },
+  {
+   "id": "J26d",
+   "refs": [],
+   "prompt": "Many {HEBREWS}, with their flocks around them stand on a wide desert plain at the foot of one great bare mountain and look up at it, waiting. {IMAGINED}. {FORMLESS}. {OPENBG}. Very wide view."
+  },
+  {
+   "id": "J27a",
+   "refs": [],
+   "prompt": "Close view of a powerful man's clenched fist, coming from a long sleeve of fine pleated white linen, pressed on the gilded wooden arm of a throne. {HANDS}: exactly one hand. {DUSKHALL}."
+  },
+  {
+   "id": "J28a",
+   "refs": [
+    "PHARAOH_X",
+    "MOSES"
+   ],
+   "prompt": "{PHARAOH_X}, has sprung up from his throne on the right and points with an outstretched arm toward the door, his face dark with rage, at {MOSES}, who stands unmoved before him on the left. {TWO}. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "J28b",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "Close view of the face of {PHARAOH_X}, full of cold fury, his eyes fixed on us, speaking a threat between tight lips. Head and shoulders only. {ONE}. {DUSKHALL}."
+  },
+  {
+   "id": "J28c",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands still and straight, his hands at his sides, his eyes steady, unafraid. {ONE}. {DUSKHALL}. Medium view."
+  },
+  {
+   "id": "J29a",
+   "refs": [
+    "MOSES",
+    "PHARAOH_X"
+   ],
+   "prompt": "{MOSES}, on the left and {PHARAOH_X}, on the right stand face to face in profile, an arm's length apart, and look into each other's eyes for the last time. {TWO}. {DUSKHALL}. Medium-close view."
+  },
+  {
+   "id": "K01a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands in the shadowed hall with his head a little inclined, listening to a voice no one else hears; a soft clear light from outside the picture rests on his grey hair. {ONE}. {FORMLESS}. {DUSKHALL}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "K01b",
+   "refs": [],
+   "prompt": "An empty gilded throne on its low stone platform stands in a silent, dark hall at night, and one long, deep shadow lies across it from side to side. No people. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "K01c",
+   "refs": [],
+   "prompt": "By night {CITYFOLK}, stand in the doorways of a town and wave their arms, urging on a crowd of {HEBREWS}, who hurry out along the street with bundles on their shoulders. {IMAGINED}. {NOWRITE}. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "K02a",
+   "refs": [],
+   "prompt": "In a village lane an Israelite woman of about forty in a dull-red wool dress and linen head scarf speaks politely, her hands folded, to her Egyptian neighbour, a woman of about forty with straight black hair in a long white linen dress, who stands in her doorway and listens kindly. {TWO}. {PLAINWALL}. Medium view."
+  },
+  {
+   "id": "K02b",
+   "refs": [],
+   "prompt": "Close view of silver bowls, gold armlets, silver rings and a small gold cup laid out on a plain linen cloth. No people, no coins, no writing. Close view."
+  },
+  {
+   "id": "K03a",
+   "refs": [],
+   "prompt": "An Egyptian man in a white linen tunic with short sleeves stands in his doorway and holds out a silver bowl in both hands to a bearded Israelite man in a brown wool tunic, with a friendly face; the Israelite takes hold of its rim. {TWO}. There is only one bowl. {PLAINWALL}. Medium view."
+  },
+  {
+   "id": "K03b",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, walks along a palace colonnade, and three {OFFICIALS}, step aside for him and lower their heads with respect. Exactly four people in the picture. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "K03c",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "In a street of plain mud-brick houses {CITYFOLK}, men, women and children, stand along the walls and look with awe and respect at {MOSES}, who walks past them alone. {NOWRITE}. Nothing green anywhere. Medium-wide view."
+  },
+  {
+   "id": "K04a",
+   "refs": [
+    "MOSES",
+    "PHARAOH_X"
+   ],
+   "prompt": "{MOSES}, stands on the left and declares his message with one hand lifted, his face solemn, before {PHARAOH_X}, who sits rigid on {THRONE}, on the right between two silent {OFFICIALS}. Exactly four people in the picture. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "K04b",
+   "refs": [],
+   "prompt": "Midnight over all Egypt: a sleeping town of flat mud-brick roofs beside a dark river under a deep blue-black sky with a few small stars. No lights in any window, no pyramids. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "K05a",
+   "refs": [
+    "PHARAOH_X",
+    "PRINCE"
+   ],
+   "prompt": "{PHARAOH_X}, sits on {THRONE}, and beside the throne stands {PRINCE}, his hand on the arm of his father's seat; a deep shadow lies behind them both. {TWO}. {HALL}. {NODEAD}. Medium view."
+  },
+  {
+   "id": "K05b",
+   "refs": [],
+   "prompt": "An Egyptian servant woman of about thirty-five with reddish-brown skin and tied-back black hair, in a plain, sleeved, coarse linen dress, kneels and grinds grain with a stone rubbed on a flat stone hand mill, and her small son sits by the wall and watches her, by the light of one clay lamp. {TWO}. {PLAINWALL}. {NODEAD}. Medium view."
+  },
+  {
+   "id": "K05c",
+   "refs": [],
+   "prompt": "A brown cow stands with her young calf close at her side in a dim mud-brick stall at night, the calf looking toward us. Exactly two animals. No people. Medium view."
+  },
+  {
+   "id": "K06a",
+   "refs": [],
+   "prompt": "Night in an Egyptian town: lamps are lit in every house, doors stand open, and {CITYFOLK}, stand in the street and on the roofs with their hands on their heads and lifted faces, crying out in grief. {IMAGINED}. {NODEAD}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "K06b",
+   "refs": [],
+   "prompt": "Close view of an Egyptian mother of about thirty-five with straight black hair, in a white linen dress, who bows her head and covers her whole face with both hands, by lamplight in a dark room. Head and shoulders only. {ONE}. {PLAINWALL}."
+  },
+  {
+   "id": "K07a",
+   "refs": [],
+   "prompt": "A brown dog lies quietly on the earth before the open, softly lit doorway of a mud-brick house at night, its head on its paws, its mouth closed. Exactly one dog. No people. {GOSHEN}. Medium view."
+  },
+  {
+   "id": "K07b",
+   "refs": [],
+   "prompt": "At night an Israelite father, mother and two children, {HEBREWS}, walk calmly with three sheep past a brown dog that sits quietly at the roadside with its mouth closed and watches them. Exactly four people, three sheep and one dog. Behind them there are only dark mud-brick houses. Medium view."
+  },
+  {
+   "id": "K07c",
+   "refs": [],
+   "prompt": "Seen from above at night, one straight canal divides two settlements of mud-brick houses: on the left bank warm, peaceful light in the doorways, on the right bank cold, heavy darkness. {EMPTY}. No pyramids, nothing green. Very wide view."
+  },
+  {
+   "id": "K08a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Six {OFFICIALS}, kneel and bow with their foreheads to the ground in a bare earth yard before {MOSES}, who stands upright over them. Exactly seven people in the picture. {IMAGINED}. {PLAINWALL}. Medium-wide view."
+  },
+  {
+   "id": "K08b",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Close view of the face of {MOSES}, hot with righteous anger, his heavy brows drawn together, his dark eyes blazing at someone out of the picture, his lips pressed together. Head and shoulders only. {ONE}. {DUSKHALL}. {NOHALO}."
+  },
+  {
+   "id": "K08c",
+   "refs": [
+    "MOSES",
+    "PHARAOH_X"
+   ],
+   "prompt": "{MOSES}, seen from behind, strides away from the throne toward the tall, bright doorway of the hall; at the side of the picture {PHARAOH_X}, sits on {THRONE}, and stares after him. {TWO}. {HALL}. Wide view."
+  },
+  {
+   "id": "K09a",
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "{MOSES}, stands alone at dusk outside the city with bowed head, his anger gone, listening; soft clear light from outside the picture on his face. {ONE}. {BAREBG}. {FORMLESS}. Medium view."
+  },
+  {
+   "id": "K09b",
+   "refs": [],
+   "prompt": "{BARE}, at evening, with small silent mud-brick towns along a dull river, the whole ruined land lying waiting under a heavy, darkening sky. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "K10a",
+   "refs": [
+    "MOSES",
+    "AARON"
+   ],
+   "prompt": "{MOSES}, and {AARON}, stand side by side on a bare rise at evening and look down over the silent land; the white-haired man leans on {STAFF}. {TWO}. {BAREBG}. Medium-wide view."
+  },
+  {
+   "id": "K10b",
+   "refs": [
+    "PHARAOH_X"
+   ],
+   "prompt": "{PHARAOH_X}, sits alone on {THRONE}, small in the middle of a huge, dark, empty hall, his face hard and still. {ONE}. {HALL}. Wide view."
+  },
+  {
+   "id": "K10c",
+   "refs": [],
+   "prompt": "{GOSHEN}, at nightfall: here and there {HEBREWS}, stand in their lit doorways and look out into the dark, waiting. {NOWRITE}. Nothing green. Wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-J01a",
+   "from": "J01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stands listening and breathes slowly; his mouth stays closed. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J01b",
+   "from": "J01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king and the two men breathe and stare ahead without a word; the king's fingers tighten on the arm of the throne. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J01c",
+   "from": "J01c",
+   "duration": 6,
+   "prompt": "Animate this painting. The river glitters dully. The fields, the trees and the sky stay exactly as they are painted: no dust, no smoke, no new clouds. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J02a",
+   "from": "J02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks quietly and lifts one hand a little; the children sit still and listen. Exactly five people. The flame of the small lamp stays small. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J02b",
+   "from": "J02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two children listen, blink and breathe. Their mouths stay closed. Their eyes stay dark and natural. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J02c",
+   "from": "J02c",
+   "duration": 6,
+   "prompt": "Animate this painting. The family stands together and looks up; the mother draws a child closer. Exactly five people. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J03a",
+   "from": "J03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two old men walk slowly away from us toward the gateway and become a little smaller. They never turn round. Exactly two people. The staff stays plain wood. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J03b",
+   "from": "J03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The grey-haired man speaks quietly to the king; the other two stay still. Exactly three people. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J03c",
+   "from": "J03c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks a few quiet, firm words and looks steadily ahead. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J03d",
+   "from": "J03d",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stay bowed low; a few slowly bow deeper. Everyone stays in place. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J04a",
+   "from": "J04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far dark band on the horizon thickens very slowly. It stays far away. Nothing else changes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J04b",
+   "from": "J04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The grey-haired man keeps his arm stretched out; the white-haired man looks where he points and breathes. Exactly two people. The staff stays plain wood. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J05a",
+   "from": "J05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The locust sits and moves its jaws and feelers a little; the blade of wheat sways very slightly. It stays the same size and does not fly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J05b",
+   "from": "J05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The locusts crawl slowly over one another on the ground. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J05c",
+   "from": "J05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The locusts crawl along the branches and the leaves tremble a little. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J06a",
+   "from": "J06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The locusts crawl slowly over the bed, the table and the floor. The furniture stays still. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J06b",
+   "from": "J06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man shakes his head slowly; the son and the boy look at him. Exactly three people. Mouths stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J06c",
+   "from": "J06c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man takes two slow steps and stops, still fully in the picture; the king behind him sits still and stays small. Exactly two people. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J07a",
+   "from": "J07a",
+   "duration": 6,
+   "prompt": "Animate this painting. One official speaks urgently and quietly with open hands, the other two nod; the king keeps his face turned away. Exactly four people. No one touches the king. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J07b",
+   "from": "J07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old official speaks earnestly in a low voice, his brow drawn. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J07c",
+   "from": "J07c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men stand looking out; one slowly lowers his head. They never turn round. The land and sky stay as they are painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J08a",
+   "from": "J08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men walk slowly forward a few steps in the direction they already face and stay fully in the picture. Exactly four people. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J08b",
+   "from": "J08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king leans forward and asks a quiet question, his eyes narrowed but open. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J09a",
+   "from": "J09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks calmly, his open hand held out; the hand stays empty. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J09b",
+   "from": "J09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly forward in the direction they already face. The children stay on the shoulders where they are. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J09c",
+   "from": "J09c",
+   "duration": 6,
+   "prompt": "Animate this painting. The children and the animals walk slowly on in the direction they already face. No animal grows larger. The air stays clear: no dust. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J10a",
+   "from": "J10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king tilts his head with a bitter, closed-lipped smile and slowly lowers his lifted hand to the arm of the throne. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J10b",
+   "from": "J10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three children sit still, blink and look ahead; the smallest leans against the next. Exactly three children. Mouths stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J11a",
+   "from": "J11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men walk slowly away from us and become a little smaller; the women and children stand still. No one turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J11b",
+   "from": "J11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The guards walk slowly behind the two old men, who walk ahead in the direction they already face. Every spear stays upright. No one is struck or touched. Exactly six people. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J12a",
+   "from": "J12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stands listening with bowed head and breathes slowly; the staff stays plain wood. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J12b",
+   "from": "J12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The green wheat and the leaves sway very slightly. The fruits stay where they are, the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J12c",
+   "from": "J12c",
+   "duration": 6,
+   "prompt": "Animate this painting. The river glitters dully and the land lies still. The sky stays as it is painted: no clouds appear, no dust, no birds. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J13a",
+   "from": "J13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man holds the staff stretched out over the land without moving; it stays plain wood. The land and sky stay as they are painted. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J13b",
+   "from": "J13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The palms and the wheat bend and sway in the strong wind, always toward the left. The sky stays as it is painted: no dust clouds, no lightning, no flying shapes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J13c",
+   "from": "J13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The palm and the cloths stream in the wind, always in the same direction. Every star stays exactly where it is; no streak of light crosses the sky. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J13d",
+   "from": "J13d",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark cloud of specks moves slowly nearer over the cliffs. It stays made of tiny specks. No sun appears. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J14a",
+   "from": "J14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The cloud of tiny specks drifts slowly across the sky; the river lies still. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J14b",
+   "from": "J14b",
+   "duration": 6,
+   "prompt": "Animate this painting. Small locusts settle on the wheat and the stalks bend slowly. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J14c",
+   "from": "J14c",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand looking up and shrink closer together. Exactly five people, and everyone stays in place. Mouths stay closed. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J15a",
+   "from": "J15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark covering on the land crawls and shimmers very slightly. The river, roofs and sky stay as they are painted. No smoke, no fire. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J15b",
+   "from": "J15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The locusts move their jaws and crawl a little. The branch and fruits stay in place and do not grow. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J15c",
+   "from": "J15c",
+   "duration": 6,
+   "prompt": "Animate this painting. The man and the woman swing their cloths slowly; the locusts stay on the plants. Exactly two people. The cloths stay cloths. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J15d",
+   "from": "J15d",
+   "duration": 6,
+   "prompt": "Animate this painting. The bare tree stands perfectly still. Nothing grows and nothing falls. The sky stays as it is painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J15e",
+   "from": "J15e",
+   "duration": 6,
+   "prompt": "Animate this painting. The river glitters dully. The land and the sky stay exactly as they are painted: no dust, no smoke. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J16a",
+   "from": "J16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks urgently with his hands held out; the two old men stand still and look at him. Exactly three people. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J16b",
+   "from": "J16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks a few low words with lowered eyes. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J17a",
+   "from": "J17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king keeps his head bowed and his hand on his chest; the old man looks at him and breathes slowly. Exactly two people. Mouths stay closed. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J17b",
+   "from": "J17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The locusts crawl slowly over the steps and the floor. The bowl stays still. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J18a",
+   "from": "J18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man prays quietly with lifted hands, and slowly bows his head. His hands stay empty. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J19a",
+   "from": "J19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark cloud of tiny specks drifts slowly away to the right and grows a little smaller. The clear sky stays clear. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J19b",
+   "from": "J19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark cloud of tiny specks sinks slowly toward the water, and the small waves move gently. No tall wave rises and no wave breaks. No locust grows larger, none comes close to the lens. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J19c",
+   "from": "J19c",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything is perfectly still. The shadow of the bare tree stays where it is. No insect, no leaf and no dust appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J20a",
+   "from": "J20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds his palm raised and stares coldly ahead; his mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J21a",
+   "from": "J21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man listens, blinks and breathes slowly. His eyes stay dark and natural. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J21b",
+   "from": "J21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The land slowly grows darker from the edges of the sky. No lightning, no swirling shapes, no figures in the darkness. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J22a",
+   "from": "J22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man holds his hand stretched up without moving while the sky slowly darkens. We never see his face. No lightning, no shapes in the sky. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J22b",
+   "from": "J22b",
+   "duration": 6,
+   "prompt": "Animate this painting. The darkness spreads slowly and evenly over the roofs from left to right. It is only shadow: no smoke, no cloud, no figures in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J22c",
+   "from": "J22c",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything stays black and still. No light appears anywhere. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J23a",
+   "from": "J23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three sit perfectly still in the dark and breathe; the woman's hand tightens on the child's arm. It stays just as dark. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J23b",
+   "from": "J23b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand feels slowly along the wall and stops. It stays just as dark. Exactly one hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J23c",
+   "from": "J23c",
+   "duration": 6,
+   "prompt": "Animate this painting. The king sits perfectly still and stares ahead, only breathing. It stays just as dark. His eyes do not glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J23d",
+   "from": "J23d",
+   "duration": 6,
+   "prompt": "Animate this painting. The family sits together; the mother passes a piece of bread to a child, and they look at one another. Exactly five people. The light stays as it is painted. Mouths stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J23e",
+   "from": "J23e",
+   "duration": 6,
+   "prompt": "Animate this painting. The warm light in the doorways stays steady and the blackness beyond stays still. No fire, no smoke, no sun, no rays. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J24a",
+   "from": "J24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks wearily with one hand half lifted; the old man stands still. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J24b",
+   "from": "J24b",
+   "duration": 6,
+   "prompt": "Animate this painting. The families walk slowly forward in the direction they already face, holding hands. No animal appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J24c",
+   "from": "J24c",
+   "duration": 6,
+   "prompt": "Animate this painting. The animals stand and look out; one turns its head a little. The gate stays closed. No animal grows larger. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J25a",
+   "from": "J25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks quietly and firmly; his hand stays on his chest. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J25b",
+   "from": "J25b",
+   "duration": 6,
+   "prompt": "Animate this painting. The animals stand quietly and breathe; one sheep turns its head a little. No fire and no smoke appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J26a",
+   "from": "J26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hooves walk slowly on in the direction they already face. The air stays clear: no dust clouds. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J26b",
+   "from": "J26b",
+   "duration": 6,
+   "prompt": "Animate this painting. The herdsmen and the herd walk slowly on in the direction they already face. No animal grows larger. The air stays clear: no dust. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J26c",
+   "from": "J26c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks a few quiet words and does not look away. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J26d",
+   "from": "J26d",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand still and look up; the flocks stand quietly. The mountain and the sky stay as they are painted. Everyone stays in place. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J27a",
+   "from": "J27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The fist slowly tightens on the arm of the throne. Exactly one hand. Nothing else moves. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J28a",
+   "from": "J28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king keeps his arm stretched out toward the door and trembles with anger; the old man does not move. Exactly two people. The king's jaw is clenched and his mouth never opens wide. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J28b",
+   "from": "J28b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks a low threat between tight lips and stares ahead. His face keeps its colour. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J28c",
+   "from": "J28c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stands still, breathes slowly and looks steadily ahead. His mouth stays closed. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-J29a",
+   "from": "J29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men look at each other without moving; the old man says a few quiet words. Exactly two people. They do not touch. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K01a",
+   "from": "K01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man listens, his eyes lowered, and breathes slowly. His hair keeps its grey colour. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K01b",
+   "from": "K01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The shadow lies still across the empty throne. Nothing appears in the shadow. Everything stays perfectly still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K01c",
+   "from": "K01c",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd walks on in the direction it already faces; the people in the doorways wave them on. Every bundle stays where it is. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K02a",
+   "from": "K02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The Israelite woman speaks quietly with folded hands; the Egyptian woman nods slowly. Exactly two people. Her lips barely part and no teeth show. They do not touch. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K02b",
+   "from": "K02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The silver and gold lie perfectly still in soft light. The same number of things, the same size; nothing moves or sparkles. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K03a",
+   "from": "K03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men hold the one silver bowl between them and nod to each other. Exactly two people and only one bowl. Mouths stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K03b",
+   "from": "K03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man takes a few slow steps and stays fully in the picture; the three officials keep their heads lowered. Exactly four people. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K03c",
+   "from": "K03c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man walks slowly in the direction he already faces and stays fully in the picture; the people stand still along the walls and look at him. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K04a",
+   "from": "K04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks with one hand lifted; the king and the two officials do not move. Exactly four people. His lips barely part: his mouth never opens wide and no teeth show. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K04b",
+   "from": "K04b",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything lies perfectly still. Every star stays exactly where it is, no streak of light crosses the sky, no moon appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K05a",
+   "from": "K05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king and the boy look ahead and breathe; the boy glances up at his father. Exactly two people. The shadow behind them stays still. Mouths stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K05b",
+   "from": "K05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman slowly rubs the stone back and forth on the mill; the boy sits and watches. Exactly two people. The lamp flame stays small. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K05c",
+   "from": "K05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The cow and the calf stand and breathe; the calf's ear moves. Exactly two animals. They stay the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K06a",
+   "from": "K06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people sway slowly in grief with their hands on their heads. Everyone stays in place. The lamps stay small. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K06b",
+   "from": "K06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman keeps her face covered with both hands and her shoulders rise and fall slowly. Her hands stay where they are. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K07a",
+   "from": "K07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The dog lies still, breathes, and one ear moves. Its mouth stays closed and it does not get up. The lamplight stays steady. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K07b",
+   "from": "K07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The family and the sheep walk slowly on in the direction they already face; the dog sits still with its mouth closed. Exactly four people and one dog. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K07c",
+   "from": "K07c",
+   "duration": 6,
+   "prompt": "Animate this painting. The warm doorways glow steadily, and the dark side stays dark and still. The water lies still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K08a",
+   "from": "K08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The six men stay bowed to the ground; the old man stands still. Exactly seven people. No one gets up. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K08b",
+   "from": "K08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man breathes hard and stares ahead with drawn brows; his lips stay pressed together. His eyes stay dark and natural and his face keeps its colour. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K08c",
+   "from": "K08c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man walks away from us toward the doorway and becomes a little smaller; he never turns round. The king sits still. Exactly two people. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K09a",
+   "from": "K09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stands listening with bowed head and breathes slowly. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. The light stays exactly as it is painted: no sun disc, no rays, no beams, no shape in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K09b",
+   "from": "K09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The river glitters dully and the land lies still. The sky stays as it is painted: no lightning, no sun, no new clouds. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K10a",
+   "from": "K10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two old men stand looking out and breathe slowly. Exactly two people. The staff stays plain wood. The grey mantle hangs still against his body; it does not blow, lift, spread or open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K10b",
+   "from": "K10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king sits motionless and stares ahead. The shadows stay still. Nothing else moves. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-K10c",
+   "from": "K10c",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand still in their doorways and look out; the lamplight stays steady. Everyone stays in place. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Locusts and Darkness",
+ "card_notes": [
+  "Every spoken word is Scripture: Exodus 10:1–11:10, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Exodus 10:1-29 and 11:1-10 in full, no verse skipped or abridged (39 verses, one beat per verse). Beats are cut from the BSB text by program and the build checks that every word is spoken. Speakers: N narrator, G God, MO Moses, PH the Pharaoh of the Exodus, OF Pharaoh's officials (one voice). 10:3 'Moses and Aaron ... told him': Moses speaks for both (I, because 10:6 has Moses turn and leave). Messages quoted inside a speech stay in the speaker's voice. Read verse by verse; no slips found.",
+  "Still ids: J = chapter 10, K = chapter 11, then verse number and letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized, REF character sheet (not used in the film, no clip).",
+  "MOSES, AARON and PHARAOH_X are the sheets of s03e01a, s03e01b and s03e01c, word for word. New sheet: refs/REF-PHARAOHS-SON.jpg (PRINCE), the firstborn of 11:5, a boy of about nine. The text gives neither his age nor his name; both the age and the side-lock are I. Exodus 12:29 should reuse him.",
+  "State of the land, in the text's order: until 10:13 the fields are hail-beaten with strips of green wheat (9:31-32, 10:5: something was left), block HAILED. From 10:15 on nothing green is painted anywhere in Egypt (block BARE), also in chapter 11. Whether the locusts reached Goshen is not said, so Goshen is painted afterwards as houses and bare yards only, with no pasture.",
+  "10:4-6 the foretold locusts are painted pale or without people; the real plague begins at 10:13. The locusts are of natural size. 10:13 an east wind; 10:19 a west wind: directions are only wind across the picture. The Red Sea of 10:19 is open water between bare shores, no place decided.",
+  "10:21-23 the darkness is near-black pictures with the faintest outlines; no lamp burns in Egypt (I, from 'no one could see anyone else'). No natural cause is suggested. The light of the Israelites is inside their dwellings, as the text says. How Pharaoh could summon Moses (10:24) is not explained; the hall is only dim.",
+  "10:28-29 and 11:4-8: Moses says he will not see Pharaoh's face again and in 11:8 leaves Pharaoh's presence. 11:1-3 is pictured between the two as a word heard while still in the hall (I), so that 11:4-8 is the end of the same meeting; the text does not say so and it is not discussed.",
+  "11:2-3 the articles are bowls, cups and armlets, no coins. The asking is polite and open; the lending or giving is not commented on.",
+  "11:4-6 the death of the firstborn is only foretold here: the three firstborn (the king's son, the servant woman's son, the calf) are painted alive, and the cry as grief to come. No dead person or animal is shown. 11:7 the dog is quiet. God is only formless light and voice. The hardening of Pharaoh's heart (10:1, 10:20, 10:27, 11:10) is spoken as written and not explained."
+ ]
+}
