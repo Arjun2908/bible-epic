@@ -1,0 +1,2575 @@
+{
+ "id": "s09e04b",
+ "title": "Take Courage",
+ "passage": "Acts 22-23",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: where people are described they are Jewish people of that land, fully dressed in simple tunics and mantles of wool or linen; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "PAUL": {
+   "name": "Paul",
+   "ref": "refs/REF-PAUL.jpg",
+   "voice": "bm_george 1",
+   "desc": "Paul, a Jewish man of about forty-five, rather short and compact, with weathered olive skin, a strong, narrow, lined face with a high forehead, joined thick black brows, a long, slightly hooked nose and piercing dark-brown eyes, short, straight black hair greying at the sides and receded far back from the forehead, and a full, pointed black beard with grey in it, wearing an ankle-length tunic of plain dark-grey wool with a brown leather belt, a worn travelling mantle of deep plum-brown wool and leather sandals"
+  },
+  "SAUL_T": {
+   "name": "Saul of Tarsus",
+   "ref": "refs/REF-SAUL-TARSUS.jpg",
+   "voice": "bm_george 1",
+   "desc": "Saul of Tarsus, a young Jewish man of about twenty-eight, rather short and compact, with olive skin, a strong, narrow face with a high forehead, joined thick black brows, a long, slightly hooked nose and piercing dark-brown eyes, short, straight black hair already thin at the temples and a full, pointed black beard, wearing an ankle-length tunic of fine dark-grey wool with a black woven belt, a long mantle of deep plum-brown wool with tassels at its corners and leather sandals"
+  },
+  "GAMALIEL": {
+   "name": "Gamaliel",
+   "ref": "refs/REF-GAMALIEL.jpg",
+   "voice": "bm_lewis",
+   "desc": "Gamaliel, a Jewish teacher of the law of about sixty-five, tall, thin and upright, with olive-brown, finely lined skin, a long, calm, wise face with a high forehead, a narrow straight nose and clear, patient grey-brown eyes, a long, well-kept white beard and white hair under a wound head cloth of plain grey linen, wearing an ankle-length tunic of pale-grey wool and a long, dark-blue mantle with tassels at its corners"
+  },
+  "ANANIAS_H": {
+   "name": "Ananias the high priest",
+   "ref": "refs/REF-ANANIAS-HIGH-PRIEST.jpg",
+   "voice": "bm_fable -1",
+   "desc": "Ananias the high priest, a heavy, richly fed Jewish man of about sixty with olive-brown skin, a broad, florid face with thick lips, a wide, flat nose, small, hard dark eyes and a full, square white beard, in an ankle-length robe of fine white linen, a long mantle of deep blue wool with tassels and a wound white turban"
+  },
+  "FELIX": {
+   "name": "Felix the governor",
+   "ref": "refs/REF-FELIX.jpg",
+   "voice": "bm_daniel",
+   "desc": "Antonius Felix, the Roman governor, a thickset man of about fifty-five with light olive skin, a clean-shaven, fleshy, shrewd face with a double chin, a short, broad nose, full lips and heavy-lidded brown eyes, thinning, oiled dark-brown hair combed forward, wearing a long white wool tunic with two narrow purple stripes, a dark-red mantle over the left shoulder and a big gold ring"
+  },
+  "JESUS": {
+   "name": "Jesus",
+   "ref": "refs/REF-JESUS.jpg",
+   "voice": "am_adam 1",
+   "desc": "Jesus, a first-century Galilean Jewish man of about thirty, average height and lean from manual work, olive-brown skin, dark brown eyes, black hair cut fairly short and a short trimmed beard, an ordinary unremarkable face, wearing a knee-length undyed wool tunic, a plain cream mantle with tassels at its corners, a leather belt and simple sandals; no halo, no long flowing hair, no white or blue robes"
+  },
+  "LYSIAS": {
+   "name": "the commander of the Roman regiment",
+   "ref": "refs/REF-LYSIAS.jpg",
+   "voice": "bm_daniel -1",
+   "desc": "the commander of the Roman regiment in Jerusalem, a tall, sinewy, sober officer of about forty-five with a clean-shaven, angular, sun-browned face, a long straight nose, thin lips and cool grey eyes, short-cropped dark-blond hair, bareheaded, wearing a plain, dull bronze breastplate over a knee-length off-white wool tunic, a dark-red wool cloak fastened on the right shoulder, a sheathed short sword at his belt and leather boots"
+  },
+  "NEPHEW": {
+   "name": "the son of Paul's sister",
+   "ref": "refs/REF-PAULS-NEPHEW.jpg",
+   "voice": "am_liam 1",
+   "desc": "the son of Paul's sister, a Jewish youth of about nineteen, slim and rather short, with olive skin, a narrow, eager face with joined black brows, a long, straight nose and quick dark-brown eyes, thick, short, straight black hair and the first thin black down on his upper lip and chin, wearing a knee-length tunic of dull sky-blue wool with a rope belt, a short brown mantle and leather sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "NOSMILE": "Their faces are grave and their lips are closed",
+  "EMPTYH": "Every person has empty hands: no sticks, no tools, no jars, no stones",
+  "GRAVE": "Every face is serious; every mouth is closed; nobody smiles and nobody looks at the viewer",
+  "CHALL": "a council chamber with plain walls of large pale limestone blocks and one low stone bench running in a half circle along the wall, lit by a few small clay oil lamps on ledges; no windows, no statues, no pictures, no arches",
+  "COUNCIL": "members of the Sanhedrin, grave Jewish men between forty and seventy with full beards, some in plain cream linen robes and wound white turbans, some in dark brown, charcoal and dark-green tunics with long tasselled mantles and wound head cloths, all with empty hands",
+  "CHBG": "Behind there is only a plain wall of large pale limestone blocks in dim lamplight, out of focus: no windows, no pictures",
+  "CAES": "Caesarea by the sea, a harbour city of pale stone with low, tiled and flat roofs, long stone moles reaching out into the blue sea, in clear daylight; no domes, no minarets, no lighthouse",
+  "HALLC": "the audience hall in Herod's Praetorium at Caesarea, with high, plain walls plastered in cream and dull red, a floor of large, pale stone slabs and one broad, square opening with daylight on the left; no statues, no eagles, no pictures, no writing",
+  "HBG": "Behind there is only a high, plain wall of cream plaster in daylight, out of focus",
+  "STAIRS": "the top of a broad flight of plain stone steps that leads up from the wide paved court of the temple in Jerusalem to one square doorway in a very high, plain wall of huge pale limestone blocks; no arches, no statues, no banners, no eagles",
+  "STBG": "Behind there is only a very high, plain wall of huge pale limestone blocks in clear daylight, out of focus",
+  "ROM": "Roman auxiliary soldiers, clean-shaven men in knee-length rust-brown and off-white wool tunics, plain shirts of dull iron mail, simple round iron helmets without any crest or plume and wide leather belts",
+  "CENT": "a Roman centurion of about forty, a clean-shaven, broad-faced, bareheaded man with cropped black hair, a broken nose and a scar on his chin, in a knee-length off-white wool tunic, a shirt of dull iron mail and a dark-red cloak",
+  "CROWDJ": "a dense crowd of Jewish men of every age, bearded, in tunics and tasselled mantles of brown, grey, ochre, dull green and dark blue, some with wound head cloths",
+  "BROOM": "a high, bare room in the barracks with plain walls of large grey limestone blocks and a floor of stone slabs, in cold grey daylight; no windows, no statues, no banners, no pictures",
+  "BRBG": "Behind there is only a plain wall of large grey limestone blocks in dim daylight, out of focus",
+  "CELLN": "a small, bare cell in the barracks at night with plain walls of grey limestone blocks, a straw mat and a folded grey blanket on the floor, in deep blue shadow; no windows, no bars, no furniture",
+  "CELLBG": "Behind there is only a plain wall of grey limestone blocks in deep blue shadow, out of focus",
+  "LROOM": "the commander's room in the barracks, plain cream-plastered walls, a floor of stone slabs, one heavy wooden table and one plain wooden chair, in daylight from the left; no statues, no banners, no pictures, no writing",
+  "LRBG": "Behind there is only a plain cream-plastered wall in soft daylight, out of focus",
+  "CHAINS": "two plain iron chains hang from his wrists",
+  "PHAR": "Pharisees, bearded Jewish men in dark brown, charcoal and dark-green tunics with long tasselled mantles and wound head cloths",
+  "SADD": "Sadducees, bearded Jewish men in fine cream linen robes with coloured sashes and wound white turbans",
+  "PLOT": "bearded, hard-faced Jewish men between twenty-five and forty in short brown, grey and black tunics and dark mantles",
+  "PLAIN": "a wide, dark plain at night with a pale road running through it, low hills behind, under a deep blue sky with a few tiny stars; no buildings",
+  "RIDERS": "Roman auxiliary horsemen in plain mail shirts, simple round iron helmets without crests and grey cloaks, on brown and black horses, without stirrups"
+ },
+ "voices": {
+  "PL": "bm_george 1",
+  "CR": "am_fenrir -1",
+  "CE": "am_echo",
+  "LY": "bm_daniel -1",
+  "BY": "am_eric",
+  "SC": "bm_lewis",
+  "JS": "am_adam 1",
+  "PT": "am_onyx -1",
+  "NE": "am_liam 1",
+  "FX": "bm_daniel"
+ },
+ "beats": [
+  {
+   "id": "bact22_01",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "Brothers and fathers, listen now to my defense before you."
+    }
+   ]
+  },
+  {
+   "id": "bact22_02",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When they heard him speak to them in Hebrew, they became even more silent. Then Paul declared,"
+    }
+   ]
+  },
+  {
+   "id": "bact22_03",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "I am a Jew, born in Tarsus of Cilicia, but raised in this city. I was educated at the feet of Gamaliel in strict conformity to the law of our fathers. I was just as zealous for God as any of you are today."
+    }
+   ]
+  },
+  {
+   "id": "bact22_04",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "I persecuted this Way even to the death, detaining both men and women and throwing them into prison,"
+    }
+   ]
+  },
+  {
+   "id": "bact22_05",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "as the high priest and the whole Council can testify about me. I even obtained letters from them to their brothers in Damascus, and I was on my way to apprehend these people and bring them to Jerusalem to be punished."
+    }
+   ]
+  },
+  {
+   "id": "bact22_06",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "About noon as I was approaching Damascus, suddenly a bright light from heaven flashed around me."
+    }
+   ]
+  },
+  {
+   "id": "bact22_07",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "I fell to the ground and heard a voice say to me, ‘Saul, Saul, why do you persecute Me?’"
+    }
+   ]
+  },
+  {
+   "id": "bact22_08",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "‘Who are You, Lord?’ I asked. ‘I am Jesus of Nazareth, whom you are persecuting,’ He replied."
+    }
+   ]
+  },
+  {
+   "id": "bact22_09",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "My companions saw the light, but they could not understand the voice of the One speaking to me."
+    }
+   ]
+  },
+  {
+   "id": "bact22_10",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "Then I asked, ‘What should I do, Lord?’ ‘Get up and go into Damascus,’ He told me. ‘There you will be told all that you have been appointed to do.’"
+    }
+   ]
+  },
+  {
+   "id": "bact22_11",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "Because the brilliance of the light had blinded me, my companions led me by the hand into Damascus."
+    }
+   ]
+  },
+  {
+   "id": "bact22_12",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "There a man named Ananias, a devout observer of the law who was highly regarded by all the Jews living there,"
+    }
+   ]
+  },
+  {
+   "id": "bact22_13",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "came and stood beside me. ‘Brother Saul,’ he said, ‘receive your sight.’ And at that moment I could see him."
+    }
+   ]
+  },
+  {
+   "id": "bact22_14",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "Then he said, ‘The God of our fathers has appointed you to know His will, and to see the Righteous One, and to hear His voice."
+    }
+   ]
+  },
+  {
+   "id": "bact22_15",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "You will be His witness to everyone of what you have seen and heard."
+    }
+   ]
+  },
+  {
+   "id": "bact22_16",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "And now what are you waiting for? Get up, be baptized, and wash your sins away, calling on His name.’"
+    }
+   ]
+  },
+  {
+   "id": "bact22_17",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "Later, when I had returned to Jerusalem and was praying at the temple, I fell into a trance"
+    }
+   ]
+  },
+  {
+   "id": "bact22_18",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "and saw the Lord saying to me, ‘Hurry! Leave Jerusalem quickly, because the people here will not accept your testimony about Me.’"
+    }
+   ]
+  },
+  {
+   "id": "bact22_19",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "‘Lord,’ I answered, ‘they know very well that in one synagogue after another I imprisoned and beat those who believed in You."
+    }
+   ]
+  },
+  {
+   "id": "bact22_20",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "And when the blood of Your witness Stephen was shed, I stood there giving my approval and watching over the garments of those who killed him.’"
+    }
+   ]
+  },
+  {
+   "id": "bact22_21",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "Then He said to me, ‘Go! I will send you far away to the Gentiles.’"
+    }
+   ]
+  },
+  {
+   "id": "bact22_22",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The crowd listened to Paul until he made this statement. Then they lifted up their voices and shouted,"
+    },
+    {
+     "sp": "CR",
+     "text": "Rid the earth of him! He is not fit to live!"
+    }
+   ]
+  },
+  {
+   "id": "bact22_23",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As they were shouting and throwing off their cloaks and tossing dust into the air,"
+    }
+   ]
+  },
+  {
+   "id": "bact22_24",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "the commander ordered that Paul be brought into the barracks. He directed that Paul be flogged and interrogated to determine the reason for this outcry against him."
+    }
+   ]
+  },
+  {
+   "id": "bact22_25",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But as they stretched him out to strap him down, Paul said to the centurion standing there,"
+    },
+    {
+     "sp": "PL",
+     "text": "Is it lawful for you to flog a Roman citizen without a trial?"
+    }
+   ]
+  },
+  {
+   "id": "bact22_26",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On hearing this, the centurion went and reported it to the commander."
+    },
+    {
+     "sp": "CE",
+     "text": "What are you going to do?"
+    },
+    {
+     "sp": "N",
+     "text": "he said."
+    },
+    {
+     "sp": "CE",
+     "text": "This man is a Roman citizen."
+    }
+   ]
+  },
+  {
+   "id": "bact22_27",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The commander went to Paul and asked,"
+    },
+    {
+     "sp": "LY",
+     "text": "Tell me, are you a Roman citizen?"
+    },
+    {
+     "sp": "PL",
+     "text": "Yes,"
+    },
+    {
+     "sp": "N",
+     "text": "he answered."
+    }
+   ]
+  },
+  {
+   "id": "bact22_28",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LY",
+     "text": "I paid a high price for my citizenship,"
+    },
+    {
+     "sp": "N",
+     "text": "said the commander."
+    },
+    {
+     "sp": "PL",
+     "text": "But I was born a citizen,"
+    },
+    {
+     "sp": "N",
+     "text": "Paul replied."
+    }
+   ]
+  },
+  {
+   "id": "bact22_29",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At once those who were about to interrogate Paul stepped back, and the commander himself was alarmed when he realized that he had put a Roman citizen in chains."
+    }
+   ]
+  },
+  {
+   "id": "bact22_30",
+   "ref": {
+    "book": "ACT",
+    "ch": 22,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The next day the commander, wanting to learn the real reason Paul was accused by the Jews, released him and ordered the chief priests and the whole Sanhedrin to assemble. Then he brought Paul down and had him stand before them."
+    }
+   ]
+  },
+  {
+   "id": "bact23_01",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Paul looked directly at the Sanhedrin and said,"
+    },
+    {
+     "sp": "PL",
+     "text": "Brothers, I have conducted myself before God in all good conscience to this day."
+    }
+   ]
+  },
+  {
+   "id": "bact23_02",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At this, the high priest Ananias ordered those standing near Paul to strike him on the mouth."
+    }
+   ]
+  },
+  {
+   "id": "bact23_03",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Paul said to him,"
+    },
+    {
+     "sp": "PL",
+     "text": "God will strike you, you whitewashed wall! You sit here to judge me according to the law, yet you yourself violate the law by commanding that I be struck."
+    }
+   ]
+  },
+  {
+   "id": "bact23_04",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But those standing nearby said,"
+    },
+    {
+     "sp": "BY",
+     "text": "How dare you insult the high priest of God!"
+    }
+   ]
+  },
+  {
+   "id": "bact23_05",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PL",
+     "text": "Brothers,"
+    },
+    {
+     "sp": "N",
+     "text": "Paul replied,"
+    },
+    {
+     "sp": "PL",
+     "text": "I was not aware that he was the high priest, for it is written: ‘Do not speak evil about the ruler of your people.’"
+    }
+   ]
+  },
+  {
+   "id": "bact23_06",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Paul, knowing that some of them were Sadducees and the others Pharisees, called out in the Sanhedrin,"
+    },
+    {
+     "sp": "PL",
+     "text": "Brothers, I am a Pharisee, the son of a Pharisee. It is because of my hope in the resurrection of the dead that I am on trial."
+    }
+   ]
+  },
+  {
+   "id": "bact23_07",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As soon as he had said this, a dispute broke out between the Pharisees and Sadducees, and the assembly was divided."
+    }
+   ]
+  },
+  {
+   "id": "bact23_08",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "For the Sadducees say that there is neither a resurrection nor angels nor spirits, but the Pharisees acknowledge them all."
+    }
+   ]
+  },
+  {
+   "id": "bact23_09",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "A great clamor arose, and some scribes from the party of the Pharisees got up and contended sharply,"
+    },
+    {
+     "sp": "SC",
+     "text": "We find nothing wrong with this man. What if a spirit or an angel has spoken to him?"
+    }
+   ]
+  },
+  {
+   "id": "bact23_10",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The dispute grew so violent that the commander was afraid they would tear Paul to pieces. He ordered the soldiers to go down and remove him by force and bring him into the barracks."
+    }
+   ]
+  },
+  {
+   "id": "bact23_11",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The following night the Lord stood near Paul and said,"
+    },
+    {
+     "sp": "JS",
+     "text": "Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome."
+    }
+   ]
+  },
+  {
+   "id": "bact23_12",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When daylight came, the Jews formed a conspiracy and bound themselves with an oath not to eat or drink until they had killed Paul."
+    }
+   ]
+  },
+  {
+   "id": "bact23_13",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "More than forty of them were involved in this plot."
+    }
+   ]
+  },
+  {
+   "id": "bact23_14",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They went to the chief priests and elders and said,"
+    },
+    {
+     "sp": "PT",
+     "text": "We have bound ourselves with a solemn oath not to eat anything until we have killed Paul."
+    }
+   ]
+  },
+  {
+   "id": "bact23_15",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PT",
+     "text": "Now then, you and the Sanhedrin petition the commander to bring him down to you on the pretext of examining his case more carefully. We are ready to kill him on the way."
+    }
+   ]
+  },
+  {
+   "id": "bact23_16",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But when the son of Paul’s sister heard about the plot, he went into the barracks and told Paul."
+    }
+   ]
+  },
+  {
+   "id": "bact23_17",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Paul called one of the centurions and said,"
+    },
+    {
+     "sp": "PL",
+     "text": "Take this young man to the commander; he has something to tell him."
+    }
+   ]
+  },
+  {
+   "id": "bact23_18",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the centurion took him to the commander and said,"
+    },
+    {
+     "sp": "CE",
+     "text": "Paul the prisoner sent and asked me to bring this young man to you. He has something to tell you."
+    }
+   ]
+  },
+  {
+   "id": "bact23_19",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The commander took the young man by the hand, drew him aside, and asked,"
+    },
+    {
+     "sp": "LY",
+     "text": "What do you need to tell me?"
+    }
+   ]
+  },
+  {
+   "id": "bact23_20",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He answered,"
+    },
+    {
+     "sp": "NE",
+     "text": "The Jews have agreed to ask you to bring Paul to the Sanhedrin tomorrow on the pretext of acquiring more information about him."
+    }
+   ]
+  },
+  {
+   "id": "bact23_21",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "Do not let them persuade you, because more than forty men are waiting to ambush him. They have bound themselves with an oath not to eat or drink until they have killed him; they are ready now, awaiting your consent."
+    }
+   ]
+  },
+  {
+   "id": "bact23_22",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the commander dismissed the young man and instructed him,"
+    },
+    {
+     "sp": "LY",
+     "text": "Do not tell anyone that you have reported this to me."
+    }
+   ]
+  },
+  {
+   "id": "bact23_23",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then he called two of his centurions and said,"
+    },
+    {
+     "sp": "LY",
+     "text": "Prepare two hundred soldiers, seventy horsemen, and two hundred spearmen to go to Caesarea in the third hour of the night."
+    }
+   ]
+  },
+  {
+   "id": "bact23_24",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LY",
+     "text": "Provide mounts for Paul to take him safely to Governor Felix."
+    }
+   ]
+  },
+  {
+   "id": "bact23_25",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And he wrote the following letter:"
+    }
+   ]
+  },
+  {
+   "id": "bact23_26",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LY",
+     "text": "Claudius Lysias, To His Excellency, Governor Felix: Greetings."
+    }
+   ]
+  },
+  {
+   "id": "bact23_27",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LY",
+     "text": "This man was seized by the Jews, and they were about to kill him when I came with my troops to rescue him. For I had learned that he is a Roman citizen,"
+    }
+   ]
+  },
+  {
+   "id": "bact23_28",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LY",
+     "text": "and since I wanted to understand their charges against him, I brought him down to their Sanhedrin."
+    }
+   ]
+  },
+  {
+   "id": "bact23_29",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LY",
+     "text": "I found that the accusation involved questions about their own law, but there was no charge worthy of death or imprisonment."
+    }
+   ]
+  },
+  {
+   "id": "bact23_30",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "LY",
+     "text": "When I was informed that there was a plot against the man, I sent him to you at once. I also instructed his accusers to present their case against him before you."
+    }
+   ]
+  },
+  {
+   "id": "bact23_31",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the soldiers followed their orders and brought Paul by night to Antipatris."
+    }
+   ]
+  },
+  {
+   "id": "bact23_32",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The next day they returned to the barracks and let the horsemen go on with him."
+    }
+   ]
+  },
+  {
+   "id": "bact23_33",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the horsemen arrived in Caesarea, they delivered the letter to the governor and presented Paul to him."
+    }
+   ]
+  },
+  {
+   "id": "bact23_34",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The governor read the letter and asked what province Paul was from. Learning that he was from Cilicia,"
+    }
+   ]
+  },
+  {
+   "id": "bact23_35",
+   "ref": {
+    "book": "ACT",
+    "ch": 23,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "he said,"
+    },
+    {
+     "sp": "FX",
+     "text": "I will hear your case when your accusers arrive."
+    },
+    {
+     "sp": "N",
+     "text": "Then he ordered that Paul be kept under guard in Herod’s Praetorium."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-PAULS-NEPHEW",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {NEPHEW}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "On {STAIRS}: {PAUL}, stands at the top of the steps, small, {CHAINS}, and speaks with one hand lifted to {CROWDJ}, who fill the court below and are seen from behind. Two {ROM}, stand behind him. Clear daylight. Very wide view."
+  },
+  {
+   "id": "A01b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, dust on his face and a graze on his cheekbone, speaking calmly and with respect to many people below him. {ONE}. {STBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view into {CROWDJ}, five or six faces close together, looking up to the left, suddenly silent, one with a finger on his lips. {NOSMILE}. No weapons, no stones. Medium view."
+  },
+  {
+   "id": "A03a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A city on a green plain beside a river, with plain, pale stone houses with low tiled and flat roofs, wooden boats at a quay and a long range of snowy mountains far behind, in warm morning light. {NOPEOPLE}. No domes, no towers, no arches. Very wide view."
+  },
+  {
+   "id": "A03b",
+   "tag": "T",
+   "refs": [
+    "GAMALIEL",
+    "SAUL_T"
+   ],
+   "prompt": "Painted as a memory, a little pale: {GAMALIEL}, sits on a low stone seat on the right with a closed scroll on his knees and teaches; {SAUL_T}, sits on a mat on the floor at his feet on the left and looks up at him, intent. {TWO}. A plain, whitewashed wall behind them in soft daylight. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Medium close view of {PAUL}, telling it with open sorrow, one chained hand laid on his own chest. {ONE}. {STBG}. {NOHALO}."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, his eyes lifted a little, living it again as he tells it. {ONE}. {STBG}. {NOHALO}. Three-quarter view, head and shoulders."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Seen from below at the foot of the steps, over the dark heads of listeners at the lower edge: {PAUL}, stands above them and speaks with both open hands held low, {CHAINS}. {STBG}. {EMPTYH}. Medium wide view."
+  },
+  {
+   "id": "A17a",
+   "tag": "T",
+   "refs": [
+    "SAUL_T"
+   ],
+   "prompt": "Painted as a memory, a little pale: in a wide paved court of the temple in Jerusalem, before the high, plain white sanctuary wall, {SAUL_T}, kneels alone in prayer, his open hands before him, his face lifted, his eyes wide and far away. {ONE}. No columns. {NOHALO}. Medium wide view."
+  },
+  {
+   "id": "A18a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, stands facing us in calm, pale, formless light, one hand lifted in urgent warning; in the palm of that hand is one small, healed, round scar. {ONE}. Nothing else is seen, no wall, no ground. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A19a",
+   "tag": "T",
+   "refs": [
+    "SAUL_T"
+   ],
+   "prompt": "Close view of {SAUL_T}, kneeling, pleading with a guilty, troubled face, his eyes lifted. {ONE}. Behind him only pale, empty light, out of focus. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "A21a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A long, pale road runs from the dark hills in the foreground to a far, wide sea, and beyond the sea lie blue coasts and mountains one behind another in golden evening light. No buildings, no sun disc. Very wide view."
+  },
+  {
+   "id": "A21b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, saying one word that will cost him everything, steady and unafraid. {ONE}. {STBG}. {NOHALO}. From the front, head and shoulders."
+  },
+  {
+   "id": "A22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{CROWDJ}, seen from the steps above, a sea of angry faces turned up toward us; those in front shake clenched, empty fists. No stones, no sticks, no weapons. Bright daylight. Wide view."
+  },
+  {
+   "id": "A23a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: heavy wool mantles, brown, grey and dark blue, lie thrown on dusty paving stones, and a man's open hand throws up a little pale dust above them. {HANDS}: exactly one hand. Bright daylight."
+  },
+  {
+   "id": "A24a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS",
+    "PAUL"
+   ],
+   "prompt": "On {STAIRS}: {LYSIAS}, on the right, turns to two {ROM}, and points with one stretched-out arm to the square doorway; the soldiers hold {PAUL}, between them by the arms, {CHAINS}. {FOUR}. {GRAVE}. Medium wide view."
+  },
+  {
+   "id": "A24b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of a plain leather whip with several thongs lying coiled on a stone bench against a wall of grey limestone blocks, in cold grey light. {NOPEOPLE}. No blood."
+  },
+  {
+   "id": "A25a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two strong hands of a soldier tie a man's two wrists with a broad leather strap to an upright wooden post. {HANDS}: exactly four hands. Behind there is only a grey stone wall. No blood."
+  },
+  {
+   "id": "A25b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In {BROOM}: {PAUL}, in his dark-grey tunic, stands bent forward on the left with his wrists tied to a wooden post and turns his face to {CENT}, who stands on the right with folded arms. {TWO}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A25c",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, his face turned to the side, a steady, almost quiet question in his eyes. {ONE}. {BRBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "A26a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "In {BROOM}: {CENT}, on the left, speaks low and urgently to {LYSIAS}, on the right, who listens with sudden attention. {TWO}. {EMPTYH}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A27a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS",
+    "PAUL"
+   ],
+   "prompt": "In {BROOM}: {LYSIAS}, stands on the right and looks searchingly into the face of {PAUL}, who stands upright on the left, his wrists now free. {TWO}. {EMPTYH}. {GRAVE}. Medium close view."
+  },
+  {
+   "id": "A28a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "Close view of {LYSIAS}, speaking half in wonder, weighing the man before him, who is out of the picture on the left. {ONE}. {BRBG}. Head and shoulders."
+  },
+  {
+   "id": "A28b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, answering quietly, without pride, looking at a man outside the picture on the right. {ONE}. {BRBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "A29a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "In {BROOM}: two {ROM}, have stepped back to the wall on the left with frightened faces and empty hands; in front on the right {LYSIAS}, looks down, alarmed, at two iron chains that lie on the stone floor. {THREE}: three men. Medium wide view."
+  },
+  {
+   "id": "A30a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Morning light over the wide, empty paved court of the temple in Jerusalem beside a very high, plain wall of huge pale limestone blocks with a broad flight of steps. {NOPEOPLE}. No arches, no domes, no towers. Very wide view."
+  },
+  {
+   "id": "A30b",
+   "tag": "T",
+   "refs": [
+    "PAUL",
+    "LYSIAS"
+   ],
+   "prompt": "In {CHALL}: {PAUL}, stands alone in the middle, seen from behind, without chains, before about twelve {COUNCIL}, who sit in a half circle on the stone bench and look at him; {LYSIAS}, stands at the side on the left. {GRAVE}. Wide view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, looking straight and openly along the row of his judges, who are out of the picture. {ONE}. {CHBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "B02a",
+   "tag": "T",
+   "refs": [
+    "ANANIAS_H"
+   ],
+   "prompt": "Medium close view of {ANANIAS_H}, seated on the stone bench, furious, giving a sharp command with one lifted, open hand. {ONE}. {CHBG}."
+  },
+  {
+   "id": "B02b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In {CHALL}: a broad-shouldered bearded man in a brown tunic, on the left, has lifted his flat hand toward {PAUL}, on the right, who does not step back; there is a wide gap between the hand and the face. {TWO}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "B03a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Medium close view of {PAUL}, one hand held to his own cheek, his eyes blazing, speaking hard words to someone outside the picture on the left. {ONE}. {CHBG}. {NOHALO}. No blood."
+  },
+  {
+   "id": "B03b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of one part of an old, crumbling mud-brick wall, its cracks painted over with fresh, bright white lime, in hard daylight. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three shocked {COUNCIL}, standing close together, lean forward and rebuke someone outside the picture on the right. {THREE}: three men. {CHBG}. Medium view."
+  },
+  {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Medium close view of {PAUL}, his head bowed a little, his open hand lowered, yielding to the word of Scripture. {ONE}. {CHBG}. {NOHALO}."
+  },
+  {
+   "id": "B06a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In {CHALL}: on the left sit five {SADD}, on the right sit five {PHAR}; {PAUL}, stands between them in the middle and calls out with one lifted hand. Exactly eleven men. Wide view."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {CHALL}: one of the {SADD}, on the left, and one of the {PHAR}, on the right, stand face to face in fierce argument, each with one open hand lifted; behind each of them stand two men of his own side. Exactly six men. No weapons. Medium wide view."
+  },
+  {
+   "id": "B08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {CHALL}: the stone bench has a wide, empty gap in its middle; on its left end stand {SADD}, with folded arms, on its right end {PHAR}, pointing upward. About ten men in all, two groups far apart. Wide view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In {CHALL}: two elderly scribes among the {PHAR}, with long grey beards, have risen and stand before {PAUL}, as if to shield him; one holds up one finger. {THREE}: three men. Medium view."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In {CHALL}: a wild press of {COUNCIL}, closes round {PAUL}, in the middle; hands pull at his mantle from both sides, his face is seen between their shoulders. No weapons. Medium wide view."
+  },
+  {
+   "id": "B10b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four {ROM}, seen from the side, go down a flight of stone steps from left to right in a row with quick, hard faces, their shields on their arms, no weapon drawn. {FOUR}. A plain wall of large limestone blocks behind. Medium wide view."
+  },
+  {
+   "id": "B11a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In {CELLN}: {PAUL}, sits alone on the straw mat against the wall, his mantle round him, worn out, staring into the dark. {ONE}. {NOHALO}. Medium wide view."
+  },
+  {
+   "id": "B11b",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "PAUL"
+   ],
+   "prompt": "In {CELLN}: {JESUS}, stands on the right close beside {PAUL}, who sits on the mat on the left and lifts his face to him in wonder; calm, soft, pale light lies on both of them. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B11c",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of {JESUS}, looking down with great kindness and authority. {ONE}. {CELLBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "B11d",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, his face lifted, tired, wet-eyed and wholly comforted, his lips closed. {ONE}. {CELLBG}. {NOHALO}."
+  },
+  {
+   "id": "B12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a dim, bare store room with plain stone walls at daybreak: ten {PLOT}, stand in a close circle, each with one flat hand on his own chest, swearing an oath. No weapons. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "B12b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A low table with whole loaves of bread, a full clay jug and full clay cups, untouched, in a dim, bare stone room at daybreak. {NOPEOPLE}. No knives, no lamps, no glass."
+  },
+  {
+   "id": "B13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from above: a dense group of more than thirty {PLOT}, stands packed in a narrow, bare, walled yard in cold early light, their dark heads close together. No weapons. Wide view."
+  },
+  {
+   "id": "B14a",
+   "tag": "T",
+   "refs": [
+    "ANANIAS_H"
+   ],
+   "prompt": "In a plain, pillarless room of limestone: three {PLOT}, on the left, speak to {ANANIAS_H}, who sits on a stone bench on the right between two elders in dark mantles. Exactly six men. {EMPTYH}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "B15a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A narrow street of high, plain limestone walls in Jerusalem in hard morning light: three {PLOT}, press themselves into the shadow of a doorway and watch the empty street. {THREE}: three men. {EMPTYH}. No arches. Medium wide view."
+  },
+  {
+   "id": "B16a",
+   "tag": "I",
+   "refs": [
+    "NEPHEW"
+   ],
+   "prompt": "Close view of {NEPHEW}, standing hidden behind the corner of a limestone wall, listening, horror growing in his eyes, his lips closed. {ONE}. Only the plain wall is behind him."
+  },
+  {
+   "id": "B16b",
+   "tag": "T",
+   "refs": [
+    "NEPHEW",
+    "PAUL"
+   ],
+   "prompt": "In {BROOM}: {NEPHEW}, on the left, bends to the ear of {PAUL}, who sits on a wooden bench on the right and listens, grave and alert. {TWO}. Medium close view."
+  },
+  {
+   "id": "B17a",
+   "tag": "T",
+   "refs": [
+    "PAUL",
+    "NEPHEW"
+   ],
+   "prompt": "In {BROOM}: {PAUL}, on the left, has laid his hand on the shoulder of {NEPHEW}, in the middle, and speaks to {CENT}, on the right. {THREE}: three men. {GRAVE}. Medium view."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [
+    "NEPHEW",
+    "LYSIAS"
+   ],
+   "prompt": "In {LROOM}: {CENT}, on the left, presents {NEPHEW}, who stands beside him with nervous, folded hands, to {LYSIAS}, who sits at the table on the right and looks up. {THREE}: three men. Medium view."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS",
+    "NEPHEW"
+   ],
+   "prompt": "In {LROOM}: {LYSIAS}, has taken {NEPHEW}, by the hand and stands with him apart in a corner, bending his head down to him kindly. {TWO}. Medium close view."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [
+    "NEPHEW"
+   ],
+   "prompt": "Close view of {NEPHEW}, telling it all in a rush, afraid and brave at once, looking up at someone outside the picture on the right. {ONE}. {LRBG}. Head and shoulders."
+  },
+  {
+   "id": "B21a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: several men's hands under dark mantles, each on the plain wooden grip of a short knife that is still in its leather sheath, in deep shadow against a stone wall. {HANDS}. No blade is seen."
+  },
+  {
+   "id": "B21b",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "Close view of {LYSIAS}, listening, his face hard and thoughtful, coming to a decision, his lips closed. {ONE}. {LRBG}. Head and shoulders."
+  },
+  {
+   "id": "B22a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS",
+    "NEPHEW"
+   ],
+   "prompt": "In {LROOM}: {LYSIAS}, on the right, holds one finger before his own closed lips and looks earnestly at {NEPHEW}, on the left, who nods. {TWO}. Medium close view."
+  },
+  {
+   "id": "B23a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "In {LROOM}, by dusk: {LYSIAS}, stands behind the table and gives orders to {CENT}, and to a second centurion, a thin, fair-haired, clean-shaven man in mail and a grey cloak, who stand before him. {THREE}: three men. {GRAVE}. Medium view."
+  },
+  {
+   "id": "B23b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A paved yard between high, plain limestone walls at nightfall: long, dark rows of soldiers with plain round helmets, spears upright and round shields, and behind them saddled horses held by the reins, seen from above in blue dusk. No banners, no eagles, no crests, no torches. Very wide view."
+  },
+  {
+   "id": "B24a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In a dark yard with high stone walls a soldier in plain mail holds a quiet brown horse with a plain saddle cloth by the bridle, and {PAUL}, his mantle round him, lays his hand on its neck. {TWO}. No stirrups. Deep blue night light. Medium view."
+  },
+  {
+   "id": "B25a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "In {LROOM}, by evening: {LYSIAS}, sits at the table and writes with a reed pen on a sheet of papyrus, which is turned away from us so that nothing on it can be seen. {ONE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B26a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "Close view of {LYSIAS}, looking up from his writing, choosing his words with care. {ONE}. {LRBG}. Head and shoulders."
+  },
+  {
+   "id": "B27a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS",
+    "PAUL"
+   ],
+   "prompt": "Painted as a memory, a little pale: in the paved court of the temple two {ROM}, hold back a few angry bearded men with their round shields, and {LYSIAS}, in the middle, lays his hand on the arm of {PAUL}, who is on one knee, dusty. No swords drawn. Medium wide view."
+  },
+  {
+   "id": "B28a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a small, folded papyrus letter with a plain round seal of dark-red wax without any picture, lying on a wooden table beside a reed pen, in evening light. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "B29a",
+   "tag": "I",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "Seen over the shoulder of {LYSIAS}, a dark shape at the right edge: a wooden table, on it two iron chains and one closed scroll, and beyond it the empty chair of an accuser. {ONE}. {LRBG}. {NOWRITE}."
+  },
+  {
+   "id": "B30a",
+   "tag": "T",
+   "refs": [
+    "LYSIAS"
+   ],
+   "prompt": "Close view: the hand of {LYSIAS}, from an off-white sleeve, lays a small, folded, sealed letter into the open hand of a horseman in a grey cloak. {HANDS}: exactly two hands. {NOWRITE}."
+  },
+  {
+   "id": "B31a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PLAIN}. A long, dark column of marching soldiers and horsemen moves along the pale road, away from us, seen from behind, and in its middle, small, one man in a plum-brown mantle on a brown horse. No torches, no banners. Very wide view."
+  },
+  {
+   "id": "B31b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Close view of {PAUL}, on a horse at night, his mantle drawn over his head, wide awake, quiet trust in his face; of the horse only the neck and mane are seen. {ONE}. Behind him only a dark blue night sky and the dark shapes of two helmets, out of focus. {NOHALO}."
+  },
+  {
+   "id": "B31c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "First grey light over a small, walled town with plain, flat-roofed houses at the foot of green hills beside a stream full of reeds. {NOPEOPLE}. No towers, no domes, no arches. Very wide view."
+  },
+  {
+   "id": "B32a",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Morning on a green coastal plain: about ten {RIDERS}, with {PAUL}, among them on a brown horse, ride away from us along a road toward the far, blue sea; on the right a long line of foot soldiers, small, marches the other way, back to the hills. Very wide view."
+  },
+  {
+   "id": "B33a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{CAES}. {NOPEOPLE}. Seen from the land side in bright forenoon light. Very wide view."
+  },
+  {
+   "id": "B33b",
+   "tag": "T",
+   "refs": [
+    "FELIX",
+    "PAUL"
+   ],
+   "prompt": "In {HALLC}: a horseman in a grey cloak, on the left, holds out a small sealed letter to {FELIX}, who sits on a plain high-backed chair on the right; behind the horseman stands {PAUL}, dusty from the road, between two {ROM}. Exactly five men. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "B34a",
+   "tag": "T",
+   "refs": [
+    "FELIX"
+   ],
+   "prompt": "Medium close view of {FELIX}, seated, a sheet of papyrus in his hand turned away from us, looking over its edge at someone outside the picture on the left, shrewd and unhurried. {ONE}. {HBG}. {NOWRITE}."
+  },
+  {
+   "id": "B34b",
+   "tag": "T",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "Medium close view of {PAUL}, tired and upright, dust on his mantle, answering simply. {ONE}. {HBG}. {NOHALO}."
+  },
+  {
+   "id": "B35a",
+   "tag": "T",
+   "refs": [
+    "FELIX",
+    "PAUL"
+   ],
+   "prompt": "In {HALLC}: {FELIX}, on the right, has risen from his chair and with one lifted hand sends away {PAUL}, who turns to go between two {ROM}, on the left. {FOUR}: four men. {GRAVE}. Medium wide view."
+  },
+  {
+   "id": "B35b",
+   "tag": "I",
+   "refs": [
+    "PAUL"
+   ],
+   "prompt": "In a simple guard room with bare walls of pale stone and one small, square window opening with a view of the blue sea {PAUL}, stands alone at the window, seen half from behind, and looks out to the west over the water. {ONE}. No bars, no ships. Evening light. Medium view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The small man on the steps speaks, his lifted hand held still; the crowd, seen from behind, stands still. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand quite still and listen, their eyes on someone outside the picture on the left. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old teacher speaks quietly; the young man at his feet listens and does not move. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his hand staying on his chest; the chain hangs still. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly, remembering; only his eyes move, his head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks earnestly; his open hands stay where they are; the dark heads in front do not move. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17a",
+   "from": "A17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He kneels quite still in prayer; only his breath moves his shoulders. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks urgently and quietly; his lifted hand stays still. The pale light does not change. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks low and troubled; his head stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21b",
+   "from": "A21b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks one short sentence firmly and then is silent. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22a",
+   "from": "A22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men in front shake their fists a little, each in his own way; those behind stand still. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand stays open and still; the thin dust hangs in the air and does not grow. The cloaks lie still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24a",
+   "from": "A24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander keeps his arm stretched out toward the doorway and gives the order; the others do not move. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25a",
+   "from": "A25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldier's hands hold the strap and draw it a little tighter; the tied hands stay still. The strap does not change its shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25b",
+   "from": "A25b",
+   "duration": 6,
+   "prompt": "Animate this painting. The tied man speaks calmly; the centurion stops and stares at him, his arms folded. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25c",
+   "from": "A25c",
+   "duration": 6,
+   "prompt": "Animate this painting. He asks his question quietly. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A26a",
+   "from": "A26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The centurion speaks; the commander listens with closed lips and draws his brows together. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A27a",
+   "from": "A27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander asks a question; the other answers with one word and holds his gaze. The gap between them stays the same. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A28a",
+   "from": "A28a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A28b",
+   "from": "A28b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks one short, quiet sentence. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A29a",
+   "from": "A29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men stand still; the commander slowly lifts his eyes from the chains. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A30b",
+   "from": "A30b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men sit and look; nobody moves but for their breath. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. His eyes move slowly along the row; then he speaks. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He gives a short, sharp command; his hand stays lifted. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02b",
+   "from": "B02b",
+   "duration": 6,
+   "prompt": "Animate this painting. Neither of the two men moves: the lifted hand stays far from the face from the first frame to the last. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks sternly; his hand stays on his cheek. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the middle speaks, shocked; the other two shake their heads once. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his head staying bowed as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. Paul calls out, his hand lifted; the seated men on both sides look at him and do not move. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men in front argue; their hands stay lifted, and the men behind stand still. Their faces stay an arm's length apart. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The older scribe speaks sharply to someone outside the picture on the left; the other two stand still. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men press and pull a little at the mantle, each keeping his place; the man in the middle stays on his feet. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men go one step down in side view, in the direction they already face; exactly four men, no one new appears. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits quite still; only his breath moves his shoulders. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11b",
+   "from": "B11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The standing man speaks quietly to the man at his feet; both stay where they are and the soft light does not change. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11c",
+   "from": "B11c",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11d",
+   "from": "B11d",
+   "duration": 6,
+   "prompt": "Animate this painting. He stays still like a portrait; his face stays exactly as wet as it is painted, and he slowly breathes in. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand in their circle, their hands on their chests; nobody moves but for their breath. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The packed men stand still and whisper; nobody leaves his place. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The first of the three men speaks low; the seated men listen with closed lips. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand pressed to the wall; one turns only his eyes toward the street, which stays empty. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16a",
+   "from": "B16a",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens without moving; only his eyes widen a little. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16b",
+   "from": "B16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man whispers; the seated man listens with closed lips. Their faces stay a hand's breadth apart. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. Paul speaks to the centurion; his hand stays on the young man's shoulder. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The centurion speaks; the two others look at each other and do not move. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander asks quietly; he keeps the young man's hand in his from the first frame to the last. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quickly and low. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21b",
+   "from": "B21b",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens without a word; his eyes narrow a little. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The finger stays before the lips; the young man nods once. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander speaks; the two men stand upright and listen with closed lips. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24a",
+   "from": "B24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The horse stands still and moves one ear; the hand rests on its neck. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits bent over the sheet; his hand rests with the pen and only trembles a little. The sheet stays turned away. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B26a",
+   "from": "B26a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly, half to himself. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27a",
+   "from": "B27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The commander's hand stays on the kneeling man's arm; the soldiers stand firm with their shields. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B29a",
+   "from": "B29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man breathes quietly; nothing else moves. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B30a",
+   "from": "B30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The letter comes to rest in the open hand, which closes round it and keeps it; the other hand draws back empty. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31a",
+   "from": "B31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far column moves on very slowly, away from us; it stays small and dark, and nobody turns round. The sky is a still painting. The air stays clear: no dust, no smoke, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31b",
+   "from": "B31b",
+   "duration": 6,
+   "prompt": "Animate this painting. He rides quietly; his body sways a little and his eyes look ahead. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B32a",
+   "from": "B32a",
+   "duration": 6,
+   "prompt": "Animate this painting. The riders and the foot soldiers move very slowly on, each in the direction they already face; they stay small. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B33b",
+   "from": "B33b",
+   "duration": 6,
+   "prompt": "Animate this painting. The horseman holds out the letter and the seated governor lays his hand on it; the others stand still. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B34a",
+   "from": "B34a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks up from the sheet and asks a short question; the sheet stays still in his hand. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B34b",
+   "from": "B34b",
+   "duration": 6,
+   "prompt": "Animate this painting. He answers with a few quiet words. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B35a",
+   "from": "B35a",
+   "duration": 6,
+   "prompt": "Animate this painting. The governor keeps his hand lifted and speaks; the three others stand still. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B35b",
+   "from": "B35b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still and looks out; only his breath moves his shoulders. The sea is a still painting. Lips stay closed; the faces stay as serious as they are painted, no one smiles. Everything else in the picture is a still painting and stays exactly as it is painted, the sky too. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Take Courage",
+ "card_notes": [
+  "Every spoken word is Scripture: Acts 22 and 23, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Acts 22:1-30 and 23:1-35, both chapters complete, one beat per verse, cut from the BSB by program (pipeline/author.py).",
+  "Speakers: N narrator; PL Paul (also all he quotes in 22:7-21, the voice of Jesus and of Ananias included, because he is telling it); CR the crowd; CE the centurion; LY Claudius Lysias (also his letter, 23:26-30, which the BSB prints without quotation marks); BY those standing nearby (23:4); SC the scribes; JS the Lord (23:11); PT the men of the plot; NE Paul's nephew; FX Felix.",
+  "REUSED ART: 22:4-21 retells Acts 7-9 and is carried mostly by pictures of s09e01e and s09e02a, and 23:6 borrows the open tomb of s08e08a ('reuse', id R<chapter>x<verse><letter>). Before generating and again before assembly run `python episodes/s09e04b/build_episode.py` once more (LYSIAS is read from s09e04a, ANANIAS_H and FELIX from s09e04c, the takes from the source units' selects), then `python pipeline/reuse.py episodes/s09e04b/episode.json` for assembly.",
+  "Still ids: A = chapter 22, B = chapter 23, then verse and letter; clips V-<still id>. Tags: T from the text, I inferred. Lean unit (budget): things and places have no clip.",
+  "New sheet: REF-PAULS-NEPHEW (this unit only). His age is not given; 'young man' and 'took him by the hand' are painted as about nineteen (I).",
+  "How 22:9 (the companions did not understand the voice) and 9:7 (they heard a sound) fit together is not discussed: both are spoken as written. 22:17-21 the trance: Jesus is painted as He looked after the resurrection, standing in pale light, without a halo. 23:11 the Lord stands beside Paul in the cell in the same way.",
+  "22:24-25 no whip is raised and no blow is shown: Paul's hands are tied, then untied. 23:2 the hand is lifted, and Paul holds his cheek afterwards; the blow is not shown. 23:5 whether Paul spoke in irony or did not recognise the high priest is not decided.",
+  "The opponents are told as written: the crowd, some members of the council and more than forty men of a plot, never a people as a whole; Paul, his nephew and the scribes who defend him (23:9) are Jews too. Pharisees and Sadducees are told apart only by dress (I).",
+  "23:23 the numbers (200, 70, 200) are spoken and painted as one long, uncounted column. 23:24 'mounts': Paul rides a brown horse (I). Romans wear plain round helmets without crests; horses have no stirrups.",
+  "The Hebrew speech of 22:2 is told and heard in English. Narration is not generated in this unit; shots are laid at assembly."
+ ],
+ "reuse": [
+  {
+   "id": "R22x04a",
+   "ch": 22,
+   "v": 4,
+   "unit": "s09e02a",
+   "still": "A03a",
+   "take": 1,
+   "clip": "V-A03a",
+   "tag": "T",
+   "shows": "In LANE: SAUL_T, stands before a house and points with a stretched-out arm at its door, while two GUARDS, push the plain wooden door open. T"
+  },
+  {
+   "id": "R22x04b",
+   "ch": 22,
+   "v": 4,
+   "unit": "s09e02a",
+   "still": "A03b",
+   "take": 1,
+   "clip": "V-A03b",
+   "tag": "T",
+   "shows": "In LANE: two GUARDS, lead away a bearded man and a woman of about forty with a linen head shawl, their hands tied before them with cords, bo"
+  },
+  {
+   "id": "R22x05a",
+   "ch": 22,
+   "v": 5,
+   "unit": "s09e02a",
+   "still": "D02a",
+   "take": 1,
+   "clip": "V-D02a",
+   "tag": "T",
+   "shows": "Close view of two hands over a wooden table: the hand of an old man from a wide cream linen sleeve lays three folded, sealed papyrus letters"
+  },
+  {
+   "id": "R22x05b",
+   "ch": 22,
+   "v": 5,
+   "unit": "s09e02a",
+   "still": "D02b",
+   "take": 1,
+   "clip": "V-D02b",
+   "tag": "T",
+   "shows": "Seen from the side, SAUL_T, walks fast from right to left at the head of MENT, along a stony road through bare hills, letters in his belt, h"
+  },
+  {
+   "id": "R22x06a",
+   "ch": 22,
+   "v": 6,
+   "unit": "s09e02a",
+   "still": "D03a",
+   "take": 1,
+   "clip": "V-D03a",
+   "tag": "T",
+   "shows": "Noon on DAMROAD. SAUL_T, and behind him MENT, seen from behind, walk toward the far city. FOUR: four men, all on foot. Wide view."
+  },
+  {
+   "id": "R22x06b",
+   "ch": 22,
+   "v": 6,
+   "unit": "s09e02a",
+   "still": "D03b",
+   "take": 1,
+   "clip": null,
+   "tag": "T",
+   "shows": "The road before Damascus in the instant of LIGHT. Four small, dark figures of men on foot throw up their arms before their faces and stagger"
+  },
+  {
+   "id": "R22x07a",
+   "ch": 22,
+   "v": 7,
+   "unit": "s09e02a",
+   "still": "D04a",
+   "take": 1,
+   "clip": "V-D04a",
+   "tag": "T",
+   "shows": "SAUL_T, has fallen to the ground on the stony road and lies on his side, propped on one elbow, one arm lifted before his blinded eyes, in LI"
+  },
+  {
+   "id": "R22x08a",
+   "ch": 22,
+   "v": 8,
+   "unit": "s09e02a",
+   "still": "D05a",
+   "take": 1,
+   "clip": "V-D05a",
+   "tag": "T",
+   "shows": "Close view from above of SAUL_T, his face turned up toward a white-golden brightness, his eyes shut tight against it, his lips parted in a s"
+  },
+  {
+   "id": "R22x08b",
+   "ch": 22,
+   "v": 8,
+   "unit": "s09e02a",
+   "still": "D05b",
+   "take": 1,
+   "clip": null,
+   "tag": "T",
+   "shows": "Very wide view: nothing but LIGHT, over a bare, dark plain, and in the middle, very small, one man lying on his face on a road. ONE."
+  },
+  {
+   "id": "R22x09a",
+   "ch": 22,
+   "v": 9,
+   "unit": "s09e02a",
+   "still": "D07a",
+   "take": 1,
+   "clip": "V-D07a",
+   "tag": "T",
+   "shows": "MENT, stand close together on the road, speechless, their mouths half open, one with a hand at his ear, one looking about with frightened ey"
+  },
+  {
+   "id": "R22x10a",
+   "ch": 22,
+   "v": 10,
+   "unit": "s09e02a",
+   "still": "D06a",
+   "take": 1,
+   "clip": "V-D06a",
+   "tag": "T",
+   "shows": "Close view of the two hands of SAUL_T, dug into the dust of the road, three folded letters lying crumpled under one of them, in strong white"
+  },
+  {
+   "id": "R22x11a",
+   "ch": 22,
+   "v": 11,
+   "unit": "s09e02a",
+   "still": "D08a",
+   "take": 1,
+   "clip": "V-D08a",
+   "tag": "T",
+   "shows": "Close view of SAUL_T, on his knees on the road in ordinary daylight, dust in his beard, BLINDS, one hand feeling the empty air before him. O"
+  },
+  {
+   "id": "R22x11b",
+   "ch": 22,
+   "v": 11,
+   "unit": "s09e02a",
+   "still": "D08b",
+   "take": 1,
+   "clip": "V-D08b",
+   "tag": "T",
+   "shows": "Seen from the side, SAUL_T, BLINDS, is led by the hand by one bearded companion in a grey travelling cloak toward DAMGATE, on the right; two"
+  },
+  {
+   "id": "R22x12a",
+   "ch": 22,
+   "v": 12,
+   "unit": "s09e02a",
+   "still": "E11a",
+   "take": 1,
+   "clip": null,
+   "tag": "T",
+   "shows": "DAMST, long and straight, almost empty in the early morning; one plain, closed wooden door in the foreground on the right. NOPEOPLE. Wide vi"
+  },
+  {
+   "id": "R22x12b",
+   "ch": 22,
+   "v": 12,
+   "unit": "s09e02a",
+   "still": "E17a",
+   "take": 1,
+   "clip": "V-E17a",
+   "tag": "T",
+   "shows": "Before a plain wooden door in DAMST, ANANIAS_D, stands, his hand lifted to knock, and gathers his courage. ONE. Medium view, from the side."
+  },
+  {
+   "id": "R22x13a",
+   "ch": 22,
+   "v": 13,
+   "unit": "s09e02a",
+   "still": "E17b",
+   "take": 1,
+   "clip": "V-E17b",
+   "tag": "T",
+   "shows": "In DROOM: ANANIAS_D, bends down on the left and lays both hands on the head of SAUL_T, who sits on the low bed on the right, BLINDS. TWO. NO"
+  },
+  {
+   "id": "R22x13b",
+   "ch": 22,
+   "v": 13,
+   "unit": "s09e02a",
+   "still": "E18a",
+   "take": 1,
+   "clip": "V-E18a",
+   "tag": "T",
+   "shows": "Very close view of the face of SAUL_T: his eyes are clear and seeing again, wide and wet with wonder; two or three small, dry, whitish flake"
+  },
+  {
+   "id": "R22x14a",
+   "ch": 22,
+   "v": 14,
+   "unit": "s09e02a",
+   "still": "E17c",
+   "take": 1,
+   "clip": "V-E17c",
+   "tag": "T",
+   "shows": "Close view of the kind, wrinkled face of ANANIAS_D, near and moved, his fear gone, saying a word of welcome. ONE. DROOMBG."
+  },
+  {
+   "id": "R22x16a",
+   "ch": 22,
+   "v": 16,
+   "unit": "s09e02a",
+   "still": "E18b",
+   "take": 1,
+   "clip": "V-E18b",
+   "tag": "T",
+   "shows": "At a quiet river between green gardens outside Damascus ANANIAS_D, stands to his waist in the water beside SAUL_T, whose hair and beard are "
+  },
+  {
+   "id": "R22x20a",
+   "ch": 22,
+   "v": 20,
+   "unit": "s09e01e",
+   "still": "N58b",
+   "take": 1,
+   "clip": "V-N58b",
+   "tag": "T",
+   "shows": "OUTSIDE. Three RAGERS, on the left throw down their heavy wool mantles in a heap on the ground at the feet of SAUL_T, who stands upright on "
+  },
+  {
+   "id": "R22x20b",
+   "ch": 22,
+   "v": 20,
+   "unit": "s09e01e",
+   "still": "N60b",
+   "take": 1,
+   "clip": "V-N60b",
+   "tag": "T",
+   "shows": "Close view of SAUL_T, watching something below him that is out of the picture, his face hard, but his eyes caught by it and unable to look a"
+  },
+  {
+   "id": "R23x06a",
+   "ch": 23,
+   "v": 6,
+   "unit": "s08e08a",
+   "still": "D24b",
+   "take": 1,
+   "clip": null,
+   "tag": "I",
+   "shows": "NOPEOPLE. TOMBX, by day: the stone stands rolled aside, and through the low, open doorway sunlight falls on an empty stone bench. Medium-wid"
+  }
+ ]
+}
