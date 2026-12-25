@@ -4,7 +4,8 @@ Paul's speech in 13:16-41 retells the story of Israel and of Jesus: it is carrie
 import sys; sys.path.insert(0, 'pipeline')
 import author, os; from author import *
 ID = 's09e03a'; a = L('s08e01a'); q = L('s09e01b'); d = L('s09e01d'); p = L('s09e01a'); e7 = L('s09e01e')
-C = {'BARNABAS': q['characters']['BARNABAS'], 'SAUL_T': e7['characters']['SAUL_T']}
+g = L('s09e02c')
+C = {'MARK': L('s09e02d')['characters']['MARK'], 'BARNABAS': q['characters']['BARNABAS'], 'SAUL_T': e7['characters']['SAUL_T']}
 C['PAUL'] = {"name": "Paul", "ref": "refs/REF-PAUL.jpg", "voice": "bm_george 1",
   "desc": "Paul, a Jewish man of about forty-five, rather short and compact, with weathered olive skin, a strong, narrow, lined face with a high forehead, joined thick black brows, a long, slightly hooked nose and piercing dark-brown eyes, short, straight black hair greying at the sides and receded far back from the forehead, and a full, pointed black beard with grey in it, wearing an ankle-length tunic of plain dark-grey wool with a brown leather belt, a worn travelling mantle of deep plum-brown wool and leather sandals"}
 C['ELYMAS'] = {"name": "Elymas the sorcerer", "ref": "refs/REF-ELYMAS.jpg", "voice": "bm_fable",
@@ -14,13 +15,12 @@ C['SERGIUS'] = {"name": "Sergius Paulus the proconsul", "ref": "refs/REF-SERGIUS
 B = {k: q['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOPEOPLE', 'NOHALO', 'FORMLESS', 'NOWRITE', 'SHEETBG', 'EMPTY', 'NOSMILE']}
 B['EMPTYH'] = p['blocks']['EMPTYH']
 B.update({
- "ANTROOM": "a large, plain main room of a house in Antioch in Syria, with smooth, plastered walls in pale ochre, a beamed ceiling and mats on the floor; no windows, no statues, no pictures, no chairs",
+ "ANTROOM": g['blocks']['AHOUSE'],
  "ANTBG": "Behind there is only a smooth, plain wall of pale ochre plaster, out of focus",
- "CHURCHA": "men and women of Antioch, Jews and Greeks together, light and dark-skinned, some men bearded and some clean-shaven, in simple long tunics of cream, brown, green, blue and grey wool",
+ "CHURCHA": g['blocks']['CHURCHA'],
  "SIMEON_N": "Simeon called Niger, a dark-skinned African man of about fifty with a short, grizzled beard in a sand-coloured tunic",
  "LUCIUS": "Lucius of Cyrene, a slim, brown-skinned North African man of about forty with short, curly hair and a thin moustache and beard in a blue tunic",
  "MANAEN": "Manaen, a well-groomed Jewish man of about sixty with a trimmed white beard in a fine, dark-red mantle",
- "MARKB": "a slim, beardless-cheeked young Jewish man of about twenty with short, brown, curly hair and a first thin moustache, in a short, light-brown tunic with a small bundle on his back",
  "SHIP": "a sturdy wooden trading ship of the ancient world with one mast, one big, square, plain cream sail and two steering oars at the stern; no rows of oars, no flags, no figures on the sail",
  "SYNP": "the main room of a synagogue in a Greek-speaking city, with plain whitewashed walls, stone benches along three sides and four plain wooden posts under a beamed ceiling, in soft daylight; no pictures, no statues, no signs",
  "SYNPBG": "Behind there is only a plain whitewashed wall in soft daylight, out of focus",
@@ -68,12 +68,12 @@ S('A02b', "Close view of {SIMEON_N}, his eyes lifted, listening inwardly, deeply
   "He stands quite still like a portrait and listens. No light appears." + EYES + FR, 'I')
 S('A03a', "In {ANTROOM}: {BARNABAS}, on the left, and {PAUL}, on the right, kneel side by side with bowed heads; behind them stand {SIMEON_N}, {LUCIUS}, and {MANAEN}, and lay their hands on their heads and shoulders. Exactly five men. {NOHALO}. Medium view.",
   "The three standing men keep their hands where they are painted and pray quietly; the kneeling men do not move. No light grows. Exactly five men." + FR)
-S('A04a', "At a stone quay of a harbour in Syria {BARNABAS}, {PAUL}, and {MARKB}, seen from behind, go up a plank onto {SHIP}. {THREE}. Clear morning light. Wide view.",
+S('A04a', "At a stone quay of a harbour in Syria {BARNABAS}, {PAUL}, and {MARK}, seen from behind, go up a plank onto {SHIP}. {THREE}. Clear morning light. Wide view.",
   "The three walk one slow step up the plank, seen from behind. The ship and the water are a still painting. Exactly three people." + SKY)
 P('A04b', "{EMPTY}. {SHIP}, small and alone on a wide, dark-blue sea; ahead on the horizon lies the long, blue, mountainous line of an island. Very wide view from above.")
-S('A05a', "In {SYNP}: {PAUL}, stands in the middle and speaks, {BARNABAS}, stands beside him, and {MARKB}, sits at the side with a closed scroll on his knees; {LISTEN}, listen on the benches. Wide view.",
+S('A05a', "In {SYNP}: {PAUL}, stands in the middle and speaks, {BARNABAS}, stands beside him, and {MARK}, sits at the side with a closed scroll on his knees; {LISTEN}, listen on the benches. Wide view.",
   "Paul speaks with one open hand; the others sit still and listen." + LIPS + FR)
-S('A06a', "Seen from the side, {PAUL}, {BARNABAS}, and {MARKB}, walk along a coast road above a bright blue sea, between low green shrubs. {THREE}. {NOSMILE}. Warm daylight. Wide view.",
+S('A06a', "Seen from the side, {PAUL}, {BARNABAS}, and {MARK}, walk along a coast road above a bright blue sea, between low green shrubs. {THREE}. {NOSMILE}. Warm daylight. Wide view.",
   "The three walk steadily on in side view, in the direction they already face. The sea is a still painting. Exactly three people." + AIR + SKY)
 S('A06b', "In {PHALLC}: {ELYMAS}, stands beside the high-backed chair and bends down to the ear of {SERGIUS}, who sits in it and listens doubtfully. {TWO}. Medium view.",
   "The man in green speaks low and holds his hands folded before him; the seated man listens with closed lips. Their faces stay a hand's breadth apart. Exactly two men." + LIPS + FR)
@@ -95,7 +95,7 @@ S('A12a', "In {PHALLC}: {SERGIUS}, has risen from his chair and stands, deeply a
   "The three men stand still; the tall man in white breathes deeply, his hand on his breast. Lips stay closed. Exactly three men." + FR)
 
 # ===== B: 13:13-16 to Antioch in Pisidia
-S('B13a', "At a small harbour below green mountains {MARKB}, on the left, turns away with his bundle and looks back with a troubled face; on the right {PAUL}, and {BARNABAS}, stand and look after him, sad. {THREE}. Medium-wide view.",
+S('B13a', "At a small harbour below green mountains {MARK}, on the left, turns away with his bundle and looks back with a troubled face; on the right {PAUL}, and {BARNABAS}, stand and look after him, sad. {THREE}. Medium-wide view.",
   "The young man stands half turned away and looks back; the two others stand still. A wide gap stays between them. Exactly three people. Lips stay closed." + SKY + FR)
 S('B14a', "{PAUL}, and {BARNABAS}, seen from behind and below, climb {MROAD}, going up and away from us, small below the cliffs. {TWO}. Wide view.",
   "The two climb slowly on, away from us, seen from behind the whole time. Exactly two men." + AIR + SKY)
@@ -250,7 +250,7 @@ NOTES = [
  "Speakers: N narrator; G the Holy Spirit (13:2, the voice used for God); PL Paul (also what he quotes in 13:22-41; also 13:46-47, spoken by both, and 14:15-17, 14:22); SR the synagogue leaders; CR the crowd at Lystra.",
  "REUSED ART: Paul retells the exodus, Samuel, Saul, David, John the Baptist and the Passion, so 13:17-37 is carried mostly by pictures and clips banked in earlier units. They are listed in 'reuse' (id R<verse>, R65a belongs to 14:15) and cost nothing. Before assembly run `python episodes/s09e03a/build_episode.py` once more (the takes are read from the source units' selects) and then `python pipeline/reuse.py episodes/s09e03a/episode.json`.",
  "Still ids: A = 13:1-12, B = 13:13-41, C = 13:42-52, D = 14:1-7, E = 14:8-20, F = 14:21-28, then verse and letter; clips V-<still id>. Tags: T from the text, I inferred, D dramatized. Lean unit (budget): things and places have no clip.",
- "New sheets: PAUL (Paul at about forty-five, derived from REF-SAUL-TARSUS; use him from Acts 13 to the end of Acts 21, an older stage for the last journeys can be derived), ELYMAS and SERGIUS (this unit only). The name changes in 13:9, the sheet from 13:1 on. John called Mark is the description block MARKB here; if s09e02d (Acts 12) makes a sheet of him, use that instead.",
+ "New sheets: PAUL (Paul at about forty-five, derived from REF-SAUL-TARSUS; use him from Acts 13 to the end of Acts 21, an older stage for the last journeys can be derived), ELYMAS and SERGIUS (this unit only). The name changes in 13:9, the sheet from 13:1 on. John called Mark is the sheet of s09e02d; the house and the church of Antioch are the blocks of s09e02c.",
  "13:2 the Holy Spirit is not pictured. 13:11 the blindness is dull eyes and a grey dimness, no wound. 13:19 the conquest is only a view of the land. 13:29 'the tree' is the far view of the cross, black against the sky. 13:33 the voice at the Jordan stands for 'You are My Son', a choice; the Psalm is spoken without explanation. 13:48 'appointed for eternal life' is spoken as written.",
  "13:45, 13:50, 14:2 and 14:19 are told as written; the opponents are a few named kinds of men, always beside Jews who believe (13:43, 14:1), never a people as a whole: Paul, Barnabas and most of their first hearers are Jews too.",
  "14:3 one sign is painted (I). 14:12-13 the temple of Zeus is a small country temple without a statue; no animal is killed. 14:19 no stone is seen in the air, no blow, no blood; whether Paul had died is left as the text puts it ('presuming he was dead'). 14:23 how elders were appointed is not decided.",
