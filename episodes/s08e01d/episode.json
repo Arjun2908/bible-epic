@@ -27,7 +27,7 @@
   "JESUS_12": {
    "name": "the boy Jesus",
    "ref": "refs/REF-JESUS-BOY.jpg",
-   "desc": "the boy Jesus at twelve years old, a slim Galilean Jewish boy with olive-brown skin, dark brown eyes, short black hair and a smooth, beardless, open, ordinary face, wearing a knee-length undyed wool tunic with a narrow leather belt, a small plain cream mantle with tassels at its corners and simple sandals; no halo, no long hair"
+   "desc": "the boy Jesus at twelve years old, a Galilean Jewish child, small and slight, about as tall as a grown woman's shoulder, with a round, soft child's face, smooth cheeks, a thin neck and narrow shoulders, olive-brown skin, large dark brown eyes and short curly black hair, wearing a knee-length undyed wool tunic with a narrow leather belt, a small plain cream mantle with tassels at its corners and simple sandals; no beard, no halo, no long hair"
   },
   "HEROD": {
    "name": "King Herod",
@@ -767,7 +767,14 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "Character reference sheet of {JESUS_12}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, empty hands. He is the same person as in the attached portrait eighteen years younger: a child of twelve with the same eyes and the same ordinary face, no beard and no moustache, clearly a boy. {SHEETBG}."
+   "prompt": "Character reference sheet of {JESUS_12}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, empty hands. He is unmistakably a child who has not yet grown up: not a teenager and not a young man, with a child's round cheeks, small jaw, small nose and big eyes. {SHEETBG}. He has the same eyes, skin and hair as the man in the attached portrait, but he is only a child of twelve."
+  },
+  {
+   "id": "REF-JESUS-BOY-B",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {JESUS_12}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, empty hands. He is unmistakably a child who has not yet grown up: not a teenager and not a young man, with a child's round cheeks, small jaw, small nose and big eyes. {SHEETBG}."
   },
   {
    "id": "REF-HEROD-GREAT",
@@ -1723,7 +1730,7 @@
    "id": "V-M22c",
    "from": "M22c",
    "duration": 6,
-   "prompt": "Animate this painting. He sleeps and breathes quietly. The light stays steady and formless and the fire stays small. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He sleeps and breathes quietly. The light on his face stays soft and steady. No fire and no lamp appears. No one else appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-M23a",
@@ -1926,7 +1933,34 @@
   "M11d": 3,
   "M12a": 3,
   "M13b": 1,
-  "M16a": 3
+  "M16a": 3,
+  "M11a": 1,
+  "M11b": 3,
+  "M11e": 1,
+  "M13a": 2,
+  "M13c": 3,
+  "M14a": 1,
+  "M14b": 1,
+  "M15a": 3,
+  "M15b": 2,
+  "M20a": 2,
+  "M21a": 3,
+  "M22a": 3,
+  "M22c": 1,
+  "M23a": 1,
+  "M23b": 3,
+  "L44a": 1,
+  "L44b": 2,
+  "L45a": 1,
+  "L45b": 2,
+  "L48a": 1,
+  "L50a": 3,
+  "L51c": 1,
+  "L52a": 2,
+  "L52b": 2,
+  "J14a": 2,
+  "J14b": 2,
+  "J14c": 1
  },
  "cues": {},
  "card_title": "In My Father’s House",
