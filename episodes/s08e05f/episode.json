@@ -1971,7 +1971,8 @@
    "id": "V-F15a",
    "from": "F15a",
    "duration": 6,
-   "prompt": "Animate this painting. The two men hold up their hands; the women stand still with their children, disappointed. No one takes a step. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two men hold up their hands; the women stand still with their children, disappointed. No one takes a step. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 2
   },
   {
    "id": "V-F16a",
@@ -2178,7 +2179,631 @@
    "prompt": "Animate this painting. He speaks his last quiet sentence and is silent. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 3.41,
+   "art": "R19a",
+   "action": "In FEASTR: RICH, reclines on a cushioned couch behind the loaded table and lifts a silver ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 3.41,
+   "t1": 6.82,
+   "art": "R19b",
+   "action": "Close view of a chest-high heap of folded cloth of deep purple wool and gleaming white lin",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 6.82,
+   "t1": 11.09,
+   "art": "R20a",
+   "action": "Before PORCH: BEGGAR, lies on a thin, torn mat on the pavement beside the closed door, lea",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 11.09,
+   "t1": 14.67,
+   "art": "R21a",
+   "action": "Close view of BEGGAR, looking up hungrily toward something above him outside the picture. ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 14.67,
+   "t1": 18.26,
+   "art": "R21b",
+   "action": "Low, close view on a paved street: two lean, short-haired, sandy-brown street dogs stand b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 18.26,
+   "t1": 22.2,
+   "art": "R22a",
+   "action": "Before PORCH, at first light: the thin, torn mat on the pavement lies empty, and beside it",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 22.2,
+   "t1": 26.13,
+   "art": "R22b",
+   "action": "A rich man's burial, seen from far off: on a bare hillside under a dull grey sky a long li",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 26.13,
+   "t1": 29.45,
+   "art": "R23a",
+   "action": "In HADES: RICH, but his purple mantle and white robe hang on him dull, dusty and grey, kne",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 29.45,
+   "t1": 32.78,
+   "art": "R23b",
+   "action": "Seen from very far off, as through a long, dark cleft in black rock: small and bright in t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 32.78,
+   "t1": 37.97,
+   "art": "R24a",
+   "action": "Close view of RICH, but his robe is dull and dusty grey, his face wet with sweat and drawn",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 37.97,
+   "t1": 43.15,
+   "art": "R24b",
+   "action": "Close view of one finger-tip of a man's hand just touching the smooth surface of clear wat",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 43.15,
+   "t1": 48.81,
+   "art": "R25a",
+   "action": "In REST: ABRAHAM, sits on a stone under the oak and speaks gravely and with sorrow to some",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 48.81,
+   "t1": 54.46,
+   "art": "R25b",
+   "action": "Close view of BEGGAR, now clean and combed, his face filled out and healthy, in a clean tu",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 54.46,
+   "t1": 60.04,
+   "art": "R26a",
+   "action": "CHASM. On the far side, high and bright, a green height in morning light; on the near side",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 60.04,
+   "t1": 64.6,
+   "art": "R26a",
+   "action": "CHASM. On the far side, high and bright, a green height in morning light; on the near side",
+   "motion": "pull back"
+  },
+  {
+   "t0": 64.6,
+   "t1": 69.48,
+   "art": "R27a",
+   "action": "Close view of RICH, but his robe is dull and dusty grey, both hands pressed together befor",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 69.48,
+   "t1": 75.92,
+   "art": "R28a",
+   "action": "In FEASTR: BROTHERS, recline round the loaded table, eating, drinking and talking careless",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 75.92,
+   "t1": 81.7,
+   "art": "R29a",
+   "action": "Close view of a stone shelf in a plain synagogue: five thick, closed scrolls of parchment ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 81.7,
+   "t1": 87.62,
+   "art": "R30a",
+   "action": "Close view of RICH, but his robe is dull and dusty grey, shaking his head in despair, both",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 87.62,
+   "t1": 91.98,
+   "art": "R31a",
+   "action": "Close view of ABRAHAM, answering with deep, quiet sorrow, his eyes steady. ONE. RESTBG. NO",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 91.98,
+   "t1": 96.34,
+   "art": "R31b",
+   "action": "In a dim, plain rock-cut tomb: an empty stone bench with one folded white linen cloth lyin",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 96.34,
+   "t1": 103.56,
+   "art": "T11a",
+   "action": "On ROADG: JESUS, walks at the head of a small group, DISC, seven men behind him, toward VI",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 103.56,
+   "t1": 110.33,
+   "art": "T12a",
+   "action": "At the edge of VILLAGE, across a wide stretch of empty grass: ten LEPERS, stand far from u",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 110.33,
+   "t1": 116.46,
+   "art": "T13a",
+   "action": "Close view of three LEPERS, their heads lifted, calling across a distance with all their s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 116.46,
+   "t1": 120.81,
+   "art": "T14a",
+   "action": "JESUS, stands on the road, seen from the front, and looks with deep pity at people outside",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 120.81,
+   "t1": 125.16,
+   "art": "T14b",
+   "action": "On ROADG: three LEPERS, have stopped in the middle of the way and stare at their own hands",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 125.16,
+   "t1": 131.77,
+   "art": "T15a",
+   "action": "On ROADG: TENTH, comes running back toward us, alone, both arms thrown up, his face shinin",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 131.77,
+   "t1": 138.36,
+   "art": "T16a",
+   "action": "On the road TENTH, lies facedown on the ground, flat on his stomach, his forehead on the e",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 138.36,
+   "t1": 144.01,
+   "art": "T17a",
+   "action": "Close view of JESUS, looking past the viewer far down the road, a grave, sad question in h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 144.01,
+   "t1": 149.66,
+   "art": "T17b",
+   "action": "EMPTY. A stony country road runs empty over green hills to the horizon in clear forenoon l",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 149.66,
+   "t1": 155.59,
+   "art": "T19a",
+   "action": "JESUS, bends down on the left and holds out his open hand to TENTH, who has risen to his k",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 155.59,
+   "t1": 160.14,
+   "art": "F09a",
+   "action": "JESUS, sits on a low stone in the shade of an old olive tree and speaks to six LISTENERS, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 160.14,
+   "t1": 163.87,
+   "art": "F09a",
+   "action": "JESUS, sits on a low stone in the shade of an old olive tree and speaks to six LISTENERS, ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 163.87,
+   "t1": 169.6,
+   "art": "F10a",
+   "action": "TEMPLE. On the broad steps, seen from behind and below, two men go up far apart from each ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 169.6,
+   "t1": 174.67,
+   "art": "F11a",
+   "action": "In COURT: PHARI, stands alone in the middle of the empty pavement, upright, his face and b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 174.67,
+   "t1": 179.74,
+   "art": "F11b",
+   "action": "Close view of PHARI, his hands still raised in prayer, glancing sideways over his shoulder",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 179.74,
+   "t1": 183.95,
+   "art": "F12a",
+   "action": "Close view of a plain wooden table: an empty clay plate and an empty cup standing upside d",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 183.95,
+   "t1": 188.96,
+   "art": "F13a",
+   "action": "In COURT: TAXC, stands far back beside the wall, all alone and small in the empty court, h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 188.96,
+   "t1": 193.97,
+   "art": "F13b",
+   "action": "Close view of TAXC, his eyes lowered, his face full of shame and longing, his right fist p",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 193.97,
+   "t1": 199.17,
+   "art": "F14a",
+   "action": "Evening street: TAXC, walks home toward us along a quiet lane between plain limestone hous",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 199.17,
+   "t1": 204.37,
+   "art": "F14b",
+   "action": "JESUS, close view, speaking earnestly under an olive tree. ONE. TREEBG. GRAVE. NOHALO.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 204.37,
+   "t1": 210.25,
+   "art": "F15a",
+   "action": "Under an old olive tree: from the left come MOTHERS, five women; in the middle two DISC, s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 210.25,
+   "t1": 215.07,
+   "art": "F15a",
+   "action": "Under an old olive tree: from the left come MOTHERS, five women; in the middle two DISC, s",
+   "motion": "pull back"
+  },
+  {
+   "t0": 215.07,
+   "t1": 220.06,
+   "art": "F16a",
+   "action": "Under an old olive tree JESUS, sits on a low stone and holds out both open arms to KIDS, f",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 220.06,
+   "t1": 225.06,
+   "art": "F16b",
+   "action": "Close view of JESUS, holding a baby wrapped in cream wool safely in his left arm, his righ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 225.06,
+   "t1": 231.45,
+   "art": "F17a",
+   "action": "Close view of a small Jewish girl of about four with dark curls, in a plain ochre wool tun",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 231.45,
+   "t1": 235.88,
+   "art": "Y16a",
+   "action": "On ROADG: RYM, on the left, has come up in haste to JESUS, on the right, and asks him earn",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 235.88,
+   "t1": 239.5,
+   "art": "Y16a",
+   "action": "On ROADG: RYM, on the left, has come up in haste to JESUS, on the right, and asks him earn",
+   "motion": "pull back"
+  },
+  {
+   "t0": 239.5,
+   "t1": 244.39,
+   "art": "Y17a",
+   "action": "Close view of JESUS, answering, one finger raised a little, his eyes searching and kind. O",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 244.39,
+   "t1": 248.39,
+   "art": "Y17a",
+   "action": "Close view of JESUS, answering, one finger raised a little, his eyes searching and kind. O",
+   "motion": "pull back"
+  },
+  {
+   "t0": 248.39,
+   "t1": 253.68,
+   "art": "Y18a",
+   "action": "JESUS, on the right, counts on the fingers of his left hand before RYM, on the left, who l",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 253.68,
+   "t1": 258.01,
+   "art": "Y18a",
+   "action": "JESUS, on the right, counts on the fingers of his left hand before RYM, on the left, who l",
+   "motion": "pull back"
+  },
+  {
+   "t0": 258.01,
+   "t1": 262.17,
+   "art": "Y19a",
+   "action": "In a rich, plain courtyard RYM, walks slowly, supporting his very old father, a frail whit",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 262.17,
+   "t1": 267.29,
+   "art": "Y20a",
+   "action": "Close view of RYM, sincere and restless, asking his question. ONE. VBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 267.29,
+   "t1": 272.11,
+   "art": "Y21a",
+   "action": "Close view of JESUS, looking at someone before him with love and great seriousness. ONE. V",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 272.11,
+   "t1": 276.93,
+   "art": "Y21b",
+   "action": "Close view of two hands in the sleeves of fine sea-green linen laying silver rings and a f",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 276.93,
+   "t1": 279.97,
+   "art": "Y22a",
+   "action": "On ROADG: RYM, goes away from us with a bowed head and drooping shoulders, seen from behin",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 279.97,
+   "t1": 283.01,
+   "art": "Y22b",
+   "action": "In RHOUSE: RYM, stands alone among his possessions, one hand on an open chest, his face fu",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 283.01,
+   "t1": 287.46,
+   "art": "Y23a",
+   "action": "On the road JESUS, turns to PETER, JOHN_Z, and ANDREW, who stand before him, and speaks to",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 287.46,
+   "t1": 291.1,
+   "art": "Y23a",
+   "action": "On the road JESUS, turns to PETER, JOHN_Z, and ANDREW, who stand before him, and speaks to",
+   "motion": "pull back"
+  },
+  {
+   "t0": 291.1,
+   "t1": 299.02,
+   "art": "Y24a",
+   "action": "Very close view of an old woman's thumb and finger holding up one plain bone needle with a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 299.02,
+   "t1": 306.02,
+   "art": "Y25a",
+   "action": "Close view of PETER, JAMES_Z, and ANDREW, side by side, utterly astonished, looking at som",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 306.02,
+   "t1": 309.62,
+   "art": "Y26a",
+   "action": "Close view of JESUS, looking straight and steadily at someone, calm and certain. ONE. VBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 309.62,
+   "t1": 313.23,
+   "art": "Y26b",
+   "action": "EMPTY. A wide, dark range of hills under a deep-blue sky, and along the whole horizon the ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 313.23,
+   "t1": 319.64,
+   "art": "W01a",
+   "action": "At first light, under a deep-blue sky with a pale rim: OWNERV, walks out through the gate ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 319.64,
+   "t1": 322.03,
+   "art": "W02a",
+   "action": "At dawn in MARKET: OWNERV, on the left, clasps the hand of GRUMB, on the right, in agreeme",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 322.03,
+   "t1": 324.43,
+   "art": "W02b",
+   "action": "In VINEYARD, in early morning light: FIRSTM, five men, bend over the vines and lay cluster",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 324.43,
+   "t1": 330.18,
+   "art": "W03a",
+   "action": "Forenoon light in MARKET: OWNERV, on the left, points out of the square with his arm and s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 330.18,
+   "t1": 334.88,
+   "art": "W03a",
+   "action": "Forenoon light in MARKET: OWNERV, on the left, points out of the square with his arm and s",
+   "motion": "pull back"
+  },
+  {
+   "t0": 334.88,
+   "t1": 337.79,
+   "art": "W05a",
+   "action": "VINEYARD, at high noon under a white, burning sky: far off, small, some twelve labourers b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 337.79,
+   "t1": 340.7,
+   "art": "W05b",
+   "action": "Under the hard noon sun GRUMB, straightens his back among the vines and wipes the sweat fr",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 340.7,
+   "t1": 345.3,
+   "art": "W06a",
+   "action": "Late, low, golden sun and long shadows in MARKET, almost empty: OWNERV, on the left, stand",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 345.3,
+   "t1": 349.06,
+   "art": "W06a",
+   "action": "Late, low, golden sun and long shadows in MARKET, almost empty: OWNERV, on the left, stand",
+   "motion": "pull back"
+  },
+  {
+   "t0": 349.06,
+   "t1": 354.63,
+   "art": "W07a",
+   "action": "Close view of LASTM, answering with a shrug and tired, humble eyes, the low golden sun on ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 354.63,
+   "t1": 360.2,
+   "art": "W08a",
+   "action": "At dusk at the stone gate of a vineyard: OWNERV, on the left, speaks to FOREM, on the righ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 360.2,
+   "t1": 364.75,
+   "art": "W08a",
+   "action": "At dusk at the stone gate of a vineyard: OWNERV, on the left, speaks to FOREM, on the righ",
+   "motion": "pull back"
+  },
+  {
+   "t0": 364.75,
+   "t1": 367.49,
+   "art": "W09a",
+   "action": "At dusk: the hand of the foreman in a dark-grey sleeve has laid COIN, in the open, wrinkle",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 367.49,
+   "t1": 370.22,
+   "art": "W09b",
+   "action": "At dusk LASTM, stares at COIN, in his open hand with trembling, unbelieving joy. ONE. VINE",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 370.22,
+   "t1": 373.9,
+   "art": "W10a",
+   "action": "At dusk by a vineyard wall: FIRSTM, five weary men in one line, push forward expectantly t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 373.9,
+   "t1": 377.59,
+   "art": "W10b",
+   "action": "Very close view of a labourer's broad, dirty, calloused palm on which lies COIN, his finge",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 377.59,
+   "t1": 382.01,
+   "art": "W11a",
+   "action": "At dusk GRUMB, and two other FIRSTM, stand together with dark, angry faces and hold out th",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 382.01,
+   "t1": 386.72,
+   "art": "W12a",
+   "action": "Close view of GRUMB, his face burnt red-brown by the sun and streaked with sweat and dust,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 386.72,
+   "t1": 390.58,
+   "art": "W12a",
+   "action": "Close view of GRUMB, his face burnt red-brown by the sun and streaked with sweat and dust,",
+   "motion": "pull back"
+  },
+  {
+   "t0": 390.58,
+   "t1": 397.33,
+   "art": "W13a",
+   "action": "At dusk OWNERV, on the left, lays one hand on the shoulder of GRUMB, on the right, and ans",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 397.33,
+   "t1": 402.41,
+   "art": "W14a",
+   "action": "At dusk on the road beside a vineyard wall: LASTM, walks homeward, seen from the side, his",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 402.41,
+   "t1": 408.74,
+   "art": "W15a",
+   "action": "Close view of OWNERV, asking a question with raised white eyebrows, warm and firm. ONE. VI",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 408.74,
+   "t1": 411.44,
+   "art": "W16a",
+   "action": "Night falls over VINEYARD: along the road beside it, seen from behind, a line of small lab",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 411.44,
+   "t1": 414.13,
+   "art": "W16b",
+   "action": "Close view of JESUS, ending his story, quiet and serious, his eyes warm. ONE. VBG. GRAVE. ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 414.13,
+   "t1": 420.63,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "REF-RICH-MAN-PARABLE": 1,
   "REF-LAZARUS-BEGGAR": 2,
@@ -2263,7 +2888,18 @@
   "T16a": 2,
   "T19a": 1
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   26.13,
+   54.46
+  ],
+  "swell": [
+   125.16,
+   131.77
+  ],
+  "strike": null,
+  "resolve": 306.02
+ },
  "card_title": "The Last Will Be First",
  "card_notes": [
   "Every spoken word is Scripture: Luke 16:19–31; 17:11–19; 18:9–17; Matthew 19:16–26; 20:1–16.",
