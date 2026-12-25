@@ -67,7 +67,7 @@ end = shots[-1]['t1']; shots.append({"t0": end, "t1": round(end + END, 2), "art"
 for c in ep.get('clips', []):
     c.pop('cut', None)
     if c['from'] in lay.get('cut', {}): c['cut'] = lay['cut'][c['from']]
-ep['shots'] = shots; c = lay.get('cues', {}); T = lambda v: [at[x] for x in v] if isinstance(v, list) else at[v]
+ep['shots'] = shots; c = lay.get('cues', {}); T = lambda v: [at[x] for x in v] if isinstance(v, list) else None if v is None else at[v]
 ep['cues'] = {k: T(v) for k, v in c.items()}
 json.dump(ep, open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 ds = [s['t1'] - s['t0'] for s in shots[:-1]]
