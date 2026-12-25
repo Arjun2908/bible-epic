@@ -6,9 +6,10 @@ Reads episodes/<id>/layout.json:
   "beat_of": {"A01b": "bmat18_02"}             exceptions, or the whole mapping for ids that do not carry the verse (stills with a "verses" field, as in season 1, need neither)
   "weight": {"E30b": 0.7}                      relative screen time inside its beat (default 1)
   "cut": {"A58a": 4}                           only the first 4 seconds of this still's clip are good (assemble.py then uses at most those, or the painting)
+  "min_shot": 3.6                              for units with more pictures than words can carry: leaves pictures out until the shots of each beat average this many seconds
   "anchor": false                              switches off the word timing below
   "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids (or "END", the end card), turned into the start times of their shots
-Rules: every still is used once, in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture.
+Rules: every still is used once (unless min_shot leaves it out), in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture.
 Word timing: a still whose prompt opens with words of its verse before a colon ("And pitched his tent: on a grassy hilltop ...") starts when those words are spoken, as long as every shot of the beat keeps at least 2.4 s; otherwise the beat is shared out evenly."""
 import json, os, re, sys, difflib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MAX = 8.0; END = 6.5
@@ -32,6 +33,13 @@ for k, b in enumerate(order):
     if under[b] or not groups: groups.append([starts[k], starts[k + 1], list(under[b])])
     else: groups[-1][1] = starts[k + 1]
 assert groups[0][2], 'the first beat has no picture'
+MIN = lay.get('min_shot'); keep = {x for v in lay.get('cues', {}).values() for x in (v if isinstance(v, list) else [v])}; tag = {s['id']: s.get('tag', 'T') for s in ep['stills']}; skipped = []
+for g in groups if MIN else []:      # too many pictures for the words: leave out dramatized ones first, then inferred ones, then the later ones, until the shots of the beat average MIN seconds
+    while len(g[2]) > 1 and (g[1] - g[0]) / len(g[2]) < MIN:
+        x = max((i for i in g[2][1:] if i not in keep), key=lambda i: ('TID'.find(tag[i]), g[2].index(i) % 2, g[2].index(i)), default=None)
+        if x is None: break
+        g[2].remove(x); skipped.append(x)
+if skipped: print('left out for pace:', *skipped)
 W = lay.get('weight', {}); prompt = {s['id']: s['prompt'] for s in ep['stills']}; shots = []; at = {}
 words = lambda s: re.findall(r"[a-z]+", re.sub(r"[’']", '', s.lower()))
 def anchors(ids, t0, t1):       # start times inside one beat, taken from the words each prompt quotes; None = share out evenly
