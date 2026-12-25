@@ -29,7 +29,7 @@ REF('REF-NAHSHON', "Character reference sheet of {NAHSHON}: full-body front view
 
 # ===== A: Numbers 1, the census
 P('A01a', "{HCAMP}, spread out at the foot of a bare, jagged red-brown mountain in clear spring morning light. {WILDER}. Very wide view from above.", 'T')
-P('A01b', "Inside {TENTM}: {MOSES}, stands alone before a high curtain woven of blue, purple and scarlet and listens with bowed head, soft golden light from beyond the curtain on his face. {ONE}. {FORMLESS}. {NOHALO}. Medium-wide view.", 'T')
+P('A01b', "{HOLY}. {MOSES}, seen from the side, stands barefoot and alone in the dim room before {VEIL}, and listens with bowed head; soft golden light falls on him from above the curtain. {ONE}. {FORMLESS}. {NOHALO}. Medium-wide view.", 'T')
 P('A02a', "A great gathering of {HEBREWS}, old and young, families close together, fills the desert plain and looks toward us, waiting. {CAMPBG}. Wide view.", 'T')
 P('A02b', "Close view of one Israelite man of about thirty with a dark beard in a brown wool tunic, looking straight ahead as his name is called; other men beside him, out of focus. {CAMPBG}.")
 P('A03a', "Two long, straight rows of {MEN}, {SPEARS}, stand on the plain, a young beardless man of twenty at the front between older men. {PLAINBG}. Wide view.")
