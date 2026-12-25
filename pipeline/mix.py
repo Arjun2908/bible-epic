@@ -23,6 +23,7 @@ def reverb(x, decay, length=3.2, seed=1):
         ir = band(r.normal(0, 1, n) * np.exp(-ti / decay), 150, 6000); ir /= np.sqrt(np.sum(ir ** 2)); out[:, c] = oaconvolve(x[:, c], ir)[:len(x)]
     return out
 resolve = cues.get('resolve', DUR * 0.85); tens = cues.get('tension', [DUR * 0.55, resolve]); strike = cues.get('strike', resolve - 2.5); calm = strike is None; strike = DUR + 9 if calm else strike; swell = cues.get('swell', [resolve - 20, resolve - 15])
+if len(swell) == 1: swell = [swell[0], swell[0] + 5]      # a layout that names only the start: five seconds, like the default
 L = np.zeros((N, 2)); h = (1.0, 0.5, 0.33, 0.2, 0.12)
 drone = ss(t, 0, 3) * (1 - ss(t, DUR - 4, DUR))
 for f, a in ((73.42, 0.9), (110.0, 0.30), (146.83, 0.5)):
