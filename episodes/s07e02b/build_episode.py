@@ -128,16 +128,13 @@ P('G31b', "Sunrise over {BABYLON}, quiet, under an immense, golden sky. {NOPEOPL
 B['BABGUARD'] = "foreign soldiers, bearded men in long-sleeved tunics and soft felt caps with short spears"
 # ===== compile phase: only existing paintings; the pictures that were never made are replaced under their own ids (see extras.py)
 import extras as X
-WHO = {'neb': 'Nebuchadnezzar', 'bel': 'Belshazzar', 'que': 'the queen', 'dan': 'Daniel in his old age', 'dar': 'King Darius'}; sel = json.load(open(f'episodes/{ID}/selects.json')); new = {}
-for i, v in X.P.items(): new[i] = 'Portrait of ' + WHO[next(k for k in ('neb', 'bel', 'que', 'dan', 'dar') if v[0] is getattr(X, k, None) or any(v[0] is getattr(X, k + n, None) for n in '12'))] + ', cut from his or her character sheet (extras.py)'
-for i, (s, k) in X.T.items(): new[i] = f'The other take of {s} (take {k}, extras.py)'
-for i, s in X.B.items(): new[i] = f'Borrowed from s06e03e {s} (extras.py)'
-new['D05c'] = 'The hand at the wall, cut from D05b (extras.py)'
-author._stills[:] = [s for s in author._stills if s['id'] not in new and s['id'] in sel and s['id'] not in ('G30a',)]
-for i, d in new.items(): S(i, d, '', 'I', refs=[])
-author._stills.sort(key=lambda s: ('REF' not in s['id'], s['id'])); author._clips.clear(); sel.update({i: 1 for i in new}); json.dump(sel, open(f'episodes/{ID}/selects.json', 'w'))
+sel = {i: t for i, t in json.load(open(f'episodes/{ID}/selects.json')).items() if i not in X.NEW and i not in X.T}; GEN = [s for s in author._stills if s['id'] in sel and s['id'] not in X.NEW and s['id'] not in ('G30a', 'A16b')]      # G30a: columns, too many corridors
+author._stills[:] = GEN
+for i, d in X.NEW.items(): S(i, d, '', 'I', refs=[])
+author._stills.sort(key=lambda s: ('REF' not in s['id'], s['id'])); author._clips.clear(); have = {s['id'] for s in author._stills}; sel = {i: t for i, t in {**sel, **{i: 1 for i in X.NEW}}.items() if i in have}; json.dump(sel, open(f'episodes/{ID}/selects.json', 'w'))
 notes = ["Text: Daniel 4:4-5, 10-16, 19, 22, 25-27, 29-31, 33-34, 37; 5:1, 3-8, 10, 11a, 12b, 13, 16-18, 20, 22-31; one beat per verse, cut from the BSB by program. Only 5:11 and 5:12 are partial. A condensed tier 2 unit (lite).",
- "COMPILE PHASE: generation ended before 38 of the 71 pictures and all clips were made. The film uses the 27 finished paintings, portraits cut from the character sheets, second takes and two landscapes of s06e03e. Nebuchadnezzar is shown as on his sheet (about thirty-five; Daniel 4 gives no date), Daniel's face only in chapter 5, where he is old.",
+ "COMPILE PHASE: generation ended before 38 of the 71 pictures and all clips were made. The film uses the finished paintings, second takes, a few landscapes of s07e02a and s06e03e, and persons taken from their character sheets and set before other paintings (extras.py, pipeline/scene.py; files in made/). Nebuchadnezzar is shown as on his sheet; Daniel is seen only in chapter 5, where he is old, because no picture of him at fifty exists.",
+ "5:29 the purple robe is Daniel's own painted robe, coloured purple; the chain is shown lying on the robe in the next picture.",
  "LEFT OUT: the greeting (4:1-3), the wise men who fail (4:6-7), 4:8-9, 17-18 and 20-21, 23-24 (repeat the dream), 28, 32 (repeats 25), 35-36; 5:2, 9, 14-15, 19, 21 (repeats chapter 4).",
  "Speakers: N narrator, NE Nebuchadnezzar (tells 4:4-16 and 34-37 himself, as in the text), DA Daniel at about fifty, V the voice from heaven, BE Belshazzar, QU the queen, DO Daniel at about eighty.",
  "Still ids: A = 4:4-16, B = 4:19-27, C = 4:29-37, D = 5:1-8, E = 5:10-16, F = 5:17-28, G = 5:29-31, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
@@ -145,3 +142,4 @@ notes = ["Text: Daniel 4:4-5, 10-16, 19, 22, 25-27, 29-31, 33-34, 37; 5:1, 3-8, 
  "5:5 the hand is shown without a body and the wall without readable writing: the words are only spoken (5:25). 4:13 the watcher is seen from behind, without wings. 4:33 he is covered by rags. 5:2 'his father' is spoken as written; how the two kings are related is not discussed, nor who the queen and Darius the Mede are. 5:30: no killing is shown. 5:28: how the city fell is not told here; the army at the river is I.",
  "The seven times (4:16, 25) are not counted in the pictures."]
 finish(ID, "The Writing on the Wall", "Daniel 4-5 (selected verses)", C, B, VO, notes, ["Every spoken word is Scripture: from Daniel 4 and 5.", "Verses are selected.", "The imagery is artistic interpretation."], a['style'].replace("The land of Canaan in the time of Joshua, more than three thousand years ago: where people are described they are Israelites or Canaanites of that time", "Babylon more than two thousand five hundred years ago: where people are described they are people of that time and place"), takes=2)
+p = f'episodes/{ID}/episode.json'; e = json.load(open(p)); e['reuse'] = X.REUSE; json.dump(e, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
