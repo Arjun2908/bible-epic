@@ -10,7 +10,7 @@ import bsb
 W, H, FPS = 1920, 1080, 30
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, 'assets', 'fonts')
-BOOKS = {'GEN': 'Genesis', '1SA': '1 Samuel'}
+BOOKS = dict(x.split(" ", 1) for x in "GEN Genesis|EXO Exodus|LEV Leviticus|NUM Numbers|DEU Deuteronomy|JOS Joshua|JDG Judges|RUT Ruth|1SA 1 Samuel|2SA 2 Samuel|1KI 1 Kings|2KI 2 Kings|1CH 1 Chronicles|2CH 2 Chronicles|EZR Ezra|NEH Nehemiah|EST Esther|JOB Job|PSA Psalm|PRO Proverbs|ECC Ecclesiastes|SNG Song of Solomon|ISA Isaiah|JER Jeremiah|LAM Lamentations|EZK Ezekiel|DAN Daniel|HOS Hosea|JOL Joel|AMO Amos|OBA Obadiah|JON Jonah|MIC Micah|NAM Nahum|HAB Habakkuk|ZEP Zephaniah|HAG Haggai|ZEC Zechariah|MAL Malachi|MAT Matthew|MRK Mark|LUK Luke|JHN John|ACT Acts|ROM Romans|1CO 1 Corinthians|2CO 2 Corinthians|GAL Galatians|EPH Ephesians|PHP Philippians|COL Colossians|1TH 1 Thessalonians|2TH 2 Thessalonians|1TI 1 Timothy|2TI 2 Timothy|TIT Titus|PHM Philemon|HEB Hebrews|JAS James|1PE 1 Peter|2PE 2 Peter|1JN 1 John|2JN 2 John|3JN 3 John|JUD Jude|REV Revelation".split("|"))
 
 def ss(x, a, b):
     t = np.clip((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t)
@@ -159,7 +159,7 @@ def main():
         for n in range(n0, n1):
             t = n / FPS; k = (n - n0) / max(n1 - n0 - 1, 1)
             if art == 'END':
-                base = stills.get('A1'); fr = rect_frame(base, 0.5, 0.5, 1.2 + 0.05 * k).astype(np.float32) * 0.16 if base is not None else np.zeros((H, W, 3), np.float32)
+                base = stills.get('A1', next(iter(stills.values()), None)); fr = rect_frame(base, 0.5, 0.5, 1.2 + 0.05 * k).astype(np.float32) * 0.16 if base is not None else np.zeros((H, W, 3), np.float32)
                 for ln, y in endcard: blit(fr, ln, W / 2, y * H, float(ss(t, sh['t0'] + 0.5, sh['t0'] + 1.5)))
                 fr *= float(1 - ss(t, total - 0.9, total))
             else:
