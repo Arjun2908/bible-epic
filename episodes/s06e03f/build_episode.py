@@ -122,15 +122,24 @@ P('H19b', "{EMPTY}. The wide, open sea at evening, smooth to the horizon, no tra
 P('H20a', "Seen as a memory with dim edges: {ABRAHAM}, stands at night before his tent and lifts his face to an endless, starry sky. {ONE}. {NOHALO}. Wide view.", 'T')
 P('H20b', "Morning over {JERU}. On the road to it {MICAH}, seen from behind, small, his staff in his hand, stands still and looks at it. {ONE}. {NOHALO}. Very wide view.")
 
+# xAI refused all generation from 25 Dec 2026 19:03 UTC on: these seven were never made (A01a: both takes show a Greek temple). The five of Hezekiah are replaced by pictures borrowed from s06e03b.
+UNMADE = ['A01a', 'D09a', 'D10a', 'D14b', 'D17a', 'D20a', 'G62b']
+author._stills[:] = [x for x in author._stills if x['id'] not in UNMADE]; author._clips[:] = [x for x in author._clips if x['from'] not in UNMADE]
+b3 = L('s06e03b'); _reuse = []
+for rid, still, v in [('R38a', 'A06a', '38:9'), ('R38b', 'A03a', '38:14'), ('R38c', 'B05a', '38:17'), ('R38d', 'C26b', '38:19'), ('R38e', 'B04a', '38:20')]:
+    _reuse.append({"id": rid, "v": v, "unit": 's06e03b', "still": still, "take": b3['selects'][still], "clip": None, "tag": 'I', "shows": next(x['prompt'] for x in b3['stills'] if x['id'] == still)[:140]})
+
 NOTES = [
  "Text: selected, whole verses, every word verbatim BSB, one beat per verse. Spoken: Isaiah 32:1-2, 14-18; 33:20-22; 35:1-10; 38:9-10, 14, 17, 19-20; Micah 1:1, 3; 2:1-2; 3:8-9, 11-12; 4:3-4; 5:2, 4; 6:1-8; 7:7-8, 18-20. Left out: the rest of these chapters; Isaiah 31 (trust in Egypt) and 34 (judgment on Edom) whole; Isaiah 36, 37 and 39, whose story is told from 2 Kings 18-20 in s06e03b and s06e03c; Micah 4:1-2, which stands almost word for word in Isaiah 2 (s06e03d).",
  "Speakers: N narrator (the headings Isaiah 38:9 and Micah 1:1), IS Isaiah, HE Hezekiah (38:10-20), MI Micah, G the LORD (the quotation in 6:1-5), LE the leaders (the quotation in 3:11).",
  "Still ids: A = Isaiah 32, B = 33, C = 35, D = 38; E, F, G, H = Micah: the first figure is the chapter, the second the verse (E3B = 3:11, E3C = 3:12; E01, E03 = chapter 1; H = chapter 7 with two figures for the verse). A paintings unit: no clips.",
  "Isaiah 32:1 and Micah 5:2, 4: the king and the ruler are seen only from behind and far off; the film does not say here who he is. Matthew 2:6 quotes Micah 5:2 in s08e01b. Isaiah 35:5-6: the healed are ordinary people of the promise; Matthew 11:5 comes back to it.",
  "Micah 6:7 'Shall I present my firstborn' is spoken and not pictured. God is never shown: light, sky, voice.",
+ "Five pictures of Hezekiah are borrowed from s06e03b (list 'reuse'); lay the shots with pipeline/layreuse.sh.",
  "New sheet: REF-MICAH-PROPHET (MICAH; not the Micah of Judges 17). Sheets of others: ISAIAH, HEZEKIAH, MOSES, AARON, MIRIAM, BALAAM, BALAK, ABRAHAM. Micah's looks and age are I.",
 ]
 finish(ID, "What Does the LORD Require", "Isaiah 32-38; Micah", C, B, {'IS': 'bm_daniel -1', 'HE': 'am_michael 1', 'G': 'bm_george -2', 'MI': 'am_fenrir -1', 'LE': 'am_echo'}, NOTES, ["Every spoken word is Scripture: selected verses of Isaiah 32 to 38 and Micah.", "The imagery is artistic interpretation."], d['style'], takes=2)
+J = json.load(open(f'episodes/{ID}/episode.json')); J['reuse'] = _reuse; json.dump(J, open(f'episodes/{ID}/episode.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 MAP = {}
 for s in author._stills:
     if s['tag'] == 'REF': continue
@@ -140,6 +149,7 @@ for s in author._stills:
     elif t in ('01', '03') and i[0] == 'E': ch, v = 1, int(t)
     else: ch, v = int(t[0]), int(t[1], 16)      # B = 11, C = 12
     MAP[i] = f"b{'isa' if i[0] in 'ABCD' else 'mic'}{ch}_{v:02d}"
+MAP.update({r['id']: f"bisa38_{int(r['v'].split(':')[1]):02d}" for r in _reuse})
 ids = [b['id'] for b in author._beats]; assert set(MAP.values()) == set(ids), set(MAP.values()) ^ set(ids)
 p = f'episodes/{ID}/layout.json'; lay = json.load(open(p)) if os.path.exists(p) else {"min_shot": 2.8, "cues": {"tension": ["E22b", "E3Ca"], "swell": ["C10a", "C10b"], "resolve": "H18a"}}
 lay['beat_of'] = MAP; json.dump(lay, open(p, 'w'), indent=1)
