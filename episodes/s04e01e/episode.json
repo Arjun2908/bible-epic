@@ -49,7 +49,7 @@
   "SHILOHT": "the Tent of Meeting at Shiloh: one long, low, box-shaped, flat-roofed tent wholly covered with plain brown leather hides, its narrow front closed by one tall curtain of broad, plain bands of blue, purple and scarlet without any figures, standing in a wide court of bare earth fenced by one straight wall of plain white linen hangings",
   "TENTBG": "Behind there is only one tall, closed curtain woven in broad, plain bands of blue, purple and scarlet without any figures, and beside it plain white linen hangings",
   "LINENBG": "Behind there is only one straight wall of plain white linen hangings on slender wooden posts under a clear sky",
-  "LOTJAR": "a plain, wide-mouthed clay jar with small, flat, blank pebbles in it",
+  "LOTJAR": "a plain, wide-mouthed clay jar with a few small, rough, uneven grey river pebbles in it",
   "SURV": "surveyors, bearded Israelite men between thirty and fifty with warm olive-brown skin, in knee-length tunics of cream, brown and grey wool with leather satchels, water skins and plain walking staffs",
   "LEVMEN": "Levites, bearded Israelite men of different ages with warm olive-brown skin, each in a plain, ankle-length cream wool tunic with a broad, dark-grey woven belt",
   "ELDERS": "white-bearded town elders in long robes of plain brown, grey and ochre wool",
@@ -905,7 +905,7 @@
    "id": "A01a",
    "tag": "T",
    "refs": [],
-   "prompt": "On a green, round hilltop between terraced hills stands {SHILOHT}, new and quiet in the first sunlight; on the slopes round it lie hundreds of low tents of cream, brown and grey wool cloth. Seen from a neighbouring hill. Very wide view."
+   "prompt": "On a green, round hilltop between terraced hills stands {SHILOHT}, seen from its narrow front end, so that the banded curtain faces us and the long brown roof runs away from us; it is new and quiet in the first sunlight; on the slopes round it lie hundreds of low tents of cream, brown and grey wool cloth. Seen from a neighbouring hill. Very wide view."
   },
   {
    "id": "A01b",
@@ -1011,7 +1011,7 @@
    "id": "A10a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: the old, wrinkled hand of a man in a cream wool sleeve draws one small, flat, blank pebble out of {LOTJAR}. {HANDS}: exactly one hand. {NOWRITE}. Dark background, warm light."
+   "prompt": "Close view: the old, wrinkled hand of a man in a cream wool sleeve draws one small, rough, uneven grey river pebble out of {LOTJAR}. {HANDS}: exactly one hand. {NOWRITE}. Dark background, warm light."
   },
   {
    "id": "A10b",
@@ -1026,7 +1026,7 @@
    "id": "B11a",
    "tag": "I",
    "refs": [],
-   "prompt": "Portrait of a lean, keen-eyed Israelite clan leader of about forty-five with a short, pointed dark beard, in a rust-brown robe, who holds one small, flat, blank pebble up between his fingers, moved and proud. {ONE}. {LINENBG}. {NOWRITE}. Head and shoulders."
+   "prompt": "Portrait of a lean, keen-eyed Israelite clan leader of about forty-five with a short, pointed dark beard, in a rust-brown robe, who holds one small, rough, uneven grey river pebble up between his fingers, moved and proud. {ONE}. {LINENBG}. {NOWRITE}. Head and shoulders."
   },
   {
    "id": "B11b",
@@ -1044,7 +1044,7 @@
    "id": "C01a",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view: a hand in a dark-blue wool sleeve lays one small, flat, blank pebble into the open palm of another man in an olive-green sleeve. {HANDS}: exactly two hands. {NOWRITE}. {LINENBG}."
+   "prompt": "Close view: a hand in a dark-blue wool sleeve lays one small, rough, uneven grey river pebble into the open palm of another man in an olive-green sleeve. {HANDS}: exactly two hands. {NOWRITE}. {LINENBG}."
   },
   {
    "id": "C01b",
@@ -1112,7 +1112,7 @@
    "id": "C32a",
    "tag": "I",
    "refs": [],
-   "prompt": "Portrait of a tall, slim Israelite clan leader of about fifty with a long, dark, narrow beard, in a dark-blue robe, who holds one small, flat, blank pebble against his breast and looks up with deep, quiet joy. {ONE}. {LINENBG}. {NOWRITE}. {NOHALO}. Head and shoulders."
+   "prompt": "Portrait of a tall, slim Israelite clan leader of about fifty with a long, dark, narrow beard, in a dark-blue robe, who holds one small, rough, uneven grey river pebble against his breast in his closed fist, moved, with a quiet, grateful face, his lips closed, looking to the right. {ONE}. {LINENBG}. {NOWRITE}. {NOHALO}. Head and shoulders."
   },
   {
    "id": "C33a",
@@ -1130,7 +1130,7 @@
    "id": "C40a",
    "tag": "I",
    "refs": [],
-   "prompt": "{LOTJAR}, nearly empty, seen from above: on its dark bottom lies one single, last, flat, blank pebble. {NOPEOPLE}. {NOWRITE}. Very close view."
+   "prompt": "{LOTJAR}, nearly empty, seen from above: on its dark bottom lies one single, last, uneven grey river pebble. {NOPEOPLE}. {NOWRITE}. Very close view."
   },
   {
    "id": "C40b",
@@ -1363,7 +1363,61 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01b": 1,
+  "A02a": 2,
+  "A03c": 1,
+  "A04a": 1,
+  "A05a": 2,
+  "A07a": 1,
+  "A07b": 1,
+  "A09a": 1,
+  "A09b": 2,
+  "A09c": 2,
+  "B11b": 2,
+  "B20a": 2,
+  "C01a": 1,
+  "C01b": 1,
+  "C09a": 1,
+  "C10a": 2,
+  "C16a": 2,
+  "C17a": 2,
+  "C22a": 2,
+  "C23a": 1,
+  "C26a": 1,
+  "C31a": 1,
+  "C33a": 1,
+  "C39a": 2,
+  "C40a": 2,
+  "C40b": 1,
+  "C47a": 1,
+  "C47b": 2,
+  "C47c": 2,
+  "C48a": 2,
+  "D51b": 1,
+  "E02a": 2,
+  "E03a": 1,
+  "E03b": 1,
+  "E04a": 1,
+  "E04b": 2,
+  "E05a": 1,
+  "E06a": 1,
+  "E06b": 2,
+  "E07a": 1,
+  "E07b": 1,
+  "E07c": 2,
+  "E08a": 2,
+  "E09a": 2,
+  "F02a": 2,
+  "F03a": 1,
+  "F41a": 2,
+  "F42a": 1,
+  "F43a": 2,
+  "F43b": 1,
+  "F44a": 2,
+  "F45a": 1,
+  "REF-ELEAZAR-OLD": 1
+ },
  "cues": {},
  "card_title": "The Land Divided",
  "card_notes": [

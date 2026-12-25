@@ -11,7 +11,7 @@ B.update({
  "SHILOHT": "the Tent of Meeting at Shiloh: one long, low, box-shaped, flat-roofed tent wholly covered with plain brown leather hides, its narrow front closed by one tall curtain of broad, plain bands of blue, purple and scarlet without any figures, standing in a wide court of bare earth fenced by one straight wall of plain white linen hangings",
  "TENTBG": "Behind there is only one tall, closed curtain woven in broad, plain bands of blue, purple and scarlet without any figures, and beside it plain white linen hangings",
  "LINENBG": "Behind there is only one straight wall of plain white linen hangings on slender wooden posts under a clear sky",
- "LOTJAR": "a plain, wide-mouthed clay jar with small, flat, blank pebbles in it",
+ "LOTJAR": "a plain, wide-mouthed clay jar with a few small, rough, uneven grey river pebbles in it",
  "SURV": "surveyors, bearded Israelite men between thirty and fifty with warm olive-brown skin, in knee-length tunics of cream, brown and grey wool with leather satchels, water skins and plain walking staffs",
  "LEVMEN": "Levites, bearded Israelite men of different ages with warm olive-brown skin, each in a plain, ankle-length cream wool tunic with a broad, dark-grey woven belt",
  "ELDERS": "white-bearded town elders in long robes of plain brown, grey and ochre wool",
@@ -33,7 +33,7 @@ def P(i, prompt, tag='T'): S(i, prompt, '', tag)
 REF('REF-ELEAZAR-OLD', "Character reference sheet of {ELEAZAR_OLD}, about thirty years after the attached portrait: his hair and beard are now grey-white, his forehead and the skin round his eyes are full of wrinkles; the garments are exactly the same. On the left the whole figure from the turban down to the bare feet stands completely inside the picture, on the right a head-and-shoulders portrait of the same man. {SHEETBG}.", refs=['ELEAZAR_H'])
 
 # ===== A: 18:1-10 Shiloh, the survey
-P('A01a', "On a green, round hilltop between terraced hills stands {SHILOHT}, new and quiet in the first sunlight; on the slopes round it lie hundreds of low tents of cream, brown and grey wool cloth. Seen from a neighbouring hill. Very wide view.")
+P('A01a', "On a green, round hilltop between terraced hills stands {SHILOHT}, seen from its narrow front end, so that the banded curtain faces us and the long brown roof runs away from us; it is new and quiet in the first sunlight; on the slopes round it lie hundreds of low tents of cream, brown and grey wool cloth. Seen from a neighbouring hill. Very wide view.")
 P('A01b', "Israelite men of the {HEBREWS}, pull with all their strength on ropes and raise a tall wooden post for the white linen fence of a court, while others drive wooden pegs into the ground. {LINENBG}. Exactly six men. Medium-wide view.")
 P('A02a', "Seven {LEADERS}, stand side by side in one row before the white linen wall of the court and wait with empty, uncertain faces: three on the left, one in the middle, three on the right. Exactly seven men. {LINENBG}. Medium-wide view.")
 P('A03a', "{JOSHUA_OLD}, standing on a low rock, rebukes a crowd of {HEBREWS}, who look up at him, one arm stretched out toward the wide land. {NOHALO}. {HILLBG}. Medium-wide view.")
@@ -49,14 +49,14 @@ P('A09a', "Two {SURV}, stretch a long, knotted measuring cord between them over 
 P('A09b', "Three small {SURV}, walk along the crest of a mountain ridge against an immense sky, one behind the other; far below them lies a blue lake among hills. {THREE}: three men. Seen from the side. Very wide view.")
 P('A09c', "One of the {SURV}, a man of about forty, sits on a rock above a valley, a sheet of pale leather on his knees, a reed pen in his hand, and looks up attentively at the land before him; the leather is turned away from us, we see only its blank back. {ONE}. {NOWRITE}. Medium view.")
 P('A09d', "Dusty and sunburnt, three {SURV}, stand before {JOSHUA_OLD}, on the right; the foremost holds out to him with both hands one large, rolled-up leather scroll tied with a cord. {FOUR}: four men. {NOWRITE}. {NOHALO}. {LINENBG}. Medium view.")
-P('A10a', "Close view: the old, wrinkled hand of a man in a cream wool sleeve draws one small, flat, blank pebble out of {LOTJAR}. {HANDS}: exactly one hand. {NOWRITE}. Dark background, warm light.")
+P('A10a', "Close view: the old, wrinkled hand of a man in a cream wool sleeve draws one small, rough, uneven grey river pebble out of {LOTJAR}. {HANDS}: exactly one hand. {NOWRITE}. Dark background, warm light.")
 P('A10b', "Before {SHILOHT}: {JOSHUA_OLD}, on the left, and {ELEAZAR_OLD}, on the right, stand on both sides of a low flat stone with {LOTJAR}, and a large crowd of {LEADERS}, stands in a half circle and watches in silence. {NOHALO}. Wide view.")
 
 # ===== B: 18:11-19:48 the seven lots
-P('B11a', "Portrait of a lean, keen-eyed Israelite clan leader of about forty-five with a short, pointed dark beard, in a rust-brown robe, who holds one small, flat, blank pebble up between his fingers, moved and proud. {ONE}. {LINENBG}. {NOWRITE}. Head and shoulders.", 'I')
+P('B11a', "Portrait of a lean, keen-eyed Israelite clan leader of about forty-five with a short, pointed dark beard, in a rust-brown robe, who holds one small, rough, uneven grey river pebble up between his fingers, moved and proud. {ONE}. {LINENBG}. {NOWRITE}. Head and shoulders.", 'I')
 P('B11b', "{AIR}: a narrow strip of rugged, pale limestone hills with small walled towns on their tops, falling away steeply on the right into a hot, deep, yellow valley with one green oasis of palm trees. {EMPTY}. {NOWRITE}. Very wide view.")
 P('B20a', "A broad river with thick green tamarisks and willows winds in great loops through a pale, bare, chalky valley floor. {EMPTY}. Morning light. Seen from above. Very wide view.")
-P('C01a', "Close view: a hand in a dark-blue wool sleeve lays one small, flat, blank pebble into the open palm of another man in an olive-green sleeve. {HANDS}: exactly two hands. {NOWRITE}. {LINENBG}.", 'I')
+P('C01a', "Close view: a hand in a dark-blue wool sleeve lays one small, rough, uneven grey river pebble into the open palm of another man in an olive-green sleeve. {HANDS}: exactly two hands. {NOWRITE}. {LINENBG}.", 'I')
 P('C01b', "A lonely well with a ring of rough stones under a great tamarisk tree in a wide, dry, golden steppe with black goats; far behind it {TOWN}, small. {NOPEOPLE}. Wide view.")
 P('C09a', "Two families of the {HEBREWS}, meet at a boundary heap of field stones between two fields of barley; the one with much cattle opens its hand and invites the other, which has only a few goats, to come in. Medium-wide view.")
 P('C10a', "{AIR}: gentle green hills with oak woods, and between them a small, bright valley with olive groves and one little stone village on a slope. {EMPTY}. {NOWRITE}. Soft morning light. Very wide view.")
@@ -67,10 +67,10 @@ P('C23a', "Harvest: men and women of the {HEBREWS}, cut ripe wheat with small, c
 P('C24a', "Seen from the side: a row of {LEADERS}, watches intently as {ELEAZAR_OLD}, reaches down with one hand into {LOTJAR}. {TENTBG}. {NOHALO}. Medium view.")
 P('C26a', "A long, dark-green, wooded mountain ridge falls steeply into a deep-blue sea, with white surf at its foot. {EMPTY}. Seen from the beach. Very wide view.")
 P('C31a', "An old olive press: a heavy round stone rolls in a stone basin full of dark olives, pushed on its wooden beam by two men of the {HEBREWS}, golden oil runs into a clay jar; behind them old olive trees and far off the blue sea. {TWO}: two men. Medium-wide view.", 'I')
-P('C32a', "Portrait of a tall, slim Israelite clan leader of about fifty with a long, dark, narrow beard, in a dark-blue robe, who holds one small, flat, blank pebble against his breast and looks up with deep, quiet joy. {ONE}. {LINENBG}. {NOWRITE}. {NOHALO}. Head and shoulders.", 'I')
+P('C32a', "Portrait of a tall, slim Israelite clan leader of about fifty with a long, dark, narrow beard, in a dark-blue robe, who holds one small, rough, uneven grey river pebble against his breast in his closed fist, moved, with a quiet, grateful face, his lips closed, looking to the right. {ONE}. {LINENBG}. {NOWRITE}. {NOHALO}. Head and shoulders.", 'I')
 P('C33a', "One immense, ancient oak tree with a gnarled trunk stands alone on a green pass between hills; far below on the right a harp-shaped blue lake and a river that runs out of it. {EMPTY}. Very wide view.")
 P('C39a', "A man and two half-grown sons of the {HEBREWS}, haul a net full of silver fish over the pebbles of a lake shore in early light; one small, plain wooden boat lies beside them. {THREE}. Steep green hills across the blue water. Medium-wide view.", 'I')
-P('C40a', "{LOTJAR}, nearly empty, seen from above: on its dark bottom lies one single, last, flat, blank pebble. {NOPEOPLE}. {NOWRITE}. Very close view.", 'I')
+P('C40a', "{LOTJAR}, nearly empty, seen from above: on its dark bottom lies one single, last, uneven grey river pebble. {NOPEOPLE}. {NOWRITE}. Very close view.", 'I')
 P('C40b', "{AIR}: low, green foothills with vineyards that sink to a flat coast; at the edge of the blue sea on a rocky headland one small, walled harbour town. {EMPTY}. {NOWRITE}. Very wide view.")
 P('C47a', "Families of the {HEBREWS}, with bundles, donkeys and frightened children leave a village in the foothills behind them and come toward us along a road under a dark sky; far behind them small, dark groups of armed men stand on the hills. {GRAVE}. Wide view.", 'I')
 P('C47b', "Seen from behind: a long column of Israelite fighting men in brown and grey tunics with spears and round hide shields marches north through a green valley toward one great, snow-white mountain far ahead. Wide view.")
