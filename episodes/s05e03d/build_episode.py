@@ -204,7 +204,7 @@ S('A27a', 'T', [], "{IMAGINED}: a small family house of pale field stone grows o
   "The father presses the stone into its place with both hands; the sons stand holding their stones. Exactly four people.")
 S('A27b', 'T', ['DAVID_K'], "Close view of the clasped hands of a king, coming from sleeves of fine cream wool with a dark-blue woven border, resting on his knees; the king is {DAVID_K}, but his face is outside the picture. Only the hands and lap are seen. {TENTBG}.",
   "The clasped hands tighten slowly and rest again. Two hands only.")
-S('A28a', 'T', ['DAVID_K'], "Close view of the face of {DAVID_K}, at peace, with a quiet, trusting smile and closed lips, soft light on his face from the front, darker tent cloth behind. {ONE}. {NOHALO}.",
+S('A28a', 'T', ['DAVID_K'], "Close view of the face of {DAVID_K}, in profile, at peace in prayer, his face lifted a little, his eyes half closed and dark brown, a quiet, trusting expression with closed lips. Head and shoulders only. {ONE}. {TENTBG}. No jars, no vessels, no tools. {NOHALO}.",
   "The king breathes slowly and closes his eyes in peace. His lips stay closed.")
 S('A29a', 'T', ['DAVID_K', 'ARK'], "{TENTIN}, seen from the back of the tent: {DAVID_K}, kneels with his open hands on his knees, far smaller, beyond {ARK}, which stands in the foreground. Behind him through the open front the evening sky. Only one person. {ARKSMALL}. Wide view.",
   "The king kneels quietly and breathes. The golden chest and the cherubim stay exactly as they are painted." + MANT)
