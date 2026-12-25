@@ -1,5 +1,6 @@
 # Clip retakes: still id -> (suffix, new motion prompt). The rejected mp4s stay in the release zips; use only the clips listed in episode.json.
 RETAKES = {
+ 'C04a': ('b', "This is a still life. Nothing moves: the broken stones are solid rock, no stone finger bends, and everything lies exactly where it is. The light stays as painted: no sunbeams, no rays, no dust. " + ARKST),
  'D07a': ('b', "The kneeling man presses the solid wooden wheel firmly into place with both hands and stays kneeling where he is for the whole clip: he does not stand up and his head stays in the picture. The wheel stays a solid flat disc with no spokes."),
  'D08c': ('b', "Nothing moves at all: the golden chest, the wooden box, the cart and the green hillside behind them stay exactly as they are painted. The background is only the painted green hillside: no sky, no cloud, no smoke and nothing white ever comes into it. " + ARKST),
  'D21b': ('b', "The arms of both messengers stay exactly where they are painted: the pointing arm keeps pointing to the left, down toward the valley. Only the front messenger's lips barely move as he speaks, and the listeners look at him without moving. No one new comes."),
