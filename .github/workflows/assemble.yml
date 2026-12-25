@@ -34,7 +34,7 @@ jobs:
         run: |
           mkdir -p "out/$EP/narr" /tmp/z
           gh release download "$EP" --pattern '*.zip' --pattern voice.flac --dir /tmp/z
-          for z in /tmp/z/*.zip; do unzip -q -o "$z" -d "out/$EP"; rm "$z"; done
+          for z in /tmp/z/*.zip; do [ -f "$z" ] || continue; unzip -q -o "$z" -d "out/$EP"; rm "$z"; done
           cp "episodes/$EP/narr/timeline.json" "out/$EP/narr/timeline.json"
           python -c "import soundfile as s,sys; d,r=s.read('/tmp/z/voice.flac'); s.write(sys.argv[1],d,r,subtype='PCM_16')" "out/$EP/narr/voice.wav"
           python pipeline/reuse.py "episodes/$EP/episode.json"      # borrowed pictures; without any it only copies the episode to out/<id>/episode.json
