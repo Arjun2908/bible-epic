@@ -3,7 +3,16 @@
   "A": "bact15_",
   "R": "bact15_"
  },
- "min_shot": 3.4,
+ "beat_of": {
+  "A26a": "bact15_25"
+ },
+ "skip": [
+  "A08a",
+  "R08a",
+  "R09a",
+  "A14a"
+ ],
+ "min_shot": 3.0,
  "cues": {
   "tension": [
    "A02a",
@@ -14,5 +23,9 @@
    "A17a"
   ],
   "resolve": "END"
+ },
+ "cut": {
+  "A21a": 3.5,
+  "A31a": 3
  }
 }
