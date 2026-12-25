@@ -1,4 +1,5 @@
 name: narrate
+run-name: "narrate ${{ inputs.episodes }}"      # so that a worker can tell the runs apart: gh api .../actions/runs shows it as display_title
 # Records the narration of banked episodes with the open Kokoro voice model (pipeline/narrate.py). Uses no xAI key and costs no credits.
 on:
   workflow_dispatch:

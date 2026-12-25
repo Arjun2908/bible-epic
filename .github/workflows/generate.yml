@@ -1,4 +1,5 @@
 name: generate
+run-name: "generate ${{ inputs.episode }} ${{ inputs.mode }}"      # so that a worker can tell the runs apart: gh api .../actions/runs shows it as display_title
 on:
   workflow_dispatch:
     inputs:
