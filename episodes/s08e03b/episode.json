@@ -71,6 +71,12 @@
    "ref": "refs/REF-JUDAS-ISCARIOT.jpg",
    "voice": "",
    "desc": "Judas Iscariot, a first-century Judean Jewish man of about thirty-one, of middle height and neat appearance, with olive-brown skin, an ordinary, pleasant, regular face with a straight nose and attentive dark-brown eyes, combed dark-brown hair to his ears and a neat, short dark-brown beard, wearing a knee-length tunic of plain tan wool with a leather belt, an olive-brown wool mantle and leather sandals"
+  },
+  "MATTHEW": {
+   "name": "Levi the tax collector",
+   "ref": "refs/REF-MATTHEW.jpg",
+   "voice": "bm_lewis 2",
+   "desc": "Levi the son of Alphaeus, called Matthew, a first-century Galilean Jewish man of about thirty-five, slightly plump, with olive-brown skin, a round, clever, careful face with a double chin, a soft nose, tired, watchful light-brown eyes and neatly combed black hair, a short, well-trimmed black beard along a full jaw, wearing an ankle-length tunic of good moss-green wool with a yellow-ochre woven sash, a brown mantle, a plain bronze ring and leather sandals"
   }
  },
  "blocks": {
@@ -897,6 +903,16 @@
    "prompt": "On the left {PHILIP}, looks toward us with a frank face; beside him on the right stands a tall man in a cream-and-brown striped tunic and dark-olive mantle, who is seen from behind so that his face is not shown. {TWO}. {MOUNTBG}. Medium close view."
   },
   {
+   "id": "L15a",
+   "verses": "LUK 6:15",
+   "tag": "T",
+   "refs": [
+    "MATTHEW",
+    "THOMAS"
+   ],
+   "prompt": "Two men side by side: on the left {MATTHEW}, and on the right {THOMAS}. {TWO}. {MOUNTBG}. Medium close view."
+  },
+  {
    "id": "L15b",
    "verses": "LUK 6:15",
    "tag": "T",
@@ -1166,6 +1182,15 @@
    "prompt": "A kind grey-bearded teacher in a cream tunic and blue-grey mantle kneels to help two boys of about ten lift a heavy bundle for an old woman. Exactly one man, two boys and one old woman. {STREET}. Medium view."
   },
   {
+   "id": "M19c",
+   "verses": "MAT 5:19",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, points with an open hand toward the wide sky as he speaks. {ONE}. {NOHALO}. {MOUNTBG}. Medium view."
+  },
+  {
    "id": "M20a",
    "verses": "MAT 5:20",
    "tag": "T",
@@ -1291,6 +1316,13 @@
    "prompt": "{TAXMAN}, embraces another richly dressed man of his own trade beside a low table with small heaps of plain coins, both laughing. {TWO}. {STREET}. {NOWRITE}. Medium view."
   },
   {
+   "id": "M46b",
+   "verses": "MAT 5:46",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of two well-fed hands with rings pressing a small pouch of coins into another well-fed hand with rings. {HANDS}. The background is only a plain rough stone wall."
+  },
+  {
    "id": "M47a",
    "verses": "MAT 5:47",
    "tag": "T",
@@ -1368,6 +1400,13 @@
    "prompt": "Close view of a man's right hand quietly slipping a small cloth bag into the open hand of a poor woman in the half-dark, while his left hand hangs hidden in the folds of his brown mantle. {HANDS}. {STREET}."
   },
   {
+   "id": "N03b",
+   "verses": "MAT 6:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A poor woman of about forty in a faded grey dress and cream shawl stands alone in a dim lane and looks down in wonder at a small cloth bag in her open palm. {ONE}. {STREET}. Medium close view."
+  },
+  {
    "id": "N04a",
    "verses": "MAT 6:4",
    "tag": "T",
@@ -1431,6 +1470,12 @@
    "from": "L14c",
    "duration": 6,
    "prompt": "Animate this painting. The man on the left smiles a little; the other stands still, his face turned away the whole time. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L15a",
+   "from": "L15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men look ahead; the one on the right draws his brows together, thinking. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-L15b",
@@ -1643,6 +1688,12 @@
    "prompt": "Animate this painting. They lift the bundle together and the old woman nods her thanks. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-M19c",
+   "from": "M19c",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks and slowly lowers his hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-M20a",
    "from": "M20a",
    "duration": 6,
@@ -1745,6 +1796,12 @@
    "prompt": "Animate this painting. The two men clap each other on the shoulder and laugh quietly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-M46b",
+   "from": "M46b",
+   "duration": 6,
+   "prompt": "Animate this painting. The pouch passes from hand to hand and the fingers close on it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-M47a",
    "from": "M47a",
    "duration": 6,
@@ -1805,6 +1862,12 @@
    "prompt": "Animate this painting. The bag passes into the woman's hand and her fingers close round it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-N03b",
+   "from": "N03b",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks at the bag in her open palm and slowly lifts her eyes. The bag stays in full view. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-N04a",
    "from": "N04a",
    "duration": 6,
@@ -1824,7 +1887,13 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-THOMAS": 2,
+  "REF-JAMES-ALPHAEUS": 2,
+  "REF-SIMON-ZEALOT": 3,
+  "REF-JUDAS-JAMES": 2,
+  "REF-JUDAS-ISCARIOT": 2
+ },
  "cues": {},
  "card_title": "The Sermon on the Mount",
  "card_notes": [
