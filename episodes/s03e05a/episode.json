@@ -1814,7 +1814,7 @@
    "id": "C23a",
    "tag": "T",
    "refs": [],
-   "prompt": "Low evening sun: {LEV}, and their families put up low brown shelters behind the long, plain back wall of a brown leather-covered tent and its white linen court wall. Wide view."
+   "prompt": "Low evening sun behind them: {LEV}, and their wives and children put up small, low brown cloth shelters on short poles on the bare ground. Behind them, from the left edge to the right edge of the picture, runs one long, straight wall of plain white linen hangings on slender posts, and beyond it only the flat, brown, leather-covered top of one box-shaped tent is seen. No pointed big tent. Wide view."
   },
   {
    "id": "C29a",
@@ -1847,7 +1847,7 @@
    "id": "C43a",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view: on a brown cloth lie two long, straight rows of {PEBBLES}, one of white and one of dark stones, side by side; the dark row reaches a little further than the white one. {NOPEOPLE}. {NOWRITE}. View from above."
+   "prompt": "Seen straight from above on a plain brown cloth: two straight rows of small {PEBBLES}, one above the other, both beginning at the same place on the left. The upper row, white pebbles, is short and ends in the middle of the picture. The lower row, dark pebbles, is clearly longer: three dark pebbles more stick out to the right, with only empty cloth above them. {NOPEOPLE}. {NOWRITE}. Close view."
   },
   {
    "id": "C44a",
@@ -1945,7 +1945,7 @@
    "id": "D06b",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: two hands from white linen sleeves push a long, gold-covered wooden pole through a gold ring at the lower edge of a chest-shaped load under a blue cloth. {HANDS}: exactly two hands."
+   "prompt": "Close view: two hands from white linen sleeves push a long, gold-covered pole through one golden ring. Around the ring hangs only smooth, solid blue cloth, which covers everything else from edge to edge; no wood and no box is seen. {HANDS}: exactly two hands. Dim golden light."
   },
   {
    "id": "D07a",
@@ -2000,7 +2000,7 @@
    "id": "D15a",
    "tag": "T",
    "refs": [],
-   "prompt": "{LEV}, exactly four men, two in front and two behind, carry {ARKB}, on their shoulders across the open court; their eyes are lowered, no hand touches the cloth. Medium-wide view."
+   "prompt": "Seen from the side: four {LEV}, two in front and two behind, carry {ARKB}, high on their shoulders over the bare, pale gravel plain; their eyes are lowered, no hand touches the cloth. Exactly four men. {PLAINBG}. No buildings, no walls, no columns. Medium-wide view."
   },
   {
    "id": "D15b",
@@ -2060,7 +2060,7 @@
    "id": "D31a",
    "tag": "T",
    "refs": [],
-   "prompt": "Two strong {LEV}, carry one tall, gold-covered wooden frame between them on their shoulders, bent under its weight; behind them others carry posts and heavy silver bases. {PLAINBG}. Medium-wide view."
+   "prompt": "Two strong {LEV}, one in front and one behind, carry one long, flat, gold-covered board, like a tall narrow door laid flat, on their shoulders, bent under its weight; behind them others carry more flat golden boards and bundles of wooden posts. No chest, no box. {PLAINBG}. Medium-wide view."
   },
   {
    "id": "D31b",
@@ -2093,8 +2093,10 @@
   {
    "id": "D49a",
    "tag": "I",
-   "refs": [],
-   "prompt": "Close view: an old man's hand lays the end of a wooden carrying pole on the shoulder of a kneeling Levite of about thirty, who takes hold of it with both hands. {COURTBG}."
+   "refs": [
+    "MOSES"
+   ],
+   "prompt": "Close view: the hand of {MOSES}, lays the end of a long wooden carrying pole on the shoulder of one kneeling Levite, a man of about thirty with curly dark hair and a dark beard in a plain cream wool tunic, who takes hold of the pole with both hands. {TWO}. {NOHALO}. {PLAINBG}."
   },
   {
    "id": "D49b",
@@ -2105,7 +2107,77 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-NAHSHON": 1,
+  "A01a": 1,
+  "A02a": 1,
+  "A02b": 1,
+  "A03a": 1,
+  "A04a": 1,
+  "A18a": 1,
+  "A18b": 1,
+  "A19a": 1,
+  "A21a": 1,
+  "A21b": 2,
+  "A23a": 1,
+  "A25a": 2,
+  "A29a": 1,
+  "A31a": 1,
+  "A33a": 1,
+  "A35a": 1,
+  "A37a": 2,
+  "A39a": 2,
+  "A41a": 1,
+  "A43a": 2,
+  "A46a": 1,
+  "A46b": 2,
+  "A47a": 1,
+  "A48a": 2,
+  "A50b": 1,
+  "A52a": 1,
+  "A53a": 1,
+  "A54a": 2,
+  "B01a": 2,
+  "B02b": 1,
+  "B03b": 1,
+  "B10a": 1,
+  "B17a": 1,
+  "B18a": 1,
+  "B25a": 1,
+  "B34a": 1,
+  "B34b": 1,
+  "C04b": 1,
+  "C05a": 2,
+  "C06b": 2,
+  "C11a": 1,
+  "C12a": 1,
+  "C13a": 1,
+  "C13b": 2,
+  "C13c": 2,
+  "C14a": 1,
+  "C15a": 2,
+  "C17a": 2,
+  "C29a": 2,
+  "C35a": 2,
+  "C40a": 2,
+  "C44a": 1,
+  "C45a": 2,
+  "C46a": 2,
+  "C47a": 2,
+  "C47b": 1,
+  "D07a": 2,
+  "D15b": 2,
+  "D20a": 1,
+  "D20b": 1,
+  "D21a": 1,
+  "D24a": 2,
+  "D25b": 2,
+  "D29a": 1,
+  "D31b": 2,
+  "D47a": 2,
+  "D48a": 2,
+  "D49b": 2
+ },
  "cues": {},
  "card_title": "Numbered in the Wilderness",
  "card_notes": [
