@@ -44,9 +44,9 @@
   },
   "MAGD": {
    "name": "Mary Magdalene",
-   "ref": "refs/REF-MARY-MAGDALENE.jpg",
-   "voice": "af_bella",
-   "desc": "Mary Magdalene, a Galilean Jewish woman of about thirty-five with olive-brown skin, a strong, narrow face with high cheekbones, a slightly curved nose, a wide, firm mouth and large, deep-set dark eyes under straight black brows, black hair pinned up under a plain ochre-yellow head shawl that leaves her whole face seen, wearing an ankle-length long-sleeved dress of dull olive-green wool closed to the neck, with a brown woven belt, and simple leather sandals; no veil, no jewelry, no red clothes"
+   "ref": "refs/REF-MARY-MAGDALENE-RUST.jpg",
+   "voice": "af_sarah",
+   "desc": "Mary Magdalene, a mature first-century Galilean Jewish woman of about thirty-eight with olive-brown skin, a strong, long, expressive face with high cheekbones, a firm jaw, a slightly hooked nose, fine lines round her deep-set dark-brown eyes, black hair with a few grey strands pinned up under a head shawl of plain rust-red wool that leaves her whole face seen, wearing an ankle-length long-sleeved dress of dull olive-green wool closed to the neck, a plain dark-brown woven belt and simple leather sandals; no jewelry"
   },
   "SIMON_C": {
    "name": "Simon of Cyrene",
@@ -1102,12 +1102,6 @@
  ],
  "stills": [
   {
-   "id": "REF-MARY-MAGDALENE",
-   "tag": "REF",
-   "refs": [],
-   "prompt": "Character reference sheet of {MAGD}: full-body front view standing and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, empty hands. {SHEETBG}."
-  },
-  {
    "id": "REF-SIMON-CYRENE",
    "tag": "REF",
    "refs": [],
@@ -1306,9 +1300,11 @@
   },
   {
    "id": "L41a",
-   "tag": "T",
-   "refs": [],
-   "prompt": "Seen from behind and from far below, {FORE}: on top of {GOLG}, stand three tall wooden crosses side by side with their backs to us; on each of them hangs a man, of whom only the outstretched arms along the beam and a dark, blurred outline behind the post are seen; beyond them the heads of a watching crowd, small. Exactly three crosses. No city, no buildings, no dome. Wide view."
+   "tag": "I",
+   "refs": [
+    "CRIMB"
+   ],
+   "prompt": "Close view of {CRIMB}, his head against a rough wooden beam, his eyes lowered in shame, admitting his guilt. Only his head and shoulders are seen. {ONE}. No blood, no wounds. {SKYBG}."
   },
   {
    "id": "L42a",
@@ -1339,7 +1335,7 @@
     "MARY_M",
     "MAGD"
    ],
-   "prompt": "On {GOLG}, {FORE}: close together stand {MARY_M}, and {MAGD}, and beside them {SISTER}, and {CLOPAS}. Exactly four women, looking up to the left at something high out of the picture. {GRAVE}. Medium view."
+   "prompt": "On {GOLG}, {FORE}: close together stand {MARY_M}, and {MAGD}, and beside them {SISTER}, and {CLOPAS}. Exactly four women, looking up to the left at something high out of the picture. {GRAVE}. No city is seen. Medium view."
   },
   {
    "id": "J26a",
@@ -1576,7 +1572,7 @@
    "refs": [
     "MAGD"
    ],
-   "prompt": "In the garden, {EVE}: {MAGD}, on the left, and {CLOPAS}, on the right, sit side by side on the ground, seen from the side, and look toward a rock wall with a great round stone in front of its doorway, a little way off. {TWO}. {GRAVE}. Medium-wide view."
+   "prompt": "In a quiet garden at the foot of a low cliff, {EVE}: {MAGD}, on the left, and {CLOPAS}, on the right, sit side by side on the ground in the foreground, seen from the side, and look toward the cliff on the right; {SEALED}. {TWO}. {GRAVE}. Medium-wide view."
   },
   {
    "id": "M62a",
@@ -1737,7 +1733,7 @@
    "id": "V-L41a",
    "from": "L41a",
    "duration": 6,
-   "prompt": "Animate this painting. The three crosses stand quite still; far off a few people in the crowd stir a little. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He speaks slowly and low, his eyes lowered. His head stays against the beam. Exactly one person. His lips barely part: his mouth never opens wide and no teeth show. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-L42a",
@@ -1899,7 +1895,7 @@
    "id": "V-J42c",
    "from": "J42c",
    "duration": 6,
-   "prompt": "Animate this painting. They sit quite still and look at the stone; one bows her head slowly. Exactly two people. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. They sit quite still and look at the stone and breathe slowly. Exactly two people. Lips stay closed; the face stays as serious as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-M62a",
@@ -1977,12 +1973,40 @@
   "M63a": 1,
   "M64b": 3,
   "M66c": 3,
-  "REF-MARY-MAGDALENE": 3,
   "REF-SIMON-CYRENE": 1,
   "REF-CENTURION-CROSS": 2,
   "REF-JOSEPH-ARIMATHEA": 2,
   "REF-CRIMINAL-REPENTANT": 1,
-  "REF-JESUS-CROSS": 1
+  "REF-JESUS-CROSS": 1,
+  "REF-CRIMINAL-MOCKING": 2,
+  "L26a": 3,
+  "L26b": 2,
+  "L26c": 1,
+  "L29a": 1,
+  "L34a": 1,
+  "J24b": 2,
+  "L40a": 3,
+  "L42a": 1,
+  "L43a": 2,
+  "J26a": 2,
+  "J27a": 3,
+  "M46a": 1,
+  "M46b": 1,
+  "J28a": 1,
+  "J30a": 1,
+  "L46a": 2,
+  "M51b": 1,
+  "M54a": 1,
+  "L47a": 3,
+  "J38a": 2,
+  "J38b": 2,
+  "J40a": 1,
+  "J42b": 3,
+  "M62a": 2,
+  "M64a": 3,
+  "M65a": 1,
+  "M66a": 3,
+  "M66b": 1
  },
  "cues": {},
  "card_title": "It Is Finished",
@@ -1999,8 +2023,8 @@
   "The cross that is carried is painted as its heavy crossbeam, like those of the two criminals (I: the custom of the time; the text says 'the cross').",
   "The inscription (Luke 23:38) is spoken; its board is painted without readable letters, because every written word on screen must be exact. Matthew 27:46: the Father does not answer in the text and nothing is shown. 27:52-53: opened tombs without bodies, and people seen from behind entering the city (I); how and when is left as the text has it.",
   "Those who mock are rulers, soldiers, a robber: named groups, painted without caricature. The mourners, the women, the disciples, Joseph, Nicodemus and Jesus himself are Jews; the sentence and the execution are Rome's. John 19:38 is spoken as written.",
-  "John 19:25 is read as four women (I); her sister and Mary the wife of Clopas have description blocks only. The disciple whom Jesus loved is seen only from behind or turned away (block BELOVED of s08e07a), because the text does not name him. The two criminals: which one hung on which side is not told; the penitent is painted on Jesus's right.",
-  "New sheets: REF-JESUS-CROSS (JESUS_X, this unit only), REF-MARY-MAGDALENE (MAGD, for s08e08 word for word), REF-JOSEPH-ARIMATHEA, REF-SIMON-CYRENE, REF-CENTURION-CROSS (not the centurion of Capernaum), REF-CRIMINAL-MOCKING, REF-CRIMINAL-REPENTANT. Blocks for s08e08: TOMBG, TOMBIN, SEALED, SOLDX. The style line is that of season 8 without the words 'no crosses'.",
+  "John 19:25 is read as four women (I); her sister and Mary the wife of Clopas have description blocks only. The disciple whom Jesus loved is seen only from behind or turned away (block BELOVED of s08e07a), because the text does not name him. The two criminals: which one hung on which side is not told; the penitent is painted to the right of Jesus as the viewer sees it, the other to the left.",
+  "Mary Magdalene is MAGD of s08e08a, word for word. New sheets: REF-JESUS-CROSS (JESUS_X, this unit only), REF-JOSEPH-ARIMATHEA, REF-SIMON-CYRENE, REF-CENTURION-CROSS (not the centurion of Capernaum), REF-CRIMINAL-MOCKING, REF-CRIMINAL-REPENTANT. Blocks for s08e08: TOMBG, TOMBIN, SEALED, SOLDX. The style line is that of season 8 without the words 'no crosses'.",
   "Narration is not generated in this unit; shots are laid at assembly."
  ]
 }
