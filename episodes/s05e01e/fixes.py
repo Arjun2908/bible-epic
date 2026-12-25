@@ -61,3 +61,13 @@ RETAKES.update({
  'B27a': ["He stands still and looks down at the honeycomb; his arm presses the staff down a very little. The honeycomb stays exactly the same size and shape on the dry leaves: no honey flows out over the ground and nothing glows."],
 })
 SELECTS['B14a'] = 2
+SKY = " The sky is a still painting and does not change from the first frame to the last."
+RETAKES.update({
+ 'B36b': ["The four men sit still by the fire; one lowers his eyes. Their heads do not move and their mouths stay closed. The fire stays exactly the same size and brightness, and the light on their faces does not grow brighter."],
+ 'B39b': ["The men stand in silence with lowered eyes; a few shoulders rise and fall with their breath. All mouths stay closed." + SKY],
+ 'B41b': ["He holds the closed pouch still in both hands and looks down at it. The pouch stays closed and the same size." + SKY],
+ 'B42b': ["He stands still with his arms at his sides and looks straight ahead; he breathes slowly and blinks once. His head does not tilt back. The men behind him stay where they are." + SKY],
+ 'B46a': ["The same soldiers walk very slowly on, away from us, only a few steps, each keeping his flat-topped feather crown. No one new comes into the picture from any side, and the front of the picture on the left stays empty ground."],
+ 'B46b': ["The king stands still, facing us, his head sinking slowly; he does not walk and does not turn, and we never see his back. The men behind him stand still with hanging heads. His mantle hangs still against his body, keeps its dusty dark colour and does not spread like a cape."],
+ 'B47b': ["The soldiers move slowly on along the slope in the direction they already face, away from the left side of the picture. No one turns round, no one stops and no one raises a shield or a spear."],
+})
