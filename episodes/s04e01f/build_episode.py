@@ -153,7 +153,7 @@ J = json.load(open(f'episodes/{ID}/episode.json')); J['reuse'] = _reuse; json.du
 have = {b['id'] for b in author._beats}; assert set(ORDER) <= have, set(ORDER) - have; print('beats without a picture:', sorted(have - set(ORDER)))
 LX = json.load(open(f'episodes/{ID}/layout_extra.json')) if os.path.exists(f'episodes/{ID}/layout_extra.json') else {}
 beat_of = {i: b for b, o in ORDER.items() for i in o}
-json.dump({"letters": {}, "beat_of": beat_of, "min_shot": 3.2, "cues": {"tension": ["A11a", "A17a"], "swell": ["C15a", "C16a"], "strike": "C27a", "resolve": "C32b"}, **LX}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
+json.dump({"letters": {}, "beat_of": beat_of, "min_shot": 2.6, "cues": {"tension": ["A11a", "A17a"], "swell": ["C15a", "C16a"], "strike": "C27a", "resolve": "C32b"}, **LX}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
 wc = {b['id']: sum(len(s['text'].split()) for s in b['segs']) for b in author._beats}
 for b, o in ORDER.items():
     if not 8 <= wc[b] / len(o) <= 27: print('  words per picture', b, wc[b], len(o))
