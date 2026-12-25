@@ -66,8 +66,7 @@ S('A03a', "In {LANE}: {SAUL_T}, stands before a house and points with a stretche
 S('A03b', "In {LANE}: two {GUARDS}, lead away a bearded man and a woman of about forty with a linen head shawl, their hands tied before them with cords, both calm and pale; in the background {SAUL_T}, watches with folded arms. Exactly five people. {NOSMILE}. Medium-wide view.",
   "The guards hold the two prisoners by the arms and all stand for a moment; the man in the background watches. No one strikes. Exactly five people." + FR)
 P('A03c', "Close view: a child's wooden spoon, an overturned clay bowl and spilled lentils lie on the floor of an empty, silent room before a door that hangs open into grey daylight. {NOPEOPLE}.", 'I')
-S('A04a', "On a country road between olive trees a poor bearded traveller with a bundle on his back has stopped and speaks with a lifted hand to two farmers and a farmer's wife, who listen. {FOUR}. Clear morning light. Medium view.",
-  "The traveller speaks with quiet joy, his hand lifted; the three others listen with closed lips. Exactly four people." + LIPS + SKY + FR)
+P('A04a', "On a country road between olive trees a poor bearded traveller with a bundle on his back has stopped and speaks with a lifted hand to two farmers and a farmer's wife, who listen. {FOUR}. Clear morning light. Medium view.")
 S('A05a', "Seen from behind, with his back to us, {PHILIP_E}, walks alone up a path toward {SAMCITY}. {ONE}. Clear morning light. Wide view.",
   "He walks slowly on up the path, away from us, seen from behind the whole time. Exactly one man." + AIR + SKY)
 S('A06a', "In {SAMSQ}: {PHILIP_E}, stands on a stone step on the right and speaks with an open hand to a dense crowd of {SAMAR}, who listen intently. {EMPTYH}. Wide view.",
@@ -78,8 +77,7 @@ S('A07a', "In {SAMSQ}: a gaunt man with tangled hair, fully clothed in a torn br
   "The kneeling man grows quiet, his hands sink a little and he breathes out; the man before him stands still with lifted hand. Nothing comes out of his mouth and no shape appears." + FR)
 S('A07b', "In {SAMSQ}: a lame man of about fifty stands upright beside his empty mat and his fallen crutch and lifts one foot from the ground, looking down at it in wonder; his old wife beside him holds both his hands. {TWO}. {SAMBG}. Medium view.",
   "The man stands and moves his foot a little; his wife holds both his hands. The crutch stays on the ground. Exactly two people." + FR)
-S('A08a', "Evening in {SAMSQ}: {SAMAR}, old and young, stand together in the golden light, embrace one another, and children sit on their fathers' shoulders. {EMPTYH}. Great, quiet joy. Wide view.",
-  "The people hold one another; everyone stays where he stands. Their lips stay closed." + SKY + FR)
+P('A08a', "Evening in {SAMSQ}: {SAMAR}, old and young, stand together in the golden light, embrace one another, and children sit on their fathers' shoulders. {EMPTYH}. Great, quiet joy. Wide view.")
 
 # ===== B: 8:9-25 Simon
 S('B09a', "Painted as a memory in dim, amber light: in {SAMSQ}, at dusk, {SIMON_M}, stands high on a stone block with both arms spread and the wide sleeves of his robe hanging, while {SAMAR}, stare up at him, spellbound. No fire, no smoke, no magic light. Wide view.",
@@ -97,8 +95,7 @@ S('B15a', "In {SAMSQ}: {PETER}, and {JOHN_Z}, stand with lifted, open hands and 
   "The two men pray quietly, their hands still; the people keep their heads bowed as they are painted. No light grows." + FR)
 S('B17a', "Close view: {JOHN_Z}, lays both hands gently on the head of a kneeling young Samaritan farmer with a short brown beard, whose lifted face is full of wonder. {TWO}. {NOHALO}. {SAMBG}.",
   "The standing man's hands rest quietly on the other's head and stay there; the kneeling man breathes deeply, his lips closed. No light comes from the hands. Exactly two men." + EYES + FR)
-S('B17b', "In {SAMSQ}: a long row of kneeling {SAMAR}, and {PETER}, who bends over an old, weeping man and lays his hands on his grey head; the others look up with shining joy. {NOHALO}. Medium view.",
-  "His hands rest on the old man's head and stay there; the others kneel still and look up. No light grows." + FR)
+P('B17b', "In {SAMSQ}: a long row of kneeling {SAMAR}, and {PETER}, who bends over an old, weeping man and lays his hands on his grey head; the others look up with shining joy. {NOHALO}. Medium view.")
 S('B18a', "Close view of {SIMON_M}, half hidden behind the corner of a house, watching with narrowed, greedy eyes something outside the picture on the left. {ONE}. {SAMBG}.",
   "Only his eyes move; he goes on looking to the left. His lips stay closed." + EYES + FR)
 S('B18b', "{SIMON_M}, on the right, bows a little and holds out on both palms an open leather purse with weighed pieces of silver to {PETER}, on the left, who stands upright, his arms hanging at his sides. {TWO}. {SAMBG}. Medium view.",
@@ -110,15 +107,13 @@ S('B21a', "{PETER}, on the left, holds up one open hand in refusal between himse
 P('B23a', "Close view: a few pieces of silver lie scattered in the dust beside a dropped leather purse, in cold, grey light. {NOPEOPLE}. {NOWRITE}.", 'D')
 S('B24a', "Close view of {SIMON_M}, shaken and pale, his ringed hands clasped together before his chest, pleading. {ONE}. {SAMBG}.",
   "He speaks low and pleading, his hands clasped and still." + LIPS + EYES + FR)
-S('B25a', "Outside a small village of plain stone houses among green hills {PETER}, and {JOHN_Z}, sit on a low field wall and speak with a circle of {SAMAR}, who sit in the grass before them. {EMPTYH}. Late golden light. Wide view.",
-  "Peter speaks with an open hand; the people sit still and listen." + LIPS + SKY + FR)
+P('B25a', "Outside a small village of plain stone houses among green hills {PETER}, and {JOHN_Z}, sit on a low field wall and speak with a circle of {SAMAR}, who sit in the grass before them. {EMPTYH}. Late golden light. Wide view.")
 
 # ===== C: 8:26-40 the Ethiopian
 S('C26a', "Night in a small, plain house in Samaria: {PHILIP_E}, has sat up on his mat and looks up, startled and listening, to the left, where a soft, white-golden brightness falls on the wall from outside the picture. {ONE}. {FORMLESS}. Medium view.",
   "He sits still and listens; the brightness stays exactly the same size, shape and strength from the first frame to the last. Exactly one man, his lips closed." + EYES + FR)
 P('C26b', "{EMPTY}. {DROAD}. The empty road winds away toward a far, flat, hazy coastal plain. Very wide view from above.")
-S('C27a', "{PHILIP_E}, strides alone along {DROAD}, seen from the side, going from left to right, his cloak tied up for the journey. {ONE}. Wide view.",
-  "He walks steadily on in side view, in the direction he already faces. Exactly one man." + AIR + SKY)
+P('C27a', "{PHILIP_E}, strides alone along {DROAD}, seen from the side, going from left to right, his cloak tied up for the journey. {ONE}. Wide view.")
 S('C27b', "On {DROAD}: {CHARIOT}, comes slowly along the road, driven by {DRIVER}; on the bench under the sunshade sits {ETHIOP}. {TWO}. Seen from the side. Wide view.",
   "The two horses walk slowly on in the direction they already face and the carriage rolls quietly. Exactly two people, exactly two horses." + AIR + SKY)
 P('C27c', "Painted as a memory: a queen's treasury in a mud-brick palace on the upper Nile: {ETHIOP}, stands with a small wooden staff between low wooden chests and baskets of gold rings, ebony and ivory. {ONE}. {NOWRITE}. No statues, no paintings on the walls. Medium view.", 'I')
@@ -140,12 +135,12 @@ S('C34a', "Close view of {ETHIOP}, his hand resting on the scroll, looking at so
 S('C35a', "In the slowly rolling carriage {PHILIP_E}, speaks with great joy, one hand on the open scroll, the other open before him; {ETHIOP}, beside him, listens, moved, his eyes wet. {TWO}. Late, warm light. Medium-close view.",
   "Only the man in the olive cloak speaks; the other listens like a portrait with closed lips. His face stays exactly as it is painted. Exactly two men." + LIPS + FR)
 S('C36a', "On {DROAD}: {ETHIOP}, stands up in {CHARIOT}, and points with a wide, joyful gesture to {WATER}, in the foreground on the right; {PHILIP_E}, beside him, follows his hand with his eyes. Wide view.",
-  "The standing man points, his arm still, and speaks; the other looks at the water. The horses stand still. The water is a flat painted surface that does not move." + LIPS + SKY + FR)
+  "The man standing in the carriage points, his arm still, and speaks; the man on the road looks up at him. The horses stand still. The water is a flat painted surface that does not move." + LIPS + SKY + FR)
 S('C38a', "In {WATER}: {PHILIP_E}, and {ETHIOP}, now only in a plain, long white tunic without collar and mantle, stand waist-deep, seen from the side; Philip has one hand on the other's back and one on his folded hands. {TWO}. Quiet late light. Medium view.",
   "The two men stand still in the calm water; the man in white closes his eyes. The water is a flat painted surface that does not move. Exactly two men." + FR)
 S('C38b', "Close view of {ETHIOP}, his face and short hair wet, just come up out of the water, his eyes closed, radiant with quiet happiness, the collar of a plain white tunic at his neck, no beads, no mantle. {ONE}. {NOHALO}. Pale rocks behind.",
   "He stands still like a portrait and breathes deeply; the drops on his face stay where they are painted. His lips stay closed." + EYES + FR)
-S('C39a', "At the edge of {WATER}: {ETHIOP}, in his plain, wet white tunic, stands alone and looks round in amazement at the empty place beside him; wet footprints of two men lead out of the water, but only one man stands there. {ONE}. Wide view.",
+S('C39a', "At the edge of {WATER}: {ETHIOP}, now only in a plain, wet, long white tunic without collar and without mantle, just come up out of the water, stands alone and looks round in amazement at the empty place beside him, one hand half stretched out toward it. No necklace, no beads, no leopard skin, no border on the tunic. {ONE}. Medium-wide view.",
   "He stands and looks at the empty place beside him, amazed. The dry grass bends once in the wind. No one else is seen and no light appears." + SKY)
 S('C39b', "{CHARIOT}, seen from behind, rolls away from us down the road toward the south; {ETHIOP}, stands upright beside {DRIVER}, with both arms lifted in joy. {TWO}. Golden evening light, a clear sky. Wide view.",
   "The carriage rolls slowly on away from us; the standing man keeps his arms lifted. Exactly two people." + AIR + SKY)
@@ -160,12 +155,12 @@ S('D02a', "Close view of two hands over a wooden table: the hand of an old man f
   "The younger hands hold the three letters and keep them; the old hand lets go of them. The letters stay closed. No other hand appears.")
 S('D02b', "Seen from the side, {SAUL_T}, walks fast from right to left at the head of {MENT}, along a stony road through bare hills, letters in his belt, his eyes fixed ahead. {FOUR}: four men, all on foot. Clear morning light. Wide view.",
   "The four men walk on in side view, in the direction they already face. No one turns to us. Exactly four men." + AIR + SKY)
-S('D03a', "Noon on {DAMROAD}. {SAUL_T}, and behind him {MENT}, seen from behind, walk toward the far city. {FOUR}: four men, all on foot. Wide view.",
-  "The four men walk slowly on, seen from behind the whole time. The far city stays as it is painted. Exactly four men." + AIR + SKY)
+S('D03a', "Noon on {DAMROAD}. Seen from the side, all four men walk from left to right along the stony road: at the front, on the right, {SAUL_T}, in profile, his eyes on the far city at the right edge of the horizon, and behind him, on the left, {MENT}, in profile. {FOUR}: four men, all on foot, all facing right. Wide view.",
+  "The four men walk slowly on in side view, in the direction they already face. The far city stays as it is painted. Exactly four men." + AIR + SKY)
 P('D03b', "The road before Damascus in the instant of {LIGHT}. Four small, dark figures of men on foot throw up their arms before their faces and stagger. Very wide view.")
 S('D04a', "{SAUL_T}, has fallen to the ground on the stony road and lies on his side, propped on one elbow, one arm lifted before his blinded eyes, in {LIGHT}. {ONE}. No horse, no animal. Medium view.",
   "He lies on the ground and trembles, his arm before his eyes. The light stays exactly the same size, shape and strength from the first frame to the last; no figure and no ray appears in it. Exactly one man." + FR)
-S('D05a', "Close view from above of {SAUL_T}, his face turned up toward a white-golden brightness, his eyes shut tight against it, his lips parted in a stammered question. {ONE}. Stony ground round him. {FORMLESS}.",
+S('D05a', "Close view from above of {SAUL_T}, lying on his back on the stony road, propped on his elbows, his face turned up to us, his eyes shut tight, his lips parted in a stammered question. A soft, even, white-golden brightness lies on his face, his clothes and the stones round him alike; its source is outside the picture: no beam, no rays, no spot of light. {ONE}.",
   "He speaks a few faint words with his eyes shut. The light on his face stays exactly as it is painted." + LIPS + FR)
 P('D05b', "Very wide view: nothing but {LIGHT}, over a bare, dark plain, and in the middle, very small, one man lying on his face on a road. {ONE}.")
 S('D06a', "Close view of the two hands of {SAUL_T}, dug into the dust of the road, three folded letters lying crumpled under one of them, in strong white-golden light. {HANDS}: exactly two hands. {NOWRITE}.",
@@ -174,7 +169,7 @@ S('D07a', "{MENT}, stand close together on the road, speechless, their mouths ha
   "The three men stand frozen and listen; only their eyes move. No one speaks. Exactly three men." + SKY + FR)
 S('D08a', "Close view of {SAUL_T}, on his knees on the road in ordinary daylight, dust in his beard, {BLINDS}, one hand feeling the empty air before him. {ONE}. Bare plain behind.",
   "He kneels and turns his empty hand slowly in the air before him; his eyes stay open, dull and fixed on nothing. Exactly one man." + SKY + FR)
-S('D08b', "Seen from the side, {SAUL_T}, {BLINDS}, is led by the hand by one bearded companion in a grey travelling cloak toward {DAMGATE}, on the right; two more companions follow at a distance. {FOUR}: four men. Late afternoon. Medium-wide view.",
+S('D08b', "Seen from the side, all going from left to right toward {DAMGATE}, at the right edge. First, on the right, walks one bearded companion in a grey travelling cloak and a wound head cloth; he stretches his hand back and leads by the hand {SAUL_T}, who follows one step behind him with stooped, unsure steps, {BLINDS}, his free hand feeling the air before him. Behind them on the left follow two more bearded companions in brown and green cloaks. {FOUR}: four men in all, two in front and two behind. Late afternoon. Medium-wide view.",
   "The companion holds the blind man's hand and both take one slow, careful step in the direction they already face. Exactly four men." + AIR + SKY)
 S('D09a', "In {DROOM}: {SAUL_T}, sits on the floor against the wall, {BLINDS}, his hands open on his knees; a full cup and a whole loaf of bread stand untouched beside him. {ONE}. Medium-wide view.",
   "He sits quite still and breathes; the cup and the bread stay untouched. Exactly one man." + FR)
@@ -194,8 +189,7 @@ P('E14a', "Close view on a plain wooden table in grey light: three folded, seale
 S('E15a', "Painted as something still to come, in soft, pale golden light: {SAUL_T}, stands small, his open hand lifted, before a king on a plain stone seat, soldiers and people of many lands, all looking at him. The picture fades into haze at the edges. {NOWRITE}. Wide view.",
   "The small man stands and speaks, his hand still; all the others are a still painting." + LIPS + FR, 'I')
 P('E16a', "Painted as something still to come: a lonely, stony road under a stormy sky, a broken chain and a worn pair of sandals lying at its edge. {NOPEOPLE}. {NOWRITE}. Wide view.", 'I')
-S('E17a', "Before a plain wooden door in {DAMST}, {ANANIAS_D}, stands, his hand lifted to knock, and gathers his courage. {ONE}. Medium view, from the side.",
-  "He stands before the closed door, his lifted hand still, and breathes in deeply. The door stays closed. Exactly one man." + FR, 'I')
+P('E17a', "Before a plain wooden door in {DAMST}, {ANANIAS_D}, stands, his hand lifted to knock, and gathers his courage. {ONE}. Medium view, from the side.", 'I')
 S('E17b', "In {DROOM}: {ANANIAS_D}, bends down on the left and lays both hands on the head of {SAUL_T}, who sits on the low bed on the right, {BLINDS}. {TWO}. {NOHALO}. Medium view.",
   "The old man speaks gently, both hands resting on the other's head and staying there; the seated man does not move, his lips closed. No light comes from the hands. Exactly two men." + LIPS + FR)
 S('E17c', "Close view of the kind, wrinkled face of {ANANIAS_D}, near and moved, his fear gone, saying a word of welcome. {ONE}. {DROOMBG}.",
@@ -206,8 +200,7 @@ S('E18b', "At a quiet river between green gardens outside Damascus {ANANIAS_D}, 
   "The two men stand still in the calm water. The water is a flat painted surface that does not move. Exactly two men." + FR)
 S('E19a', "In {DROOM}: {SAUL_T}, sits at a low table, seen from the front, and eats a piece of bread hungrily, his eyes clear; {ANANIAS_D}, beside him, sets a bowl of olives before him. {TWO}. Medium view.",
   "He holds the bread in both hands and chews with closed lips; the old man's hands rest on the bowl. Exactly two men." + EYES + FR)
-S('E19b', "In a plain house in Damascus {SAUL_T}, sits on a mat in a circle with six {BELIEVERS}, men and women, who look at him, still a little shy; a young woman of about thirty hands him bread. Exactly seven people. Warm evening light. Medium-wide view.",
-  "The people sit still; he takes the bread and keeps it. Exactly seven people. Lips stay closed." + FR, 'I')
+P('E19b', "In a plain house in Damascus {SAUL_T}, sits on a mat in a circle with six {BELIEVERS}, men and women, who look at him, still a little shy; a young woman of about thirty hands him bread. Exactly seven people. Warm evening light. Medium-wide view.", 'I')
 
 # ===== F: 9:20-31 Saul preaches
 S('F20a', "In {SYNG}: {SAUL_T}, stands in the middle of the floor and speaks with fire, both hands open; on the benches along the walls Jewish men in tasselled mantles stare at him, dumbfounded. Wide view.",
@@ -217,9 +210,8 @@ S('F20b', "Close view of {SAUL_T}, clear-eyed and glad, speaking one short, cert
 S('F21a', "Close view of three astonished men on a stone bench: one grey-bearded man in a brown mantle whispers behind his hand to the next, the third shakes his head. {THREE}: three men. {SYNBG}.",
   "One whispers to his neighbour; the others look straight ahead, astonished. Exactly three men." + LIPS + FR)
 S('F22a', "In {SYNG}: {SAUL_T}, on the left, bends over a closed scroll on a plain wooden table, one finger laid on it, and speaks to four bearded men on the right, who have no answer. Exactly five men. {NOWRITE}. Medium view.",
-  "He speaks quickly and surely, his finger on the closed scroll; the four others stand silent with closed lips. Exactly five men." + LIPS + FR)
-S('F23a', "Night: five men in dark mantles stand with their heads together in a corner of a street, lit from the side by one small clay lamp; only two faces are half seen. Exactly five men. {EMPTYH}. Medium view.",
-  "One speaks low; the others listen and nod a very little. The lamp flame stays small and steady. Exactly five men." + LIPS + FR)
+  "He speaks quickly and surely, his hand still on the scroll; the four others stand silent with closed lips. Exactly five men." + LIPS + FR)
+P('F23a', "Night: five men in dark mantles stand with their heads together in a corner of a street, lit from the side by one small clay lamp; only two faces are half seen. Exactly five men. {EMPTYH}. Medium view.")
 S('F24a', "Dusk at {DAMGATE}: three men in dark mantles stand in the shadow beside the open gate and watch everyone who goes out; an old woman with a donkey passes. {FOUR}. Medium-wide view.",
   "The three men stand and watch; the old woman stands beside her donkey. No one steps forward. Exactly four people." + SKY + FR)
 S('F25a', "Deep night under a clear sky with a few small stars: the high, plain, dark city wall of Damascus, seen from below; from one small, square window opening near the top a large, round, woven basket with {SAUL_T}, crouching in it, hangs on two ropes halfway down the wall. {ONE}. Wide view.",
@@ -233,16 +225,14 @@ S('F27a', "In {ROOM}: {BARNABAS}, tall and broad, in the middle, has one arm rou
   "Only the tall man in sea-green speaks, his arm round the shorter man's shoulders and staying there; the three others keep their lips closed. Exactly four men." + LIPS + FR)
 S('F27b', "Close view: {PETER}, on the right, takes the right hand of {SAUL_T}, on the left, in both of his and looks him in the face, moved. {TWO}. {RBG}.",
   "The two men hold each other's hands from the first frame to the last and look at one another; their lips stay closed. Exactly two men." + EYES + FR, 'I')
-S('F28a', "On a street of pale limestone in Jerusalem {SAUL_T}, walks openly beside {PETER}, among the people, and both talk with a man who has stopped before them. {THREE}: three men in front. Clear morning light. Medium-wide view.",
-  "The three men stand and talk; Saul speaks, the two others listen. Exactly three men in front." + LIPS + SKY + FR)
+P('F28a', "On a street of pale limestone in Jerusalem {SAUL_T}, walks openly beside {PETER}, among the people, and both talk with a man who has stopped before them. {THREE}: three men in front. Clear morning light. Medium-wide view.")
 S('F29a', "In {SYNG}: {SAUL_T}, on the left, in debate with four {GRECIAN}, on the right, whose faces are dark with anger; one of them has clenched his fist at his side. Exactly five men. Medium-wide view.",
   "Saul speaks earnestly; the four others stand still, their lips pressed together. No one steps forward. Exactly five men." + LIPS + FR)
 S('F30a', "At a stone quay in the early morning: {BARNABAS}, and two bearded brothers in brown mantles, take leave of {SAUL_T}, who stands with a bundle on his shoulder beside the side of a plain wooden trading ship with a furled sail. {FOUR}: four men. Calm water. Medium-wide view.",
-  "The four men stand together; Saul lays his hand on the tall man's arm and keeps it there. The ship and the water are a still painting. Exactly four men." + SKY + FR)
+  "The four men stand still and take leave of one another, their hands as they are painted. The ship and the water are a still painting. Exactly four men." + SKY + FR)
 P('F30b', "{EMPTY}. A single small trading ship with one square, plain sail, tiny on a wide, calm, blue-green sea, sails north along a far, mountainous coast in golden morning light. Very wide view from above.")
 P('F31a', "{EMPTY}. The whole land from a great height in clear, peaceful morning light: green hills, a long blue lake far away in the north, small flat-roofed villages with thin fields and olive groves. No towers, no domes. Very wide view.")
-S('F31b', "Evening in a village courtyard: {BELIEVERS}, of three generations sit together on mats and listen to an old man who speaks to them; a mother rocks a sleeping child. {EMPTYH}. Deep peace. Medium-wide view.",
-  "The old man speaks quietly; the others sit still; the mother rocks the child a very little." + LIPS + FR)
+P('F31b', "Evening in a village courtyard: {BELIEVERS}, of three generations sit together on mats and listen to an old man who speaks to them; a mother rocks a sleeping child. {EMPTYH}. Deep peace. Medium-wide view.")
 
 # ===== G: 9:32-43 Peter at Lydda and Joppa
 S('G32a', "{PETER}, seen from the side, walks alone with a staff along a road through a wide green plain toward a small town of flat-roofed houses among olive trees. {ONE}. Morning light. Wide view.",
@@ -262,8 +252,7 @@ S('G37a', "In {UPJOP}: on a low bed lies {TABITHA}, dead, her eyes closed, her f
 S('G38a', "On a road through a green plain two bearded men in dusty brown and blue tunics stand out of breath before {PETER}, on the right, one with his hand stretched out toward the way they came, urging him. {THREE}: three men. Medium view.",
   "The foremost of the two speaks urgently; Peter listens with closed lips. Exactly three men." + LIPS + SKY + FR)
 P('G38b', "{EMPTY}. {JOPPA}. Seen from the road on the land side in late afternoon light. Wide view.")
-S('G39a', "In {UPJOP}: four weeping {WIDOWS}, stand round {PETER}, and hold up to him {CLOTHES}, one of them pressing a small tunic to her heart; he looks at the clothes, moved. Exactly five people. Medium view.",
-  "The widows hold the clothes up before him and keep them; he lays one hand on a sleeve. Exactly five people. Lips stay closed." + FR)
+P('G39a', "In {UPJOP}: four weeping {WIDOWS}, stand round {PETER}, and hold up to him {CLOTHES}, one of them pressing a small tunic to her heart; he looks at the clothes, moved. Exactly five people. Medium view.")
 P('G39b', "Close view: the thin, wrinkled hands of an old woman spread a small, finely sewn blue tunic over her dark-grey lap, the fingertips on the neat seam. {HANDS}: exactly two hands.", 'I')
 S('G40a', "In {UPJOP}: {PETER}, kneels alone on the floor in prayer, seen from the side, his head bowed over his folded hands; behind him, out of focus, a low bed with a still shape under white linen. {ONE}. {NOHALO}. The door is shut. Medium view.",
   "He kneels still and prays, his lips moving a very little. The shape on the bed does not move. No light grows." + FR)
@@ -273,8 +262,7 @@ S('G41a', "In {UPJOP}: {PETER}, on the right, holds the hand of {TABITHA}, who s
   "The two hold each other by the hand from the first frame to the last; she straightens a very little and looks at him. Exactly two people. Lips stay closed." + FR)
 S('G41b', "In {UPJOP}: {TABITHA}, stands alive in the middle of the room and holds out both hands; {WIDOWS}, four of them, press round her, laughing and weeping, and {PETER}, stands back on the right and looks on. Exactly six people. Medium-wide view.",
   "Two of the widows hold her hands; the others stand close, moved. Everyone stays where she stands. Exactly six people." + FR)
-S('G42a', "On a steep street of sand-coloured houses in Joppa, above the sea, people stand in the doorways and at the corners and tell one another the news; a woman runs up the steps with one arm lifted. {EMPTYH}. Clear morning light. Wide view.",
-  "The people talk to one another quietly; the woman on the steps stands with lifted arm. Everyone stays where he is." + LIPS + SKY + FR)
+P('G42a', "On a steep street of sand-coloured houses in Joppa, above the sea, people stand in the doorways and at the corners and tell one another the news; a woman runs up the steps with one arm lifted. {EMPTYH}. Clear morning light. Wide view.")
 S('G43a', "At the edge of Joppa by the calm sea: {PETER}, sits in the evening on a stone bench before the plain house of a tanner beside a stout, bald, grey-bearded man in a stained leather apron over a brown tunic; stretched hides dry on wooden frames behind them. {TWO}. Golden light. Medium-wide view.",
   "The two men sit side by side and look out over the sea; one speaks a few quiet words. The hides and the sea are a still painting. Exactly two men." + LIPS + SKY + FR)
 
