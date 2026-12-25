@@ -15,7 +15,7 @@ B.update({
  "ABYSS": "one huge, round, bottomless black shaft in a bare, dark, stony plain",
  "LAKE": "a wide lake of dark red fire and yellow burning sulphur under a black sky",
  "NOWHITE": "a great, high, simple throne of pure, blinding white light, on which there is only a formless white radiance: no person, no face, no hands, no body is seen in it",
- "CITY": "the holy city, new Jerusalem: one immense, perfectly square city of clear, shining, glass-like gold, exactly as high as it is wide, like one great cube of light, behind a straight, smooth, high wall of clear, pale-green jasper; no towers, no spires, no domes, no crosses, no churches",
+ "CITY": "the holy city, new Jerusalem: one immense, radiant city of countless shining houses, terraces, streets, stairs and hanging green gardens of clear, transparent golden glass, built up tier over tier to one perfectly square, foursquare whole, exactly as high as it is wide, lit from within by a clear, white-golden light, surrounded at its foot by a straight, smooth wall of clear, pale-green jasper with shining white gates; a living, beautiful city, not a solid block, not a plain cube, no spires, no domes, no crosses, no churches",
  "CITYBG": "Behind there is only a soft, clear, golden brightness, out of focus",
  "NEWEARTH": "a new, fresh, green earth with clear rivers, flowering meadows, woods and blue mountains in pure, clear morning light; no sea",
  "STREET": "the wide main street of the city, smooth and golden and as clear as glass, between plain, high walls of clear golden glass",
@@ -46,7 +46,7 @@ S('A01a', "{ANGELH}, comes down through dark clouds, upright and calm; in his ri
 P('A01b', "Close view: a strong hand from a wide white sleeve holds one big, old, plain iron key; a heavy iron chain is wound round the wrist. {HANDS}: exactly one hand. {NOWRITE}. Dark clouds behind.")
 S('A02a', "{ANGELH}, small but firm, stands on a dark plain on the left and holds with both hands a taut, heavy iron chain that is wound round the necks and the body of {DRAGON}, on the right, which is pressed down to the ground, bound and powerless. {NOBLOOD}. Wide view.",
   "The angel stands firm and holds the chain taut; the bound dragon strains once against the chain and sinks back. No fire comes out of any mouth. Everything stays in its place." + FR)
-P('A02b', "Close view: thick links of a heavy iron chain lie tight across big, dull, dark-red scales. {NOPEOPLE}. {NOBLOOD}. {NOWRITE}. Hard side light.")
+P('A02b', "Very close view of the scaly hide of a huge reptile, row upon row of big, overlapping, dull dark-red scales like roof slates, filling the whole picture from edge to edge; thick links of a heavy iron chain lie tight across it. {NOPEOPLE}. {NOBLOOD}. {NOWRITE}. Hard side light.")
 S('A03a', "At the edge of {ABYSS}, {ANGELH}, stands seen from the side, his arm stretched out downward; deep in the shaft the bound, dark-red dragon vanishes, already small, into the blackness. Night, cold light on the edge. Wide view.",
   "The angel stands still at the edge; the small dark-red shape sinks deeper into the blackness and is gone. No fire, no smoke." + FR)
 S('A03b', "Close view: a huge, thick, round stone lid lies over a shaft in a bare, dark plain and closes it completely; {ANGELH}, kneels on it and presses his hand on a broad seal of dark-red wax. {ONE}. {NOWRITE}: the seal is quite plain.",
@@ -104,7 +104,7 @@ S('C01a', "{EMPTY}. {NEWEARTH}. Very wide view from a height.",
 P('C01b', "{EMPTY}. A new, deep, clear blue heaven over an untouched green land with the first, tender light of morning at the horizon; not a trace of smoke or ruin. No sun disc. Very wide view.")
 S('C01c', "{JOHN_OLD}, stands on a green, flowering height, seen from the side, and looks out in wonder over a new, bright land. {ONE}. {NOHALO}. Clear morning light. Medium-wide view.",
   "He stands still, his hand on his breast, and looks out over the land. Exactly one man. Lips stay closed." + EYES + SKY + FR)
-S('C02a', "High over {NEWEARTH}, {CITY}, comes down out of an opened, golden-white morning sky, still above the ground, whole and shining. {NOPEOPLE}. Very wide view.",
+S('C02a', "In the middle of an opened, golden-white morning sky, high among the clouds and far above the ground, floats {CITY}; bright clouds are above it, beside it and under it, and deep below lies {NEWEARTH}. {NOPEOPLE}. Very wide view.",
   "The shining city sinks slowly and evenly a very little way down, whole and upright. It keeps its shape, its size and its colours." + SKY)
 P('C02b', "Close view of a young woman of about twenty-five as a bride on her wedding morning, in a white linen dress with a fine white veil over her dark hair and a narrow, plain golden headband, looking ahead full of joy. {ONE}. {NOHALO}. Soft golden light, plain background.")
 P('C03a', "{DARKV}; in it stands {THRONE}, and a broad stream of clear light goes out from it toward us. {NOPEOPLE}. Wide view.")
@@ -134,23 +134,23 @@ P('C08b', "Close view: on black, burnt ground lie a bloodless knife, a small, bl
 # ===== D: 21:9-27 the holy city
 S('D09a', "{ANGELH}, stands on the left, an empty, plain golden bowl hanging in his left hand, and beckons with his open right hand to {JOHN_OLD}, on the right, who looks up at him from a dark rock. {TWO}. Medium view.",
   "The angel holds out his open hand and speaks calmly; the old man listens with closed lips. Exactly two people." + LIPS + EYES + FR)
-S('D10a', "On the flat top of a very high, great mountain stand, small, seen from behind, {ANGELH}, and beside him {JOHN_OLD}; before them, across a wide, bright valley, {CITY}, comes down out of a golden-white sky. {TWO}. Very wide view.",
+S('D10a', "On the flat top of a very high, great mountain stand, small, seen from behind, {ANGELH}, and beside him {JOHN_OLD}; before them, high in the air above a wide, bright, green valley, among golden-white clouds, floats {CITY}. {TWO}. Very wide view.",
   "The two stand quite still with their backs to us. The shining city sinks slowly a very little way down and keeps its shape. Exactly two people." + SKY + FR)
-P('D11a', "{EMPTY}. {CITY}, close before us, filling the picture, shining from within with a clear, quiet, white-golden and pale-green light like a jewel. {NOPEOPLE}. Wide view from below.")
+P('D11a', "{EMPTY}. {CITY}. It is close before us and fills the picture, clear and glittering like a jewel; green meadows lie at its foot. {NOPEOPLE}. Wide view from below.")
 P('D11b', "Very close view of one large, clear, cut jewel of pale-green jasper, bright as crystal, with golden light in its depth. {NOPEOPLE}. {NOWRITE}. Dark background.")
 S('D12a', "One long side of the great, high wall of clear, pale-green jasper with exactly three high, plain gateways of white pearl, standing open, and before each gateway stands one of the {ANGELS}: exactly three gateways and exactly three angels. {NOWRITE}. Wide view from in front.",
   "The three angels stand quite still before the three open gateways. Exactly three angels." + HO + FR)
 S('D12b', "{ANGELH}, stands guard, seen from the front, upright and friendly, before {GATEP}. {ONE}. {NOWRITE}. Golden light behind him. Medium view.",
   "He stands quite still and looks at us calmly. Exactly one man. Lips stay closed." + EYES + FR)
-P('D13a', "{EMPTY}. {CITY}, seen from high above one corner, so that two sides of the square wall are seen, with exactly three small, white, open gates in each of the two sides. {NOPEOPLE}. Very wide view.")
+P('D13a', "{EMPTY}. {CITY}. It is seen from high above one corner, so that two sides of its square wall are seen, with exactly three small, white, open gates in each of the two sides; green meadows and a bright river round it. {NOPEOPLE}. Very wide view.")
 P('D14a', "The foot of a mighty wall of clear, pale-green jasper: under it lie broad, flat foundation layers of precious stone, one above the other like steps, each of another clear colour, blue, green, red, golden, violet. {NOPEOPLE}. {NOWRITE}. Wide view.")
 S('D15a', "{ANGELH}, stands before a high, smooth wall of clear, pale-green jasper and holds upright in his right hand {ROD}, taller than himself. {ONE}. {NOWRITE}: no marks on the rod. Medium view.",
   "He holds the golden rod upright and looks up along the wall. The rod stays straight and keeps its length. Exactly one man. Lips stay closed." + EYES + FR)
-S('D16a', "At the foot of the immense, square, golden city, tiny, {ANGELH}, lays {ROD}, along the base of the wall, seen from the side; the wall rises over him out of the picture. {ONE}. {NOWRITE}. Very wide view.",
+S('D16a', "{ANGELH}, tiny, stands on a green meadow at the foot of a very long, high, smooth wall of clear, pale-green jasper and holds {ROD}, flat against its base; high above and behind the wall rise countless shining golden glass houses, terraces and hanging green gardens. {ONE}. Exactly one rod. {NOWRITE}. Very wide view.",
   "The small figure holds the rod against the wall and stands still. The rod stays straight. Exactly one man." + FR)
-P('D16b', "{EMPTY}. {CITY}, seen from far away across a wide, green plain, exactly as wide as it is high, like one perfect, shining cube. {NOPEOPLE}. Very wide view.")
+P('D16b', "{EMPTY}. {CITY}. It is seen from far away across a wide, green, flowering plain in clear morning light, exactly as wide as it is high. {NOPEOPLE}. Very wide view.")
 P('D17a', "Close view: a strong hand from a white sleeve holds {ROD}, against the clear edge of a very thick wall of pale-green jasper. {HANDS}: exactly one hand. {NOWRITE}: no marks and no numbers.")
-P('D18a', "{EMPTY}. Close view of a city wall of clear, pale-green jasper, through which plain, high house walls of pure gold, as clear as glass, are seen shining. {NOPEOPLE}. {NOWRITE}.")
+P('D18a', "{EMPTY}. A high, smooth city wall of clear, pale-green, transparent jasper, and behind and above it rise tier over tier many plain houses, terraces and arches of pure gold as clear as glass, shining through one another, with hanging green gardens between them; clear morning light, green grass at the foot of the wall. {NOPEOPLE}. {NOWRITE}.")
 P('D19a', "Close view of exactly four broad, flat layers of polished precious stone, one above the other: pale-green jasper, deep blue sapphire, milky grey-blue chalcedony and dark green emerald. {NOPEOPLE}. {NOWRITE}. Clear light.")
 P('D20a', "Close view of exactly four broad, flat layers of polished precious stone, one above the other: red-and-white banded sardonyx, deep red carnelian, golden-yellow chrysolite and sea-green beryl. {NOPEOPLE}. {NOWRITE}. Clear light.")
 P('D20b', "Close view of exactly four broad, flat layers of polished precious stone, one above the other: honey-yellow topaz, apple-green chrysoprase, orange-red jacinth and violet amethyst. {NOPEOPLE}. {NOWRITE}. Clear light.")
@@ -165,7 +165,7 @@ S('D24a', "In clear, golden light a long line of {PEOPLEW}, in the clothes of ma
   "The people walk slowly on toward the open gate, seen from behind the whole time. No one turns round." + AIR + SKY)
 S('D24b', "Three kings of different nations, a dark-skinned king in a yellow robe, a light, red-bearded king in a blue cloak and an East Asian king in a green robe, kneel side by side at an open, bright gateway and set down their golden circlets. {THREE}. {NOWRITE}. Medium view.",
   "The three kneel still, their hands on the circlets on the ground. Exactly three men. Lips stay closed." + HO + FR)
-P('D25a', "{EMPTY}. {GATEP}, wide open in endless, clear day; soft light lies on the meadow before it, no shadow, no night. {NOPEOPLE}. Wide view.")
+P('D25a', "{EMPTY}. {GATEP}. It stands wide open in endless, clear day, seen from in front and near; the wall fills the whole background to both edges, and through the opening a bright golden street with green trees is seen. Soft light lies on the flowering meadow before it. {NOPEOPLE}. Wide view.")
 S('D26a', "Inside a bright golden street {PEOPLEW}, in the clothes of many lands, bring in what is best among them: woven cloths, fruit, a harp, a child on a father's shoulders, and are welcomed by people in white robes. {NOWRITE}. {NOHALO}. Medium-wide view.",
   "The people stand together and greet one another by the hands. Everyone stays where he stands. Lips stay closed." + FR, 'I')
 P('D27a', "Close view: one great book roll lies open on a plain white stone, shining softly golden, and before it stands {LAMB}. Exactly one lamb. {NOTANIMAL}. {NOWRITE}: the sheet is quite blank. {NOPEOPLE}.")
@@ -173,7 +173,7 @@ P('D27a', "Close view: one great book roll lies open on a plain white stone, shi
 # ===== E: 22:1-5 the river and the tree of life
 S('E01a', "{ANGELH}, points with his open hand, and {JOHN_OLD}, beside him looks in wonder at {RIVER}, which flows toward them down the middle of a golden street from a great, golden-white, formless light. {TWO}. {FORMLESS}. Wide view.",
   "The angel keeps his hand stretched out; the old man looks. The clear water flows quietly. Exactly two people. Lips stay closed." + HO + FR)
-P('E01b', "{EMPTY}. {RIVER}, springs forth at the foot of {THRONE}, and flows broad and quiet toward us. {NOPEOPLE}. Wide view.")
+P('E01b', "{EMPTY}. {RIVER}, springs forth out of one great, high, golden-white, formless brightness and flows broad and quiet toward us between green, flowering banks and high walls of clear golden glass. {FORMLESS}. No throne, no chair and no mountain is seen. {NOPEOPLE}. Wide view.")
 S('E02a', "{EMPTY}. In the middle of {STREET}, flows {RIVER}, and on its two banks stands {TREE}, on the left bank and on the right bank, their crowns meeting over the water. {NOPEOPLE}. Wide view.",
   "The clear water flows quietly; the leaves tremble a very little. Nothing falls.")
 P('E02b', "Close view of a branch of the tree of life with deep green leaves and many different ripe fruits side by side, crimson, golden, violet, pale green, amber, each kind different. {NOPEOPLE}. Clear golden light.")
