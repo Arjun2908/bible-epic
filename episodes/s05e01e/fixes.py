@@ -43,3 +43,4 @@ def mot(i, new, old=None):   # replace the motion sentence(s) of a clip
     c = next(c for c in clips if c['from'] == i); m = next(x[4] for x in S if x[0] == i); assert m in c['prompt'], i; c['prompt'] = c['prompt'].replace(m, new)
 mot('A21b', "The tools and the two rough lumps of silver lie perfectly still. Nothing moves but a faint shift of shadow at the edge of the table.")
 RETAKES = {}
+setp('B14a', "Seen from behind: in the foreground on the left {JONATHAN}, and on the right {BEARER}, stride forward side by side across a stony hilltop field. Far in front of them a scattered band of small, distant enemy soldiers in dull-red and grey tunics and brown leather corselets, all bareheaded with short dark hair, runs away over the field, all of them seen from behind. Dropped spears and round bronze shields lie on the ground between. No one wears anything on his head: no hats, no crowns, no feathers, no helmets. {NOBLOOD}. {INLAND}. Wide view.")
