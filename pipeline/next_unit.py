@@ -50,5 +50,5 @@ print(('RESUME ' if resume else 'NEW ') + json.dumps(pick, ensure_ascii=False))
 if resume: print('previous state: ' + json.dumps(state[pick['id']], ensure_ascii=False))
 if '--claim' in sys.argv:
     s = state.get(pick['id'], dict(id=pick['id'], status='claimed', claimed_at=now.isoformat(timespec='seconds'), images=0, clip_seconds=0, next_step='write episode file', notes=''))
-    s['updated_at'] = now.isoformat(timespec='seconds'); s['art_mode'] = art
+    s['updated_at'] = now.isoformat(timespec='seconds'); s['art_mode'] = art; s['claim'] = os.urandom(4).hex()      # makes every claim unique: two workers who claimed one unit in the same second wrote identical files, so git saw no conflict and both kept it (s05e06e, 25 Dec 2026)
     json.dump(s, open(os.path.join(ROOT, 'state', pick['id'] + '.json'), 'w'), indent=1); print('claimed', pick['id'])
