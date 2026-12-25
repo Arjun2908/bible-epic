@@ -70,7 +70,7 @@ S('E09b', "Close, low view of the dusty sandalled feet and the hems of four youn
   "The feet stand still on the threshold; one shifts its weight a little. Nobody steps inside. The light stays as it is painted.")
 S('E10a', "In {MEETING}: {SAPPHIRA}, lies still on the floor on her side, her eyes closed, her cream shawl over her hair, close to the sandalled feet of {PETER}, who stands with his head bowed. {TWO}. No wound, no blood. Medium view.",
   "The woman on the floor lies completely still from the first moment to the last. The man stands with his head bowed. Exactly two people.")
-S('E10b', "In a limestone slope at evening two low, square tomb openings lie side by side, each closed by one big, rough, round stone. {NOPEOPLE}. {NOWRITE}. Overcast grey light. Medium-wide view.",
+S('E10b', "In a bare limestone slope two huge, thick, rough, rounded slabs of grey stone lean upright side by side against the rock with a wide space between them; each covers the mouth of a burial cave completely like a lid. The rock around the slabs is closed and solid: no dark opening, no doorway, no lintel, no pillars. Exactly two slabs. {NOPEOPLE}. {NOWRITE}. Overcast grey light. Medium-wide view.",
   "A still life: nothing moves. The place stays deserted." + SKY)
 S('E11a', "In {HOUSER}: a gathering of believers, men and women, kneels close together with bowed heads and covered faces in deep silence. {GRAVE}. Medium-wide view.",
   "The people kneel still and breathe; nobody lifts his head." + OIL)
@@ -132,9 +132,9 @@ S('H28b', "Seen from a roof: in every lane of {JERUS} small groups of men and wo
   "The small groups stand in their places and talk with small gestures, tiny and far away." + SKY)
 S('H29a', "In {CHALL}: {PETER}, steps forward from the row of {ELEVENB}, and answers, upright, calm and fearless, one hand open. Medium view.",
   "He speaks calmly with one open hand; the men behind him stand still with closed lips." + LIPS + OIL)
-S('H30a', "{MEMORY}. In soft early light the open, square, dark doorway of a rock-cut tomb in a garden, the big, round, solid stone rolled aside, folded white linen lying inside. {NOPEOPLE}. {NOWRITE}.",
+S('H30a', "{MEMORY}. In soft early light the open, low, square, dark doorway of a rock-cut tomb in a garden, one big, round slab of solid stone, smooth and whole without any hole in it, rolled aside to the right of it, folded white linen lying inside. {NOPEOPLE}. {NOWRITE}.",
   "A still life: nothing moves. The light stays exactly as it is painted. Nobody comes.")
-S('H30b', "{MEMORY}. Close view of one rough, heavy wooden beam lying on bare, stony ground under a black midday sky; on it lie a wooden mallet and three long iron nails. {NOPEOPLE}. No blood. Exactly three nails.",
+S('H30b', "Close view of one rough, heavy wooden beam lying on bare, stony ground under a black midday sky; on it lie a wooden mallet and three long iron nails. {NOPEOPLE}. No blood. Exactly three nails.",
   "A still painting: nothing moves. The three nails and the mallet lie still. No light and no figure appears.", 'T')
 S('H31a', "High above {JERUS}, the clouds of a dark morning sky stand open and calm, golden-white light fills the space between them. {FORMLESS}. {NOPEOPLE}. Very wide view.",
   "A still painting: nothing moves. The light stays exactly as it is, empty light without rays and without any shape.", 'I')
@@ -177,7 +177,7 @@ NOTES = {
  "Tags": "T from the text, I inferred, D dramatized. Still ids: E = 5:1-11, F = 5:12-16, G = 5:17-26, H = 5:27-42, then the verse number and a letter.",
  "I": "Faces, ages and clothes of Ananias, Sapphira and Gamaliel (new sheets) are not described in the text. The high priest is not named in this chapter; he is painted as Caiaphas (4:6 names both Annas and Caiaphas). The coins are plain. The tombs of husband and wife are rock tombs closed with a stone.",
  "choices": "How Ananias and Sapphira died is not explained: they lie still, without wound or blood, and nobody touches them. Whether Peter's shadow healed is left as the text words it. No unclean spirit is pictured. The angel is seen only from behind, without wings. 'Hanging Him on a tree' is a rough beam, a mallet and three nails, no figure; 'exalted to His right hand' is open sky with formless light. Theudas and Judas the Galilean are shown as memories; that Josephus dates a Theudas differently is not discussed. The flogging is a still yard seen from behind, no blow, no bare backs, no wounds. The council are individual men of their time, some enraged, one just; no caricature.",
- "Budget": "Written lean (about one still per 13 spoken words); nothing generated yet (budget hold, see STATE.md).",
+ "Budget": "Written lean (about one still per 13 spoken words); generated from 25 Dec 2026.",
 }
 finish(ID, "Obey God Rather Than Men", "Acts 5", C, B, VO, [k + ': ' + v for k, v in NOTES.items()],
        ["Every spoken word is Scripture: Acts 5, complete.", "The imagery is artistic interpretation."],
