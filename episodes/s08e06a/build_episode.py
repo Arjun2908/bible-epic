@@ -20,7 +20,7 @@ B.update({
  "EDGE": "a bend of a stony country road outside the village, between a low field-stone wall and old olive trees, in overcast, silvery daylight under a pale grey sky; no houses",
  "EDGEBG": "Behind there are only grey-green olive trees in overcast daylight, out of focus: no houses, no people",
  "LANE": "a narrow village lane between low limestone houses in overcast daylight; no arches, no signs",
- "SLAB": "a burial cave in a face of pale limestone rock among olive trees, whose low, square entrance is completely closed by one big, thick, rough slab of grey limestone laid across it, so that no dark opening is visible at all; it is natural rock, not a building, no door, no carving, no writing",
+ "SLAB": "a face of natural pale limestone rock among olive trees, and leaning upright against it one huge, thick, rough, oval slab of grey stone, taller than a man's chest and wider than it is tall, which covers the mouth of a burial cave completely like a lid; the rock around the slab is closed and solid: no dark opening, no doorway, no lintel, no pillars and no black gap is seen anywhere",
  "OPENT": "a burial cave in a face of pale limestone rock among olive trees, with a low, square entrance that stands open and black, and a big, thick, rough slab of grey limestone leaning against the rock on its left side; it is natural rock, not a building, no carving, no writing",
  "ROCKBG": "Behind there is only a face of pale limestone rock in overcast daylight, out of focus",
  "MOURNERS": "mourning neighbours from Jerusalem, bearded Jewish men and grown women with olive-brown skin in ankle-length tunics, dresses and mantles of charcoal grey, dark brown and dull blue wool, the women with dark linen head shawls",
@@ -95,7 +95,7 @@ S('A15b', "On {JORDAN}: {JESUS}, seen from the side, has taken his plain straigh
   "He stands and speaks a few words over his shoulder, his open hand held out. He does not walk on. Exactly one man." + LIPS + MANT)
 S('A16a', "{THOMAS}, on the left, resolute and grim, grips the arm of {PHILIP}, on the right, and speaks to him and to {JOHN_Z}, who stands behind them. {THREE}: three grown, bearded men. {JBG}. {GRAVE}. Medium view.",
   "The man in moss-green speaks a few firm words, his hand on the other's arm; the two others look at him with closed lips. Exactly three men." + LIPS)
-S('A16b', "Seen from behind: {JESUS}, walks ahead on a steep, stony desert road that climbs between bare, tawny hills, and behind him follow {DISC}. All are seen from behind, all backs to us. {TASSEL}. Clear daylight, a pale blue sky. Very wide view.",
+S('A16b', "Seen from far behind and a little above, small in a wide desert land: a small company of thirteen men climbs one behind the other up a steep, stony road between bare, tawny hills. The leader, highest up and a little ahead, is a man in a cream mantle; the twelve who follow him in a loose line wear plain wool tunics and mantles of brown, green, ochre, wine-red, slate-blue and grey. All backs to us. Nobody else is on the road. {NOHALO}. Clear daylight, a pale blue sky. Very wide view.",
   "The small group walks slowly on up the road, seen from behind the whole time, all staying small." + SAME + AIR + SKY)
 # ===== 11:17-31 Bethany
 S('B17a', "{SLAB}. {NOPEOPLE}. Overcast, silvery daylight; a few withered flowers lie on the ground before the stone. Medium-wide view.",
@@ -164,9 +164,9 @@ S('B37a', "Two bearded men in dark-brown and dull-blue mantles stand apart with 
 S('B37b', "{MEMORY}. Close view: the strong brown hand of a working man, coming from a sleeve of undyed wool, spreads a little wet grey clay with two fingers over the closed eyelids of a bearded, sunburnt man with untidy black-brown hair. Only this one hand and this one face. {NOHALO}.",
   "The two fingers rest quite still on the closed eyelid; the man breathes. The eyes stay closed and the clay stays where it is. Exactly one hand and one face.")
 # ===== 11:38-44 the tomb
-S('C38a', "{SLAB}. {JESUS}, seen from behind, has come up to it and stands alone a few steps before the closed stone, his head bowed, his fists closed. {ONE}. Overcast daylight. Wide view.",
+S('C38a', "{JESUS}, seen from behind, stands alone a few steps before {SLAB}. He faces the grey slab, his head bowed, his fists closed. {ONE}. Overcast daylight. Wide view.",
   "He stands still before the stone, seen from behind the whole time; only his shoulders rise and fall. The stone does not move. Exactly one man." + MANT)
-S('C39a', "Before {SLAB}: {JESUS}, stands on the left and points with his outstretched arm at the stone; {PETER}, {JAMES_Z}, and a bearded man in a charcoal-grey tunic stand on the right beside the stone and look at him, startled. {FOUR}: four men. {TASSEL}. Medium-wide view.",
+S('C39a', "In the middle of the picture: {SLAB}. {JESUS}, stands on the left and points with his outstretched arm at the grey slab; {PETER}, {JAMES_Z}, and a bearded man in a charcoal-grey tunic stand on the right beside the stone and look at him, startled. {FOUR}: four men. {TASSEL}. Medium-wide view.",
   "The man in the cream mantle says a few firm words, his arm staying stretched out; the others do not move. The stone stays where it is. Exactly four men." + LIPS + MANT)
 S('C39b', "{MARTHA}, on the left, has stepped before {JESUS}, on the right, and lifts one hand in alarm to hold him back, her other hand holding the edge of her shawl before her mouth and nose. {TWO}. {ROCKBG}. {GRAVE}. Medium view.",
   "The woman speaks a few alarmed words behind the edge of her shawl, her lifted hand staying where it is; the man looks at her calmly with closed lips. They do not touch. Exactly two people." + SHAWL + MANT)
@@ -180,7 +180,7 @@ S('C42a', "Among the olive trees {MARTHA}, and {MARY_B}, hold each other by the 
   "All stand quite still and look to the left; one woman draws her shawl closer. Lips stay closed, no one looks at the viewer." + SAME + SHAWL)
 S('C42b', "Close view of the face of {JESUS}, his eyes lifted, speaking to his Father with trust, in even, grey daylight. {ONE}. {ROCKBG}.",
   "He speaks a few quiet words, his eyes lifted. The sky light stays the same: no ray and no beam." + LIPS + EYES + MANT)
-S('C43a', "{JESUS}, stands with his feet set firmly apart, in side view, and calls with a loud voice toward the left, his mouth open, one arm stretched out in command toward the black, low, square opening in the pale rock on the left. {ONE}. Medium-wide view.",
+S('C43a', "{JESUS}, stands with his feet set firmly apart, in side view, and calls with a loud voice toward the left, his mouth open, one arm stretched out in command toward the black, low, square opening in the pale rock on the left. {ONE}. It is full, overcast, silvery daylight under a pale, light-grey sky, with olive trees behind him. Medium-wide view.",
   "He calls out one short, loud call, his arm staying stretched out toward the opening, and then stands still. The opening stays black and empty. Exactly one man." + MANT)
 S('C43b', "Close, straight view into the low, square, black opening of a rock tomb, with rough edges of pale limestone; far inside, deep in the darkness, something pale can only just be guessed at. {NOPEOPLE}. No writing.",
   "Nothing moves; the darkness stays dark and the faint paleness stays deep inside, as it is painted. Nothing comes out.")

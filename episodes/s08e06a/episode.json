@@ -100,7 +100,7 @@
   "EDGE": "a bend of a stony country road outside the village, between a low field-stone wall and old olive trees, in overcast, silvery daylight under a pale grey sky; no houses",
   "EDGEBG": "Behind there are only grey-green olive trees in overcast daylight, out of focus: no houses, no people",
   "LANE": "a narrow village lane between low limestone houses in overcast daylight; no arches, no signs",
-  "SLAB": "a burial cave in a face of pale limestone rock among olive trees, whose low, square entrance is completely closed by one big, thick, rough slab of grey limestone laid across it, so that no dark opening is visible at all; it is natural rock, not a building, no door, no carving, no writing",
+  "SLAB": "a face of natural pale limestone rock among olive trees, and leaning upright against it one huge, thick, rough, oval slab of grey stone, taller than a man's chest and wider than it is tall, which covers the mouth of a burial cave completely like a lid; the rock around the slab is closed and solid: no dark opening, no doorway, no lintel, no pillars and no black gap is seen anywhere",
   "OPENT": "a burial cave in a face of pale limestone rock among olive trees, with a low, square entrance that stands open and black, and a big, thick, rough slab of grey limestone leaning against the rock on its left side; it is natural rock, not a building, no carving, no writing",
   "ROCKBG": "Behind there is only a face of pale limestone rock in overcast daylight, out of focus",
   "MOURNERS": "mourning neighbours from Jerusalem, bearded Jewish men and grown women with olive-brown skin in ankle-length tunics, dresses and mantles of charcoal grey, dark brown and dull blue wool, the women with dark linen head shawls",
@@ -1374,10 +1374,8 @@
   {
    "id": "A16b",
    "tag": "T",
-   "refs": [
-    "JESUS"
-   ],
-   "prompt": "Seen from behind: {JESUS}, walks ahead on a steep, stony desert road that climbs between bare, tawny hills, and behind him follow {DISC}. All are seen from behind, all backs to us. {TASSEL}. Clear daylight, a pale blue sky. Very wide view. {NOHALO}."
+   "refs": [],
+   "prompt": "Seen from far behind and a little above, small in a wide desert land: a small company of thirteen men climbs one behind the other up a steep, stony road between bare, tawny hills. The leader, highest up and a little ahead, is a man in a cream mantle; the twelve who follow him in a loose line wear plain wool tunics and mantles of brown, green, ochre, wine-red, slate-blue and grey. All backs to us. Nobody else is on the road. {NOHALO}. Clear daylight, a pale blue sky. Very wide view."
   },
   {
    "id": "B17a",
@@ -1632,7 +1630,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "{SLAB}. {JESUS}, seen from behind, has come up to it and stands alone a few steps before the closed stone, his head bowed, his fists closed. {ONE}. Overcast daylight. Wide view. {NOHALO}."
+   "prompt": "{JESUS}, seen from behind, stands alone a few steps before {SLAB}. He faces the grey slab, his head bowed, his fists closed. {ONE}. Overcast daylight. Wide view. {NOHALO}."
   },
   {
    "id": "C39a",
@@ -1642,7 +1640,7 @@
     "PETER",
     "JAMES_Z"
    ],
-   "prompt": "Before {SLAB}: {JESUS}, stands on the left and points with his outstretched arm at the stone; {PETER}, {JAMES_Z}, and a bearded man in a charcoal-grey tunic stand on the right beside the stone and look at him, startled. {FOUR}: four men. {TASSEL}. Medium-wide view. {NOHALO}."
+   "prompt": "In the middle of the picture: {SLAB}. {JESUS}, stands on the left and points with his outstretched arm at the grey slab; {PETER}, {JAMES_Z}, and a bearded man in a charcoal-grey tunic stand on the right beside the stone and look at him, startled. {FOUR}: four men. {TASSEL}. Medium-wide view. {NOHALO}."
   },
   {
    "id": "C39b",
@@ -1702,7 +1700,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "{JESUS}, stands with his feet set firmly apart, in side view, and calls with a loud voice toward the left, his mouth open, one arm stretched out in command toward the black, low, square opening in the pale rock on the left. {ONE}. Medium-wide view. {NOHALO}."
+   "prompt": "{JESUS}, stands with his feet set firmly apart, in side view, and calls with a loud voice toward the left, his mouth open, one arm stretched out in command toward the black, low, square opening in the pale rock on the left. {ONE}. It is full, overcast, silvery daylight under a pale, light-grey sky, with olive trees behind him. Medium-wide view. {NOHALO}."
   },
   {
    "id": "C43b",
@@ -2365,6 +2363,57 @@
  ],
  "shots": [],
  "selects": {
+  "A01a": 3,
+  "A02a": 1,
+  "A02b": 2,
+  "A03b": 1,
+  "A04a": 3,
+  "A04c": 2,
+  "A06a": 1,
+  "A07a": 1,
+  "A08a": 2,
+  "A08b": 3,
+  "A09a": 2,
+  "A09b": 2,
+  "A10a": 2,
+  "A11a": 2,
+  "A12a": 1,
+  "A13b": 1,
+  "A14a": 1,
+  "A15b": 1,
+  "A16a": 1,
+  "B18a": 1,
+  "B19a": 1,
+  "B23a": 1,
+  "B24b": 3,
+  "B25b": 3,
+  "B26a": 1,
+  "B30a": 2,
+  "B31a": 1,
+  "B31b": 1,
+  "B33a": 2,
+  "B33b": 1,
+  "B35a": 1,
+  "B35b": 1,
+  "B36a": 3,
+  "B37a": 1,
+  "B37b": 3,
+  "C41a": 1,
+  "C41b": 3,
+  "C42b": 2,
+  "C43b": 2,
+  "C44a": 3,
+  "C44b": 1,
+  "C45a": 1,
+  "C46a": 2,
+  "C46b": 1,
+  "C47b": 2,
+  "C48a": 2,
+  "C48b": 1,
+  "C50b": 2,
+  "C52a": 1,
+  "C52b": 2,
+  "C53b": 1,
   "REF-LAZARUS": 3,
   "REF-CAIAPHAS": 3
  },
