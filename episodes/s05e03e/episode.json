@@ -1170,14 +1170,14 @@
    "verses": "10:4",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of {HALFBEARD}, held still, his eyes shut in shame, while a hand beside his face draws back a small bronze razor. Exactly one face in the picture. {NOBLOOD}. {AHALLBG}."
+   "prompt": "Close view, exactly from the front, of the face of an Israelite man of about fifty with thick dark hair on his whole head, his eyes shut in shame. His beard is cut in two exactly down the middle: on the left side of the picture his cheek, jaw and half of his chin and upper lip are completely bare, smooth, shaved skin; on the right side of the picture he still has his full, thick, dark beard. Half a beard, half a bare face: this is the most important thing in the picture. {ONE}. {NOBLOOD}. {AHALLBG}."
   },
   {
    "id": "B04c",
    "verses": "10:4",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of a stone floor on which lie a big tuft of cut dark beard hair and long, cut-off lengths of fine blue and cream robe cloth, a bronze shears beside them. {NOPEOPLE}. {NOBLOOD}."
+   "prompt": "Close view of a stone floor on which lie a big tuft of cut dark beard hair and long, cut-off lengths of fine blue and cream robe cloth, and beside them one small plain bronze knife with a wooden handle. {NOPEOPLE}. {NOBLOOD}. No scissors."
   },
   {
    "id": "B04d",
@@ -1200,7 +1200,7 @@
    "verses": "10:5",
    "tag": "T",
    "refs": [],
-   "prompt": "On a dusty road two messengers of the king hold out clean folded robes to {HALFBEARD}, and one more man with a half-shaved beard, both wrapped to the neck in grey blankets, who hide their chins with their hands in shame. Exactly four people. {OPENBG}. Medium view."
+   "prompt": "On a dusty road two messengers of the king, bearded men in short belted brown tunics, hold out clean folded blue robes to two ashamed men who sit on stones wrapped from neck to feet in rough grey blankets and have drawn the blanket up over the lower half of their faces, so that only their eyes and their thick dark hair are seen and no beard at all. Exactly four people. {OPENBG}. Medium view."
   },
   {
    "id": "B05c",
@@ -1401,10 +1401,8 @@
    "id": "B14c",
    "verses": "10:14",
    "tag": "T",
-   "refs": [
-    "JOAB"
-   ],
-   "prompt": "{JOAB}, rides a mule at the head of tired soldiers up a road toward {CITY}, in evening light. Medium wide view."
+   "refs": [],
+   "prompt": "Seen from behind, tired Israelite soldiers with spears on their shoulders walk up a road toward {CITY}, in evening light, and at their head, furthest up the road, a man in a dark slate-grey tunic rides a grey mule. All of them have their backs to us and go toward the city. Wide view."
   },
   {
    "id": "B15a",
@@ -1790,7 +1788,7 @@
    "id": "V-B04b",
    "from": "B04b",
    "duration": 6,
-   "prompt": "Animate this painting. The hand with the razor draws back out of the picture; the man keeps his eyes shut and breathes heavily. His beard stays exactly as it is. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He keeps his eyes shut and breathes heavily; his head sinks a very little. The bare half of his face stays bare and the bearded half stays bearded, exactly as painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B04c",
@@ -1814,7 +1812,7 @@
    "id": "V-B05b",
    "from": "B05b",
    "duration": 6,
-   "prompt": "Animate this painting. The messengers hold out the robes; one of the ashamed men takes his with a bowed head and keeps his hand before his chin. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The messengers hold out the folded robes; one of the seated men slowly bows his head. They keep the blankets over the lower half of their faces the whole time. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B05c",
@@ -1964,7 +1962,7 @@
    "id": "V-B14c",
    "from": "B14c",
    "duration": 6,
-   "prompt": "Animate this painting. The mule walks slowly on toward the city in the direction it already faces, the men behind it. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. They walk slowly on up the road, away from us, toward the city. No one turns round. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B15a",
@@ -2052,7 +2050,62 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-MEPHIBOSHETH": 1,
+  "REF-ZIBA": 1,
+  "REF-HANUN": 1,
+  "REF-SHOBACH": 1,
+  "A01b": 2,
+  "A03c": 3,
+  "A03d": 3,
+  "A04b": 2,
+  "A05a": 3,
+  "A07b": 3,
+  "A07c": 1,
+  "A10a": 2,
+  "A10b": 3,
+  "A13a": 1,
+  "A13c": 1,
+  "B01a": 1,
+  "B02b": 2,
+  "B02c": 1,
+  "B02d": 2,
+  "B03b": 2,
+  "B03c": 3,
+  "B04a": 2,
+  "B04d": 1,
+  "B05c": 2,
+  "B05d": 1,
+  "B06b": 2,
+  "B06c": 3,
+  "B06d": 3,
+  "B07b": 3,
+  "B08a": 2,
+  "B08b": 3,
+  "B09a": 3,
+  "B09b": 2,
+  "B09c": 1,
+  "B10a": 1,
+  "B10b": 3,
+  "B11a": 2,
+  "B11b": 3,
+  "B12a": 1,
+  "B12b": 3,
+  "B12c": 1,
+  "B13a": 3,
+  "B13b": 1,
+  "B14a": 1,
+  "B14b": 1,
+  "B15a": 2,
+  "B16a": 1,
+  "B16b": 1,
+  "B17b": 3,
+  "B17c": 2,
+  "B18b": 2,
+  "B18c": 3,
+  "B18d": 3,
+  "B19b": 2
+ },
  "cues": {},
  "card_title": "Kindness for Jonathan’s Sake",
  "card_notes": [
