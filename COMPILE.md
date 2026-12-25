@@ -19,6 +19,7 @@ The xAI credits are used up and Arjun adds no more money. **No picture and no cl
 Most pictures exist. Its `next_step` in `state/` says which are missing.
 - Put the missing ids into `skip` in `layout.json` and cover their words with neighbouring pictures of the same moment (`again`), or borrow a picture from another sequence (`reuse`, `layreuse.sh`).
 - A picture may only stand where it is TRUE: right person, right number, right place, nothing that contradicts the verse. Never show an unnamed face where the viewer will take him for a named person who looks different elsewhere. A landscape, a scroll, hands, a crowd from behind, a city, an army, a sky is the safe choice.
+- A missing picture of a NAMED person (Ahab, Zedekiah, Jeremiah, Daniel ...): cut his portrait out of his committed character sheet with `python pipeline/portrait.py refs/REF-X.jpg episodes/<id>/art/A29a.jpg wide` (or `box ...`, see its head), look at it, and name it under `reuse` in `episode.json` as `{"id": "R29a", "tag": "I", "file": "episodes/<id>/art/A29a.jpg", "note": "..."}` with an id of your own that your `layout.json` places (`beat_of` or `again`). The same `file` entry takes maps and text cards drawn in code. Use a portrait where the person speaks or is spoken about, not for an action.
 - No picture longer than 6 seconds without a new camera move, none longer than 10.
 - Missing clips are no fault: the painting with a camera move stands in.
 - Delete nothing from the releases.

@@ -3,17 +3,20 @@
 usage: reuse.py EPISODE.json [--units s01e01a,... | --no-fetch]   (needs gh; copies files, generates nothing, costs nothing; --no-fetch only writes the merged episode.json, enough for laying shots)
 Writes out/<id>/stills/<reuse id>_t1.jpg and out/<id>/clips/V-<reuse id>.mp4, and out/<id>/episode.json: the episode with an ordinary still and clip entry for every borrowed picture.
 Lay the shots in that copy (or copy the shots back) and give it to gate.py, mix.py and assemble.py. Never give it to generate.py."""
-import sys, os, json, subprocess, zipfile, tempfile
+import sys, os, json, shutil, subprocess, zipfile, tempfile
 REPO = 'Arjun2908/bible-epic'
 def gh(*a): return subprocess.run(['gh', 'api', *a], check=True, capture_output=True).stdout
 def main():
     path = sys.argv[1]; ep = json.load(open(path, encoding='utf-8')); root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(path))))
     only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 and sys.argv[2] == '--units' else None
     out = os.path.join(root, 'out', ep['id']); os.makedirs(out + '/stills', exist_ok=True); os.makedirs(out + '/clips', exist_ok=True); missing = []
-    for unit in dict.fromkeys(r['unit'] for r in ep.get('reuse', [])) if '--no-fetch' not in sys.argv else []:
+    for r in ep.get('reuse', []):                                  # a picture that lies in the repo (a crop of a character sheet, a map, a text card): {"id", "tag", "file": "episodes/<id>/art/X.jpg", "note"}
+        if r.get('file'): shutil.copy(os.path.join(root, r['file']), f"{out}/stills/{r['id']}_t1.jpg")
+    lent = [r for r in ep.get('reuse', []) if not r.get('file')]
+    for unit in dict.fromkeys(r['unit'] for r in lent) if '--no-fetch' not in sys.argv else []:
         if only and unit not in only: continue
         want = {}
-        for r in ep['reuse']:
+        for r in lent:
             if r['unit'] != unit: continue
             want.setdefault(f"stills/{r['still']}_t{r['take']}.jpg", []).append(f"{out}/stills/{r['id']}_t1.jpg")      # a list: one picture may be borrowed twice
             if r['clip']: want.setdefault(f"clips/{r['clip']}.mp4", []).append(f"{out}/clips/V-{r['id']}.mp4")
@@ -35,8 +38,8 @@ def main():
                             for x in want.pop(n): open(x, 'wb').write(data)
         missing += [f'{unit}: {k}' for k in want]; print(unit, 'done', flush=True)
     for r in ep.get('reuse', []):
-        ep['stills'].append({'id': r['id'], 'tag': r['tag'], 'refs': [], 'prompt': f"(borrowed from {r['unit']} {r['still']})"}); ep['selects'][r['id']] = 1
-        if r['clip']:
+        ep['stills'].append({'id': r['id'], 'tag': r['tag'], 'refs': [], 'prompt': f"(from the repo: {r['file']}) {r.get('note', '')}" if r.get('file') else f"(borrowed from {r['unit']} {r['still']})"}); ep['selects'][r['id']] = 1
+        if r.get('clip'):
             src = json.load(open(os.path.join(root, 'episodes', r['unit'], 'episode.json'), encoding='utf-8')); cut = next((c.get('cut') for c in src['clips'] if c['id'] == r['clip']), None)
             ep['clips'].append({'id': 'V-' + r['id'], 'from': r['id'], 'duration': 6, 'prompt': f"(borrowed from {r['unit']} {r['clip']})", **({'cut': cut} if cut else {})})   # only the good seconds of a borrowed clip
     json.dump(ep, open(out + '/episode.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
