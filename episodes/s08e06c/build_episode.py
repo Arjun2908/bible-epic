@@ -71,7 +71,7 @@ P('B33b', "{EMPTY}. {VINEYARD}, and in the foreground a square winepress cut int
 S('B33c', "At the gate of {VINEYARD}: {OWNERV}, with a travelling staff in his hand, takes leave of three {TENANTS}, who stand on the right and nod. {FOUR}: four men. {DAY}. Medium-wide view.",
   "The old man speaks a few friendly words; the three others nod. Everyone stays where he stands. Exactly four men." + LIPS + SKY)
 S('B34a', "Harvest time: three servants, bearded men in knee-length tunics of cream-grey wool with empty baskets on their arms, come on foot along the wall of {VINEYARD}, where heavy dark-purple grapes hang on the vines. {THREE}: three men. Golden autumn light, pale blue sky. Medium-wide view.",
-  "The three men walk two slow steps in the direction they already face and stay the same size. Exactly three men." + AIR + SKY)
+  "The three men walk slowly on in the direction they already face with their baskets on their arms. Exactly three men. The grapes hang still." + AIR + SKY)
 S('B35a', "Two {TENANTS}, with hard faces hold {SERVANTV}, by both arms among the vines; his basket has fallen to the ground and he looks at them in fear. {THREE}: three men. {NOSHOW}. {VINEBG}. Medium view.",
   "The two men hold him fast by the arms; he breathes hard and looks from one to the other. No one strikes. Exactly three men. Mouths stay closed.")
 S('B36a', "A larger group of eight servants in plain cream-grey tunics stands on the road outside the closed wooden gate of a vineyard wall; on the wall above them stand four {TENANTS}, dark against the sky, with folded arms, looking down. {NOSHOW}. A heavy, grey sky. Wide view.",
@@ -100,7 +100,7 @@ P('B44a', "Close view: the corner of a wall with one huge, unbroken pale limesto
 S('B45a', "Close view of two of {LEADERS}: they look at each other in anger and sudden understanding; one lays his hand on his own breast. {TWO}. {COURTBG}.",
   "The two men look at each other; one slowly closes the hand on his breast. Mouths stay closed. Exactly two men.")
 S('B46a', "On the right, at the edge of {COURTB}, three {LEADERS}, have stopped and hold one another back; between them and {JESUS}, who stands far on the left, stands a dense, attentive {CROWD}, like a wall. {TASSEL}. {DAY}. Wide view.",
-  "The three men at the edge stand still and look across the people. Everyone keeps the posture and the place he is painted with." + MANT + SKY)
+  "The three men in front stand still and look across the people; one tightens his hold on the other's sleeve. The crowd and the tiny man far away are a still painting." + SKY)
 
 # ===== C: Matthew 22:15-22 the tax for Caesar
 S('C15a', "At night five {PHARISEES}, sit close together round a low table and plan in whispers; one of them raises a finger. Exactly five men. {INDOOR}. Medium view.",
@@ -156,7 +156,7 @@ S('F03a', "Close view of {JESUS}, warning the people, serious, one finger of his
 S('F04a', "Two poor labourers, bent low, walk under huge tied bundles on their backs, while beside the path one of the {PHARISEES}, stands upright with his hands hidden in his sleeves and looks on. {THREE}: three men. A stony road under a hot, pale sky. Medium-wide view.",
   "The two bent men take one slow, heavy step in the direction they already face; the standing man does not move at all. Exactly three men." + AIR + SKY, 'I')
 S('F05a', "Close view of a dignified, bearded Jewish man of about fifty at prayer in a street, a rather large, plain black leather box tied with a black strap on his forehead, very long white tassels hanging from the corners of his dark-blue mantle, which he spreads with one hand while his eyes glance sideways. {ONE}. A plain pale stone wall behind. {NOWRITE}.",
-  "He holds out the tasselled corner of his mantle and glances slowly to one side. The box on his forehead stays as it is painted. His lips stay closed. Exactly one man.")
+  "He holds the edge of his mantle with one hand and glances slowly to one side. The box on his forehead stays as it is painted. His lips stay closed. Exactly one man.")
 S('F06a', "At an evening banquet guests recline on cushions round a low table with bread and bowls; one of the {PHARISEES}, takes the highest cushion in the middle, while an old man in plain grey makes room for him. Warm lamplight, {INDOOR}. Medium-wide view.",
   "The man in the middle settles on his cushion and nods; the guests look at him. Everyone stays reclining. The small flame stays small.", 'I')
 S('F07a', "In a market street of pale stone two plain townsmen bow low with a hand on the breast before one of the {PHARISEES}, who receives the greeting with a satisfied face and closed lips. {THREE}: three men. No stalls, {NOWRITE}. {DAY}. Medium view.",
