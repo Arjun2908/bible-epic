@@ -3,7 +3,7 @@
 import sys; sys.path.insert(0, 'pipeline')
 import author; from author import *
 ID = 's06e03f'; d = L('s06e03d'); c = L('s06e03c'); m = L('s03e02c'); bl = L('s03e05e'); a0 = L('s02e02a')
-C = {'ISAIAH': c['characters']['ISAIAH'], 'HEZEKIAH': c['characters']['HEZEKIAH'], **{k: m['characters'][k] for k in ['MOSES', 'AARON', 'MIRIAM']}, 'BALAAM': bl['characters']['BALAAM'], 'BALAK': bl['characters']['BALAK'], 'ABRAHAM': next(v for k, v in L('s02e02b')['characters'].items() if v['ref'] == 'refs/REF-ABRAHAM.jpg')}
+C = {'ISAIAH': c['characters']['ISAIAH'], 'HEZEKIAH': L('s06e03b')['characters']['HEZEKIAH'], **{k: m['characters'][k] for k in ['MOSES', 'AARON', 'MIRIAM']}, 'BALAAM': bl['characters']['BALAAM'], 'BALAK': bl['characters']['BALAK'], 'ABRAHAM': next(v for k, v in L('s02e02b')['characters'].items() if v['ref'] == 'refs/REF-ABRAHAM.jpg')}
 C['MICAH'] = {"name": "the prophet Micah of Moresheth", "ref": "refs/REF-MICAH-PROPHET.jpg", "voice": "am_fenrir -1", "desc": "the prophet Micah of Moresheth, a short, stocky, strong countryman of about fifty with sun-browned olive skin, a round, broad, furrowed face with a flat, wide nose, blazing amber-brown eyes under bristling reddish-grey brows, a bald crown with a ring of short, curly, reddish-grey hair and a short, bristly, reddish-grey beard, wearing a calf-length tunic of coarse ochre-brown wool, a sheepskin waistcoat with the fleece inside, a rope belt and heavy leather sandals"}
 B = {k: d['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOHALO', 'FORMLESS', 'NOPEOPLE', 'NOWRITE', 'SHEETBG', 'GRAVE', 'NOBLOOD', 'EMPTY', 'JERU', 'JUD', 'HILLB', 'WALLB', 'RULERS', 'NATIONS', 'PROMISE']}
 B.update({
