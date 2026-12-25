@@ -101,7 +101,7 @@ P('B20a', "Seen from above: {STANDS}; high over each of the seven flames shines 
 
 # ===== C: 2:1-11 Ephesus and Smyrna
 S('C01a', "{JESUS_R}, seen from the side, walks slowly among {STANDS}, his hand near one of the flames as if to guard it. {ONE}. {DARKV}. Medium-wide view.",
-  "He takes one slow, quiet step in the direction he already faces." + GL + LS + " Exactly one man." + FR)
+  "He pauses in his walk and stands still, his hand staying near the flame. He never passes a lampstand." + GL + LS + " Exactly one man." + FR)
 P('C01b', "{EMPTY}. Ephesus, a great harbour city of white and cream-coloured houses with tiled roofs between two green hills at the end of a calm, blue bay, in evening light. {CITYR}. Very wide view.")
 S('C02a', "In {HOUSEA}: four serious believers, two men and two women of about fifty with tired, faithful faces, sit round a table and question a smooth, smiling, well-dressed stranger, who stands before them and lowers his eyes. Exactly five people. Medium view.",
   "The oldest man asks a quiet question; the stranger stands with lowered eyes. Exactly five people." + LIPS + FR)
