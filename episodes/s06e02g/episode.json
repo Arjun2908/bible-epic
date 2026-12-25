@@ -1,0 +1,1761 @@
+{
+ "id": "s06e02g",
+ "title": "Should I Not Care About Nineveh?",
+ "passage": "Jonah 1-4",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. The eastern Mediterranean and Assyria in the eighth century BC: where people are described they are people of that time and land, fully dressed in simple garments of linen or wool; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "JONAH": {
+   "name": "Jonah",
+   "ref": "refs/REF-JONAH.jpg",
+   "voice": "am_liam -1",
+   "desc": "Jonah son of Amittai, a tall, bony Israelite man of about fifty with sun-browned olive skin, a long, sharp, stubborn face with a high, furrowed forehead, bushy eyebrows, a big hooked nose and narrow dark-brown eyes, a bald crown with a ring of unruly, wiry grey-black hair and a long, thin, pointed grey-black beard, wearing a knee-length tunic of rust-red wool with a rope belt, a cream mantle with broad dark-grey stripes, and leather sandals"
+  },
+  "JONAH_W": {
+   "name": "Jonah after the sea",
+   "ref": "refs/REF-JONAH-AFTER-FISH.jpg",
+   "voice": "am_liam -1",
+   "desc": "Jonah son of Amittai, a tall, bony Israelite man of about fifty with sun-browned olive skin, a long, sharp, stubborn face with a high, furrowed forehead, bushy eyebrows, a big hooked nose and narrow dark-brown eyes, a bald crown with a ring of unruly, wiry grey-black hair and a long, thin, pointed grey-black beard, all bleached paler by salt, wearing only a knee-length tunic of faded, torn, salt-stained rust-red wool with a rope belt, without a mantle, barefoot"
+  },
+  "CAPT": {
+   "name": "the captain of the ship",
+   "ref": "refs/REF-CAPTAIN-JOPPA.jpg",
+   "voice": "bm_fable -1",
+   "desc": "the captain of the ship, a broad, thick-necked Phoenician seaman of about fifty-five with leathery, sea-tanned skin, a square face with a flat nose and pale-grey eyes, short, curled iron-grey hair and a short, square iron-grey beard, a bronze ring in one ear, wearing a knee-length dark-blue wool tunic with a wide leather belt and a rolled dark-red cloth band round his head"
+  },
+  "KINGN": {
+   "name": "the king of Nineveh",
+   "ref": "refs/REF-KING-NINEVEH.jpg",
+   "voice": "bm_lewis -1",
+   "desc": "the king of Nineveh, a powerful, tall Assyrian man of about forty-five with light-brown skin, a heavy, commanding face with a strong curved nose and large, dark eyes, long black hair in rows of tight curls to his shoulders and a very long, square-cut black beard in rows of tight curls, wearing a tall, cone-shaped white felt cap with a gold band, and an ankle-length robe of deep crimson wool with long golden fringes wound slantwise round his body, and gold arm rings"
+  },
+  "SHIPT": {
+   "name": "the ship bound for Tarshish",
+   "ref": "refs/REF-SHIP-TARSHISH.jpg",
+   "voice": "",
+   "desc": "a round-bellied wooden Phoenician trading ship of about twenty paces, its hull of dark-brown planks, bow and stern both curving high up and both quite plain, one mast in the middle with one square, plain, ochre-brown sail, a low railing of woven branches along the deck, five plain oars on each side and one long steering oar at the stern; no figurehead, no eyes painted on the hull, no flags"
+  },
+  "FISH": {
+   "name": "the great fish",
+   "ref": "refs/REF-GREAT-FISH.jpg",
+   "voice": "",
+   "desc": "the great fish, an immense, ancient-looking fish many times longer than a ship, with a broad, blunt head, a huge, wide mouth without visible teeth, small, calm, dark eyes, thick, dull bronze-green and slate-grey scales as big as shields, ragged fins and a broad, upright tail fin; it is a scaly fish, not a whale, not a shark"
+  },
+  "TEMPLE_P": {
+   "name": "the temple of Solomon with its two bronze pillars",
+   "ref": "refs/REF-TEMPLE-PILLARS.jpg",
+   "voice": "",
+   "desc": "the temple that Solomon built: one tall, long, rectangular, flat-roofed house of smooth, finely dressed, pale golden limestone blocks, three times as long as it is wide; at its narrow front a high, deep, plain, square open porch as wide as the house, and behind it a tall double door overlaid with gold; just in front of the porch stand exactly two gigantic, round, smooth, free-standing pillars of shining bronze, one to the left and one to the right of the doorway, three quarters as high as the house and carrying nothing, each ending in a wide bronze capital in the shape of an open lily; along its two long sides and its back a lower annex of three low storeys of small chambers, half as high as the house; above the annex one row of narrow, high windows; no other pillars or columns, no gable, no arches, no dome, no towers"
+  }
+ },
+ "blocks": {
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "NOPEOPLE": "No people and no human figures anywhere, not even small or far away",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "GRAVE": "Every face is serious, every mouth is closed, nobody smiles",
+  "NOWRITE": "No writing, no letters, no signs and no pictures on anything",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "NOGORE": "No blood, no wounds and no dead bodies anywhere",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "HILLG": "Behind there are only green Galilean hills with olive trees, out of focus: no buildings",
+  "JOPPA": "the small harbour of Joppa: a plain stone quay below a rocky hill with low, flat-roofed houses of pale stone; no towers, no domes, no arches",
+  "STORM": "a black, torn storm sky and huge, dark grey-green waves with white crests and flying spray",
+  "DECKJ": "the wet, sloping timber deck of a wooden ship with a low railing of woven branches and thick, plain ropes; no cabin, no wheel, no iron",
+  "HOLDJ": "the low, dark hold under the deck, between heavy curved ribs of the hull, sacks and big clay jars, lit by one weak clay oil lamp",
+  "SAIL": "Phoenician sailors, lean, sea-tanned men with short, dark beards in soaked, knee-length tunics of brown, grey, ochre and dull green wool, barefoot, some with cloth bands round their heads",
+  "CALM": "a completely calm sea, smooth as a mirror, under clearing clouds with a wide, soft, golden evening light",
+  "DEEP": "deep under the sea, in dim blue-green water that grows black below",
+  "BELLY": "inside the belly of the great fish: a low, wet, dark cavern of soft, ribbed, dark-red walls that shine faintly, with dark water on its floor and long strands of seaweed; there is no opening",
+  "NINEVEH": "Nineveh: an immense Assyrian city on a wide, brown plain beside the river Tigris, ring upon ring of high tawny mud-brick walls with stepped battlements and square towers, a sea of flat roofs behind them; no domes, no pointed roofs, no minarets, no pyramids",
+  "NSTREET": "a broad street of Nineveh between high, plain, tawny mud-brick walls and flat-roofed houses; no arches, no domes, no statues, no writing",
+  "NINEV": "people of Nineveh: men with light-brown skin, curled black hair and curled black beards in ankle-length fringed robes of blue, crimson, ochre and white wool, and women in long, fringed, long-sleeved dresses with shawls over their hair",
+  "SACKN": "people of Nineveh, men with curled black beards and women with loose hair, all in rough, shapeless, dark-brown sackcloth, barefoot",
+  "NOBLES": "nobles of Nineveh, Assyrian men with curled black beards in ankle-length fringed robes of dark blue and ochre wool",
+  "SHELTER": "a small, rough shelter of a few crooked poles and dry branches on a bare, stony rise",
+  "PLANT": "a strong green climbing plant with leaves as broad as a shield on thick, juicy green stems",
+  "EASTBG": "Behind there is only the bare, brown, stony plain, out of focus: no city, no buildings"
+ },
+ "voices": {
+  "G": "bm_george -2",
+  "JO": "am_liam -1",
+  "CA": "bm_fable -1",
+  "SA": "am_echo",
+  "KI": "bm_lewis -1"
+ },
+ "beats": [
+  {
+   "id": "bjon1_01",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the word of the LORD came to Jonah son of Amittai, saying,"
+    }
+   ]
+  },
+  {
+   "id": "bjon1_02",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Get up! Go to the great city of Nineveh and preach against it, because its wickedness has come up before Me."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_03",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jonah, however, got up to flee to Tarshish, away from the presence of the LORD. He went down to Joppa and found a ship bound for Tarshish. So he paid the fare and went aboard to sail for Tarshish, away from the presence of the LORD."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_04",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD hurled a great wind upon the sea, and such a violent storm arose that the ship was in danger of breaking apart."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_05",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The sailors were afraid, and each cried out to his own god. And they threw the ship’s cargo into the sea to lighten the load. But Jonah had gone down to the lowest part of the vessel, where he lay down and fell into a deep sleep."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_06",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The captain approached him and said,"
+    },
+    {
+     "sp": "CA",
+     "text": "How can you sleep? Get up and call upon your God. Perhaps this God will consider us, so that we may not perish."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_07",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SA",
+     "text": "Come!"
+    },
+    {
+     "sp": "N",
+     "text": "said the sailors to one another."
+    },
+    {
+     "sp": "SA",
+     "text": "Let us cast lots to find out who is responsible for this calamity that is upon us."
+    },
+    {
+     "sp": "N",
+     "text": "So they cast lots, and the lot fell on Jonah."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_08",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SA",
+     "text": "Tell us now,"
+    },
+    {
+     "sp": "N",
+     "text": "they demanded,"
+    },
+    {
+     "sp": "SA",
+     "text": "who is to blame for this calamity that is upon us? What is your occupation, and where have you come from? What is your country, and who are your people?"
+    }
+   ]
+  },
+  {
+   "id": "bjon1_09",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "I am a Hebrew,"
+    },
+    {
+     "sp": "N",
+     "text": "replied Jonah."
+    },
+    {
+     "sp": "JO",
+     "text": "I worship the LORD, the God of the heavens, who made the sea and the dry land."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_10",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the men were even more afraid and said to him,"
+    },
+    {
+     "sp": "SA",
+     "text": "What have you done?"
+    },
+    {
+     "sp": "N",
+     "text": "The men knew that he was fleeing from the presence of the LORD, because he had told them."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_11",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the sea was growing worse and worse, so they said to Jonah,"
+    },
+    {
+     "sp": "SA",
+     "text": "What must we do to you to calm this sea for us?"
+    }
+   ]
+  },
+  {
+   "id": "bjon1_12",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Pick me up,"
+    },
+    {
+     "sp": "N",
+     "text": "he answered,"
+    },
+    {
+     "sp": "JO",
+     "text": "and cast me into the sea, so it may quiet down for you. For I know that I am to blame for this violent storm that has come upon you."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_13",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Nevertheless, the men rowed hard to get back to dry land, but they could not, for the sea was raging against them more and more."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_14",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they cried out to the LORD:"
+    },
+    {
+     "sp": "SA",
+     "text": "Please, O LORD, do not let us perish on account of this man’s life! Do not charge us with innocent blood! For You, O LORD, have done as You pleased."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_15",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then they picked up Jonah and cast him into the sea, and the raging sea grew calm."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_16",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the men feared the LORD greatly, and they offered a sacrifice to the LORD and made vows to Him."
+    }
+   ]
+  },
+  {
+   "id": "bjon1_17",
+   "ref": {
+    "book": "JON",
+    "ch": 1,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the LORD had appointed a great fish to swallow Jonah, and Jonah spent three days and three nights in the belly of the fish."
+    }
+   ]
+  },
+  {
+   "id": "bjon2_01",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "From inside the fish, Jonah prayed to the LORD his God,"
+    }
+   ]
+  },
+  {
+   "id": "bjon2_02",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "saying:"
+    },
+    {
+     "sp": "JO",
+     "text": "In my distress I called to the LORD, and He answered me. From the belly of Sheol I called for help, and You heard my voice."
+    }
+   ]
+  },
+  {
+   "id": "bjon2_03",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "For You cast me into the deep, into the heart of the seas, and the current swirled about me; all Your breakers and waves swept over me."
+    }
+   ]
+  },
+  {
+   "id": "bjon2_04",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "At this, I said, ‘I have been banished from Your sight; yet I will look once more toward Your holy temple.’"
+    }
+   ]
+  },
+  {
+   "id": "bjon2_05",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "The waters engulfed me to take my life; the watery depths closed around me; the seaweed wrapped around my head."
+    }
+   ]
+  },
+  {
+   "id": "bjon2_06",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "To the roots of the mountains I descended; the earth beneath me barred me in forever! But You raised my life from the pit, O LORD my God!"
+    }
+   ]
+  },
+  {
+   "id": "bjon2_07",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "As my life was fading away, I remembered the LORD. My prayer went up to You, to Your holy temple."
+    }
+   ]
+  },
+  {
+   "id": "bjon2_08",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Those who cling to worthless idols forsake His loving devotion."
+    }
+   ]
+  },
+  {
+   "id": "bjon2_09",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!"
+    }
+   ]
+  },
+  {
+   "id": "bjon2_10",
+   "ref": {
+    "book": "JON",
+    "ch": 2,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the LORD commanded the fish, and it vomited Jonah onto dry land."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_01",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the word of the LORD came to Jonah a second time:"
+    }
+   ]
+  },
+  {
+   "id": "bjon3_02",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Get up! Go to the great city of Nineveh and proclaim to it the message that I give you."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_03",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "This time Jonah got up and went to Nineveh, in accordance with the word of the LORD. Now Nineveh was an exceedingly great city, requiring a three-day journey."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_04",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the first day of his journey, Jonah set out into the city and proclaimed,"
+    },
+    {
+     "sp": "JO",
+     "text": "Forty more days and Nineveh will be overturned!"
+    }
+   ]
+  },
+  {
+   "id": "bjon3_05",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the Ninevites believed God. They proclaimed a fast and dressed in sackcloth, from the greatest of them to the least."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_06",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When word reached the king of Nineveh, he got up from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_07",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then he issued a proclamation in Nineveh:"
+    },
+    {
+     "sp": "KI",
+     "text": "By the decree of the king and his nobles: Let no man or beast, herd or flock, taste anything at all. They must not eat or drink."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_08",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "KI",
+     "text": "Furthermore, let both man and beast be covered with sackcloth, and have everyone call out earnestly to God. Let each one turn from his evil ways and from the violence in his hands."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_09",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "KI",
+     "text": "Who knows? God may turn and relent; He may turn from His fierce anger, so that we will not perish."
+    }
+   ]
+  },
+  {
+   "id": "bjon3_10",
+   "ref": {
+    "book": "JON",
+    "ch": 3,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When God saw their actions—that they had turned from their evil ways—He relented from the disaster He had threatened to bring upon them."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_01",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jonah, however, was greatly displeased, and he became angry."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_02",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So he prayed to the LORD, saying,"
+    },
+    {
+     "sp": "JO",
+     "text": "O LORD, is this not what I said while I was still in my own country? This is why I was so quick to flee toward Tarshish. I knew that You are a gracious and compassionate God, slow to anger, abounding in loving devotion—One who relents from sending disaster."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_03",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "And now, O LORD, please take my life from me, for it is better for me to die than to live."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_04",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the LORD replied,"
+    },
+    {
+     "sp": "G",
+     "text": "Have you any right to be angry?"
+    }
+   ]
+  },
+  {
+   "id": "bjon4_05",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jonah left the city and sat down east of it, where he made himself a shelter and sat in its shade to see what would happen to the city."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_06",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the LORD God appointed a vine, and it grew up to provide shade over Jonah’s head to ease his discomfort, and Jonah was greatly pleased with the plant."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_07",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When dawn came the next day, God appointed a worm that attacked the plant so that it withered."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_08",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As the sun was rising, God appointed a scorching east wind, and the sun beat down on Jonah’s head so that he grew faint and wished to die, saying,"
+    },
+    {
+     "sp": "JO",
+     "text": "It is better for me to die than to live."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_09",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then God asked Jonah,"
+    },
+    {
+     "sp": "G",
+     "text": "Have you any right to be angry about the plant?"
+    },
+    {
+     "sp": "JO",
+     "text": "I do,"
+    },
+    {
+     "sp": "N",
+     "text": "he replied."
+    },
+    {
+     "sp": "JO",
+     "text": "I am angry enough to die!"
+    }
+   ]
+  },
+  {
+   "id": "bjon4_10",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the LORD said,"
+    },
+    {
+     "sp": "G",
+     "text": "You cared about the plant, which you neither tended nor made grow. It sprang up in a night and perished in a night."
+    }
+   ]
+  },
+  {
+   "id": "bjon4_11",
+   "ref": {
+    "book": "JON",
+    "ch": 4,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?"
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-JONAH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {JONAH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His whole head and his feet are in the picture. His hands are empty, his lips are closed. The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere."
+  },
+  {
+   "id": "REF-JONAH-AFTER-FISH",
+   "tag": "REF",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "Character reference sheet of the same man after days in the sea, {JONAH_W}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His whole head and his feet are in the picture. His hands are empty, his lips are closed. The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere."
+  },
+  {
+   "id": "REF-CAPTAIN-JOPPA",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {CAPT}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His whole head and his feet are in the picture. His hands are empty, his lips are closed. The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere."
+  },
+  {
+   "id": "REF-KING-NINEVEH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {KINGN}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His whole head and his feet are in the picture. His hands are empty, his lips are closed. The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere."
+  },
+  {
+   "id": "REF-SHIP-TARSHISH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Reference painting of a ship, {SHIPT}: one single side view, the whole ship with its whole mast inside the picture, floating on calm grey water before a plain warm-grey background. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "REF-GREAT-FISH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Reference painting of an animal, {FISH}: one single full side view, the whole fish from its head on the left to its tail on the right inside the picture, before a plain, dim blue-grey background. One animal only. {NOPEOPLE}."
+  },
+  {
+   "id": "A01a",
+   "tag": "I",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "{JONAH}, sits mending a fishing basket before a low stone house in early light and has lifted his head: he hears a voice and freezes. {ONE}. {NOHALO}. {HILLG}. Medium view."
+  },
+  {
+   "id": "A01b",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "Close view of {JONAH}, listening, unwilling, soft golden light falling on one side of his face from outside the picture. {ONE}. {FORMLESS}. {NOHALO}. {HILLG}."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {NINEVEH}, seen from far away under a heavy, dark-red evening sky with smoke over its roofs. Very wide view."
+  },
+  {
+   "id": "A02b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a street of high mud-brick walls at night two armed men with curled black beards drag a merchant's chest away while an old man is pushed to the ground beside it. {NOGORE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "Seen from behind and from the side: {JONAH}, a small bundle on his shoulder, hurries down a hill road toward a blue sea in the west, and looks back once over his shoulder with a hunted face. {ONE}. Wide view."
+  },
+  {
+   "id": "A03b",
+   "tag": "T",
+   "refs": [
+    "SHIPT"
+   ],
+   "prompt": "{JOPPA}. At the quay lies {SHIPT}, its sail rolled up; men carry jars aboard over a plank. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A03c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a bony hand lays small, rough, broken lumps of silver into the broad, leathery palm of a seaman. {HANDS}: exactly two hands. {NOWRITE}."
+  },
+  {
+   "id": "A03d",
+   "tag": "T",
+   "refs": [
+    "JONAH",
+    "CAPT"
+   ],
+   "prompt": "{JONAH}, seen from behind, walks up a plank onto the deck of a wooden ship, his mantle drawn over his head; beside the plank stands {CAPT}. {TWO}. Medium view."
+  },
+  {
+   "id": "A03e",
+   "tag": "T",
+   "refs": [
+    "SHIPT"
+   ],
+   "prompt": "{SHIPT}, under full sail glides out onto a wide, blue sea toward a golden western horizon, the coast small behind it. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. From a clear sky a dark, giant wall of storm cloud rushes low over a grey-green sea, tearing white foam off the waves. No ship. Very wide view."
+  },
+  {
+   "id": "A04b",
+   "tag": "T",
+   "refs": [
+    "SHIPT"
+   ],
+   "prompt": "{SHIPT}, its sail torn to rags, leans far over between {STORM}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A04c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the dark planks and ribs of a wooden ship in a storm: a plank bends and splits, water sprays in through the seam. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECKJ}, in the storm at night: five {SAIL}, cry out in fear with lifted hands, each looking to a different part of the sky. Exactly five men. {STORM}. Medium-wide view."
+  },
+  {
+   "id": "A05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On {DECKJ}: four {SAIL}, heave big jars and sacks over the railing into {STORM}. {FOUR}. Medium-wide view."
+  },
+  {
+   "id": "A05c",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "In {HOLDJ}: {JONAH}, lies on his side on sacks, wrapped in his striped mantle, in deep sleep, his mouth closed. {ONE}. Medium view."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [
+    "CAPT",
+    "JONAH"
+   ],
+   "prompt": "In {HOLDJ}: {CAPT}, dripping wet, bends down on the left over {JONAH}, who lies on sacks on the right and wakes up, and shakes him by the shoulder. {TWO}. Medium view."
+  },
+  {
+   "id": "A06b",
+   "tag": "T",
+   "refs": [
+    "CAPT"
+   ],
+   "prompt": "Close view of {CAPT}, water running down his face, shouting in despair and anger in lamplight. {ONE}. Dark ribs of a ship's hull behind him. {NOHALO}."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "By the swinging light of one clay oil lamp five wet {SAIL}, crouch in a ring on the timber floor around a small clay bowl and stare into it. Exactly five men. Medium view from above."
+  },
+  {
+   "id": "A07b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a wet hand lifts one small, plain, flat, dark pebble out of a clay bowl in lamplight; other pebbles in the bowl are pale. {HANDS}. {NOWRITE}."
+  },
+  {
+   "id": "A07c",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "{JONAH}, stands alone against the mast of a ship at night, pale, his eyes lowered; from both sides the arms of sailors point at him. {ONE} is seen with his face. Medium view."
+  },
+  {
+   "id": "A08a",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "On {DECKJ}, in the rain: {SAIL}, press round {JONAH}, in the middle, and question him all at once with wild gestures. Exactly six people. Medium view."
+  },
+  {
+   "id": "A09a",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "Close view of {JONAH}, rain on his face, who lifts his head and confesses who he is. {ONE}. {NOHALO}. Dark storm sky behind him."
+  },
+  {
+   "id": "A09b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A mighty, dark sea breaks on a steep, rocky coast under a torn sky in which, high above, one place opens into clear, golden light. {FORMLESS}. Very wide view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "On a wet deck three {SAIL}, shrink back in horror from {JONAH}, who stands on the right with bowed head and open, empty hands. {FOUR}. Medium view."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [
+    "SHIPT"
+   ],
+   "prompt": "{SHIPT}, tiny, its mast bare, hangs on the slope of one gigantic, black wave under lightning. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [
+    "JONAH",
+    "CAPT"
+   ],
+   "prompt": "On {DECKJ}: {JONAH}, stands upright before {CAPT}, and points with a calm, outstretched arm to the raging sea. {TWO}. {STORM}. Medium view."
+  },
+  {
+   "id": "A12b",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "Close view of {JONAH}, quiet in the middle of the storm, his eyes shut, ready. {ONE}. {NOHALO}. Dark spray behind him."
+  },
+  {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Inside a wooden ship in the storm: six {SAIL}, sit in two rows on benches and pull with all their strength at long oars, their faces twisted with effort, water pouring over them. Exactly six men. Medium-wide view."
+  },
+  {
+   "id": "A13b",
+   "tag": "T",
+   "refs": [
+    "SHIPT"
+   ],
+   "prompt": "Between {STORM}, far away for a moment, a thin, dark strip of coast; in front, small, {SHIPT}, its oars out, its mast bare, is thrown back by the waves. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A14a",
+   "tag": "T",
+   "refs": [
+    "CAPT"
+   ],
+   "prompt": "On {DECKJ}: {CAPT}, and four {SAIL}, kneel in the streaming rain and lift their hands to heaven, pleading. Exactly five men. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [
+    "JONAH"
+   ],
+   "prompt": "At the railing of a ship in the storm three {SAIL}, have lifted {JONAH}, who is fully dressed and lets it happen without a struggle, over the woven railing; the black sea below. {FOUR}. Medium view, from the side."
+  },
+  {
+   "id": "A15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from high above: a man in a rust-red tunic falls with spread arms toward a black, foaming sea beside the dark hull of a wooden ship. {ONE}. {NOGORE}. Wide view."
+  },
+  {
+   "id": "A15c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {CALM}. No ship. The last ring of a wave runs out over the water. Very wide view."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "SHIPT"
+   ],
+   "prompt": "{SHIPT}, its mast bare and its railing broken, lies motionless on {CALM}; on its deck, small, men kneel round a little fire on a flat stone. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A16b",
+   "tag": "T",
+   "refs": [
+    "CAPT"
+   ],
+   "prompt": "Close view of {CAPT}, on his knees, both hands on his breast, tears in his beard, looking over the quiet golden sea with awe. {ONE}. {NOHALO}."
+  },
+  {
+   "id": "A17a",
+   "tag": "T",
+   "refs": [
+    "FISH"
+   ],
+   "prompt": "Seen from under the water: high above, the light surface with the small dark hull of a ship, and out of the blackness below rises {FISH}, toward a tiny sinking man in a rust-red tunic. {ONE}. Very wide view."
+  },
+  {
+   "id": "A17b",
+   "tag": "T",
+   "refs": [
+    "FISH"
+   ],
+   "prompt": "{DEEP}: {FISH}, seen from the side, its huge mouth open wide before a tiny man in a rust-red tunic, who floats before it like a leaf. {ONE}. {NOGORE}. Very wide view."
+  },
+  {
+   "id": "A17c",
+   "tag": "T",
+   "refs": [
+    "FISH"
+   ],
+   "prompt": "{DEEP}: {FISH}, its mouth closed, swims slowly away over black ravines of the sea floor. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "In {BELLY}: {JONAH_W}, kneels up to his waist in dark water, bent, in almost complete darkness, his hands clasped before his face. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B02a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view of {JONAH_W}, in nearly total darkness, his wet face lifted, his eyes wide open, whispering. {ONE}. {NOHALO}. Dark, wet, dark-red wall behind him."
+  },
+  {
+   "id": "B02b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A black, bottomless pit seen straight from above, and at the very edge one thin line of golden light. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "B03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{DEEP}: a man in a rust-red tunic sinks slowly on his back with spread arms, silver bubbles rising from him to the far, bright surface. {ONE}. Wide view from the side."
+  },
+  {
+   "id": "B03b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from under the surface: enormous waves roll over us, foam and silver light above, darkness below. {EMPTY}. No ship. Very wide view."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view under water of {JONAH_W}, sinking, who turns his face upward once more toward a faint, far, golden light on the surface. {ONE}. {FORMLESS}. {NOHALO}."
+  },
+  {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view under water: long, brown-green seaweed winds round the head and shoulders of {JONAH_W}, whose eyes are closed. {ONE}. {NOGORE}."
+  },
+  {
+   "id": "B06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {DEEP}: the black feet of mountains stand on the floor of the sea like giant roots, side by side like the bars of a gate. Very wide view."
+  },
+  {
+   "id": "B06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{DEEP}: far down among black rocks a tiny man in a rust-red tunic, and round him a soft, golden light that reaches down to him from above and bears him up. {ONE}. {FORMLESS}. {NOHALO}. Very wide view."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "Painted as a vision in soft golden haze: {TEMPLE_P}, seen from far away on its hill in the morning. {NOPEOPLE}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "B08a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. On the dark sea floor lie three small, crude bronze and stone idols, a bull and two stiff, bearded standing figures with pointed caps, half sunk in mud, seaweed growing over them. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "In {BELLY}: {JONAH_W}, stands upright in the dark water, lifts both hands high and sings aloud, his face full of light and thanks. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B09b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view of {JONAH_W}, tears and a first smile on his face in the darkness. {ONE}. {NOHALO}. Dark, wet, dark-red wall behind him."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [
+    "FISH"
+   ],
+   "prompt": "At first light {FISH}, has pushed its huge head onto a flat, sandy shore, its mouth wide open, and out on a rush of foaming water slides a tiny man in a rust-red tunic onto the sand. {ONE}. {NOGORE}. Wide view."
+  },
+  {
+   "id": "B10b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, lies on his stomach on wet sand at the edge of the sea in the morning sun, digs his fingers into the sand and lifts his head. {ONE}. Medium view."
+  },
+  {
+   "id": "C01a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, sits on a rock at the shore wringing out his sleeve, and has lifted his head: he hears the voice again; soft golden light on his face. {ONE}. {FORMLESS}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C02a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Seen from behind: {JONAH_W}, stands on a shore with his face to the east, where far beyond the hills a golden dawn begins. {ONE}. {FORMLESS}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "C03a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, a rough wooden staff in his hand, walks alone and firmly over a wide, brown plain, seen from the side. {ONE}. {NOHALO}. No buildings. Wide view."
+  },
+  {
+   "id": "C03b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Seen from behind: {JONAH_W}, tiny, stands before {NINEVEH}, whose walls run from one edge of the picture to the other. {ONE}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "C03c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from high above in clear noon light: {NINEVEH}, its streets, squares, canals and gardens without end to the horizon. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "C04a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "In {NSTREET}: {JONAH_W}, stands on a low step and calls out with one arm raised; {NINEV}, stop round him and stare. Medium-wide view."
+  },
+  {
+   "id": "C04b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view of {JONAH_W}, calling out, hard and earnest, one hand lifted. {ONE}. {NOHALO}. Plain tawny mud-brick wall behind him."
+  },
+  {
+   "id": "C04c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of a proud, richly dressed Assyrian merchant with a curled black beard and gold earrings, whose smile dies as he listens. {ONE}. Plain tawny mud-brick wall behind him."
+  },
+  {
+   "id": "C05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {NSTREET}: {NINEV}, fall on their knees one after the other, hide their faces and tear their fringed robes. {GRAVE}. {NOGORE}. Medium-wide view."
+  },
+  {
+   "id": "C05b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "On the steps of a house a rich woman of about forty takes off her golden necklace and lays it down; beside her a poor porter hands her a dark-brown sackcloth like his own. {TWO}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "C05c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NSTREET}, full to the far end with {SACKN}, kneeling side by side, old and young. {GRAVE}. Very wide view."
+  },
+  {
+   "id": "C06a",
+   "tag": "T",
+   "refs": [
+    "KINGN"
+   ],
+   "prompt": "In a high, dim hall with plain mud-brick walls {KINGN}, sits on a high-backed wooden throne on a low platform, and a breathless messenger in a brown tunic kneels before him and reports. {TWO}. {NOWRITE}. No statues. Medium-wide view."
+  },
+  {
+   "id": "C06b",
+   "tag": "T",
+   "refs": [
+    "KINGN"
+   ],
+   "prompt": "{KINGN}, stands before his throne and lets his crimson robe with golden fringes slide from his shoulders to the floor; under it he wears a long, plain white tunic to the ankles. {ONE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C06c",
+   "tag": "T",
+   "refs": [
+    "KINGN"
+   ],
+   "prompt": "{KINGN}, but without cap, gold and robe, his long curled black hair loose, in rough dark-brown sackcloth, sits on the ground in a heap of grey ashes, his head bowed. {ONE}. The empty throne stands behind him in shadow. {GRAVE}. Medium view."
+  },
+  {
+   "id": "C07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On the steps of a palace of plain mud brick a herald in dark-brown sackcloth calls out with both hands at his mouth to a silent crowd of {SACKN}. {GRAVE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C07b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. Close view of an empty clay bowl and a jug turned upside down on a mat, and beside them a full manger from which no animal eats; two cows stand quietly behind it. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {NSTREET}: cows, donkeys, sheep and goats stand with coarse dark-brown sackcloth laid over their backs, held by {SACKN}. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "C08b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a scarred, strong hand opens and lets a bronze dagger fall onto a heap of daggers and stolen silver cups on the ground. {HANDS}: exactly one hand. {NOGORE}. {NOWRITE}."
+  },
+  {
+   "id": "C09a",
+   "tag": "T",
+   "refs": [
+    "KINGN"
+   ],
+   "prompt": "Night over a dark square: {KINGN}, but without cap and gold, his hair loose, in rough dark-brown sackcloth, kneels in front of a vast crowd of {SACKN}; all have lifted their hands to a black sky. {GRAVE}. {NOHALO}. Very wide view."
+  },
+  {
+   "id": "C10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Over {NINEVEH}, at daybreak, a huge black storm wall draws off and dissolves, and soft golden light falls over all the roofs. {FORMLESS}. Very wide view."
+  },
+  {
+   "id": "C10b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a street at dawn a mother in dark-brown sackcloth holds her small child close and looks up at a clearing sky, unbelieving, tears on her face. {TWO}. {NOHALO}. Medium-close view."
+  },
+  {
+   "id": "D01a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, stands with folded arms and a dark, furious face on the side of a street, while behind him, out of focus, people in sackcloth embrace one another with joy. Medium view."
+  },
+  {
+   "id": "D02a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, alone between two high mud-brick walls, prays angrily with both fists before his chest and his face lifted. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "D02b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view of {JONAH_W}, bitter, reproachful, his eyes wet with anger. {ONE}. {NOHALO}. Plain tawny mud-brick wall behind him."
+  },
+  {
+   "id": "D02c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Painted as a memory in soft golden light: over a wide green land the clouds part, and a mild, warm light like a blessing falls on fields, houses and tiny people. {FORMLESS}. Very wide view."
+  },
+  {
+   "id": "D03a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, has let himself fall to the ground against a mud-brick wall, his head hanging, his hands open and limp on his knees. {ONE}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "D04a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, seen from the side, very small at the foot of a high, bare wall, and over the wall a wide, quiet, golden light. {ONE}. {FORMLESS}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "D05a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "East of the city on a stony rise {JONAH_W}, ties dry branches onto crooked poles and builds {SHELTER}; far behind him in the west lie the walls of {NINEVEH}. {ONE}. Wide view."
+  },
+  {
+   "id": "D05b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Seen from behind: {JONAH_W}, sits in the thin shade of {SHELTER}, his arms round his knees, and watches the great walled city in the plain. {ONE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "D06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view at night: out of dry, stony ground beside a crooked pole a thick green shoot with broad young leaves winds upward, dew on it in moonlight. {NOPEOPLE}."
+  },
+  {
+   "id": "D06b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{PLANT}, covers all of {SHELTER}, with cool green shade, and under it lies {JONAH_W}, on his back, his hands behind his head, smiling with deep pleasure. {ONE}. Medium-wide view."
+  },
+  {
+   "id": "D06c",
+   "tag": "I",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view of {JONAH_W}, who strokes one of the broad green leaves with his hand and smiles. {ONE}. Green light on his face."
+  },
+  {
+   "id": "D07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view at dawn: one small, pale-green worm gnaws at the thick green stem of a plant just above the ground. {NOPEOPLE}. Exactly one worm."
+  },
+  {
+   "id": "D07b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. {SHELTER}, on which hang only brown, dry, shrivelled leaves and limp stems, in the first light. Medium view."
+  },
+  {
+   "id": "D08a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, crouches under a bare frame of crooked poles in a howling, yellow-brown dust wind under a white-hot sun, his arm over his bald head. {ONE}. Wide view."
+  },
+  {
+   "id": "D08b",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view of {JONAH_W}, his skin burnt red, his lips cracked, his eyes half shut, fainting in glaring sunlight. {ONE}. {NOHALO}. {EASTBG}."
+  },
+  {
+   "id": "D09a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{JONAH_W}, holds up the withered stem with its dry leaves in his fist and cries out in anger toward the sky. {ONE}. {NOHALO}. {EASTBG}. Medium view."
+  },
+  {
+   "id": "D10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: bony hands hold one brown, dry leaf that crumbles between the fingers into dust. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "D11a",
+   "tag": "T",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Seen from behind, large in the foreground at the left edge: the bald head and shoulders of {JONAH_W}, and before him in soft evening light {NINEVEH}, with thousands of small lights in its windows. {ONE}. Very wide view."
+  },
+  {
+   "id": "D11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a street of high mud-brick walls five small Assyrian children in little tunics play, laugh and hold up their hands, unable to tell which is right and which is left. Exactly five children. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "D11c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from above: {NSTREET}, full of living people of all ages, tiny, in the evening sun, women with children, old men, porters, bakers. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "D11d",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. In evening light a great herd of cattle drinks at a wide river before a long tawny city wall. No writing. Wide view."
+  },
+  {
+   "id": "D11e",
+   "tag": "I",
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "Close view of the face of {JONAH_W}, evening light on it, silent, his lips closed, no longer angry, not yet at peace, thinking. {ONE}. {NOHALO}. {EASTBG}."
+  }
+ ],
+ "clips": [],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Should I Not Care About Nineveh?",
+ "card_notes": [
+  "Every spoken word is Scripture: the Book of Jonah, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "LITE unit. Text: Jonah 1-4 complete, one beat per verse, cut from the BSB by program; nothing is left out. 2 Chronicles 21-25, named beside this unit in the spine, is not told here: it belongs beside 2 Kings 8-14.",
+  "Speakers: N narrator, G the LORD, JO Jonah, CA the captain (1:6), SA the sailors, KI the king's decree (3:7-9).",
+  "The great fish (1:17) is painted as a fish, neither a whale nor a shark: the text names no kind. God is voice and formless light only. Lots: marked pebbles in a bowl (I). The belly of the fish is dark; the prayer is pictured by its own words (deep, breakers, seaweed, roots of the mountains, temple).",
+  "2:10: the text does not name the shore; no place is shown. Jonah's bleached hair and torn tunic afterwards are I. Nineveh is an Assyrian mud-brick city without statues; the king is not named by the text and not named here. 3:8: the animals wear sackcloth as the decree says.",
+  "4:6: the plant is painted as a climbing plant with very broad leaves; its kind is disputed. 4:11 is a question without an answer in the text, and the film ends on Jonah's silent face: he does not smile and does not repent, because nothing is told.",
+  "Sheets: JONAH, JONAH_W (after the fish), CAPT, KINGN, SHIPT, FISH; the temple in the vision (2:7) is REF-TEMPLE-PILLARS of s05e06c. Matthew 12:39-41 and Luke 11:29-32 speak of this story.",
+  "Still ids: A-D = chapters 1-4, then verse and letter; layout.json is written by the build script."
+ ]
+}
