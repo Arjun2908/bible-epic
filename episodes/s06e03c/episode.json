@@ -22,7 +22,7 @@
    "name": "Hezekiah king of Judah",
    "ref": "refs/REF-HEZEKIAH.jpg",
    "voice": "am_michael 1",
-   "desc": "Hezekiah, the king of Judah, a slender, upright Judean man of about thirty with warm olive-brown skin, an open, sensitive, narrow face with a high forehead, a slightly crooked nose and large, serious dark-brown eyes, wavy, chestnut-brown hair to the nape and a short, soft, chestnut-brown beard, wearing an ankle-length long-sleeved robe of deep blue wool with a narrow white border, a cream wool mantle over the left shoulder, a plain, narrow golden band round his head and leather sandals"
+   "desc": "Hezekiah, the king of Judah, a well-built, upright Judean man of about thirty with deep olive-brown skin, a round, open, sensitive face with full cheeks, a broad, straight nose, thick black eyebrows and large, serious dark-brown eyes, very short, tightly curled black hair and a short, dense, evenly trimmed black beard, wearing an ankle-length long-sleeved robe of dark wine-red wool with a broad ochre border and a wide woven ochre belt, a plain, narrow golden band round his head and leather sandals; no mantle"
   },
   "RABSHAKEH": {
    "name": "the Rabshakeh",
@@ -62,8 +62,8 @@
   "ACAMP": "a huge Assyrian war camp of round and square leather tents in straight rows on a brown plain",
   "SHEBNA": "Shebnah the scribe, a short, stout, clean-dressed Judean man of about forty-five with a round face and a short black beard, in an ankle-length ochre robe with a small wooden writing case at his belt",
   "JERUSW": "the high, thick city wall of Jerusalem of rough, pale golden limestone blocks with a walkway on top; no round towers, no arches",
-  "HEZSACK": "Hezekiah, the king of Judah, a slender, upright Judean man of about thirty with warm olive-brown skin, an open, sensitive, narrow face with a high forehead, a slightly crooked nose and large, serious dark-brown eyes, wavy, chestnut-brown hair to the nape and a short, soft, chestnut-brown beard, bareheaded, barefoot, wearing one coarse, shapeless, dark-brown sackcloth tunic to the shins, grey with ash",
-  "HEZSICK": "Hezekiah, the king of Judah, a slender, upright Judean man of about thirty with warm olive-brown skin, an open, sensitive, narrow face with a high forehead, a slightly crooked nose and large, serious dark-brown eyes, wavy, chestnut-brown hair to the nape and a short, soft, chestnut-brown beard, bareheaded, pale and sweating with fever, in a plain cream linen undertunic",
+  "HEZSACK": "Hezekiah, the king of Judah, a well-built, upright Judean man of about thirty with deep olive-brown skin, a round, open, sensitive face with full cheeks, a broad, straight nose, thick black eyebrows and large, serious dark-brown eyes, very short, tightly curled black hair and a short, dense, evenly trimmed black beard, bareheaded, barefoot, wearing one coarse, shapeless, dark-brown sackcloth tunic to the shins, grey with ash",
+  "HEZSICK": "Hezekiah, the king of Judah, a well-built, upright Judean man of about thirty with deep olive-brown skin, a round, open, sensitive face with full cheeks, a broad, straight nose, thick black eyebrows and large, serious dark-brown eyes, very short, tightly curled black hair and a short, dense, evenly trimmed black beard, bareheaded, pale and sweating with fever, in a plain cream linen undertunic",
   "HOLYH": "the main hall of the temple by the light of a few small oil lamps: a deep, high room whose walls are panelled all over with plain dark cedar and gold, empty floor, a dark blue and purple curtain without figures at the far end",
   "PHALL": "a room of the king's palace with plain walls of smooth cream plaster and a floor of stone slabs",
   "PALBG": "Behind there is only one plain wall of smooth cream plaster with nothing hanging on it",
@@ -1014,7 +1014,7 @@
    "id": "A18a",
    "tag": "T",
    "refs": [],
-   "prompt": "{ASSYR}, throw crude wooden and stone idols, short figures with round eyes, into a great fire before a burning city. Night. Medium-wide view."
+   "prompt": "{ASSYR}, throw the idols of a conquered city, stiff, crude wooden posts with two round carved eyes and no arms and no legs, onto a great fire before a burning city. Night. Medium-wide view."
   },
   {
    "id": "A19a",
@@ -1043,7 +1043,7 @@
    "id": "A28a",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view of the head of a mighty black bull, held by a bronze ring through its nose with a taut rope that leads out of the picture; its angry eye rolls. {NOPEOPLE}.",
+   "prompt": "Seen from the side: the head of a mighty black bull with lowered horns, held by a bronze ring through its nose with a taut rope that leads out of the picture; its small, dark eye is half closed. {NOPEOPLE}. Plain dark background.",
    "takes": 1
   },
   {
@@ -1220,14 +1220,14 @@
    "id": "B11b",
    "tag": "T",
    "refs": [],
-   "prompt": "{STAIR}, seen from the front: the lower half of the stairway lies in deep, sharp shadow, the upper half in bright sun. {NOPEOPLE}. Medium-wide view.",
+   "prompt": "A broad stairway of pale stone steps leads straight up between two low, plain stone walls to a square stone gate; seen straight from the front. The whole lower three quarters of the stairway lie in deep, dark shadow with one sharp straight edge; only the uppermost steps are in bright sun. {NOPEOPLE}. No columns. Medium-wide view.",
    "takes": 1
   },
   {
    "id": "B11c",
    "tag": "T",
    "refs": [],
-   "prompt": "{STAIR}, seen from the front: almost the whole stairway lies in bright sun, and only the two lowest steps are still in deep, sharp shadow. {NOPEOPLE}. Medium-wide view.",
+   "prompt": "A broad stairway of pale stone steps leads straight up between two low, plain stone walls to a square stone gate; seen straight from the front. Almost the whole stairway lies in bright, warm sun; only the two lowest steps at the bottom are still in shadow. {NOPEOPLE}. No columns. Medium-wide view.",
    "takes": 1
   },
   {
@@ -1279,7 +1279,7 @@
    "id": "B17a",
    "tag": "T",
    "refs": [],
-   "prompt": "Painted as a dark vision: foreign soldiers with torches carry golden bowls, chests and lampstands out of a burning palace at night. {NOWRITE}. Medium-wide view."
+   "prompt": "Painted as a dark vision: foreign soldiers with torches carry golden bowls and chests past us at night; behind them one plain, flat-roofed palace of big stone blocks with small, square windows burns. No columns, no gable. {NOWRITE}. Medium-wide view."
   },
   {
    "id": "B17b",
@@ -1582,7 +1582,33 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01b": 2,
+  "A03b": 2,
+  "A04b": 1,
+  "A09a": 1,
+  "A15b": 1,
+  "A19a": 1,
+  "A32a": 1,
+  "A34a": 1,
+  "A35a": 1,
+  "A35b": 2,
+  "A35c": 1,
+  "A36b": 1,
+  "A37b": 1,
+  "B02a": 1,
+  "B03a": 1,
+  "B05b": 1,
+  "B06b": 1,
+  "B07a": 1,
+  "B10a": 2,
+  "B12a": 1,
+  "B13c": 1,
+  "B17b": 1,
+  "B20a": 2,
+  "B20b": 2,
+  "B21a": 1
+ },
  "cues": {},
  "card_title": "I Have Heard Your Prayer",
  "card_notes": [
