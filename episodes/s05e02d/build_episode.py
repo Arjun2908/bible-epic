@@ -8,13 +8,14 @@ P = 'episodes/s05e02d/episode.json'
 old = json.load(open(P)) if os.path.exists(P) else {}
 C = {k: E2a['characters'][k] for k in ['SAUL', 'JESSE', 'ELIAB', 'ABINADAB', 'SHAMMAH']}
 C['JONATHAN'] = E1e['characters']['JONATHAN']
-C['DAVID_C'] = L('s05e02b')['characters']['DAVID_C']
+C['DAVID_M'] = L('s05e02e')['characters']['DAVID_M']
 _c = L('s05e02c')['characters'] if os.path.exists('episodes/s05e02c/episode.json') else {}
 for k in ('AHIMELECH', 'DOEG'): C[k] = _c.get(k) or {"name": k.title(), "ref": f"refs/REF-{k}.jpg", "desc": f"{k.title()} (description follows from s05e02c)"}
 C['ABIATHAR'] = {"name": "Abiathar the priest", "ref": "refs/REF-ABIATHAR.jpg", "voice": "am_liam 1", "desc": "Abiathar the priest, a slight, fine-boned Israelite man of about twenty-six with light olive-brown skin, a narrow, sensitive face with large, dark, grieving eyes under thin arched brows, short curly black hair and a short, soft black beard, wearing an ankle-length long-sleeved robe of white linen with a white linen sash, and a plain brown wool cloak over his shoulders, bareheaded, and simple leather sandals"}
 C['GAD'] = {"name": "Gad the prophet", "ref": "refs/REF-GAD.jpg", "voice": "bm_daniel", "desc": "Gad the prophet, a gaunt, sinewy Israelite man of about fifty with dark sunburnt skin, a craggy face with a long hooked nose, deep furrows and piercing light-brown eyes under bushy black brows, a wild mane of black hair streaked with grey to his shoulders and a long, untrimmed, grey-streaked black beard, wearing an ankle-length tunic of rough dark-brown goat-hair cloth with a rope belt, and barefoot"}
 
-B = {k: E2a['blocks'][k] for k in ['HANDS', 'EMPTY', 'SHEETBG', 'NOHALO', 'ONE', 'TWO', 'THREEP', 'OPENBG', 'NOBLOOD', 'IMAGINED', 'HILLBG', 'INDOORS', 'NOLIGHTFIG', 'LAMP', 'ISRAEL', 'GIBEAH', 'PHIL', 'ISR', 'HILLSJ', 'SHALL', 'SHALLBG', 'SEAT', 'LYRE']}
+B = {k: E2a['blocks'][k] for k in ['HANDS', 'EMPTY', 'SHEETBG', 'NOHALO', 'ONE', 'TWO', 'THREEP', 'OPENBG', 'NOBLOOD', 'IMAGINED', 'HILLBG', 'INDOORS', 'NOLIGHTFIG', 'LAMP', 'ISRAEL', 'GIBEAH', 'ISR', 'HILLSJ', 'SHALL', 'SHALLBG', 'SEAT', 'LYRE']}
+B['PHIL'] = L('s05e02a')['blocks']['PHIL']
 B['TALLS'] = E1e['blocks']['TALLS']
 B.update({
  'BAND': "David's men: a rough, weather-beaten band of grown Israelite men between twenty and sixty with sunburnt olive-brown skin and dark or greying hair and beards, in worn, patched knee-length wool tunics of brown, grey, dull green and faded rust, some with cloth head bands",
@@ -29,7 +30,7 @@ B.update({
  'MOABHALL': "a plain hall with walls of rough dark-grey basalt stone, wooden posts and a low beamed ceiling; bare walls with nothing on them",
  'STRONGHOLD': "a natural stronghold: a high, steep, flat-topped crag of bare tawny rock standing alone above dry ravines, with no buildings on it",
  'HERETH': "the forest of Hereth: a thick wood of old oak and terebinth trees with grey twisted trunks on rocky ground, with shafts of soft light",
- 'TAMARISK': "one old, wide tamarisk tree with a rough, twisted grey-brown trunk and feathery grey-green branches, standing on the top of a bare hill",
+ 'TAMARISK': "one old tamarisk tree on the top of a bare hill: several slender, leaning, dark reddish-brown trunks from one root and a wide, loose crown of long, soft, drooping, needle-fine feathery sprays of blue-green foliage that hang like a cypress in mist; it is not an olive tree and has no broad leaves",
  'TREEBG': "Behind there are only feathery grey-green tamarisk branches and open sky, out of focus: no buildings, no tents, no animals",
  'SPEAR': "one long plain wooden spear with a bronze head, its butt resting on the ground, its head pointing straight up",
  'SMEN': "Saul's servants, men of Benjamin: bearded Israelite men with warm olive-brown skin and dark hair, in plain knee-length belted tunics of brown, grey and dull blue wool",
@@ -72,47 +73,47 @@ SPEARM = " The spear stays upright where it is and nobody lifts or lowers a weap
 REF('REF-ABIATHAR', 'ABIATHAR'); REF('REF-GAD', 'GAD', 'Barefoot in the full-body view. ')
 
 # ==================== 22:1-5 Adullam, Moab, Hereth
-S('U01a', '22:1', 'T', ['DAVID_C'], "Dusk in the Judean foothills: {DAVID_C}, alone, climbs a stony slope toward {CAVE}, and looks back over his shoulder. {ONE}. No buildings anywhere. Wide view.",
+S('U01a', '22:1', 'T', ['DAVID_M'], "Dusk in the Judean foothills: {DAVID_M}, alone, climbs a stony slope toward {CAVE}, and looks back over his shoulder. {ONE}. No buildings anywhere. Wide view.",
   "He stands on the slope, looks back over his shoulder and breathes hard, staying in the same place." + SHUT + AIR + SAME)
-S('U01b', '22:1', 'T', ['DAVID_C'], "Seen from {CAVEIN}, looking out: {DAVID_C}, stands as a dark shape in the wide, low cave mouth against the pale evening sky, one hand on the rock. {ONE}. Wide view.",
+S('U01b', '22:1', 'T', ['DAVID_M'], "Seen from {CAVEIN}, looking out: {DAVID_M}, stands as a dark shape in the wide, low cave mouth against the pale evening sky, one hand on the rock. {ONE}. Wide view.",
   "He stands in the cave mouth, one hand on the rock, and his shoulders rise and fall with his breath." + SAME)
-S('P142a', 'PSA 142:1', 'I', ['DAVID_C'], "Night, {CAVEIN}: {DAVID_C}, kneels alone on the earth floor beside {LAMP}, his face and open hands lifted, praying. {ONE}. {NOHALO}. Deep shadow all around. Medium-wide view.",
+S('P142a', 'PSA 142:1', 'I', ['DAVID_M'], "Night, {CAVEIN}: {DAVID_M}, kneels alone on the earth floor beside {LAMP}, his face and open hands lifted, praying. {ONE}. {NOHALO}. Deep shadow all around. Medium-wide view.",
   "He kneels with lifted face and open hands and prays with a few quiet words. The small lamp flame stays small." + LIPS + SAME)
-S('P142b', 'PSA 142:4', 'I', ['DAVID_C'], "Close view of {DAVID_C}, sitting against the cave wall in the weak light of a small lamp, looking to his right into empty darkness, lonely and tired. {ONE}. {NOHALO}. {CAVEBG}.",
+S('P142b', 'PSA 142:4', 'I', ['DAVID_M'], "Close view of {DAVID_M}, sitting against the cave wall in the weak light of a small lamp, looking to his right into empty darkness, lonely and tired. {ONE}. {NOHALO}. {CAVEBG}.",
   "He slowly turns his eyes to the dark on his right, then lowers them, and breathes." + SHUT + EYES + SAME)
-S('P142c', 'PSA 142:5', 'I', ['DAVID_C'], "First light falls through the cave mouth: {DAVID_C}, sits on a stone just inside with {LYRE}, on his knee, his face lifted to the soft light, peaceful. {ONE}. {NOLIGHTFIG}. {CAVEBG}. Medium view.",
+S('P142c', 'PSA 142:5', 'I', ['DAVID_M'], "First light falls through the cave mouth: {DAVID_M}, sits on a stone just inside with {LYRE}, on his knee, his face lifted to the soft light, peaceful. {ONE}. {NOLIGHTFIG}. {CAVEBG}. Medium view.",
   "His fingers move slowly over the strings and he sings a few quiet words. The lyre keeps its shape." + LIPS + LIGHT)
 S('U01c', '22:1', 'T', ['ELIAB', 'ABINADAB', 'SHAMMAH'], "In the yard of a stone farmhouse at Bethlehem, by night: three brothers put their heads together over urgent news. On the left {ELIAB}, in the middle {ABINADAB}, on the right {SHAMMAH}. {THREEP}: three men. Behind them there is only a low stone wall in the dark. Medium view.",
   "The man in the middle whispers a few words; the other two listen and look at each other." + LIPS + SAME)
 S('U01d', '22:1', 'T', ['JESSE'], "At daybreak a family walks down a stony hillside path with bundles on their backs: in front {JESSE}, leaning on a plain stick, and at his side {MOTHER}; behind them follow about ten grown men and women of their household, {ISRAEL}, with bundles. {HILLSJ}. No animals. Medium-wide view from the side.",
   "The family walks slowly on in the direction they already face and stays in the picture." + SHUT + AIR + SAME)
-S('U01e', '22:1', 'T', ['DAVID_C', 'JESSE'], "In front of {CAVE}: {DAVID_C}, on the left, embraces his old father, {JESSE}, on the right, and lays his forehead against the old man's; beside them stands {MOTHER}, with her hands folded. {THREEP}: two men and one woman. Medium view.",
+S('U01e', '22:1', 'T', ['DAVID_M', 'JESSE'], "In front of {CAVE}: {DAVID_M}, on the left, embraces his old father, {JESSE}, on the right, and lays his forehead against the old man's; beside them stands {MOTHER}, with her hands folded. {THREEP}: two men and one woman. Medium view.",
   "The young man holds his father, both with closed eyes, breathing quietly; the mother looks at them." + SHUT + SAME)
 S('U02a', '22:2', 'T', [], "From many sides, up stony paths in the dry foothills, ragged Israelite men come one by one and in small groups toward {CAVE}: {BAND}. No weapons, no flags, no animals. Very wide view from above in early light.",
   "The small figures walk slowly on along the paths in the direction they already face, toward the cave." + AIR + SAME)
 S('U02b', '22:2', 'T', [], "Three men sit on stones by a rock wall, each with his own trouble: on the left a gaunt man with haunted eyes hugs his knees; in the middle a man turns an empty leather purse inside out in his hands; on the right a bitter, scarred man stares straight ahead with clenched jaw. All are bearded Israelites in worn wool tunics. {THREEP}: three men. {NOBLOOD}. {ROCKBG}. Medium view.",
   "The three men sit still and breathe; the man in the middle lets the empty purse hang from his hand. Nothing falls out of it." + SHUT + SAME)
-S('U02c', '22:2', 'T', ['DAVID_C'], "In front of {CAVE}: {DAVID_C}, stands on a low rock on the left, with his open hand held out, and before him a crowd of men looks up at him: {BAND}. {ONLYD}. Hands empty, no weapons. Medium-wide view in warm light.",
+S('U02c', '22:2', 'T', ['DAVID_M'], "In front of {CAVE}: {DAVID_M}, stands on a low rock on the left, with his open hand held out, and before him a crowd of men looks up at him: {BAND}. {ONLYD}. Hands empty, no weapons. Medium-wide view in warm light.",
   "He speaks a few quiet words with his open hand held out; the men listen and look up at him." + LIPS + SAME)
-S('U02d', '22:2', 'T', ['DAVID_C'], "Evening at {CAVE}: several hundred men, far too many to count, sit and stand on the hillside round many small fires: {BAND}. In front, by the nearest fire, stands {DAVID_C}, and looks over them all. {ONLYD}. No tents, no buildings. Very wide view.",
+S('U02d', '22:2', 'T', ['DAVID_M'], "Evening at {CAVE}: several hundred men, far too many to count, sit and stand on the hillside round many small fires: {BAND}. In front, by the nearest fire, stands {DAVID_M}, and looks over them all. {ONLYD}. No tents, no buildings. Very wide view.",
   "The men sit quietly round the fires; the one standing in front turns his head slowly over the hillside. The fires stay small." + SAME)
-S('U03a', '22:3', 'T', ['DAVID_C', 'JESSE'], "High on a road of the wide, bare, reddish-brown tableland of Moab: {DAVID_C}, walks in front, leading by its rope a small grey donkey on which rides {MOTHER}; beside the donkey walks {JESSE}, leaning on a plain stick. {THREEP}, and one donkey. Far below behind them lies a deep, hazy valley. No buildings. Wide side view.",
+S('U03a', '22:3', 'T', ['DAVID_M', 'JESSE'], "High on a road of the wide, bare, reddish-brown tableland of Moab: {DAVID_M}, walks in front, leading by its rope a small grey donkey on which rides {MOTHER}; beside the donkey walks {JESSE}, leaning on a plain stick. {THREEP}, and one donkey. Far below behind them lies a deep, hazy valley. No buildings. Wide side view.",
   "They walk slowly forward in the direction they already face. Exactly three people and one donkey." + SHUT + AIR + SAME)
-S('U03b', '22:3', 'T', ['DAVID_C', 'JESSE'], "Scene in {MOABHALL}: on the right {KMOAB}, sits on a plain wooden chair; before him on the left stands {DAVID_C}, his open hand on his chest, asking; a step behind David wait {JESSE}, and {MOTHER}, side by side. Exactly three men and one woman. {ONLYD}. Medium-wide view.",
+S('U03b', '22:3', 'T', ['DAVID_M', 'JESSE'], "Scene in {MOABHALL}: on the right {KMOAB}, sits on a plain wooden chair; before him on the left stands {DAVID_M}, his open hand on his chest, asking; a step behind David wait {JESSE}, and {MOTHER}, side by side. Exactly three men and one woman. {ONLYD}. Medium-wide view.",
   "The young man speaks quietly and respectfully, his hand on his chest; the king listens, his mouth closed; the old couple wait." + LIPS + SAME)
-S('U03c', '22:3', 'T', ['DAVID_C'], "Close view of {DAVID_C}, indoors, asking earnestly and humbly, his eyes on someone outside the picture on the right. {ONE}. {NOHALO}. Behind him there is only a dark-grey stone wall in shadow.",
+S('U03c', '22:3', 'T', ['DAVID_M'], "Close view of {DAVID_M}, indoors, asking earnestly and humbly, his eyes on someone outside the picture on the right. {ONE}. {NOHALO}. Behind him there is only a dark-grey stone wall in shadow.",
   "He speaks a few quiet, earnest words." + LIPS + EYES + SAME)
-S('U04a', '22:4', 'T', ['DAVID_C', 'JESSE'], "At the doorway of a plain house of dark-grey stone in Moab: {DAVID_C}, takes leave of his parents: he bends and holds the hands of {MOTHER}, while {JESSE}, lays a hand on his son's shoulder. {THREEP}: two men and one woman. Medium view.",
+S('U04a', '22:4', 'T', ['DAVID_M', 'JESSE'], "At the doorway of a plain house of dark-grey stone in Moab: {DAVID_M}, takes leave of his parents: he bends and holds the hands of {MOTHER}, while {JESSE}, lays a hand on his son's shoulder. {THREEP}: two men and one woman. Medium view.",
   "The son holds his mother's hands; the father's hand rests still on his shoulder. They look at one another." + SHUT + SAME)
-S('U05a', '22:5', 'T', ['GAD', 'DAVID_C'], "On the bare rock of a hilltop: {GAD}, stands on the left, leaning toward David and pointing with his whole arm toward green hills far off on the right; {DAVID_C}, stands on the right and listens, his face serious. {TWO}. {ROCKBG}. Medium view.",
+S('U05a', '22:5', 'T', ['GAD', 'DAVID_M'], "On the bare rock of a hilltop: {GAD}, stands on the left, leaning toward David and pointing with his whole arm toward green hills far off on the right; {DAVID_M}, stands on the right and listens, his face serious. {TWO}. {ROCKBG}. Medium view.",
   "The gaunt man speaks urgently but quietly, his arm held out toward the hills; the young man listens, his mouth closed." + LIPS + SAME)
 S('U05b', '22:5', 'T', ['GAD'], "Close view of {GAD}, out of doors, speaking with burning, certain eyes. {ONE}. {NOHALO}. {ROCKBG}.",
   "He speaks a few quiet, certain words and looks straight ahead." + LIPS + EYES + SAME)
-S('U05c', '22:5', 'T', ['DAVID_C'], "Into {HERETH}: {DAVID_C}, walks in front with a plain wooden staff, and behind him in a long file follow {BAND}. {ONLYD}. No animals, no tents. Wide view from the side.",
+S('U05c', '22:5', 'T', ['DAVID_M'], "Into {HERETH}: {DAVID_M}, walks in front with a plain wooden staff, and behind him in a long file follow {BAND}. {ONLYD}. No animals, no tents. Wide view from the side.",
   "The men walk slowly on between the trunks in the direction they already face." + SHUT + AIR + SAME)
 
 # ==================== 22:6-10 Saul under the tamarisk
-S('U06a', '22:6', 'T', ['SAUL'], "On the hill at Gibeah stands {TAMARISK}: under it on a flat rock sits {SAUL}, holding in his right hand {SPEAR}, and around him on all sides stand about fifteen of {SMEN}. {TALLS}. Below lies {GIBEAH}. Wide view.",
+S('U06a', '22:6', 'T', ['SAUL'], "On the hill at Gibeah stands {TAMARISK}: under it on a flat rock sits {SAUL}, holding in his right hand {SPEAR}, and around him on all sides stand about fifteen of {SMEN}. {TALLS}. No houses near them: only far off in the valley, very small, a few flat stone roofs. Wide view.",
   "The king sits still and broods, his spear upright in his hand; the men around him stand and wait." + SPEARM + SHUT + SAME)
 S('U06b', '22:6', 'T', ['SAUL'], "Close view of {SAUL}, sitting under tamarisk branches, his hand clenched round the shaft of his spear, his eyes dark with suspicion. {ONE}. {NOHALO}. {TREEBG}.",
   "He sits still, breathes heavily, and his eyes move slowly from left to right. The spear shaft stays upright." + SHUT + EYES + SAME)
@@ -124,7 +125,7 @@ S('U07c', '22:7', 'T', [], "Close view of a row of {SMEN}: five men side by side
   "The five men stand with lowered eyes; one swallows, one glances sideways. Exactly five men from beginning to end." + SHUT + SAME)
 S('U08a', '22:8', 'T', ['SAUL'], "Close view from the side of {SAUL}, his head thrust forward, accusing, his face twisted with hurt and anger. {ONE}. {NOHALO}. {TREEBG}.",
   "He speaks through clenched jaws, low and bitter." + LIPS + EYES + SAME)
-S('U08b', '22:8', 'T', ['JONATHAN', 'DAVID_C'], "A memory: in an open field at evening {JONATHAN}, on the left, and {DAVID_C}, on the right, clasp each other's forearms and look into each other's eyes like brothers. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. {HILLBG}. Medium view.",
+S('U08b', '22:8', 'T', ['JONATHAN', 'DAVID_M'], "A memory: in an open field at evening {JONATHAN}, on the left, and {DAVID_M}, on the right, clasp each other's forearms and look into each other's eyes like brothers. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. {HILLBG}. Medium view.",
   "The two men hold each other's forearms still and look at each other." + SHUT + SAME)
 S('U08c', '22:8', 'T', ['SAUL'], "Under {TAMARISK}: {SAUL}, stands alone in the middle, pressing one fist to his chest, his other hand on his upright spear, and round him in a wide, empty circle stand {SMEN}, silent. {TALLS}. Wide view from slightly above.",
   "The king stands with his fist on his chest and looks from man to man; nobody comes nearer." + SPEARM + SHUT + SAME)
@@ -132,9 +133,9 @@ S('U09a', '22:9', 'T', ['DOEG', 'SAUL'], "Under {TAMARISK}: {DOEG}, steps forwar
   "The man on the left speaks quietly and points away with one hand; the king turns his eyes on him and listens, his mouth closed." + LIPS + SPEARM + SAME)
 S('U09b', '22:9', 'T', ['DOEG'], "Close view of {DOEG}, speaking slyly, his eyes half closed. {ONE}. {NOHALO}. {TREEBG}.",
   "He speaks a few smooth, quiet words and watches the effect." + LIPS + EYES + SAME)
-S('U09c', '22:9', 'T', ['DAVID_C', 'AHIMELECH'], "A memory: in the doorway of a plain tent of white and brown cloth stand {AHIMELECH}, on the right, and {DAVID_C}, on the left, talking, seen from a distance from behind a stone wall in the foreground, as if someone were spying on them. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze.",
+S('U09c', '22:9', 'T', ['DAVID_M', 'AHIMELECH'], "A memory: in the doorway of a plain tent of white and brown cloth stand {AHIMELECH}, on the right, and {DAVID_M}, on the left, talking, seen from a distance from behind a stone wall in the foreground, as if someone were spying on them. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze.",
   "The two far men stand and talk quietly; nobody comes out from behind the wall." + SHUT + SAME)
-S('U10a', '22:10', 'T', ['AHIMELECH', 'DAVID_C'], "A memory: {AHIMELECH}, on the right, hands five round, flat, brown loaves of bread in a cloth to {DAVID_C}, on the left, who receives them with both hands. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Behind them only plain cloth. Medium view.",
+S('U10a', '22:10', 'T', ['AHIMELECH', 'DAVID_M'], "A memory: {AHIMELECH}, on the right, hands five round, flat, brown loaves of bread in a cloth to {DAVID_M}, on the left, who receives them with both hands. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Behind them only plain cloth. Medium view.",
   "Both men hold the cloth with the bread and stand still, looking at each other. The bread stays in the cloth." + SHUT + SAME)
 S('U10b', '22:10', 'T', [], "A memory: two hands lift a large, broad bronze-hilted sword in a dark leather sheath, half unwrapped from a dark cloth, on a plain wooden table. {HANDS}. The blade stays in its sheath. Painted as a memory, in soft, muted light. Close view.",
   "The hands hold the sheathed sword still on the cloth and lift it very slightly. The blade never leaves the sheath.")
@@ -154,7 +155,7 @@ S('U13a', '22:13', 'T', ['SAUL'], "Close view of {SAUL}, leaning forward, one fi
   "He accuses in a low, hard voice, his pointing hand held still." + LIPS + EYES + SAME)
 S('U14a', '22:14', 'T', ['AHIMELECH', 'SAUL'], "Under {TAMARISK}: {AHIMELECH}, on the left, stands upright and speaks boldly, both open hands held out, to {SAUL}, who sits on the right with his upright spear and glares at him. {TWO} near us; behind them, out of focus, white-robed priests. Medium view.",
   "The priest speaks earnestly with open hands; the king glares, his mouth closed." + LIPS + SPEARM + SAME)
-S('U14b', '22:14', 'T', ['DAVID_C'], "A memory of honour: {DAVID_C}, walks at the head of a company of Israelite soldiers through a cheering village street, {ISR}, his face glad and modest. {ONLYD}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Medium-wide view.",
+S('U14b', '22:14', 'T', ['DAVID_M'], "A memory of honour: {DAVID_M}, walks at the head of a company of Israelite soldiers through a cheering village street, {ISR}, his face glad and modest. {ONLYD}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Medium-wide view.",
   "The young man and the soldiers behind him walk slowly toward us and stay at almost the same distance. The spears stay upright." + SHUT + AIR)
 S('U15a', '22:15', 'T', ['AHIMELECH'], "Close view of {AHIMELECH}, one hand laid flat on his chest, pleading for his family, his eyes full of concern. {ONE}. {NOHALO}. Behind him, out of focus, only white linen robes.",
   "He pleads quietly, his hand on his chest." + LIPS + EYES + SAME)
@@ -188,15 +189,15 @@ S('U20a', '22:20', 'T', ['ABIATHAR'], "Night: {ABIATHAR}, alone, hurries down a 
   "He stands on the slope, breathing hard, and looks back at the far glow, the white linen held close. The glow stays small." + SHUT + SAME)
 S('U20b', '22:20', 'T', ['ABIATHAR'], "At first light in {HERETH}: {ABIATHAR}, exhausted and dusty, leans with one hand on a tree trunk; before him two of David's men in worn wool tunics have risen from beside a small fire and look at him. Exactly three men. Medium-wide view.",
   "The exhausted man leans on the tree and breathes hard; the two others stand and look at him." + SHUT + SAME)
-S('U21a', '22:21', 'T', ['ABIATHAR', 'DAVID_C'], "Among old oak trunks: {ABIATHAR}, on the left, on his knees, tells his news with a stricken face to {DAVID_C}, on the right, who bends down and holds him by both arms. {TWO}. {WOODBG}. Medium view.",
+S('U21a', '22:21', 'T', ['ABIATHAR', 'DAVID_M'], "Among old oak trunks: {ABIATHAR}, on the left, on his knees, tells his news with a stricken face to {DAVID_M}, on the right, who bends down and holds him by both arms. {TWO}. {WOODBG}. Medium view.",
   "The kneeling man speaks a few broken words; the other holds him by the arms and listens. The faces stay as they are painted." + LIPS + SAME)
-S('U21b', '22:21', 'T', ['DAVID_C'], "Close view of {DAVID_C}, among trees, as he hears of the killing: his face drained, his eyes wide and dark. {ONE}. {NOHALO}. {WOODBG}.",
+S('U21b', '22:21', 'T', ['DAVID_M'], "Close view of {DAVID_M}, among trees, as he hears of the killing: his face drained, his eyes wide and dark. {ONE}. {NOHALO}. {WOODBG}.",
   "He stands quite still, then slowly closes his eyes and lowers his head. His face stays dry." + SHUT + EYES + SAME)
-S('U22b', '22:22', 'T', ['DAVID_C', 'ABIATHAR'], "Among old oaks: {DAVID_C}, on the right, stands with one hand pressed to his own chest and confesses his guilt to {ABIATHAR}, on the left, who sits on a root and looks up at him. {TWO}. {WOODBG}. Medium view.",
+S('U22b', '22:22', 'T', ['DAVID_M', 'ABIATHAR'], "Among old oaks: {DAVID_M}, on the right, stands with one hand pressed to his own chest and confesses his guilt to {ABIATHAR}, on the left, who sits on a root and looks up at him. {TWO}. {WOODBG}. Medium view.",
   "The standing man speaks quietly, his hand on his chest; the other looks up at him, his mouth closed." + LIPS + SAME)
-S('U23a', '22:23', 'T', ['DAVID_C', 'ABIATHAR'], "Close view: {DAVID_C}, on the right, lays his arm round the shoulders of {ABIATHAR}, on the left, and speaks to him firmly and kindly; both in the warm light of a small fire. {TWO}. {NOHALO}. {WOODBG}.",
+S('U23a', '22:23', 'T', ['DAVID_M', 'ABIATHAR'], "Close view: {DAVID_M}, on the right, lays his arm round the shoulders of {ABIATHAR}, on the left, and speaks to him firmly and kindly; both in the warm light of a small fire. {TWO}. {NOHALO}. {WOODBG}.",
   "The one on the right speaks a few quiet words, his arm resting still round the other's shoulders." + LIPS + SAME)
-S('U23b', '22:23', 'T', ['ABIATHAR', 'DAVID_C'], "Evening in {HERETH}: round a small fire sit {DAVID_C}, and beside him {ABIATHAR}, wrapped in a blanket, and around them a ring of {BAND}. {ONLYD}. Medium-wide view.",
+S('U23b', '22:23', 'T', ['ABIATHAR', 'DAVID_M'], "Evening in {HERETH}: round a small fire sit {DAVID_M}, and beside him {ABIATHAR}, wrapped in a blanket, and around them a ring of {BAND}. {ONLYD}. Medium-wide view.",
   "The men sit quietly round the fire; one hands on nothing and nobody stands up. The fire stays small." + SHUT + SAME)
 S('P52a', 'PSA 52:1', 'I', ['DOEG'], "{DOEG}, stands alone at the top of a hill at dusk, his chin raised, boasting, his hand on the hilt of his sheathed sword, a dark shape against a heavy sky. {ONE}. {NOHALO}. {OPENBG}. View from low down.",
   "He stands still with raised chin and breathes. The sword stays in its sheath." + SHUT + SAME)
@@ -204,33 +205,33 @@ S('P52b', 'PSA 52:2', 'I', [], "Close view of an ancient bronze razor with a dul
   "The lamp flame trembles a little and stays small. The dull bronze blade does not move and does not flash.")
 S('P52c', 'PSA 52:8', 'I', [], "One great, old, flourishing olive tree with a broad gnarled trunk and a full, shining silver-green crown stands in a quiet stone-walled courtyard in soft morning light. No people. {NOLIGHTFIG}. No temple, no columns. Wide view.",
   "The silver-green leaves stir gently in the morning light." + AIR + LIGHT)
-S('P52d', 'PSA 52:8', 'I', ['DAVID_C'], "Under the branches of an old olive tree at sunrise: {DAVID_C}, sits against the trunk with {LYRE}, on his knee and sings quietly, his face at peace. {ONE}. {NOHALO}. {HILLBG}. Medium view.",
+S('P52d', 'PSA 52:8', 'I', ['DAVID_M'], "Under the branches of an old olive tree at sunrise: {DAVID_M}, sits against the trunk with {LYRE}, on his knee and sings quietly, his face at peace. {ONE}. {NOHALO}. {HILLBG}. Medium view.",
   "His fingers move slowly over the strings and he sings a few quiet words. The lyre keeps its shape." + LIPS + LIGHT)
 
 # ==================== 23:1-6 Keilah
 S('W01a', '23:1', 'T', [], "On {FLOOR}: {PHIL}, load sacks of grain onto donkeys, and Israelite farmers in plain wool tunics stand aside, held back by two soldiers with crossed spears. {NOBLOOD}. {NODEAD}. Below lies {KEILAH}. Wide view.",
   "The soldiers carry sacks slowly toward the donkeys; the farmers stand aside. Nobody strikes anyone and the spears stay as they are." + SHUT + AIR + SAME)
-S('W01b', '23:1', 'T', ['DAVID_C'], "At the edge of a wood: a breathless young Israelite man in a dusty cream wool tunic, on the left, tells bad news, pointing back behind him, to {DAVID_C}, on the right, who listens with a frown. {TWO}. {WOODBG}. Medium view.",
+S('W01b', '23:1', 'T', ['DAVID_M'], "At the edge of a wood: a breathless young Israelite man in a dusty cream wool tunic, on the left, tells bad news, pointing back behind him, to {DAVID_M}, on the right, who listens with a frown. {TWO}. {WOODBG}. Medium view.",
   "The young man on the left speaks urgently but quietly, his arm held out behind him; the other listens, his mouth closed." + LIPS + SAME)
-S('W02a', '23:2', 'T', ['DAVID_C'], "Alone in a clearing among old oaks: {DAVID_C}, kneels on both knees with lifted face and open hands, asking God, {GODLIGHT}. {ONE}. {NOLIGHTFIG}. {NOHALO}. {WOODBG}. Medium-wide view.",
+S('W02a', '23:2', 'T', ['DAVID_M'], "Alone in a clearing among old oaks: {DAVID_M}, kneels on both knees with lifted face and open hands, asking God, {GODLIGHT}. {ONE}. {NOLIGHTFIG}. {NOHALO}. {WOODBG}. Medium-wide view.",
   "He kneels still with open hands and speaks a few quiet words upward." + LIPS + LIGHT)
-S('W03a', '23:3', 'T', ['DAVID_C'], "Among old oaks: a group of {BAND}, on the left, talk anxiously to {DAVID_C}, who stands on the right and listens; the foremost man, grey-bearded, spreads his empty hands. {ONLYD}. About eight men. {WOODBG}. Medium-wide view.",
+S('W03a', '23:3', 'T', ['DAVID_M'], "Among old oaks: a group of {BAND}, on the left, talk anxiously to {DAVID_M}, who stands on the right and listens; the foremost man, grey-bearded, spreads his empty hands. {ONLYD}. About eight men. {WOODBG}. Medium-wide view.",
   "The grey-bearded man speaks with spread hands; the others look worried; the one on the right listens, his mouth closed." + LIPS + SAME)
 S('W03b', '23:3', 'I', [], "What the men fear: a long, dense line of {PHIL}, stands across a dry plain, spears upright. {IMAGINED}. No tents, no buildings. Wide view.",
   "The line of soldiers stands still; only the feathers of the headdresses stir a little." + AIR + SAME)
-S('W04a', '23:4', 'T', ['DAVID_C'], "Night among the oaks, his men asleep on the ground far behind him: {DAVID_C}, stands with bowed head and one hand on a tree trunk, praying once more, {GODLIGHT}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
+S('W04a', '23:4', 'T', ['DAVID_M'], "Night among the oaks, his men asleep on the ground far behind him: {DAVID_M}, stands with bowed head and one hand on a tree trunk, praying once more, {GODLIGHT}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
   "He stands with bowed head and prays quietly." + LIPS + LIGHT)
-S('W04b', '23:4', 'T', ['DAVID_C'], "Close view of {DAVID_C}, looking up, sure now, his eyes bright with trust, soft golden light on his face. {ONE}. {NOHALO}. {WOODBG}.",
+S('W04b', '23:4', 'T', ['DAVID_M'], "Close view of {DAVID_M}, looking up, sure now, his eyes bright with trust, soft golden light on his face. {ONE}. {NOHALO}. {WOODBG}.",
   "He looks up, breathes in slowly and nods once." + SHUT + EYES + LIGHT)
-S('W05a', '23:5', 'T', ['DAVID_C'], "At daybreak: {DAVID_C}, strides downhill at the head of his men, a plain spear upright in his hand; behind him come {BAND}. {SPEARS}. {ONLYD}. {HILLSJ}. Wide view.",
+S('W05a', '23:5', 'T', ['DAVID_M'], "At daybreak: {DAVID_M}, strides downhill at the head of his men, a plain spear upright in his hand; behind him come {BAND}. {SPEARS}. {ONLYD}. {HILLSJ}. Wide view.",
   "The men stride slowly toward us and stay at almost the same distance. All spears stay upright." + SHUT + AIR)
-S('W05b', '23:5', 'T', ['DAVID_C'], "From behind and above: {DAVID_C}, with a round leather shield on his arm, leads {BAND}, running down a dry slope toward {PHIL}, who turn in surprise beside heaps of grain far below. {ONLYD}. {NOBLOOD}. {NODEAD}. Wide view.",
+S('W05b', '23:5', 'T', ['DAVID_M'], "From behind and above: {DAVID_M}, with a round leather shield on his arm, leads {BAND}, running down a dry slope toward {PHIL}, who turn in surprise beside heaps of grain far below. {ONLYD}. {NOBLOOD}. {NODEAD}. Wide view.",
   "The men run on down the slope away from us; the far soldiers below turn. Nobody is struck and nobody falls." + AIR)
 S('W05c', '23:5', 'T', [], "{PHIL}, flee away from us across a dry plain in disorder, seen from behind; dropped round shields and a few feathered headdresses lie on the ground in the foreground. {NOBLOOD}. {NODEAD}. Wide view.",
   "The far soldiers run on away from us and grow smaller; the things on the ground lie still." + AIR + SAME)
 S('W05d', '23:5', 'T', [], "Driving captured livestock: {BAND}, walk beside a herd of brown cattle, sheep and goats up a dusty road toward the open gates of {KEILAH}. Wide view from the side.",
   "The men and the animals walk slowly on in the direction they already face." + SHUT + AIR + SAME)
-S('W05e', '23:5', 'T', ['DAVID_C'], "Inside the open gateway of a small walled town of rough field stone: {DAVID_C}, stands in the middle, and round him press thankful {KEILAHMEN}; an old woman holds his hand in both of hers, and a father lifts his small son to see. {ONLYD}. No weapons. Medium-wide view.",
+S('W05e', '23:5', 'T', ['DAVID_M'], "Inside the open gateway of a small walled town of rough field stone: {DAVID_M}, stands in the middle, and round him press thankful {KEILAHMEN}; an old woman holds his hand in both of hers, and a father lifts his small son to see. {ONLYD}. No weapons. Medium-wide view.",
   "The old woman holds his hand; the people round him look at him gladly with closed lips. He bows his head a little." + SHUT + SAME)
 S('W06a', '23:6', 'T', ['ABIATHAR'], "Close view of {ABIATHAR}, {ABED}, standing before a wall of rough field stone. {ONE}. {NOHALO}. The linen garment is plain and white, with long ties.",
   "He holds the folded linen close and looks down at it, breathing quietly." + SHUT + EYES + SAME)
@@ -242,19 +243,19 @@ S('W07b', '23:7', 'I', [], "The heavy wooden gates of a small stone-walled town,
   "Nothing moves: the gates stay shut and only the light on the wood is seen." + LIGHT)
 S('W08a', '23:8', 'T', ['SAUL'], "On the open ground before {GIBEAH}: {SAUL}, stands on a rock on the right with his upright spear, and before him gather hundreds of Israelite soldiers: {ISR}. {TALLS}. No flags. Wide view.",
   "The soldiers stand gathered with upright spears; the king on the rock looks over them." + SPEARM + SHUT + AIR + SAME)
-S('W09a', '23:9', 'T', ['DAVID_C', 'ABIATHAR'], "Scene {HOUSEIN}, by lamplight: {DAVID_C}, on the left, turns with an urgent face and holds out his hand to {ABIATHAR}, on the right, who comes to him, {ABED}. {TWO}. {INDOORS}. Medium view.",
+S('W09a', '23:9', 'T', ['DAVID_M', 'ABIATHAR'], "Scene {HOUSEIN}, by lamplight: {DAVID_M}, on the left, turns with an urgent face and holds out his hand to {ABIATHAR}, on the right, who comes to him, {ABED}. {TWO}. {INDOORS}. Medium view.",
   "The one on the left speaks a few urgent words, his open hand held out; the priest takes one small step and holds the linen close." + LIPS + SAME)
-S('W10a', '23:10', 'T', ['DAVID_C', 'ABIATHAR'], "Scene {HOUSEIN}, at night: {DAVID_C}, kneels on the left with lifted face and open hands; beside him on the right stands {ABIATHAR}, who has put a plain white linen ephod on over his robe, with bowed head, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
+S('W10a', '23:10', 'T', ['DAVID_M', 'ABIATHAR'], "Scene {HOUSEIN}, at night: {DAVID_M}, kneels on the left with lifted face and open hands; beside him on the right stands {ABIATHAR}, who has put a plain white linen ephod on over his robe, with bowed head, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
   "The kneeling man prays with a few quiet words; the priest stands with bowed head." + LIPS + LIGHT)
 S('W10b', '23:10', 'I', [], "What is feared: {KEILAH}, lies surrounded on all sides by the campfires and dark masses of a great army at night. {IMAGINED}. No flames on the houses. Very wide view from above.",
   "The many small campfires glimmer; nothing else moves." + SAME)
-S('W11a', '23:11', 'T', ['DAVID_C'], "Close view of {DAVID_C}, praying at night, his eyes closed, his hands clasped before his mouth, a soft light on his face from above. {ONE}. {NOHALO}. Behind him there is only a dark wall of rough stone.",
+S('W11a', '23:11', 'T', ['DAVID_M'], "Close view of {DAVID_M}, praying at night, his eyes closed, his hands clasped before his mouth, a soft light on his face from above. {ONE}. {NOHALO}. Behind him there is only a dark wall of rough stone.",
   "He prays with closed eyes and barely moving lips." + LIPS + LIGHT)
 S('W11b', '23:11', 'T', [], "Citizens of Keilah whisper together in a dark stone doorway and look anxiously over their shoulders: four Israelite townsmen with dark and grey beards in plain wool robes. Exactly four men. {IMAGINED}. Medium view.",
   "The four men whisper and one looks over his shoulder. Exactly four men from beginning to end." + LIPS + SAME)
-S('W12a', '23:12', 'T', ['DAVID_C'], "Scene {HOUSEIN}: {DAVID_C}, has heard the answer: he sits back on his heels, his hands sunk on his knees, sobered, looking at the floor, soft light fading behind him. {ONE}. {NOLIGHTFIG}. {INDOORS}. Medium view.",
+S('W12a', '23:12', 'T', ['DAVID_M'], "Scene {HOUSEIN}: {DAVID_M}, has heard the answer: he sits back on his heels, his hands sunk on his knees, sobered, looking at the floor, soft light fading behind him. {ONE}. {NOLIGHTFIG}. {INDOORS}. Medium view.",
   "He sits still with lowered eyes, breathes out slowly and then lifts his head." + SHUT + LIGHT)
-S('W13a', '23:13', 'T', ['DAVID_C'], "Before dawn: out of the open gates of {KEILAH}, {DAVID_C}, leads his men away in a long, silent column into the dark hills: {BAND}. {SPEARS}. {ONLYD}. Wide view.",
+S('W13a', '23:13', 'T', ['DAVID_M'], "Before dawn: out of the open gates of {KEILAH}, {DAVID_M}, leads his men away in a long, silent column into the dark hills: {BAND}. {SPEARS}. {ONLYD}. Wide view.",
   "The column walks slowly and silently on in the direction it already faces." + SHUT + AIR + SAME)
 S('W13b', '23:13', 'T', [], "Seen from high above: a long thin line of several hundred men winds between bare, stony hills, from one valley into the next. {HILLSJ}. No animals, no tents. Very wide view.",
   "The tiny line of men moves slowly on along the valley." + AIR + SAME)
@@ -262,29 +263,29 @@ S('W13c', '23:13', 'T', ['SAUL'], "Scene in {SHALL}: {SAUL}, sinks back on {SEAT
   "The king leans back slowly, his jaw set, and stares ahead. The spear leans still against the wall." + SHUT + SAME)
 
 # ==================== 23:14-18 Ziph; Psalm 63; Jonathan
-S('W14a', '23:14', 'T', ['DAVID_C'], "In {ZIPH}: {DAVID_C}, lies flat behind a rock at the top of a ridge with two of his men and looks down into the valley. Exactly three men. {ONLYD}. {ROCKBG}. Medium-wide view.",
+S('W14a', '23:14', 'T', ['DAVID_M'], "In {ZIPH}: {DAVID_M}, lies flat behind a rock at the top of a ridge with two of his men and looks down into the valley. Exactly three men. {ONLYD}. {ROCKBG}. Medium-wide view.",
   "The three men lie still and watch; one slowly turns his head to the other." + SHUT + SAME)
 S('W14b', '23:14', 'T', ['SAUL'], "In a deep, dry gully of {ZIPH}: {SAUL}, stands among his soldiers, {ISR}, shading his eyes with his hand and searching the empty cliffs above. {TALLS}. Wide view.",
   "The king turns his head slowly along the cliffs, his hand above his eyes; the soldiers stand and look. The spears stay upright." + SHUT + AIR + SAME)
-S('P63a', 'PSA 63:1', 'I', ['DAVID_C'], "In a dry and weary land without water: {DAVID_C}, kneels on cracked, pale desert earth under a white-hot sky, his empty hands open, his cracked lips parted, his face turned up in longing. {ONE}. {NOHALO}. {OPENBG}. No plants, no animals. Medium-wide view.",
+S('P63a', 'PSA 63:1', 'I', ['DAVID_M'], "In a dry and weary land without water: {DAVID_M}, kneels on cracked, pale desert earth under a white-hot sky, his empty hands open, his cracked lips parted, his face turned up in longing. {ONE}. {NOHALO}. {OPENBG}. No plants, no animals. Medium-wide view.",
   "He kneels with open hands, looks up and speaks a few quiet words." + LIPS + AIR + LIGHT)
-S('W15a', '23:15', 'T', ['DAVID_C'], "In {HORESH}: {DAVID_C}, stands half hidden behind an oak trunk and looks out anxiously; far off in the open valley a long column of soldiers moves, tiny. {ONE} near us. Medium-wide view.",
+S('W15a', '23:15', 'T', ['DAVID_M'], "In {HORESH}: {DAVID_M}, stands half hidden behind an oak trunk and looks out anxiously; far off in the open valley a long column of soldiers moves, tiny. {ONE} near us. Medium-wide view.",
   "He stands still behind the trunk and watches; the tiny far column creeps slowly on." + SHUT + AIR + SAME)
 S('W16a', '23:16', 'T', ['JONATHAN'], "Alone, {JONATHAN}, makes his way uphill between the trees of {HORESH}, pushing a branch aside with his hand, his face eager. {ONE}. Medium-wide view.",
   "He holds the branch aside, looks ahead and takes one slow step." + SHUT + SAME)
-S('W16b', '23:16', 'T', ['JONATHAN', 'DAVID_C'], "Among low oaks: {JONATHAN}, on the left, and {DAVID_C}, on the right, embrace like brothers, faces on each other's shoulders. {TWO}. {WOODBG}. Medium view.",
+S('W16b', '23:16', 'T', ['JONATHAN', 'DAVID_M'], "Among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, embrace like brothers, faces on each other's shoulders. {TWO}. {WOODBG}. Medium view.",
   "The two friends stand in a firm embrace and breathe; their arms stay round each other's shoulders." + SHUT + SAME)
-S('W16c', '23:16', 'T', ['JONATHAN', 'DAVID_C'], "Close view: {JONATHAN}, on the left, clasps the right hand of {DAVID_C}, on the right, in both his own and strengthens him, his face full of faith. {TWO}. {NOHALO}. {WOODBG}.",
+S('W16c', '23:16', 'T', ['JONATHAN', 'DAVID_M'], "Close view: {JONATHAN}, on the left, clasps the right hand of {DAVID_M}, on the right, in both his own and strengthens him, his face full of faith. {TWO}. {NOHALO}. {WOODBG}.",
   "The one on the left speaks quietly and holds the other's hand firmly; the hands stay clasped from start to finish." + LIPS + SAME)
 S('W17a', '23:17', 'T', ['JONATHAN'], "Close view of {JONATHAN}, among trees, speaking warmly and with certainty, looking at someone outside the picture on the right. {ONE}. {NOHALO}. {WOODBG}.",
   "He speaks a few warm, quiet words." + LIPS + EYES + SAME)
-S('W17b', '23:17', 'I', ['DAVID_C', 'JONATHAN'], "What is hoped for: {DAVID_C}, sits on a plain wooden throne with a simple gold circlet on his hair, and at his right hand stands {JONATHAN}, glad. {TWO}. {IMAGINED}. Behind them there is only golden haze.",
+S('W17b', '23:17', 'I', ['DAVID_M', 'JONATHAN'], "What is hoped for: {DAVID_M}, sits on a plain wooden throne with a simple gold circlet on his hair, and at his right hand stands {JONATHAN}, glad. {TWO}. {IMAGINED}. Behind them there is only golden haze.",
   "The two men look ahead calmly and breathe. The golden haze stays as it is." + SHUT + LIGHT)
-S('W17c', '23:17', 'T', ['DAVID_C'], "Close view of {DAVID_C}, listening among trees, new courage coming into his tired face. {ONE}. {NOHALO}. {WOODBG}.",
+S('W17c', '23:17', 'T', ['DAVID_M'], "Close view of {DAVID_M}, listening among trees, new courage coming into his tired face. {ONE}. {NOHALO}. {WOODBG}.",
   "He listens, breathes in, and slowly lifts his head." + SHUT + EYES + SAME)
-S('W18a', '23:18', 'T', ['JONATHAN', 'DAVID_C'], "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_C}, on the right, stand facing each other, their right hands clasped and their left hands lifted, making a covenant before the LORD, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
+S('W18a', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, stand facing each other, their right hands clasped and their left hands lifted, making a covenant before the LORD, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
   "The two men stand still with clasped right hands and lifted left hands and look at each other." + SHUT + LIGHT)
-S('W18b', '23:18', 'T', ['JONATHAN', 'DAVID_C'], "Evening at the edge of the wood: in the foreground on the right {DAVID_C}, stands under an oak, seen from behind, his hand lifted in farewell; far off, small on the stony path, {JONATHAN}, looks back once. {TWO}. {OPENBG}. Wide view.",
+S('W18b', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "Evening at the edge of the wood: in the foreground on the right {DAVID_M}, stands under an oak, seen from behind, his hand lifted in farewell; far off, small on the stony path, {JONATHAN}, looks back once. {TWO}. {OPENBG}. Wide view.",
   "The far man stands and looks back; the one in front holds up his hand and lowers it slowly." + SHUT + AIR + SAME)
 
 # ==================== 23:19-23 the Ziphites; Psalm 54
@@ -296,33 +297,33 @@ S('W21a', '23:21', 'T', ['SAUL'], "Close view of {SAUL}, indoors, moved, one han
   "He speaks a few warm, weary words, his hand held still." + LIPS + EYES + SAME)
 S('W22a', '23:22', 'T', ['SAUL'], "Scene in {SHALL}, by lamplight: {SAUL}, stands and bends over a table on which a few pebbles and twigs are laid out like hills and paths on a sheet of plain cloth, and points to one pebble; {ZIPHITES}, stand round the table and look. {TALLS}. Exactly four men. {INDOORS}. No writing. Medium view.",
   "The king points to the pebble and speaks low; the three men look at the table." + LIPS + SAME)
-S('W22b', '23:22', 'I', ['DAVID_C'], "As the king imagines him: {DAVID_C}, slips between two dark rocks at dusk, half seen, glancing back with quick, clever eyes. {ONE}. Painted as a shadowy vision with the edges of the picture fading into darkness. {OPENBG}. Medium view.",
+S('W22b', '23:22', 'I', ['DAVID_M'], "As the king imagines him: {DAVID_M}, slips between two dark rocks at dusk, half seen, glancing back with quick, clever eyes. {ONE}. Painted as a shadowy vision with the edges of the picture fading into darkness. {OPENBG}. Medium view.",
   "He stands half hidden between the rocks and only his eyes move." + SHUT + SAME)
 S('W23a', '23:23', 'T', [], "Spies: {ZIPHITES}, creep along a rocky ledge in {ZIPH}, and peer down at fresh footprints in the sand of a dry gully. {THREEP}: three men. Medium-wide view.",
   "The three men crouch still and look down at the footprints; one points at them." + SHUT + AIR + SAME)
-S('P54a', 'PSA 54:1', 'I', ['DAVID_C'], "Among pale boulders at night, under a few stars: {DAVID_C}, kneels with both arms stretched upward, crying to God. {ONE}. {NOHALO}. {OPENBG}. Wide view.",
+S('P54a', 'PSA 54:1', 'I', ['DAVID_M'], "Among pale boulders at night, under a few stars: {DAVID_M}, kneels with both arms stretched upward, crying to God. {ONE}. {NOHALO}. {OPENBG}. Wide view.",
   "He kneels with lifted arms and prays quietly. Every star stays exactly where it is and no streak of light crosses the sky." + LIPS + SAME)
 S('P54b', 'PSA 54:3', 'I', [], "Ruthless men seek him: a line of dark armed figures with spears stands along the crest of a stony ridge at dusk, faceless shapes against a dull red sky. No flags, no horses. Wide view from below.",
   "The dark figures stand still on the ridge; the spears stay upright." + SAME)
-S('P54c', 'PSA 54:4', 'I', ['DAVID_C'], "Close view of {DAVID_C}, at daybreak among rocks, the fear gone from his face, his eyes lifted, calm trust in them. {ONE}. {NOHALO}. {ROCKBG}.",
+S('P54c', 'PSA 54:4', 'I', ['DAVID_M'], "Close view of {DAVID_M}, at daybreak among rocks, the fear gone from his face, his eyes lifted, calm trust in them. {ONE}. {NOHALO}. {ROCKBG}.",
   "He looks up, breathes out slowly and speaks a few quiet words." + LIPS + EYES + LIGHT)
 
 # ==================== 23:24-29 Maon and the rock
-S('W24b', '23:24', 'T', ['DAVID_C'], "{MAON}: very small in the vast landscape {DAVID_C}, and his men walk in a long file along a ridge: {BAND}. {ONLYD}. Very wide view under a burning sky.",
+S('W24b', '23:24', 'T', ['DAVID_M'], "{MAON}: very small in the vast landscape {DAVID_M}, and his men walk in a long file along a ridge: {BAND}. {ONLYD}. Very wide view under a burning sky.",
   "The tiny file of men walks slowly on along the ridge." + AIR + LIGHT)
 S('W25a', '23:25', 'T', ['SAUL'], "Through a dry ravine of {MAON}: {SAUL}, strides at the head of his soldiers, {ISR}, his spear upright in his hand, his face set. {TALLS}. Wide view.",
   "The king and his soldiers stride slowly toward us and stay at almost the same distance. All spears stay upright." + SHUT + AIR)
-S('W25b', '23:25', 'T', ['DAVID_C'], "{DAVID_C}, climbs down a steep, bare rock face into a shadowed desert ravine, and his men climb down after him: {BAND}. {ONLYD}. No ropes. Wide view.",
+S('W25b', '23:25', 'T', ['DAVID_M'], "{DAVID_M}, climbs down a steep, bare rock face into a shadowed desert ravine, and his men climb down after him: {BAND}. {ONLYD}. No ropes. Wide view.",
   "The men climb slowly down, hands on the rock. Nobody falls and no stones fall." + SHUT + AIR + SAME)
-S('W25c', '23:25', 'T', ['DAVID_C'], "At the foot of a huge, lonely crag of tawny rock: {DAVID_C}, stands with one hand on the stone among a few of his men and listens to a lookout, a lean young man in a rust-coloured tunic who points back along the ravine. {ONLYD}. Exactly six men. Medium-wide view.",
+S('W25c', '23:25', 'T', ['DAVID_M'], "At the foot of a huge, lonely crag of tawny rock: {DAVID_M}, stands with one hand on the stone among a few of his men and listens to a lookout, a lean young man in a rust-coloured tunic who points back along the ravine. {ONLYD}. Exactly six men. Medium-wide view.",
   "The lookout speaks quietly and points back; the others turn their heads and look." + LIPS + SAME)
 S('W26a', '23:26', 'T', [], "Seen from high above: {MOUNTAIN}, runs through the middle of the picture from the foreground to the horizon. On its left side a long column of soldiers with spears moves forward; on its right side, hidden from them by the ridge, a smaller band of men hurries the same way. {MAON}. No tents, no trees. Very wide view.",
   "Both tiny columns move slowly forward, each on its own side of the ridge; they never cross it and never meet." + AIR + SAME)
-S('W26b', '23:26', 'T', ['DAVID_C'], "On one side of the mountain: {DAVID_C}, hurries along a narrow, stony slope and looks up at the ridge above him; behind him his men follow, bent and breathless: {BAND}. {ONLYD}. Medium-wide view.",
+S('W26b', '23:26', 'T', ['DAVID_M'], "On one side of the mountain: {DAVID_M}, hurries along a narrow, stony slope and looks up at the ridge above him; behind him his men follow, bent and breathless: {BAND}. {ONLYD}. Medium-wide view.",
   "He stops, looks up at the ridge and breathes hard; the men behind him press close to the rock." + SHUT + AIR + SAME)
 S('W26c', '23:26', 'T', ['SAUL'], "On the other side of the mountain: {SAUL}, hastens along a stony slope with his upright spear, waving his soldiers on with his left arm; behind him come {ISR}. {TALLS}. Medium-wide view.",
   "The king strides on, his left arm held out; the soldiers follow. All spears stay upright." + SHUT + AIR + SAME)
-S('W26d', '23:26', 'T', ['DAVID_C'], "The ring closes: {DAVID_C}, presses his back against the rock wall in deep shadow with five of his men and looks up; on the skyline high above stand the dark shapes of soldiers with upright spears. {ONLYD}. View from low down.",
+S('W26d', '23:26', 'T', ['DAVID_M'], "The ring closes: {DAVID_M}, presses his back against the rock wall in deep shadow with five of his men and looks up; on the skyline high above stand the dark shapes of soldiers with upright spears. {ONLYD}. View from low down.",
   "The men stand pressed to the rock and hold their breath; the dark shapes above stand still." + SHUT + SAME)
 S('W27a', '23:27', 'T', [], "A messenger, a young bearded Israelite in a sweat-stained cream wool tunic, runs toward us up a desert ravine, one arm raised and waving. {ONE}. {OPENBG}. Wide view.",
   "He runs slowly on toward us, one arm raised, and stays fully in the picture." + SHUT + AIR)
@@ -332,13 +333,13 @@ S('W27c', '23:27', 'T', [], "Raiders in the land: {PHIL}, march through ripe bar
   "The soldiers march slowly on through the field in the direction they already face. The smoke stays thin and small.")
 S('W28a', '23:28', 'T', ['SAUL'], "{SAUL}, turns away and leads his soldiers back down the desert ravine, looking back once over his shoulder at the mountain with a dark face: {ISR}. {TALLS}. Wide view.",
   "The king looks back over his shoulder, then turns his head away; the soldiers behind him walk on. All spears stay upright." + SHUT + AIR)
-S('W28b', '23:28', 'T', ['DAVID_C'], "On the top of the rock: {DAVID_C}, stands among his men and looks down at the soldiers going away, tiny in the valley; some of the men sink to their knees with relief: {BAND}. {ONLYD}. Wide view.",
+S('W28b', '23:28', 'T', ['DAVID_M'], "On the top of the rock: {DAVID_M}, stands among his men and looks down at the soldiers going away, tiny in the valley; some of the men sink to their knees with relief: {BAND}. {ONLYD}. Wide view.",
   "The men stand and kneel on the rock and look down; the far column creeps slowly away." + SHUT + AIR + SAME)
 S('W28c', '23:28', 'T', [], "Sela-hammahlekoth: one huge crag of tawny rock split from top to bottom by a deep cleft, standing alone in the evening desert. {EMPTY}. {OPENBG}. No writing. Wide view.",
   "Nothing moves; the evening light lies still on the rock." + AIR + LIGHT)
-S('W29a', '23:29', 'T', ['DAVID_C'], "{DAVID_C}, leads his men up a narrow path along {ENGEDI}: {BAND}. {ONLYD}. Very wide view in golden morning light.",
+S('W29a', '23:29', 'T', ['DAVID_M'], "{DAVID_M}, leads his men up a narrow path along {ENGEDI}: {BAND}. {ONLYD}. Very wide view in golden morning light.",
   "The tiny file of men climbs slowly on along the path; the thin waterfall stays thin." + AIR + LIGHT)
-S('W29b', '23:29', 'T', ['DAVID_C'], "At the mouth of a dark cave high in a cliff: {DAVID_C}, sits on a rock, resting, and looks out over the still, pale-blue water of the Salt Sea far below at sunset. {ONE}. {OPENBG}. Wide view from behind and to one side.",
+S('W29b', '23:29', 'T', ['DAVID_M'], "At the mouth of a dark cave high in a cliff: {DAVID_M}, sits on a rock, resting, and looks out over the still, pale-blue water of the Salt Sea far below at sunset. {ONE}. {OPENBG}. Wide view from behind and to one side.",
   "He sits quite still, breathes out and looks into the distance." + SHUT + AIR + LIGHT)
 
 # ---- beats cut from the BSB text: narrator outside the double quotation marks, the listed speakers inside

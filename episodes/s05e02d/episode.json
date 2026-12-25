@@ -38,11 +38,11 @@
    "voice": "am_puck -1",
    "desc": "Jonathan, the son of King Saul, a tall, athletic Israelite man of about twenty-eight with warm olive-brown skin, an open, fearless, warm-hearted face with a straight nose, thick dark brows and bright dark brown eyes, thick wavy black hair to the nape and a short, close-trimmed black beard, wearing a knee-length short-sleeved tunic of deep green wool with a narrow ochre-gold woven border, a sleeveless corselet of plain brown leather over it, a wide brown leather belt with a short sword in a plain leather scabbard at his left hip, and leather sandals laced to the shin"
   },
-  "DAVID_C": {
+  "DAVID_M": {
    "name": "David",
-   "ref": "refs/REF-DAVID-COMMANDER.jpg",
-   "voice": "am_puck",
-   "desc": "David as a grown man of about twenty-six, of middle height, lean, strong and quick, with a ruddy, sun-flushed complexion, a handsome, open face with bright, clear eyes, dark auburn curly hair to the nape of his neck and a short, neat, dark auburn beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a dark-blue woven border, a wide brown leather belt, a dark-blue wool mantle fastened at his right shoulder with a plain bronze pin, and leather sandals laced to the shin"
+   "ref": "refs/REF-DAVID-MAN.jpg",
+   "voice": "am_puck -1",
+   "desc": "David as a man of about twenty-six, of middle height, lean, athletic and strong, with a ruddy, sun-browned complexion, bright brown eyes under straight dark brows, a straight nose, dark auburn curly hair to the nape of his neck and a short, full, dark auburn beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a wide brown leather belt, a mantle of faded blue wool over his left shoulder, and leather sandals laced to the shin"
   },
   "AHIMELECH": {
    "name": "Ahimelech",
@@ -52,7 +52,7 @@
   "DOEG": {
    "name": "Doeg",
    "ref": "refs/REF-DOEG.jpg",
-   "desc": "Doeg (description follows from s05e02c)"
+   "desc": "Doeg the Edomite, a thickset, powerful man of about forty with ruddy, sunburnt red-brown skin, a heavy, square face with a low brow, a crooked nose and narrow, watchful light-brown eyes, coarse dark-red hair cropped short and a thick, blunt dark-red beard, wearing a knee-length tunic of dark-brown wool, a wide leather belt, a rough grey-and-black striped wool cloak and heavy leather sandals"
   },
   "ABIATHAR": {
    "name": "Abiathar the priest",
@@ -84,13 +84,13 @@
   "LAMP": "one small clay oil lamp",
   "ISRAEL": "Israelites of the hill country: bearded men with warm olive-brown skin and dark hair in knee-length tunics of plain wool, cream, brown, grey, rust and dull green, with cloth head bands or head cloths, and women in ankle-length long-sleeved wool dresses with plain head scarves",
   "GIBEAH": "Gibeah: a small hill village of low flat-roofed houses of rough grey field stone among terraced fields; no towers, no domes, no arches",
-  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, in tall headdresses of upright stiff reddish feathers held by a bronze band, short tunics of deep red and blue with tasselled hems and stiff leather breastplates, carrying long spears and large round bronze-faced shields",
   "ISR": "Israelite soldiers, bearded men with warm olive-brown skin and dark hair under plain cloth head bands, in knee-length tunics of cream, brown, grey and dull green wool, with simple spears and round wooden shields, without armour and without helmets",
   "HILLSJ": "the bare, rolling limestone hill country of Judah, with dry grass, thorn bushes and a few scattered oaks",
   "SHALL": "the hall of Saul's house at Gibeah, a long, plain room with walls of rough grey field stone, wooden posts, a beamed ceiling and a floor of beaten earth with woven rugs; no arches, no marble, no banners",
   "SHALLBG": "Behind there are only a rough grey stone wall and a wooden post in shadow: indoors, no animals, no tents, no windows",
   "SEAT": "a plain, heavy wooden chair on a low step",
   "LYRE": "a small wooden lyre with two curved arms, a crossbar and eight strings",
+  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which a dense ring of short, stiff, upright reddish-brown feathers stands straight up all round the head; no metal helmets, no crests, no plumes, no cloaks; short dull-red or grey kilts and plain brown leather corselets, carrying long spears and round bronze-faced shields",
   "TALLS": "Saul is a head taller than everyone else and the only man with a gold circlet and a red mantle",
   "BAND": "David's men: a rough, weather-beaten band of grown Israelite men between twenty and sixty with sunburnt olive-brown skin and dark or greying hair and beards, in worn, patched knee-length wool tunics of brown, grey, dull green and faded rust, some with cloth head bands",
   "SPEARS": "A few of them carry plain wooden spears or wooden clubs, held upright; no armour, no helmets, no shields and no flags",
@@ -104,7 +104,7 @@
   "MOABHALL": "a plain hall with walls of rough dark-grey basalt stone, wooden posts and a low beamed ceiling; bare walls with nothing on them",
   "STRONGHOLD": "a natural stronghold: a high, steep, flat-topped crag of bare tawny rock standing alone above dry ravines, with no buildings on it",
   "HERETH": "the forest of Hereth: a thick wood of old oak and terebinth trees with grey twisted trunks on rocky ground, with shafts of soft light",
-  "TAMARISK": "one old, wide tamarisk tree with a rough, twisted grey-brown trunk and feathery grey-green branches, standing on the top of a bare hill",
+  "TAMARISK": "one old tamarisk tree on the top of a bare hill: several slender, leaning, dark reddish-brown trunks from one root and a wide, loose crown of long, soft, drooping, needle-fine feathery sprays of blue-green foliage that hang like a cypress in mist; it is not an olive tree and has no broad leaves",
   "TREEBG": "Behind there are only feathery grey-green tamarisk branches and open sky, out of focus: no buildings, no tents, no animals",
   "SPEAR": "one long plain wooden spear with a bronze head, its butt resting on the ground, its head pointing straight up",
   "SMEN": "Saul's servants, men of Benjamin: bearded Israelite men with warm olive-brown skin and dark hair, in plain knee-length belted tunics of brown, grey and dull blue wool",
@@ -1406,45 +1406,45 @@
    "verses": "22:1",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Dusk in the Judean foothills: {DAVID_C}, alone, climbs a stony slope toward {CAVE}, and looks back over his shoulder. {ONE}. No buildings anywhere. Wide view."
+   "prompt": "Dusk in the Judean foothills: {DAVID_M}, alone, climbs a stony slope toward {CAVE}, and looks back over his shoulder. {ONE}. No buildings anywhere. Wide view."
   },
   {
    "id": "U01b",
    "verses": "22:1",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Seen from {CAVEIN}, looking out: {DAVID_C}, stands as a dark shape in the wide, low cave mouth against the pale evening sky, one hand on the rock. {ONE}. Wide view."
+   "prompt": "Seen from {CAVEIN}, looking out: {DAVID_M}, stands as a dark shape in the wide, low cave mouth against the pale evening sky, one hand on the rock. {ONE}. Wide view."
   },
   {
    "id": "P142a",
    "verses": "PSA 142:1",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Night, {CAVEIN}: {DAVID_C}, kneels alone on the earth floor beside {LAMP}, his face and open hands lifted, praying. {ONE}. {NOHALO}. Deep shadow all around. Medium-wide view."
+   "prompt": "Night, {CAVEIN}: {DAVID_M}, kneels alone on the earth floor beside {LAMP}, his face and open hands lifted, praying. {ONE}. {NOHALO}. Deep shadow all around. Medium-wide view."
   },
   {
    "id": "P142b",
    "verses": "PSA 142:4",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view of {DAVID_C}, sitting against the cave wall in the weak light of a small lamp, looking to his right into empty darkness, lonely and tired. {ONE}. {NOHALO}. {CAVEBG}."
+   "prompt": "Close view of {DAVID_M}, sitting against the cave wall in the weak light of a small lamp, looking to his right into empty darkness, lonely and tired. {ONE}. {NOHALO}. {CAVEBG}."
   },
   {
    "id": "P142c",
    "verses": "PSA 142:5",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "First light falls through the cave mouth: {DAVID_C}, sits on a stone just inside with {LYRE}, on his knee, his face lifted to the soft light, peaceful. {ONE}. {NOLIGHTFIG}. {CAVEBG}. Medium view."
+   "prompt": "First light falls through the cave mouth: {DAVID_M}, sits on a stone just inside with {LYRE}, on his knee, his face lifted to the soft light, peaceful. {ONE}. {NOLIGHTFIG}. {CAVEBG}. Medium view."
   },
   {
    "id": "U01c",
@@ -1471,10 +1471,10 @@
    "verses": "22:1",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "JESSE"
    ],
-   "prompt": "In front of {CAVE}: {DAVID_C}, on the left, embraces his old father, {JESSE}, on the right, and lays his forehead against the old man's; beside them stands {MOTHER}, with her hands folded. {THREEP}: two men and one woman. Medium view."
+   "prompt": "In front of {CAVE}: {DAVID_M}, on the left, embraces his old father, {JESSE}, on the right, and lays his forehead against the old man's; beside them stands {MOTHER}, with her hands folded. {THREEP}: two men and one woman. Medium view."
   },
   {
    "id": "U02a",
@@ -1495,57 +1495,57 @@
    "verses": "22:2",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "In front of {CAVE}: {DAVID_C}, stands on a low rock on the left, with his open hand held out, and before him a crowd of men looks up at him: {BAND}. {ONLYD}. Hands empty, no weapons. Medium-wide view in warm light."
+   "prompt": "In front of {CAVE}: {DAVID_M}, stands on a low rock on the left, with his open hand held out, and before him a crowd of men looks up at him: {BAND}. {ONLYD}. Hands empty, no weapons. Medium-wide view in warm light."
   },
   {
    "id": "U02d",
    "verses": "22:2",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Evening at {CAVE}: several hundred men, far too many to count, sit and stand on the hillside round many small fires: {BAND}. In front, by the nearest fire, stands {DAVID_C}, and looks over them all. {ONLYD}. No tents, no buildings. Very wide view."
+   "prompt": "Evening at {CAVE}: several hundred men, far too many to count, sit and stand on the hillside round many small fires: {BAND}. In front, by the nearest fire, stands {DAVID_M}, and looks over them all. {ONLYD}. No tents, no buildings. Very wide view."
   },
   {
    "id": "U03a",
    "verses": "22:3",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "JESSE"
    ],
-   "prompt": "High on a road of the wide, bare, reddish-brown tableland of Moab: {DAVID_C}, walks in front, leading by its rope a small grey donkey on which rides {MOTHER}; beside the donkey walks {JESSE}, leaning on a plain stick. {THREEP}, and one donkey. Far below behind them lies a deep, hazy valley. No buildings. Wide side view."
+   "prompt": "High on a road of the wide, bare, reddish-brown tableland of Moab: {DAVID_M}, walks in front, leading by its rope a small grey donkey on which rides {MOTHER}; beside the donkey walks {JESSE}, leaning on a plain stick. {THREEP}, and one donkey. Far below behind them lies a deep, hazy valley. No buildings. Wide side view."
   },
   {
    "id": "U03b",
    "verses": "22:3",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "JESSE"
    ],
-   "prompt": "Scene in {MOABHALL}: on the right {KMOAB}, sits on a plain wooden chair; before him on the left stands {DAVID_C}, his open hand on his chest, asking; a step behind David wait {JESSE}, and {MOTHER}, side by side. Exactly three men and one woman. {ONLYD}. Medium-wide view."
+   "prompt": "Scene in {MOABHALL}: on the right {KMOAB}, sits on a plain wooden chair; before him on the left stands {DAVID_M}, his open hand on his chest, asking; a step behind David wait {JESSE}, and {MOTHER}, side by side. Exactly three men and one woman. {ONLYD}. Medium-wide view."
   },
   {
    "id": "U03c",
    "verses": "22:3",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view of {DAVID_C}, indoors, asking earnestly and humbly, his eyes on someone outside the picture on the right. {ONE}. {NOHALO}. Behind him there is only a dark-grey stone wall in shadow."
+   "prompt": "Close view of {DAVID_M}, indoors, asking earnestly and humbly, his eyes on someone outside the picture on the right. {ONE}. {NOHALO}. Behind him there is only a dark-grey stone wall in shadow."
   },
   {
    "id": "U04a",
    "verses": "22:4",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "JESSE"
    ],
-   "prompt": "At the doorway of a plain house of dark-grey stone in Moab: {DAVID_C}, takes leave of his parents: he bends and holds the hands of {MOTHER}, while {JESSE}, lays a hand on his son's shoulder. {THREEP}: two men and one woman. Medium view."
+   "prompt": "At the doorway of a plain house of dark-grey stone in Moab: {DAVID_M}, takes leave of his parents: he bends and holds the hands of {MOTHER}, while {JESSE}, lays a hand on his son's shoulder. {THREEP}: two men and one woman. Medium view."
   },
   {
    "id": "U05a",
@@ -1553,9 +1553,9 @@
    "tag": "T",
    "refs": [
     "GAD",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "On the bare rock of a hilltop: {GAD}, stands on the left, leaning toward David and pointing with his whole arm toward green hills far off on the right; {DAVID_C}, stands on the right and listens, his face serious. {TWO}. {ROCKBG}. Medium view."
+   "prompt": "On the bare rock of a hilltop: {GAD}, stands on the left, leaning toward David and pointing with his whole arm toward green hills far off on the right; {DAVID_M}, stands on the right and listens, his face serious. {TWO}. {ROCKBG}. Medium view."
   },
   {
    "id": "U05b",
@@ -1571,9 +1571,9 @@
    "verses": "22:5",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Into {HERETH}: {DAVID_C}, walks in front with a plain wooden staff, and behind him in a long file follow {BAND}. {ONLYD}. No animals, no tents. Wide view from the side."
+   "prompt": "Into {HERETH}: {DAVID_M}, walks in front with a plain wooden staff, and behind him in a long file follow {BAND}. {ONLYD}. No animals, no tents. Wide view from the side."
   },
   {
    "id": "U06a",
@@ -1582,7 +1582,7 @@
    "refs": [
     "SAUL"
    ],
-   "prompt": "On the hill at Gibeah stands {TAMARISK}: under it on a flat rock sits {SAUL}, holding in his right hand {SPEAR}, and around him on all sides stand about fifteen of {SMEN}. {TALLS}. Below lies {GIBEAH}. Wide view."
+   "prompt": "On the hill at Gibeah stands {TAMARISK}: under it on a flat rock sits {SAUL}, holding in his right hand {SPEAR}, and around him on all sides stand about fifteen of {SMEN}. {TALLS}. No houses near them: only far off in the valley, very small, a few flat stone roofs. Wide view."
   },
   {
    "id": "U06b",
@@ -1631,9 +1631,9 @@
    "tag": "T",
    "refs": [
     "JONATHAN",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "A memory: in an open field at evening {JONATHAN}, on the left, and {DAVID_C}, on the right, clasp each other's forearms and look into each other's eyes like brothers. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. {HILLBG}. Medium view."
+   "prompt": "A memory: in an open field at evening {JONATHAN}, on the left, and {DAVID_M}, on the right, clasp each other's forearms and look into each other's eyes like brothers. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. {HILLBG}. Medium view."
   },
   {
    "id": "U08c",
@@ -1668,10 +1668,10 @@
    "verses": "22:9",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "AHIMELECH"
    ],
-   "prompt": "A memory: in the doorway of a plain tent of white and brown cloth stand {AHIMELECH}, on the right, and {DAVID_C}, on the left, talking, seen from a distance from behind a stone wall in the foreground, as if someone were spying on them. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze."
+   "prompt": "A memory: in the doorway of a plain tent of white and brown cloth stand {AHIMELECH}, on the right, and {DAVID_M}, on the left, talking, seen from a distance from behind a stone wall in the foreground, as if someone were spying on them. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze."
   },
   {
    "id": "U10a",
@@ -1679,9 +1679,9 @@
    "tag": "T",
    "refs": [
     "AHIMELECH",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "A memory: {AHIMELECH}, on the right, hands five round, flat, brown loaves of bread in a cloth to {DAVID_C}, on the left, who receives them with both hands. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Behind them only plain cloth. Medium view."
+   "prompt": "A memory: {AHIMELECH}, on the right, hands five round, flat, brown loaves of bread in a cloth to {DAVID_M}, on the left, who receives them with both hands. {TWO}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Behind them only plain cloth. Medium view."
   },
   {
    "id": "U10b",
@@ -1759,9 +1759,9 @@
    "verses": "22:14",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "A memory of honour: {DAVID_C}, walks at the head of a company of Israelite soldiers through a cheering village street, {ISR}, his face glad and modest. {ONLYD}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Medium-wide view."
+   "prompt": "A memory of honour: {DAVID_M}, walks at the head of a company of Israelite soldiers through a cheering village street, {ISR}, his face glad and modest. {ONLYD}. Painted as a memory, in soft, muted light with the edges of the picture fading into haze. Medium-wide view."
   },
   {
    "id": "U15a",
@@ -1895,38 +1895,38 @@
    "tag": "T",
    "refs": [
     "ABIATHAR",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Among old oak trunks: {ABIATHAR}, on the left, on his knees, tells his news with a stricken face to {DAVID_C}, on the right, who bends down and holds him by both arms. {TWO}. {WOODBG}. Medium view."
+   "prompt": "Among old oak trunks: {ABIATHAR}, on the left, on his knees, tells his news with a stricken face to {DAVID_M}, on the right, who bends down and holds him by both arms. {TWO}. {WOODBG}. Medium view."
   },
   {
    "id": "U21b",
    "verses": "22:21",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view of {DAVID_C}, among trees, as he hears of the killing: his face drained, his eyes wide and dark. {ONE}. {NOHALO}. {WOODBG}."
+   "prompt": "Close view of {DAVID_M}, among trees, as he hears of the killing: his face drained, his eyes wide and dark. {ONE}. {NOHALO}. {WOODBG}."
   },
   {
    "id": "U22b",
    "verses": "22:22",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "ABIATHAR"
    ],
-   "prompt": "Among old oaks: {DAVID_C}, on the right, stands with one hand pressed to his own chest and confesses his guilt to {ABIATHAR}, on the left, who sits on a root and looks up at him. {TWO}. {WOODBG}. Medium view."
+   "prompt": "Among old oaks: {DAVID_M}, on the right, stands with one hand pressed to his own chest and confesses his guilt to {ABIATHAR}, on the left, who sits on a root and looks up at him. {TWO}. {WOODBG}. Medium view."
   },
   {
    "id": "U23a",
    "verses": "22:23",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "ABIATHAR"
    ],
-   "prompt": "Close view: {DAVID_C}, on the right, lays his arm round the shoulders of {ABIATHAR}, on the left, and speaks to him firmly and kindly; both in the warm light of a small fire. {TWO}. {NOHALO}. {WOODBG}."
+   "prompt": "Close view: {DAVID_M}, on the right, lays his arm round the shoulders of {ABIATHAR}, on the left, and speaks to him firmly and kindly; both in the warm light of a small fire. {TWO}. {NOHALO}. {WOODBG}."
   },
   {
    "id": "U23b",
@@ -1934,9 +1934,9 @@
    "tag": "T",
    "refs": [
     "ABIATHAR",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Evening in {HERETH}: round a small fire sit {DAVID_C}, and beside him {ABIATHAR}, wrapped in a blanket, and around them a ring of {BAND}. {ONLYD}. Medium-wide view."
+   "prompt": "Evening in {HERETH}: round a small fire sit {DAVID_M}, and beside him {ABIATHAR}, wrapped in a blanket, and around them a ring of {BAND}. {ONLYD}. Medium-wide view."
   },
   {
    "id": "P52a",
@@ -1966,9 +1966,9 @@
    "verses": "PSA 52:8",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Under the branches of an old olive tree at sunrise: {DAVID_C}, sits against the trunk with {LYRE}, on his knee and sings quietly, his face at peace. {ONE}. {NOHALO}. {HILLBG}. Medium view."
+   "prompt": "Under the branches of an old olive tree at sunrise: {DAVID_M}, sits against the trunk with {LYRE}, on his knee and sings quietly, his face at peace. {ONE}. {NOHALO}. {HILLBG}. Medium view."
   },
   {
    "id": "W01a",
@@ -1982,27 +1982,27 @@
    "verses": "23:1",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "At the edge of a wood: a breathless young Israelite man in a dusty cream wool tunic, on the left, tells bad news, pointing back behind him, to {DAVID_C}, on the right, who listens with a frown. {TWO}. {WOODBG}. Medium view."
+   "prompt": "At the edge of a wood: a breathless young Israelite man in a dusty cream wool tunic, on the left, tells bad news, pointing back behind him, to {DAVID_M}, on the right, who listens with a frown. {TWO}. {WOODBG}. Medium view."
   },
   {
    "id": "W02a",
    "verses": "23:2",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Alone in a clearing among old oaks: {DAVID_C}, kneels on both knees with lifted face and open hands, asking God, {GODLIGHT}. {ONE}. {NOLIGHTFIG}. {NOHALO}. {WOODBG}. Medium-wide view."
+   "prompt": "Alone in a clearing among old oaks: {DAVID_M}, kneels on both knees with lifted face and open hands, asking God, {GODLIGHT}. {ONE}. {NOLIGHTFIG}. {NOHALO}. {WOODBG}. Medium-wide view."
   },
   {
    "id": "W03a",
    "verses": "23:3",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Among old oaks: a group of {BAND}, on the left, talk anxiously to {DAVID_C}, who stands on the right and listens; the foremost man, grey-bearded, spreads his empty hands. {ONLYD}. About eight men. {WOODBG}. Medium-wide view."
+   "prompt": "Among old oaks: a group of {BAND}, on the left, talk anxiously to {DAVID_M}, who stands on the right and listens; the foremost man, grey-bearded, spreads his empty hands. {ONLYD}. About eight men. {WOODBG}. Medium-wide view."
   },
   {
    "id": "W03b",
@@ -2016,36 +2016,36 @@
    "verses": "23:4",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Night among the oaks, his men asleep on the ground far behind him: {DAVID_C}, stands with bowed head and one hand on a tree trunk, praying once more, {GODLIGHT}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view."
+   "prompt": "Night among the oaks, his men asleep on the ground far behind him: {DAVID_M}, stands with bowed head and one hand on a tree trunk, praying once more, {GODLIGHT}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view."
   },
   {
    "id": "W04b",
    "verses": "23:4",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view of {DAVID_C}, looking up, sure now, his eyes bright with trust, soft golden light on his face. {ONE}. {NOHALO}. {WOODBG}."
+   "prompt": "Close view of {DAVID_M}, looking up, sure now, his eyes bright with trust, soft golden light on his face. {ONE}. {NOHALO}. {WOODBG}."
   },
   {
    "id": "W05a",
    "verses": "23:5",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "At daybreak: {DAVID_C}, strides downhill at the head of his men, a plain spear upright in his hand; behind him come {BAND}. {SPEARS}. {ONLYD}. {HILLSJ}. Wide view."
+   "prompt": "At daybreak: {DAVID_M}, strides downhill at the head of his men, a plain spear upright in his hand; behind him come {BAND}. {SPEARS}. {ONLYD}. {HILLSJ}. Wide view."
   },
   {
    "id": "W05b",
    "verses": "23:5",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "From behind and above: {DAVID_C}, with a round leather shield on his arm, leads {BAND}, running down a dry slope toward {PHIL}, who turn in surprise beside heaps of grain far below. {ONLYD}. {NOBLOOD}. {NODEAD}. Wide view."
+   "prompt": "From behind and above: {DAVID_M}, with a round leather shield on his arm, leads {BAND}, running down a dry slope toward {PHIL}, who turn in surprise beside heaps of grain far below. {ONLYD}. {NOBLOOD}. {NODEAD}. Wide view."
   },
   {
    "id": "W05c",
@@ -2066,9 +2066,9 @@
    "verses": "23:5",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Inside the open gateway of a small walled town of rough field stone: {DAVID_C}, stands in the middle, and round him press thankful {KEILAHMEN}; an old woman holds his hand in both of hers, and a father lifts his small son to see. {ONLYD}. No weapons. Medium-wide view."
+   "prompt": "Inside the open gateway of a small walled town of rough field stone: {DAVID_M}, stands in the middle, and round him press thankful {KEILAHMEN}; an old woman holds his hand in both of hers, and a father lifts his small son to see. {ONLYD}. No weapons. Medium-wide view."
   },
   {
    "id": "W06a",
@@ -2109,20 +2109,20 @@
    "verses": "23:9",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "ABIATHAR"
    ],
-   "prompt": "Scene {HOUSEIN}, by lamplight: {DAVID_C}, on the left, turns with an urgent face and holds out his hand to {ABIATHAR}, on the right, who comes to him, {ABED}. {TWO}. {INDOORS}. Medium view."
+   "prompt": "Scene {HOUSEIN}, by lamplight: {DAVID_M}, on the left, turns with an urgent face and holds out his hand to {ABIATHAR}, on the right, who comes to him, {ABED}. {TWO}. {INDOORS}. Medium view."
   },
   {
    "id": "W10a",
    "verses": "23:10",
    "tag": "T",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "ABIATHAR"
    ],
-   "prompt": "Scene {HOUSEIN}, at night: {DAVID_C}, kneels on the left with lifted face and open hands; beside him on the right stands {ABIATHAR}, who has put a plain white linen ephod on over his robe, with bowed head, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view."
+   "prompt": "Scene {HOUSEIN}, at night: {DAVID_M}, kneels on the left with lifted face and open hands; beside him on the right stands {ABIATHAR}, who has put a plain white linen ephod on over his robe, with bowed head, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view."
   },
   {
    "id": "W10b",
@@ -2136,9 +2136,9 @@
    "verses": "23:11",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view of {DAVID_C}, praying at night, his eyes closed, his hands clasped before his mouth, a soft light on his face from above. {ONE}. {NOHALO}. Behind him there is only a dark wall of rough stone."
+   "prompt": "Close view of {DAVID_M}, praying at night, his eyes closed, his hands clasped before his mouth, a soft light on his face from above. {ONE}. {NOHALO}. Behind him there is only a dark wall of rough stone."
   },
   {
    "id": "W11b",
@@ -2152,18 +2152,18 @@
    "verses": "23:12",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Scene {HOUSEIN}: {DAVID_C}, has heard the answer: he sits back on his heels, his hands sunk on his knees, sobered, looking at the floor, soft light fading behind him. {ONE}. {NOLIGHTFIG}. {INDOORS}. Medium view."
+   "prompt": "Scene {HOUSEIN}: {DAVID_M}, has heard the answer: he sits back on his heels, his hands sunk on his knees, sobered, looking at the floor, soft light fading behind him. {ONE}. {NOLIGHTFIG}. {INDOORS}. Medium view."
   },
   {
    "id": "W13a",
    "verses": "23:13",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Before dawn: out of the open gates of {KEILAH}, {DAVID_C}, leads his men away in a long, silent column into the dark hills: {BAND}. {SPEARS}. {ONLYD}. Wide view."
+   "prompt": "Before dawn: out of the open gates of {KEILAH}, {DAVID_M}, leads his men away in a long, silent column into the dark hills: {BAND}. {SPEARS}. {ONLYD}. Wide view."
   },
   {
    "id": "W13b",
@@ -2186,9 +2186,9 @@
    "verses": "23:14",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "In {ZIPH}: {DAVID_C}, lies flat behind a rock at the top of a ridge with two of his men and looks down into the valley. Exactly three men. {ONLYD}. {ROCKBG}. Medium-wide view."
+   "prompt": "In {ZIPH}: {DAVID_M}, lies flat behind a rock at the top of a ridge with two of his men and looks down into the valley. Exactly three men. {ONLYD}. {ROCKBG}. Medium-wide view."
   },
   {
    "id": "W14b",
@@ -2204,18 +2204,18 @@
    "verses": "PSA 63:1",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "In a dry and weary land without water: {DAVID_C}, kneels on cracked, pale desert earth under a white-hot sky, his empty hands open, his cracked lips parted, his face turned up in longing. {ONE}. {NOHALO}. {OPENBG}. No plants, no animals. Medium-wide view."
+   "prompt": "In a dry and weary land without water: {DAVID_M}, kneels on cracked, pale desert earth under a white-hot sky, his empty hands open, his cracked lips parted, his face turned up in longing. {ONE}. {NOHALO}. {OPENBG}. No plants, no animals. Medium-wide view."
   },
   {
    "id": "W15a",
    "verses": "23:15",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "In {HORESH}: {DAVID_C}, stands half hidden behind an oak trunk and looks out anxiously; far off in the open valley a long column of soldiers moves, tiny. {ONE} near us. Medium-wide view."
+   "prompt": "In {HORESH}: {DAVID_M}, stands half hidden behind an oak trunk and looks out anxiously; far off in the open valley a long column of soldiers moves, tiny. {ONE} near us. Medium-wide view."
   },
   {
    "id": "W16a",
@@ -2232,9 +2232,9 @@
    "tag": "T",
    "refs": [
     "JONATHAN",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Among low oaks: {JONATHAN}, on the left, and {DAVID_C}, on the right, embrace like brothers, faces on each other's shoulders. {TWO}. {WOODBG}. Medium view."
+   "prompt": "Among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, embrace like brothers, faces on each other's shoulders. {TWO}. {WOODBG}. Medium view."
   },
   {
    "id": "W16c",
@@ -2242,9 +2242,9 @@
    "tag": "T",
    "refs": [
     "JONATHAN",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view: {JONATHAN}, on the left, clasps the right hand of {DAVID_C}, on the right, in both his own and strengthens him, his face full of faith. {TWO}. {NOHALO}. {WOODBG}."
+   "prompt": "Close view: {JONATHAN}, on the left, clasps the right hand of {DAVID_M}, on the right, in both his own and strengthens him, his face full of faith. {TWO}. {NOHALO}. {WOODBG}."
   },
   {
    "id": "W17a",
@@ -2260,19 +2260,19 @@
    "verses": "23:17",
    "tag": "I",
    "refs": [
-    "DAVID_C",
+    "DAVID_M",
     "JONATHAN"
    ],
-   "prompt": "What is hoped for: {DAVID_C}, sits on a plain wooden throne with a simple gold circlet on his hair, and at his right hand stands {JONATHAN}, glad. {TWO}. {IMAGINED}. Behind them there is only golden haze."
+   "prompt": "What is hoped for: {DAVID_M}, sits on a plain wooden throne with a simple gold circlet on his hair, and at his right hand stands {JONATHAN}, glad. {TWO}. {IMAGINED}. Behind them there is only golden haze."
   },
   {
    "id": "W17c",
    "verses": "23:17",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view of {DAVID_C}, listening among trees, new courage coming into his tired face. {ONE}. {NOHALO}. {WOODBG}."
+   "prompt": "Close view of {DAVID_M}, listening among trees, new courage coming into his tired face. {ONE}. {NOHALO}. {WOODBG}."
   },
   {
    "id": "W18a",
@@ -2280,9 +2280,9 @@
    "tag": "T",
    "refs": [
     "JONATHAN",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_C}, on the right, stand facing each other, their right hands clasped and their left hands lifted, making a covenant before the LORD, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view."
+   "prompt": "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, stand facing each other, their right hands clasped and their left hands lifted, making a covenant before the LORD, {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view."
   },
   {
    "id": "W18b",
@@ -2290,9 +2290,9 @@
    "tag": "T",
    "refs": [
     "JONATHAN",
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Evening at the edge of the wood: in the foreground on the right {DAVID_C}, stands under an oak, seen from behind, his hand lifted in farewell; far off, small on the stony path, {JONATHAN}, looks back once. {TWO}. {OPENBG}. Wide view."
+   "prompt": "Evening at the edge of the wood: in the foreground on the right {DAVID_M}, stands under an oak, seen from behind, his hand lifted in farewell; far off, small on the stony path, {JONATHAN}, looks back once. {TWO}. {OPENBG}. Wide view."
   },
   {
    "id": "W19a",
@@ -2333,9 +2333,9 @@
    "verses": "23:22",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "As the king imagines him: {DAVID_C}, slips between two dark rocks at dusk, half seen, glancing back with quick, clever eyes. {ONE}. Painted as a shadowy vision with the edges of the picture fading into darkness. {OPENBG}. Medium view."
+   "prompt": "As the king imagines him: {DAVID_M}, slips between two dark rocks at dusk, half seen, glancing back with quick, clever eyes. {ONE}. Painted as a shadowy vision with the edges of the picture fading into darkness. {OPENBG}. Medium view."
   },
   {
    "id": "W23a",
@@ -2349,9 +2349,9 @@
    "verses": "PSA 54:1",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Among pale boulders at night, under a few stars: {DAVID_C}, kneels with both arms stretched upward, crying to God. {ONE}. {NOHALO}. {OPENBG}. Wide view."
+   "prompt": "Among pale boulders at night, under a few stars: {DAVID_M}, kneels with both arms stretched upward, crying to God. {ONE}. {NOHALO}. {OPENBG}. Wide view."
   },
   {
    "id": "P54b",
@@ -2365,18 +2365,18 @@
    "verses": "PSA 54:4",
    "tag": "I",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "Close view of {DAVID_C}, at daybreak among rocks, the fear gone from his face, his eyes lifted, calm trust in them. {ONE}. {NOHALO}. {ROCKBG}."
+   "prompt": "Close view of {DAVID_M}, at daybreak among rocks, the fear gone from his face, his eyes lifted, calm trust in them. {ONE}. {NOHALO}. {ROCKBG}."
   },
   {
    "id": "W24b",
    "verses": "23:24",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "{MAON}: very small in the vast landscape {DAVID_C}, and his men walk in a long file along a ridge: {BAND}. {ONLYD}. Very wide view under a burning sky."
+   "prompt": "{MAON}: very small in the vast landscape {DAVID_M}, and his men walk in a long file along a ridge: {BAND}. {ONLYD}. Very wide view under a burning sky."
   },
   {
    "id": "W25a",
@@ -2392,18 +2392,18 @@
    "verses": "23:25",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "{DAVID_C}, climbs down a steep, bare rock face into a shadowed desert ravine, and his men climb down after him: {BAND}. {ONLYD}. No ropes. Wide view."
+   "prompt": "{DAVID_M}, climbs down a steep, bare rock face into a shadowed desert ravine, and his men climb down after him: {BAND}. {ONLYD}. No ropes. Wide view."
   },
   {
    "id": "W25c",
    "verses": "23:25",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "At the foot of a huge, lonely crag of tawny rock: {DAVID_C}, stands with one hand on the stone among a few of his men and listens to a lookout, a lean young man in a rust-coloured tunic who points back along the ravine. {ONLYD}. Exactly six men. Medium-wide view."
+   "prompt": "At the foot of a huge, lonely crag of tawny rock: {DAVID_M}, stands with one hand on the stone among a few of his men and listens to a lookout, a lean young man in a rust-coloured tunic who points back along the ravine. {ONLYD}. Exactly six men. Medium-wide view."
   },
   {
    "id": "W26a",
@@ -2417,9 +2417,9 @@
    "verses": "23:26",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "On one side of the mountain: {DAVID_C}, hurries along a narrow, stony slope and looks up at the ridge above him; behind him his men follow, bent and breathless: {BAND}. {ONLYD}. Medium-wide view."
+   "prompt": "On one side of the mountain: {DAVID_M}, hurries along a narrow, stony slope and looks up at the ridge above him; behind him his men follow, bent and breathless: {BAND}. {ONLYD}. Medium-wide view."
   },
   {
    "id": "W26c",
@@ -2435,9 +2435,9 @@
    "verses": "23:26",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "The ring closes: {DAVID_C}, presses his back against the rock wall in deep shadow with five of his men and looks up; on the skyline high above stand the dark shapes of soldiers with upright spears. {ONLYD}. View from low down."
+   "prompt": "The ring closes: {DAVID_M}, presses his back against the rock wall in deep shadow with five of his men and looks up; on the skyline high above stand the dark shapes of soldiers with upright spears. {ONLYD}. View from low down."
   },
   {
    "id": "W27a",
@@ -2476,9 +2476,9 @@
    "verses": "23:28",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "On the top of the rock: {DAVID_C}, stands among his men and looks down at the soldiers going away, tiny in the valley; some of the men sink to their knees with relief: {BAND}. {ONLYD}. Wide view."
+   "prompt": "On the top of the rock: {DAVID_M}, stands among his men and looks down at the soldiers going away, tiny in the valley; some of the men sink to their knees with relief: {BAND}. {ONLYD}. Wide view."
   },
   {
    "id": "W28c",
@@ -2492,18 +2492,18 @@
    "verses": "23:29",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "{DAVID_C}, leads his men up a narrow path along {ENGEDI}: {BAND}. {ONLYD}. Very wide view in golden morning light."
+   "prompt": "{DAVID_M}, leads his men up a narrow path along {ENGEDI}: {BAND}. {ONLYD}. Very wide view in golden morning light."
   },
   {
    "id": "W29b",
    "verses": "23:29",
    "tag": "T",
    "refs": [
-    "DAVID_C"
+    "DAVID_M"
    ],
-   "prompt": "At the mouth of a dark cave high in a cliff: {DAVID_C}, sits on a rock, resting, and looks out over the still, pale-blue water of the Salt Sea far below at sunset. {ONE}. {OPENBG}. Wide view from behind and to one side."
+   "prompt": "At the mouth of a dark cave high in a cliff: {DAVID_M}, sits on a rock, resting, and looks out over the still, pale-blue water of the Salt Sea far below at sunset. {ONE}. {OPENBG}. Wide view from behind and to one side."
   }
  ],
  "clips": [
@@ -3265,7 +3265,49 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-ABIATHAR": 3,
+  "REF-GAD": 2,
+  "U02a": 2,
+  "U02b": 1,
+  "U06b": 3,
+  "U07b": 2,
+  "U07c": 3,
+  "U08a": 2,
+  "U10b": 1,
+  "U11a": 1,
+  "U13a": 1,
+  "U16a": 2,
+  "U17b": 1,
+  "U17c": 3,
+  "U18c": 2,
+  "U19a": 1,
+  "U19b": 1,
+  "P52b": 1,
+  "P52c": 1,
+  "W05d": 1,
+  "W07a": 1,
+  "W07b": 2,
+  "W08a": 1,
+  "W10b": 2,
+  "W11b": 3,
+  "W13b": 2,
+  "W13c": 1,
+  "W14b": 3,
+  "W19a": 3,
+  "W19b": 2,
+  "W21a": 1,
+  "W22a": 1,
+  "W23a": 1,
+  "P54b": 3,
+  "W25a": 2,
+  "W26a": 3,
+  "W26c": 2,
+  "W27a": 1,
+  "W27b": 3,
+  "W28a": 1,
+  "W28c": 1
+ },
  "cues": {},
  "card_title": "The Cave and the Rock",
  "card_notes": [
