@@ -48,7 +48,7 @@ for ch, x, y in ((13, 10, 17), (14, 15, 24), (15, 1, 32)):
             if part == '“' and not nested: assert cur == 'N' and q, (ch, v); cur = q.pop(0)
             elif part == '”' and not nested: assert cur != 'N', (ch, v); cur = 'N'
             elif part in '“”' and part: continue
-            elif part.strip() and not re.search(r'\w', part): segs[-1]["text"] += part.strip()      # a lone closing quotation mark is not a spoken segment
+            elif part.strip() and not re.search(r'\w', part): continue      # a lone closing quotation mark holds no words: it is not a spoken segment
             elif part.strip(): segs.append({"sp": cur, "text": part.strip()})
         assert not q, (ch, v)
         assert re.sub(r'\W', '', ''.join(s['text'] for s in segs)) == re.sub(r'\W', '', t), (ch, v); words += len(t.split())
