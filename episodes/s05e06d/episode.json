@@ -48,11 +48,11 @@
    "voice": "",
    "desc": "the great throne of Solomon: one high seat of pale ivory overlaid with shining gold, its tall back rounded at the top, a straight armrest on each side and beside each armrest one standing golden lion; it stands at the top of a straight stair of exactly six broad golden steps, and on every step stand exactly two golden lions as big as real ones, one at the left end and one at the right end of the step, so that six lions go up on the left side and six on the right side, with an empty way between them"
   },
-  "SOLOMON_30": {
-   "name": "Solomon at about thirty",
-   "ref": "refs/REF-SOLOMON-THIRTY.jpg",
+  "SOLOMON": {
+   "name": "Solomon as a young king",
+   "ref": "refs/REF-SOLOMON-YOUNG.jpg",
    "voice": "am_michael 1",
-   "desc": "Solomon, king of Israel, an upright, slender Israelite man of about thirty-two with a warm, ruddy olive-brown complexion, an oval face with strong cheekbones, a high, smooth forehead, a straight nose, large, dark, thoughtful eyes and a gentle, serious mouth, curly dark auburn-brown hair to his ears and a full, short, neatly trimmed auburn-brown beard, a plain narrow gold band round his head, wearing an ankle-length long-sleeved robe of fine cream linen with a woven gold and crimson border, a wide crimson sash, a deep crimson wool mantle over his shoulders and leather sandals"
+   "desc": "Solomon, the young son of David and Bathsheba, a slender, upright Israelite man of about twenty with a warm, ruddy olive-brown complexion, an oval face with strong cheekbones, a high, smooth forehead, a straight nose, large, dark, thoughtful eyes and a gentle, serious mouth, curly dark auburn-brown hair to his ears and a first short, soft auburn-brown beard along the jaw, a plain narrow gold band round his head, wearing an ankle-length long-sleeved robe of fine cream linen with a woven gold and crimson border, a wide crimson sash, a deep crimson wool mantle over his shoulders and leather sandals"
   }
  },
  "blocks": {
@@ -1001,7 +1001,7 @@
    "id": "REF-SOLOMON-FORTYFIVE",
    "tag": "REF",
    "refs": [
-    "SOLOMON_30"
+    "SOLOMON"
    ],
    "prompt": "Character reference sheet of {SOLOMON_45}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, empty hands, lips closed. {SHEETBG}."
   },
@@ -1009,7 +1009,7 @@
    "id": "REF-SOLOMON-OLD",
    "tag": "REF",
    "refs": [
-    "SOLOMON_30"
+    "SOLOMON"
    ],
    "prompt": "Character reference sheet of {SOLOMON_OLD}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, empty hands, lips closed. He looks clearly old, grey and heavy. {SHEETBG}."
   },
@@ -1035,7 +1035,7 @@
    "id": "REF-IVORY-THRONE",
    "tag": "REF",
    "refs": [],
-   "prompt": "Reference painting of {THRONEI}. It stands alone and complete in the middle of the picture, seen straight from the front and a little from above, quite symmetrical. Exactly six steps, exactly one lion at each end of every step. {SHEETBG}. {NOPEOPLE}. {NOWRITE}."
+   "prompt": "Reference painting of {THRONEI}. Seen straight from the front and a little from above, quite symmetrical, complete in the picture. The stair is a pyramid of only six steps, each step as high as a man's knee and narrower than the one below. On the left the lions stand one behind and above the other, six of them, one on each of the six steps; on the right just the same, six of them: twelve lions on the stair. The two lions beside the armrests stand higher up beside the seat, two more. Every lion stands on its four feet, facing us. {SHEETBG}. {NOPEOPLE}. {NOWRITE}."
   },
   {
    "id": "A01a",
@@ -1297,7 +1297,7 @@
    "id": "B20a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view from the side, low: the heads of four golden lion statues, standing one above the other at the ends of broad golden steps, each with a full mane, a closed mouth and a stern look, warm light sliding over the metal. {NOPEOPLE}."
+   "prompt": "Indoors, close view from the side: on a stair of four broad, high golden steps stand four whole golden lion statues, one at the end of each step, each complete with body, four legs, mane and closed mouth, all looking the same way to the left. Behind them only the dark, plain cedar wall of a hall fills the whole background: no sky, no landscape. {NOPEOPLE}."
   },
   {
    "id": "B20b",
@@ -1366,7 +1366,7 @@
    "id": "C03a",
    "tag": "T",
    "refs": [],
-   "prompt": "A wide inner court of a palace, seen from an upper floor: great numbers of {WIVES}, sit and walk in groups between fountains, potted trees and awnings; no men. {NOWRITE}. Very wide view."
+   "prompt": "A wide, square inner court of a palace, seen from an upper floor: low, plain, flat-roofed houses of pale stone with plain square doorways and thick, square cedar posts stand round it; great numbers of {WIVES}, sit and walk in groups on carpets among olive trees and cream awnings. No men, no fountains, no arches, no round columns. {NOWRITE}. Very wide view."
   },
   {
    "id": "C04a",
@@ -1538,7 +1538,7 @@
    "id": "C31b",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view from above: many torn, uneven pieces of bright blue wool cloth lie over two strong brown forearms. {HANDS}: exactly two forearms. Dry yellow grass below, out of focus."
+   "prompt": "Close view from the front: a man in a rust-orange wool tunic, only his chest and arms seen, no face, holds a thick, loose heap of torn, uneven, bright blue wool rags pressed against his chest with both forearms; ragged threads hang down. {HANDS}: exactly two hands. A pale, stony field behind, out of focus."
   },
   {
    "id": "C33b",
@@ -1649,7 +1649,41 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A06a": 1,
+  "A06b": 1,
+  "A07a": 2,
+  "A07b": 1,
+  "A08a": 1,
+  "A08b": 1,
+  "A09a": 2,
+  "A09b": 1,
+  "B02a": 2,
+  "B02b": 1,
+  "B05b": 2,
+  "B05c": 2,
+  "B10a": 2,
+  "B10b": 2,
+  "B22a": 2,
+  "B22b": 2,
+  "B22c": 2,
+  "B26a": 2,
+  "C01a": 2,
+  "C07a": 1,
+  "C07b": 2,
+  "C08a": 1,
+  "C11c": 1,
+  "C13a": 1,
+  "C14a": 1,
+  "C30b": 1,
+  "C33b": 1,
+  "C36a": 1,
+  "C38b": 2,
+  "C43a": 1,
+  "REF-QUEEN-SHEBA": 2,
+  "REF-JEROBOAM": 1,
+  "REF-AHIJAH-SHILONITE": 2
+ },
  "cues": {},
  "card_title": "The Divided Heart",
  "card_notes": [
@@ -1661,7 +1695,7 @@
   "LEFT OUT: 9:10-28 (the twenty towns given to Hiram, the forced labor, the store cities, the fleet of Ezion-geber); 10:8, 11-12, 14-17, 19, 21, 25 and 27-29 (the queen's word to his servants, the almug wood, the weight of gold, the shields, the form of the seat, the tribute and the horse trade); 11:5 and 10 (repeated in 33 and 9), 15-25 (how Hadad and Rezon became enemies), 27, 32, 37 and 41.",
   "Speakers: N narrator, G the LORD, Q the queen of Sheba, AH Ahijah (he speaks the LORD's words). Solomon says nothing in these chapters.",
   "Still ids: A = 1 Kings 9, B = 10, C = 11, then verse and letter. BORROWED ART: ids R<chapter><verse><letter>. Tags: T from the text, I inferred, D dramatized.",
-  "New sheets: REF-SOLOMON-FORTYFIVE (9-10; twenty years of building after his fourth year, 9:10) and REF-SOLOMON-OLD (11:4 'when Solomon grew old'), both derived from REF-SOLOMON-THIRTY; REF-QUEEN-SHEBA, REF-JEROBOAM (also for 1 Kings 12-14), REF-AHIJAH-SHILONITE (also for 1 Kings 14, there blind with age), REF-IVORY-THRONE (10:18-20). Their looks are I.",
+  "New sheets: REF-SOLOMON-FORTYFIVE (9-10; twenty years of building after his fourth year, 9:10) and REF-SOLOMON-OLD (11:4 'when Solomon grew old'), both derived from REF-SOLOMON-YOUNG; REF-QUEEN-SHEBA, REF-JEROBOAM (also for 1 Kings 12-14), REF-AHIJAH-SHILONITE (also for 1 Kings 14, there blind with age), REF-IVORY-THRONE (10:18-20). Their looks are I.",
   "The home of the queen is not told; she is painted as a South Arabian (I). Nothing is hinted between her and Solomon beyond the text. His age is not given anywhere; the wives are grown women, shown fully dressed; no worship of Molech beyond smoke and stone is shown. The idols are unnamed blocks of stone, because the text does not describe them.",
   "God is voice and formless light only. The ruin of 9:7-8 and the exile are pictured as things not yet happened. Rehoboam is seen only from behind (his sheet belongs to 1 Kings 12). In 11:29-31 the new cloak is Ahijah's own; the BSB says 'Ahijah had wrapped himself in a new cloak'."
  ],

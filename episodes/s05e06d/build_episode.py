@@ -55,10 +55,10 @@ def R(c, v, unit, still, tag='I'):
     _reuse.append({"id": i, "ch": c, "v": v, "unit": unit, "still": still, "take": e['selects'].get(still, 1), "clip": clip[0], "tag": tag, "shows": re.sub(r'[{}]', '', s['prompt'])[:140]})
 def P(i, prompt, tag='T'): put(CH[i[0]], int(i[1:3]), i); S(i, prompt, '', tag)
 def sheet(i, k, more='', refs=()): REF(i, "Character reference sheet of {" + k + "}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, empty hands, lips closed." + more + " {SHEETBG}.", refs)
-sheet('REF-SOLOMON-FORTYFIVE', 'SOLOMON_45', refs=['SOLOMON_30']); sheet('REF-SOLOMON-OLD', 'SOLOMON_OLD', ' He looks clearly old, grey and heavy.', refs=['SOLOMON_30'])
-C['SOLOMON_30'] = c6['characters']['SOLOMON_30']
+sheet('REF-SOLOMON-FORTYFIVE', 'SOLOMON_45', refs=['SOLOMON']); sheet('REF-SOLOMON-OLD', 'SOLOMON_OLD', ' He looks clearly old, grey and heavy.', refs=['SOLOMON'])
+C['SOLOMON'] = c6['characters']['SOLOMON']
 sheet('REF-QUEEN-SHEBA', 'SHEBA'); sheet('REF-JEROBOAM', 'JEROBOAM'); sheet('REF-AHIJAH-SHILONITE', 'AHIJAH_S')
-REF('REF-IVORY-THRONE', "Reference painting of {THRONEI}. It stands alone and complete in the middle of the picture, seen straight from the front and a little from above, quite symmetrical. Exactly six steps, exactly one lion at each end of every step. {SHEETBG}. {NOPEOPLE}. {NOWRITE}.")
+REF('REF-IVORY-THRONE', "Reference painting of {THRONEI}. Seen straight from the front and a little from above, quite symmetrical, complete in the picture. The stair is a pyramid of only six steps, each step as high as a man's knee and narrower than the one below. On the left the lions stand one behind and above the other, six of them, one on each of the six steps; on the right just the same, six of them: twelve lions on the stair. The two lions beside the armrests stand higher up beside the seat, two more. Every lion stands on its four feet, facing us. {SHEETBG}. {NOPEOPLE}. {NOWRITE}.")
 
 # ===== A: chapter 9, the LORD appears a second time
 P('A01a', "{TEMPLE_P}, stands finished in full morning sunlight on a hilltop, and a little below it, across an open court, a wide, plain, flat-roofed palace of pale stone and cedar. {NOPEOPLE}. {NOWRITE}. Very wide view.")
@@ -102,7 +102,7 @@ P('B10b', "Close view from above: heaps of golden-brown frankincense, dark myrrh
 P('B13a', "{SOLOMON_45}, on the right holds out a folded, shining, richly woven crimson cloth on both hands to {SHEBA}, on the left, who receives it with a bow of the head. {TWO}. {PALBG}. {NOHALO}. Medium view.")
 P('B13b', "Golden evening on a desert road: {SHEBA}, sits high on a tall camel in a plain wooden saddle, seen from the side, and turns her head for one last look back; behind her follow camels led by {SHEBANS}. Wide view.")
 P('B18a', "{THRONEI}, stands empty in the middle of a high hall with plain cedar posts, shining in the half-dark. Seen straight from the front, quite symmetrical. {NOPEOPLE}. {NOWRITE}. Wide view.")
-P('B20a', "Close view from the side, low: the heads of four golden lion statues, standing one above the other at the ends of broad golden steps, each with a full mane, a closed mouth and a stern look, warm light sliding over the metal. {NOPEOPLE}.")
+P('B20a', "Indoors, close view from the side: on a stair of four broad, high golden steps stand four whole golden lion statues, one at the end of each step, each complete with body, four legs, mane and closed mouth, all looking the same way to the left. Behind them only the dark, plain cedar wall of a hall fills the whole background: no sky, no landscape. {NOPEOPLE}.")
 P('B20b', "{SOLOMON_45}, sits upright, small and alone, on {THRONEI}. {ONE}. {NOHALO}. {NOWRITE}. Seen straight from the front. Wide view.")
 P('B22a', "Four {SHIPS}, run before the wind over a deep-blue sea toward a harbour shore, white foam at their bows. Morning light. Very wide view.")
 P('B22b', "On a wooden landing stage sun-browned sailors in short tunics carry long, curved, pale elephant tusks and heavy chests of gold down a plank from {SHIPS}. {NOWRITE}. Busy, strong movement. Medium-wide view.")
@@ -116,7 +116,7 @@ P('C01a', "Seen from the side: a foreign princess, a grown woman of about thirty
 R(11, 2, 's03e06a', 'E01a')
 R(11, 2, 's03e06a', 'E01b')
 P('C02a', "{SOLOMON_OLD}, sits on a cushioned bench in a walled garden between two of {WIVES}, one in moss-green and one in violet, and holds the hand of the one in moss-green, looking only at her. {THREE}. Warm, heavy evening light. Medium view.")
-P('C03a', "A wide inner court of a palace, seen from an upper floor: great numbers of {WIVES}, sit and walk in groups between fountains, potted trees and awnings; no men. {NOWRITE}. Very wide view.")
+P('C03a', "A wide, square inner court of a palace, seen from an upper floor: low, plain, flat-roofed houses of pale stone with plain square doorways and thick, square cedar posts stand round it; great numbers of {WIVES}, sit and walk in groups on carpets among olive trees and cream awnings. No men, no fountains, no arches, no round columns. {NOWRITE}. Very wide view.")
 P('C04a', "Night: a veiled foreign wife in a violet robe walks ahead with a small oil lamp in one hand and with the other leads {SOLOMON_OLD}, by the hand up a dark, stony hill path. {TWO}. {NOHALO}. Medium-wide view from the side.")
 P('C04b', "Portrait of the face of {SOLOMON_OLD}, half in deep shadow and half in red firelight, his look dull and uncertain. {ONE}. {FACE}. {NOHALO}. Dark background.")
 P('C06a', "{SOLOMON_OLD}, seen from the side, stands on the left before one tall stone idol on the right, a square block of dark basalt with a stern, blank-eyed bearded face, and lays grains of incense into a smoking bowl. {ONE}: the old king; the idol is of stone. {NOHALO}. Night, red coals. Medium view.")
@@ -140,7 +140,7 @@ P('C29c', "Portrait of the face of {AHIJAH_S}, wrapped to the chin in {CLOAKN}, 
 P('C30a', "{AHIJAH_S}, holds {CLOAKN}, up before him with both fists and tears it with great force from top to bottom; {JEROBOAM}, on the left steps back, startled. {TWO}. In {FIELD}. Medium view.")
 P('C30b', "Very close view: two old, sinewy hands tear thick, bright blue wool cloth apart, the threads snap along the rip. {HANDS}: exactly two hands.")
 P('C31a', "{AHIJAH_S}, on the right holds out a thick bundle of torn, bright blue cloth strips to {JEROBOAM}, on the left, who takes them in both arms. {TWO}. In {FIELD}. Medium view.")
-P('C31b', "Close view from above: many torn, uneven pieces of bright blue wool cloth lie over two strong brown forearms. {HANDS}: exactly two forearms. Dry yellow grass below, out of focus.")
+P('C31b', "Close view from the front: a man in a rust-orange wool tunic, only his chest and arms seen, no face, holds a thick, loose heap of torn, uneven, bright blue wool rags pressed against his chest with both forearms; ragged threads hang down. {HANDS}: exactly two hands. A pale, stony field behind, out of focus.")
 P('C33b', "Seen from the side, a row of {ISR}, on their knees bows down to the ground toward the left before a dark, upright stone, clay lamps on the ground. {NOHALO}. Night. Medium-wide view.")
 P('C33c', "Close view of {AHIJAH_S}, speaking with sorrow and severity, one hand lifted, no cloak on his shoulders. {ONE}. {SKYBG}. {NOHALO}. Head and chest.")
 P('C34a', "{SOLOMON_OLD}, sits small, heavy and lonely in the dark hall on {THRONEI}. {ONE}. {NOHALO}. {NOWRITE}. Late, low light. Wide view from the front.")
@@ -163,7 +163,7 @@ notes = ["Text (every verse whole, one beat per verse, cut from the BSB by progr
  "LEFT OUT: " + '; '.join(f"{k}:{v}" for k, v in left.items()) + ".",
  "Speakers: N narrator, G the LORD, Q the queen of Sheba, AH Ahijah (he speaks the LORD's words). Solomon says nothing in these chapters.",
  "Still ids: A = 1 Kings 9, B = 10, C = 11, then verse and letter. BORROWED ART: ids R<chapter><verse><letter>. Tags: T from the text, I inferred, D dramatized.",
- "New sheets: REF-SOLOMON-FORTYFIVE (9-10; twenty years of building after his fourth year, 9:10) and REF-SOLOMON-OLD (11:4 'when Solomon grew old'), both derived from REF-SOLOMON-THIRTY; REF-QUEEN-SHEBA, REF-JEROBOAM (also for 1 Kings 12-14), REF-AHIJAH-SHILONITE (also for 1 Kings 14, there blind with age), REF-IVORY-THRONE (10:18-20). Their looks are I.",
+ "New sheets: REF-SOLOMON-FORTYFIVE (9-10; twenty years of building after his fourth year, 9:10) and REF-SOLOMON-OLD (11:4 'when Solomon grew old'), both derived from REF-SOLOMON-YOUNG; REF-QUEEN-SHEBA, REF-JEROBOAM (also for 1 Kings 12-14), REF-AHIJAH-SHILONITE (also for 1 Kings 14, there blind with age), REF-IVORY-THRONE (10:18-20). Their looks are I.",
  "The home of the queen is not told; she is painted as a South Arabian (I). Nothing is hinted between her and Solomon beyond the text. His age is not given anywhere; the wives are grown women, shown fully dressed; no worship of Molech beyond smoke and stone is shown. The idols are unnamed blocks of stone, because the text does not describe them.",
  "God is voice and formless light only. The ruin of 9:7-8 and the exile are pictured as things not yet happened. Rehoboam is seen only from behind (his sheet belongs to 1 Kings 12). In 11:29-31 the new cloak is Ahijah's own; the BSB says 'Ahijah had wrapped himself in a new cloak'."]
 finish(ID, "The Divided Heart", "1 Kings 9–11 (selected verses)", C, B, VO, notes, ["Every spoken word is Scripture: verses from 1 Kings 9–11.", "The imagery is artistic interpretation."], b['style'], takes=2)
