@@ -7,7 +7,7 @@ import author; from author import *
 ID = 's09e04d'; a = L('s08e01a'); d = L('s09e01d'); g = L('s09e03c')
 C = {'PAUL': L('s09e03a')['characters']['PAUL']}
 C['PAUL_OLD'] = {"name": "Paul at about sixty", "ref": "refs/REF-PAUL-OLD.jpg", "voice": "bm_george 1",
-  "desc": "Paul, a Jewish man of about sixty, rather short and compact, with weathered olive skin, a strong, narrow, deeply lined face with a high forehead, joined thick grey brows, a long, slightly hooked nose and piercing dark-brown eyes, a bald crown with short grey hair at the sides, and a full, pointed white beard with a little dark grey in it, wearing an ankle-length tunic of plain dark-grey wool with a brown leather belt, a worn mantle of deep plum-brown wool and leather sandals"}
+  "desc": "Paul, a Jewish man of about sixty, rather short and compact, with weathered olive skin, a strong, narrow, deeply lined face with a high forehead, joined thick grey brows, a long, slightly hooked nose and piercing dark-brown eyes, thin, short, straight grey hair receded far back from the forehead, and a full, pointed, iron-grey beard with a little black still in it, wearing an ankle-length tunic of plain dark-grey wool with a brown leather belt, a worn mantle of deep plum-brown wool and leather sandals"}
 C['JULIUS'] = {"name": "Julius the centurion", "ref": "refs/REF-JULIUS.jpg", "voice": "bm_lewis",
   "desc": "Julius, a Roman centurion of about forty-five, a tall, upright, broad-shouldered man with fair, wind-reddened skin, a long, clean-shaven face with a strong jaw, a thin scar through the left eyebrow and steady light-blue eyes, cropped sandy-blond hair, bareheaded, wearing a knee-length tunic of dark-red wool with a plain, dull ring-mail shirt over it, a broad leather belt, a heavy dark-blue wool cloak pinned on the right shoulder and heavy leather sandals"}
 B = {k: a['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'NOPEOPLE', 'NOHALO', 'SHEETBG', 'FORMLESS', 'NOWRITE']}; B.update({k: d['blocks'][k] for k in ['EMPTY', 'FOUR']}); B['LUKE'] = g['blocks']['LUKE']
@@ -65,7 +65,7 @@ STAY = " No one takes a step, no one new enters from any side."
 WATER = " The water is a still painting and does not change at all."
 SWELL = " The waves only rise and sink slowly where they are painted; no wave breaks over the picture, no new wave grows."
 
-REF('REF-PAUL-OLD', "Character reference sheet of the same man fifteen years older, {PAUL_OLD}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Clearly old: a bald crown, a white beard, deep lines on his forehead and beside his mouth. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}.", ['PAUL'])
+REF('REF-PAUL-OLD', "Character reference sheet of the same man some years older, {PAUL_OLD}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The same face, bones, eyes and clothes as in the reference picture, only aged: grey hair, a grey beard, deeper lines on his forehead and beside his mouth. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}.", ['PAUL'])
 REF('REF-JULIUS', "Character reference sheet of {JULIUS}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes and colours both times. His hands are empty, no sword, no helmet, no red crest. {SHEETBG}.")
 
 # ===== A: 27:1-12 from Caesarea to Fair Havens
