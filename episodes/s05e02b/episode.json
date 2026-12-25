@@ -47,6 +47,12 @@
    "ref": "refs/REF-DAVID-COMMANDER.jpg",
    "voice": "am_puck",
    "desc": "David as a grown man of about twenty-six, of middle height, lean, strong and quick, with a ruddy, sun-flushed complexion, a handsome, open face with bright, clear eyes, dark auburn curly hair to the nape of his neck and a short, neat, dark auburn beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a dark-blue woven border, a wide brown leather belt, a dark-blue wool mantle fastened at his right shoulder with a plain bronze pin, and leather sandals laced to the shin"
+  },
+  "GOLIATH": {
+   "name": "Goliath",
+   "desc": "Goliath, a colossal Philistine warrior nearly ten feet tall who towers far above every other man, clean-shaven with a weathered scarred face, wearing a bronze helmet that leaves his forehead bare, a bronze scale-armor coat to the thighs, bronze greaves on his shins, a bronze javelin slung across his back, a sheathed sword at his side, and carrying a huge spear with a thick wooden shaft and an iron point",
+   "ref": "refs/REF-GOLIATH.jpg",
+   "voice": "am_fenrir -3"
   }
  },
  "blocks": {
@@ -74,7 +80,7 @@
   "WOMEN": "Israelite women of all ages in ankle-length long-sleeved wool dresses of dull red, ochre, blue and brown with linen head scarves",
   "DRUMS": "round hand drums of pale hide on wooden hoops, without any metal discs",
   "DMEN": "David's men, bearded Israelite soldiers with warm olive-brown skin and dark hair, in knee-length tunics of cream, brown and grey wool, with simple spears and round wooden shields, without armour and without helmets",
-  "DHOUSE": "a small two-storey house of rough field stone with a flat roof and one square window high in the upper wall, built against the town wall",
+  "DHOUSE": "a small two-storey house of rough field stone with a flat roof and, high in the upper wall, one square window that is only an empty, open hole in the wall, without bars, without a frame and without glass, built against the town wall",
   "BEDROOM": "an upper room at night with rough field-stone walls, a beamed ceiling and a low wooden bed, lit by one small clay oil lamp; no animals, no pictures and no writing",
   "WATCHERS": "Saul's messengers, bearded men in dark brown wool cloaks with short swords in plain leather scabbards at their belts",
   "IDOL": "a crude household idol as large as a man, roughly carved out of one block of dark wood, with a plain blunt head and only the hint of a face",
@@ -1350,8 +1356,10 @@
    "id": "U05a",
    "verses": "18:5",
    "tag": "T",
-   "refs": [],
-   "prompt": "Early morning on {HOMEROAD}: seen from behind, a young auburn-haired man in a long dark-blue robe with a sword at his belt walks at the head of a column of {ISR}, marching away from us into the hills. No faces are seen. Wide view."
+   "refs": [
+    "DAVID"
+   ],
+   "prompt": "Early morning on a pale road through {HILLSJ}: {DAVID}, wearing over his tunic a long, open robe of dark-blue wool with a gold-ochre border, with a sheathed sword at his belt, walks in front toward us, and behind him, all of them behind him, comes a long column of {ISR}, marching toward us. Every spear is held upright. {NOHALO}. No houses. Wide view."
   },
   {
    "id": "U05b",
@@ -1422,7 +1430,7 @@
    "verses": "18:8",
    "tag": "I",
    "refs": [],
-   "prompt": "Close view of a simple narrow gold circlet lying alone on a rough wooden table in lamplight, with the shadow of a man's hand falling across it. No people, no writing."
+   "prompt": "Close view of a king's crown lying alone on a rough wooden table indoors by lamplight: one plain, narrow band of gold, a headband wide enough to go round a grown man's head, as large as a dinner plate, not a finger ring and not a bracelet. The dark, soft shadow of a hand falls on the wooden boards beside it; the hand itself is not in the picture. Behind is only darkness. No people, no writing, no landscape."
   },
   {
    "id": "U09a",
@@ -1484,7 +1492,7 @@
    "refs": [
     "DAVID"
    ],
-   "prompt": "{SHALL}: {DAVID}, twists aside and throws himself out of the way, looking back over his shoulder in alarm, his lyre fallen on the floor; behind him {SPEAR}, stands stuck in a wooden post of the wall. {ONE}. {NOBLOOD}. Medium wide view."
+   "prompt": "{SHALL}: on the right {DAVID}, twists aside and throws himself out of the way, looking back over his shoulder in alarm, his lyre fallen on the floor. On the left a spear that was just hurled is stuck in a thick wooden post: its bronze head has gone completely into the wood and cannot be seen, and only the long, plain wooden shaft sticks straight out of the post, level with the floor. {ONE}. {NOBLOOD}. Medium wide view."
   },
   {
    "id": "U12a",
@@ -1735,7 +1743,7 @@
    "verses": "18:27",
    "tag": "T",
    "refs": [],
-   "prompt": "Dust and early light on a stony plain: {PHIL}, run away in disorder, seen from behind, throwing away their round shields, before a charging line of {ISR}. {NOBLOOD}. No one lies on the ground. Wide view."
+   "prompt": "Dust and early light on a stony plain, seen from behind a charging line of {ISR}, who run away from us with upright spears; far ahead of them, small in the dust, {PHIL}, run away toward the horizon in disorder, all with their backs to us. Everyone in the picture runs in the same direction, away from us, and we see only backs. Dropped round shields lie on the ground. {NOBLOOD}. No one lies on the ground. Wide view."
   },
   {
    "id": "U27c",
@@ -1877,9 +1885,10 @@
    "verses": "19:5",
    "tag": "T",
    "refs": [
-    "DAVID"
+    "DAVID",
+    "GOLIATH"
    ],
-   "prompt": "Painted as a memory in soft, dusty golden light with the edges of the picture fading into haze: seen from behind, {DAVID}, runs across a dry valley toward the huge dark shape of an armoured giant far off, whirling a sling over his head. Exactly two figures in the picture. {NOBLOOD}. Wide view."
+   "prompt": "Painted as a memory in soft, dusty golden light with the edges of the picture fading into haze: in the foreground, seen from behind, {DAVID}, runs across a dry valley, whirling a sling over his head; far in front of him, facing us, stands {GOLIATH}. The giant is a man in armour, almost twice as tall as any other man. {TWO}. {NOBLOOD}. Wide view."
   },
   {
    "id": "W05b",
@@ -1978,7 +1987,7 @@
    "verses": "19:10",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of {SPEAR}, stuck deep in a wall of rough grey field stone and clay, chips and dust falling from the crack, in lamplight; on the floor below lies a small wooden lyre. {NOBLOOD}. No people."
+   "prompt": "Close view of a wall of rough grey field stone and clay in lamplight: a spear has been driven straight into the wall. Its bronze head has gone completely into the clay between two stones and cannot be seen; only the long, plain wooden shaft sticks straight out of the wall toward the left, level with the floor. Clay dust trickles from the hole. On the floor below lies a small wooden lyre. {NOBLOOD}. No people."
   },
   {
    "id": "W10c",
@@ -2231,7 +2240,7 @@
    "verses": "19:21",
    "tag": "T",
    "refs": [],
-   "prompt": "On a stony path below {NAIOTH}: four more of {WATCHERS}, come up the hill with grim faces, their hands on their belts. All swords stay in their scabbards. Exactly four men in the picture. Medium wide view."
+   "prompt": "On a stony hillside path: four of {WATCHERS}, seen from behind, climb away from us up the hill toward {NAIOTH}, which stands above them at the top of the path. We see only their backs. All swords stay in their scabbards. Exactly four men in the picture. Medium wide view."
   },
   {
    "id": "W21b",
@@ -2353,7 +2362,7 @@
    "id": "V-U05a",
    "from": "U05a",
    "duration": 8,
-   "prompt": "Animate this painting. The column marches steadily away from us along the road, a little dust at their feet. No one turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The youth walks steadily forward at the head of the column and the men march behind him, a little dust at their feet. No one overtakes him. Every spear stays upright. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-U05b",
@@ -2407,7 +2416,7 @@
    "id": "V-U08c",
    "from": "U08c",
    "duration": 6,
-   "prompt": "Animate this painting. The shadow of the hand moves slowly closer over the gold circlet and stops. The circlet stays the same and does not glow. No hand comes into the picture. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The soft shadow on the boards creeps a little closer to the gold band and stops. The band stays the same and does not glow. No hand comes into the picture. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-U09a",
@@ -2425,7 +2434,7 @@
    "id": "V-U10b",
    "from": "U10b",
    "duration": 6,
-   "prompt": "Animate this painting. The king sways and moves his outstretched arms, crying out; the servants press back against the wall and stare. No one comes near him. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The king sways and moves his outstretched arms, crying out; the servants press back against the wall and stare. No one comes near him. Exactly five men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-U10c",
@@ -2965,7 +2974,7 @@
    "id": "V-W21a",
    "from": "W21a",
    "duration": 6,
-   "prompt": "Animate this painting. The four men walk grimly uphill toward us. No sword is drawn. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The four men climb steadily up the path away from us. They never turn round. No sword is drawn. Exactly four men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-W21b",
@@ -3023,7 +3032,70 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-DAVID-COMMANDER": 1,
+  "U01a": 3,
+  "U02a": 1,
+  "U04b": 2,
+  "U04c": 1,
+  "U05b": 1,
+  "U06a": 2,
+  "U06b": 1,
+  "U06c": 2,
+  "U07a": 1,
+  "U07b": 2,
+  "U08a": 2,
+  "U08b": 3,
+  "U09a": 3,
+  "U10a": 3,
+  "U10b": 1,
+  "U10c": 2,
+  "U10d": 3,
+  "U11a": 3,
+  "U12a": 3,
+  "U12b": 2,
+  "U15a": 3,
+  "U16b": 1,
+  "U17b": 1,
+  "U17c": 3,
+  "U18b": 2,
+  "U20b": 1,
+  "U21a": 1,
+  "U22a": 2,
+  "U23b": 1,
+  "U24a": 2,
+  "U25a": 3,
+  "U25b": 2,
+  "U27c": 2,
+  "U28a": 2,
+  "U29a": 2,
+  "U30a": 1,
+  "U30c": 3,
+  "W05b": 1,
+  "W05c": 2,
+  "W08b": 1,
+  "W09a": 2,
+  "W10a": 3,
+  "Y02a": 3,
+  "Y03a": 1,
+  "Y06a": 2,
+  "Y09a": 1,
+  "Y17a": 2,
+  "W15a": 1,
+  "W16a": 3,
+  "W16b": 3,
+  "W19a": 1,
+  "W20b": 1,
+  "W20c": 1,
+  "W21b": 2,
+  "W22a": 1,
+  "W22b": 2,
+  "W23a": 3,
+  "W23b": 2,
+  "W24a": 1,
+  "W24c": 1,
+  "W24d": 1
+ },
  "cues": {},
  "card_title": "The Jealous King",
  "card_notes": [
