@@ -14,6 +14,9 @@ units = json.load(open(os.path.join(ROOT, 'story-spine.json')))['units']
 state = {}
 for f in glob.glob(os.path.join(ROOT, 'state', '*.json')):
     s = json.load(open(f)); state[s['id']] = s
+for s in state.values():      # the manifest written by the workflow holds the real running cost; state files often lag behind it
+    try: s['cost_usd'] = max(s.get('cost_usd') or 0, json.load(open(os.path.join(ROOT, 'review', s['id'], 'manifest.json'))).get('cost_usd') or 0)
+    except (OSError, ValueError): pass
 images = sum(s.get('images', 0) for s in state.values()); secs = sum(s.get('clip_seconds', 0) for s in state.values())
 est = sum(s['cost_usd'] if s.get('cost_usd') else s.get('images', 0) * PRICE_IMAGE + s.get('clip_seconds', 0) * PRICE_CLIP_SECOND for s in state.values())   # real cost where recorded
 banked = sum(1 for s in state.values() if s['status'] == 'banked')
