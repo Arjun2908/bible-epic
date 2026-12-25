@@ -220,7 +220,8 @@
   "JOSEPH_Y": "Joseph, a handsome, slender, beardless youth of about fifteen with warm brown skin, a heart-shaped face, large bright dark eyes and curly black hair, in a plain knee-length tunic of undyed cream wool",
   "MAMRE": "the oaks of Mamre: a grove of huge old oak trees with massive trunks and wide dark-green crowns on a grassy hillside in the hill country of Canaan, with a few low tents of black goat-hair cloth pitched in their shade",
   "BIER": "a simple bier made of two long wooden poles with rope webbing between them, on which lies a still shape wrapped from head to foot in plain undyed cream linen with a plain dark-brown wool mantle laid lengthwise over it: no face, no hands and no skin are seen",
-  "ADULT": "She is unmistakably a mature grown woman of thirty, as tall as the other adults, with a lined adult face and no braids"
+  "ADULT": "She is unmistakably a mature grown woman of thirty, as tall as the other adults, with a lined adult face and no braids",
+  "LEAH_ELD": "Leah, her mother, a tall, thin old woman of about sixty with warm brown skin, a long, gentle, deeply lined face, pale hazel-brown eyes and grey hair under a head scarf of undyed cream linen, wearing an ankle-length long-sleeved dress of olive-green wool"
  },
  "voices": {
   "J": "am_michael",
@@ -1417,10 +1418,9 @@
    "verses": "34:1",
    "tag": "I",
    "refs": [
-    "DINAH",
-    "LEAH_M"
+    "DINAH"
    ],
-   "prompt": "Morning in front of one {TENT}: {LEAH_M}, on the left, straightens the yellow scarf on the head of her daughter, {DINAH}, who stands on the right and smiles at her. {TWOWOMEN}. No animals. Medium close view. {ADULT}."
+   "prompt": "Morning in front of one {TENT}: {LEAH_ELD}, on the left, straightens the yellow scarf on the head of her daughter, {DINAH}, who stands on the right and smiles at her. {TWOWOMEN}. No animals. Medium close view. {ADULT}."
   },
   {
    "id": "A01c",
@@ -1944,10 +1944,9 @@
    "verses": "34:31",
    "tag": "I",
    "refs": [
-    "DINAH",
-    "LEAH_M"
+    "DINAH"
    ],
-   "prompt": "{NIGHTTENT}: {DINAH}, sits on the rug with her head on the shoulder of her mother, {LEAH_M}, who holds her close with both arms. {TWOWOMEN}. {TENTBG}. Medium close view. {ADULT}."
+   "prompt": "{NIGHTTENT}: {DINAH}, sits on the rug with her head on the shoulder of {LEAH_ELD}, who holds her close with both arms. {TWOWOMEN}. {TENTBG}. Medium close view. {ADULT}."
   },
   {
    "id": "B01a",
@@ -3260,7 +3259,8 @@
   "B17b": 3,
   "B22c": 2,
   "B27a": 1,
-  "B29b": 3
+  "B29b": 3,
+  "REF-DINAH": 1
  },
  "cues": {},
  "card_title": "Dinah and Shechem; Return to Bethel",
@@ -3284,6 +3284,7 @@
   "Genesis 35:22. Only Reuben at a closed tent at night and Jacob hearing of it are shown; Bilhah is not in that scene. Jacob's silence follows the text, which reports no answer. The 'twelve sons' are shown as an uncounted group, then by their mothers (3+3, 2, 2, 2).",
   "Genesis 35:26 says the sons were born in Paddan-aram, though 35:16-18 has just told Benjamin's birth in Canaan; both are spoken as written and B26b shows an uncounted crowd of boys, so the difference is neither explained nor hidden.",
   "Genesis 35:27-29. Isaac is the ISAAC_BLIND sheet of Genesis 27 (his blindness is T from 27:1). Rebekah is not mentioned here and not shown. He is buried at Machpelah (T from 49:29-31). His death stands where the text puts it, although by the ages given it falls later in the story; nothing is said about this on screen.",
-  "Style line: 'tents of black goat hair' is left out of the style (lesson of s02e01a). Narration is not generated in this unit; shots are laid at assembly."
+  "Style line: 'tents of black goat hair' is left out of the style (lesson of s02e01a). Narration is not generated in this unit; shots are laid at assembly.",
+  "Leah in A01b and A31b is block LEAH_ELD (grey-haired, about sixty), not the REF-LEAH-MID sheet, so that she is plainly the mother of a grown daughter; the sheet is not used in this unit's film."
  ]
 }
