@@ -78,12 +78,12 @@ S('B21b', "Under the low arch of a heavy stone gate {EARTHLY}, six of them, pres
 S('C01a', "{AG7}, stands on the left on bare grey rock, holds {BOWL}, empty in his left arm and beckons with his right hand to {JOHN_OLD}, who stands on the right and looks at him. {TWO}. {ROCKBG}. Medium view.",
   "The angel speaks calmly, his right hand held out; the old man listens with closed lips. Exactly two people." + LIPS + FR)
 S('C01b', "Very far away, {BABYLON}, sits like a queen on a throne of rock in the middle of a wide water of many rivers and streams that shine in the evening light. {ONE}. {NOWRITE}. Very wide view.",
-  "She sits quite still, far away. The water is a still painting. Exactly one woman." + FR)
+  "She sits quite still like a portrait, her lips closed, the goblet still in her hand. The water is a still painting. Exactly one woman." + FR)
 S('C02a', "At a long evening table in a splendid hall sit {KINGSE}, five of them, fully dressed in heavy robes, with golden cups in their hands, heavy-eyed with wine. Exactly five men. {NOWRITE}. Medium-wide view.",
   "They sit heavily at the table; one lets his head sink a little. The cups stay in their hands. Exactly five men." + CLOSED + FR, 'I')
 P('C02b', "In a street of an ancient city by torchlight {EARTHLY}, about twelve of them, reel and lean on one another, drunk, with cups in their hands. Everyone is fully dressed. {NOWRITE}. Wide view.", 'I')
 S('C03a', "{AG7}, and {JOHN_OLD}, float side by side, high over a bare, yellow-brown desert at dusk, the angel's hand under the old man's arm, seen from behind. {TWO}. No wings. Very wide view.",
-  "The two glide slowly on, away from us, side by side, seen from behind the whole time. Exactly two people." + FR)
+  "The two hang gliding in the same place in the air, side by side, and look into the distance; they do not turn round. Exactly two people." + FR)
 S('C03b', "In a bare, dark desert {BABYLON}, sits sideways, upright and proud, on the back of {SBEAST}. Exactly one woman and one beast with seven heads. {NOWRITE}. Seen from the side. Wide view.",
   "The woman sits quite still; the beast stands still and breathes heavily. All its mouths stay closed. Exactly one woman, exactly seven heads." + FR)
 S('C04a', "Medium view of {BABYLON}, sitting upright, looking down at us with a cold, triumphant look. {ONE}. {NOWRITE}. {OBG}.",
@@ -106,7 +106,7 @@ P('C11a', "The black silhouette of a great beast with seven heads walks along a 
 S('C12a', "In a dark hall stand ten princes in two rows, five on the left and five on the right, in robes of blue, green, brown, grey and ochre; none of them wears a crown: before them on a long, low table lie ten plain golden crowns. Exactly ten men. {NOSMILE}. Wide view.",
   "The ten men stand still and look down at the crowns; no one touches them. Exactly ten men." + FR)
 S('C13a', "{KINGSE}, five of them, kneel on one knee in a dark hall, seen from the side, and hold out their golden crowns toward a huge, dark shadow of many heads on the wall on the right. Exactly five men. {NOWRITE}. Medium-wide view.",
-  "The five hold out their crowns and keep still. The shadow on the wall does not move. Exactly five men." + CLOSED + FR)
+  "The five hold out their crowns and keep still. The darkness on the right stays black and empty. Exactly five men." + CLOSED + FR)
 P('C14a', "On a high, bright, green hill stands one young, strong, snow-white lamb, upright, noble and calm, in clear golden light; behind it a great host of people in white robes; far below in the dark a huge army with spears shrinks back. Exactly one lamb. {NOWRITE}. {NOHALO}. Very wide view.")
 P('C14b', "Close together stand {PEOPLEW}, about ten of them, {ROBESW}, faithful and unafraid, side by side, looking to the right into a clear light. {NOHALO}. {NOWRITE}. Medium view.")
 S('C15a', "Seen from high above: a huge, dense crowd of {PEOPLEW}, in the clothes of many ancient lands, moves like broad rivers and waves through a wide, dark plain. {NOWRITE}. Very wide view.",
@@ -196,7 +196,7 @@ P('E09b', "Poor and rich, old and young people of many nations in simple, clean 
 S('E10a', "{JOHN_OLD}, has fallen on his knees on bare rock on the right, bowed low, before the feet of {AG7}, who stands on the left, bends down to him and holds up one open hand to stop him. {TWO}. {ROCKBG}. Medium-wide view.",
   "The old man stays bowed on his knees; the angel holds up his open hand and speaks. Exactly two people." + LIPS + FR)
 S('E10b', "{AG7}, on the left, holds {JOHN_OLD}, on the right, by both arms, both standing upright, and points with his face lifted up to a clear, golden light above. {TWO}. {FORMLESS}. {ROCKBG}. Medium view.",
-  "The angel holds the old man by the arms; both look up. Exactly two people." + CLOSED + KEEP + FR)
+  "The angel points up and keeps his arm raised; both look up. Exactly two people." + CLOSED + KEEP + FR)
 S('E11a', "The dark sky stands wide open like a torn curtain of cloud, and in the clear, white-golden brightness of the opening, still small, {JESUS_K}, sits upright on {WHORSE}, coming toward us. Exactly one rider, one horse. No sword, no spear, empty hands. {NOWRITE}. Very wide view.",
   "The white horse comes slowly forward at a walk, the rider upright on it. Exactly one rider, exactly one horse." + KEEP + FR)
 S('E11b', "{JESUS_K}, on {WHORSE}, seen from the side, riding slowly toward the right through golden cloud, upright, just and calm, both hands on the reins. Exactly one rider, one horse. {NOWRITE}. Medium-wide view.",
