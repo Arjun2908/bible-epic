@@ -94,4 +94,4 @@ NOTES = [
 finish(ID, "The Gods You Have Chosen", "Judges 10", C, B, VO, NOTES, ["Every spoken word is Scripture: Judges 10, complete.", "The imagery is artistic interpretation."], a['style'], takes=2)
 p = f'episodes/{ID}/episode.json'; e = json.load(open(p)); e['reuse'] = _reuse; json.dump(e, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 have = {x['id'] for x in author._beats}; assert set(ORDER) == have, set(ORDER) ^ have
-json.dump({"letters": {}, "beat_of": {i: k for k, o in ORDER.items() for i in o}, "cues": {"tension": ["A17a", "A18c"], "swell": ["A15a", "A16c"], "strike": None, "resolve": "A16d"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
+json.dump({"letters": {}, "beat_of": {i: k for k, o in ORDER.items() for i in o}, "skip": ORDER["bjdg10_12"], "again": {"bjdg10_12": ORDER["bjdg10_12"]}, "min_shot": 2.7, "cues": {"tension": ["A17a", "A18c"], "swell": ["A15a", "A16c"], "strike": None, "resolve": "A16d"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
