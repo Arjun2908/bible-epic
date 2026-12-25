@@ -1,0 +1,1819 @@
+{
+ "id": "s08e01a",
+ "title": "The Word Became Flesh, part 1 of 4: the Word, Zechariah in the temple and the angel at Nazareth",
+ "passage": "John 1:1–5; Luke 1:5–38",
+ "translation": "Berean Standard Bible",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: Jewish people of that land, everyone fully dressed in simple tunics and mantles of wool or linen, tools of wood, stone, clay and iron, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "JESUS": {
+   "name": "Jesus",
+   "ref": "refs/REF-JESUS.jpg",
+   "voice": "am_adam 1",
+   "desc": "Jesus, a first-century Galilean Jewish man of about thirty, average height and lean from manual work, olive-brown skin, dark brown eyes, black hair cut fairly short and a short trimmed beard, an ordinary unremarkable face, wearing a knee-length undyed wool tunic, a plain cream mantle with tassels at its corners, a leather belt and simple sandals; no halo, no long flowing hair, no white or blue robes"
+  },
+  "MARY": {
+   "name": "Mary",
+   "ref": "refs/REF-MARY.jpg",
+   "voice": "af_heart",
+   "desc": "Mary, a grown young Galilean Jewish woman of about twenty-two with olive-brown skin, a calm oval face with a firm chin, a straight nose, dark straight brows and large, clear, serious dark brown eyes, black hair pinned up under a plain head shawl of undyed oatmeal-coloured linen that leaves her whole face seen, wearing an ankle-length long-sleeved dress of dull madder-red wool closed to the neck, with a plain dark-brown woven belt, and simple leather sandals; no blue robe, no veil, no jewelry"
+  },
+  "JOSEPH_N": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-NAZARETH.jpg",
+   "voice": "am_michael",
+   "desc": "Joseph of Nazareth, a Galilean Jewish builder and carpenter of about thirty with olive-brown skin, a square, quiet, honest face with a broad nose, kind dark eyes under thick brows, short curly dark-brown hair and a full, short dark-brown beard, strong, scarred hands, wearing a knee-length tunic of brown-grey wool with a leather belt, a plain dark-brown wool cloak and leather sandals"
+  },
+  "ZECHARIAH": {
+   "name": "Zechariah",
+   "ref": "refs/REF-ZECHARIAH.jpg",
+   "voice": "bm_fable -1",
+   "desc": "Zechariah the priest, an old Judean Jewish man of about seventy, thin and slightly bent, with olive-brown, deeply wrinkled skin, a long, gentle, scholarly face with a high forehead, a hooked nose and bright, tired brown eyes under bushy white brows, and a long, thin, wavy white beard, wearing priestly dress: an ankle-length long-sleeved robe of plain white linen, a long woven sash of white, blue, purple and scarlet, and a wound turban of white linen, barefoot"
+  },
+  "ELIZABETH": {
+   "name": "Elizabeth",
+   "ref": "refs/REF-ELIZABETH.jpg",
+   "voice": "bf_alice",
+   "desc": "Elizabeth, an old Judean Jewish woman of about sixty-five, upright and slender, with olive-brown, finely wrinkled skin, a warm, dignified face with high cheekbones, a narrow nose and lively grey-brown eyes, white hair under a head shawl of soft grey-blue wool that leaves her whole face seen, wearing an ankle-length long-sleeved dress of cream wool with a dark-blue woven belt and simple leather sandals"
+  },
+  "GABRIEL": {
+   "name": "the angel Gabriel",
+   "ref": "refs/REF-GABRIEL.jpg",
+   "voice": "bm_george",
+   "desc": "Gabriel, the angel of the Lord, in the form of a tall, grave, ageless man with a strong, calm, beardless face, light brown skin, clear dark eyes and dark hair to his neck, wearing a long, plain, seamless robe of pure white that shines softly with its own even light; no wings, no halo, no crown, no weapon, barefoot"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "ONLYG": "Only the robe of the angel shines softly; no halo, no ring, no rays and no wings",
+  "IMAGINED": "Painted as something spoken of that has not yet happened: in soft, pale golden light, with the edges of the picture fading into haze",
+  "MEMORY": "Painted as a memory of long ago: soft, dim and amber, the edges of the picture lost in darkness",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "TEMPLE": "the temple in Jerusalem in the time of Herod: a tall, plain, square-fronted sanctuary of gleaming white limestone with gold trim standing alone in the middle of wide, paved, walled courts with long colonnades; no domes, no pointed roofs, no statues, no crosses",
+  "HOLY": "inside the Holy Place of the temple: a high, narrow, windowless hall whose walls are covered with plain dull gold, dim and solemn, closed at the far end by one immense, heavy, floor-to-ceiling woven curtain of blue, purple and scarlet",
+  "INCALT": "the altar of incense: a small, square, waist-high altar of plain gold with a horn at each upper corner and a bed of glowing coals on top, from which a thin thread of incense smoke rises",
+  "MENORAH": "the golden lampstand with exactly seven branches and seven small steady flames",
+  "HOLYBG": "Behind there is only a dim wall of dull gold: indoors, no windows, no statues, no writing",
+  "PRIESTS": "Jewish priests with olive-brown skin and full beards, in ankle-length robes of plain white linen, woven sashes of white, blue, purple and scarlet and wound white linen turbans, barefoot",
+  "CROWD": "a crowd of first-century Jewish men and women with olive-brown skin, the men bearded, in ankle-length tunics and mantles of undyed cream, brown, grey and dull blue wool with tassels at the corners, the women with linen head shawls",
+  "COURTBG": "Behind there are only plain walls and square pillars of white limestone in daylight: no statues, no domes, no writing",
+  "HILLTOWN": "a small Judean hill village of flat-roofed houses of pale field stone among terraces of vines and olive trees; no domes, no arches, no towers",
+  "EHOUSE": "inside a simple, tidy house of pale field stone with a low beamed ceiling, a woven rug, clay jars and one small clay oil lamp; no pictures, no writing",
+  "EHOUSEBG": "Behind there is only a plain wall of pale field stone in shadow: indoors, no windows, no pictures, no writing",
+  "NAZARETH": "Nazareth, a very small, poor farming village of a few dozen low, flat-roofed houses of rough limestone on the slope of a green Galilean hill with olive trees, fig trees and low field-stone walls; no domes, no arches, no towers, no church",
+  "NROOM": "inside a small, poor, one-room village house of rough limestone, with a packed earth floor, a low ceiling of branches and clay, a rolled sleeping mat, clay jars and a stone hand mill; no pictures, no writing",
+  "NROOMBG": "Behind there is only a plain wall of rough limestone in shadow: indoors, no windows, no pictures, no writing"
+ },
+ "voices": {
+  "A": "bm_george",
+  "Z": "bm_fable -1",
+  "E": "bf_alice",
+  "M": "af_heart"
+ },
+ "beats": [
+  {
+   "id": "bjhn1_01",
+   "ref": {
+    "book": "JHN",
+    "ch": 1,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+    }
+   ]
+  },
+  {
+   "id": "bjhn1_02",
+   "ref": {
+    "book": "JHN",
+    "ch": 1,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He was with God in the beginning."
+    }
+   ]
+  },
+  {
+   "id": "bjhn1_03",
+   "ref": {
+    "book": "JHN",
+    "ch": 1,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Through Him all things were made, and without Him nothing was made that has been made."
+    }
+   ]
+  },
+  {
+   "id": "bjhn1_04",
+   "ref": {
+    "book": "JHN",
+    "ch": 1,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In Him was life, and that life was the light of men."
+    }
+   ]
+  },
+  {
+   "id": "bjhn1_05",
+   "ref": {
+    "book": "JHN",
+    "ch": 1,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The Light shines in the darkness, and the darkness has not overcome it."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_05",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the time of Herod king of Judea there was a priest named Zechariah, who belonged to the priestly division of Abijah, and whose wife Elizabeth was a descendant of Aaron."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_06",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Both of them were righteous in the sight of God, walking blamelessly in all the commandments and decrees of the Lord."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_07",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But they had no children, because Elizabeth was barren, and they were both well along in years."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_08",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "One day while Zechariah’s division was on duty and he was serving as priest before God,"
+    }
+   ]
+  },
+  {
+   "id": "bluk1_09",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "he was chosen by lot, according to the custom of the priesthood, to enter the temple of the Lord and burn incense."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_10",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And at the hour of the incense offering, the whole congregation was praying outside."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_11",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Just then an angel of the Lord appeared to Zechariah, standing at the right side of the altar of incense."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_12",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Zechariah saw him, he was startled and gripped with fear."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_13",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the angel said to him,"
+    },
+    {
+     "sp": "A",
+     "text": "Do not be afraid, Zechariah, because your prayer has been heard. Your wife Elizabeth will bear you a son, and you are to give him the name John."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_14",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "He will be a joy and delight to you, and many will rejoice at his birth,"
+    }
+   ]
+  },
+  {
+   "id": "bluk1_15",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "for he will be great in the sight of the Lord. He shall never take wine or strong drink, and he will be filled with the Holy Spirit even from his mother’s womb."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_16",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "Many of the sons of Israel he will turn back to the Lord their God."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_17",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "And he will go on before the Lord in the spirit and power of Elijah, to turn the hearts of the fathers to their children and the disobedient to the wisdom of the righteous—to make ready a people prepared for the Lord."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_18",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "Z",
+     "text": "How can I be sure of this?"
+    },
+    {
+     "sp": "N",
+     "text": "Zechariah asked the angel."
+    },
+    {
+     "sp": "Z",
+     "text": "I am an old man, and my wife is well along in years."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_19",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "I am Gabriel,"
+    },
+    {
+     "sp": "N",
+     "text": "replied the angel."
+    },
+    {
+     "sp": "A",
+     "text": "I stand in the presence of God, and I have been sent to speak to you and to bring you this good news."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_20",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "And now you will be silent and unable to speak until the day this comes to pass, because you did not believe my words, which will be fulfilled at their proper time."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_21",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Meanwhile, the people were waiting for Zechariah and wondering why he took so long in the temple."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_22",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When he came out and was unable to speak to them, they realized he had seen a vision in the temple. He kept making signs to them but remained unable to speak."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_23",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when the days of his service were complete, he returned home."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_24",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After these days, his wife Elizabeth became pregnant and for five months remained in seclusion. She declared,"
+    }
+   ]
+  },
+  {
+   "id": "bluk1_25",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "E",
+     "text": "The Lord has done this for me. In these days He has shown me favor and taken away my disgrace among the people."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_26",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the sixth month, God sent the angel Gabriel to a town in Galilee called Nazareth,"
+    }
+   ]
+  },
+  {
+   "id": "bluk1_27",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "to a virgin pledged in marriage to a man named Joseph, who was of the house of David. And the virgin’s name was Mary."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_28",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The angel appeared to her and said,"
+    },
+    {
+     "sp": "A",
+     "text": "Greetings, you who are highly favored! The Lord is with you."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_29",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Mary was greatly troubled at his words and wondered what kind of greeting this might be."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_30",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the angel told her,"
+    },
+    {
+     "sp": "A",
+     "text": "Do not be afraid, Mary, for you have found favor with God."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_31",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_32",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,"
+    }
+   ]
+  },
+  {
+   "id": "bluk1_33",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "and He will reign over the house of Jacob forever. His kingdom will never end!"
+    }
+   ]
+  },
+  {
+   "id": "bluk1_34",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "M",
+     "text": "How can this be,"
+    },
+    {
+     "sp": "N",
+     "text": "Mary asked the angel,"
+    },
+    {
+     "sp": "M",
+     "text": "since I am a virgin?"
+    }
+   ]
+  },
+  {
+   "id": "bluk1_35",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The angel replied,"
+    },
+    {
+     "sp": "A",
+     "text": "The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_36",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "Look, even Elizabeth your relative has conceived a son in her old age, and she who was called barren is in her sixth month."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_37",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "A",
+     "text": "For no word from God will ever fail."
+    }
+   ]
+  },
+  {
+   "id": "bluk1_38",
+   "ref": {
+    "book": "LUK",
+    "ch": 1,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "M",
+     "text": "I am the Lord’s servant,"
+    },
+    {
+     "sp": "N",
+     "text": "Mary answered."
+    },
+    {
+     "sp": "M",
+     "text": "May it happen to me according to your word."
+    },
+    {
+     "sp": "N",
+     "text": "Then the angel left her."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-JESUS",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {JESUS}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. His hair is short, above the neck; he looks like an ordinary working man of his village. {SHEETBG}."
+  },
+  {
+   "id": "REF-MARY",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {MARY}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. She is clearly a grown woman, not a child. {SHEETBG}."
+  },
+  {
+   "id": "REF-JOSEPH-NAZARETH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {JOSEPH_N}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "REF-ZECHARIAH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ZECHARIAH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "REF-ELIZABETH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ELIZABETH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "REF-GABRIEL",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {GABRIEL}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "verses": "JHN 1:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A boundless, still darkness of deepest blue-black, and in the midst of it a soft, wide, golden-white radiance without edges, before there is any world: no land, no water, no stars. {FORMLESS}. {NOPEOPLE}."
+  },
+  {
+   "id": "A02a",
+   "verses": "JHN 1:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Endless golden-white light fills the whole picture, softly deepening to warm amber at the edges, calm and without any object. {FORMLESS}. {NOPEOPLE}."
+  },
+  {
+   "id": "A03a",
+   "verses": "JHN 1:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Countless stars and veils of pale starlight in a deep blue-black heaven above a dark, still ocean that mirrors them. {NOPEOPLE}. No moon, no land, no ship. Very wide view."
+  },
+  {
+   "id": "A03b",
+   "verses": "JHN 1:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A young, untouched earth at sunrise: green mountains, waterfalls, forests in flower, great flocks of birds over a shining river, deer and lions at the water. {NOPEOPLE}. No buildings. Very wide view."
+  },
+  {
+   "id": "A04a",
+   "verses": "JHN 1:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a tiny green seedling with two leaves stands in dark earth, lit by one soft, warm light from above. {NOPEOPLE}."
+  },
+  {
+   "id": "A05a",
+   "verses": "JHN 1:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One single small flame of a clay oil lamp burns steadily in an immense darkness that surrounds it on every side. {NOPEOPLE}. Nothing else in the picture."
+  },
+  {
+   "id": "B05a",
+   "verses": "LUK 1:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "High above Jerusalem in the time of Herod: {TEMPLE}, in clear early light, the crowded flat stone roofs of the city round it. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "B05b",
+   "verses": "LUK 1:5",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH",
+    "ELIZABETH"
+   ],
+   "prompt": "In the doorway of a house of pale field stone in a hill village {ZECHARIAH}, and {ELIZABETH}, stand side by side in morning light; she smooths the end of his sash. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B05c",
+   "verses": "LUK 1:5",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH"
+   ],
+   "prompt": "Close view of {ELIZABETH}, in soft daylight, dignified and kind. {ONE}. {EHOUSEBG}. {NOHALO}."
+  },
+  {
+   "id": "B06a",
+   "verses": "LUK 1:6",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH",
+    "ELIZABETH"
+   ],
+   "prompt": "{EHOUSE}: at a low table {ZECHARIAH}, on the left, and {ELIZABETH}, on the right, sit with bowed heads and open hands over a loaf of bread, giving thanks. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B06b",
+   "verses": "LUK 1:6",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "{ZECHARIAH}, reads by daylight from a leather scroll whose written side is turned away from us, his finger following the line. {ONE}. {EHOUSEBG}. {NOWRITE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B07a",
+   "verses": "LUK 1:7",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH"
+   ],
+   "prompt": "{ELIZABETH}, stands alone at her door in evening light and watches a neighbour's small children play far off in the lane, longing in her face. Exactly one woman near and three small children far away. {HILLTOWN}. Medium wide view."
+  },
+  {
+   "id": "B08a",
+   "verses": "LUK 1:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the wide paved court before the great white sanctuary a long row of {PRIESTS}, walks in quiet procession in the first light of day. {COURTBG}. Wide view."
+  },
+  {
+   "id": "B09a",
+   "verses": "LUK 1:9",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "In a stone chamber of the temple {ZECHARIAH}, in the middle, looks up astonished as the other {PRIESTS}, standing round him in a circle, turn to him: the lot has fallen on him. {COURTBG}. Medium wide view."
+  },
+  {
+   "id": "B09b",
+   "verses": "LUK 1:9",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "{ZECHARIAH}, small and seen from behind, carrying a plain gold bowl in both hands, walks up broad white steps toward the immense dark open doorway of the sanctuary between tall white walls trimmed with gold. {ONE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B10a",
+   "verses": "LUK 1:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{CROWD}, seen from the side, stands packed in the wide court before the white sanctuary, praying with bowed heads and lifted hands. {COURTBG}. Wide view."
+  },
+  {
+   "id": "B10b",
+   "verses": "LUK 1:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three people praying in the crowd: an old man with a white beard and his mantle drawn over his head, a woman with a cream head shawl, a young bearded man, eyes closed. {THREE}. {COURTBG}."
+  },
+  {
+   "id": "B11a",
+   "verses": "LUK 1:11",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "{HOLY}: {ZECHARIAH}, alone and small, lays incense on {INCALT}, that stands before the curtain; at the left wall shines {MENORAH}. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "B11b",
+   "verses": "LUK 1:11",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH",
+    "GABRIEL"
+   ],
+   "prompt": "{HOLY}: on the right, close beside {INCALT}, stands {GABRIEL}, quite still; on the left {ZECHARIAH}, has started back from the altar with raised hands. {TWO}. {ONLYG}. Medium wide view."
+  },
+  {
+   "id": "B12a",
+   "verses": "LUK 1:12",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "Close view from the chest up of {ZECHARIAH}, gripped with fear, his eyes wide, one hand before his breast, soft white light on his face from the right. {ONE}. {HOLYBG}. {NOHALO}."
+  },
+  {
+   "id": "B13a",
+   "verses": "LUK 1:13",
+   "tag": "T",
+   "refs": [
+    "GABRIEL"
+   ],
+   "prompt": "Medium close view of {GABRIEL}, one open hand held out in a calming sign, looking kindly to the left. {ONE}. {HOLYBG}. {ONLYG}."
+  },
+  {
+   "id": "B13b",
+   "verses": "LUK 1:13",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH"
+   ],
+   "prompt": "{IMAGINED}. {ELIZABETH}, holds a newborn baby wrapped in cream wool in her arms and looks at him in wonder. Exactly one woman and one baby. {NOHALO}. Medium close view."
+  },
+  {
+   "id": "B13c",
+   "verses": "LUK 1:13",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH",
+    "GABRIEL"
+   ],
+   "prompt": "{HOLY}: {ZECHARIAH}, has sunk to his knees on the left; {GABRIEL}, stands before him on the right beside the small golden altar and speaks. {TWO}. {ONLYG}. Medium wide view."
+  },
+  {
+   "id": "B14a",
+   "verses": "LUK 1:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. In a village lane neighbours in simple wool clothes, men, women and children, laugh for joy and clasp each other's hands before an open door. {HILLTOWN}. Medium wide view."
+  },
+  {
+   "id": "B15a",
+   "verses": "LUK 1:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. A wiry man with long, uncut dark hair, seen from behind, in a rough garment of camel's hair with a leather belt, stands alone on a rock in a bare desert and looks out over it at dawn. {ONE}. Wide view."
+  },
+  {
+   "id": "B15b",
+   "verses": "LUK 1:15",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A plain clay wine cup stands upside down on a stone table beside a bowl of clear water, soft light falling on the water. Indoors, a plain stone wall behind. {NOPEOPLE}. Close view."
+  },
+  {
+   "id": "B16a",
+   "verses": "LUK 1:16",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. A long stream of people in wool tunics and mantles, seen from behind, turns off a broad dark road and goes up a narrow path toward soft light over the hills. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "B17a",
+   "verses": "LUK 1:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. The prophet Elijah, a rugged old man with wild grey hair in a rough hairy cloak with a leather belt, stands on a mountain ridge against a stormy sky with one arm raised. {ONE}. Wide view."
+  },
+  {
+   "id": "B17b",
+   "verses": "LUK 1:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. A grey-bearded father in a brown mantle kneels in a lane and takes his grown son, who has come back to him, into his arms, two smaller children pressing against his side. Exactly four people in the picture. {HILLTOWN}. Medium view."
+  },
+  {
+   "id": "B17c",
+   "verses": "LUK 1:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. {CROWD}, with lifted, expectant faces stands on the bank of a river in early light and looks toward the horizon. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B18a",
+   "verses": "LUK 1:18",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "Medium close view of {ZECHARIAH}, on his knees, asking with raised brows and one trembling, open old hand. {ONE}. {HOLYBG}. {NOHALO}."
+  },
+  {
+   "id": "B18b",
+   "verses": "LUK 1:18",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "Very close view of the thin, spotted, wrinkled hands of {ZECHARIAH}, one laid over the other on white linen. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "B19a",
+   "verses": "LUK 1:19",
+   "tag": "T",
+   "refs": [
+    "GABRIEL"
+   ],
+   "prompt": "Close view, head and shoulders, of {GABRIEL}, looking straight ahead with great authority. {ONE}. {HOLYBG}. {ONLYG}."
+  },
+  {
+   "id": "B19b",
+   "verses": "LUK 1:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Immeasurable, calm golden-white brightness opens above a floor like clear glass, and nothing else can be seen in it. {FORMLESS}. {NOPEOPLE}. No throne. Very wide view."
+  },
+  {
+   "id": "B20a",
+   "verses": "LUK 1:20",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH",
+    "GABRIEL"
+   ],
+   "prompt": "{HOLY}: {GABRIEL}, on the right, lifts one hand toward {ZECHARIAH}, on the left, who kneels and grasps his own throat in alarm. {TWO}. {ONLYG}. Medium wide view."
+  },
+  {
+   "id": "B20b",
+   "verses": "LUK 1:20",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "Close view, head and shoulders, of {ZECHARIAH}, trying to speak and finding no voice, his fingers at his lips. {ONE}. {HOLYBG}. {NOHALO}."
+  },
+  {
+   "id": "B20c",
+   "verses": "LUK 1:20",
+   "tag": "T",
+   "refs": [
+    "GABRIEL"
+   ],
+   "prompt": "Medium close view of {GABRIEL}, stern but not angry, one finger raised. {ONE}. {HOLYBG}. {ONLYG}."
+  },
+  {
+   "id": "B21a",
+   "verses": "LUK 1:21",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{CROWD}, in the wide court has grown restless; people whisper to one another and look toward the dark open doorway of the white sanctuary. {COURTBG}. Medium wide view."
+  },
+  {
+   "id": "B22a",
+   "verses": "LUK 1:22",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "{ZECHARIAH}, has come out on the white steps before the sanctuary; he opens his mouth and no word comes; below him {CROWD}, looks up at him in astonishment. {COURTBG}. Medium wide view."
+  },
+  {
+   "id": "B22b",
+   "verses": "LUK 1:22",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "Medium close view of {ZECHARIAH}, making signs: one hand on his lips, the other pointing upward, his eyes shining with what he has seen. {ONE}. {COURTBG}. {NOHALO}."
+  },
+  {
+   "id": "B23a",
+   "verses": "LUK 1:23",
+   "tag": "T",
+   "refs": [
+    "ZECHARIAH"
+   ],
+   "prompt": "{ZECHARIAH}, a bundle on a staff over his shoulder, walks home alone along a road through green Judean hills toward {HILLTOWN}. {ONE}. Wide view."
+  },
+  {
+   "id": "B24a",
+   "verses": "LUK 1:24",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH",
+    "ZECHARIAH"
+   ],
+   "prompt": "{EHOUSE}: {ELIZABETH}, on the right, holds the hand of {ZECHARIAH}, on the left, and her other hand lies on her own belly under the folds of her dress; both have tears of joy in their eyes. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B24b",
+   "verses": "LUK 1:24",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH"
+   ],
+   "prompt": "{ELIZABETH}, visibly with child under her loose cream dress, sits alone behind a half-closed door by quiet lamplight and sews a tiny garment. {ONE}. {EHOUSEBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B25a",
+   "verses": "LUK 1:25",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH"
+   ],
+   "prompt": "Close view, head and shoulders, of {ELIZABETH}, her face lifted in thankful joy. {ONE}. {EHOUSEBG}. {NOHALO}."
+  },
+  {
+   "id": "B25b",
+   "verses": "LUK 1:25",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH"
+   ],
+   "prompt": "Seen from behind, {ELIZABETH}, stands at her open door in early light and looks out over quiet green terraces, upright and free. {ONE}. {HILLTOWN}. {NOHALO}. Medium wide view."
+  },
+  {
+   "id": "B26a",
+   "verses": "LUK 1:26",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NAZARETH}, in soft spring morning light, almond trees in flower. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "B27a",
+   "verses": "LUK 1:27",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_N"
+   ],
+   "prompt": "In an open yard {JOSEPH_N}, planes a beam of wood on two trestles, shavings at his feet. {ONE}. {NAZARETH}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B27b",
+   "verses": "LUK 1:27",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "{MARY}, comes up a stony village path in morning light with a clay water jar on her hip. {ONE}. {NAZARETH}. {NOHALO}. Medium wide view."
+  },
+  {
+   "id": "B28a",
+   "verses": "LUK 1:28",
+   "tag": "T",
+   "refs": [
+    "MARY",
+    "GABRIEL"
+   ],
+   "prompt": "{NROOM}: {MARY}, kneels on the left at the stone hand mill and looks up; on the right stands {GABRIEL}, whose robe fills the poor room with a soft white light. {TWO}. {ONLYG}. Medium wide view."
+  },
+  {
+   "id": "B28b",
+   "verses": "LUK 1:28",
+   "tag": "T",
+   "refs": [
+    "GABRIEL"
+   ],
+   "prompt": "Medium close view of {GABRIEL}, bowing his head a little in greeting, joy in his grave face, looking to the left. {ONE}. {NROOMBG}. {ONLYG}."
+  },
+  {
+   "id": "B29a",
+   "verses": "LUK 1:29",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "Close view, head and shoulders, of {MARY}, greatly troubled and thinking hard, soft white light on her face from the right. {ONE}. {NROOMBG}. {NOHALO}."
+  },
+  {
+   "id": "B30a",
+   "verses": "LUK 1:30",
+   "tag": "T",
+   "refs": [
+    "MARY",
+    "GABRIEL"
+   ],
+   "prompt": "{NROOM}: {GABRIEL}, on the right, holds out an open, reassuring hand; {MARY}, on the left, has risen to her feet, one hand on her breast. They stand two paces apart. {TWO}. {ONLYG}. Medium view."
+  },
+  {
+   "id": "B31a",
+   "verses": "LUK 1:31",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. Close view: a newborn baby boy sleeps, wrapped in plain cream swaddling cloth, in the bend of an arm with a dull madder-red wool sleeve. Only the baby and the arm are seen. {NOHALO}."
+  },
+  {
+   "id": "B31b",
+   "verses": "LUK 1:31",
+   "tag": "T",
+   "refs": [
+    "GABRIEL"
+   ],
+   "prompt": "Close view, head and shoulders, of {GABRIEL}, speaking a name with deep reverence. {ONE}. {NROOMBG}. {ONLYG}."
+  },
+  {
+   "id": "B32a",
+   "verses": "LUK 1:32",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. King David, an old man with a white beard and a plain gold band, seen from the side, sits on a plain high-backed wooden throne in a hall of pale stone, a lyre beside him. {ONE}. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "B32b",
+   "verses": "LUK 1:32",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "Medium close view of {MARY}, listening with her whole soul, her lips a little parted. {ONE}. {NROOMBG}. {NOHALO}."
+  },
+  {
+   "id": "B33a",
+   "verses": "LUK 1:33",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. An endless, wide land under a great calm dawn: hills, cities and rivers to the farthest horizon, all in the same soft golden light. {NOPEOPLE}. No banners. Very wide view."
+  },
+  {
+   "id": "B34a",
+   "verses": "LUK 1:34",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "Medium view of {MARY}, asking simply and honestly, one hand open before her, her eyes on someone outside the frame on the right. {ONE}. {NROOMBG}. {NOHALO}."
+  },
+  {
+   "id": "B35a",
+   "verses": "LUK 1:35",
+   "tag": "T",
+   "refs": [
+    "GABRIEL",
+    "MARY"
+   ],
+   "prompt": "{NROOM}: {GABRIEL}, on the right, points upward with one hand; {MARY}, on the left, looks up with wide eyes. {TWO}. {ONLYG}. Medium wide view."
+  },
+  {
+   "id": "B35b",
+   "verses": "LUK 1:35",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{NAZARETH}, at evening, small under an immense sky, and over it rests one great, soft, luminous cloud whose shade lies gently on the village. {FORMLESS}. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "B35c",
+   "verses": "LUK 1:35",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "Close view of {MARY}, her face lifted and quite still, in a soft, shadowless light. {ONE}. {NROOMBG}. {NOHALO}."
+  },
+  {
+   "id": "B36a",
+   "verses": "LUK 1:36",
+   "tag": "T",
+   "refs": [
+    "ELIZABETH"
+   ],
+   "prompt": "{IMAGINED}. {ELIZABETH}, six months with child under her loose cream dress, stands in her doorway in the sunlight, both hands on her belly, and laughs quietly. {ONE}. {HILLTOWN}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B36b",
+   "verses": "LUK 1:36",
+   "tag": "T",
+   "refs": [
+    "GABRIEL"
+   ],
+   "prompt": "Medium view of {GABRIEL}, one hand pointing away to the left toward far places, telling good news. {ONE}. {NROOMBG}. {ONLYG}."
+  },
+  {
+   "id": "B37a",
+   "verses": "LUK 1:37",
+   "tag": "I",
+   "refs": [],
+   "prompt": "An old, bare, dry almond branch that has broken into white blossom, close against a clear dark-blue morning sky. {NOPEOPLE}. Close view."
+  },
+  {
+   "id": "B38a",
+   "verses": "LUK 1:38",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "{NROOM}: {MARY}, kneels upright with bowed head and both open hands held low before her, giving herself wholly. {ONE}. {NOHALO}. Soft white light from the right. Medium wide view."
+  },
+  {
+   "id": "B38b",
+   "verses": "LUK 1:38",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "Close view, head and shoulders, of {MARY}, quietly certain, saying yes. {ONE}. {NROOMBG}. {NOHALO}."
+  },
+  {
+   "id": "B38c",
+   "verses": "LUK 1:38",
+   "tag": "T",
+   "refs": [
+    "MARY"
+   ],
+   "prompt": "{NROOM}, now only in ordinary daylight from the open door: {MARY}, stands alone in the middle and looks at the empty place where someone stood, one hand on her heart. {ONE}. {NOHALO}. Wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The radiance lies quite still in the darkness and breathes almost unseen. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The light rests, calm and even. Nothing else is seen. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The water lies still like dark glass. Every star stays exactly where it is and stays a tiny point; no streak or trail of light crosses the sky. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The far birds fly slowly on. The animals stand still at the water. The river and the light stay as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two small leaves tremble a little. The seedling does not grow. The light stays the same: no rays. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The small flame burns quietly and steadily, always the same size. The darkness stays as it is. No sparks, no smoke. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only a few far birds move slowly over the city. The temple, the roofs and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05b",
+   "from": "B05b",
+   "duration": 6,
+   "prompt": "Animate this painting. She smooths the sash with one hand and he looks at her kindly. Lips stay closed. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05c",
+   "from": "B05c",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks to one side and smiles a little with closed lips. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two sit with bowed heads; his lips move in a quiet blessing. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. The flames stay small and steady. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06b",
+   "from": "B06b",
+   "duration": 6,
+   "prompt": "Animate this painting. He reads slowly, his lips barely moving. We see only the blank back of the scroll. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. She watches the children without moving, one hand on the door post. The far children play quietly and stay small. Lips stay closed. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The priests walk slowly on in the direction they already face, all keeping their size. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old priest lays a hand on his breast; the others nod to him. Lips stay closed. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09b",
+   "from": "B09b",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly up the steps toward the dark doorway, seen from behind the whole time, holding the bowl. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people pray and sway very slightly; a few slowly lift their hands. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three pray quietly with closed eyes, their lips barely moving. Exactly three people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man lays a little incense on the coals and bows his head. The thread of incense smoke stays thin and rises quietly. The flames stay small and steady. The curtain hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11b",
+   "from": "B11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel stands quite still; the old man draws back one small step, his hands raised. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. Exactly two people from beginning to end. The thread of incense smoke stays thin and rises quietly. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares to the right with wide eyes and his raised hand trembles. Lips stay closed. The eyes stay natural and do not glow. The light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly and lowers his open hand a little. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13b",
+   "from": "B13b",
+   "duration": 6,
+   "prompt": "Animate this painting. She rocks the baby gently and bends her head to him. Lips stay closed. The soft light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13c",
+   "from": "B13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel speaks; the old man looks up at him from his knees. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The neighbours clasp hands and nod to one another gladly. Mouths never open wide. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still, seen from behind. The desert and the pale light stay as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15b",
+   "from": "B15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The water lies still and mirrors the soft light. The cup does not move. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16a",
+   "from": "B16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly up the narrow path, seen from behind, all keeping their size. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands with raised arm on the ridge; the dark clouds move very slowly. No lightning. The cloak hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17b",
+   "from": "B17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The father holds his son and the children lean against him. Lips stay closed. Exactly four people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17c",
+   "from": "B17c",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand still and look to the horizon. The river lies calm. The light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He asks a doubtful question and turns his open hand upward. His lips barely part: his mouth never opens wide and no teeth show. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18b",
+   "from": "B18b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old fingers move a little and lie still. The hands keep their size and shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly and with authority, his eyes steady. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19b",
+   "from": "B19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The brightness rests, calm and even. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel keeps his hand lifted; the old man touches his throat and moves his lips without a sound. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20b",
+   "from": "B20b",
+   "duration": 6,
+   "prompt": "Animate this painting. His lips move without a sound; he lays his fingers on them, shaken. His lips barely part: his mouth never opens wide and no teeth show. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20c",
+   "from": "B20c",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks sternly with one finger raised. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people whisper and look toward the doorway. Mouths never open wide. Nobody comes out. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old priest lifts both hands and shakes his head; the people below look up at him. He makes no sound. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22b",
+   "from": "B22b",
+   "duration": 6,
+   "prompt": "Animate this painting. He points upward and lays his hand on his lips again. Lips stay closed. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly on along the road, staying the same size in the picture. The hills and the sky stay as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24a",
+   "from": "B24a",
+   "duration": 6,
+   "prompt": "Animate this painting. She presses his hand and he bows his head, overcome. Lips stay closed. Exactly two people from beginning to end. The flames stay small and steady. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24b",
+   "from": "B24b",
+   "duration": 6,
+   "prompt": "Animate this painting. She draws the thread slowly through the little garment and looks up. Lips stay closed. The flames stay small and steady. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks quietly, her face lifted. Her lips barely part: her mouth never opens wide and no teeth show. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25b",
+   "from": "B25b",
+   "duration": 6,
+   "prompt": "Animate this painting. She stands and looks out, seen from behind, and lifts her head. The terraces and the light stay as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B26a",
+   "from": "B26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The blossoming branches sway a little. The village and the sky stay as they are painted. No smoke. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27a",
+   "from": "B27a",
+   "duration": 6,
+   "prompt": "Animate this painting. He pushes the wooden plane slowly along the beam and stops to look at it. No shavings fly through the air. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27b",
+   "from": "B27b",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks slowly up the path, staying the same size in the picture, the jar on her hip. Lips stay closed. Her shawl stays over her hair. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B28a",
+   "from": "B28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel stands still and speaks a greeting; she looks up and does not move. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B28b",
+   "from": "B28b",
+   "duration": 6,
+   "prompt": "Animate this painting. He bows his head a little and speaks. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B29a",
+   "from": "B29a",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks to the right, her brows drawn together, and lowers her eyes in thought. Lips stay closed. The eyes stay natural and do not glow. The light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B30a",
+   "from": "B30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel speaks with his hand held out; she listens, her hand on her breast. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31a",
+   "from": "B31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The baby sleeps and breathes quietly. The arm holds him still. The soft light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31b",
+   "from": "B31b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly and reverently. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B32a",
+   "from": "B32a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old king sits still and slowly bows his head. The amber light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B32b",
+   "from": "B32b",
+   "duration": 6,
+   "prompt": "Animate this painting. She listens without moving and draws a slow breath. The eyes stay natural and do not glow. Her shawl stays over her hair. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B33a",
+   "from": "B33a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far rivers glitter a little. Everything else rests as it is painted. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B34a",
+   "from": "B34a",
+   "duration": 6,
+   "prompt": "Animate this painting. She asks a quiet question and lets her hand sink. Her lips barely part: her mouth never opens wide and no teeth show. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B35a",
+   "from": "B35a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angel keeps his hand raised and speaks; she looks upward. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B35b",
+   "from": "B35b",
+   "duration": 6,
+   "prompt": "Animate this painting. The great cloud rests over the village and moves almost unseen. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B35c",
+   "from": "B35c",
+   "duration": 6,
+   "prompt": "Animate this painting. She keeps her face lifted and closes her eyes slowly. Lips stay closed. The light stays exactly as it is painted: formless light, no sun disc, no rays, no beams, no figure, no bird. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B36a",
+   "from": "B36a",
+   "duration": 6,
+   "prompt": "Animate this painting. She strokes her belly slowly with one hand. Lips stay closed. The soft light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B36b",
+   "from": "B36b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks and keeps his hand stretched out to the left. His lips barely part: his mouth never opens wide and no teeth show. His robe shines the whole time with the same soft, even light, never brighter: no rays, no halo, no wings appear. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B37a",
+   "from": "B37a",
+   "duration": 6,
+   "prompt": "Animate this painting. The white blossoms tremble a little. No petal falls. The sky stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B38a",
+   "from": "B38a",
+   "duration": 6,
+   "prompt": "Animate this painting. She bows her head lower over her open hands. Lips stay closed. The light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B38b",
+   "from": "B38b",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks a few quiet words and nods slowly. Her lips barely part: her mouth never opens wide and no teeth show. The eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B38c",
+   "from": "B38c",
+   "duration": 8,
+   "prompt": "Animate this painting. She stands quite still, then slowly turns her face to the daylight. Lips stay closed. Nobody comes. The daylight stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": [],
+ "card_title": "The Word Became Flesh",
+ "card_notes": [
+  "Every spoken word is Scripture: John 1:1–5 and Luke 1:5–38.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: John 1:1-5 and Luke 1:5-38 in full, no verse skipped or abridged (39 verses, one beat per verse), cut from the BSB text by program with a check that every word is spoken. This opens the season 8 harmony (list H in pipeline/make_spine.py): each event is told once; the order between the Gospels is a choice, not a claim about chronology. Read verse by verse in the local snapshot; no slips found. Speakers: N narrator, A Gabriel, Z Zechariah, E Elizabeth, M Mary.",
+  "Still ids: A = John 1, B = Luke 1, then verse number and letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized, REF character sheet (not used in the film, no clip).",
+  "New sheets for the whole season: REF-JESUS (key JESUS; made here and not used in this unit), REF-MARY, REF-JOSEPH-NAZARETH, REF-ZECHARIAH, REF-ELIZABETH, REF-GABRIEL. The Gospels give no physical description of Jesus or of any of them: every face, age and garment is I. Mary is painted as a grown young woman; the text calls her a virgin pledged in marriage and gives no age.",
+  "John 1:1-5: the Word is not pictured as a person here; only light, without any figure. Whether 'overcome' or 'comprehended' is meant in 1:5 follows the BSB main text.",
+  "Gabriel is seen by Zechariah and Mary ('appeared', 'standing'), so he is painted as a man in a softly shining white robe; Luke mentions no wings and none are shown. He stands at the right side of the altar of incense (T, seen from the front). 1:19 'the presence of God' is formless light, no throne and no figure.",
+  "The Holy Place: gold walls, the incense altar, the seven-branched lampstand and the curtain are I from Exodus 30 and 25 and from Josephus. The temple front is simplified.",
+  "1:15 John is seen only from behind: his face is left to the unit of Matthew 3. 1:35 the overshadowing is a cloud over the village and light on a face; nothing more is suggested. 1:36 how Elizabeth is related to Mary is not told.",
+  "Narration is not generated in this unit; shots are laid at assembly."
+ ]
+}
