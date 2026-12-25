@@ -81,7 +81,7 @@ S('B10a', "{LAKE}, seen from its dark, rocky shore; far out the dark-red shape o
   "The far dark-red shape sinks slowly down and is gone; low flames move on the surface. The camera stays far away.")
 P('B10b', "{EMPTY}. {LAKE}, without any living thing, reaching from edge to edge to the horizon. {NOPEOPLE}. Low, very wide view.")
 S('B11a', "{DARKV}; in the middle stands {NOWHITE}. {NOPEOPLE}. Very wide, solemn view.",
-  "The throne of light stands quite still and stays exactly as bright and as large as it is painted. No figure and no ray appears.")
+  "The throne of light stands quite still and stays exactly as bright and as large as it is painted. No figure appears in the light. The people before it stand quite still, seen from behind; no one turns round.")
 P('B11b', "{EMPTY}. Mountains, islands, clouds and stars dissolve like mist and draw away on both sides from one pure, white, formless brightness in the middle. {FORMLESS}. Very wide view.")
 S('B12a', "Before a great, pure, white, formless light at the far end stands an endless multitude, seen from behind: kings in purple mantles beside slaves in torn tunics, old people, soldiers, mothers with children. {FORMLESS}. {EMPTYH}. Very wide view.",
   "The multitude stands quite still, seen from behind; no one turns round." + HO + FR)
@@ -139,7 +139,7 @@ S('D10a', "On the flat top of a very high, great mountain stand, small, seen fro
 P('D11a', "{EMPTY}. {CITY}. It is close before us and fills the picture, clear and glittering like a jewel; green meadows lie at its foot. {NOPEOPLE}. Wide view from below.")
 P('D11b', "Very close view of one large, clear, cut jewel of pale-green jasper, bright as crystal, with golden light in its depth. {NOPEOPLE}. {NOWRITE}. Dark background.")
 S('D12a', "One long side of the great, high wall of clear, pale-green jasper with exactly three high, plain gateways of white pearl, standing open, and before each gateway stands one of the {ANGELS}: exactly three gateways and exactly three angels. {NOWRITE}. Wide view from in front.",
-  "The three angels stand quite still before the three open gateways. Exactly three angels." + HO + FR)
+  "The three angels stand quite still in the three open gateways; the people before the wall stand still, seen from behind. Exactly three angels." + HO + FR)
 S('D12b', "{ANGELH}, stands guard, seen from the front, upright and friendly, before {GATEP}. {ONE}. {NOWRITE}. Golden light behind him. Medium view.",
   "He stands quite still and looks at us calmly. Exactly one man. Lips stay closed." + EYES + FR)
 P('D13a', "{EMPTY}. {CITY}. It is seen from high above one corner, so that two sides of its square wall are seen, with exactly three small, white, open gates in each of the two sides; green meadows and a bright river round it. {NOPEOPLE}. Very wide view.")
