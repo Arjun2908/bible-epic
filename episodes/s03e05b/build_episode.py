@@ -96,7 +96,7 @@ P('E03a', "Twilight over {HCAMP}: hundreds of small fires begin to burn between 
 P('E04a', "A father kneels with his three children around a white, unblemished lamb that stands quietly between them, and strokes its head. Exactly four people. {NOBLOOD}. {CAMPBG}. Medium view.")
 P('E05a', "Night under a low cloth shelter: an Israelite family of six sits on the ground round a fire and eats roasted lamb, {BREADH}, and green bitter herbs; the grandfather tells a story with lifted hand. Exactly six people. {NOBLOOD}. Medium view.")
 P('E06a', "{UNC}, stand outside in the dusk and look from a distance at a family that sits happily at its fire. {CAMPBG}. Medium-wide view.")
-P('E06b', "{UNC}, stand on the left before {MOSES}, and {AARON_P}, on the right, with respectfully bowed heads. Exactly five people. {NOHALO}. {COURTBG}. Medium-wide view.")
+P('E06b', "{UNC}, stand on the left before {MOSES}, and {AARON_P}, on the right, with respectfully bowed heads. Exactly five people. {NOHALO}. They stand on gravel at dusk; {CAMPBG}. Medium-wide view.")
 P('E07a', "Close view of one of the men, about forty, in a grey tunic with a torn neckline and ash on his dark hair, asking with pain and longing in his eyes, one open hand lifted. {ONE}. {COURTBG}.")
 P('E08a', "{MOSES}, lifts one calming open hand to {UNC}. Exactly four people. {NOHALO}. {COURTBG}. Medium view.")
 P('E09a', "At night {MOSES}, kneels alone before the great woven curtain at the entrance of {TENTM}; {LISTEN}. {ONE}. {NOHALO}. Medium-wide view.")
