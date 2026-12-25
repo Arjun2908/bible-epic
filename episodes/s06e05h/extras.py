@@ -1,0 +1,41 @@
+"""Pictures that were never generated, composed from the two character sheets and finished paintings (pipeline/scene.py, matte.mjs). Run from the repo root; needs out/media/<unit>/stills and out/cut."""
+import sys; sys.path.insert(0, 'pipeline'); from scene import *
+M = lambda u, s: f'out/media/{u}/stills/{s}.jpg'; H_ = lambda s: M('s06e05h', s); o = lambda n: f'episodes/s06e05h/made/{n}_t1.jpg'
+C = {n: cut(f'out/cut/{n}.cut.png') for n in [a + b for a in ('ma1', 'ma2', 'zi1', 'zi2') for b in 'fp']}
+def raw(png):      # the widow's shawl and loose hair: the matte as it is, only the deep inside filled (cut() would fill the gaps between the strands with the grey of the sheet)
+    i = cv2.imread(png, -1); im, a = i[..., :3].astype(np.float32), i[..., 3].astype(np.float32) / 255; h, w = a.shape
+    k = cv2.copyMakeBorder((cv2.resize(a, (w // 4, h // 4), interpolation=cv2.INTER_AREA) > .5).astype(np.uint8), 40, 40, 40, 40, cv2.BORDER_REPLICATE); k = cv2.erode(cv2.morphologyEx(k, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)), np.ones((31, 31), np.uint8))[40:-40, 40:-40].astype(np.float32)
+    a = np.maximum(np.clip((a - .35) / .6, 0, 1), cv2.GaussianBlur(cv2.resize(k, (w, h)), (0, 0), 6)); g = im.max(2); a = a * (1 - np.clip((g - 95) / 30, 0, 1) * (cv2.GaussianBlur((a < .3).astype(np.float32), (0, 0), 14) > .12) * (im[..., 0] > im[..., 2] - 25))
+    ys = np.where(a.max(1) > .5)[0]; xs = np.where(a.max(0) > .5)[0]; return im[ys[0]:ys[-1] + 1, xs[0]:xs[-1] + 1], a[ys[0]:ys[-1] + 1, xs[0]:xs[-1] + 1]
+for n in ('zi1p', 'zi2p', 'ma1f'): C[n] = raw(f'out/cut/{n}.cut.png')
+NT = (1.15, 1, .86)      # moonlight (b, g, r)
+K = dict(height=1.5, drop=.55)
+put(H_('A04a_t1'), C['zi2f'], o('A01b'), x=.27, blur=3, dark=.8, light=.95, **K)
+put(H_('E19a_t2'), C['zi1p'], o('A02a'), height=.98, blur=4, dark=.7, light=.72, tint=NT)
+put(H_('B19a_t2'), C['zi1f'], o('A02b'), x=.3, blur=2, dark=.9, light=.6, tint=NT, crop=(.47, .22, .53), **K)
+put(H_('B15a_t2'), C['zi2p'], o('A12a'), height=.95, blur=4, dark=.8, crop=(0, .1, .85))
+put(H_('D01a_t1'), C['zi1p'], o('A12b'), height=1.2, drop=.2, blur=9, dark=.6)
+put(H_('B19c_t1'), C['zi2p'], o('A16a'), height=.95, flip=True, blur=2.5, dark=.8)
+put(H_('B18a_t1'), C['zi2f'], o('A18a'), x=.6, blur=3, dark=.95, **K)
+put(H_('E19a_t2'), C['zi2p'], o('A20a'), height=1.25, drop=.25, flip=True, blur=12, dark=.35, light=.62, tint=NT, crop=(0, .4, .5))
+put(H_('B11b_t1'), C['ma1p'], o('B11a'), height=.98, blur=5, dark=.65, light=.9)
+f = back(H_('A01a_t2'), None, 4, .75); f = over(f, C['zi1f'], height=1.5, drop=.55, x=.7); save(over(f, C['ma2f'], height=1.5, drop=.58, x=.3), o('B13a'))
+put(H_('E18a_t2'), C['ma1f'], o('C01a'), x=.3, blur=3, dark=.75, **K)
+put(M('s06e03f', 'A02a_t1'), C['ma2p'], o('C03a'), height=.95, blur=4, dark=.75, crop=(.45, 0, .55), light=.9)
+put(H_('D01a_t1'), C['ma1f'], o('C04a'), height=3.6, drop=1.5, x=.5, blur=14, dark=.6, light=.85)
+put(H_('C09a_t2'), C['ma2f'], o('C05a'), x=.45, blur=2, dark=.7, light=.8, crop=(0, .2, .75), **K)
+put(H_('D03a_t1'), C['ma2p'], o('C17a'), height=.95, flip=True, blur=6, dark=.6, light=.85, crop=(0, 0, .6))
+put((18, 24, 30), C['ma1p'], o('C18a'), height=1.25, drop=.25, blur=0, dark=1, light=.62)
+put(H_('E19a_t2'), C['ma2p'], o('C20a'), height=.95, blur=4, dark=.6, light=.6, tint=NT, crop=(.45, .2, .55))
+put(H_('C23a_t1'), C['ma2p'], o('C21a'), height=1.05, drop=.05, blur=9, dark=.5, light=.85)
+put(H_('C23a_t1'), C['ma2f'], o('C23b'), x=.72, blur=2, dark=.95, light=1.12, tint=(.88, 1, 1.06), **K)
+put(H_('C23a_t1'), C['ma1p'], o('C24a'), height=1.1, drop=.1, blur=9, dark=.9, light=1.1, tint=(.88, 1, 1.05), crop=(.3, 0, .6))
+put(H_('C32a_t1'), C['ma2p'], o('C26a'), height=.93, blur=4, dark=.9)
+put(H_('B10a_t2'), C['ma2p'], o('C40a'), height=.93, blur=4, dark=.7)
+put(M('s05e05d', 'F01a_t1'), C['ma2p'], o('C56a'), height=1.1, drop=.1, blur=5, dark=.8, light=.72, crop=(.12, 0, .42))
+put(M('s05e05d', 'F01a_t1'), C['ma1p'], o('C57a'), height=1.0, blur=9, dark=1.2, light=.95, crop=(.3, 0, .35))
+put(H_('E19a_t2'), C['zi2p'], o('E20a'), height=.93, blur=3, dark=.85, light=.75, tint=(1.08, 1, .92))
+put(H_('E21a_t2'), C['zi1p'], o('E22a'), height=1.2, drop=.2, blur=14, dark=.6, light=.95, crop=(0, 0, .6))
+# 3:58: the man drawn out of the pit (s05e05c F04a) gets the grey hair and beard of the man of chapter 3
+f = back(M('s05e05c', 'F04a_t2')); m = np.zeros((H, W), np.float32); cv2.fillPoly(m, [(np.array([(358, 115), (380, 92), (430, 82), (458, 95), (462, 122), (472, 150), (496, 158), (490, 185), (462, 212), (425, 205), (392, 205), (365, 175)]) * W / 896).astype(np.int32)], 1.)
+g = f.mean(2); d = (cv2.GaussianBlur(m, (0, 0), 9) * np.clip((90 - g) / 35, 0, 1) * np.clip(1.6 - (cv2.GaussianBlur(f[..., 2] - f[..., 0], (0, 0), 5)) / 28, 0, 1))[..., None]; save(f * (1 - d) + (g[..., None] * 1.9 + 14) * np.array([.8, .93, 1.0], np.float32) * d, o('C58a'), 0)
