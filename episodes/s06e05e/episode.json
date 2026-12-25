@@ -1,0 +1,1732 @@
+{
+ "id": "s06e05e",
+ "title": "A Yoke, a Field and a Burning Scroll",
+ "passage": "Jeremiah 19–36 (selected verses)",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. Jerusalem and Babylon in the time of the prophet Jeremiah, about two thousand six hundred years ago: where people are described they are fully dressed in simple garments of wool or linen; tools of wood, stone, clay and bronze; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "TEMPLE_P": {
+   "name": "the temple of Solomon with its two bronze pillars",
+   "ref": "refs/REF-TEMPLE-PILLARS.jpg",
+   "voice": "",
+   "desc": "the temple that Solomon built: one tall, long, rectangular, flat-roofed house of smooth, finely dressed, pale golden limestone blocks, three times as long as it is wide; at its narrow front a high, deep, plain, square open porch as wide as the house, and behind it a tall double door overlaid with gold; just in front of the porch stand exactly two gigantic, round, smooth, free-standing pillars of shining bronze, one to the left and one to the right of the doorway, three quarters as high as the house and carrying nothing, each ending in a wide bronze capital in the shape of an open lily; along its two long sides and its back a lower annex of three low storeys of small chambers, half as high as the house; above the annex one row of narrow, high windows; no other pillars or columns, no gable, no arches, no dome, no towers"
+  },
+  "JEHOIAKIM": {
+   "name": "Jehoiakim king of Judah",
+   "ref": "refs/REF-JEHOIAKIM.jpg",
+   "voice": "am_adam -1",
+   "desc": "Jehoiakim, a king of Judah, a heavy, soft-bodied man of about thirty with warm olive-brown skin, a round, fleshy face with full cheeks, a short, broad nose, narrow, scornful dark eyes and a thick lower lip, very short black hair and a short, thin, trimmed black beard along his heavy jaw, a broad gold band round his head, wearing an ankle-length robe of bright vermilion-red wool with a wide patterned yellow border, many rings and heavy gold arm bands"
+  },
+  "JEREMIAH": {
+   "name": "Jeremiah",
+   "ref": "refs/REF-JEREMIAH.jpg",
+   "voice": "am_echo -1",
+   "desc": "Jeremiah the prophet, a lean, slightly stooping Judean man of about thirty-five with light olive-brown skin, a long, bony face with hollow cheeks, a narrow, slightly crooked nose, very deep-set, dark, sorrowful eyes under straight black brows and an early deep line between them, short, black, receding hair and a short, sparse, untrimmed black beard, wearing an ankle-length tunic of coarse, undyed grey-brown wool with a narrow rope belt, a threadbare, dull dark-blue mantle and worn leather sandals"
+  },
+  "JEREMIAH_O": {
+   "name": "Jeremiah the prophet",
+   "ref": "refs/REF-JEREMIAH-FIFTY.jpg",
+   "voice": "am_echo -1",
+   "desc": "Jeremiah the prophet, a lean, slightly stooping Judean man of about fifty with light olive-brown skin, a long, bony, deeply furrowed face with hollow cheeks, a narrow, slightly crooked nose, very deep-set, dark, sorrowful eyes under straight, grizzled brows, short, thinning, iron-grey hair receding from a high forehead and a short, sparse, untrimmed grey beard, wearing an ankle-length tunic of coarse, undyed grey-brown wool with a narrow rope belt, a threadbare, dull dark-blue mantle and worn leather sandals"
+  },
+  "BARUCH": {
+   "name": "Baruch the scribe",
+   "ref": "refs/REF-BARUCH.jpg",
+   "voice": "am_liam",
+   "desc": "Baruch the scribe, a neat, slender Judean man of about thirty with light olive-brown skin, a narrow, clever face with thick, arched black brows, a pointed nose and lively brown eyes, short, tightly curled black hair and a closely trimmed black beard, wearing an ankle-length robe of cream linen with a slate-blue cloth belt, in which a small, flat wooden writing case is stuck"
+  },
+  "HANANIAH": {
+   "name": "Hananiah the prophet",
+   "ref": "refs/REF-HANANIAH.jpg",
+   "voice": "am_eric 1",
+   "desc": "Hananiah the prophet, a handsome, well-fed Judean man of about fifty with ruddy olive skin, a broad, smooth, confident face with a wide mouth and a fleshy nose, long, well-combed chestnut-brown hair with a white streak over the forehead and a full, combed chestnut-brown beard, wearing an ankle-length robe of mustard-yellow wool and a wide, plum-coloured mantle"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "NOPEOPLE": "No people anywhere",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "NOBLOOD": "No blood and no wounds",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "GRAVE": "Nobody smiles",
+  "JERU": "Jerusalem in the days of the kings, a walled city of pale golden limestone on its hill, flat roofs, and above them the tall, plain, flat-roofed temple; no domes, no arches, no towers",
+  "TCOURT": "a wide, paved court of pale limestone under the open sky, enclosed by a plain, high stone wall; no arches, no columns",
+  "COURTBG": "Behind there is only a plain wall of pale golden limestone in daylight, out of focus",
+  "JUDAH": "people of Judah, men with warm olive-brown skin and dark beards in knee-length wool tunics of cream, brown and grey-green, women in ankle-length long-sleeved dresses of dull red, brown and grey-blue with plain linen head scarves, and their children",
+  "BABSOL": "Babylonian soldiers, men with light-brown skin and square, curled black beards in knee-length fringed tunics of dull red wool, wide leather belts, pointed bronze helmets and tall, plain, round-topped wicker shields, with spears",
+  "EXILESJ": "captives of Judah, men, women and children with olive-brown skin in dusty wool clothes of brown, cream, grey-blue and dull red, with bundles on their backs",
+  "GUARDJ": "soldiers of Judah, bearded men in knee-length brown wool tunics with plain leather corselets and simple, pointed bronze caps",
+  "BABYLON": "Babylon, an immense city of tan mud brick with straight, high, crenellated walls, one great square stepped tower and a broad brown river with date palms; no domes, no arches, no round columns",
+  "PRIESTSJ": "priests of Judah, bearded men in ankle-length robes of plain white linen with white linen turbans",
+  "ELDERSJ": "elders of Judah, bearded men between fifty and seventy with olive-brown skin in ankle-length wool robes of brown, ochre, dark green and grey-blue, with plain wound head cloths",
+  "OFFICIALS": "royal officials of Judah, dignified bearded men in ankle-length robes of dark green, ochre and grey-blue wool with broad belts",
+  "PASHHUR": "Pashhur the priest, a tall, hard-faced man of about sixty with a long, iron-grey beard, in an ankle-length robe of plain white linen with a white turban and a heavy bronze chain of office",
+  "HANAMEL": "his cousin Hanamel, a stout, sunburnt farmer of about forty with a round face and a bushy brown beard, in a knee-length ochre wool tunic and a straw-coloured head cloth",
+  "YOKE": "an ox yoke: one thick, rounded, plain wooden beam, as wide as his shoulders, lying across the back of his neck and tied with leather straps",
+  "HINNOM": "the Valley of Ben-hinnom, a deep, stony, barren valley below the south wall of Jerusalem, its slopes covered with heaps of broken brown pottery",
+  "GUARDC": "the courtyard of the guard: a small, bare, paved yard between high, plain walls of pale limestone, with one heavy, shut wooden door; no arches, no columns",
+  "ROOMJ": "a small, plain room with whitewashed walls, a woven mat, one low wooden table and a clay oil lamp; no windows, no pictures",
+  "ROOMBG": "Behind there is only a plain, dim, whitewashed wall, out of focus",
+  "SCROLLB": "a scroll: one long, narrow, pale strip of papyrus rolled up from both ends, with columns of tiny, unreadable dark strokes",
+  "WINTER": "the winter room of the king: a rich, dark room with walls of cedar wood painted dull red, thick carpets, and in the middle a low, round, bronze fire bowl on short feet with glowing coals and flames",
+  "CANAL": "a broad, calm irrigation canal with date palms and reeds on a wide, flat, green plain; far away in the haze the brown walls of Babylon",
+  "MUDH": "low, flat-roofed houses of light-brown mud brick"
+ },
+ "voices": {
+  "JR": "am_echo -1",
+  "HA": "am_eric 1",
+  "G": "bm_george -2",
+  "OF": "am_michael 1"
+ },
+ "beats": [
+  {
+   "id": "bjer19_01",
+   "ref": {
+    "book": "JER",
+    "ch": 19,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "This is what the LORD says:"
+    },
+    {
+     "sp": "G",
+     "text": "Go and buy a clay jar from a potter."
+    }
+   ]
+  },
+  {
+   "id": "bjer19_10",
+   "ref": {
+    "book": "JER",
+    "ch": 19,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Then you are to shatter the jar in the presence of the men who accompany you,"
+    }
+   ]
+  },
+  {
+   "id": "bjer19_11",
+   "ref": {
+    "book": "JER",
+    "ch": 19,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "and you are to proclaim to them that this is what the LORD of Hosts says: I will shatter this nation and this city, like one shatters a potter’s jar that can never again be repaired."
+    }
+   ]
+  },
+  {
+   "id": "bjer20_01",
+   "ref": {
+    "book": "JER",
+    "ch": 20,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Pashhur the priest, the son of Immer and the chief official in the house of the LORD, heard Jeremiah prophesying these things,"
+    }
+   ]
+  },
+  {
+   "id": "bjer20_02",
+   "ref": {
+    "book": "JER",
+    "ch": 20,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "he had Jeremiah the prophet beaten and put in the stocks at the Upper Gate of Benjamin, which was by the house of the LORD."
+    }
+   ]
+  },
+  {
+   "id": "bjer20_09",
+   "ref": {
+    "book": "JER",
+    "ch": 20,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "If I say,"
+    },
+    {
+     "sp": "JR",
+     "text": "I will not mention Him or speak any more in His name,"
+    },
+    {
+     "sp": "JR",
+     "text": "His message becomes a fire burning in my heart, shut up in my bones, and I become weary of holding it in, and I cannot prevail."
+    }
+   ]
+  },
+  {
+   "id": "bjer20_11",
+   "ref": {
+    "book": "JER",
+    "ch": 20,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "But the LORD is with me like a fearsome warrior. Therefore, my persecutors will stumble and will not prevail."
+    }
+   ]
+  },
+  {
+   "id": "bjer23_05",
+   "ref": {
+    "book": "JER",
+    "ch": 23,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Behold, the days are coming, declares the LORD, when I will raise up for David a righteous Branch, and He will reign wisely as King and will administer justice and righteousness in the land."
+    }
+   ]
+  },
+  {
+   "id": "bjer23_06",
+   "ref": {
+    "book": "JER",
+    "ch": 23,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "In His days Judah will be saved, and Israel will dwell securely. And this is His name by which He will be called: The LORD Our Righteousness."
+    }
+   ]
+  },
+  {
+   "id": "bjer27_02",
+   "ref": {
+    "book": "JER",
+    "ch": 27,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "This is what the LORD said to me:"
+    },
+    {
+     "sp": "G",
+     "text": "Make for yourself a yoke out of leather straps and put it on your neck."
+    }
+   ]
+  },
+  {
+   "id": "bjer28_01",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "In the fifth month of that same year, the fourth year, near the beginning of the reign of King Zedekiah of Judah, the prophet Hananiah son of Azzur, who was from Gibeon, said to me in the house of the LORD in the presence of the priests and all the people:"
+    }
+   ]
+  },
+  {
+   "id": "bjer28_02",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HA",
+     "text": "This is what the LORD of Hosts, the God of Israel, says: ‘I have broken the yoke of the king of Babylon."
+    }
+   ]
+  },
+  {
+   "id": "bjer28_10",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the prophet Hananiah took the yoke off the neck of Jeremiah the prophet and broke it."
+    }
+   ]
+  },
+  {
+   "id": "bjer28_11",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And in the presence of all the people Hananiah proclaimed,"
+    },
+    {
+     "sp": "HA",
+     "text": "This is what the LORD says: ‘In this way, within two years I will break the yoke of Nebuchadnezzar king of Babylon off the neck of all the nations.’"
+    },
+    {
+     "sp": "N",
+     "text": "At this, Jeremiah the prophet went on his way."
+    }
+   ]
+  },
+  {
+   "id": "bjer28_12",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But shortly after Hananiah the prophet had broken the yoke off his neck, the word of the LORD came to Jeremiah:"
+    }
+   ]
+  },
+  {
+   "id": "bjer28_13",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Go and tell Hananiah that this is what the LORD says: ‘You have broken a yoke of wood, but in its place you have fashioned a yoke of iron.’"
+    }
+   ]
+  },
+  {
+   "id": "bjer28_15",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the prophet Jeremiah said to the prophet Hananiah,"
+    },
+    {
+     "sp": "JR",
+     "text": "Listen, Hananiah! The LORD did not send you, but you have persuaded this people to trust in a lie."
+    }
+   ]
+  },
+  {
+   "id": "bjer28_17",
+   "ref": {
+    "book": "JER",
+    "ch": 28,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And in the seventh month of that very year, the prophet Hananiah died."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_01",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "This is the text of the letter that Jeremiah the prophet sent from Jerusalem to the surviving elders among the exiles and to the priests, the prophets, and all the others Nebuchadnezzar had carried into exile from Jerusalem to Babylon."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_04",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "This is what the LORD of Hosts, the God of Israel, says to all the exiles who were carried away from Jerusalem to Babylon:"
+    }
+   ]
+  },
+  {
+   "id": "bjer29_05",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Build houses and settle down. Plant gardens and eat their produce."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_06",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Take wives and have sons and daughters. Take wives for your sons and give your daughters in marriage, so that they too may have sons and daughters. Multiply there; do not decrease."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_07",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Seek the prosperity of the city to which I have sent you as exiles. Pray to the LORD on its behalf, for if it prospers, you too will prosper."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_10",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "For this is what the LORD says:"
+    },
+    {
+     "sp": "G",
+     "text": "When Babylon’s seventy years are complete, I will attend to you and confirm My promise to restore you to this place."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_11",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, to give you a future and a hope."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_12",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Then you will call upon Me and come and pray to Me, and I will listen to you."
+    }
+   ]
+  },
+  {
+   "id": "bjer29_13",
+   "ref": {
+    "book": "JER",
+    "ch": 29,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "You will seek Me and find Me when you search for Me with all your heart."
+    }
+   ]
+  },
+  {
+   "id": "bjer31_03",
+   "ref": {
+    "book": "JER",
+    "ch": 31,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "The LORD appeared to us in the past, saying:"
+    },
+    {
+     "sp": "G",
+     "text": "I have loved you with an everlasting love; therefore I have drawn you with loving devotion."
+    }
+   ]
+  },
+  {
+   "id": "bjer31_15",
+   "ref": {
+    "book": "JER",
+    "ch": 31,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "This is what the LORD says:"
+    },
+    {
+     "sp": "G",
+     "text": "A voice is heard in Ramah, mourning and great weeping, Rachel weeping for her children, and refusing to be comforted, because they are no more."
+    }
+   ]
+  },
+  {
+   "id": "bjer31_16",
+   "ref": {
+    "book": "JER",
+    "ch": 31,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "This is what the LORD says:"
+    },
+    {
+     "sp": "G",
+     "text": "Keep your voice from weeping and your eyes from tears, for the reward for your work will come, declares the LORD. Then your children will return from the land of the enemy."
+    }
+   ]
+  },
+  {
+   "id": "bjer31_17",
+   "ref": {
+    "book": "JER",
+    "ch": 31,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "So there is hope for your future, declares the LORD, and your children will return to their own land."
+    }
+   ]
+  },
+  {
+   "id": "bjer31_31",
+   "ref": {
+    "book": "JER",
+    "ch": 31,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and with the house of Judah."
+    }
+   ]
+  },
+  {
+   "id": "bjer31_33",
+   "ref": {
+    "book": "JER",
+    "ch": 31,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "But this is the covenant I will make with the house of Israel after those days, declares the LORD. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people."
+    }
+   ]
+  },
+  {
+   "id": "bjer31_34",
+   "ref": {
+    "book": "JER",
+    "ch": 31,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "No longer will each man teach his neighbor or his brother, saying, ‘Know the LORD,’ because they will all know Me, from the least of them to the greatest, declares the LORD. For I will forgive their iniquities and will remember their sins no more."
+    }
+   ]
+  },
+  {
+   "id": "bjer32_02",
+   "ref": {
+    "book": "JER",
+    "ch": 32,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At that time the army of the king of Babylon was besieging Jerusalem, and Jeremiah the prophet was imprisoned in the courtyard of the guard, which was in the palace of the king of Judah."
+    }
+   ]
+  },
+  {
+   "id": "bjer32_08",
+   "ref": {
+    "book": "JER",
+    "ch": 32,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "Then, as the LORD had said, my cousin Hanamel came to me in the courtyard of the guard and urged me, ‘Please buy my field in Anathoth in the land of Benjamin, for you own the right of inheritance and redemption. Buy it for yourself.’"
+    },
+    {
+     "sp": "JR",
+     "text": "Then I knew that this was the word of the LORD."
+    }
+   ]
+  },
+  {
+   "id": "bjer32_09",
+   "ref": {
+    "book": "JER",
+    "ch": 32,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "So I bought the field in Anathoth from my cousin Hanamel, and I weighed out seventeen shekels of silver."
+    }
+   ]
+  },
+  {
+   "id": "bjer32_14",
+   "ref": {
+    "book": "JER",
+    "ch": 32,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "This is what the LORD of Hosts, the God of Israel, says: Take these deeds—both the sealed copy and the open copy of the deed of purchase—and put them in a clay jar to preserve them for a long time."
+    }
+   ]
+  },
+  {
+   "id": "bjer32_15",
+   "ref": {
+    "book": "JER",
+    "ch": 32,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "For this is what the LORD of Hosts, the God of Israel, says: Houses, fields, and vineyards will again be bought in this land."
+    }
+   ]
+  },
+  {
+   "id": "bjer32_17",
+   "ref": {
+    "book": "JER",
+    "ch": 32,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JR",
+     "text": "Oh, Lord GOD! You have made the heavens and the earth by Your great power and outstretched arm. Nothing is too difficult for You!"
+    }
+   ]
+  },
+  {
+   "id": "bjer32_27",
+   "ref": {
+    "book": "JER",
+    "ch": 32,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Behold, I am the LORD, the God of all flesh. Is anything too difficult for Me?"
+    }
+   ]
+  },
+  {
+   "id": "bjer33_03",
+   "ref": {
+    "book": "JER",
+    "ch": 33,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Call to Me, and I will answer and show you great and unsearchable things you do not know."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_01",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the fourth year of Jehoiakim son of Josiah king of Judah, this word came to Jeremiah from the LORD:"
+    }
+   ]
+  },
+  {
+   "id": "bjer36_02",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Take a scroll and write on it all the words I have spoken to you concerning Israel, Judah, and all the nations, from the day I first spoke to you during the reign of Josiah until today."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_04",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Jeremiah called Baruch son of Neriah, and at the dictation of Jeremiah, Baruch wrote on a scroll all the words that the LORD had spoken to Jeremiah."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_08",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Baruch son of Neriah did everything that Jeremiah the prophet had commanded him. In the house of the LORD he read the words of the LORD from the scroll."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_15",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "OF",
+     "text": "Please sit down,"
+    },
+    {
+     "sp": "N",
+     "text": "they said,"
+    },
+    {
+     "sp": "OF",
+     "text": "and read it in our hearing."
+    },
+    {
+     "sp": "N",
+     "text": "So Baruch read it in their hearing."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_16",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When they had heard all these words, they turned to one another in fear and said to Baruch,"
+    },
+    {
+     "sp": "OF",
+     "text": "Surely we must report all these words to the king."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_22",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Since it was the ninth month, the king was sitting in his winter quarters with a fire burning before him."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_23",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And as soon as Jehudi had read three or four columns, Jehoiakim would cut them off with a scribe’s knife and throw them into the firepot, until the entire scroll had been consumed by the fire."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_24",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Yet in hearing all these words, the king and his servants did not become frightened or tear their garments."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_27",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After the king had burned the scroll containing the words that Baruch had written at Jeremiah’s dictation, the word of the LORD came to Jeremiah:"
+    }
+   ]
+  },
+  {
+   "id": "bjer36_28",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Take another scroll and rewrite on it the very words that were on the original scroll, which Jehoiakim king of Judah has burned."
+    }
+   ]
+  },
+  {
+   "id": "bjer36_32",
+   "ref": {
+    "book": "JER",
+    "ch": 36,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jeremiah took another scroll and gave it to the scribe Baruch son of Neriah, and at Jeremiah’s dictation he wrote on it all the words of the scroll that Jehoiakim king of Judah had burned in the fire. And many similar words were added to them."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-BARUCH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BARUCH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-HANANIAH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {HANANIAH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-JEREMIAH-FIFTY",
+   "tag": "REF",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "Character reference sheet of {JEREMIAH_O}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "In a potter's open workshop {JEREMIAH}, holds up one big, narrow-necked clay jar in both hands and looks at it gravely; behind him shelves full of clay jars. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "In {HINNOM}: {JEREMIAH}, lifts one clay jar high above his head with both hands, ready to throw it down, in front of a half circle of {ELDERSJ}, and {PRIESTSJ}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close, low view: one big clay jar bursts into many pieces on bare rock, sharp shards fly out to all sides. {NOPEOPLE}. Dramatic side light."
+  },
+  {
+   "id": "A11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {ELDERSJ}, and {PRIESTSJ}, who stare shocked at the ground before their feet. {GRAVE}. Behind there is only a barren slope with heaps of broken pottery. Medium view."
+  },
+  {
+   "id": "A11c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {JERU}, under a black, heavy sky; the last strip of light goes out on its walls. In the foreground lie shards of a broken clay jar. Very wide view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {TCOURT}: {PASHHUR}, stands with folded arms among {PRIESTSJ}, and listens with an angry, narrowed look to someone on the right outside the picture. Medium view."
+  },
+  {
+   "id": "B02a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "{GUARDJ}, two of them, drag {JEREMIAH}, by the arms toward a dark, square gate in a high wall. {THREE}. {NOBLOOD}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "B02b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "Beside a dark, square city gate {JEREMIAH}, sits on the ground, both ankles locked in one heavy wooden plank with two holes; people who pass by point at him and laugh. {NOBLOOD}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "At night {JEREMIAH}, sits alone with his ankles locked in a heavy wooden plank with two holes at the foot of a high wall, his hand pressed over his closed mouth, his eyes wide open. {ONE}. Moonlight. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B09b",
+   "tag": "I",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "Portrait of the face of {JEREMIAH}, crying out to heaven with burning eyes, one fist pressed against his chest, lit from below by warm, red light as if from a fire. {ONE}, only one head and one pair of shoulders. Dark background. {NOHALO}."
+  },
+  {
+   "id": "B09c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. In deep darkness one small, fierce fire burns inside a narrow cleft of black rock and glows through all its cracks. Close view."
+  },
+  {
+   "id": "B11a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH"
+   ],
+   "prompt": "At dawn {JEREMIAH}, stands upright and free, small before a huge city gate, and looks up into the first light with a lifted head; in the shadow behind him whispering men draw back. {NOHALO}. Wide view."
+  },
+  {
+   "id": "C05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. From an old, cut-off olive stump in dry ground grows one single, straight, fresh green shoot with a few young leaves, in the first golden sunlight. Close view."
+  },
+  {
+   "id": "C05b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. The sun rises over {JERU}; the first light falls on an empty, simple throne of pale stone on a terrace in the foreground. Wide view."
+  },
+  {
+   "id": "C06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Families of {JUDAH}, sit in peace under vines and fig trees before their houses on a green hillside, children play, an old man laughs. Warm evening light. Wide view."
+  },
+  {
+   "id": "D02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two thin, strong hands tie leather straps round one thick, rounded wooden beam, an ox yoke. {HANDS}: exactly two hands. Workshop light."
+  },
+  {
+   "id": "D02b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "{JEREMIAH_O}, walks bent through a narrow street of Jerusalem with {YOKE}; people at the doors stare at him. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E01a",
+   "tag": "T",
+   "refs": [
+    "HANANIAH",
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {TCOURT}: before a crowd of {JUDAH}, and {PRIESTSJ}, {HANANIAH}, steps up to {JEREMIAH_O}, who carries {YOKE}. Hananiah spreads his arms and smiles. {NOHALO}. Wide view."
+  },
+  {
+   "id": "E01b",
+   "tag": "T",
+   "refs": [
+    "HANANIAH"
+   ],
+   "prompt": "{HANANIAH}, turned to the people, speaks with a radiant, confident face, one hand lifted. {ONE}. {COURTBG}. {NOHALO}. Medium close view."
+  },
+  {
+   "id": "E02a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A crowd of {JUDAH}, cheers with relief and joy, hands lifted, faces beaming, in {TCOURT}. Medium view."
+  },
+  {
+   "id": "E02b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, with {YOKE}, looking silently and sadly at a cheering crowd outside the picture. {ONE}. {COURTBG}. {NOHALO}."
+  },
+  {
+   "id": "E10a",
+   "tag": "T",
+   "refs": [
+    "HANANIAH",
+    "JEREMIAH_O"
+   ],
+   "prompt": "{HANANIAH}, tears the wooden beam off the shoulders of {JEREMIAH_O}, with both hands; the leather straps snap. {TWO}. {COURTBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E11a",
+   "tag": "T",
+   "refs": [
+    "HANANIAH"
+   ],
+   "prompt": "{HANANIAH}, breaks a thick wooden beam over his raised knee with both hands; splinters fly. {ONE}. {COURTBG}. Medium view."
+  },
+  {
+   "id": "E11b",
+   "tag": "T",
+   "refs": [
+    "HANANIAH"
+   ],
+   "prompt": "{HANANIAH}, holds up the two halves of a broken wooden beam in his two hands before a cheering crowd of {JUDAH}. Medium-wide view."
+  },
+  {
+   "id": "E11c",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Seen from behind, {JEREMIAH_O}, walks away alone, slowly, through a square gate out of a sunny court full of people. No yoke on his shoulders. {NOHALO}. Wide view."
+  },
+  {
+   "id": "E12a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "At dusk {JEREMIAH_O}, stands alone on a flat roof over Jerusalem, stops and lifts his head, listening. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. On dark ground lie the two halves of a broken wooden yoke, and across them lies one massive, unbroken, black iron yoke, cold light on its edge. Close view."
+  },
+  {
+   "id": "E13b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A long line of kings and nobles of many nations in rich robes of different colours walks bowed, one behind the other, under one endless, heavy, black iron beam that lies on their necks, across a dark plain. {GRAVE}. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "E15a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "HANANIAH"
+   ],
+   "prompt": "{JEREMIAH_O}, on the right stands close before {HANANIAH}, on the left, looks him in the eye and speaks quietly; Hananiah's smile has died. {TWO}. {COURTBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E17a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. A plum-coloured mantle lies folded on an empty, low wooden bed in a dim, plain room, a clay lamp beside it has just gone out, a thin thread of smoke. Medium view."
+  },
+  {
+   "id": "F01a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {ROOMJ}: {JEREMIAH_O}, bends by lamplight over the low table and writes with a reed pen on a sheet of papyrus. {ONE}. {NOWRITE} that can be read. {NOHALO}. Medium view."
+  },
+  {
+   "id": "F01b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two messengers of Judah in travelling cloaks ride on donkeys along a desert road at sunrise, one of them with a small, sealed roll in his hand. {TWO}. Very wide view."
+  },
+  {
+   "id": "F04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Outside {BABYLON}, a crowd of {EXILESJ}, sits on the ground round one old man who reads to them from a small papyrus roll. {GRAVE}. Evening. Wide view."
+  },
+  {
+   "id": "F04b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three faces among {EXILESJ}, an old woman, a young man and a boy, who listen with parted lips and wet eyes. {THREE}."
+  },
+  {
+   "id": "F05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Judean men and women lay sun-dried mud bricks for a new house beside {CANAL}. Medium-wide view."
+  },
+  {
+   "id": "F05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A Judean woman and her small daughter pick cucumbers and onions in a small, green vegetable garden beside {MUDH}, and laugh. {TWO}. Morning light. Medium view."
+  },
+  {
+   "id": "F06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A wedding of Judean exiles under date palms at evening: a grown bride with a veil and a grown bridegroom with a wreath stand among happy families with drums and small oil lamps. Wide view."
+  },
+  {
+   "id": "F06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Before one of {MUDH}, a grandfather holds up a newborn baby, wrapped in cloth, and his grown children and their children stand round him with shining faces. Medium view."
+  },
+  {
+   "id": "F07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a small group of {EXILESJ}, stands on a flat roof at dusk and prays with open hands; before them lies {BABYLON}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "F10a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. A long wall of mud brick with rows of many short, scratched tally marks, only plain straight lines, no letters; evening sun falls across it. A date palm throws its shadow on it. Medium view."
+  },
+  {
+   "id": "F10b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A very old, white-haired Judean woman, holding the hand of her little great-grandson, points far away to the west over a wide, flat plain with a river, into the setting sun. {TWO}. Medium-wide view."
+  },
+  {
+   "id": "F11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. After a dark night of storm the clouds break open over a wide, flat land with one long, straight road that leads into golden light. Very wide view."
+  },
+  {
+   "id": "F11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a young Judean mother among the exiles, a sleeping baby on her shoulder, who lifts her face to the morning light with tears and a beginning smile. Exactly one woman and one baby."
+  },
+  {
+   "id": "F12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A Judean man kneels alone at the edge of a canal at first light, his hands open, his face lifted. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "F13a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Seen from behind and far away, one small person with a lamp climbs a dark hill toward the first light of morning behind its top. {ONE}. Very wide view."
+  },
+  {
+   "id": "G03a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Dawn over a wide desert with a distant mountain; a high, still pillar of pale, luminous cloud stands over it. {FORMLESS}. Very wide view."
+  },
+  {
+   "id": "G03b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a father's big, weathered hand holds the tiny hand of a small child who is learning to walk. {HANDS}: exactly two hands. Soft, warm light."
+  },
+  {
+   "id": "G15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At grey dusk on a hill road at Ramah one grieving woman, seen from behind, in a dark mourning cloth, stands with outstretched arms and looks after a long line of captives, who go away small in the distance. Wide view."
+  },
+  {
+   "id": "G15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Portrait of a mourning Israelite mother of about forty with a dark head cloth, her hand on her mouth, tears on her cheeks, looking into the distance. {ONE}, only one head and one pair of shoulders. Grey sky behind."
+  },
+  {
+   "id": "G16a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a small child's worn sandal lies alone in the dust of a road, the first ray of sun touches it. {NOPEOPLE}."
+  },
+  {
+   "id": "G16b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In morning light a crowd of children and young people of Judah runs laughing down a green hillside toward a group of mothers with open arms. Wide view."
+  },
+  {
+   "id": "G17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A mourning mother in a dark head cloth kneels on a road and folds two laughing children in her arms, her face wet and radiant. {THREE}. Golden light. Medium view."
+  },
+  {
+   "id": "G31a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. The sun rises between two hills, one on the left with a walled town and one on the right with another walled town, and its light joins the two over a green valley. Very wide view."
+  },
+  {
+   "id": "G31b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Two old Israelite men, one in a brown robe and one in a grey-blue robe, who come from two sides, fall on each other's necks on a hill road. {TWO}. Medium view."
+  },
+  {
+   "id": "G33a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. Two plain, rounded, blank tablets of grey stone lie in the foreground in shadow, without any writing; behind them, bright, an open door leads out into a sunlit garden. Medium view."
+  },
+  {
+   "id": "G33b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of an Israelite man of about thirty in a brown tunic, sitting in the grass, his eyes closed, one hand on his chest, a soft, warm light on his face, deep peace. {ONE}. {NOHALO}."
+  },
+  {
+   "id": "G33c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A family of {JUDAH}, father, mother, grandmother and three children, sits close together at a low table with bread by lamplight and looks up with quiet joy. Medium view."
+  },
+  {
+   "id": "G34a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "People of every age and rank sit together in a wide circle on a green hill: a rich man beside a beggar, a grandmother beside a shepherd boy, a priest in white beside a farmer. Evening sun. Wide view."
+  },
+  {
+   "id": "G34b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Beside a clear stream a man in a brown tunic lets a heavy, dark bundle fall from his back into the rushing water and stands upright, relieved. {ONE}. Medium-wide view."
+  },
+  {
+   "id": "H02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very many {BABSOL}, stand in long rows with ladders, tents and earthen siege ramps round {JERU}. Smoke in the grey sky. Very wide view from a hill."
+  },
+  {
+   "id": "H02b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {GUARDC}: {JEREMIAH_O}, sits on the paving with his back against the wall; one of {GUARDJ}, with a spear, stands at the shut door. {TWO}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "H08a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {GUARDC}: {HANAMEL}, breathless and eager, speaks to {JEREMIAH_O}, and holds out a small clod of brown earth in his open hand. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "H08b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A small, stony field with a low stone wall and one old olive tree near a hill village; trampled, neglected, under a smoky sky. Wide view."
+  },
+  {
+   "id": "H08c",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Portrait of the face of {JEREMIAH_O}, astonished, understanding dawning in his eyes. {ONE}, only one head and one pair of shoulders. Behind there is only a plain limestone wall. {NOHALO}."
+  },
+  {
+   "id": "H09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a thin hand lays small, irregular, broken pieces of silver, no coins, into one pan of a simple bronze hand scale. {HANDS}: exactly one hand. Side light."
+  },
+  {
+   "id": "H14a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "BARUCH"
+   ],
+   "prompt": "In {GUARDC}: {JEREMIAH_O}, hands two small, tied rolls of papyrus to {BARUCH}, before four {ELDERSJ}, who sit along the wall as witnesses. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "H14b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two hands lower a small, tied and sealed roll of papyrus into a narrow clay jar with a lid beside it. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "H15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A young farmer and his wife stand in their own vineyard with ripe grapes before a new stone house, he lays a silver piece into the hand of an old man and both men smile. {THREE}. Golden light. Medium-wide view."
+  },
+  {
+   "id": "H17a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {GUARDC}, at night: {JEREMIAH_O}, stands and prays with lifted face and open hands under a sky full of countless stars. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "H27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. The whole starry sky over a sleeping, dark earth with mountains and a sea, a first line of light on the horizon. Very wide view."
+  },
+  {
+   "id": "I03a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Close view of {JEREMIAH_O}, his forehead against a rough wall, his eyes closed, listening, one narrow beam of daylight on his face. {ONE}. {NOHALO}."
+  },
+  {
+   "id": "I03b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. View through a narrow gap in a dark wall into a boundless, shining, green land with rivers and far mountains. Wide view."
+  },
+  {
+   "id": "K01a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "In {ROOMJ}, at first light: {JEREMIAH_O}, stands and lifts his head, listening; on the table lies one blank, rolled-up papyrus scroll. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "K02a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of one long, blank, pale papyrus scroll, half unrolled on a wooden table, a reed pen and a small ink bowl beside it. {NOPEOPLE}. Lamplight."
+  },
+  {
+   "id": "K02b",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O"
+   ],
+   "prompt": "Wide view of {JERU}, at morning, people go in and out of its gate; on a flat roof in the foreground stands {JEREMIAH_O}, small, seen from behind, and looks at the city. {NOHALO}."
+  },
+  {
+   "id": "K04a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "BARUCH"
+   ],
+   "prompt": "In {ROOMJ}: {JEREMIAH_O}, walks up and down and speaks with one lifted hand, and {BARUCH}, sits cross-legged on the mat and writes with a reed pen on {SCROLLB}, on his knees. {TWO}. {NOHALO}. Lamplight. Medium-wide view."
+  },
+  {
+   "id": "K04b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: the hand of a scribe with ink stains on the fingers writes with a reed pen on a pale papyrus strip, tiny dark strokes, unreadable. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "K08a",
+   "tag": "T",
+   "refs": [
+    "TEMPLE_P",
+    "BARUCH"
+   ],
+   "prompt": "Before {TEMPLE_P}: {BARUCH}, stands at the top of a stair and reads aloud from {SCROLLB}, to a great crowd of {JUDAH}. Wide view."
+  },
+  {
+   "id": "K08b",
+   "tag": "T",
+   "refs": [
+    "BARUCH"
+   ],
+   "prompt": "Close view of {BARUCH}, reading aloud from an open papyrus scroll in his two hands, earnest and brave. {ONE}. {COURTBG}."
+  },
+  {
+   "id": "K15a",
+   "tag": "T",
+   "refs": [
+    "BARUCH"
+   ],
+   "prompt": "In a plain room with cedar panels {BARUCH}, sits on a stool and reads from {SCROLLB}, to five {OFFICIALS}, who sit on a bench along the wall and listen. No sky, no windows. Medium-wide view."
+  },
+  {
+   "id": "K16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of four {OFFICIALS}, who turn to one another, pale with fear. {FOUR}. A dark cedar wall behind."
+  },
+  {
+   "id": "K22a",
+   "tag": "T",
+   "refs": [
+    "JEHOIAKIM"
+   ],
+   "prompt": "In {WINTER}: {JEHOIAKIM}, wrapped in furs, sits comfortably in a broad chair beside the fire bowl and stretches his hands to the warmth. {ONE}. Wide view."
+  },
+  {
+   "id": "K23a",
+   "tag": "T",
+   "refs": [
+    "JEHOIAKIM"
+   ],
+   "prompt": "In {WINTER}: {JEHOIAKIM}, cuts a piece off a long papyrus scroll with a small knife; a young court servant in a grey-blue robe holds the scroll open before him. {TWO}. Firelight. Medium view."
+  },
+  {
+   "id": "K23b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: strips of papyrus with tiny dark strokes curl, blacken and burn in the flames of a round bronze fire bowl. {NOPEOPLE}."
+  },
+  {
+   "id": "K23c",
+   "tag": "T",
+   "refs": [
+    "JEHOIAKIM"
+   ],
+   "prompt": "Low view across the flames: {JEHOIAKIM}, leans forward with a scornful half smile and throws a strip of papyrus into the fire bowl. {ONE}. Dark red background."
+  },
+  {
+   "id": "K24a",
+   "tag": "T",
+   "refs": [
+    "JEHOIAKIM"
+   ],
+   "prompt": "In {WINTER}: {JEHOIAKIM}, leans back, bored and untroubled; behind his chair three court servants look calmly into the fire. {FOUR}. Medium view."
+  },
+  {
+   "id": "K27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{NOPEOPLE}. In a round bronze fire bowl lie only grey ash and a last, small, glowing scrap of papyrus; snow light from a door. Close view."
+  },
+  {
+   "id": "K28a",
+   "tag": "I",
+   "refs": [
+    "JEREMIAH_O",
+    "BARUCH"
+   ],
+   "prompt": "In a hidden cave by the light of one lamp {JEREMIAH_O}, lifts his head and listens, and {BARUCH}, beside him looks at him expectantly, a new, blank, rolled-up scroll on his knees. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "K32a",
+   "tag": "T",
+   "refs": [
+    "JEREMIAH_O",
+    "BARUCH"
+   ],
+   "prompt": "In a hidden cave by the light of one lamp {JEREMIAH_O}, speaks with closed eyes and one open hand, and {BARUCH}, bent low, writes on {SCROLLB}, that already runs long across the floor. {TWO}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "K32b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a full, thick, finished papyrus scroll lies rolled up in warm lamplight beside a worn reed pen; it is bigger than before. {NOPEOPLE}. Dark, quiet background."
+  }
+ ],
+ "clips": [],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "A Yoke, a Field and a Burning Scroll",
+ "card_notes": [
+  "Every spoken word is Scripture: verses from Jeremiah 19–36.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Jeremiah, selected verses, one beat per verse, cut from the BSB by program: 19:1a, 10, 11a; 20:1, 2, 9, 11a; 23:5, 6; 27:2; 28:1, 2, 10, 11, 12, 13, 15, 17; 29:1, 4, 5, 6, 7, 10, 11, 12, 13; 31:3, 15, 16, 17, 31, 33, 34; 32:2, 8, 9, 14, 15, 17, 27; 33:3; 36:1, 2, 4, 8, 15, 16, 22, 23, 24, 27, 28, 32. 'a' marks a verse of which only the first sentences are spoken; none of them changes its meaning by the cut. Everything else in Jeremiah 19-36 is left out, among it the oracles against the kings (21-22), the baskets of figs (24), the cup of wrath (25), the trial in the temple (26), Jeremiah 30, the slaves (34) and the Rechabites (35).",
+  "The chapters stand in the order of the book, which is not the order of time: chapter 36 (fourth and fifth year of Jehoiakim) is earlier than 28-29 (Zedekiah) and 32 (the siege). The film follows the book and does not explain it.",
+  "Speakers: N narrator, JR Jeremiah (also where he writes in the first person: 20, 27:2, 28:1, 29:4, 31, 32), G the LORD (voice only, never pictured), HA Hananiah, OF the officials.",
+  "Sheets made here: REF-JEREMIAH-FIFTY (JEREMIAH_O, chapters 27-36, derived from REF-JEREMIAH of s06e05d, who is used in chapters 19-20), REF-BARUCH, REF-HANANIAH. JEHOIAKIM of s06e05b, TEMPLE_P of s05e06c. Looks are inferred (I). Jeremiah looks the same in 27-36, although some twenty years lie between them.",
+  "20:2 the beating is spoken; the picture shows him in the stocks, no wound. 28:17 Hananiah's death is shown as an empty place and a broken yoke. 31:15 Rachel is a mourning woman seen from behind on the road at Ramah; the New Testament unit quotes this verse. 31:31-34 the new covenant is pictured only as hearts and homes of Israel and Judah; what it leads to is left to Luke 22 and Hebrews 8.",
+  "Still ids: A = chapter 19, B = 20, C = 23, D = 27, E = 28, F = 29, G = 31, H = 32, I = 33, K = 36, then verse and letter. No clips (paintings unit)."
+ ]
+}
