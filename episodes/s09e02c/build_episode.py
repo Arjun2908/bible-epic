@@ -76,7 +76,7 @@ S('B23b', "Close view of the face of {BARNABAS}, full of quiet joy, his eyes bri
 S('B23c', "In {AHOUSE}: {BARNABAS}, stands in the middle and encourages {CHURCHA}, who sit round him, one hand laid on his own heart. {PLISTEN}. Medium-wide view.",
   "Barnabas speaks warmly, his hand staying on his heart; all the others listen with closed lips and do not move. The number of people stays the same." + LIPS)
 S('B24a', "In {ASTREET}: {BARNABAS}, has sat down on the pavement beside an old, poor, blind Greek man in a patched grey tunic and holds his hand in both of his own. {TWO}. Medium view.",
-  "The two sit quietly side by side; Barnabas says a few words, the old man listens with closed eyes. Exactly two men." + LIPS, 'D')
+  "The two sit quietly side by side; Barnabas says a few words, the old man listens and stares straight ahead with unseeing eyes. Exactly two men." + LIPS, 'D')
 S('B25a', "{BARNABAS}, walks alone with staff and bag on a stony road through a high mountain pass with pine trees and snow on the far peaks, in clear, cold morning light, seen from the side. {ONE}. Wide view.",
   "He walks steadily on in the direction he already faces, seen from the side the whole time, staying the same size. Exactly one man." + AIR + SKY, 'I')
 S('B25b', "In a busy lane of workshops in Tarsus, between plain pale stone houses in daylight, {BARNABAS}, on the left, asks an old weaver with a grey beard on the right, who points along the lane. {TWO}. {NOWRITE}. Medium view.",
@@ -104,7 +104,7 @@ S('C29b', "Close view: five hands of different people, old and young, with olive
 S('C30a', "Seen from the side: {BARNABAS}, and {SAUL_T}, walk along a stony road through dry hills in clear daylight, each with a staff, and lead one donkey that carries two plain leather bags. {TWO}. Wide view.",
   "The two men and the donkey walk slowly on in the direction they already face, seen from the side, staying the same size. Exactly two men, one donkey." + AIR + SKY)
 S('C30b', "In {ROOM}: {BARNABAS}, and {SAUL_T}, on the left, set down two plain leather bags before three old, white-bearded Jewish elders in brown and grey mantles on the right, who hold out their hands to them, deeply moved. Exactly five men. Medium view.",
-  "The two men on the left stand upright and nod; the three elders hold out their hands and stay where they stand. Exactly five men. Nobody touches the bags. Lips stay closed.")
+  "The man in dark grey holds the bag, which stands on the floor, and lifts his head to the elders; the man in green nods; the three elders hold out their hands and stay where they stand. Exactly five men. Lips stay closed.")
 
 NOTES = {
  "T": "Everything the verses name: the news in Judea, the reproach in Jerusalem, Peter's account, the six brothers, the silence and the praise, the scattered believers, Antioch, the men from Cyprus and Cyrene, the Greeks, Barnabas sent, his joy, Tarsus and Saul, the year of teaching, the name Christians, the prophets, Agabus standing up, the famine, the relief sent with Barnabas and Saul.",
