@@ -62,7 +62,6 @@
   "BETHLEHEM": "Bethlehem, a small Judean town of flat-roofed houses of pale field stone on a long terraced ridge with olive trees and vines; no domes, no arches, no towers, no church",
   "COURT": "one of the wide paved courts of the temple in Jerusalem, open to the sky, with long colonnades of plain square white limestone pillars, and the tall, plain, square front of the white sanctuary beyond; no domes, no statues, no crosses",
   "DONKEY": "a small grey donkey with a rope halter and a folded striped blanket on its back",
-  "ANGEL": "an angel of the Lord in the form of a tall, grave, ageless man with deep brown skin, a strong, calm, beardless face, clear dark eyes and short curly black hair, wearing a long, plain, seamless robe of pure white that shines softly with its own even light; no wings, no halo, no crown, no weapon, barefoot",
   "FOUR": "Exactly four people in the picture, no one else",
   "MAGI": "a company of several Magi, learned men from the east with light brown or brown skin and dark or grey beards, in soft, tall, rounded felt caps, knee-length belted coats of indigo, rust, dull green and saffron wool over long loose trousers, travelling cloaks and soft leather boots; no crowns",
   "CARAVAN": "a few tan one-humped camels with woven saddlebags and some servants on foot in plain brown wool",
@@ -79,7 +78,8 @@
   "NOVIOL": "No soldier, no weapon, no blood and no child is seen",
   "TEACHERS": "teachers of the Law, elderly bearded Jewish men with olive-brown skin in ankle-length tunics and cream mantles with tassels, some holding closed parchment scrolls",
   "PILGRIMS": "Galilean pilgrims, Jewish men, women and children in plain wool tunics and mantles, the women with linen head shawls, with donkeys, bundles and wooden staffs",
-  "OPENBG": "Behind there are only dry hills and sky: no buildings, no crosses"
+  "OPENBG": "Behind there are only dry hills and sky: no buildings, no crosses",
+  "ANGELLIGHT": "a tall, soft, formless golden-white light"
  },
  "voices": {
   "MG": "bm_fable -1",
@@ -998,7 +998,7 @@
    "refs": [
     "JOSEPH_N"
    ],
-   "prompt": "Painted as a dream in a dark stone room: {JOSEPH_N}, lies asleep on a mat at the bottom of the picture, and beside him stands {ANGEL}, bending toward him with one hand stretched out in urgent warning. {TWO}. Only the robe of the angel shines softly; no wings, no halo. Medium view."
+   "prompt": "At night in a dark stone room {JOSEPH_N}, lies asleep on a mat under his cloak, his brow troubled, and {ANGELLIGHT}, stands beside him and lights the wall. {FORMLESS}. {ONE}. {NOHALO}. Medium view."
   },
   {
    "id": "M13b",
@@ -1137,7 +1137,7 @@
    "refs": [
     "JOSEPH_N"
    ],
-   "prompt": "Painted as a dream in a plain mud-brick room: {JOSEPH_N}, lies asleep on a mat, and beside him stands {ANGEL}, with one open hand stretched toward the right, calm and glad. {TWO}. Only the robe of the angel shines softly; no wings, no halo. Medium view."
+   "prompt": "At night in a plain mud-brick room in Egypt {JOSEPH_N}, lies asleep on a mat, his face at peace, and {ANGELLIGHT}, stands beside him and lights the wall. {FORMLESS}. {ONE}. {NOHALO}. Medium view."
   },
   {
    "id": "M21a",
@@ -1579,7 +1579,7 @@
    "id": "V-M13a",
    "from": "M13a",
    "duration": 6,
-   "prompt": "Animate this painting. The angel speaks and moves his hand; the sleeping man turns his head but does not wake. The light stays soft. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The formless light beside him trembles gently and stays formless; he sleeps, turns his head a little and does not wake. The light never becomes a figure, a face or any solid shape. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-M13b",
@@ -1681,7 +1681,7 @@
    "id": "V-M20a",
    "from": "M20a",
    "duration": 6,
-   "prompt": "Animate this painting. The angel speaks gently and moves his open hand; the sleeping man breathes quietly and does not wake. Exactly two people from beginning to end. Mouths never open wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The formless light beside him glows calmly and stays formless; he sleeps and breathes quietly. The light never becomes a figure, a face or any solid shape. No one appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-M21a",
@@ -1871,7 +1871,33 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-HEROD-GREAT": 3,
+  "REF-MAGUS": 1,
+  "M01a": 3,
+  "M03b": 3,
+  "M05a": 3,
+  "M05b": 2,
+  "M06a": 2,
+  "M06b": 1,
+  "M09a": 1,
+  "M09b": 1,
+  "M11c": 3,
+  "M12b": 2,
+  "M15c": 2,
+  "M16b": 1,
+  "M16c": 3,
+  "M16d": 2,
+  "M17a": 3,
+  "M18a": 2,
+  "M18b": 2,
+  "M18c": 3,
+  "M19a": 3,
+  "M22b": 1,
+  "L41a": 2,
+  "L43a": 2,
+  "L47a": 1
+ },
  "cues": {},
  "card_title": "In My Father’s House",
  "card_notes": [
@@ -1884,7 +1910,7 @@
   "Still ids: M = Matthew 2, L = Luke 2, J = John 1, then verse number and letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized, REF sheet (no clip).",
   "New sheets: REF-JESUS-BOY (JESUS_12, derived from REF-JESUS, only for Luke 2:41-52), REF-HEROD-GREAT (HEROD, dies in Matthew 2:19; he is not the Herod of the later Gospels, who needs his own sheet), REF-MAGUS (MAGUS). MARY and JOSEPH_N are the sheets of s08e01a word for word.",
   "2:1 the text gives neither the number nor the names of the Magi, and does not call them kings: they are a company of several men without crowns. Three gifts are named and three vessels shown (T). Their dress is Parthian (I). 2:2, 2:9 the star is one steady point of light; what it was is not decided. 2:11 a house, not the stable, and a child, not a newborn (T); his age, about one and a half, is I from 2:16. Joseph is not named in 2:11 and is not shown there.",
-  "2:13, 2:19 the angel is not named: the same unnamed angel as in s08e01c, without wings. 2:16 the killing is not shown: soldiers far off, an empty cradle, mourning mothers. How many boys died is not told and not suggested. 2:18 Rachel's grave is an unmarked heap of stones. 2:15 the prophet's words are pictured as Israel leaving Egypt (Hosea 11:1). 2:23 which prophets are meant is not told and not discussed.",
+  "2:13, 2:19 the angel in Joseph's dreams is formless light and a voice, as in s08e01b (Matthew 1:20): the text describes no figure. 2:16 the killing is not shown: soldiers far off, an empty cradle, mourning mothers. How many boys died is not told and not suggested. 2:18 Rachel's grave is an unmarked heap of stones. 2:15 the prophet's words are pictured as Israel leaving Egypt (Hosea 11:1). 2:23 which prophets are meant is not told and not discussed.",
   "Luke 2:46 'after three days' is spoken as written. 2:52 and John 1:14 show Jesus as a young man and as a grown man with the season's sheet; 'glory' is ordinary clear light, no halo. Every face is I. Narration is not generated in this unit; shots are laid at assembly."
  ]
 }
