@@ -142,8 +142,12 @@ def main():
     enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
     uses, stills, prev, report, clips, used = {}, {}, None, [], {}, {}
-    endcard = [(line_img(ep.get('card_title', ep['title']).upper(), F_TITLE, IVORY, 14), 0.36), (line_img(f"{ep['passage']}  ·  Berean Standard Bible", F_SUB, GOLD), 0.50)] + \
-              [(line_img(l, F_NOTE, IVORY), 0.66 + 0.043 * i) for i, l in enumerate(ep.get('card_notes', []))]
+    def fit(text, name, size, weight, color, tracking=0):      # long titles and passage lists shrink until they fit the frame
+        ln = line_img(text, font(name, size, weight), color, tracking)
+        while ln['w'] > 1700 and size > 24: size -= 4; tracking = int(tracking * 0.93); ln = line_img(text, font(name, size, weight), color, tracking)
+        return ln
+    endcard = [(fit(ep.get('card_title', ep['title']).upper(), 'Cinzel[wght].ttf', 92, 500, IVORY, 14), 0.36), (fit(f"{ep['passage']}  ·  Berean Standard Bible", 'CormorantGaramond[wght].ttf', 44, 500, GOLD), 0.50)] + \
+              [(fit(l, 'CormorantGaramond-Italic[wght].ttf', 34, 500, IVORY), 0.66 + 0.043 * i) for i, l in enumerate(ep.get('card_notes', []))]
     for sh in shots:
         n0, n1 = int(round(sh['t0'] * FPS)), int(round(sh['t1'] * FPS)); art = sh['art']; use = uses.get(art, 0); uses[art] = use + 1
         clip = None

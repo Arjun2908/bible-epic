@@ -5,7 +5,7 @@ Setup (per machine): pip install kokoro-onnx soundfile scipy ; download kokoro-v
 https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0 into ./tts/
 Speakers: "N" is the narrator; any other code must be a key of the episode's "voices" map, e.g.
   "voices": {"D": "am_puck", "S": "bm_lewis", "G": "am_fenrir -3"}   (a trailing number is a pitch shift in semitones)"""
-import sys, os, json, numpy as np, soundfile as sf
+import sys, os, re, json, numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ep = json.load(open(sys.argv[1], encoding='utf-8')); out = os.path.join(ROOT, 'out', ep['id'], 'narr'); os.makedirs(out, exist_ok=True)
@@ -14,7 +14,8 @@ k = Kokoro(os.path.join(ROOT, 'tts', 'kokoro-v1.0.onnx'), os.path.join(ROOT, 'tt
 VOICES = {'N': 'bm_george'}; VOICES.update(ep.get('voices', {})); SPEED = {'N': 0.88}; SR = 48000
 def say(sp, text):
     spec = VOICES[sp].split(); voice = spec[0]; semis = float(spec[1]) if len(spec) > 1 else 0.0
-    tts = text.replace('LORD', 'Lord').replace('’', "'").replace('“', '"').replace('”', '"').replace('—', ': ')
+    tts = re.sub(r'\b[A-Z]{2,}\b', lambda m: m[0].lower() if len(m[0]) <= 3 and m[0] != 'GOD' else m[0].capitalize(), text)      # LORD, Lord GOD, I AM WHO I AM: words, not letters to spell out; captions keep the capitals
+    tts = tts.replace('’', "'").replace('“', '"').replace('”', '"').replace('—', ': ')
     speed = SPEED.get(sp, 0.95) * (2 ** (-semis / 12.0) if semis else 1.0)      # pre-compensate the slowdown from pitching down
     s, sr = k.create(tts, voice=voice, speed=speed, lang='en-gb' if voice.startswith('b') else 'en-us'); s = np.asarray(s, np.float64)
     idx = np.where(np.abs(s) > 0.012 * np.max(np.abs(s)))[0]; s = s[max(idx[0] - int(0.02 * sr), 0):min(idx[-1] + int(0.10 * sr), len(s))]
