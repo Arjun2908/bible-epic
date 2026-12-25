@@ -1,0 +1,1559 @@
+{
+ "id": "s06e03a",
+ "title": "The Fall of Israel",
+ "passage": "2 Kings 15-17 with 2 Chronicles 26 and 28 (selected verses)",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. Israel, Judah and Assyria in the days of the kings, about two thousand seven hundred and fifty years ago: where people are described they are people of that time, fully dressed in simple garments of linen or wool; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "TEMPLE_P": {
+   "name": "the temple of Solomon with its two bronze pillars",
+   "ref": "refs/REF-TEMPLE-PILLARS.jpg",
+   "voice": "",
+   "desc": "the temple that Solomon built: one tall, long, rectangular, flat-roofed house of smooth, finely dressed, pale golden limestone blocks, three times as long as it is wide; at its narrow front a high, deep, plain, square open porch as wide as the house, and behind it a tall double door overlaid with gold; just in front of the porch stand exactly two gigantic, round, smooth, free-standing pillars of shining bronze, one to the left and one to the right of the doorway, three quarters as high as the house and carrying nothing, each ending in a wide bronze capital in the shape of an open lily; along its two long sides and its back a lower annex of three low storeys of small chambers, half as high as the house; above the annex one row of narrow, high windows; no other pillars or columns, no gable, no arches, no dome, no towers"
+  },
+  "UZZIAH": {
+   "name": "Uzziah king of Judah",
+   "ref": "refs/REF-UZZIAH.jpg",
+   "voice": "",
+   "desc": "Uzziah, the king of Judah, a big, energetic, broad-faced man of about fifty with sun-tanned olive-brown skin, a heavy square jaw, a short strong nose, bold grey-brown eyes and bushy brows, thick, short, dark-brown hair streaked with grey and a full, broad, grey-streaked dark-brown beard, wearing an ankle-length long-sleeved robe of moss-green wool with a broad golden-yellow border, a wide brown leather belt, leather sandals and a plain, smooth gold circlet"
+  },
+  "AZARIAH_P": {
+   "name": "Azariah the chief priest",
+   "ref": "refs/REF-AZARIAH-CHIEF-PRIEST.jpg",
+   "voice": "bm_lewis -1",
+   "desc": "Azariah the chief priest, a tall, thin, fearless man of about sixty-five with pale olive-brown skin, a long, gaunt face with a hooked nose, deep-set black eyes and hollow cheeks, short white hair and a long, narrow white beard, wearing an ankle-length, long-sleeved robe of white linen, over it a plain sleeveless robe of blue cloth to the knees with a woven waistband, and on his head a wound turban of white linen with one narrow plate of plain gold tied to its front; barefoot"
+  },
+  "AHAZ": {
+   "name": "Ahaz king of Judah",
+   "ref": "refs/REF-AHAZ.jpg",
+   "voice": "am_liam -1",
+   "desc": "Ahaz, the king of Judah, a young man of about twenty-five with a soft, pale, puffy face, light olive skin, restless dark eyes with shadows under them, a small weak chin with a thin, short black beard, a full lower lip and glossy black hair combed flat to his collar, wearing an ankle-length long-sleeved robe of dark plum-purple wool with a fringed hem, a red woven sash, soft leather shoes and a gold circlet with one red stone"
+  },
+  "TIGLATH": {
+   "name": "Tiglath-pileser king of Assyria",
+   "ref": "refs/REF-TIGLATH-PILESER.jpg",
+   "voice": "",
+   "desc": "Tiglath-pileser, the king of Assyria, a massive, bull-necked man of about fifty-five with brown skin, a hard, broad face with a big curved nose, heavy eyelids and cold black eyes, black hair in rows of tight curls to his shoulders and a very long, square-cut black beard in rows of tight curls with grey in it, wearing a tall, flat-topped, slightly tapering red felt cap with a white band, and an ankle-length robe of dark-blue wool with long white and gold fringes wound slantwise round his body, and gold arm rings"
+  },
+  "HOSHEA": {
+   "name": "Hoshea king of Israel",
+   "ref": "refs/REF-HOSHEA-KING.jpg",
+   "voice": "",
+   "desc": "Hoshea, the last king of Israel, a lean, tense man of about forty with olive-brown skin, a narrow, bony face with a scar through the left eyebrow, a thin straight nose and wary light-brown eyes, short reddish-brown hair and a short reddish-brown beard, wearing an ankle-length long-sleeved robe of rust-orange wool with a dark-brown border, a leather belt, sandals and a narrow bronze circlet"
+  },
+  "ODED": {
+   "name": "Oded the prophet",
+   "ref": "refs/REF-ODED.jpg",
+   "voice": "bm_fable -2",
+   "desc": "Oded, a prophet of the LORD in Samaria, a short, sturdy, weather-beaten man of about sixty with dark olive-brown skin, a round, furrowed face with a flat nose and blazing dark eyes under tangled grey brows, a bald crown with a ring of wild grey hair and a bushy, untrimmed grey beard, wearing a calf-length tunic of coarse dark-brown goat hair, a rope belt and a worn sand-coloured mantle, barefoot"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "NOPEOPLE": "No people anywhere",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "GRAVE": "Every face is grave, the lips closed; nobody smiles",
+  "GOLDHALL": "inside the finished main hall of the temple: one very long, high, narrow, straight room whose walls, floor and flat ceiling are wholly overlaid with softly shining gold, the walls carved in low relief with open flowers and palm trees, lit by narrow, slanting beams of daylight from small, high windows; no columns, no arches, no windows at eye level, no furniture",
+  "COURT": "the wide, open court of the temple, paved with large pale stone slabs and enclosed by a low, plain wall of dressed stone with a row of cedar beams on top; hills with olive trees beyond",
+  "NOBLOOD": "No blood and no wounds",
+  "WALLBG": "Behind there is only one smooth, plain wall of pale golden stone, out of focus, that fills the whole background: no roof, no sky, no columns",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "JSOLD": "soldiers of Judah, bearded men with olive-brown skin and dark hair, in knee-length tunics of blue-grey and cream wool with leather corselets, plain round bronze caps, spears and large rectangular hide shields; no plumes, no crests",
+  "ISOLD": "Israelite soldiers, bearded men with olive-brown skin in knee-length tunics of brown and cream wool with plain round bronze caps, round leather shields and spears; no plumes, no crests",
+  "JERU": "Jerusalem in the days of the kings, a walled city of pale golden limestone on its hill, flat roofs, and above them the tall, plain, flat-roofed temple; no domes, no arches, no towers",
+  "THRONEJ": "a plain, bright hall in the palace of Jerusalem with smooth walls of pale golden limestone and cedar-wood panels, and a simple seat of cedar wood on one step; no columns, no arches",
+  "HALLBG": "Behind there is only a plain wall of pale golden limestone, out of focus",
+  "PALACE": "a hall in the palace of Samaria with plain walls of smooth, dressed cream-coloured stone, small panels of carved ivory, square wooden pillars and a low throne of dark wood inlaid with ivory; no arches, no windows, no round columns",
+  "PALBG": "Behind there is only a plain wall of cream-coloured stone, out of focus",
+  "PRIESTS": "priests of the LORD, bearded Israelite men with warm olive-brown skin, all alike in ankle-length long-sleeved robes of white linen with white linen sashes and plain wrapped white linen caps, barefoot",
+  "JUD": "people of Judah, men with warm olive-brown skin and dark beards in knee-length wool tunics of cream, brown and grey and women in ankle-length long-sleeved dresses of dull red, brown and grey-blue with plain linen head scarves",
+  "SAMARIA": "Samaria, a royal city of pale stone with flat roofs and a high wall with square towers on a broad, round hill among other hills; no arches, no domes, no spires",
+  "HEBREWS": "Israelites: men with warm olive-brown skin, curly dark hair and full dark beards, in knee-length tunics of rough wool in undyed cream, brown and grey, and women in ankle-length long-sleeved wool dresses of dull red, brown and grey-blue with plain linen head scarves",
+  "CALF": "a statue of a standing young bull, as big as a real calf, all of plain polished gold, on a square stone base",
+  "INCALT": "the altar of incense, one small, square, waist-high stand wholly overlaid with gold, with a short horn at each of its four corners and glowing coals on its top",
+  "HILLBG": "Behind there are only pale limestone hills with olive trees, far off and out of focus: no buildings",
+  "ASSY": "Assyrian soldiers, black-bearded men with light-brown skin and long curled black beards, in knee-length fringed tunics of dull red and dark blue, short corselets of small overlapping bronze scales, plain pointed bronze helmets shaped like a tall cone, with spears and large round wicker shields",
+  "ASSYC": "Assyrian officials, men with curled black beards in ankle-length fringed robes of dark blue and ochre wool, bareheaded",
+  "SHALM": "Shalmaneser, the king of Assyria, a tall, thin man of about forty with a long, square-cut, curled black beard, a tall, flat-topped, slightly tapering white felt cap and an ankle-length, fringed robe of deep purple wool",
+  "MENAHEM": "Menahem, a burly, coarse-faced man of about fifty with a flattened nose, a thick black beard and cropped black hair, in a dark-red wool tunic and a leather corselet",
+  "URIAHP": "Uriah the priest, a plump, smooth-faced man of about fifty with a short, round brown beard, in an ankle-length long-sleeved robe of white linen with a white linen sash and a plain wrapped white linen cap, barefoot",
+  "CAPT": "captives from Judah, exhausted women with plain linen head scarves, boys and girls and a few old men, in torn, dusty wool clothes of brown, grey and dull blue",
+  "EXILES": "Israelites on their way into exile, men, women and children in plain wool clothes of cream, brown and grey with bundles on their backs",
+  "SETTL": "settlers from the east, men with curled dark beards in striped, fringed robes of ochre, blue and red and women in striped shawls",
+  "NEWALT": "a tall, stepped, square altar of new, sharp-edged grey stone with four pointed stone horns, as high as two men",
+  "BRALT": "an old, square, box-shaped altar of dull bronze with one short horn at each top corner",
+  "IDOLS": "bronze bull statuettes, stone heads with long square beards and upright clay pillars with tall pointed caps; none looks like a doll or a baby"
+ },
+ "voices": {
+  "AZ": "bm_lewis -1",
+  "AH": "am_liam -1",
+  "OD": "bm_fable -2",
+  "G": "bm_george -2",
+  "CO": "am_eric -1",
+  "KS": "am_onyx -2"
+ },
+ "beats": [
+  {
+   "id": "b2ch26_03",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Uzziah was sixteen years old when he became king, and he reigned in Jerusalem fifty-two years. His mother’s name was Jecoliah; she was from Jerusalem."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_04",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And he did what was right in the eyes of the LORD, just as his father Amaziah had done."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_05",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He sought God throughout the days of Zechariah, who instructed him in the fear of God. And as long as he sought the LORD, God gave him success."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_09",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Uzziah built towers in Jerusalem at the Corner Gate, the Valley Gate, and the angle in the wall, and he fortified them."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_10",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Since he had much livestock in the foothills and in the plain, he built towers in the desert and dug many cisterns. And since he was a lover of the soil, he had farmers and vinedressers in the hill country and in the fertile fields."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_15",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And in Jerusalem he made skillfully designed devices to shoot arrows and catapult large stones from the towers and corners. So his fame spread far and wide, for he was helped tremendously until he became powerful."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_16",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But when Uzziah became powerful, his arrogance led to his own destruction. He was unfaithful to the LORD his God, for he entered the temple of the LORD to burn incense on the altar of incense."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_17",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Azariah the priest, along with eighty brave priests of the LORD, went in after him."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_18",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They took their stand against King Uzziah and said,"
+    },
+    {
+     "sp": "AZ",
+     "text": "Uzziah, you have no right to offer incense to the LORD. Only the priests, the descendants of Aaron, are consecrated to burn incense. Leave the sanctuary, for you have acted unfaithfully; you will not receive honor from the LORD God."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_19",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Uzziah, with a censer in his hand to offer incense, was enraged. But while he raged against the priests in their presence in the house of the LORD before the altar of incense, leprosy broke out on his forehead."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_20",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Azariah the chief priest and all the priests turned to him and saw his leprous forehead, they rushed him out. Indeed, he himself hurried to get out, because the LORD had afflicted him."
+    }
+   ]
+  },
+  {
+   "id": "b2ch26_21",
+   "ref": {
+    "book": "2CH",
+    "ch": 26,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So King Uzziah was a leper until the day of his death. He lived in isolation, leprous and cut off from the house of the LORD, while his son Jotham had charge of the royal palace and governed the people of the land."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_13",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the thirty-ninth year of Uzziah’s reign over Judah, Shallum son of Jabesh became king, and he reigned in Samaria one full month."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_14",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Menahem son of Gadi went up from Tirzah to Samaria, struck down and killed Shallum son of Jabesh, and reigned in his place."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_19",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Pul king of Assyria invaded the land, and Menahem gave Pul a thousand talents of silver in order to gain his support and strengthen his own grip on the kingdom."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_20",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Menahem exacted this money from each of the wealthy men of Israel—fifty shekels of silver from each man—to give to the king of Assyria. So the king of Assyria withdrew and did not remain in the land."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_22",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Menahem rested with his fathers, and his son Pekahiah reigned in his place."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_25",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then his officer, Pekah son of Remaliah, conspired against him along with Argob, Arieh, and fifty men of Gilead. And at the citadel of the king’s palace in Samaria, Pekah struck down and killed Pekahiah and reigned in his place."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_29",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the days of Pekah king of Israel, Tiglath-pileser king of Assyria came and captured Ijon, Abel-beth-maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, including all the land of Naphtali, and he took the people as captives to Assyria."
+    }
+   ]
+  },
+  {
+   "id": "b2ki15_30",
+   "ref": {
+    "book": "2KI",
+    "ch": 15,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Hoshea son of Elah led a conspiracy against Pekah son of Remaliah. In the twentieth year of Jotham son of Uzziah, Hoshea attacked Pekah, killed him, and reigned in his place."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_01",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the seventeenth year of Pekah son of Remaliah, Ahaz son of Jotham became king of Judah."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_02",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Ahaz was twenty years old when he became king, and he reigned in Jerusalem sixteen years. And unlike David his father, he did not do what was right in the eyes of the LORD his God."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_05",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Rezin king of Aram and Pekah son of Remaliah king of Israel came up to wage war against Jerusalem. They besieged Ahaz but could not overcome him."
+    }
+   ]
+  },
+  {
+   "id": "b2ch28_08",
+   "ref": {
+    "book": "2CH",
+    "ch": 28,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the Israelites took 200,000 captives from their kinsmen—women, sons, and daughters. They also carried off a great deal of plunder and brought it to Samaria."
+    }
+   ]
+  },
+  {
+   "id": "b2ch28_09",
+   "ref": {
+    "book": "2CH",
+    "ch": 28,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But a prophet of the LORD named Oded was there, and he went out to meet the army that returned to Samaria."
+    },
+    {
+     "sp": "OD",
+     "text": "Look,"
+    },
+    {
+     "sp": "N",
+     "text": "he said to them,"
+    },
+    {
+     "sp": "OD",
+     "text": "because of His wrath against Judah, the LORD, the God of your fathers, has delivered them into your hand. But you have slaughtered them in a rage that reaches up to heaven."
+    }
+   ]
+  },
+  {
+   "id": "b2ch28_10",
+   "ref": {
+    "book": "2CH",
+    "ch": 28,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "OD",
+     "text": "And now you intend to reduce to slavery the men and women of Judah and Jerusalem. But are you not also guilty before the LORD your God?"
+    }
+   ]
+  },
+  {
+   "id": "b2ch28_11",
+   "ref": {
+    "book": "2CH",
+    "ch": 28,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "OD",
+     "text": "Now therefore, listen to me and return the captives you took from your kinsmen, for the fierce anger of the LORD is upon you."
+    }
+   ]
+  },
+  {
+   "id": "b2ch28_14",
+   "ref": {
+    "book": "2CH",
+    "ch": 28,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the armed men left the captives and the plunder before the leaders and all the assembly."
+    }
+   ]
+  },
+  {
+   "id": "b2ch28_15",
+   "ref": {
+    "book": "2CH",
+    "ch": 28,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the men who were designated by name arose, took charge of the captives, and provided from the plunder clothing for the naked. They clothed them, gave them sandals and food and drink, anointed their wounds, and put all the feeble on donkeys. So they brought them to Jericho, the City of Palms, to their brothers. Then they returned to Samaria."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_07",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Ahaz sent messengers to Tiglath-pileser king of Assyria, saying,"
+    },
+    {
+     "sp": "AH",
+     "text": "I am your servant and your son. Come up and save me from the hands of the kings of Aram and Israel, who are rising up against me."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_08",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Ahaz also took the silver and gold found in the house of the LORD and in the treasuries of the king’s palace, and he sent it as a gift to the king of Assyria."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_10",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then King Ahaz went to Damascus to meet Tiglath-pileser king of Assyria. On seeing the altar in Damascus, King Ahaz sent Uriah the priest a model of the altar and complete plans for its construction."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_11",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Uriah the priest built the altar according to all the instructions King Ahaz had sent from Damascus, and he completed it before King Ahaz had returned."
+    }
+   ]
+  },
+  {
+   "id": "b2ki16_20",
+   "ref": {
+    "book": "2KI",
+    "ch": 16,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Ahaz rested with his fathers and was buried with them in the City of David, and his son Hezekiah reigned in his place."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_01",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the twelfth year of the reign of Ahaz over Judah, Hoshea son of Elah became king of Israel, and he reigned in Samaria nine years."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_03",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Shalmaneser king of Assyria attacked him, and Hoshea became his vassal and paid him tribute."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_04",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the king of Assyria discovered that Hoshea had conspired to send envoys to King So of Egypt, and that he had not paid tribute to the king of Assyria as in previous years. Therefore the king of Assyria arrested Hoshea and put him in prison."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_05",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king of Assyria invaded the whole land, marched up to Samaria, and besieged it for three years."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_06",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the ninth year of Hoshea, the king of Assyria captured Samaria and carried away the Israelites to Assyria, where he settled them in Halah, in Gozan by the Habor River, and in the cities of the Medes."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_13",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Yet through all His prophets and seers, the LORD warned Israel and Judah, saying,"
+    },
+    {
+     "sp": "G",
+     "text": "Turn from your wicked ways and keep My commandments and statutes, according to the entire Law that I commanded your fathers and delivered to you through My servants the prophets."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_14",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But they would not listen, and they stiffened their necks like their fathers, who did not believe the LORD their God."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_18",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the LORD was very angry with Israel, and He removed them from His presence. Only the tribe of Judah remained,"
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_24",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king of Assyria brought people from Babylon, Cuthah, Avva, Hamath, and Sepharvaim and settled them in the towns of Samaria to replace the Israelites. They took possession of Samaria and lived in its towns."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_25",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now when the settlers first lived there, they did not worship the LORD, so He sent lions among them, which killed some of them."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_26",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they spoke to the king of Assyria, saying,"
+    },
+    {
+     "sp": "CO",
+     "text": "The peoples that you have removed and placed in the cities of Samaria do not know the requirements of the God of the land. Because of this, He has sent lions among them, which are indeed killing them off."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_27",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king of Assyria commanded:"
+    },
+    {
+     "sp": "KS",
+     "text": "Send back one of the priests you carried off from Samaria, and have him go back to live there and teach the requirements of the God of the land."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_28",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Thus one of the priests they had carried away came and lived in Bethel, and he began to teach them how they should worship the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b2ki17_41",
+   "ref": {
+    "book": "2KI",
+    "ch": 17,
+    "v": [
+     41,
+     41
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So these nations worshiped the LORD but also served their idols, and to this day their children and grandchildren continue to do as their fathers did."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-UZZIAH",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {UZZIAH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-AZARIAH-CHIEF-PRIEST",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {AZARIAH_P}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-AHAZ",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {AHAZ}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-TIGLATH-PILESER",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {TIGLATH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-HOSHEA-KING",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {HOSHEA}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-ODED",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ODED}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{JERU}, in clear morning light, seen from the hill opposite. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "A03b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {THRONEJ}: a boy of sixteen with short dark-brown hair, no beard and a plain gold circlet, in a moss-green robe that is a little too large for him, sits very upright on the seat; on each side two old, grey-bearded men in long wool robes. Exactly five people. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [
+    "UZZIAH",
+    "TEMPLE_P"
+   ],
+   "prompt": "{UZZIAH}, kneels with open hands and bowed head on the paved court before {TEMPLE_P}, small before the great house. {ONE}. {NOHALO}. Early light. Wide view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An old teacher with a long grey beard in a brown wool robe sits on a low stone bench and speaks with lifted hand to a young king of about twenty with short dark-brown hair, a short beard and a plain gold circlet, in a moss-green robe, who sits on the floor before him and listens. {TWO}. {NOHALO}. {HALLBG}. Medium view."
+  },
+  {
+   "id": "A09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Builders in short wool tunics set large squared blocks on top of a new, square, massive tower in a city wall of pale golden limestone; a wooden scaffold with ladders and ropes stands against it. Morning light. No arches, no cranes with wheels. Wide view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A square stone watchtower stands alone in a wide, dry, golden plain; at its foot shepherds with a great flock of sheep and cattle draw water from a round, deep cistern cut in the rock. Wide view."
+  },
+  {
+   "id": "A10b",
+   "tag": "T",
+   "refs": [
+    "UZZIAH"
+   ],
+   "prompt": "{UZZIAH}, stands on a green terrace in a vineyard and lets dark earth run through his fingers with a content face; behind him four farmers in short wool tunics hoe between the vines. Exactly five people. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On top of a square stone tower men in leather corselets draw back the thick cord of a big wooden device like a giant bow on a heavy timber frame, a bolt as long as a man laid on it; beside it a heap of round stones. No wheels, no metal springs. Wide sky. Medium view."
+  },
+  {
+   "id": "A15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A huge army of {JSOLD}, stands in straight rows on a wide plain, spears upright, dust and morning sun, seen from a hill. Very wide view."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "UZZIAH"
+   ],
+   "prompt": "Close view of {UZZIAH}, his chin lifted, looking down at us with proud, half-closed eyes and a cold, satisfied mouth. {ONE}. {HALLBG}. {NOHALO}."
+  },
+  {
+   "id": "A16b",
+   "tag": "T",
+   "refs": [
+    "UZZIAH",
+    "TEMPLE_P"
+   ],
+   "prompt": "Seen from behind: {UZZIAH}, strides alone up through the high open porch of {TEMPLE_P}, between the two bronze pillars toward the open golden doors, a small bronze censer on short chains in his right hand. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A17a",
+   "tag": "T",
+   "refs": [
+    "AZARIAH_P"
+   ],
+   "prompt": "{AZARIAH_P}, walks fast across {COURT}, his robe flying, and behind him comes a great crowd of {PRIESTS}, all with grave faces. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A18a",
+   "tag": "T",
+   "refs": [
+    "UZZIAH",
+    "AZARIAH_P"
+   ],
+   "prompt": "In {GOLDHALL}: {UZZIAH}, with a small smoking bronze censer in his hand stands on the right beside {INCALT}; {AZARIAH_P}, stands on the left and stretches out one arm to stop him, a row of {PRIESTS}, behind him. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A18b",
+   "tag": "T",
+   "refs": [
+    "AZARIAH_P"
+   ],
+   "prompt": "Close view of {AZARIAH_P}, speaking sternly and without fear, his black eyes fixed on someone before him. {ONE}. Behind him only a plain wall of softly shining gold, out of focus. {NOHALO}."
+  },
+  {
+   "id": "A19a",
+   "tag": "T",
+   "refs": [
+    "UZZIAH"
+   ],
+   "prompt": "Close view of {UZZIAH}, shouting in rage, his face dark red, one hand clenched round the short chains of a smoking bronze censer. {ONE}. Behind him only a plain wall of softly shining gold, out of focus. {NOHALO}."
+  },
+  {
+   "id": "A19b",
+   "tag": "T",
+   "refs": [
+    "UZZIAH"
+   ],
+   "prompt": "Close view of {UZZIAH}, frozen in horror, his mouth half open, his fingertips touching his own forehead, on which one large, pale, dull-white, scaly patch of skin spreads under the gold circlet. {ONE}. {NOBLOOD}. Behind him only a plain wall of softly shining gold, out of focus. {NOHALO}."
+  },
+  {
+   "id": "A20a",
+   "tag": "T",
+   "refs": [
+    "UZZIAH",
+    "TEMPLE_P"
+   ],
+   "prompt": "{UZZIAH}, seen from the side, hurries with bent head and one arm before his forehead out of the high porch of {TEMPLE_P}, down into the daylight; {PRIESTS}, press after him with outstretched arms without touching him. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A21a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a bare, plain stone room with one small, high, square window an old king with a full white beard sits alone on a wooden bench in a moss-green robe, a grey cloth wrapped round his forehead and hands, the light on his bowed head. {ONE}. {NOHALO}. No crown. Medium-wide view."
+  },
+  {
+   "id": "A21b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Seen from a small dark window: far off across the roofs of the city the temple stands in golden evening light; in the foreground, dark, the wrapped hand of an old man rests on the stone sill. No face is seen. {NOPEOPLE} in the city."
+  },
+  {
+   "id": "B13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SAMARIA}, under a heavy, dark evening sky with one strip of red light at the horizon. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "B13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {PALACE}: a dark-bearded man of about thirty-five in a brown robe sits hunched on the throne with a gold circlet that is too large for him, his hands clenched on his knees, looking anxiously toward the door. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "B14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At dusk {MENAHEM}, with a drawn bronze sword leads a band of {ISOLD}, up a steep road toward the city wall of Samaria. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "B14b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a plain gold circlet lies alone on a floor of pale stone slabs beside the overturned corner of a red cloth, in cold light from a door; the long shadow of a man with a sword falls across the floor. {NOPEOPLE}. {NOBLOOD}."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An endless column of {ASSY}, with horses and two-wheeled chariots comes down through a pass between bare hills toward us, dust and glittering spears. Very wide view."
+  },
+  {
+   "id": "B19b",
+   "tag": "T",
+   "refs": [
+    "TIGLATH"
+   ],
+   "prompt": "{MENAHEM}, kneels on one knee with bowed head before {TIGLATH}, who sits in front of a big striped war tent on a folding stool; between them stand open wooden chests full of rough lumps of silver. {TWO}. {NOHALO}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Rich men of Israel, bearded, in fine wool robes of blue, red and ochre, stand in a row before a low stone table and lay small bags and rough lumps of silver on a pair of hanging scales, with bitter faces; soldiers stand behind them. {NOWRITE}. {PALBG}. Medium view."
+  },
+  {
+   "id": "B20b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: an Assyrian army with loaded donkeys, small, moves away over the hills to the north in evening dust. Very wide view."
+  },
+  {
+   "id": "B22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A fresh tomb in a pale rock face, its low, square opening closed with a heavy square slab of stone; a young king of about thirty in a red robe and gold circlet stands before it with bowed head. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "B25a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night in a dark stone passage of a palace: about ten armed men in dark cloaks, bearded, creep forward along the wall in single file, one oil lamp in the hand of the first. {NOBLOOD}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B25b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {PALACE}, at night: a hard-faced, grey-bearded army officer in a leather corselet and a dark cloak lowers himself slowly onto the throne, his sword across his knees; the hall is empty. {ONE}. {NOBLOOD}. Low lamplight. Medium-wide view."
+  },
+  {
+   "id": "B29a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Green hills round a wide blue lake; on three hilltops small walled towns burn with tall columns of dark smoke; on the road below long, thin columns of soldiers. {NOBLOOD}. Seen from high above. Very wide view."
+  },
+  {
+   "id": "B29b",
+   "tag": "T",
+   "refs": [
+    "TIGLATH"
+   ],
+   "prompt": "{TIGLATH}, stands on a two-wheeled chariot drawn by two dark horses, a driver beside him, and looks over a conquered valley, unmoved. {TWO}. {NOHALO}. Smoke far behind. Medium view."
+  },
+  {
+   "id": "B29c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Families of {EXILES}, walk past us with bowed heads along a dusty road; beside them {ASSY}, with spears. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "B30a",
+   "tag": "T",
+   "refs": [
+    "HOSHEA"
+   ],
+   "prompt": "{HOSHEA}, a drawn sword lowered in his hand, stands in a half-open door in a dark hall and looks at something out of the picture, breathing hard. {ONE}. {NOBLOOD}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B30b",
+   "tag": "I",
+   "refs": [
+    "HOSHEA"
+   ],
+   "prompt": "In {PALACE}: {HOSHEA}, takes the bronze circlet with both hands from a stone table and sets it on his own head, his eyes wary. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C01a",
+   "tag": "T",
+   "refs": [
+    "AHAZ"
+   ],
+   "prompt": "In {THRONEJ}: {AHAZ}, lounges on the seat, one hand under his chin, his restless eyes looking aside. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C02a",
+   "tag": "T",
+   "refs": [
+    "AHAZ"
+   ],
+   "prompt": "Close view of {AHAZ}, his face half in shadow, an uncertain, sullen look. {ONE}. {HALLBG}. {NOHALO}."
+  },
+  {
+   "id": "C02b",
+   "tag": "T",
+   "refs": [
+    "AHAZ"
+   ],
+   "prompt": "{AHAZ}, seen from behind at dusk, stands before a smoking stone altar on a bare hilltop under one huge green oak; beside the altar {IDOLS}. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "C05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from the top of the city wall of Jerusalem: in the valley below lies a huge army camp of brown tents with hundreds of fires in the dusk; in the foreground from behind three {JSOLD}, look down. {THREE}. Wide view."
+  },
+  {
+   "id": "C05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two kings on horseback side by side before their armies look up at a strong city on a hill: on the left a broad king with a black beard in a yellow-and-brown striped robe, on the right a hard-faced, grey-bearded king in a leather corselet and a dark cloak. {NOHALO}. No stirrups. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "D08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long train of {CAPT}, walks past us with tied hands along a stony road, between {ISOLD}, on both sides; a mother carries her small daughter on her arm. {NOBLOOD}. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "D08b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from a hill: an endless line of captives and carts loaded with sacks and jars winds up toward {SAMARIA}. Late, hot light. Very wide view."
+  },
+  {
+   "id": "D09a",
+   "tag": "T",
+   "refs": [
+    "ODED"
+   ],
+   "prompt": "{ODED}, stands alone in the middle of the road with both arms spread wide and blocks the way of a whole army of {ISOLD}, that comes toward him; behind him the city gate, a plain square opening. {NOHALO}. Medium-wide view, seen from the side."
+  },
+  {
+   "id": "D09b",
+   "tag": "T",
+   "refs": [
+    "ODED"
+   ],
+   "prompt": "Close view of {ODED}, speaking with blazing eyes, one hand lifted. {ONE}. {HILLBG}. {NOHALO}."
+  },
+  {
+   "id": "D10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of two captive children of Judah, a girl of about seven and her small brother, in dusty wool tunics, who hold each other's hand and look up with wide, frightened eyes. {TWO}. Behind them, out of focus, the brown clothes of other people. {NOBLOOD}. {NOHALO}."
+  },
+  {
+   "id": "D10b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of an Israelite soldier of about thirty with a plain round bronze cap, who listens and lowers his eyes in shame. {ONE}. {HILLBG}. {NOHALO}."
+  },
+  {
+   "id": "D11a",
+   "tag": "T",
+   "refs": [
+    "ODED"
+   ],
+   "prompt": "{ODED}, stands beside the train of {CAPT}, lays one hand on the shoulder of an old captive man and points with the other hand back down the road, his face turned to the soldiers. {NOHALO}. {HILLBG}. Medium view."
+  },
+  {
+   "id": "D14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ISOLD}, lay their spears, sacks, jars and rolled cloth down on the ground in a big heap before a group of elders in long robes; the captives stand behind and cannot believe it. {NOBLOOD}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "D15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Men and women of Samaria kneel before the captives: one man puts sandals on the feet of an old man, a woman lays a clean cream wool cloak round the shoulders of a mother, another gives a child water from a clay cup. {NOBLOOD}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "D15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two hands of a bearded man, one holding a small clay flask, gently rub golden oil on the scraped forearm of an old man. {HANDS}: exactly three hands. {NOBLOOD}."
+  },
+  {
+   "id": "D15c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A caravan of donkeys with old people, children and tired women on their backs, each led by an Israelite man on foot, comes down out of bare hills toward a green oasis full of date palms in golden evening light. Wide view."
+  },
+  {
+   "id": "C07a",
+   "tag": "T",
+   "refs": [
+    "AHAZ"
+   ],
+   "prompt": "In {THRONEJ}: {AHAZ}, leans forward on the seat and speaks urgently to two kneeling messengers in travelling cloaks. {THREE}. {NOHALO}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C07b",
+   "tag": "T",
+   "refs": [
+    "TIGLATH"
+   ],
+   "prompt": "In a vast, high hall with plain, tawny mud-brick walls two messengers of Judah in cloaks of cream and brown lie with their foreheads on the floor before {TIGLATH}, who sits on a high-backed throne of dark wood. {THREE}. {NOHALO}. No arches, no statues, {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C08a",
+   "tag": "T",
+   "refs": [
+    "TEMPLE_P",
+    "AHAZ"
+   ],
+   "prompt": "Before {TEMPLE_P}, servants in short tunics carry golden bowls, golden lampstands and bags of silver out through the porch and load them on donkeys; {AHAZ}, stands by with folded arms and looks away. {NOHALO}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C10a",
+   "tag": "T",
+   "refs": [
+    "AHAZ",
+    "TIGLATH"
+   ],
+   "prompt": "On a paved square in Damascus: {AHAZ}, stands with bowed head and joined hands before {TIGLATH}, who looks over his head; {ASSY}, in rows behind the king of Assyria. {NOHALO}. No arches, no statues. Medium-wide view."
+  },
+  {
+   "id": "C10b",
+   "tag": "T",
+   "refs": [
+    "AHAZ"
+   ],
+   "prompt": "{AHAZ}, seen from behind, stands fascinated before {NEWALT}, a fire on its top, in a stone-paved square. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C10c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a man's hands with gold rings set a small clay model of a stepped altar with four pointed horns on a wooden table beside a rolled-up sheet of papyrus. {HANDS}: exactly two hands. {NOWRITE}."
+  },
+  {
+   "id": "C11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {COURT}: stonecutters in short tunics build {NEWALT}, half finished; {URIAHP}, stands beside them, compares a small clay model in his hands with it and nods. Behind them the front of the temple with its two bronze pillars. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: a funeral procession of {JUD}, dark against a pale evening sky, carries a bier wholly covered with a plum-purple cloth up a hill. {NOHALO}. Wide view."
+  },
+  {
+   "id": "C20b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {THRONEJ}: a serious, bright-eyed young man of twenty-five with short, curly black hair and a short black beard, in a plain cream linen robe with a blue sash and a gold circlet, stands beside the empty seat, one hand on its arm, in clear morning light. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E01a",
+   "tag": "T",
+   "refs": [
+    "HOSHEA"
+   ],
+   "prompt": "In {PALACE}: {HOSHEA}, sits on the throne, his hand on his sword, alone; the hall is half dark and dusty. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E03a",
+   "tag": "T",
+   "refs": [
+    "HOSHEA"
+   ],
+   "prompt": "{HOSHEA}, kneels in the dust before {SHALM}, who stands before a war chariot; behind Hoshea two servants set down a chest of silver. {FOUR}. {NOHALO}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "E04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night by a river among reeds: two hooded envoys in dark cloaks hand a small, sealed roll to an Egyptian official, a clean-shaven man with a short black wig, a white linen robe and a broad blue collar. {THREE}. {NOWRITE}. {NOHALO}. Dim moonlight. Medium view."
+  },
+  {
+   "id": "E04b",
+   "tag": "T",
+   "refs": [
+    "HOSHEA"
+   ],
+   "prompt": "In a dark prison cell of rough stone {HOSHEA}, without his circlet, sits on the bare floor, his wrists bound with rope, one thin beam of light on his face. {ONE}. {NOBLOOD}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SAMARIA}, wholly ringed by the tents, earth ramps and fires of an immense Assyrian army camp, seen from a hill under a dark, yellow sky. Very wide view."
+  },
+  {
+   "id": "E05b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "On the wall of the besieged city a starved Israelite mother in a grey-blue dress holds her small son close and looks out through a gap between the stones; an empty clay bowl stands beside her. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The great gate of Samaria lies broken, a plain square opening full of smoke; {ASSY}, stream in, seen from behind. {NOBLOOD}. No bodies. Wide view."
+  },
+  {
+   "id": "E06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from high above: a road through a wide, dry land, and on it an endless, thin line of thousands of tiny people that goes toward the horizon; behind, small, a city smokes on its hill. Very wide view."
+  },
+  {
+   "id": "E06c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EXILES}, camp at evening on the bank of a wide, strange, slow river between reeds; an old man sits with his face toward the setting sun and weeps, a girl leans against his knee. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three prophets, bearded men of different ages in rough mantles of brown, grey and sand colour, stand on the steps of a city gate and call out to a passing crowd of {HEBREWS}, with outstretched hands; most walk on without looking. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of an old scroll of light-brown leather held open by two wrinkled hands; the surface of the leather is blank and worn, warm light falls on it. {HANDS}: exactly two hands. {NOWRITE}."
+  },
+  {
+   "id": "E14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: a crowd of {HEBREWS}, kneels on a hilltop before {CALF}, smoke of incense drifts over their heads; at the edge one old prophet in a grey mantle turns away and covers his face. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Abandoned: an empty street of small, flat-roofed fieldstone houses in the hills of Israel, doors open, a broken jar, a child's small sandal in the dust, dry leaves in the wind, grey light. {EMPTY}. Wide view."
+  },
+  {
+   "id": "E24a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SETTL}, with ox carts, goats and bundles come up a road into the hills of Samaria and look about them curiously. {NOHALO}. No covered wagons. Medium-wide view."
+  },
+  {
+   "id": "E25a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At dusk two lions, a male with a dark mane and a female, stand on a rocky ridge above a small village with a few lights and look down. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "E25b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "At night {SETTL}, about five, stand close together with burning torches before their stone houses and stare into the dark, frightened. {NOBLOOD}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E26a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a high hall with plain, tawny mud-brick walls two {ASSYC}, bow before {SHALM}, on a high-backed throne of dark wood and speak anxiously. {THREE}. {NOHALO}. No arches, no statues, {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "E27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of {SHALM}, giving an order with one lifted hand, his eyes cold and bored. {ONE}. Plain, tawny wall behind, out of focus. {NOHALO}."
+  },
+  {
+   "id": "E28a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An old Israelite priest with a white beard, in a plain cream linen robe, sits on a stone under a big oak and teaches a circle of {SETTL}, men, women and children who sit on the ground before him, one hand lifted toward the sky. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E41a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A settler family of father, mother and small son: the father bows with open hands toward the evening sky, and right beside him on a stone shelf by the door of the house stand {IDOLS}, with a small burning lamp before them; the boy looks from one to the other. {THREE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E41b",
+   "tag": "D",
+   "refs": [],
+   "prompt": "{EMPTY}. The hills of Israel in the last light, ruined terraces, one dead tree, and above them a wide, dark sky with a single narrow band of gold at the horizon. Very wide view."
+  }
+ ],
+ "clips": [],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Fall of Israel",
+ "card_notes": [
+  "Every spoken word is Scripture: from 2 Kings 15 to 17 and 2 Chronicles 26 and 28.",
+  "Verses are selected.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: 2 Chronicles 26:3-5, 9-10, 15-21; 2 Kings 15:13-14, 19-20, 22, 25, 29-30; 16:1-2, 5; 2 Chronicles 28:8-11, 14-15; 2 Kings 16:7-8, 10-11, 20; 17:1, 3-6, 13-14, 18, 24-28, 41; one beat per verse, every verse whole, cut from the BSB by program. A condensed tier 2 unit (paintings, no clips).",
+  "LEFT OUT: the closing formulas of the reigns; Zechariah son of Jeroboam (2 Kings 15:8-12), Menahem's cruelty at Tiphsah (15:16), Pekah's accession (15:27-28), Jotham (15:32-38, 2 Chronicles 27), the child sacrifice of Ahaz (16:3, 2 Chronicles 28:3) and his other sins (16:4, 12-18), the battle numbers (2 Chronicles 28:5-7), the leaders' speech (28:12-13), most of the long verdict on Israel (17:7-12, 15-17, 19-23) and the idols of the settlers (17:29-40). 2 Kings 17:41 sums them up.",
+  "Uzziah and Azariah are the same king; the story of his pride is taken from Chronicles, so that he has one name here. Azariah in 26:17-20 is the chief priest.",
+  "Speakers: N narrator, AZ Azariah the chief priest and the priests, AH the message of Ahaz, OD Oded, G the LORD, CO those who spoke to the king of Assyria, KS the king of Assyria.",
+  "Still ids: A = 2 Chronicles 26, B = 2 Kings 15, C = 2 Kings 16, D = 2 Chronicles 28, E = 2 Kings 17, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
+  "New sheets: REF-UZZIAH, REF-AZARIAH-CHIEF-PRIEST, REF-AHAZ, REF-TIGLATH-PILESER, REF-HOSHEA-KING, REF-ODED (faces and ages are I). Menahem, Shalmaneser, Uriah and Pekah are described in words. 15:19: Pul is painted as Tiglath-pileser; 1 Chronicles 5:26 joins the two names. The king of Assyria of 17:24-27 is not named; he is painted like Shalmaneser of 17:3.",
+  "No killing and no dead are shown. 26:19: the leprosy is one pale patch on the forehead. 26:15 the devices are D in their form. 28:15 'clothing for the naked': the captives are painted in torn clothes. No writing is shown.",
+  "Shots are laid with autoshots.py (paintings mode: no view over 6 seconds)."
+ ]
+}
