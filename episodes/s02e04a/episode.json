@@ -6,17 +6,11 @@
  "takes": 3,
  "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. The age of the patriarchs in the ancient Near East, about four thousand years ago: people dressed in simple garments of wool or linen, undyed or dyed in earth colours, tools of wood, stone and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no borders, no watermark, no modern objects.",
  "characters": {
-  "JACOB_M": {
+  "JACOB_G": {
    "name": "Jacob",
-   "ref": "refs/REF-JACOB-MID.jpg",
-   "voice": "am_michael",
-   "desc": "Jacob in middle age, a lean, sinewy man who looks about forty-five, of medium height, with warm brown skin weathered by years in the open, smooth hairless forearms, a narrow, thoughtful face with keen dark eyes under straight black eyebrows and fine lines at the corners of his eyes, neat wavy dark-brown hair to the nape of his neck with grey at the temples, and a short, full dark-brown beard with a little grey at the chin, wearing a calf-length long-sleeved tunic of sand-yellow wool with a narrow dark-blue woven belt, and simple leather sandals"
-  },
-  "JACOB_E": {
-   "name": "Jacob",
-   "ref": "refs/REF-JACOB-ELDER.jpg",
+   "ref": "refs/REF-JACOB-GREY.jpg",
    "voice": "am_michael -1",
-   "desc": "Jacob in old age, a lean, sinewy old man who looks about seventy, of medium height, a little stooped, with warm brown, deeply lined skin, a narrow, thoughtful face with keen dark eyes under straight grey eyebrows, neat wavy iron-grey hair to the nape of his neck and a full iron-grey beard of medium length, wearing an ankle-length long-sleeved tunic of sand-yellow wool with a narrow dark-blue woven belt, a plain dark-grey wool mantle round his shoulders, and simple leather sandals"
+   "desc": "Jacob, a lean, sinewy man who looks about sixty, of medium height, with warm brown skin lined and weathered by years in the open, smooth hairless forearms, a narrow, thoughtful face with keen dark eyes under straight dark-grey eyebrows, neat wavy iron-grey hair to the nape of his neck and a short, full iron-grey beard, wearing a calf-length long-sleeved tunic of sand-yellow wool with a narrow dark-blue woven belt, and simple leather sandals"
   },
   "JOSEPH": {
    "name": "Joseph",
@@ -30,23 +24,23 @@
    "voice": "am_adam 1",
    "desc": "Joseph, a handsome, well-built youth of seventeen with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing over his plain tunic an ankle-length long-sleeved robe woven in broad upright stripes of many colours, crimson, saffron-yellow, deep blue, green and purple-brown, with a crimson cloth belt, and simple leather sandals"
   },
-  "REUBEN": {
+  "REUBEN_M": {
    "name": "Reuben",
    "ref": "refs/REF-REUBEN.jpg",
    "voice": "am_onyx",
-   "desc": "Reuben, the eldest brother, a tall, broad-shouldered, heavily built man of about twenty-five with warm brown skin, a broad, open face with worried dark eyes, thick curly dark-brown hair and a full curly dark-brown beard, wearing a knee-length short-sleeved tunic of grey-blue wool with a wide brown leather belt, a sheepskin vest with the wool inside, and leather sandals"
+   "desc": "Reuben, the firstborn, a tall, broad-shouldered man of about twenty-five with warm brown skin, an open oval face with large restless dark eyes, thick curly dark-brown hair that covers his ears and a short curly dark-brown beard, wearing a knee-length short-sleeved tunic of slate-blue wool with a brown leather belt, and leather sandals"
   },
   "JUDAH": {
    "name": "Judah",
    "ref": "refs/REF-JUDAH.jpg",
    "voice": "am_fenrir",
-   "desc": "Judah, a strong, compact man of about twenty-two with warm brown skin, a square face with a firm jaw, a slightly hooked nose and direct dark eyes under thick straight black eyebrows, straight black hair cut at the jaw and a short dense black beard, wearing a knee-length short-sleeved tunic of dark wine-red wool with a border of cream at the hem, a black leather belt, and leather sandals"
+   "desc": "Judah, a strong, square-shouldered man of about twenty-two with warm brown skin, a broad open face with steady dark eyes, wavy dark-brown hair and a short full dark-brown beard, in a knee-length tunic of ochre-brown wool with a black leather belt, and leather sandals"
   },
   "JUDAH_M": {
    "name": "Judah",
    "ref": "refs/REF-JUDAH-MID.jpg",
    "voice": "am_fenrir -1",
-   "desc": "Judah in middle age, a strong, thickset man who looks about forty-five, with warm brown weathered skin, a square face with a firm jaw, a slightly hooked nose and direct dark eyes under thick straight black eyebrows, straight black hair cut at the jaw with grey at the temples, and a full dense black beard streaked with grey, wearing an ankle-length long-sleeved tunic of dark wine-red wool with a border of cream at the hem, a black leather belt, a mantle of brown wool with cream stripes over his left shoulder, and leather sandals"
+   "desc": "Judah in middle age, a strong, square-shouldered, thickset man who looks about forty-five, with warm brown weathered skin, a broad open face with steady dark eyes and lines at the brow, wavy dark-brown hair with grey at the temples and a full dark-brown beard streaked with grey, wearing an ankle-length long-sleeved tunic of ochre-brown wool with a black leather belt, a mantle of dark-brown wool with cream stripes over his left shoulder, and leather sandals"
   },
   "TAMAR": {
    "name": "Tamar",
@@ -1499,27 +1493,11 @@
  ],
  "stills": [
   {
-   "id": "REF-JACOB-ELDER",
-   "verses": "ref",
-   "tag": "REF",
-   "refs": [
-    "JACOB_M"
-   ],
-   "prompt": "Character reference sheet of {JACOB_E}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands. {SHEETBG}. He is the same man as in the attached portrait more than twenty years later, with the same narrow face, keen eyes and build, but clearly old: his hair and beard are now iron-grey and longer, and his face is deeply lined."
-  },
-  {
    "id": "REF-JOSEPH-YOUTH",
    "verses": "ref",
    "tag": "REF",
    "refs": [],
    "prompt": "Character reference sheet of {JOSEPH}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands. {SHEETBG}. He is seventeen, with a completely smooth, beardless chin."
-  },
-  {
-   "id": "REF-REUBEN",
-   "verses": "ref",
-   "tag": "REF",
-   "refs": [],
-   "prompt": "Character reference sheet of {REUBEN}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands. {SHEETBG}. The skin is the same warm brown in both views."
   },
   {
    "id": "REF-JUDAH",
@@ -1558,16 +1536,16 @@
    "refs": [
     "JUDAH"
    ],
-   "prompt": "Character reference sheet of {JUDAH_M}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands. {SHEETBG}. He is the same man as in the attached portrait about twenty years later, with the same square face, hooked nose and thick straight eyebrows: he is heavier, there is grey at his temples and in his beard, and his face is more lined."
+   "prompt": "Character reference sheet of {JUDAH_M}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands. {SHEETBG}. He is the same man as in the attached portrait about twenty years later, with the same broad open face, steady eyes and wavy hair: he is heavier, there is grey at his temples and in his beard, and his face is more lined."
   },
   {
    "id": "A01a",
    "verses": "37:1",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, stands in front of {CAMP}, one hand resting on a tent pole, looking out over the valley in early morning light. {ONE}. No walls, no buildings. Wide view."
+   "prompt": "{JACOB_G}, stands in front of {CAMP}, one hand resting on a tent pole, looking out over the valley in early morning light. {ONE}. No walls, no buildings. Wide view."
   },
   {
    "id": "A02a",
@@ -1593,19 +1571,19 @@
    "tag": "T",
    "refs": [
     "JOSEPH",
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JOSEPH}, stands on the left speaking earnestly to {JACOB_E}, who sits on a cushion on the right at the door of a tent and listens with a troubled frown. {TWO}. {CAMPBG}. Medium view."
+   "prompt": "{JOSEPH}, stands on the left speaking earnestly to {JACOB_G}, who sits on a cushion on the right at the door of a tent and listens with a troubled frown. {TWO}. {CAMPBG}. Medium view."
   },
   {
    "id": "A03a",
    "verses": "37:3",
    "tag": "T",
    "refs": [
-    "JACOB_E",
+    "JACOB_G",
     "JOSEPH"
    ],
-   "prompt": "{JACOB_E}, lays both hands on the shoulders of {JOSEPH}, and looks into his face with a proud, tender smile. {TWO}. {CAMPBG}. Close view."
+   "prompt": "{JACOB_G}, lays both hands on the shoulders of {JOSEPH}, and looks into his face with a proud, tender smile. {TWO}. {CAMPBG}. Close view."
   },
   {
    "id": "A03b",
@@ -1619,10 +1597,10 @@
    "verses": "37:3",
    "tag": "T",
    "refs": [
-    "JACOB_E",
+    "JACOB_G",
     "JOSEPH_R"
    ],
-   "prompt": "{JACOB_E}, settles the collar of the new striped robe on the shoulders of {JOSEPH_R}, who holds out his arms and looks down at the bright sleeves in delight. {TWO}. {INTENT}. Medium view."
+   "prompt": "{JACOB_G}, settles the collar of the new striped robe on the shoulders of {JOSEPH_R}, who holds out his arms and looks down at the bright sleeves in delight. {TWO}. {INTENT}. Medium view."
   },
   {
    "id": "A04a",
@@ -1630,9 +1608,9 @@
    "tag": "T",
    "refs": [
     "JOSEPH_R",
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "In front of the tents of a camp {JACOB_E}, stands with his arm round {JOSEPH_R}; in the near foreground on the right three {BROS}, seen from the side, stare at the two with cold, bitter faces. Exactly five people in the picture. {ONLYR}. Medium view."
+   "prompt": "In front of the tents of a camp {JACOB_G}, stands with his arm round {JOSEPH_R}; in the near foreground on the right three {BROS}, seen from the side, stare at the two with cold, bitter faces. Exactly five people in the picture. {ONLYR}. Medium view."
   },
   {
    "id": "A04b",
@@ -1739,19 +1717,19 @@
    "verses": "37:10",
    "tag": "T",
    "refs": [
-    "JACOB_E",
+    "JACOB_G",
     "JOSEPH_R"
    ],
-   "prompt": "{JACOB_E}, sitting upright on cushions, lifts one hand sternly as he rebukes {JOSEPH_R}, who stands before him with lowered eyes. {TWO}. {INTENT}. Medium view."
+   "prompt": "{JACOB_G}, sitting upright on cushions, lifts one hand sternly as he rebukes {JOSEPH_R}, who stands before him with lowered eyes. {TWO}. {INTENT}. Medium view."
   },
   {
    "id": "A10b",
    "verses": "37:10",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "Close view of the face of {JACOB_E}, astonished and displeased, speaking, his grey eyebrows raised. Head and shoulders only. {ONE}. {CAMPBG}."
+   "prompt": "Close view of the face of {JACOB_G}, astonished and displeased, speaking, his grey eyebrows raised. Head and shoulders only. {ONE}. {CAMPBG}."
   },
   {
    "id": "A10c",
@@ -1774,9 +1752,9 @@
    "verses": "37:11",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, sits alone at night beside one small clay oil lamp, stroking his beard, deep in thought. {ONE}. {CAMPBG}. Medium close view."
+   "prompt": "{JACOB_G}, sits alone at night beside one small clay oil lamp, stroking his beard, deep in thought. {ONE}. {CAMPBG}. Medium close view."
   },
   {
    "id": "A12a",
@@ -1790,10 +1768,10 @@
    "verses": "37:13",
    "tag": "T",
    "refs": [
-    "JACOB_E",
+    "JACOB_G",
     "JOSEPH_R"
    ],
-   "prompt": "{JACOB_E}, points into the distance with his outstretched arm, his other hand on the shoulder of {JOSEPH_R}, who follows the gesture with his eyes. {TWO}. {OPEN}. Medium view."
+   "prompt": "{JACOB_G}, points into the distance with his outstretched arm, his other hand on the shoulder of {JOSEPH_R}, who follows the gesture with his eyes. {TWO}. {OPEN}. Medium view."
   },
   {
    "id": "A13b",
@@ -1809,10 +1787,10 @@
    "verses": "37:14",
    "tag": "T",
    "refs": [
-    "JACOB_E",
+    "JACOB_G",
     "JOSEPH_R"
    ],
-   "prompt": "{JACOB_E}, embraces {JOSEPH_R}, holding him close, his cheek against the youth's curly hair and his eyes closed. {TWO}. {CAMPBG}. Close view."
+   "prompt": "{JACOB_G}, embraces {JOSEPH_R}, holding him close, his cheek against the youth's curly hair and his eyes closed. {TWO}. {CAMPBG}. Close view."
   },
   {
    "id": "A14b",
@@ -1828,9 +1806,9 @@
    "verses": "37:14",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, stands leaning on a wooden staff in front of a black goat-hair tent, shading his eyes with one hand and looking after someone far away. {ONE}. Medium view."
+   "prompt": "{JACOB_G}, stands leaning on a wooden staff in front of a black goat-hair tent, shading his eyes with one hand and looking after someone far away. {ONE}. Medium view."
   },
   {
    "id": "A14d",
@@ -1935,45 +1913,45 @@
    "verses": "37:21",
    "tag": "T",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "{REUBEN}, steps between two of the {BROS}, holding both his arms out to stop them, his face alarmed. Exactly three men in the picture. No weapons. {OPEN}. Medium view."
+   "prompt": "{REUBEN_M}, steps between two of the {BROS}, holding both his arms out to stop them, his face alarmed. Exactly three men in the picture. No weapons. {OPEN}. Medium view."
   },
   {
    "id": "A21b",
    "verses": "37:21",
    "tag": "T",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "Close view of the face of {REUBEN}, pleading in a low, urgent voice. Head and shoulders only. {ONE}. {OPEN}."
+   "prompt": "Close view of the face of {REUBEN_M}, pleading in a low, urgent voice. Head and shoulders only. {ONE}. {OPEN}."
   },
   {
    "id": "A22a",
    "verses": "37:22",
    "tag": "T",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "{REUBEN}, stands beside {PITMOUTH}, pointing down into it with one hand and holding up the other hand flat in warning. {ONE}. {OPEN}. Medium view."
+   "prompt": "{REUBEN_M}, stands beside {PITMOUTH}, pointing down into it with one hand and holding up the other hand flat in warning. {ONE}. {OPEN}. Medium view."
   },
   {
    "id": "A22b",
    "verses": "37:22",
    "tag": "T",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "Close view of the face of {REUBEN}, turned aside from the others, his eyes worried and secretive, his brow damp. Head and shoulders only. {ONE}. {OPEN}."
+   "prompt": "Close view of the face of {REUBEN_M}, turned aside from the others, his eyes worried and secretive, his brow damp. Head and shoulders only. {ONE}. {OPEN}."
   },
   {
    "id": "A22c",
    "verses": "37:22",
    "tag": "I",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "{REUBEN}, stands apart from a group of three seated {BROS}, looking away over the plain and thinking. Exactly four men in the picture. {OPEN}. Wide view."
+   "prompt": "{REUBEN_M}, stands apart from a group of three seated {BROS}, looking away over the plain and thinking. Exactly four men in the picture. {OPEN}. Wide view."
   },
   {
    "id": "A23a",
@@ -2131,27 +2109,27 @@
    "verses": "37:29",
    "tag": "T",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "{REUBEN}, kneels at the edge of {PITMOUTH}, bending over it and staring down into it in horror. {ONE}. {OPEN}. Medium view."
+   "prompt": "{REUBEN_M}, kneels at the edge of {PITMOUTH}, bending over it and staring down into it in horror. {ONE}. {OPEN}. Medium view."
   },
   {
    "id": "A29b",
    "verses": "37:29",
    "tag": "T",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "{REUBEN}, stands with his head thrown back in anguish, both hands gripping the neck of his grey-blue tunic, which he has torn open a hand's breadth at the collar. {ONE}. {OPEN}. Medium close view."
+   "prompt": "{REUBEN_M}, stands with his head thrown back in anguish, both hands gripping the neck of his slate-blue tunic, which he has torn open a hand's breadth at the collar. {ONE}. {OPEN}. Medium close view."
   },
   {
    "id": "A30a",
    "verses": "37:30",
    "tag": "T",
    "refs": [
-    "REUBEN"
+    "REUBEN_M"
    ],
-   "prompt": "{REUBEN}, his collar torn, holds out both empty hands in despair to three {BROS}, who sit on the ground and avoid his eyes. Exactly four men in the picture. {OPEN}. Medium view."
+   "prompt": "{REUBEN_M}, his collar torn, holds out both empty hands in despair to three {BROS}, who sit on the ground and avoid his eyes. Exactly four men in the picture. {OPEN}. Medium view."
   },
   {
    "id": "A31a",
@@ -2172,9 +2150,9 @@
    "verses": "37:32",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "Two of the {BROS}, stand with lowered eyes and hold out {STAINED}, toward {JACOB_E}, who has risen from his cushions. Exactly three men in the picture. {INTENT}. Medium view."
+   "prompt": "Two of the {BROS}, stand with lowered eyes and hold out {STAINED}, toward {JACOB_G}, who has risen from his cushions. Exactly three men in the picture. {INTENT}. Medium view."
   },
   {
    "id": "A32b",
@@ -2188,18 +2166,18 @@
    "verses": "37:33",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, holds {STAINED}, close before his eyes in both hands, his face breaking with horror. {ONE}. {CAMPBG}. Close view."
+   "prompt": "{JACOB_G}, holds {STAINED}, close before his eyes in both hands, his face breaking with horror. {ONE}. {CAMPBG}. Close view."
   },
   {
    "id": "A33b",
    "verses": "37:33",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, has sunk to his knees on the rug, pressing {STAINED}, to his chest, his head bowed over it. {ONE}. {INTENT}. Medium view."
+   "prompt": "{JACOB_G}, has sunk to his knees on the rug, pressing {STAINED}, to his chest, his head bowed over it. {ONE}. {INTENT}. Medium view."
   },
   {
    "id": "A34a",
@@ -2213,36 +2191,36 @@
    "verses": "37:34",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, now wearing a rough strip of dark-brown sackcloth wrapped round his waist over his torn sand-yellow tunic, sits on the bare ground with ashes on his grey hair, staring at nothing. {ONE}. {CAMPBG}. Medium view."
+   "prompt": "{JACOB_G}, now wearing a rough strip of dark-brown sackcloth wrapped round his waist over his torn sand-yellow tunic, sits on the bare ground with ashes on his grey hair, staring at nothing. {ONE}. {CAMPBG}. Medium view."
   },
   {
    "id": "A35a",
    "verses": "37:35",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, sits on the ground and turns his face away with one hand raised in refusal, while two young women in plain wool dresses and head scarves kneel beside him and two of the {BROS}, stand behind them with bowed heads. Exactly five people in the picture. {INTENT}. Medium view."
+   "prompt": "{JACOB_G}, sits on the ground and turns his face away with one hand raised in refusal, while two young women in plain wool dresses and head scarves kneel beside him and two of the {BROS}, stand behind them with bowed heads. Exactly five people in the picture. {INTENT}. Medium view."
   },
   {
    "id": "A35b",
    "verses": "37:35",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "Close view of the face of {JACOB_E}, grief-stricken, his eyes red and wet, speaking softly. Head and shoulders only. {ONE}. {CAMPBG}."
+   "prompt": "Close view of the face of {JACOB_G}, grief-stricken, his eyes red and wet, speaking softly. Head and shoulders only. {ONE}. {CAMPBG}."
   },
   {
    "id": "A35c",
    "verses": "37:35",
    "tag": "T",
    "refs": [
-    "JACOB_E"
+    "JACOB_G"
    ],
-   "prompt": "{JACOB_E}, small and alone, sits on the ground outside a black tent at dusk with his face in his hands, a folded striped robe on his knees. {ONE}. Wide view."
+   "prompt": "{JACOB_G}, small and alone, sits on the ground outside a black tent at dusk with his face in his hands, a folded striped robe on his knees. {ONE}. Wide view."
   },
   {
    "id": "A36a",
@@ -3040,7 +3018,7 @@
    "id": "V-A21a",
    "from": "A21a",
    "duration": 6,
-   "prompt": "Animate this painting. The big man in grey-blue holds out his arms and speaks urgently; the two others stop where they are. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The big man in slate-blue holds out his arms and speaks urgently; the two others stop where they are. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A21b",
@@ -3124,7 +3102,7 @@
    "id": "V-A26a",
    "from": "A26a",
    "duration": 6,
-   "prompt": "Animate this painting. The man in wine-red speaks quietly and turns his open palm; the two others listen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The man in ochre-brown speaks quietly and turns his open palm; the two others listen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A26b",
@@ -3160,7 +3138,7 @@
    "id": "V-A28c",
    "from": "A28c",
    "duration": 6,
-   "prompt": "Animate this painting. The trader lets go of the bag and the man in wine-red holds it at the end; the tied youth looks at him without moving. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The trader lets go of the bag and the man in ochre-brown holds it at the end; the tied youth looks at him without moving. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A28d",
@@ -3648,7 +3626,7 @@
  "notes": [
   "Text: Genesis 37:1-36 and 38:1-30 in full, no verses skipped or abridged (66 verses, one beat per verse). Speakers: N narrator, J Jacob/Israel, O Joseph, B Joseph's brothers (one voice), U Reuben, D Judah, M the man at Shechem and the men of Enaim, T Tamar, H Hirah, W the reports of 38:13 and 38:24, F the midwife. Words quoted inside a speech stay in the speaker's voice. All voices are defaults that can be changed in 'voices'. Every verse was read in the local BSB snapshot; no slips found.",
   "Still tags: T = from the text, I = inferred, D = dramatized, REF = character reference sheet (not used in the film, no clip). A = chapter 37, B = chapter 38, then the verse number and a letter; clips are V-<still id>.",
-  "New sheets: JACOB_E (refs/REF-JACOB-ELDER.jpg, from REF-JACOB-MID), JOSEPH (REF-JOSEPH-YOUTH, seventeen by 37:2, in a plain tunic, after the robe is taken) and JOSEPH_R (REF-JOSEPH-ROBE, the same youth in the robe), REUBEN, JUDAH, JUDAH_M (REF-JUDAH-MID, from 38:6 on), TAMAR, HIRAH. All looks and ages except Joseph's are I. The other brothers have no sheets (block BROS) and are never shown as a counted eleven or ten; pictures show some of them, which says nothing about who was absent.",
+  "New sheets: JOSEPH (REF-JOSEPH-YOUTH, seventeen by 37:2, in a plain tunic, after the robe is taken) and JOSEPH_R (REF-JOSEPH-ROBE, the same youth in the robe), JUDAH (from the description block of s02e03f), JUDAH_M (REF-JUDAH-MID, from 38:6 on), TAMAR, HIRAH. Reused from s02e03f word for word: JACOB_G (REF-JACOB-GREY) and REUBEN_M (REF-REUBEN). All looks and ages except Joseph's are I. The other brothers have no sheets (block BROS) and are never shown as a counted eleven or ten; pictures show some of them, which says nothing about who was absent.",
   "37:3: the robe follows the BSB main text, 'a robe of many colors' (the Hebrew is uncertain; 'long-sleeved robe' is another reading): it is painted both long-sleeved and striped in many colours (block ROBE).",
   "37:7, 37:9: the dreams are painted as dreams (block VISION). The sheaves of 37:7 are not counted; the stars of 37:9 are exactly eleven. 37:10 'your mother': Rachel's death is told in 35:19; who is meant is not resolved and no mother is pictured.",
   "37:25-28, 37:36: the text calls the traders Ishmaelites and Midianites; one caravan is painted (block TRADERS) and the relation of the two names is not resolved. 37:28 follows the BSB, 'his brothers pulled Joseph out of the pit'. The twenty shekels are weighed silver, never coins, and are not counted on screen.",
