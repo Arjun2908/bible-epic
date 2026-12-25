@@ -110,12 +110,12 @@ P('E24a', "{EMPTY}. In the first light a wide land with mountains, forests and r
 P('E28a', "On the hill of {RUINJ}, workmen lay a huge, squared, pale foundation stone in its place with ropes and wooden levers, and old men look on with lifted hands. {NOWRITE}. Wide view.")
 # ===== F: Isaiah 45, Cyrus
 P('F01a', "{CYRUS}, sits upright on a dark horse on a hill and looks toward {BABYLON}, far below on the plain, his army only a dark mass behind him. {NOHALO}. Wide view.")
-P('F01b', "Two enormous, bronze-covered city gates stand wide open at night, nobody guarding them, moonlight falling through onto the empty street. {NOPEOPLE}. {NOWRITE}. Medium-wide view.")
+P('F01b', "Two enormous city gate leaves, each covered with smooth, plain sheets of dull bronze with only narrow horizontal bands, no panels and no crossed bars, stand wide open at night, nobody guarding them, moonlight falling through onto the empty street. {NOPEOPLE}. {NOWRITE}. Medium-wide view.")
 P('F01c', "Close view of {CYRUS}, thoughtful, as if he sensed something he does not know. {ONE}. {NOHALO}. Behind him only a dusky sky.", 'I')
 P('F04a', "On a dusty road before {BABYLON}, {CYRUS}, stands and holds out one open hand toward the west, and a group of {EXILES}, looks at him in disbelief. {NOHALO}. Medium-wide view.", 'I')
 P('F22a', "People of many nations, dark-skinned and light-skinned men and women in the simple robes of many lands, kneel and stand side by side on a wide plain, their faces turned to a wide, golden light on the left. {FORMLESS}. {NOHALO}. Wide view.")
 # ===== G: Isaiah 46
-P('G03a', "A young mother in a dull-blue dress and head scarf holds her newborn child, wrapped in cream cloth, close to her cheek. Exactly two, the mother and the child. {NOHALO}. {SHOPBG}. Close view.")
+P('G03a', "A mother of about thirty with sun-browned skin in an ochre-brown dress and a striped brown head scarf holds her newborn child, wrapped in cream cloth, close to her cheek. Exactly two, the mother and the child. {NOHALO}. {SHOPBG}. Close view.")
 P('G04a', "A strong young man of about thirty carries his very old, white-haired father on his back along a hill path; the old man rests his cheek trustingly on his son's shoulder. {TWO}. {NOHALO}. Golden evening light. Medium view.", 'I')
 P('G04b', "Close view of a very old woman with snow-white hair and a deeply wrinkled face, her eyes closed, quite at peace in warm light. {ONE}. {NOHALO}. {SHOPBG}.", 'I')
 P('G09a', "{ISAIAH}, stands on the flat roof in full morning light, his arms spread, small before an immense, bright sky. {ONE}. {NOHALO}. Wide view.")
