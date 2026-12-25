@@ -1271,10 +1271,8 @@
   {
    "id": "A07b",
    "tag": "T",
-   "refs": [
-    "INVALID"
-   ],
-   "prompt": "{MEMORY}. On the broad steps of a stone pool a crowd of sick people press down toward the dark water, seen from behind; far back, alone on the floor in the foreground, {INVALID}, drags himself forward on his elbows on {MAT}, and reaches out one hand, too late. Medium wide view."
+   "refs": [],
+   "prompt": "Seen from behind and a little above: a thin, bald old man in a shabby rust-red tunic lies on his belly on {MAT}, in the foreground with his back and the soles of his bare feet toward us, and stretches one arm forward toward the dark water of a stone pool in front of him. Between him and the water other people, also seen from behind, are already going down the broad stone steps into the pool. We see only backs and no face. Soft, dim, amber light. Medium wide view."
   },
   {
    "id": "A08a",
@@ -1534,7 +1532,7 @@
    "id": "B37b",
    "tag": "I",
    "refs": [],
-   "prompt": "{IMAGINED}. A plain wooden door of a stone house stands wide open in warm daylight, and a long line of people of every age comes up the path toward it. Wide view."
+   "prompt": "Seen from inside a stone house through its wide open door: outside, in warm golden daylight, a long line of people of every age, men, women, old people and children in plain wool clothes, comes up the path toward the door and toward us; we see their hopeful faces. The dark door frame stands on both sides of the picture. {NOHALO}. Wide view."
   },
   {
    "id": "B38a",
@@ -1718,11 +1716,10 @@
    "tag": "T",
    "refs": [
     "JESUS",
-    "PETER",
     "JOHN_Z",
     "JAMES_Z"
    ],
-   "prompt": "{JAMES_Z}, {PETER}, and {JOHN_Z}, press round {JESUS}, on the path; James points back over his shoulder with his thumb, annoyed. Exactly four people. {ONLYJ}. {TYREBG}. {NOHALO}. Nobody smiles. Medium view."
+   "prompt": "On a path {JESUS}, stands on the left, silent and serious. On the right {JAMES_Z}, speaks to him with a stern, impatient face, his arm stretched out behind him, pointing away to the right edge of the picture. Between them, farther back, stands {JOHN_Z}. {THREE}. {ONLYJ}. {TYREBG}. {NOHALO}. {GRAVE}. Medium view."
   },
   {
    "id": "C24a",
@@ -1896,7 +1893,7 @@
    "id": "V-A07b",
    "from": "A07b",
    "duration": 6,
-   "prompt": "Animate this painting. The man on the floor reaches out his hand and lets it sink. The people on the steps are a still painting. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The man on the mat stretches his arm forward and lets it sink to the floor. We see only backs. The people on the steps and the water are a still painting. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A08a",
@@ -2118,7 +2115,7 @@
    "id": "V-B37b",
    "from": "B37b",
    "duration": 6,
-   "prompt": "Animate this painting. The people come slowly on and stay small; the door stays open. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The people come slowly on toward the open door and stay outside; the door frame does not move. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B38a",
@@ -2256,7 +2253,7 @@
    "id": "V-C23b",
    "from": "C23b",
    "duration": 6,
-   "prompt": "Animate this painting. The man in slate-blue speaks urgently and points back; the man in the cream mantle listens. The lips barely part: no mouth opens wide and no teeth show. His cream mantle hangs still against his body. Everyone else stays exactly in place. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The man in slate-blue speaks urgently and keeps his arm pointing back; the man in the cream mantle listens. The lips barely part: no mouth opens wide and no teeth show. His cream mantle hangs still against his body. Everyone else stays exactly in place. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C24a",
@@ -2350,7 +2347,90 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01a": 1,
+  "A02a": 1,
+  "A03a": 3,
+  "A03b": 1,
+  "A05b": 3,
+  "A06b": 2,
+  "A09a": 1,
+  "A12a": 1,
+  "A13a": 3,
+  "A14b": 3,
+  "A16a": 3,
+  "A17a": 2,
+  "A17b": 1,
+  "A18a": 2,
+  "A18b": 1,
+  "B24a": 3,
+  "B24b": 3,
+  "B25a": 1,
+  "B26a": 1,
+  "B26b": 2,
+  "B27a": 3,
+  "B27b": 2,
+  "B28a": 1,
+  "B29a": 3,
+  "B30a": 1,
+  "B31a": 3,
+  "B31b": 3,
+  "B32a": 3,
+  "B32b": 1,
+  "B33a": 2,
+  "B34a": 3,
+  "B35a": 3,
+  "B35b": 3,
+  "B36a": 3,
+  "B37a": 1,
+  "B38a": 2,
+  "B38b": 2,
+  "B39a": 2,
+  "B39b": 3,
+  "B40b": 2,
+  "B60a": 2,
+  "B61a": 2,
+  "B62a": 2,
+  "B63a": 3,
+  "B63b": 3,
+  "B64a": 1,
+  "B64b": 2,
+  "B65a": 3,
+  "B66a": 2,
+  "B67a": 1,
+  "B68a": 2,
+  "B69a": 2,
+  "B69b": 3,
+  "C21a": 2,
+  "C22b": 2,
+  "C24a": 1,
+  "C24b": 2,
+  "C26a": 2,
+  "C26b": 1,
+  "C27b": 1,
+  "C29a": 1,
+  "C30a": 2,
+  "C30b": 2,
+  "C31a": 3,
+  "C31b": 1,
+  "C31c": 3,
+  "A05a": 3,
+  "A06a": 2,
+  "A07a": 3,
+  "A08a": 2,
+  "A09b": 3,
+  "A09c": 1,
+  "A10a": 2,
+  "A11a": 2,
+  "A14a": 2,
+  "A15a": 3,
+  "C22a": 1,
+  "C23a": 2,
+  "C25a": 2,
+  "C27a": 1,
+  "C28a": 2,
+  "C28b": 2
+ },
  "cues": [],
  "card_title": "The Bread of Life",
  "card_notes": [
