@@ -4,7 +4,7 @@ import sys, json; sys.path.insert(0, 'pipeline')
 import author; from author import *
 ID = 's05e05b'; a = L('s05e04a'); f = L('s05e04b'); c = L('s05e03c')
 C = {'DAVID_F': f['characters']['DAVID_F'], 'KORAHITE': {"name": "the singer of the sons of Korah", "ref": "refs/REF-KORAH-SINGER.jpg", "voice": "am_michael",
-  "desc": "a singer of the sons of Korah, a slender Israelite Levite of about forty with olive-brown skin, a narrow, sensitive face with high cheekbones, large, dark, sad eyes and a straight nose, shoulder-length straight black hair with the first grey at the temples and a short, black beard, wearing an ankle-length long-sleeved tunic of worn, undyed white linen, a plain grey-blue wool mantle over his shoulders, and leather sandals"}}
+  "desc": "a singer of the sons of Korah, a short, stocky Israelite Levite of about forty-five with sun-browned olive skin, a round, warm-hearted face with full cheeks, a broad nose and large, dark, sad eyes under heavy black eyebrows, a high, balding forehead with close-cropped, tightly curled black hair, and a full, bushy black beard with one broad grey streak in the middle, wearing an ankle-length long-sleeved tunic of ochre-yellow wool with a wide white linen sash and a short, dark-brown wool cloak, and leather sandals"}}
 B = {k: a['blocks'][k] for k in ['DSACK', 'CITY', 'CHAMBERBG', 'OPENBG', 'NOHALO', 'HANDS', 'EMPTY', 'ONE', 'TWO', 'THREE', 'TENT']}
 B.update({k: f['blocks'][k] for k in ['DESERTD', 'FORMLESS', 'LEVITES', 'ALTAR']}); B['CROWD'] = c['blocks']['CROWD']
 B.update({
