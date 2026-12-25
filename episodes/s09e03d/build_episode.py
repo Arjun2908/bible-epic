@@ -52,7 +52,7 @@ P('A03b', "Close view of a man's weathered hands, coming from dark-grey wool sle
 S('A04a', "In {SYNP}: {PAUL}, stands in the middle and reasons, one open hand held out, with {LISTEN}, on the benches; {CRISPUS}, sits in the first place and strokes his beard thoughtfully. Wide view.",
   "Paul speaks, his hand held out; the others sit still and listen." + LIPS + FR)
 S('A05a', "In {STREETC}: {SILAS}, and {TIMOTHY}, dusty travellers with bundles, reach {PAUL}, who spreads his arms to them, overjoyed. {THREE}: three men. Medium view.",
-  "Paul lays his hands on the shoulders of the two and keeps them there. Exactly three men. Lips stay closed, no teeth show." + FR)
+  "The three men stand on their places and look at one another, glad; their hands stay open as they are painted. Exactly three men. Lips stay closed, no teeth show." + FR)
 S('A05b', "Close view of {PAUL}, in {SYNP}, testifying with all his heart, both open hands held out before him. {ONE}. {SYNPBG}. {NOHALO}.",
   "He speaks with all his heart, his hands held still." + LIPS + EYES + FR)
 S('A06a', "In {SYNP}: three men on a bench have jumped up, shouting and waving {PAUL}, away, who stands on the left, upright and silent. {FOUR}: four men. {EMPTYH}. Medium view.",
