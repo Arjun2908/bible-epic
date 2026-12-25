@@ -67,7 +67,7 @@ P('B04a', "Great bronze hooks on thick, taut ropes that come down from above, ou
 P('B04b', "{CROC}, is pulled by taut ropes out of the river onto the yellow bank, and hundreds of small silver fish hang on its scales. {NOPEOPLE}. {NOGORE}. Wide view.")
 # ===== C: 33 the watchman
 P('C01a', "Close view of the face of {EZEKIEL}, listening, warm formless light on his forehead and cheek. {ONE}. {NOHALO}. Dark evening sky behind him.", 'I')
-P('C02a', "Before the open gate of a small walled hill town in Judah a group of bearded elders lays hands on the shoulders of one young man with a ram's horn at his belt and points up to the high watchtower. {GRAVE}. {NOHALO}. {NOWRITE}. Medium-wide view.")
+P('C02c', "Before a small Judean hill town with a low wall of rough stone, box-shaped, flat-roofed houses and one plain, squat, square watchtower a group of bearded elders lays hands on the shoulders of one young man with a ram's horn at his belt; one elder points up to the watchtower. {GRAVE}. {NOHALO}. {NOWRITE}. No gate, no arch, no battlements. Medium-wide view.")
 P('C02b', "On the far horizon, tiny and dark under a cloud of red dust, a long line of riders with lances comes over the bare hills. {NOGORE}. {NOWRITE}. Very wide view.")
 P('C03a', "On top of a stone watchtower the young watchman in a brown tunic blows with all his strength a long, curved ram's horn; far behind him rises red dust on the horizon. {ONE}. {NOHALO}. Medium view, seen from the side.")
 P('C03b', "Below in the fields people drop their baskets and sickles and run with their children toward the open gate of a small walled hill town. {NOGORE}. {NOHALO}. Wide view.")
@@ -103,7 +103,7 @@ P('D31a', "{EXILES}, about twenty men, women and children, sit close together at
 # ===== E: 36 the new heart
 P('E24a', "Seen from high above, long columns of {EXILES}, with bundles and donkeys come on many roads from all sides across wide plains toward far green hills in the morning light. {NOWRITE}. Very wide view.")
 P('E25a', "Clear, sparkling drops of water fall like a fine shower from a bright sky on the lifted, dirty faces of a man and a woman, and clean streaks run through the dust. {TWO}. {NOHALO}. Close view.")
-P('E25b', "Broken wooden idols, blackened and faceless, are washed away by a clear, foaming flood of water between rocks. {NOPEOPLE}. {NOWRITE}. Medium view.")
+P('E25c', "A clear, foaming flood of water between rocks breaks and carries away small, toppled idols: a little calf overlaid with chipped gold, a carved wooden bird and a cracked clay bull. {NOPEOPLE}. No human statues. {NOWRITE}. Medium view.")
 P('E26a', "Close view on dark ground: a heavy, grey, rough stone in the form of a fist has cracked open, and from the crack shines warm, red, living light. {NOPEOPLE}.")
 P('E26b', "A hard, grey-bearded man of sixty lays both hands on his chest, and his stern face melts into tears and wonder. {ONE}. {NOHALO}. Warm light from the side, dark background. Close view.")
 P('E27a', "A soft wind bends golden barley; along a straight, even path through the field walk a father, a mother and a boy side by side, upright and glad. {THREE}. {NOHALO}. Wide view.")
@@ -119,7 +119,7 @@ P('F03a', "Close view of {EZEKIEL}, who looks up with humble, wide eyes, his han
 P('F04a', "{EZEKIEL}, stands on a rock above the bones in {VALLEY}, and calls out over them with one lifted hand. {ONE}. {NOHALO}. Seen from the side, wide view.")
 P('F05a', "A soft, golden breath of wind passes low over a field of {BONES}, and stirs the dust between them. {NOPEOPLE}. {FORMLESS}. Medium-wide view.")
 P('F06a', "Very close view: the bones of one old, dry hand lie on cracked earth, and a warm light falls on them. {NOPEOPLE}. {NOGORE}.", 'I')
-P('F06b', "A low, golden stream of wind bends the dry grass between {BONES}, and the first green shoots stand between them. {NOPEOPLE}. {FORMLESS}. Close view.", 'I')
+P('F06c', "A low, golden stream of wind bends the dry grass round two long, clean, bleached old arm bones and a few ribs on cracked earth, and the first green shoots stand between them. {NOPEOPLE}. {FORMLESS}. No skull. Close view.", 'I')
 P('F07a', "In a cloud of dust countless {BONES}, fly together through the air over the valley floor, bone to its bone; {EZEKIEL}, steps back and shields his face with his arm. {ONE}. {NOHALO}. Wide view.")
 P('F07b', "Whole skeletons, each complete, lie in long rows side by side on their backs on the grey valley floor in clearing dust. {NOPEOPLE}. Wide view.")
 P('F08a', "Hundreds of bearded men in cream tunics lie motionless on their backs with closed eyes in long rows on the grey floor of the valley, as if in deep sleep. {NOGORE}. Pale, still, grey light. Very wide view.")
