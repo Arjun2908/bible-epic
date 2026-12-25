@@ -108,7 +108,8 @@
   "CHALL": "a council chamber with plain walls of large pale limestone blocks and one low stone bench running in a half circle along the wall, lit by a few small clay oil lamps on ledges; no windows, no statues, no pictures, no arches",
   "CBG": "Behind there is only a plain wall of large pale limestone blocks in deep shadow",
   "MESS": "a messenger, a young bearded man with short black hair in a dusty knee-length grey tunic with a rope belt and a small shoulder bag",
-  "SICK": "his face hollow, grey and wet with fever, his eyes half closed, in a plain cream linen undertunic, covered to the chest by a brown wool blanket",
+  "SICK": "his olive-brown face thin, tired and shining with the sweat of fever, warm in colour, his eyes half closed, in a plain cream linen undertunic, covered to the chest by a brown wool blanket",
+  "LAZF": "Lazarus, a Jewish man of about thirty-six with olive-brown skin, a long, gentle, oval face with strong cheekbones, large hazel eyes, thick, wavy, chestnut-brown hair to his ears and a full, short, chestnut-brown beard",
   "WRAPPED": "the body of a man wrapped from head to foot in clean, plain, cream-white linen, only a quiet, covered shape: no face, no hands and no skin to be seen",
   "BOUND": "a living, upright man wrapped in burial linen: a long, plain, cream-white linen sheet covers his whole body, narrow strips of clean linen are wound round it, round his wrists and round his ankles, and a separate plain linen cloth is wrapped round his head and hides his whole face; the linen is clean and dry, not torn, not rotten, no blood, no skin to be seen"
  },
@@ -1189,7 +1190,7 @@
     "MARTHA",
     "MARY_B"
    ],
-   "prompt": "In {HROOM}: {LAZARUS}, lies sick on a low bed of straw and blankets, {SICK}; {MARTHA}, kneels on the left and lays a folded wet linen cloth on his brow, and {MARY_B}, sits on the right and holds his hand in both of hers. {THREE}. Medium view."
+   "prompt": "In {HROOM}: {LAZARUS}, lies sick on a low bed of straw and blankets, {SICK}; {MARTHA}, kneels on the left and lays a folded wet linen cloth on his brow, and {MARY_B}, sits on the right and holds his hand in both of hers. {THREE}. The walls are bare: nothing hangs on them. Medium view."
   },
   {
    "id": "A02a",
@@ -1588,7 +1589,7 @@
     "MARTHA",
     "MARY_B"
    ],
-   "prompt": "At {EDGE}: {JESUS}, on the left, asks a question; a grey-bearded man in a charcoal-grey mantle, on the right, answers and points with his arm along a path between the olive trees; {MARTHA}, and {MARY_B}, stand between them, leaning on each other. {FOUR}. {GRAVE}. Medium view. {NOHALO}."
+   "prompt": "At {EDGE}: {JESUS}, stands on the left in side view, turned to the right, and asks a question; {MARTHA}, and {MARY_B}, stand in the middle, leaning on each other; a grey-bearded man in a charcoal-grey mantle stands on the right, looks at Jesus and points with his arm away to the right, along a path that leads between the olive trees out of the picture. {FOUR}. {GRAVE}. Medium view. {NOHALO}."
   },
   {
    "id": "B35a",
@@ -1725,20 +1726,18 @@
    "tag": "T",
    "refs": [
     "MARTHA",
-    "MARY_B",
-    "LAZARUS"
+    "MARY_B"
    ],
-   "prompt": "Before the pale limestone rock {MARTHA}, on the left and {MARY_B}, on the right, unwind with careful hands the linen from the head and the arms of {LAZARUS}, who stands between them still wrapped in cream-white linen up to the neck: his face is free now, pale, alive, his eyes open and dazzled. {THREE}. Medium view."
+   "prompt": "Before the pale limestone rock stands {LAZF}. He is still wrapped like a bundle in burial linen: a long, plain, cream-white linen sheet covers his whole body from the neck to the ground, wound round with narrow strips of linen, and his arms are hidden under it; only his head is free: his face is alive, his eyes open and dazzled by the light. He wears nothing yellow and no belt. On the left {MARTHA}, and on the right {MARY_B}, unwind with careful hands the first loose linen strips from his shoulders. {THREE}. {ROCKBG}. Medium view."
   },
   {
    "id": "C44d",
    "tag": "D",
    "refs": [
-    "MARY_B",
     "MARTHA",
-    "LAZARUS"
+    "MARY_B"
    ],
-   "prompt": "Close view: {MARY_B}, on the left and {MARTHA}, on the right, press their wet faces against the cheeks of {LAZARUS}, who stands between them, cream-white linen still round his shoulders, his eyes closed, alive and warm. {THREE}. {ROCKBG}. {NOHALO}. Heads and shoulders only, no hands."
+   "prompt": "Close view: in the middle {LAZF}, his eyes closed, alive and warm, his neck and shoulders wrapped in plain, cream-white burial linen, nothing yellow; {MARY_B}, on the left and {MARTHA}, on the right, press their wet faces against his cheeks. {THREE}. {ROCKBG}. {NOHALO}. {GRAVE}. Heads and shoulders only, no hands."
   },
   {
    "id": "C45a",
@@ -2226,7 +2225,7 @@
    "id": "V-C42a",
    "from": "C42a",
    "duration": 6,
-   "prompt": "Animate this painting. All stand quite still and look to the left; one woman draws her shawl closer. Lips stay closed, no one looks at the viewer. The number of people stays the same. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. All stand quite still and keep looking in the direction in which they are painted; only their breath moves. Lips stay closed, no one looks at the viewer. The number of people stays the same. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C42b",
@@ -2415,7 +2414,33 @@
   "C52b": 2,
   "C53b": 1,
   "REF-LAZARUS": 3,
-  "REF-CAIAPHAS": 3
+  "REF-CAIAPHAS": 3,
+  "A03a": 2,
+  "A05a": 3,
+  "A06b": 2,
+  "A13a": 2,
+  "B19b": 1,
+  "B20a": 3,
+  "B20b": 1,
+  "B21a": 1,
+  "B21b": 2,
+  "B24a": 3,
+  "B25a": 3,
+  "B26b": 2,
+  "B27a": 3,
+  "B27b": 1,
+  "B28a": 2,
+  "B29a": 1,
+  "B32a": 2,
+  "B32b": 1,
+  "C39b": 1,
+  "C40a": 1,
+  "C42a": 3,
+  "C47a": 1,
+  "C49a": 1,
+  "C50a": 1,
+  "C51a": 2,
+  "C53a": 3
  },
  "cues": {},
  "card_title": "Lazarus, Come Out",

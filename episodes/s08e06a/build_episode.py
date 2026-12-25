@@ -28,7 +28,8 @@ B.update({
  "CHALL": "a council chamber with plain walls of large pale limestone blocks and one low stone bench running in a half circle along the wall, lit by a few small clay oil lamps on ledges; no windows, no statues, no pictures, no arches",
  "CBG": "Behind there is only a plain wall of large pale limestone blocks in deep shadow",
  "MESS": "a messenger, a young bearded man with short black hair in a dusty knee-length grey tunic with a rope belt and a small shoulder bag",
- "SICK": "his face hollow, grey and wet with fever, his eyes half closed, in a plain cream linen undertunic, covered to the chest by a brown wool blanket",
+ "SICK": "his olive-brown face thin, tired and shining with the sweat of fever, warm in colour, his eyes half closed, in a plain cream linen undertunic, covered to the chest by a brown wool blanket",
+ "LAZF": "Lazarus, a Jewish man of about thirty-six with olive-brown skin, a long, gentle, oval face with strong cheekbones, large hazel eyes, thick, wavy, chestnut-brown hair to his ears and a full, short, chestnut-brown beard",
  "WRAPPED": "the body of a man wrapped from head to foot in clean, plain, cream-white linen, only a quiet, covered shape: no face, no hands and no skin to be seen",
  "BOUND": "a living, upright man wrapped in burial linen: a long, plain, cream-white linen sheet covers his whole body, narrow strips of clean linen are wound round it, round his wrists and round his ankles, and a separate plain linen cloth is wrapped round his head and hides his whole face; the linen is clean and dry, not torn, not rotten, no blood, no skin to be seen",
 })
@@ -48,7 +49,7 @@ REF('REF-CAIAPHAS', "Character reference sheet of {CAIAPHAS}: full-body front vi
 # ===== 11:1-6 the message
 S('A01a', "{BETHANY}, in dull grey early morning light under a low, overcast sky; one house stands a little apart with an open, dark doorway. {EMPTY}. Wide view.",
   "A still painting: the houses and the sky do not change. Only the leaves of the olive tree in front stir a very little.")
-S('A01b', "In {HROOM}: {LAZARUS}, lies sick on a low bed of straw and blankets, {SICK}; {MARTHA}, kneels on the left and lays a folded wet linen cloth on his brow, and {MARY_B}, sits on the right and holds his hand in both of hers. {THREE}. Medium view.",
+S('A01b', "In {HROOM}: {LAZARUS}, lies sick on a low bed of straw and blankets, {SICK}; {MARTHA}, kneels on the left and lays a folded wet linen cloth on his brow, and {MARY_B}, sits on the right and holds his hand in both of hers. {THREE}. The walls are bare: nothing hangs on them. Medium view.",
   "The sick man breathes weakly; the woman on the left keeps the cloth on his brow; the woman on the right holds his hand. Nobody smiles. Exactly three people. The cloth does not drip." + SHAWL)
 S('A02a', "Close view: a grown woman's two hands coming from long sleeves of dull teal-green wool lift a small, slim, sealed jar of smooth, milky-white alabaster out of a plain wooden chest lined with linen. {HANDS}. Exactly two hands, one jar. {NOWRITE}.",
   "The two hands hold the little jar and turn it a very little. It stays closed and nothing runs out. Exactly two hands.", 'I')
@@ -151,7 +152,7 @@ S('B33a', "At {EDGE}: {MOURNERS}, about nine of them, stand close together and w
   "The people stand and weep quietly, each keeping the posture he is painted in; only shoulders and breath move." + SAME)
 S('B33b', "Close view of the face of {JESUS}, from the chest up, deeply troubled: his brows drawn together in pain, his jaw tight, his eyes on someone who kneels below him outside the picture. {ONE}. {EDGEBG}.",
   "He breathes in deeply through closed lips, his brows tight with sorrow; his lips stay closed." + EYES + MANT)
-S('B34a', "At {EDGE}: {JESUS}, on the left, asks a question; a grey-bearded man in a charcoal-grey mantle, on the right, answers and points with his arm along a path between the olive trees; {MARTHA}, and {MARY_B}, stand between them, leaning on each other. {FOUR}. {GRAVE}. Medium view.",
+S('B34a', "At {EDGE}: {JESUS}, stands on the left in side view, turned to the right, and asks a question; {MARTHA}, and {MARY_B}, stand in the middle, leaning on each other; a grey-bearded man in a charcoal-grey mantle stands on the right, looks at Jesus and points with his arm away to the right, along a path that leads between the olive trees out of the picture. {FOUR}. {GRAVE}. Medium view.",
   "The grey-bearded man says a few words, his arm staying stretched out toward the path; the others look where he points. Exactly four people." + LIPS + MANT + SHAWL)
 S('B35a', "Close view of the face of {JESUS}, in three-quarter profile, weeping silently: tears stand in his eyes and his cheeks are wet, his lips closed, his whole face open in grief. {ONE}. The background is plain, dull grey and darker than his face.",
   "He weeps in silence: his eyes close slowly and open again, and he breathes. His lips stay closed. He does not smile." + WET + EYES + MANT)
@@ -177,7 +178,7 @@ S('C41a', "At the burial cave in the pale limestone rock: {PETER}, {JAMES_Z}, an
 S('C41b', "Before {OPENT}: {JESUS}, stands on the right in side view, his head tilted back and his eyes lifted to the pale grey sky, his hands open at his sides, praying. {ONE}. No light beam, no opening in the clouds. Medium-wide view.",
   "He speaks quietly toward the sky, his hands staying open at his sides. The opening stays black and empty. Exactly one man." + LIPS + MANT + SKY)
 S('C42a', "Among the olive trees {MARTHA}, and {MARY_B}, hold each other by the hand in the front, and behind them {MOURNERS}, about eight of them, stand close together; all look with wide eyes and held breath toward the left. {GRAVE}. Medium-wide view.",
-  "All stand quite still and look to the left; one woman draws her shawl closer. Lips stay closed, no one looks at the viewer." + SAME + SHAWL)
+  "All stand quite still and keep looking in the direction in which they are painted; only their breath moves. Lips stay closed, no one looks at the viewer." + SAME + SHAWL)
 S('C42b', "Close view of the face of {JESUS}, his eyes lifted, speaking to his Father with trust, in even, grey daylight. {ONE}. {ROCKBG}.",
   "He speaks a few quiet words, his eyes lifted. The sky light stays the same: no ray and no beam." + LIPS + EYES + MANT)
 S('C43a', "{JESUS}, stands with his feet set firmly apart, in side view, and calls with a loud voice toward the left, his mouth open, one arm stretched out in command toward the black, low, square opening in the pale rock on the left. {ONE}. It is full, overcast, silvery daylight under a pale, light-grey sky, with olive trees behind him. Medium-wide view.",
@@ -188,10 +189,10 @@ S('C44a', "In the low, square, black opening of {OPENT}, stands {BOUND}. {ONE}. 
   "He stands swaying a very little, his bound hands before him; he does not walk. The linen stays wrapped round his whole body and his face. Exactly one person.")
 S('C44b', "{MOURNERS}, about nine of them, start back in awe among the olive trees: hands before their mouths, eyes wide, one old man sunk on his knees; all look toward the left. No one smiles. Medium-wide view.",
   "The people stand frozen in awe, each keeping the posture he is painted in; only their breath moves. No one looks at the viewer." + SAME)
-S('C44c', "Before the pale limestone rock {MARTHA}, on the left and {MARY_B}, on the right, unwind with careful hands the linen from the head and the arms of {LAZARUS}, who stands between them still wrapped in cream-white linen up to the neck: his face is free now, pale, alive, his eyes open and dazzled. {THREE}. Medium view.",
-  "The two women hold the loose linen in their hands and look at his face; the man blinks slowly in the light and breathes. The linen stays wrapped round his body up to the neck. Exactly three people." + SHAWL)
-S('C44d', "Close view: {MARY_B}, on the left and {MARTHA}, on the right, press their wet faces against the cheeks of {LAZARUS}, who stands between them, cream-white linen still round his shoulders, his eyes closed, alive and warm. {THREE}. {ROCKBG}. {NOHALO}. Heads and shoulders only, no hands.",
-  "The three hold their heads together and breathe; their eyes stay closed. Exactly three people." + WET + SHAWL, 'D')
+S('C44c', "Before the pale limestone rock stands {LAZF}. He is still wrapped like a bundle in burial linen: a long, plain, cream-white linen sheet covers his whole body from the neck to the ground, wound round with narrow strips of linen, and his arms are hidden under it; only his head is free: his face is alive, his eyes open and dazzled by the light. He wears nothing yellow and no belt. On the left {MARTHA}, and on the right {MARY_B}, unwind with careful hands the first loose linen strips from his shoulders. {THREE}. {ROCKBG}. Medium view.",
+  "The two women hold the loose linen in their hands and look at his face; the man blinks slowly in the light and breathes. The linen stays wrapped round his body up to the neck. Exactly three people." + SHAWL, refs=['MARTHA', 'MARY_B'])
+S('C44d', "Close view: in the middle {LAZF}, his eyes closed, alive and warm, his neck and shoulders wrapped in plain, cream-white burial linen, nothing yellow; {MARY_B}, on the left and {MARTHA}, on the right, press their wet faces against his cheeks. {THREE}. {ROCKBG}. {NOHALO}. {GRAVE}. Heads and shoulders only, no hands.",
+  "The three hold their heads together and breathe; their eyes stay closed. Exactly three people." + WET + SHAWL, 'D', refs=['MARTHA', 'MARY_B'])
 S('C45a', "{MOURNERS}, seven of them, look with wonder and new faith toward {JESUS}, who stands quietly on the left, seen half from behind; an old woman has gone down on her knees with folded hands. {TASSEL}. {ROCKBG}. Medium-wide view.",
   "The people look at him in silence; the old woman stays on her knees. The man in the cream mantle stands still. Lips stay closed." + SAME + MANT)
 # ===== 11:46-53 the council
