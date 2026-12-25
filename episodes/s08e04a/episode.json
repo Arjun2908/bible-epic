@@ -4,7 +4,7 @@
  "passage": "Matthew 12:22-28; Mark 3:31-35; Matthew 13:1-9, 18-33, 44-50",
  "translation": "BSB",
  "takes": 3,
- "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: Jewish people of that land, everyone fully dressed in simple tunics and mantles of wool or linen, tools of wood, stone, clay and iron, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: where people are described they are Jewish people of that land, fully dressed in simple tunics and mantles of wool or linen; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
  "characters": {
   "JESUS": {
    "name": "Jesus",
@@ -83,7 +83,8 @@
   "PEARL": "one single, large, perfectly round white pearl with a soft sheen",
   "FISHERS": "Galilean fishermen, bearded Jewish men in knee-length tunics of brown, grey and dull green wool with rope belts",
   "NET": "a long, heavy net of knotted flax cord",
-  "NOSUN": "No sun disc, no rays and no beams in the sky"
+  "NOSUN": "No sun disc, no rays and no beams in the sky",
+  "WHEATBG": "Behind there is only a field of standing, ripening golden wheat with thin dark weeds between the stalks, and a hazy green slope, out of focus: no bare earth, no buildings"
  },
  "voices": {
   "JS": "am_adam 1",
@@ -1207,22 +1208,22 @@
   {
    "id": "C27a",
    "refs": [],
-   "prompt": "Three {SERVANTS}, stand before {OWNER}, at the edge of the field and hold out a bunch of dark weeds to him, asking and dismayed. {FOUR}. {FIELDBG}. Medium view."
+   "prompt": "Three {SERVANTS}, stand before {OWNER}, at the edge of the field and hold out a bunch of dark weeds to him, asking and dismayed. {FOUR}. {WHEATBG}. Medium view."
   },
   {
    "id": "C28a",
    "refs": [],
-   "prompt": "Close view of {OWNER}, looking out over his field with a grave, knowing face. Head and shoulders only. {ONE}. {FIELDBG}."
+   "prompt": "Close view of {OWNER}, looking out over his field with a grave, knowing face. Head and shoulders only. {ONE}. {WHEATBG}."
   },
   {
    "id": "C28b",
    "refs": [],
-   "prompt": "Two {SERVANTS}, already bend down at the edge of the wheat with their hands on the dark weeds and look up, waiting for the word. {TWO}. {FIELDBG}. Medium view."
+   "prompt": "Two {SERVANTS}, already bend down at the edge of the wheat with their hands on the dark weeds and look up, waiting for the word. {TWO}. {WHEATBG}. Medium view."
   },
   {
    "id": "C29a",
    "refs": [],
-   "prompt": "{OWNER}, holds up one open hand to stop someone, shaking his head. {ONE}. {FIELDBG}. Medium view."
+   "prompt": "{OWNER}, holds up one open hand to stop someone, shaking his head. {ONE}. {WHEATBG}. Medium view."
   },
   {
    "id": "C29b",
@@ -1360,12 +1361,12 @@
   {
    "id": "C50a",
    "refs": [],
-   "prompt": "The square mouth of a great brick furnace at night, filled with deep-red and orange fire, dark ground before it. {NOPEOPLE}. Medium-wide view."
+   "prompt": "The square mouth of one great brick furnace fills most of the picture, seen from the front at night, full of deep-red and orange fire; only smooth dark brick round it and bare dark ground before it. The ground is completely empty: no pots, no jars, no baskets, no wood, no tools. The place is deserted: {NOPEOPLE}. Medium view."
   },
   {
    "id": "C50b",
    "refs": [],
-   "prompt": "In deep darkness a few people sit bowed on the ground with their faces hidden in their hands and mantles, a faint red light on their backs. No faces are seen. Medium view."
+   "prompt": "In deep darkness four people sit bowed on bare black ground with their faces hidden in their hands and mantles, a faint red light on their backs. {FOUR}. No faces are seen. The ground round them is empty and black: no jars, no bowls, no stones, no wood, no tools. The background is plain black darkness. Medium view."
   },
   {
    "id": "C50c",
@@ -1662,7 +1663,7 @@
    "id": "V-C23a",
    "from": "C23a",
    "duration": 6,
-   "prompt": "Animate this painting. The woman breathes slowly with closed eyes and opens them. Her mouth stays closed. Her eyes stay dark and natural. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The woman breathes slowly; her eyes stay closed and her head stays exactly as it is painted, never tilting back. Her mouth stays closed. Her eyes stay dark and natural. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C23b",
@@ -1824,7 +1825,7 @@
    "id": "V-C44d",
    "from": "C44d",
    "duration": 6,
-   "prompt": "Animate this painting. The man stands with spread arms, breathes deeply and slowly lowers them. The air stays clear: no dust, no smoke. The sky stays as it is painted: no sun, no rays. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The man stands with spread arms, breathes and lowers them a little; his head stays as it is painted. The air stays clear: no dust, no smoke. The sky stays as it is painted: no sun, no rays. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C45a",
@@ -1912,7 +1913,91 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A22a": 3,
+  "A22b": 1,
+  "A22c": 1,
+  "A23a": 1,
+  "A24a": 3,
+  "A24b": 1,
+  "A25a": 2,
+  "A25b": 2,
+  "A25c": 2,
+  "A26a": 2,
+  "A26b": 3,
+  "A27a": 2,
+  "A27b": 1,
+  "A28a": 1,
+  "A28b": 3,
+  "B31a": 2,
+  "B31b": 2,
+  "B32a": 2,
+  "B32b": 1,
+  "B33a": 2,
+  "B34a": 2,
+  "B34b": 2,
+  "B35a": 1,
+  "B35b": 1,
+  "C01a": 2,
+  "C01b": 2,
+  "C02a": 3,
+  "C02b": 2,
+  "C03a": 1,
+  "C03b": 1,
+  "C04a": 3,
+  "C04b": 1,
+  "C05a": 1,
+  "C06a": 1,
+  "C06b": 1,
+  "C07a": 3,
+  "C08a": 1,
+  "C08b": 1,
+  "C09a": 1,
+  "C18a": 2,
+  "C19a": 2,
+  "C19b": 3,
+  "C20a": 3,
+  "C21a": 3,
+  "C21b": 2,
+  "C22a": 1,
+  "C22b": 2,
+  "C23a": 1,
+  "C23b": 2,
+  "C23c": 2,
+  "C24a": 2,
+  "C24b": 3,
+  "C25a": 1,
+  "C25b": 3,
+  "C25c": 2,
+  "C26a": 1,
+  "C29b": 3,
+  "C30a": 3,
+  "C30b": 1,
+  "C30c": 1,
+  "C31a": 2,
+  "C31b": 1,
+  "C32a": 2,
+  "C32b": 3,
+  "C33a": 1,
+  "C33b": 1,
+  "C33c": 1,
+  "C44a": 2,
+  "C44b": 2,
+  "C44c": 2,
+  "C44d": 2,
+  "C45a": 2,
+  "C46a": 1,
+  "C46b": 2,
+  "C46c": 3,
+  "C47a": 2,
+  "C47b": 1,
+  "C48a": 2,
+  "C48b": 1,
+  "C48c": 3,
+  "C49a": 1,
+  "C49b": 2,
+  "C50c": 3
+ },
  "cues": {},
  "card_title": "Parables by the Lake",
  "card_notes": [
