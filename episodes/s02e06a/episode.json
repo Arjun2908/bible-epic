@@ -2380,7 +2380,8 @@
    "id": "V-A15br",
    "from": "A15b",
    "duration": 6,
-   "prompt": "Animate this painting. He breathes fast and stares, his lips almost closed; he whispers one word. His teeth are never seen, he does not grin or smile. His skin stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He breathes fast and stares, his lips almost closed; he whispers one word. His teeth are never seen, he does not grin or smile. His skin stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 0.1
   },
   {
    "id": "V-A16a",
@@ -2713,7 +2714,799 @@
    "prompt": "Animate this painting. He sits still, seen from behind, and breathes. The wide plain is dry, brown land and does not move: there is no water, no sea, no wave, no white line, no dust. The sky stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 5.34,
+   "art": "A01a",
+   "action": "JOB, stands on a low rise at sunrise and looks out over UZ. ONE. NOHALO. Medium-wide view.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 5.34,
+   "t1": 10.68,
+   "art": "A01b",
+   "action": "JOB, bends down in his courtyard and gives a round loaf of bread into the two hands of a p",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 10.68,
+   "t1": 14.46,
+   "art": "A02a",
+   "action": "A family portrait in the courtyard of a pale mud-brick house: JOB, and JOBWIFE, sit on a b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 14.46,
+   "t1": 19.64,
+   "art": "A03a",
+   "action": "Morning over UZ: an immense flock of cream and brown sheep, close enough to see their horn",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 19.64,
+   "t1": 24.82,
+   "art": "A03b",
+   "action": "A long line of one-humped camels with loads stands in a golden plain in early light, led b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 24.82,
+   "t1": 30.0,
+   "art": "A03c",
+   "action": "Ploughing season: many pairs of brown oxen under wooden yokes draw simple wooden ploughs t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 30.0,
+   "t1": 35.02,
+   "art": "A04a",
+   "action": "In a bright, plain room with mud-brick walls ten grown brothers and sisters sit on mats ro",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 35.02,
+   "t1": 39.13,
+   "art": "A04a",
+   "action": "In a bright, plain room with mud-brick walls ten grown brothers and sisters sit on mats ro",
+   "motion": "pull back"
+  },
+  {
+   "t0": 39.13,
+   "t1": 44.42,
+   "art": "A05a",
+   "action": "Before sunrise JOB, stands on the left beside an altar, a square, waist-high block built o",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 44.42,
+   "t1": 48.75,
+   "art": "A05a",
+   "action": "Before sunrise JOB, stands on the left beside an altar, a square, waist-high block built o",
+   "motion": "pull back"
+  },
+  {
+   "t0": 48.75,
+   "t1": 54.04,
+   "art": "A05b",
+   "action": "Close view of JOB, by the light of a fire that is outside the picture, his brow drawn with",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 54.04,
+   "t1": 58.37,
+   "art": "A05b",
+   "action": "Close view of JOB, by the light of a fire that is outside the picture, his brow drawn with",
+   "motion": "pull back"
+  },
+  {
+   "t0": 58.37,
+   "t1": 62.45,
+   "art": "A06a",
+   "action": "HEAVEN. In the middle of the picture, in one gentle curve, stand twenty tall, still, uprig",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 62.45,
+   "t1": 66.52,
+   "art": "A06b",
+   "action": "HEAVEN. In the foreground, dark against the light and seen from behind, SATAN, has come an",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 66.52,
+   "t1": 70.38,
+   "art": "A07a",
+   "action": "SATAN, stands before a wide, soft, white-golden brightness that falls on him from the uppe",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 70.38,
+   "t1": 74.23,
+   "art": "A07b",
+   "action": "Seen from high above: SATAN, tiny and alone, walks across a vast, bare, brown land of ridg",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 74.23,
+   "t1": 78.09,
+   "art": "A07c",
+   "action": "SATAN, seen from behind, stands at night on a dark hill and looks down on a sleeping town ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 78.09,
+   "t1": 84.92,
+   "art": "A08a",
+   "action": "Seen from high above through a gap in soft clouds, in one gentle patch of golden daylight:",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 84.92,
+   "t1": 91.75,
+   "art": "A08b",
+   "action": "JOB, on his knees in his courtyard at evening, washes the dusty feet of an old traveller i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 91.75,
+   "t1": 97.72,
+   "art": "A09a",
+   "action": "Close view of SATAN, turned half toward us, the long folds of the grey hood round a black,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 97.72,
+   "t1": 103.22,
+   "art": "A10a",
+   "action": "ESTATE, in rich evening light, surrounded on every side by a thick, high, green hedge of l",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 103.22,
+   "t1": 108.72,
+   "art": "A10b",
+   "action": "In a storeroom full of tall clay storage jars two short-haired young farmhands in brown tu",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 108.72,
+   "t1": 115.26,
+   "art": "A11a",
+   "action": "SATAN, seen from the side, stretches out one long, grey-sleeved arm toward the left, the h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 115.26,
+   "t1": 122.56,
+   "art": "A12a",
+   "action": "The immense, soft, white-golden brightness, seen above a dark sea of clouds; far below it,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 122.56,
+   "t1": 129.85,
+   "art": "A12b",
+   "action": "SATAN, seen from behind, goes away from the light down into darkness over a slope of dark ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 129.85,
+   "t1": 137.52,
+   "art": "A13a",
+   "action": "In a mud-brick house by daylight ten grown brothers and sisters sit on cushions round a lo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 137.52,
+   "t1": 145.31,
+   "art": "A14a",
+   "action": "SERVANT, comes running into the courtyard toward JOB, who stands up from a bench, alarmed.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 145.31,
+   "t1": 148.85,
+   "art": "A15a",
+   "action": "RAIDERS, on foot and running, drive a herd of brown oxen and grey donkeys away over a plou",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 148.85,
+   "t1": 152.4,
+   "art": "A15b",
+   "action": "Close view of SERVANT, speaking, his eyes wide with horror, sweat and dirt on his face. ON",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 152.4,
+   "t1": 158.52,
+   "art": "A16a",
+   "action": "Fire falls from a black sky: a broad curtain of orange fire comes down on a far-off brown ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 158.52,
+   "t1": 164.65,
+   "art": "A16b",
+   "action": "A blackened, burnt pasture after a fire: scorched ground, thin grey smoke, a shepherd's wo",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 164.65,
+   "t1": 171.09,
+   "art": "A17a",
+   "action": "Three bands of RAIDERS, riding fast camels, come over a yellow ridge from the left, the mi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 171.09,
+   "t1": 177.53,
+   "art": "A17b",
+   "action": "JOB, stands on the left in his courtyard, one hand against the wall; before him, on the ri",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 177.53,
+   "t1": 183.17,
+   "art": "A18a",
+   "action": "A fourth young servant with a torn grey tunic has fallen on his knees before JOB, and stre",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 183.17,
+   "t1": 187.78,
+   "art": "A18a",
+   "action": "A fourth young servant with a torn grey tunic has fallen on his knees before JOB, and stre",
+   "motion": "pull back"
+  },
+  {
+   "t0": 187.78,
+   "t1": 191.29,
+   "art": "A19a",
+   "action": "A mighty desert wind: a towering brown wall of dust and sand rolls over the plain toward o",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 191.29,
+   "t1": 194.8,
+   "art": "A19b",
+   "action": "After the storm: the same house has collapsed into one great heap of mud bricks, broken ro",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 194.8,
+   "t1": 198.31,
+   "art": "A19c",
+   "action": "Close view of JOB, as he hears the last message: his face goes grey and empty, his eyes st",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 198.31,
+   "t1": 201.8,
+   "art": "A20a",
+   "action": "JOB, standing, tears his deep-russet over-robe from the neck downward with both hands, his",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 201.8,
+   "t1": 205.29,
+   "art": "A20b",
+   "action": "The same man, Job, with a completely shaved head and a full, square, iron-grey beard, in a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 205.29,
+   "t1": 210.27,
+   "art": "A21a",
+   "action": "Close view of a man of about sixty with a completely shaved head, a strong hooked nose and",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 210.27,
+   "t1": 215.26,
+   "art": "A21b",
+   "action": "Evening: the empty courtyard of the homestead; the empty stone sheepfolds stand open; far ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 215.26,
+   "t1": 220.64,
+   "art": "A22a",
+   "action": "A man with a completely shaved head and an iron-grey beard, in a torn cream robe, sits on ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 220.64,
+   "t1": 226.45,
+   "art": "B01a",
+   "action": "HEAVEN. On a floor of white cloud stand on the left, in one gentle curve, some fifteen tal",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 226.45,
+   "t1": 231.2,
+   "art": "B01a",
+   "action": "HEAVEN. On a floor of white cloud stand on the left, in one gentle curve, some fifteen tal",
+   "motion": "pull back"
+  },
+  {
+   "t0": 231.2,
+   "t1": 236.98,
+   "art": "B02a",
+   "action": "Seen from behind and below, SATAN, stands before the immense, soft, white-golden brightnes",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 236.98,
+   "t1": 242.76,
+   "art": "B02b",
+   "action": "SATAN, tiny, walks along the crest of a vast, moonlit sand dune, his long shadow before hi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 242.76,
+   "t1": 248.37,
+   "art": "B03a",
+   "action": "JOB_T, kneels in the empty, moonlit courtyard with lifted open hands and prays; his skin i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 248.37,
+   "t1": 252.97,
+   "art": "B03a",
+   "action": "JOB_T, kneels in the empty, moonlit courtyard with lifted open hands and prays; his skin i",
+   "motion": "pull back"
+  },
+  {
+   "t0": 252.97,
+   "t1": 258.58,
+   "art": "B03b",
+   "action": "Close view of two old, sun-browned hands folded in prayer on the knees of a torn cream rob",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 258.58,
+   "t1": 263.17,
+   "art": "B03b",
+   "action": "Close view of two old, sun-browned hands folded in prayer on the knees of a torn cream rob",
+   "motion": "pull back"
+  },
+  {
+   "t0": 263.17,
+   "t1": 268.08,
+   "art": "B04a",
+   "action": "SATAN, half turned to us, leans forward out of the darkness; the hood hangs over a black s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 268.08,
+   "t1": 272.1,
+   "art": "B04a",
+   "action": "SATAN, half turned to us, leans forward out of the darkness; the hood hangs over a black s",
+   "motion": "pull back"
+  },
+  {
+   "t0": 272.1,
+   "t1": 278.88,
+   "art": "B05a",
+   "action": "SATAN, holds one long grey sleeve over a tiny, distant, moonlit homestead far below in a d",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 278.88,
+   "t1": 283.33,
+   "art": "B06a",
+   "action": "The immense, soft, white-golden brightness over a dark, still sea of clouds, and in the cl",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 283.33,
+   "t1": 286.97,
+   "art": "B06a",
+   "action": "The immense, soft, white-golden brightness over a dark, still sea of clouds, and in the cl",
+   "motion": "pull back"
+  },
+  {
+   "t0": 286.97,
+   "t1": 292.16,
+   "art": "B07a",
+   "action": "Night in a bare room: JOB_A, crouches bent double on a mat on the floor, his arms wrapped ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 292.16,
+   "t1": 297.35,
+   "art": "B07b",
+   "action": "Close view of an old man's forearms and hands, blotched all over with sore, dull-red, dry ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 297.35,
+   "t1": 304.4,
+   "art": "B08a",
+   "action": "JOB_A, sits on ASHES, and scrapes his forearm with a small, curved piece of broken brown p",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 304.4,
+   "t1": 307.75,
+   "art": "B09a",
+   "action": "JOBWIFE, stands over JOB_A, who sits in the ashes on the left and looks up at her; her han",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 307.75,
+   "t1": 311.1,
+   "art": "B09b",
+   "action": "Close view of JOBWIFE, her face full of anger and despair, her eyes red with weeping. ONE.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 311.1,
+   "t1": 317.02,
+   "art": "B10a",
+   "action": "JOB_A, sitting in the ashes, lifts his face and one open hand to JOBWIFE, who has turned h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 317.02,
+   "t1": 322.95,
+   "art": "B10b",
+   "action": "Portrait of the tired, steadfast face of JOB_A, in three-quarter view, looking past us to ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 322.95,
+   "t1": 329.19,
+   "art": "B11b",
+   "action": "In the doorway of a mud-brick house ELIPHAZ, hears bad news from a dusty young messenger i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 329.19,
+   "t1": 335.44,
+   "art": "B11a",
+   "action": "ELIPHAZ, BILDAD, and ZOPHAR, travellers with bundles, meet at a lonely well in a brown pla",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 335.44,
+   "t1": 341.68,
+   "art": "B11c",
+   "action": "ELIPHAZ, BILDAD, and ZOPHAR, with bundles on their shoulders, walk side by side toward us ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 341.68,
+   "t1": 347.88,
+   "art": "B12a",
+   "action": "ELIPHAZ, BILDAD, and ZOPHAR, seen half from the side, have stopped on a dusty road and sta",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 347.88,
+   "t1": 354.07,
+   "art": "B12b",
+   "action": "ELIPHAZ, on the left, BILDAD, in the middle, and ZOPHAR, on the right, weep aloud: the fir",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 354.07,
+   "t1": 359.4,
+   "art": "B13a",
+   "action": "JOB_A, sits on the ground in the middle of ASHES, and round him on the bare ground, silent",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 359.4,
+   "t1": 364.74,
+   "art": "B13b",
+   "action": "Night: on a low, wide, dirty-grey heap of ash sits one bald, thin, bent man in dark sackcl",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 364.74,
+   "t1": 370.21,
+   "art": "C01a",
+   "action": "JOB_A, sitting in the ashes, has raised his head at last and opens his mouth to speak, his",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 370.21,
+   "t1": 373.22,
+   "art": "C02a",
+   "action": "ELIPHAZ, BILDAD, and ZOPHAR, sit side by side on the ground and look up, startled, toward ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 373.22,
+   "t1": 378.48,
+   "art": "C03a",
+   "action": "A heavy black cloud sinks over the low, flat roof of a lonely mud-brick house on a plain a",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 378.48,
+   "t1": 383.54,
+   "art": "C23a",
+   "action": "Seen from high above: a small, lone man in a dark-brown tunic stands on a path that ends i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 383.54,
+   "t1": 388.78,
+   "art": "C25a",
+   "action": "Close view of JOB_A, his face in his two hands, his shoulders bent. ONE. ASHBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 388.78,
+   "t1": 393.53,
+   "art": "C26a",
+   "action": "Night: JOB_A, lies awake on the ash heap, wrapped in his sackcloth, his eyes open, staring",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 393.53,
+   "t1": 397.48,
+   "art": "D01a",
+   "action": "ELIPHAZ, on the right, seated on the ground, bends toward JOB_A, on the left, and begins t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 397.48,
+   "t1": 405.25,
+   "art": "D07a",
+   "action": "Close view of ELIPHAZ, speaking gently but sure of himself. ONE. Dull sky behind him. NOHA",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 405.25,
+   "t1": 411.63,
+   "art": "D08a",
+   "action": "A farmer with a hard face in a dark tunic ploughs a stony field under a stormy sky, and in",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 411.63,
+   "t1": 419.02,
+   "art": "E17a",
+   "action": "A father in a brown tunic holds the wrist of his grown young son firmly and looks at him w",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 419.02,
+   "t1": 425.1,
+   "art": "E18a",
+   "action": "Close view of two careful old hands winding a clean strip of linen round the wounded forea",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 425.1,
+   "t1": 427.95,
+   "art": "F01a",
+   "action": "JOB_A, on the left, answers with one hand pressed to his breast; ELIPHAZ, BILDAD, and ZOPH",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 427.95,
+   "t1": 433.08,
+   "art": "F02a",
+   "action": "A wooden balance scale, a plain beam hanging from a cord in a man's hand: the left pan, wi",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 433.08,
+   "t1": 438.26,
+   "art": "F03a",
+   "action": "An endless seashore of pale sand under a grey sky, with the calm grey sea beside it. EMPTY",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 438.26,
+   "t1": 444.78,
+   "art": "F14a",
+   "action": "Close view of JOB_A, who stretches out one open hand, pleading, toward someone outside the",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 444.78,
+   "t1": 450.27,
+   "art": "F15a",
+   "action": "Early spring: a brown, swollen torrent of melted snow with broken pieces of ice rushes dow",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 450.27,
+   "t1": 454.76,
+   "art": "F15a",
+   "action": "Early spring: a brown, swollen torrent of melted snow with broken pieces of ice rushes dow",
+   "motion": "pull back"
+  },
+  {
+   "t0": 454.76,
+   "t1": 459.89,
+   "art": "F17a",
+   "action": "In the heat of summer, a dry stream bed in a brown desert valley: cracked mud, white stone",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 459.89,
+   "t1": 464.55,
+   "art": "F24a",
+   "action": "JOB_A, sits on the left in the ashes, seen from the side, and holds out both open, empty h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 464.55,
+   "t1": 468.22,
+   "art": "H01a",
+   "action": "BILDAD, on the right, has risen to his feet and speaks down to JOB_A, who sits on the left",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 468.22,
+   "t1": 472.94,
+   "art": "H03a",
+   "action": "Close view of BILDAD, frowning, speaking severely. ONE. Dull sky behind him.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 472.94,
+   "t1": 477.76,
+   "art": "H04a",
+   "action": "Close view of JOB_A, struck to the heart by these words, his eyes closed in pain. ONE. ASH",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 477.76,
+   "t1": 482.35,
+   "art": "H05a",
+   "action": "Painted as a pale, hopeful picture in soft gold light: a man in a cream robe, seen from be",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 482.35,
+   "t1": 489.64,
+   "art": "H06a",
+   "action": "ESTATE, whole and rich in bright morning light, the folds full of white sheep. Wide view f",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 489.64,
+   "t1": 492.36,
+   "art": "I01a",
+   "action": "JOB_A, sitting in the ashes, looks up at the darkening evening sky. ONE. ASHBG. Medium vie",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 492.36,
+   "t1": 497.37,
+   "art": "I02a",
+   "action": "Seen from far away and from behind: JOB_A, tiny, stands at the edge of the plain under one",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 497.37,
+   "t1": 502.18,
+   "art": "I08a",
+   "action": "The heavens are stretched out like a vast, dark-blue tent cloth over a wild, dark, stormy ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 502.18,
+   "t1": 508.21,
+   "art": "I09a",
+   "action": "A deep, clear night sky over a black ridge: the seven small stars of the Pleiades close to",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 508.21,
+   "t1": 512.94,
+   "art": "I10a",
+   "action": "A range of huge, snow-covered mountains at first light above a dark valley with a roaring ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 512.94,
+   "t1": 518.52,
+   "art": "I32a",
+   "action": "JOB_A, stands at the foot of the ash heap at dusk with both empty hands stretched upward t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 518.52,
+   "t1": 523.39,
+   "art": "I33a",
+   "action": "Close view of JOB_A, looking to the left and then nowhere, lonely, one hand laid flat on t",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 523.39,
+   "t1": 527.4,
+   "art": "K01a",
+   "action": "ZOPHAR, on the right, leans forward and points his finger at JOB_A, on the left, who sits ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 527.4,
+   "t1": 531.85,
+   "art": "K13a",
+   "action": "Close view of ZOPHAR, speaking quickly and sharply, his brows drawn together. ONE. Dull sk",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 531.85,
+   "t1": 537.79,
+   "art": "K14a",
+   "action": "Painted as an imagined picture with soft edges: a man, seen from behind, throws a handful ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 537.79,
+   "t1": 543.67,
+   "art": "K15a",
+   "action": "Portrait from slightly below of JOB_A, his blotched face lifted, looking to the right into",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 543.67,
+   "t1": 546.39,
+   "art": "M01a",
+   "action": "JOB_A, has risen to his feet in the ashes and faces ELIPHAZ, BILDAD, and ZOPHAR, who sit o",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 546.39,
+   "t1": 552.43,
+   "art": "M03a",
+   "action": "Close view of JOB_A, speaking with dignity, a spark of strength in his tired eyes. ONE. Du",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 552.43,
+   "t1": 558.12,
+   "art": "M07a",
+   "action": "A wild ox, a grey wild donkey with her foal and two gazelles stand together at a small wat",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 558.12,
+   "t1": 563.31,
+   "art": "M08a",
+   "action": "Under clear green water a shoal of silver-brown fish swims over smooth stones, with shafts",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 563.31,
+   "t1": 567.92,
+   "art": "M09a",
+   "action": "JOB_A, stands and points with one open hand to the wide plain, the hills and the clouded s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 567.92,
+   "t1": 571.72,
+   "art": "M10a",
+   "action": "Close view: an old, blotched hand holds the tiny hand of a newborn child that lies wrapped",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 571.72,
+   "t1": 575.52,
+   "art": "M10b",
+   "action": "JOB_A, seen small from behind, sits again on the pale ash heap and looks to the horizon, w",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 575.52,
+   "t1": 582.02,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "A01a": 1,
   "A01b": 1,
@@ -2821,7 +3614,18 @@
   "K15a": 2,
   "F24a": 2
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   137.52,
+   191.29
+  ],
+  "strike": 191.29,
+  "resolve": 205.29,
+  "swell": [
+   497.37,
+   508.21
+  ]
+ },
  "card_title": "The Trial of Job",
  "card_notes": [
   "Every spoken word is Scripture. Job 1-2 is complete; the speeches are selected verses.",
