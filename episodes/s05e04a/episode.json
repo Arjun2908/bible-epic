@@ -86,7 +86,6 @@
   "IMAGINED": "Painted as something only spoken of: in soft, pale light, the edges of the picture fading into haze",
   "OPENBG": "Behind there are only bare limestone hills, dry grass and sky: no tents, no walls, no buildings, no animals",
   "CITY": "the City of David: a small walled town on a narrow, steep ridge between two deep valleys, with low flat-roofed houses of pale stone behind a high wall of huge, rough boulders, and stepped stone terraces down its slope; no domes, no arches, no pointed roofs, no battlements, no flags, no great temple",
-  "PALACE": "David's new house: a large, plain two-storey house of smooth, squared pale stone with beams, posts and doors of red-brown cedar wood; no columns of marble, no arches, no domes, no carving",
   "PALROOM": "a plain, spacious room with walls of smooth pale stone and a ceiling and posts of red-brown cedar wood; no carving, no pictures, no writing, no arches",
   "PALBG": "Behind there are only a smooth pale stone wall and one cedar-wood post in soft shadow: indoors, no windows, no animals, no tents",
   "WINDOW": "a square upper window that is only an empty opening in a smooth pale stone wall, with a plain cedar-wood frame, without bars and without glass",
@@ -99,6 +98,8 @@
   "MIGHTY": "Israelite soldiers, weather-beaten bearded men with warm olive-brown skin and dark hair, in knee-length tunics of cream, brown and grey wool with plain brown leather corselets, each with a plain blue-grey cloth band round his forehead, with bronze-tipped spears and round wooden shields faced with plain hide, without helmets and without cloaks",
   "AMMON": "Ammonites, men with light brown skin, straight black hair to the shoulders and pointed black beards, in ankle-length robes of dull yellow and brown wool with fringed hems and stiff, round, dark felt caps",
   "NOPIC": "No writing, no letters and no border lines",
+  "INDOOR": "The picture is wholly indoors: only bare stone walls and a stone floor on every side, no window, no opening to the outside, no sky, no hills, no landscape. No people anywhere in the picture",
+  "TSLEEVE": "a long sleeve woven in stripes of crimson, gold-yellow, deep blue and green",
   "NODEAD": "No dead or wounded people, no blood and no bodies are to be seen anywhere",
   "ROOF": "the flat roof terrace of David's house, a plain floor of smooth pale stone with a low, plain parapet, high above the flat roofs of a small walled town",
   "SERVK": "servants of the king, bearded Israelite men of about thirty with warm olive-brown skin, in plain knee-length tunics of brown and grey-blue wool, unarmed",
@@ -2316,7 +2317,7 @@
    "verses": "11:4",
    "tag": "I",
    "refs": [],
-   "prompt": "A closed door of plain red-brown cedar wood at the end of a dark stone passage at night, a thin line of lamplight under it. {EMPTY}. {NOPIC}. Medium view."
+   "prompt": "A closed door of plain red-brown cedar wood without any lock or handle at the end of a dark, narrow stone passage at night, a thin line of lamplight under it. {INDOOR}. {NOPIC}. Medium view."
   },
   {
    "id": "A04d",
@@ -2755,7 +2756,7 @@
    "verses": "11:27",
    "tag": "I",
    "refs": [],
-   "prompt": "{PALACE}, stands dark and silent on its ridge at night under a heavy, starless sky, one single small light in a window. {EMPTY}. Wide view."
+   "prompt": "Night over {CITY}: among its many dark flat roofs one larger plain house of smooth pale stone, with one single small lit window, under a heavy, starless sky. {EMPTY}. Wide view."
   },
   {
    "id": "B01a",
@@ -2912,7 +2913,7 @@
    "verses": "12:8",
    "tag": "T",
    "refs": [],
-   "prompt": "{MEMORY}. A plain gold crown and a gold armlet lie on a folded deep-red royal robe on an empty high-backed wooden chair. {EMPTY}. {PALBG}. Medium view."
+   "prompt": "{MEMORY}. A plain, narrow, smooth gold head band without any points and a plain gold armlet lie on a folded deep-red wool robe on an empty high-backed wooden chair. {INDOOR}. Medium view."
   },
   {
    "id": "B08b",
@@ -3003,7 +3004,7 @@
    "verses": "12:12",
    "tag": "T",
    "refs": [],
-   "prompt": "{IMAGINED}. Seen from behind, a dense crowd of Israelites in a sunlit street looks up in silence at the roof of a large stone house. {NOPIC}. Wide view."
+   "prompt": "{IMAGINED}. Seen from behind, a dense crowd of Israelites in a sunlit street stands in silence and looks up at one large plain stone house whose flat roof is quite empty: nobody and nothing on the roof. {NOPIC}. Wide view."
   },
   {
    "id": "B13a",
@@ -3041,7 +3042,7 @@
    "refs": [
     "NATHAN"
    ],
-   "prompt": "{NATHAN}, stands at the open cedar door, half turned to go, and speaks a last word back into the room with great sadness. {ONE}. {PALBG}. Medium view."
+   "prompt": "{NATHAN}, stands on the threshold of a doorway, half turned to go, one hand on the plain stone door frame, and speaks a last word back into the room with great sadness. A plain opening in a pale stone wall: no door, no lock, no handle. {ONE}. Medium view."
   },
   {
    "id": "B14b",
@@ -3458,7 +3459,7 @@
    "verses": "13:5",
    "tag": "T",
    "refs": [],
-   "prompt": "{IMAGINED}. Close view: a woman's hand with a striped sleeve holds out a small round flat cake to a man's hand with a wine-purple sleeve. {HANDS}: exactly two hands. {CHAMBERBG}."
+   "prompt": "{IMAGINED}. Close view: a woman's hand, coming from {TSLEEVE}, holds out a small round flat cake to a man's open hand coming from a wine-purple sleeve with a yellow border. {HANDS}: exactly two hands. {CHAMBERBG}."
   },
   {
    "id": "C06a",
@@ -3530,7 +3531,7 @@
    "verses": "13:8",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: two capable woman's hands with striped sleeves lay small round flat cakes on a hot baking pan over glowing coals. {HANDS}: exactly two hands."
+   "prompt": "Close view: two capable woman's hands, each coming from {TSLEEVE}, lay small round flat cakes on a hot baking pan over glowing coals. {HANDS}: exactly two hands."
   },
   {
    "id": "C09a",
@@ -3574,7 +3575,7 @@
    "verses": "13:11",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: a man's hand with a wine-purple sleeve has seized a woman's wrist in a striped sleeve; a clay dish tips from her other hand and round cakes fall. {HANDS}: exactly three hands. Dark background."
+   "prompt": "Close view: a man's hand, coming from a wine-purple sleeve with a yellow border, has seized the wrist of a woman's hand, coming from {TSLEEVE}. {HANDS}: exactly two hands. Nothing else in the picture. The background is plain dark shadow."
   },
   {
    "id": "C11b",
@@ -3627,14 +3628,14 @@
    "verses": "13:14",
    "tag": "T",
    "refs": [],
-   "prompt": "A plain wooden door, shut, at the end of a dark stone passage; on the floor before it lie a broken clay dish and a few scattered round cakes. {EMPTY}. {NOPIC}. Medium view."
+   "prompt": "A plain wooden door without any lock or handle, tightly shut, at the end of a dark, narrow stone passage; on the floor before it lie a broken clay dish and a few scattered small round cakes. {INDOOR}. {NOPIC}. Medium view."
   },
   {
    "id": "C14b",
    "verses": "13:14",
    "tag": "I",
    "refs": [],
-   "prompt": "A small clay oil lamp on a stone ledge, its flame just gone out, a thin thread of smoke rising from the wick in the dark. {EMPTY}. Close view."
+   "prompt": "A small clay oil lamp on a ledge in a bare stone wall, its flame just gone out, a thin thread of smoke above the wick, everything else in darkness. {INDOOR}. Close view."
   },
   {
    "id": "C15a",
@@ -3947,7 +3948,7 @@
    "verses": "13:31",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: two hands grip the neckline of a cream wool robe with a dark-blue border and tear it. {HANDS}: exactly two hands. {NOBLOOD}. A cream undertunic is seen beneath."
+   "prompt": "Close view from the front: King David's own two hands, coming from cream wool sleeves with dark-blue borders, grip the neckline of the cream robe with a dark-blue border that he himself is wearing and tear it open over his chest; a cream undertunic is seen beneath. {HANDS}: exactly two hands. {NOBLOOD}. His face is not in the picture."
   },
   {
    "id": "C32a",
@@ -4148,7 +4149,7 @@
    "verses": "51:12",
    "tag": "I",
    "refs": [],
-   "prompt": "Morning light falls through a small window opening on a plain wooden lyre that leans against a stone wall. {EMPTY}. {NOPIC}. Medium view."
+   "prompt": "Morning light falls from the left on a plain wooden lyre that leans against a bare stone wall in a quiet room. {INDOOR}. {NOPIC}. Medium view."
   },
   {
    "id": "P17a",
@@ -5124,7 +5125,7 @@
    "id": "V-C11a",
    "from": "C11a",
    "duration": 6,
-   "prompt": "Animate this painting. The hand holds the wrist fast; the woman's hand pulls back. The dish and the cakes stay in the air as they are painted. Exactly three hands. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The hand holds the wrist fast; the woman's hand pulls back a little. Exactly two hands. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-C11b",
@@ -5548,7 +5549,94 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01b": 1,
+  "A02c": 1,
+  "A04a": 2,
+  "A08b": 2,
+  "A11b": 3,
+  "A14b": 3,
+  "A15a": 1,
+  "A17a": 2,
+  "A17c": 2,
+  "A20b": 3,
+  "A21a": 2,
+  "A21c": 1,
+  "A21d": 2,
+  "A22a": 2,
+  "A23b": 3,
+  "A24a": 3,
+  "B01a": 3,
+  "B01c": 1,
+  "B02a": 2,
+  "B03a": 2,
+  "B03b": 2,
+  "B03c": 2,
+  "B03d": 3,
+  "B04a": 2,
+  "B04b": 3,
+  "B04c": 3,
+  "B06a": 1,
+  "B07b": 2,
+  "B07c": 2,
+  "B07d": 3,
+  "B08b": 2,
+  "B09b": 1,
+  "B10a": 3,
+  "B10b": 3,
+  "B11a": 2,
+  "B11b": 1,
+  "B14b": 1,
+  "B15a": 2,
+  "B16a": 2,
+  "B16b": 1,
+  "B17a": 2,
+  "B17b": 2,
+  "B18b": 3,
+  "B18c": 1,
+  "B18d": 1,
+  "B19a": 2,
+  "B19b": 2,
+  "B20a": 3,
+  "B21b": 2,
+  "B22b": 2,
+  "B23b": 1,
+  "B27b": 3,
+  "B28b": 3,
+  "B29b": 1,
+  "B30b": 2,
+  "B31a": 3,
+  "B31c": 2,
+  "C17b": 2,
+  "C18b": 1,
+  "C23a": 3,
+  "C28c": 3,
+  "C29b": 1,
+  "C29c": 3,
+  "C30b": 2,
+  "C33b": 2,
+  "C34b": 3,
+  "C34c": 1,
+  "C35b": 2,
+  "C36b": 2,
+  "P01a": 3,
+  "P01b": 2,
+  "P02a": 1,
+  "P03a": 1,
+  "P10a": 2,
+  "P10b": 1,
+  "P11a": 3,
+  "P17a": 1,
+  "P17b": 2,
+  "REF-ABSALOM": 1,
+  "REF-AMNON": 3,
+  "REF-BATHSHEBA": 2,
+  "REF-DAVID-FIFTY": 1,
+  "REF-JOAB-FIFTY": 3,
+  "REF-JONADAB": 1,
+  "REF-TAMAR-DAVID": 1,
+  "REF-URIAH": 2
+ },
  "cues": [],
  "card_title": "You Are That Man",
  "card_notes": [
