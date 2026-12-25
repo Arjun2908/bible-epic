@@ -63,7 +63,7 @@
   "NIGHTST": "a dark, narrow street in Jerusalem at night between plain, flat-roofed stone houses, deep blue shadow and faint moonlight, no lamps, no arches, no people",
   "GARDEN": "an old olive grove on a hillside by night: thick, twisted grey trunks and dark leaves, rough stones and thin grass, in dim blue-grey moonlight; no buildings, no lamps, no fire, no moon in the picture",
   "GBG": "Behind there are only dark olive trunks and deep blue night shadow, out of focus: no people, no lights",
-  "MEN": "guards and servants of the high priest, bearded Jewish men of twenty-five to fifty in knee-length tunics of brown, grey, dull green and dark-blue wool with leather belts and plain cloth caps, some with short, plain iron swords hanging at the belt, some with rough wooden clubs, a few with burning torches; no armour, no helmets, no shields, no spears, no Roman soldiers",
+  "MEN": "guards and servants of the high priest, bearded Jewish men of twenty-five to fifty in knee-length tunics of brown, grey, dull green and dark-blue wool with leather belts and plain cloth caps, some with short, plain iron swords in the belt, some with rough wooden clubs, a few with burning torches; no armour, no helmets, no shields, no spears, no Roman soldiers",
   "MALCH": "the servant of the high priest, a stout, clean-looking man of about thirty-five with short curly brown hair and a short brown beard, in a knee-length tunic of dull yellow wool with a dark belt",
   "BOUND": "his wrists tied together in front of him with a plain rope",
   "FIREBG": "Behind there is only a dark courtyard wall of pale limestone blocks in dim, reddish firelight, out of focus: no windows",
@@ -1101,10 +1101,10 @@
    "id": "A49a",
    "tag": "T",
    "refs": [
-    "JUDAS_I",
-    "JESUS"
+    "JESUS",
+    "JUDAS_I"
    ],
-   "prompt": "Close view by torchlight: {JUDAS_I}, on the right, kisses the cheek of {JESUS}, on the left, one hand on his shoulder; Jesus stands still and looks at him with open eyes. {TWO}. {GRAVE}. {GBG}. {NOHALO}."
+   "prompt": "Close view by torchlight: {JESUS}, on the left, stands facing us, still and upright, his eyes open and sad, his lips closed. {JUDAS_I}, on the right, has leaned in from the side and touches Jesus's cheekbone, just in front of the ear, with his lips; his face is seen in profile beside Jesus's head and partly hidden behind it, his hand on Jesus's shoulder. The mouth of Jesus is fully visible and free: the greeting kiss is on the side of the cheek, far from the mouth. {TWO}. {GRAVE}. {GBG}. {NOHALO}."
   },
   {
    "id": "A50a",
@@ -1134,7 +1134,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "By torchlight: {JESUS}, on the left, gently lays his hand over the right ear of {MALCH}, who kneels on the right and looks up at him in astonishment. {TWO}. No blood, no wound. {SAD}. {GBG}. Medium-close view. {NOHALO}."
+   "prompt": "By torchlight, both seen from the side: {MALCH}, kneels on the left and faces to the right, so that we see the right side of his head; on the right stands {JESUS}, facing to the left, bends down to him and lays his cupped hand over the man's right ear, on the side of the head that is turned to us. The man's eyes, nose and mouth are not covered; he looks up in astonishment. {TWO}. No blood, no wound. {SAD}. {GBG}. Medium view. {NOHALO}."
   },
   {
    "id": "A52a",
@@ -1199,7 +1199,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "In {NIGHTST}, here lit by three torches: {JESUS}, {BOUND}, is led away from us up the street between {MEN}, seen from behind. {TASSEL}. Wide view. {NOHALO}."
+   "prompt": "In {NIGHTST}, here lit by three torches: {JESUS}, with short black hair, {BOUND}, is led away from us up the street in the middle of eight bearded men seen from behind, in knee-length tunics of brown, grey, dull green and dark-blue wool. Their heads are bare or wound with plain long head cloths: no caps, no skullcaps, no hats. Some carry rough wooden clubs. {TASSEL}. Everyone is seen from behind. Wide view. {NOHALO}."
   },
   {
    "id": "A58a",
@@ -1504,7 +1504,7 @@
    "id": "V-A51a",
    "from": "A51a",
    "duration": 6,
-   "prompt": "Animate this painting. He holds his right ear and sinks a little lower; the sword is already past him and points to the ground. No blood. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. Only the man in yellow moves: he presses his hand to his ear and sinks a little lower, away from the blade. The sword and the arm that holds it are a still painting and do not move. No blood. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-L51a",
@@ -1516,7 +1516,7 @@
    "id": "V-A52a",
    "from": "A52a",
    "duration": 6,
-   "prompt": "Animate this painting. He speaks firmly with his hand lifted; the other man slowly lets the sword sink until its point touches the ground. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He speaks firmly with his hand lifted; the other man lowers his eyes. The sword stays low at his side and does not move. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A54a",
@@ -1682,7 +1682,63 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A36a": 1,
+  "A37a": 2,
+  "A38a": 2,
+  "A39a": 1,
+  "A39b": 2,
+  "A39c": 1,
+  "A40a": 1,
+  "A40b": 2,
+  "A41a": 2,
+  "A42a": 1,
+  "A43a": 1,
+  "A44a": 2,
+  "A45a": 3,
+  "A46a": 3,
+  "A47a": 2,
+  "A48a": 1,
+  "A50a": 1,
+  "A51a": 2,
+  "A52a": 1,
+  "A52b": 1,
+  "A53a": 1,
+  "A54a": 3,
+  "A55a": 2,
+  "A55b": 2,
+  "A56a": 2,
+  "A56b": 2,
+  "A58a": 3,
+  "A58b": 2,
+  "A59a": 2,
+  "A60a": 2,
+  "A61a": 2,
+  "A61b": 1,
+  "A62a": 1,
+  "A63a": 3,
+  "A63b": 1,
+  "A64a": 2,
+  "A64b": 2,
+  "A65a": 3,
+  "A66a": 1,
+  "A67a": 2,
+  "A67b": 1,
+  "A69a": 1,
+  "A70a": 1,
+  "A71a": 3,
+  "A72a": 2,
+  "A73a": 2,
+  "A74a": 1,
+  "A74b": 2,
+  "A75a": 2,
+  "A75b": 1,
+  "A75c": 2,
+  "L49a": 3,
+  "A49a": 1,
+  "L51a": 1,
+  "A57a": 1
+ },
  "cues": {},
  "card_title": "The Upper Room to the Cross, part 3 of 5: Gethsemane and the high priest's house",
  "card_notes": [

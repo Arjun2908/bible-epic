@@ -8,7 +8,7 @@ B = {k: u['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'NOPEOPLE', 'NO
 B.update({
  "GARDEN": "an old olive grove on a hillside by night: thick, twisted grey trunks and dark leaves, rough stones and thin grass, in dim blue-grey moonlight; no buildings, no lamps, no fire, no moon in the picture",
  "GBG": "Behind there are only dark olive trunks and deep blue night shadow, out of focus: no people, no lights",
- "MEN": "guards and servants of the high priest, bearded Jewish men of twenty-five to fifty in knee-length tunics of brown, grey, dull green and dark-blue wool with leather belts and plain cloth caps, some with short, plain iron swords hanging at the belt, some with rough wooden clubs, a few with burning torches; no armour, no helmets, no shields, no spears, no Roman soldiers",
+ "MEN": "guards and servants of the high priest, bearded Jewish men of twenty-five to fifty in knee-length tunics of brown, grey, dull green and dark-blue wool with leather belts and plain cloth caps, some with short, plain iron swords in the belt, some with rough wooden clubs, a few with burning torches; no armour, no helmets, no shields, no spears, no Roman soldiers",
  "MALCH": "the servant of the high priest, a stout, clean-looking man of about thirty-five with short curly brown hair and a short brown beard, in a knee-length tunic of dull yellow wool with a dark belt",
  "BOUND": "his wrists tied together in front of him with a plain rope",
  "FIREBG": "Behind there is only a dark courtyard wall of pale limestone blocks in dim, reddish firelight, out of focus: no windows",
@@ -64,11 +64,11 @@ S('A50a', "In {GARDEN}: {JESUS}, stands in the middle with calm face and open, e
 S('L49a', "In {GARDEN}, by torchlight: {PETER}, in front, and two other disciples in green and slate-blue tunics press forward with alarmed faces; Peter's hand is on the hilt of a short, plain iron sword at his belt. {THREE}. Medium view.",
   "They speak in alarm; his hand tightens on the hilt. The sword stays in its sheath." + E3 + F)
 S('A51a', "By torchlight: a strong man's hand in a rust-brown sleeve swings a short, plain, dull iron sword past the head of {MALCH}, who ducks away and claps his right hand over his right ear, his face twisted with pain. No blood is seen. Medium-close view.",
-  "He holds his right ear and sinks a little lower; the sword is already past him and points to the ground. No blood." + F)
+  "Only the man in yellow moves: he presses his hand to his ear and sinks a little lower, away from the blade. The sword and the arm that holds it are a still painting and do not move. No blood.")
 S('L51a', "By torchlight: {JESUS}, on the left, gently lays his hand over the right ear of {MALCH}, who kneels on the right and looks up at him in astonishment. {TWO}. No blood, no wound. {SAD}. {GBG}. Medium-close view.",
   "His hand rests quietly on the man's ear; the man's face slowly loosens. No light comes from the hand." + E2 + MANT + F)
 S('A52a', "In {GARDEN}: {JESUS}, turns with a firm, lifted open hand to {PETER}, who stands before him with a short iron sword lowered in his hand. {TWO}. {GRAVE}. Medium view.",
-  "He speaks firmly with his hand lifted; the other man slowly lets the sword sink until its point touches the ground." + E2 + LIPS + MANT + F)
+  "He speaks firmly with his hand lifted; the other man lowers his eyes. The sword stays low at his side and does not move." + E2 + LIPS + MANT + F)
 P('A52b', "A short, plain, dull iron sword lies on dark earth among olive roots and fallen leaves, in faint torchlight. {NOPEOPLE}. Close view.", 'D')
 P('A53a', "High above the black tops of olive trees the whole night sky is filled with countless rows of small, still, pale lights in even ranks, reaching from horizon to horizon, silent and waiting. No figures, no wings, no faces. {EMPTY}. Very wide view.", 'I')
 S('A54a', "Close view of the face of {JESUS}, by torchlight, speaking with quiet certainty. {ONE}. {GBG}. {SAD}.",
