@@ -23,9 +23,13 @@ def build():
     os.makedirs(ROOT, exist_ok=True)
     if not os.path.isdir(os.path.join(ROOT, 'src1')):
         import shutil, time
-        for attempt in range(6):      # GitHub sometimes answers 403 when many runs clone at once: wait and try again; the last failure still stops the run
-            if subprocess.run(['git', 'clone', '-q', '--depth', '1', SRC_REPO, os.path.join(ROOT, 'src1')], check=attempt == 5).returncode == 0: break
-            shutil.rmtree(os.path.join(ROOT, 'src1'), ignore_errors=True); time.sleep(15 * (attempt + 1))
+        for attempt in range(2):      # GitHub sometimes answers 403 when many runs clone at once: wait and try again
+            if subprocess.run(['git', 'clone', '-q', '--depth', '1', SRC_REPO, os.path.join(ROOT, 'src1')]).returncode == 0: break
+            shutil.rmtree(os.path.join(ROOT, 'src1'), ignore_errors=True); time.sleep(10)
+        else:                         # still refused: the same files, packed from commit 48a9feb of SRC_REPO (4 Aug 2025), its newest commit on 25 Dec 2026; they build a byte-identical bsb.json
+            import tarfile
+            os.makedirs(os.path.join(ROOT, 'src1')); print('source download refused: using the packed copy of commit 48a9feb')
+            with tarfile.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bsb_source_48a9feb.tar.xz')) as z: z.extractall(os.path.join(ROOT, 'src1'), filter='data')
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'src1', '*.usfm'))):
         book = os.path.basename(f)[2:5]; out[book] = {}
