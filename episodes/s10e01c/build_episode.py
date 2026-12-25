@@ -190,7 +190,7 @@ S('D10a', "In a dark prison cell an old man, a young woman and a boy of about fi
   "The three sit still and breathe quietly, hand in hand." + N('three people') + SHUT + EYES + FR)
 P('D11a', "{EARTHB}, climbs out of a wide, dark crack in a dry, brown plain, earth falling from its shaggy back. {NOTCUTE}. {NOBLOOD}. {NOPEOPLE}. Wide view.")
 S('D11b', "Close view of the head of {EARTHB}, looking straight at us; a dull, red glow comes from between its slightly open lips. {NOTCUTE}. {NOBLOOD}. Dark background.",
-  "It looks at us and does not move; the dull glow stays as it is painted." + N('one creature with two horns') + FR)
+  "It looks at us and does not move, its mouth stays as far open as it is painted; the thin smoke drifts a little." + N('one creature with two horns') + FR)
 P('D12a', "{EARTHB}, stands on the left on a stone step and drives a great crowd of {EARTHLY}, with its look to their knees; far behind on a mountain stands the dark outline of a many-headed beast. {NOTCUTE}. {NOBLOOD}. {NOWRITE}. Very wide view.")
 S('D13a', "On a wide square at dusk one tall, broad pillar of fire comes down from a dark cloud onto the bare stones, and {EARTHLY}, all round stand back with lifted hands and amazed faces. Nobody is hurt. {NOWRITE}. Wide view.",
   "The pillar of fire flickers where it is painted; the people stare and stay where they are." + SHUT + FR)
