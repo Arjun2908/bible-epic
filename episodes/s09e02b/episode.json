@@ -1041,7 +1041,7 @@
    "id": "A08a",
    "tag": "T",
    "refs": [],
-   "prompt": "In early evening light {THREEM}, walk away from us along {COAST}, seen from behind, small bundles on their backs, leaving {CAES}, behind them out of the picture. {THREE}. Wide view."
+   "prompt": "In early evening light {THREEM}, walk along {COAST}, toward us, small bundles on their backs; behind them, already far away, lies {CAES}, which they have left. Their backs are turned to the city and we see their faces. {THREE}. Wide view from the front."
   },
   {
    "id": "A09a",
@@ -1055,7 +1055,7 @@
    "refs": [
     "PETER"
    ],
-   "prompt": "{PETER}, climbs the last of the narrow outside stone steps to {ROOFT}. {ONE}. Wide view."
+   "prompt": "Seen from below and from behind: {PETER}, his back to us, climbs narrow outside stone steps on the wall of a small stone house up toward its flat roof; above him only the blue noon sky. We see his back. {ONE}. Medium-wide view."
   },
   {
    "id": "A09c",
@@ -1113,7 +1113,7 @@
    "refs": [
     "PETER"
    ],
-   "prompt": "On {ROOFT}: {PETER}, has sprung to his feet and stands before the edge of the great white sheet with its animals on the right, his face lifted, listening to a voice from above. {ONE}. {NOHALO}. Medium-wide view."
+   "prompt": "On a flat stone roof by the blue sea in clear noon light: {PETER}, on the left, has sprung to his feet and looks up into the sky, listening, his arms at his sides; on the right, close beside him, hangs the edge of a great white linen sheet just above the roof, and on it stand, alive and upright, a goat, a pig, a camel and a hare. {ONE}. {NOHALO}. Medium-wide view."
   },
   {
    "id": "A14a",
@@ -1135,7 +1135,7 @@
    "id": "A16a",
    "tag": "T",
    "refs": [],
-   "prompt": "High in the pale open sky {SHEET}, now gathered and closed like a bundle, is drawn up into a wide, soft, white brightness, small and far above the blue sea. {FORMLESS}. {NOPEOPLE}. Very wide view."
+   "prompt": "Nothing but sky: high in the wide, pale, open noon sky a white linen cloth, its four corners drawn together like a closed bundle, rises into a wide, soft, white brightness. No land, no sea, no hill, no building. {FORMLESS}. {NOPEOPLE}. Wide view, looking straight up."
   },
   {
    "id": "A16b",
@@ -1276,12 +1276,6 @@
    "prompt": "In {CHOUSE}: {PETER}, stands on the left and speaks openly, one open hand laid on his own chest; before him sit {CORN}, and several of {HOUSEH}, listening; behind Peter stand two bearded Jewish men in grey and ochre tasselled mantles. Medium-wide view."
   },
   {
-   "id": "A28b",
-   "tag": "T",
-   "refs": [],
-   "prompt": "{MEMORY}. {NOPEOPLE}. The great white linen sheet with its many quiet animals hangs far off and small in a bright sky over the sea. Wide view."
-  },
-  {
    "id": "A29a",
    "tag": "T",
    "refs": [
@@ -1373,7 +1367,7 @@
    "refs": [
     "PETER"
    ],
-   "prompt": "In {CHOUSE}: {PETER}, stands on the left, his hand still lifted in the middle of a word; before him all of {HOUSEH}, about fifteen people, have lifted their faces and hands in sudden joy, their clothes and hair stirred by a breath of air, in clear, even brightness that fills the whole room. {FORMLESS}. No flames. {NOHALO}. Wide view."
+   "prompt": "In {CHOUSE}: {PETER}, stands on the left, his hand still lifted in the middle of a word; before him all of {HOUSEH}, about fifteen people, sit and kneel close together and have lifted their faces and open hands, overwhelmed with awe and wonder, tears in some eyes, their lips just parted; nobody laughs and no teeth show. Clear, even brightness fills the whole room. {FORMLESS}. No flames. {NOHALO}. Wide view."
   },
   {
    "id": "A45a",
@@ -1685,12 +1679,6 @@
    "prompt": "Animate this painting. Only the bearded man in the rust-brown tunic speaks, quietly; everyone else listens with closed lips. His lips barely part: his mouth never opens wide and no teeth show. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A28b",
-   "from": "A28b",
-   "duration": 6,
-   "prompt": "Animate this painting. The far white sheet hangs still. The sky is a still painting and does not change. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
-  },
-  {
    "id": "V-A29a",
    "from": "A29a",
    "duration": 6,
@@ -1806,7 +1794,41 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01a": 2,
+  "A04b": 1,
+  "A06a": 3,
+  "A09a": 1,
+  "A09c": 1,
+  "A10a": 3,
+  "A10b": 3,
+  "A11a": 3,
+  "A11b": 1,
+  "A12a": 2,
+  "A12b": 2,
+  "A14a": 1,
+  "A15a": 2,
+  "A16b": 1,
+  "A17a": 1,
+  "A17b": 1,
+  "A18a": 1,
+  "A19a": 2,
+  "A20a": 3,
+  "A20b": 3,
+  "A21a": 1,
+  "A22a": 1,
+  "A23a": 3,
+  "A23b": 1,
+  "A23c": 1,
+  "A29a": 1,
+  "A34a": 1,
+  "A35a": 1,
+  "A36a": 2,
+  "A39a": 3,
+  "A43a": 2,
+  "A45a": 2,
+  "A46b": 1
+ },
  "cues": {},
  "card_title": "What God Has Made Clean",
  "card_notes": [
@@ -1815,53 +1837,93 @@
  ],
  "notes": [
   "Text: Acts 10 complete, one beat per verse, cut from the BSB text by program.",
-  "ON BUDGET HOLD: nothing is generated. 10:36-41 retells the life of Jesus: the file lists pictures already made in other units under 'borrowed' (unit, art, beat). Take the still or clip chosen in that unit's episode file; check there that it was kept.",
+  "10:36-41 retells the life of Jesus with pictures already made in other units (list 'reuse', pipeline/reuse.py).",
   "Speakers: N narrator, AN the angel, CO Cornelius, VO the voice from heaven and the Spirit (10:13, 15, 19-20; changeable), PE Peter, MS the messengers.",
   "Still ids: A, then the verse and a letter; clips are V-<still id> (r = retake). Tags: T from the text, I inferred, D dramatized, REF character sheet (no clip).",
   "10:1 the Italian Regiment is not identified further; no eagles, statues or writing are shown. Cornelius is a different man from the centurion of Capernaum and has his own sheet; at home he wears no armour (I). 10:3 the angel is a man in radiant clothing (10:30), without wings, face not seen.",
   "10:11-12 the sheet hangs by its four corners from the open sky and nobody holds it; the kinds of animals are I from 'all kinds'. 10:16 the vision happens three times: at assembly A13a, A14a and A15a may be shown again. Nothing is killed or eaten.",
   "10:23 'some of the brothers' are painted as six (Acts 11:12). 10:28 is spoken as written. 10:44 the text names no flames or wind here: only lifted faces and plain brightness (I). 10:48 the baptism in the sea near the city is I: the text names neither the place nor the manner."
  ],
- "borrowed": [
+ "reuse": [
   {
+   "id": "R37a",
+   "v": 37,
    "unit": "s08e02a",
-   "art": "A17a",
-   "beat": "bact10_37"
+   "still": "A17a",
+   "take": 1,
+   "clip": "V-A17a",
+   "tag": "T",
+   "shows": "Wide view of {JORDAN} under torn grey clouds: on the right, ankle-deep in the shallow water, stands Jesus, a first-centu"
   },
   {
+   "id": "R38a",
+   "v": 38,
    "unit": "s08e02a",
-   "art": "A16e",
-   "beat": "bact10_38"
+   "still": "A16e",
+   "take": 1,
+   "clip": "V-A16e",
+   "tag": "T",
+   "shows": "At the edge of {JORDAN}: {JESUS}, stands in the shallow water, soaked, his face lifted, and {DOVE}, settles on his shoul"
   },
   {
+   "id": "R38b",
+   "v": 38,
    "unit": "s08e03a",
-   "art": "A34a",
-   "beat": "bact10_38"
+   "still": "A34a",
+   "take": 1,
+   "clip": "V-A34a",
+   "tag": "T",
+   "shows": "By lamplight at a low doorway: {JESUS}, lays his hand on the forehead of a feverish little girl of five in the arms of h"
   },
   {
+   "id": "R38c",
+   "v": 38,
    "unit": "s08e03a",
-   "art": "A41b",
-   "beat": "bact10_38"
+   "still": "A41b",
+   "take": 3,
+   "clip": "V-A41b",
+   "tag": "T",
+   "shows": "On a country road: {JESUS}, bends down on the right and lays his open hand on the shoulder of {LEPER}, who kneels on the"
   },
   {
+   "id": "R39a",
+   "v": 39,
    "unit": "s08e07e",
-   "art": "L41a",
-   "beat": "bact10_39"
+   "still": "L41a",
+   "take": 1,
+   "clip": "V-L41a",
+   "tag": "T",
+   "shows": "Close view of {CRIMB}, his head against a rough wooden beam, his eyes lowered in shame, admitting his guilt. Only his he"
   },
   {
+   "id": "R40a",
+   "v": 40,
    "unit": "s08e08a",
-   "art": "D24b",
-   "beat": "bact10_40"
+   "still": "D24b",
+   "take": 1,
+   "clip": null,
+   "tag": "T",
+   "shows": "{NOPEOPLE}. {TOMBX}, by day: the stone stands rolled aside, and through the low, open doorway sunlight falls on an empty"
   },
   {
+   "id": "R41a",
+   "v": 41,
    "unit": "s08e08b",
-   "art": "A43a",
-   "beat": "bact10_41"
+   "still": "A43a",
+   "take": 2,
+   "clip": "V-A43a",
+   "tag": "T",
+   "shows": "{UPPER}: {JESUS}, sits on a mat at a low table with a clay plate before him and eats a small piece of fish which he hold"
   },
   {
+   "id": "R41b",
+   "v": 41,
    "unit": "s08e08b",
-   "art": "C13a",
-   "beat": "bact10_41"
+   "still": "C13a",
+   "take": 2,
+   "clip": "V-C13a",
+   "tag": "T",
+   "shows": "On the pebble beach {DAWNL}: {JESUS}, holds out a flat round loaf to {PETER}, who sits on a stone on the right and recei"
   }
  ]
 }
