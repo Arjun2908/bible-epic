@@ -205,7 +205,7 @@ S('E12a', "Close view of {JESUS_K}, looking straight at us, holy and calm. {ONE}
   "He looks straight ahead and does not move. His eyes stay exactly as they are painted. His lips stay closed." + FROZEN)
 P('E13a', "Close view: the long, deep dark-red cloth of a rider's robe falls in heavy folds over the white flank of a horse. No face is seen. {NOBLOOD}. {NOWRITE}. {GOLDBG}.")
 S('E14a', "Out of the open, bright sky behind {JESUS_K}, on {WHORSE}, follows {ARMYW}. {NOWRITE}. {NOHALO}. Very wide view from in front.",
-  "The riders come slowly forward at a walk, the one in the dark-red robe first and alone in front. Nobody carries anything." + KEEP + FR)
+  "The riders sit upright and calm; the horses move their heads a very little and stay where they are. The one in the dark-red robe stays first and alone in front." + KEEP + FR)
 S('E14b', "Close view from the side of four riders on white horses, an old man, a dark-skinned young woman, a red-haired man and a grey-haired woman, in long, plain, pure white linen robes, bareheaded, riding side by side with quiet faces. {FOUR}. {NOWRITE}. {GOLDBG}.",
   "The four ride quietly on at a walk, side by side. Exactly four riders." + CLOSED + EYES + FR)
 P('E15a', "{JESUS_K}, seen from the side, from the chest up; from his lips there goes out, like a word become visible, one long, straight, slender, double-edged sword of pure, clear light. {ONE}. {NOWRITE}. {DARKV}. Solemn, no blood, no violence.")
