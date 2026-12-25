@@ -57,7 +57,7 @@ S('E05b', "In {MEETING}: a close group of believers, four men and three women, h
 S('E06a', "In {MEETING}: four {YOUNGM}, kneel and spread one long, plain linen cloth over a still body, so that only its shape is seen. {FOUR} besides the covered body. Medium view.",
   "The four young men lower the cloth and lay their hands flat on its edges. The covered shape does not move at all. Exactly four men.")
 S('E06b', "Outside the city four {YOUNGM}, two in front and two behind, carry {SHROUDED}, on a plain wooden bier along a stony path toward a low, dark, square opening in a limestone slope. {FOUR}. Overcast grey light. Wide view.",
-  "The four bearers stand still under the bier, seen from the side. The covered shape does not move." + SKY)
+  "The four bearers take one slow step away from us, all with their backs to us; nobody turns round. The covered shape does not move." + SKY)
 S('E07a', "In {MEETING}: {SAPPHIRA}, comes in through the doorway alone with a calm, friendly face; the people nearest to her, seen from behind, make way and look at the floor. Medium view.",
   "She takes one slow step into the room and stops; her face stays calm. The people stand still and look down, seen from behind.")
 S('E08a', "In {MEETING}: {PETER}, on the left, holds out his open palm with a few silver coins on it and asks a question of {SAPPHIRA}, who stands before him on the right. {TWO}. {GRAVE}. Medium view.",
@@ -87,7 +87,7 @@ S('F14a', "In {STREET}: men, women and children of all ages come together from b
 S('F15a', "{STREET}. Along both sides of the street lie {SICK}, on low cots and mats in the sunlight, with their families kneeling beside them, all looking the same way up the street. Wide view.",
   "The people wait; two or three lift their heads a little and look up the street. Nobody stands up." + AIR)
 S('F15b', "In {STREET}: {PETER}, walks past from left to right, seen from the side, his long, plain shadow lying over a sick woman on a mat, who looks up with hope. {TWO}. Medium view.",
-  "The man stands in mid-step and looks down kindly; the shadow on the mat stays exactly where it is painted. The woman lifts her eyes. Exactly two people.")
+  "The man stands in mid-step; the shadow on the paving and on the woman stays exactly where it is painted. The woman lifts her eyes to him. Exactly two people.")
 S('F16a', "On a road below {JERUS}, crowds from the hill villages come toward the city gate: men carry a sick man on a stretcher, a boy leads a blind woman, a mother carries a child. Seen from behind. Clear daylight. Wide view.",
   "The people walk slowly on away from us, small steps, all with their backs to us; nobody turns round." + AIR + SKY)
 S('F16b', "A man of about thirty with tangled hair and a worn grey tunic kneels on the ground, exhausted and at peace, his eyes clear, and holds on to the hand of {PETER}, who bends over him. {TWO}. {STBG}. Medium view.",
@@ -97,13 +97,13 @@ S('F16b', "A man of about thirty with tangled hair and a worn grey tunic kneels 
 S('G17a', "In {COLON}: {CAIAPHAS}, and four leading priests in cream linen robes and wound white turbans look out from between the pillars at a joyful crowd in the court, their faces hard with jealousy. Exactly five men in front. Medium view.",
   "The five men stand still with closed lips and stare at the crowd; the high priest's eyes narrow a little. Exactly five men in front.")
 S('G18a', "In {COURTT}: six {GUARDS}, surround {PETER}, {JOHN_Z}, and {JAMES_Z}, and lead them away by the arms; the three go quietly. Exactly nine men. Medium-wide view.",
-  "The guards hold the three men by the arms and stand; the three look ahead calmly. Nobody struggles. Exactly nine men." + AIR)
+  "The guards hold the three men by the arms and stand; the three look ahead calmly. Nobody struggles. Exactly seven men." + AIR)
 S('G18b', "At dusk two {GUARDS}, push shut the heavy door of {JAIL}; through the last gap the faces of two bearded prisoners are seen in the dark. Medium-wide view.",
   "The two guards lean against the heavy door and it closes the last hand's breadth. It stays shut. Exactly two guards.")
 S('G19a', "By night in {CELL}: {ANGELM}, stands before the heavy door, which stands wide open to the dark night outside; {PETER}, {JOHN_Z}, and {ANDREW}, look up at him from the straw in astonishment, faintly lit by the light of his robe. {FOUR}. {NOHALO}. Medium-wide view.",
   "The three men look up in astonishment and slowly rise a little from the straw. The figure in white stands still with his back to us and never turns; he has no wings and the light of his robe stays exactly as it is painted. Exactly four figures.")
 S('G19b', "By night in front of {JAIL}: {ANGELM}, leads {PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, past two guards who stand upright beside the wall and stare straight ahead without noticing anything. Exactly seven figures. {NOHALO}. Wide view.",
-  "The figure in white and the four men behind him take one or two slow steps; the two guards stand like statues and do not turn their heads. Exactly seven figures.")
+  "The figure in white and the four men behind him take one or two slow steps to the left; the watchman beside the open door stands like a statue and does not turn his head. Exactly six figures.")
 S('G20a', "Close view of {PETER}, by night, lit softly from the left, listening with his whole face to a voice, his lips closed. {ONE}. {NOHALO}. Behind him only a dark limestone wall.",
   "He listens and slowly nods once, his lips closed. The light stays exactly as it is painted. Exactly one man." + EYES)
 S('G21a', "At daybreak {PETER}, {JOHN_Z}, {JAMES_Z}, {ANDREW}, and {THOMAS}, walk side by side, seen from behind, into {COURTT}, still nearly empty in the first grey-golden light. Exactly five men. No sun disc. Wide view.",
@@ -149,7 +149,7 @@ S('H34b', "Two {GUARDS}, lead {PETER}, and {JOHN_Z}, out through a tall, plain d
 S('H35a', "Close view of {GAMALIEL}, speaking calmly and thoughtfully to men outside the picture on the left. {ONE}. {CHBG}.",
   "He speaks calmly. Exactly one man." + LIPS + EYES)
 S('H36a', "{MEMORY}. A proud, tall man with a long black beard and a wide red mantle stands on a rock with arms outstretched before a crowd of some hundreds of men in rough cloaks, seen from behind. Wide view.",
-  "The man on the rock holds his arms stretched out; the crowd stands still with their backs to us." + AIR)
+  "The man on the rock keeps his fist on his chest and slowly nods; the crowd stands still with their backs to us." + AIR)
 S('H36b', "{MEMORY}. A trampled red mantle and an abandoned walking staff lie on an empty, stony desert road; far off, tiny, men hurry away in all directions. No bodies, no blood. Wide view.",
   "The red mantle lies still. Only the tiny men far off move a little further away." + AIR)
 S('H37a', "{MEMORY}. A fierce Galilean man of about forty with a grey-black beard and a green mantle stands on a village well curb and calls to angry farmers with raised, empty fists; at a table in the background a clerk sits with a blank scroll. {NOWRITE}. Medium-wide view.",
