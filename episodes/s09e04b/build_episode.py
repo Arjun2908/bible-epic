@@ -53,6 +53,7 @@ NOTES = ["Text: Acts 22:1-30 and 23:1-35, both chapters complete, one beat per v
  "The opponents are told as written: the crowd, some members of the council and more than forty men of a plot, never a people as a whole; Paul, his nephew and the scribes who defend him (23:9) are Jews too. Pharisees and Sadducees are told apart only by dress (I).",
  "23:23 the numbers (200, 70, 200) are spoken and painted as one long, uncounted column. 23:24 'mounts': Paul rides a brown horse (I). Romans wear plain round helmets without crests; horses have no stirrups.",
  "The Hebrew speech of 22:2 is told and heard in English. Narration is not generated in this unit; shots are laid at assembly."]
-finish(ID, "Take Courage", "Acts 22-23", C, B, VO, NOTES, ["Every spoken word is Scripture: Acts 22 and 23, complete.", "The imagery is artistic interpretation."], e7['style'])
+STYLE = e7['style'].replace('olive and deep blue', 'olive and cream'); assert 'deep blue' not in STYLE      # 'deep blue' in the palette paints blue panels and sleeves into plain rooms
+finish(ID, "Take Courage", "Acts 22-23", C, B, VO, NOTES, ["Every spoken word is Scripture: Acts 22 and 23, complete.", "The imagery is artistic interpretation."], STYLE)
 J = json.load(open(f'episodes/{ID}/episode.json')); J['reuse'] = _reuse; json.dump(J, open(f'episodes/{ID}/episode.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print(len(_reuse), 'reused pictures,', sum(1 for r in _reuse if r['clip']), 'with a clip', '| LYSIAS from s09e04a:', not C['LYSIAS']['desc'].startswith('TEXT OF'))

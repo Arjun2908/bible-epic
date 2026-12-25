@@ -108,7 +108,7 @@ S('B01a', "{FESTUS}, rides a brown horse at a walk up a stony road into bare hil
 S('B02a', "In a plain hall of pale limestone in Jerusalem: {ANANIAS_H}, and three {ELDERSJ}, stand on the left and speak urgently to {FESTUS}, who sits on a plain chair on the right and listens coolly. Exactly five men. Medium-wide view.",
   "One elder speaks urgently with an open hand; the governor sits still and listens. Exactly five men." + LIPS + FR)
 S('B03a', "Night: six men wrapped in dark cloaks crouch behind boulders above a narrow road between bare hills and watch the empty road. Their faces are in shadow. Exactly six men. {NOWRITE}. Pale night sky, no moon. Wide view.",
-  "The six men crouch and keep quite still; one slowly turns his head toward the road. The road stays empty." + SKY + FR)
+  "The men crouch behind the boulders and keep quite still, watching the road. The road stays empty." + SKY + FR)
 S('B04a', "Close view of {FESTUS}, answering briefly, matter-of-fact, one hand raised to end the talk. {ONE}. A plain limestone wall behind.",
   "He speaks briefly, his hand still. His head stays as it is painted." + LIPS + FR)
 S('B05a', "In a plain hall of pale limestone in Jerusalem: {FESTUS}, has risen from a plain chair on the right and holds out his open hand toward the door, as an invitation; three {ELDERSJ}, on the left look at one another, displeased. {FOUR}: four men. {EMPTYH}. Medium view.",
@@ -185,7 +185,7 @@ S('C18a', "Out of a dark, square doorway in a rock wall people of many lands ste
   "The people stand on the threshold in the light; each keeps the place he is painted in and breathes. The doorway stays dark." + SKY + FR, 'I')
 R(26, 18, 's09e02a', 'E18b'); R(26, 19, 's09e02a', 'F20b'); R(26, 20, 's09e02a', 'F20a'); R(26, 20, 's09e02a', 'F28a'); R(26, 20, 's09e03a', 'B14a')
 S('C20a', "In a plain street of a Greek-speaking city {PAUL}, without chains, speaks with an open hand to a small, mixed group: two Jewish men in tasselled mantles, a Greek couple in white and blue, a slave boy. {DAYL}. Medium view.",
-  "Paul speaks, his open hand still; the five people listen. Everyone stays where he stands." + LIPS + SKY + FR)
+  "Paul speaks, his open hand still; the others listen with closed lips. Everyone stays where he stands." + LIPS + SKY + FR)
 R(26, 20, 's09e03a', 'C43a')
 R(26, 21, 's09e04a', 'C30a')
 S('C22a', "In {AUD}: {PAUL}, stands small in the middle of the wide floor, seen from the side, one hand lifted, before great and small: {AGRIPPA}, and {BERNICE}, on their gilded chairs on the right, soldiers and servants at the wall. {CHAINP}. Wide view.",
@@ -219,6 +219,7 @@ NOTES = [
  "24:5-6 the accusations are spoken, not pictured as true. 24:26 the hoped-for bribe is a gesture and no money is shown. 25:3 the ambush is men lying in wait, no weapon. The accusers are single leaders; Paul himself is a Jew who speaks of 'our people' (26:7, 26:23). 26:14 the goad is an object. 26:18 darkness and light are painted as spoken, Satan is not shown. 26:23 the resurrection is the empty tomb of s09e01b.",
  "26:14 has 'We all fell to the ground' while 9:7 says the companions stood; both are spoken where they stand, and the borrowed picture of the road shows men staggering. 26:28 may be read as irony or as earnest; the king's face leaves it open.",
 ]
-finish(ID, "Ephesus to Rome", "Acts 24-26", C, B, VO, NOTES, ["Every spoken word is Scripture: Acts 24, 25 and 26, complete.", "The imagery is artistic interpretation."], a['style'])
+STYLE = a['style'].replace('olive and deep blue', 'olive and cream'); assert 'deep blue' not in STYLE      # 'deep blue' in the palette paints blue panels and sleeves into plain rooms
+finish(ID, "Ephesus to Rome", "Acts 24-26", C, B, VO, NOTES, ["Every spoken word is Scripture: Acts 24, 25 and 26, complete.", "The imagery is artistic interpretation."], STYLE)
 J = json.load(open(f'episodes/{ID}/episode.json')); J['reuse'] = _reuse; json.dump(J, open(f'episodes/{ID}/episode.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print(len(_reuse), 'reused pictures,', sum(1 for r in _reuse if r['clip']), 'with a clip')
