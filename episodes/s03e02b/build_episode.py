@@ -148,7 +148,7 @@ S('L18b', 'T', [], "Israelite men, bearded, in belted knee-length wool tunics, m
   "The men march slowly forward in their ranks and stay fully in the picture. Every spear stays upright." + AIR)
 S('L19a', 'T', ['MOSES'], "{MOSES}, stands beside {COFFIN}, which rests on the ground, and lays his open hand on its closed lid with a bowed head. Exactly one person. {WILDBG}. Medium view.",
   "The old man stands with bowed head and his hand rests still on the lid. The lid stays closed." + CAPE)
-S('L19b', 'T', ['JOSEPH_110'], "{JOSEPH_110}, lies propped up on a bed with cushions, seen as a memory of long ago with dim edges, and lifts one thin hand as he speaks to three bearded {HEBREWS}, who stand by the bed with their right hands raised to swear. Exactly four people. {INDOORS}. Medium view.",
+S('L19b', 'T', ['JOSEPH_110'], "{JOSEPH_110}, lies propped up on a bed with cushions, seen as a memory of long ago with dim edges, and lifts one thin hand as he speaks to exactly three men who stand in a row on the far side of the bed with their right hands raised to swear: three grown Israelite men with full dark beards and curly dark hair, the first in a cream, the second in a brown and the third in a grey wool tunic. Exactly four people in the picture, all of them men; there is no woman. {INDOORS}. Medium view.",
   "The very old man speaks faintly with his hand lifted; the three men keep their right hands raised. Exactly four people." + LIPS)
 S('L19c', 'T', [], "Six bearded Israelite men in wool tunics, three on each side, carry {COFFIN}, by two long poles on their shoulders across the desert, and a multitude of people walks behind them. {WILD}. Wide view.",
   "The men carry the closed coffin slowly forward in step and stay fully in the picture. The coffin stays level and closed." + AIR)
@@ -188,8 +188,8 @@ S('M04b', 'T', [], "Heavy daylight breaks through dark clouds over a vast empty 
   "The clouds drift very slowly." + LIGHT)
 S('M04c', 'T', [], "On the shore of the sea a crowd of {HEBREWS}, sets up low shelters of plain cloth on short poles, unloads donkeys and fills water skins with nothing hurried or afraid. {RSEA}. Medium-wide view.",
   "The people work quietly on the spot. Small calm waves come to the shore behind them.")
-S('M05a', 'T', ['PHARAOH_X'], "A messenger, a young Egyptian man in a knee-length white linen tunic with short sleeves, kneels breathless on the floor on the left, and {PHARAOH_X}, has risen from {THRONE}, on the right, and stares at him. {TWO}. {HALL}. Medium-wide view.",
-  "The kneeling messenger speaks quietly and breathes hard; the king stands and stares at him. Exactly two people.")
+S('M05a', 'T', ['PHARAOH_X'], "A messenger, a young Egyptian man in a knee-length white linen tunic with short sleeves, kneels breathless on the floor on the left, and {PHARAOH_X}, sits on {THRONE}, on the right, and stares at him. {TWO}. {HALL}. Medium-wide view.",
+  "The kneeling messenger speaks quietly and breathes hard; the king sits on his throne and stares at him. Exactly two people.")
 S('M05b', 'T', ['PHARAOH_X'], "{PHARAOH_X}, turns with a dark, angry frown to three {OFFICIALS}, who throw up their open, empty hands in dismay. Exactly four people. {HALL}. Medium view.",
   "The king speaks in a low, angry voice; the three men shake their heads. Exactly four people." + LIPS)
 S('M05c', 'I', [], "An abandoned Egyptian brickyard: rows of half-finished mud bricks drying on the ground, empty baskets, a dropped wooden brick mould and a dry clay pit, with nobody left to work. {EMPTY}. {NOWRITE}. No pyramids. Wide view.",
@@ -217,13 +217,13 @@ S('M09c', 'T', [], "Late afternoon: {CAMP}, lies crowded on a narrow shore, shut
 S('M10a', 'T', [], "Seen from behind, a crowd of {HEBREWS}, on the shore stands and stares toward a far gap between the mountains, where a long, dark line of tiny chariots and marching men has appeared under a haze. {OPENBG}. Wide view.",
   "The people stare and draw closer together; they never turn round. The far dark line creeps very slowly nearer and stays far away and small.")
 S('M10b', 'T', [], "Close view of three terrified Israelite faces side by side, an old bearded man, a young mother with a linen head scarf and a boy, staring at something out of the picture in late light. {THREE}. {WILDBG}.",
-  "The three stare and breathe fast; the mother draws the boy closer. Exactly three people. Their mouths stay closed.")
+  "The three stare and breathe fast; the mother leans a little closer to the boy. Exactly three people. Their mouths stay as they are painted. Nobody picks anything up.")
 S('M10c', 'T', [], "A great crowd of {HEBREWS}, on the shore by the sea lifts its open hands toward the evening sky and cries out; some have fallen on their knees. {FORMLESS}. {SEABG}. Medium-wide view.",
   "The people lift their open hands and sway; those on their knees stay on their knees." + LIGHT)
 S('M11a', 'T', ['MOSES'], "{MOSES}, with {STAFF}, stands still and calm in the middle, and around him press angry, frightened Israelite men in brown and grey wool tunics with open, empty hands, accusing him. Nobody touches him. He is the only man with a grey mantle. {SEABG}. Medium view.",
   "The men around him speak and gesture with their open, empty hands; the old man in the middle stands still and looks at them. No one touches him." + CAPE)
 S('M11b', 'T', [], "Close view of the face of an angry, frightened Israelite man of about forty with a full dark beard and a brown wool tunic, shouting an accusation. Head and shoulders only. {ONE}. {SEABG}.",
-  "The man speaks bitterly and shakes his head." + LIPS)
+  "The man shouts one bitter word, then closes his mouth and glares, breathing hard. His head stays in the same place and the same size.")
 S('M11c', 'I', [], "A field of simple, old graves in the sand at the edge of Egypt: many low, plain mounds with rough stones at their ends, under a grey sky. {EMPTY}. {NOWRITE}. No pyramids, no crosses, no temples. Wide view.",
   "Nothing moves. The mounds and the sky stay exactly as they are painted.")
 S('M11d', 'I', [], "An Israelite woman in a grey-blue wool dress sits on the sand among bundles and holds two small children close to her with both arms, looking up in reproach. Exactly three people. {SEABG}. Medium view.",
@@ -240,8 +240,8 @@ S('M13c', 'T', [], "Far off between dark mountains the Egyptian army comes on in
   "The far line comes slowly nearer and stays far away and small. The mountains and the sky stay exactly as they are painted.")
 S('M14a', 'T', [], "An Israelite father and mother and their two children stand quite still, close together, on the shore with their faces lifted, silent and waiting, in the last light. Exactly four people. {FORMLESS}. {SEABG}. Medium view.",
   "The family stands quite still and looks up, breathing slowly. Exactly four people. Mouths stay closed." + LIGHT)
-S('M15a', 'I', ['MOSES'], "{MOSES}, kneels alone on the sand at the edge of the dark sea at nightfall, his hands clasped and his face lifted, {STAFF}, on the sand beside him; soft light from outside the picture falls on him. {ONE}. {FORMLESS}. {SEABG}. Medium view.",
-  "The old man kneels with clasped hands and lifted face and breathes. The staff lies still on the sand." + CAPE + LIGHT)
+S('M15a', 'I', ['MOSES'], "{MOSES}, kneels alone on the sand at the edge of the dark sea at nightfall, his hands clasped and his face lifted; nothing is in his hands and there is no staff in the picture; soft light from outside the picture falls on him. {ONE}. {FORMLESS}. {SEABG}. Medium view.",
+  "The old man kneels with clasped hands and lifted face and breathes." + CAPE + LIGHT)
 S('M15b', 'T', [], "Israelite men on a dark shore at nightfall, in wool tunics, lift bundles onto their backs and take down low shelters of plain cloth, facing toward the water. {SEABG}. Medium-wide view.",
   "The men lift the bundles to their shoulders and stand up straight. Everyone stays on the shore.")
 S('M16a', 'T', [], "Close view of an old man's hand, coming from a long sleeve of undyed tan wool with a fold of charcoal-grey mantle behind it, closing firmly round a plain, crooked wooden shepherd's staff that lies on dark sand. {HANDS}. One hand only.",
@@ -292,7 +292,7 @@ S('M23b', 'T', [], "Seen from the front, {CHARIOT}, comes at a gallop over the s
   "The horses gallop forward and the wheels turn; the camera moves back before them so that the chariot stays the same size." + WALL)
 S('M23c', 'T', [], "Close view of the face of an Egyptian charioteer, a clean-shaven young man with reddish-brown skin and short black hair, who holds the reins and glances up with fear at something high beside him, dark blue-green light on his face. Head and shoulders only. {ONE}. A dark wall of water behind, out of focus.",
   "The man glances up and to the side and breathes fast; his eyes stay natural. His mouth stays closed. The water behind stays still.")
-S('M24a', 'T', [], "The last hour of the night: seen from the dark sea floor, one huge upright pillar, dark cloud below and golden fire above, stands high over the way between the walls of water. {FORMLESS}. Only one pillar. {EMPTY}. Very wide view from below.",
+S('M24a', 'T', [], "The last hour of the night: a road of dry sand runs between {WALLS}, and at its far end, high as the sky, stands one single tall, upright column made of soft billowing dark-grey cloud with golden fire glowing and burning inside it from top to bottom. It is made only of cloud and fire: not of stone, not a rock, not a tower, not a mushroom shape and not a tornado; it has the same width from the ground to the sky. {EMPTY}. Very wide view.",
   "The pillar stays one upright column in the same place; the fire in its upper part moves softly and the cloud drifts slowly. No lightning, no explosion. No face and no figure forms in it.")
 S('M24b', 'T', [], "On the sea floor before dawn {EARMY}, and chariot drivers cover their eyes with their arms against a hard golden light that falls from above; the horses rear and turn in every direction. {NOROME}. {NOBLOOD}. {NODEAD}. Medium-wide view.",
   "The men shield their eyes and stagger back; the horses toss their heads and turn on the spot. No one falls." + LIGHT)
@@ -302,12 +302,12 @@ S('M25a', 'T', [], "Close view of a six-spoked chariot wheel of painted wood sit
   "The crooked wheel rocks a little forward and back and stays stuck in the sand. It stays the same size and stays wood.")
 S('M25b', 'T', [], "Two {EARMY}, push with their shoulders against the back of {CHARIOT}, whose wheels stand crooked and stuck in the sand of the sea floor. {NOROME}. {NOBLOOD}. A dark wall of water behind. Medium view.",
   "The two men push with all their strength; the chariot only rocks a little and stays stuck. The horses strain on the spot. The water behind stays standing.")
-S('M25c', 'T', [], "An Egyptian officer with reddish-brown skin and short black hair, in a white linen tunic with short sleeves, stands in the sand of the sea floor, turned back toward us, and points back the way they came with a horrified face; behind him men and chariots turn round in confusion. {NOROME}. {NOBLOOD}. {NODEAD}. Medium view.",
+S('M25c', 'T', [], "An Egyptian officer with reddish-brown skin and short black hair, in a white linen tunic with short sleeves, stands on the dry sand of the sea floor between {WALLS}, and points back the way they came with a horrified face; behind him two {CHARIOTS}, turn round in confusion between the walls of water. Every man is clean-shaven and in white linen. The walls of water tower on both sides of the picture; no open sea and no beach. {NOROME}. {NOBLOOD}. {NODEAD}. Medium view.",
   "The officer calls out in fear and keeps his arm pointing back; the men behind him turn round." + LIPS)
 S('M26a', 'T', ['MOSES'], "{MOSES}, stands on the far shore at the first grey light, {STAFF}, in his hand, and turns his head to listen; behind him the last {HEBREWS}, come up out of the sea bed onto the shore. {FORMLESS}. He is the only man with a grey mantle. No soldiers. Medium view.",
   "The old man listens, his face lifted a little; behind him the people walk slowly up onto the shore." + CAPE + LIGHT)
-S('M27a', 'T', ['MOSES'], "Daybreak on the far shore: {MOSES}, seen from behind and a little to one side, stands on a rock at the water's edge and stretches out his right hand over the sea, {STAFF}, in his left hand, against a pale golden sky. {ONE}. {RSEA}. Wide view.",
-  "The old man keeps his hand stretched out over the sea and stands firm. He never turns round. The sky stays as it is painted: no sun disc, no rays." + CAPE)
+S('M27a', 'T', ['MOSES'], "Daybreak on the far shore: {MOSES}, seen from behind and a little to one side, stands on a rock on the shore and stretches out his right hand over the sea, {STAFF}, in his left hand. Below him the sea is still divided: a pale, empty road of sand runs away from the shore through the middle of the sea between {WALLS}. Pale golden sky. {ONE}. No buildings, no boats. Wide view.",
+  "The old man keeps his hand stretched out over the sea and stands firm. He never turns round. The sky stays as it is painted: no sun disc, no rays. The walls of water stay standing." + CAPE)
 S('M27b', 'T', [], "Daybreak: the two high walls of blue-green water on either side of the sandy way lean inward and begin to break, white foam along their tops. {EMPTY}. No boats, no buildings. Wide view.",
   "The walls of water lean in and pour down from both sides onto the empty sand with white foam and meet in the middle. The camera is far away and no water reaches the lens. Real sea water, painted in oil.")
 S('M27c', 'T', [], "Seen from behind and far off, Egyptian chariots and men flee over the sand back toward the western shore, small under a rising wall of foaming water behind them. {NOBLOOD}. {NODEAD}. Dawn light. Very wide view.",
@@ -347,7 +347,7 @@ NOTES = [
  "14:27-30 the drowning is not shown: men flee far off, then only water; the dead on the shore are far and indistinct, no blood. Fleeing Egyptians are seen before the water closes.",
 ]
 ep = {"id": ID, "title": "Through the Sea", "passage": "Exodus 13-14", "translation": "BSB", "takes": 3, "style": f['style'], "characters": C, "blocks": B, "voices": VO,
-      "beats": beats, "stills": stills, "clips": clips, "shots": [], "selects": old.get('selects', {}), "cues": {}, "card_title": "Through the Sea",
+      "beats": beats, "stills": stills, "clips": clips, "shots": [], "selects": json.load(open(f'episodes/{ID}/selects.json')), "cues": {}, "card_title": "Through the Sea",
       "card_notes": ["Every spoken word is Scripture: Exodus 13:1–14:31, complete.", "The imagery is artistic interpretation."], "notes": NOTES}
 ids = [s['id'] for s in stills]; assert len(set(ids)) == len(ids)
 for s in stills:
