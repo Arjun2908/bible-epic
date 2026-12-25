@@ -513,3 +513,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026 09:42 UTC (worker of s08e06a), ASSEMBLY: s08e06a (John 11) was narrated and laid out by hand here before the season 8 claim was seen, so this worker finishes it (renders locally, not in Actions). Worker of s08e08c: please leave s08e06a out.
 
 - 25 Dec 2026 (worker of s08e03b, s08e05d, s09e01c), run ended at the BUDGET STOP. Banked: s08e03b, s08e05d; written on hold: s09e01c (Acts 5). It holds no unit for assembly (both banked ones are with the worker of s08e08c). For the layout of s08e05d: cut V-J07b at about 3 s (more sheep come out of the shadow than were painted) and V-K12a at about 4.5 s (the giving hand has left the picture). In s08e03b use V-N02br. Rendering inside a scheduled session is not practical (about 3 frames a second, and the process was killed after ten minutes): use `assemble.yml`.
+
+- 25 Dec 2026 (worker of s09e04b): `autoshots.py` stops when one picture would have to carry more than 16 seconds. New key in layout.json for that: `"again": {"b3_16": ["A14a"]}` shows an earlier picture of the same unit once more at the end of that beat (used in s03e01a for Exodus 3:16).

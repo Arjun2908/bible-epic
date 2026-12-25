@@ -7,6 +7,7 @@ Reads episodes/<id>/layout.json:
   "weight": {"E30b": 0.7}                      relative screen time inside its beat (default 1)
   "cut": {"A58a": 4}                           only the first 4 seconds of this still's clip are good (assemble.py then uses at most those, or the painting)
   "min_shot": 3.6                              for units with more pictures than words can carry: leaves pictures out until the shots of each beat average this many seconds
+  "again": {"b3_16": ["A14a"]}                 earlier pictures of the same unit shown once more at the end of this beat (for a long verse with one picture)
   "anchor": false                              switches off the word timing below
   "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids (or "END", the end card), turned into the start times of their shots
 Rules: every still is used once (unless min_shot leaves it out), in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture.
@@ -27,6 +28,7 @@ for s in ep['stills']:
         m = re.fullmatch(r'([A-Z]+)(\d+)([a-z]?)', i); assert m and m[1] in lay['letters'], ('no beat for still', i)
         b = f"{lay['letters'][m[1]]}{int(m[2]):02d}"
     assert b in under, ('unknown beat', i, b); under[b].append(i)
+for b, more in lay.get('again', {}).items(): under[b] += more
 starts = [0.0] + [b['start'] - 0.3 for b in tl['beats'][1:]] + [tl['total']]     # the picture changes just before the voice starts
 groups = []                                                                       # a beat without a picture keeps the pictures of the beat before it
 for k, b in enumerate(order):
@@ -65,7 +67,7 @@ synced = 0
 for t0, t1, ids in groups:
     tot = sum(W.get(i, 1) for i in ids); t = t0; an = anchors(ids, t0, t1); synced += an is not None
     for k, i in enumerate(ids):
-        d = an[k + 1] - an[k] if an else (t1 - t0) * W.get(i, 1) / tot; at[i] = round(t, 2)
+        d = an[k + 1] - an[k] if an else (t1 - t0) * W.get(i, 1) / tot; at.setdefault(i, round(t, 2))
         parts = [d] if d <= MAX else [d * 0.55, d * 0.45] if d <= 2 * MAX else None
         assert parts, ('one picture for', round(d, 1), 'seconds', i)
         for n, p in enumerate(parts):
