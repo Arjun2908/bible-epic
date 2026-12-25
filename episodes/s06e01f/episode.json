@@ -27,8 +27,8 @@
   "JEHOSH": {
    "name": "Jehoshaphat king of Judah",
    "ref": "refs/REF-JEHOSHAPHAT.jpg",
-   "voice": "bm_lewis",
-   "desc": "Jehoshaphat king of Judah, a tall, upright man of about fifty with warm olive-brown skin, a long, open, honest face with clear hazel eyes, a straight nose and laugh lines, wavy, shoulder-length brown hair greying at the temples and a full, neatly trimmed brown beard with grey on the chin, wearing a narrow golden crown with low, plain points, an ankle-length robe of deep blue wool with golden borders and a wide white linen sash"
+   "voice": "am_michael -1",
+   "desc": "Jehoshaphat king of Judah, a tall, upright man of about thirty-eight with warm olive-brown skin, a long, gentle, earnest face with a high forehead, a straight nose and kind, thoughtful dark eyes, straight dark-brown hair to his ears and a full, evenly trimmed, dark-brown beard, wearing a plain, wide gold circlet, an ankle-length robe of deep-green wool with a white fringe and a broad cream sash"
   },
   "MICAIAH": {
    "name": "Micaiah son of Imlah",
@@ -93,17 +93,17 @@
  },
  "voices": {
   "AH": "am_adam -1",
-  "JE": "bm_lewis",
+  "JE": "am_michael -1",
   "MI": "bm_daniel",
   "ZE": "am_fenrir",
   "PR": "am_eric",
   "MS": "am_puck",
   "AK": "am_onyx 1",
   "CC": "am_liam",
-  "SH": "am_michael",
+  "SH": "bm_lewis -2",
   "JS": "bm_fable",
   "RP": "am_puck -1",
-  "JZ": "am_michael 1",
+  "JZ": "bm_lewis",
   "PE": "am_eric"
  },
  "beats": [
@@ -1399,12 +1399,6 @@
  ],
  "stills": [
   {
-   "id": "REF-JEHOSHAPHAT",
-   "tag": "REF",
-   "refs": [],
-   "prompt": "Character reference sheet of {JEHOSH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
-  },
-  {
    "id": "REF-MICAIAH",
    "tag": "REF",
    "refs": [],
@@ -1528,7 +1522,7 @@
    "id": "A10b",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen between the backs of a crowd of {COURTP}, whose raised hands frame the picture: far off and small two kings on two thrones, one in crimson, one in deep blue, before a pale city wall. Wide view."
+   "prompt": "Seen between the backs of a crowd of {COURTP}, whose raised hands frame the picture: far off and small two kings on two thrones, one in crimson, one in deep green, before a pale city wall. Wide view."
   },
   {
    "id": "A11a",
@@ -1785,7 +1779,7 @@
    "refs": [
     "JEHOSH"
    ],
-   "prompt": "On a dusty battlefield {JEHOSH}, stands tall in {CHARI}, his blue robe and golden crown shining in the sun; from the right many chariots with {ARAMS}, race toward him. Wide view."
+   "prompt": "On a dusty battlefield {JEHOSH}, stands tall in {CHARI}, his deep green robe and golden headband shining in the sun; from the right many chariots with {ARAMS}, race toward him. Wide view."
   },
   {
    "id": "B31b",
@@ -1799,7 +1793,7 @@
    "id": "A33a",
    "tag": "T",
    "refs": [],
-   "prompt": "Seen from behind a king in a deep blue robe who stands in a chariot in front: chariots with {ARAMS}, turn round in a wide curve and drive away from him into the dust. Wide view."
+   "prompt": "Seen from behind a king in a deep green robe with a plain golden headband who stands in a chariot in front: chariots with {ARAMS}, turn round in a wide curve and drive away from him into the dust. Wide view."
   },
   {
    "id": "A34a",
@@ -1915,7 +1909,7 @@
    "refs": [
     "JEHOSH"
    ],
-   "prompt": "At night {JEHOSH}, his crown laid beside him on the floor, kneels alone by one small clay lamp and prays with open hands. {ONE}. {COURTBG}. {NOHALO}. Medium view."
+   "prompt": "At night {JEHOSH}, his golden headband laid beside him on the floor, kneels alone by one small clay lamp and prays with open hands. {ONE}. {COURTBG}. {NOHALO}. Medium view."
   },
   {
    "id": "D04a",
@@ -1929,7 +1923,7 @@
    "refs": [
     "TEMPLE_P"
    ],
-   "prompt": "{TEMPLE_P}, in morning light; in the wide paved court before it stands a great crowd of {JUDAH}, seen from behind, and before them on the steps, small, one man in a deep blue robe. Very wide view."
+   "prompt": "{TEMPLE_P}, in morning light; in the wide paved court before it stands a great crowd of {JUDAH}, seen from behind, and before them on the steps, small, one man in a deep green robe. Very wide view."
   },
   {
    "id": "D06a",
@@ -2404,13 +2398,11 @@
  ],
  "shots": [],
  "selects": {
-  "REF-JEHOSHAPHAT": 1,
   "REF-MICAIAH": 1,
   "REF-ZEDEKIAH-PROPHET": 2,
   "A01a": 1,
   "A06a": 2,
   "A06b": 1,
-  "A10b": 1,
   "A11b": 2,
   "A17a": 2,
   "A17b": 2,
@@ -2421,7 +2413,6 @@
   "A29a": 2,
   "A30b": 2,
   "A31b": 1,
-  "A33a": 2,
   "A34a": 1,
   "A34b": 2,
   "A35b": 1,
@@ -2459,7 +2450,7 @@
   "Text: 1 Kings 22:1-7, 9-31, 33-38 and 40; 2 Chronicles 18:7 and 18:31 (the parallel verses) stand for 1 Kings 22:8 and 22:32, because the BSB snapshot misprints 22:8 ('through whoe') and 18:31 adds that the LORD helped Jehoshaphat; then 2 Chronicles 19:1-3 and 20:1-6, 12-18, 20-24, 26-30. Whole verses, one beat per verse, cut from the BSB by program.",
   "Left out: 1 Kings 22:39 and 22:41-53 (closing formulas, the wrecked ships, Ahaziah's reign, which 2 Kings 1 takes up), 2 Chronicles 17, 18:1-3, 19:4-11 (the judges), 20:7-11 (the middle of the prayer), 20:19, 20:25 (the plunder), 20:31-37.",
   "Speakers: N narrator, AH Ahab, JE Jehoshaphat, MI Micaiah (he also speaks the words he reports from the vision, 22:17-23), ZE Zedekiah, PR the four hundred prophets, MS the messenger, AK the king of Aram, CC the chariot commanders, SH the cry in the army, JS Jehu the seer, RP the men who report, JZ Jahaziel, PE the singers.",
-  "AHAB is the sheet of s06e01c, BENHADAD of s06e01e, TEMPLE_P of s05e06c, word for word. New sheets: REF-JEHOSHAPHAT, REF-MICAIAH, REF-ZEDEKIAH-PROPHET, REF-AHAB-DISGUISED (derived from REF-AHAB). The text gives no looks (I). 1 Kings 22 does not name the king of Aram; he is shown as the Ben-hadad of 1 Kings 20 (I).",
+  "AHAB is the sheet of s06e01c, BENHADAD of s06e01e, JEHOSH (Jehoshaphat) of s06e01d, TEMPLE_P of s05e06c, word for word. New sheets: REF-MICAIAH, REF-ZEDEKIAH-PROPHET, REF-AHAB-DISGUISED (derived from REF-AHAB). The text gives no looks (I). 1 Kings 22 does not name the king of Aram; he is shown as the Ben-hadad of 1 Kings 20 (I).",
   "22:19-22 the LORD is shown only as empty light on a throne, the host as faceless pale lights, the spirit of 22:21 as one dimmer light; the picture does not explain the passage. 22:15 Micaiah's first answer is painted as irony, because the king himself does not believe it in 22:16 (I). 22:25 the hiding of Zedekiah is only foretold (I).",
   "22:34-38 no arrow wound, no blood in any picture; it is spoken. The women who bathed at the pool (22:38) are spoken, not pictured. 2 Chronicles 20:24 the dead are spoken; the picture is a silent valley and thrown-away weapons.",
   "Still ids: A = 1 Kings 22, B = 2 Chronicles 18, C = 19, D = 20, then verse and letter; clips V-<still id>, 5 s, Lite model."

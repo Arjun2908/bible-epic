@@ -4,9 +4,8 @@ stillfixes.json, retakes.json and selects.json are read by pipeline/author.py.""
 import sys, os; sys.path.insert(0, 'pipeline')
 import author; from author import *
 ID = 's06e01f'; k1 = L('s06e01c'); j = L('s04e02b'); job = L('s02e06a')
-C = {'AHAB': k1['characters']['AHAB'], 'TEMPLE_P': L('s05e06c')['characters']['TEMPLE_P'], 'BENHADAD': L('s06e01e')['characters']['BENHADAD']}
+C = {'AHAB': k1['characters']['AHAB'], 'TEMPLE_P': L('s05e06c')['characters']['TEMPLE_P'], 'BENHADAD': L('s06e01e')['characters']['BENHADAD'], 'JEHOSH': L('s06e01d')['characters']['JEHOSH']}
 def CH(k, name, ref, voice, desc): C[k] = {"name": name, "ref": f"refs/{ref}.jpg", "voice": voice, "desc": desc}
-CH('JEHOSH', 'Jehoshaphat king of Judah', 'REF-JEHOSHAPHAT', 'bm_lewis', "Jehoshaphat king of Judah, a tall, upright man of about fifty with warm olive-brown skin, a long, open, honest face with clear hazel eyes, a straight nose and laugh lines, wavy, shoulder-length brown hair greying at the temples and a full, neatly trimmed brown beard with grey on the chin, wearing a narrow golden crown with low, plain points, an ankle-length robe of deep blue wool with golden borders and a wide white linen sash")
 CH('MICAIAH', 'Micaiah son of Imlah', 'REF-MICAIAH', 'bm_daniel', "Micaiah the prophet, a spare, upright Israelite man of about fifty-five with sun-browned olive skin, a lean, bony face with a high forehead and calm, deep-set grey-brown eyes, short-cropped iron-grey hair and a short, square iron-grey beard, wearing an ankle-length tunic of coarse, plain dark-brown cloth with a rope belt and worn leather sandals")
 CH('ZEDEKIAH', 'Zedekiah son of Chenaanah', 'REF-ZEDEKIAH-PROPHET', 'am_fenrir', "Zedekiah the court prophet, a heavy, broad-shouldered Israelite man of about forty-five with olive skin, a fleshy, proud face with a thick nose and bulging dark eyes, long, oiled black hair and a long black beard in ringlets, wearing an ankle-length cream wool robe with a broad red sash and a dark-red mantle over one shoulder")
 CH('AHAB_D', 'Ahab in disguise', 'REF-AHAB-DISGUISED', 'am_adam -1', "Ahab in the battle dress of a common soldier, a well-fed man of about forty with light olive skin, a round face with full lips, a soft chin, restless dark-brown eyes with shadows under them and thin, arched brows, his dark-brown hair hidden under a plain round bronze cap, a neatly curled, short dark-brown beard, wearing a knee-length brown wool tunic, over it a plain corselet of small, dull, overlapping bronze scales, and a coarse grey cloak; no crown, no gold")
@@ -37,7 +36,7 @@ B.update({
  "DESERT": "the wilderness of Judah: bare, tawny, folded hills and deep, dry valleys, and far below a pale blue strip of the Salt Sea",
  "DESBG": "Behind there are only bare, tawny desert hills under the morning sky, out of focus",
 })
-VO = {'AH': 'am_adam -1', 'JE': 'bm_lewis', 'MI': 'bm_daniel', 'ZE': 'am_fenrir', 'PR': 'am_eric', 'MS': 'am_puck', 'AK': C['BENHADAD']['voice'], 'CC': 'am_liam', 'SH': 'am_michael', 'JS': 'bm_fable', 'RP': 'am_puck -1', 'JZ': 'am_michael 1', 'PE': 'am_eric'}
+VO = {'AH': 'am_adam -1', 'JE': C['JEHOSH']['voice'], 'MI': 'bm_daniel', 'ZE': 'am_fenrir', 'PR': 'am_eric', 'MS': 'am_puck', 'AK': C['BENHADAD']['voice'], 'CC': 'am_liam', 'SH': 'bm_lewis -2', 'JS': 'bm_fable', 'RP': 'am_puck -1', 'JZ': 'bm_lewis', 'PE': 'am_eric'}
 K = lambda b, c, d: {(b, c, v): s for v, s in d.items()}
 SP = {**K('1KI', 22, {3: 'AH', 4: ['AH', 'JE'], 5: 'JE', 6: ['AH', 'PR'], 7: 'JE', 9: 'AH', 11: 'ZE', 12: 'PR', 13: 'MS', 14: 'MI', 15: ['AH', 'MI'], 16: 'AH', 17: 'MI', 18: 'AH', 19: 'MI', 20: 'MI', 21: 'MI', 22: 'MI', 23: 'MI', 24: 'ZE', 25: 'MI', 26: 'AH', 27: 'AH', 28: 'MI', 30: 'AH', 31: 'AK', 34: 'AH', 36: 'SH'}),
       **K('2CH', 18, {7: ['AH', 'JE'], 31: 'CC'}), **K('2CH', 19, {2: 'JS', 3: 'JS'}),
@@ -52,7 +51,7 @@ SHUT = " Lips stay closed; the face stays as serious as it is painted."
 SAY = " The lips barely part: the mouth never opens wide and no teeth show."
 FACE = "{ONE}, only one head and one pair of shoulders"
 SH = "Character reference sheet of {%s}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, the whole head with some space above it in both. The hands are empty, the lips are closed. {SHEETBG}."
-for k in ('JEHOSH', 'MICAIAH', 'ZEDEKIAH'): REF(C[k]['ref'][5:-4], SH % k)
+for k in ('MICAIAH', 'ZEDEKIAH'): REF(C[k]['ref'][5:-4], SH % k)
 REF('REF-AHAB-DISGUISED', SH % 'AHAB_D', ('AHAB',))
 
 # ===== 1 Kings 22:1-9 two kings
@@ -70,7 +69,7 @@ V('B07b', "{JEHOSH}, on the right lifts one open hand in protest toward {AHAB}, 
 V('A09a', "{AHAB}, sitting, points with an outstretched arm to the side and gives an order to {OFFICER}, who bows before him. {TWO}. {WALLBG}. Medium view.", "The king keeps his arm stretched out; the young officer bows a little lower." + SAY, 2)
 # ===== 10-14
 V('A10a', "On {TFLOORS}: on {THRONES}, sit {AHAB}, on the left and {JEHOSH}, on the right, both in full royal robes, and in a wide half circle before them stand very many {COURTP}, with lifted arms. Wide view.", "The prophets sway with lifted arms, each in his place; the two kings sit still.")
-P('A10b', "Seen between the backs of a crowd of {COURTP}, whose raised hands frame the picture: far off and small two kings on two thrones, one in crimson, one in deep blue, before a pale city wall. Wide view.")
+P('A10b', "Seen between the backs of a crowd of {COURTP}, whose raised hands frame the picture: far off and small two kings on two thrones, one in crimson, one in deep green, before a pale city wall. Wide view.")
 V('A11a', "{ZEDEKIAH}, holds up two long, dark, curved iron horns, like the horns of a bull, one in each fist, and shouts in triumph. {ONE}. {WALLBG}. Medium view.", "He holds the two horns up high and shouts; the horns stay the same." + SAY, 1)
 P('A11b', "Close view: two fists thrust two long, pointed, dark iron horns forward toward the lower left. {HANDS}: exactly two fists, exactly two horns. A cream sleeve on each arm. Dramatic side light.")
 V('A12a', "A dense crowd of {COURTP}, seen in side view, all faces turned to the right, all right arms stretched out toward the right, calling with one voice. {WALLBG}. Medium-wide view.", "They all call out with stretched-out arms, each in his place.")
@@ -109,9 +108,9 @@ V('A30a', "In a dim war tent {AHAB_D}, on the left fastens a coarse grey cloak a
 P('A30b', "Close view: a hand with golden rings lays a narrow golden circlet on a folded crimson robe with a golden fringe; beside it lies a plain round bronze cap. {HANDS}: exactly one hand. Lamplight.")
 V('A31a', "On a hill in the first light {BENHADAD}, stands before a half circle of {ARAMS}, and gives them an order with a raised hand; behind them many chariots. Medium-wide view.", "He speaks with his raised hand; the officers stand still and listen." + SAY)
 P('A31b', "A long line of chariots, each a light, open, two-wheeled wooden cart with two horses and two {ARAMS}, waits on a ridge against a pale dawn sky. Very wide view.")
-P('B31a', "On a dusty battlefield {JEHOSH}, stands tall in {CHARI}, his blue robe and golden crown shining in the sun; from the right many chariots with {ARAMS}, race toward him. Wide view.")
+P('B31a', "On a dusty battlefield {JEHOSH}, stands tall in {CHARI}, his deep green robe and golden headband shining in the sun; from the right many chariots with {ARAMS}, race toward him. Wide view.")
 V('B31b', "Close view of {JEHOSH}, in a chariot, dust in his hair, crying out to heaven with lifted face, both hands on the chariot rail. {ONE}. {FIELDBG}. {NOHALO}.", "He cries out with lifted face; his hands stay on the rail." + SAY, 1)
-P('A33a', "Seen from behind a king in a deep blue robe who stands in a chariot in front: chariots with {ARAMS}, turn round in a wide curve and drive away from him into the dust. Wide view.")
+P('A33a', "Seen from behind a king in a deep green robe with a plain golden headband who stands in a chariot in front: chariots with {ARAMS}, turn round in a wide curve and drive away from him into the dust. Wide view.")
 V('A34a', "One nameless soldier among {ARAMS}, a plain young man with a short beard, draws a wooden bow and aims high into the hazy sky, not looking at anyone. In front one man, blurred others behind. {FIELDBG}. Medium view.", "He holds the bow drawn and does not let go; only his chest breathes.", 0)
 P('A34b', "{EMPTY}. One single arrow flies in a high arc through a dusty golden sky above a wide, hazy battlefield. No other arrow. Wide view.")
 V('A34c', "In {CHARI}, {AHAB_D}, bends forward in sudden pain, one hand pressed against his side at the lower edge of the scale armour, the other gripping the rail; beside him {DRIVER}, looks at him in shock, the reins in his hands. {TWO}. {NOBLOOD}, no arrow is seen. {FIELDBG}. Medium view.", "Ahab breathes hard and grips the rail; the charioteer stares at him." + SAY, 2)
@@ -130,9 +129,9 @@ V('C03a', "Close portrait of {JEHOSH}, listening, ashamed and yet comforted, his
 # ===== 2 Chronicles 20
 P('D01a', "{EMPTY} close by, only far away: over {DESERT}, a dark, endless column of an army, small as ants, winds up from the shore of the Salt Sea in a haze of dust. Very wide view from above.")
 V('D02a', "In a plain royal hall three dusty, breathless messengers kneel before {JEHOSH}, who has risen from his chair; the first one points back toward the door. {FOUR}. {COURTBG}. Medium view.", "The first messenger speaks and keeps his arm pointed; the king stands still, alarmed." + SAY, 4)
-V('D03a', "At night {JEHOSH}, his crown laid beside him on the floor, kneels alone by one small clay lamp and prays with open hands. {ONE}. {COURTBG}. {NOHALO}. Medium view.", "He kneels still, his lips move a very little; the small flame burns quietly.", 1)
+V('D03a', "At night {JEHOSH}, his golden headband laid beside him on the floor, kneels alone by one small clay lamp and prays with open hands. {ONE}. {COURTBG}. {NOHALO}. Medium view.", "He kneels still, his lips move a very little; the small flame burns quietly.", 1)
 P('D04a', "From all sides long lines of {JUDAH}, walk up dusty roads through the hills toward {JERU}. Morning. Very wide view.")
-P('D05a', "{TEMPLE_P}, in morning light; in the wide paved court before it stands a great crowd of {JUDAH}, seen from behind, and before them on the steps, small, one man in a deep blue robe. Very wide view.")
+P('D05a', "{TEMPLE_P}, in morning light; in the wide paved court before it stands a great crowd of {JUDAH}, seen from behind, and before them on the steps, small, one man in a deep green robe. Very wide view.")
 V('D06a', "In {TCOURT}: {JEHOSH}, stands before the people and prays aloud with lifted face and both hands spread out; behind him, out of focus, a silent crowd of {JUDAH}. {NOHALO}. Medium view.", "He prays with spread hands, his hands hardly move." + SAY)
 P('D06b', "{EMPTY}. A boundless starry sky over a dark, wide land of mountains, valleys and seas, the first light on the horizon. Very wide view.")
 V('D12a', "Portrait of the face of {JEHOSH}, looking up, helpless and full of trust, tears in his eyes, speaking. " + FACE + ". {COURTBG}. {NOHALO}.", "He speaks upward in a low voice." + SAY + EYES, 1)
@@ -161,7 +160,7 @@ P('D30b', "{EMPTY}. The green hills and terraced fields of Judah lie in deep pea
 NOTES = ["Text: 1 Kings 22:1-7, 9-31, 33-38 and 40; 2 Chronicles 18:7 and 18:31 (the parallel verses) stand for 1 Kings 22:8 and 22:32, because the BSB snapshot misprints 22:8 ('through whoe') and 18:31 adds that the LORD helped Jehoshaphat; then 2 Chronicles 19:1-3 and 20:1-6, 12-18, 20-24, 26-30. Whole verses, one beat per verse, cut from the BSB by program.",
  "Left out: 1 Kings 22:39 and 22:41-53 (closing formulas, the wrecked ships, Ahaziah's reign, which 2 Kings 1 takes up), 2 Chronicles 17, 18:1-3, 19:4-11 (the judges), 20:7-11 (the middle of the prayer), 20:19, 20:25 (the plunder), 20:31-37.",
  "Speakers: N narrator, AH Ahab, JE Jehoshaphat, MI Micaiah (he also speaks the words he reports from the vision, 22:17-23), ZE Zedekiah, PR the four hundred prophets, MS the messenger, AK the king of Aram, CC the chariot commanders, SH the cry in the army, JS Jehu the seer, RP the men who report, JZ Jahaziel, PE the singers.",
- "AHAB is the sheet of s06e01c, BENHADAD of s06e01e, TEMPLE_P of s05e06c, word for word. New sheets: REF-JEHOSHAPHAT, REF-MICAIAH, REF-ZEDEKIAH-PROPHET, REF-AHAB-DISGUISED (derived from REF-AHAB). The text gives no looks (I). 1 Kings 22 does not name the king of Aram; he is shown as the Ben-hadad of 1 Kings 20 (I).",
+ "AHAB is the sheet of s06e01c, BENHADAD of s06e01e, JEHOSH (Jehoshaphat) of s06e01d, TEMPLE_P of s05e06c, word for word. New sheets: REF-MICAIAH, REF-ZEDEKIAH-PROPHET, REF-AHAB-DISGUISED (derived from REF-AHAB). The text gives no looks (I). 1 Kings 22 does not name the king of Aram; he is shown as the Ben-hadad of 1 Kings 20 (I).",
  "22:19-22 the LORD is shown only as empty light on a throne, the host as faceless pale lights, the spirit of 22:21 as one dimmer light; the picture does not explain the passage. 22:15 Micaiah's first answer is painted as irony, because the king himself does not believe it in 22:16 (I). 22:25 the hiding of Zedekiah is only foretold (I).",
  "22:34-38 no arrow wound, no blood in any picture; it is spoken. The women who bathed at the pool (22:38) are spoken, not pictured. 2 Chronicles 20:24 the dead are spoken; the picture is a silent valley and thrown-away weapons.",
  "Still ids: A = 1 Kings 22, B = 2 Chronicles 18, C = 19, D = 20, then verse and letter; clips V-<still id>, 5 s, Lite model."]
