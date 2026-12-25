@@ -26,7 +26,6 @@ P('A01b', "Close view of a bearded Israelite man of about forty in a brown wool 
 P('A02a', "Evening: {PEOPLEJ}, sits on the bare ground {ASSEMB}, bowed and weeping, many with their hands over their faces. {GRAVE}. Wide view.")
 P('A02b', "Close view of an old Israelite man with a white beard and torn neckline, weeping with closed eyes, ash on his grey hair. {ONE}. {HILLBG}.")
 P('A03a', "A crowd of {HEBREWS}, on their knees, lifts open hands and tear-stained faces to a dark evening sky. {NOHALO}. Medium-wide view from slightly above.")
-P('A03b', "Eleven plain wooden staffs stand upright side by side in the stony ground, and beside them, at the end of the row, lies one single broken staff in the dust. {NOPEOPLE}. {NOWRITE}. Low evening light. Medium view.", 'I')
 P('A04a', "Grey early morning: six {HEBREWS}, all men, carry rough field stones and build {ALTARJ}. Exactly six men. {NOGORE}. {HILLBG}. Medium-wide view.")
 P('A04b', "At sunrise {ALTARJ}, stands {ASSEMB}, and far behind it, small, the silent people wait. {NOGORE}. Wide view.")
 P('A05a', "Four {ELDERSJ}, stand close together and look searchingly over a crowd out of the picture, one with his hand shading his eyes. {FOUR}. {HILLBG}. {GRAVE}. Medium view.")
@@ -71,7 +70,7 @@ P('A25b', "{EMPTY}. {HILLS}, in the last light, under an immense, dark, restless
 notes = ["Text: Judges 21 complete, 25 verses, every word spoken, one beat per verse, cut from the BSB by program. Speakers: N narrator, IS the oath, PE the people, EL the congregation's leaders and elders.",
  "Still ids: A, then verse number and letter. Tags: T from the text, I inferred, D dramatized. No sheets: the chapter names no person.",
  "The chapter tells wrongs without approving them; 21:25 is its own judgment. Nothing is softened in the words and nothing violent is pictured: the attack on Jabesh-gilead is a marching column and a silent, dark, empty town; the seizing at Shiloh is the dance, the watchers, and afterwards the empty meadow. All the women are painted as grown women of about twenty-five, fully dressed, with dignity and grief; no couple is shown as happy. Assembly must not add anything.",
- "21:3 the missing tribe is a broken staff beside eleven (I, after Numbers 17:2). 21:19 the road names are spoken, no map. 21:25 'no king' is an empty stone seat (I).",
+ "21:3 the missing tribe is not pictured with a count (a picture of eleven staffs came out with ten). 21:19 the road names are spoken, no map. 21:25 'no king' is an empty stone seat (I).",
  "A paintings unit: shots with autoshots.py, no view over 6 seconds."]
 finish(ID, "No King in Israel", "Judges 21", C, B, VO, notes, ["Every spoken word is Scripture: Judges 21, complete.", "The imagery is artistic interpretation."], c['style'], takes=2)
 json.dump({"letters": {"A": "bjdg21_"}, "cues": {"swell": ["A03a", "A04a"], "strike": None, "resolve": "END"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
