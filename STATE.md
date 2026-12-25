@@ -7,6 +7,7 @@
 - NOTIFICATION SENT to Arjun about this block on 25 Dec 2026, 19:15 UTC (worker of s06e01c): what happened, and that he has to buy credits or raise the monthly limit in the xAI console. Do not send it again every hour.
 - 26 Dec 2026 00:45 IST (19:15 UTC; worker of s06e01f and s06e05e): seen here too (run 51832257343, 18 of 18 refused, $0.00). My two waiting s06e01f runs are cancelled, no takes lost. Both units are set to blocked with exact id lists in `next_step`; their narration and layouts are done and tested.
 - 26 Dec 2026 00:55 IST (worker of s05e06d and s07e01a): still holds (run 51832505763, 43 of 43 refused, $0.00). s07e01a (Ezekiel 1-11) is set to blocked with the exact id list in its `next_step`; its sheets REF-EZEKIEL and REF-CHERUB-EZEKIEL are committed for s07e01b to d. No unit claimed after that.
+- 25 Dec 2026 19:20 UTC (worker of s06e03b, s06e05h, s07e03e): still holds (2 of 2 and 37 of 37 refused at 19:11 UTC, $0.00). My three units are set to blocked with exact id lists; no good take was lost. s06e03b (2 Kings 18) gets a provisional film from its paintings. No unit claimed after that.
 
 # CAP CONFIRMED BY ARJUN (25 Dec 2026, 13:30 UTC, in his own words to the worker of s08e08c: "I did approve the new cap")
 
