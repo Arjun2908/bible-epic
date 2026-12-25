@@ -56,10 +56,9 @@
   "VILLAGERS": "Jewish villagers of Judea with olive-brown skin: bearded men in calf-length wool tunics and mantles of brown, grey, cream and blue, and women in ankle-length long-sleeved wool dresses with plain linen head scarves",
   "SONG": "Painted as a picture from a song, in deep, glowing colours, with the edges of the picture fading into darkness",
   "INFANT": "a newborn baby boy wrapped tightly in strips of cream linen cloth so that only the small face and dark hair show",
-  "ANGELLIGHT": "a tall, soft, formless golden-white light",
   "NAZ": "Nazareth: a small, poor hillside village of low, flat-roofed limestone houses in the green hills of Galilee; no towers, no domes",
   "SHOP": "a carpenter's workshop: a small, open-fronted stone room with a plain wooden workbench, beams and planks leaning on the wall, a wooden mallet and wood shavings on the floor",
-  "BEDROOM": "a small, bare stone room with one low bed, one small window opening and one small clay oil lamp; indoors, no pictures, no writing",
+  "BEDROOM": "a small, bare stone room with one low bed, one small square window opening without bars; indoors, no pictures, no writing",
   "JBOY": "John, a lean, strong boy of about ten with sun-browned skin, a narrow, intense face, burning dark eyes and long, thick, uncut black hair, in a rough brown wool tunic, barefoot",
   "DESERT": "the wilderness of Judea: bare, steep, pale-yellow hills and deep dry gorges, with the far-off, dull blue line of the Dead Sea; no buildings, no trees"
  },
@@ -806,14 +805,14 @@
    "refs": [
     "ELIZ"
    ],
-   "prompt": "{ROOM}. {ELIZ}, six months with child, sits spinning wool by a small window and turns her head toward the door, surprised by a voice. {ONE}."
+   "prompt": "{ROOM}. {ELIZ}, six months with child, sits on a stool carding a handful of white wool in her lap and turns her head toward the open door, surprised by a voice. Daylight falls in through the door. No window, no spindle, no circles. {ONE}."
   },
   {
    "id": "A41a",
    "verses": "LUK 1:41",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of an old woman's two hands in plain wool sleeves laid flat on her own rounded belly under her dress, as if she has just felt a sudden movement. {HANDS}. {ROOMBG}."
+   "prompt": "Close view of an old woman's two hands, coming from loose sleeves of cream wool, laid flat on her own rounded belly under a cream wool dress with a dark-blue woven belt above it, a grey-blue shawl at the sides, as if she has just felt a sudden movement. {HANDS}. {ROOMBG}."
   },
   {
    "id": "A41b",
@@ -978,7 +977,7 @@
    "refs": [
     "ZECH"
    ],
-   "prompt": "{ROOM}. Night. Outside a curtained inner doorway, {ZECH} waits on a stool in the light of one small oil lamp, his hands clasped, listening, silent. {ONE}."
+   "prompt": "{ROOM}. Night. Outside a curtained inner doorway, {ZECH} waits on a stool in the light of one small open clay saucer lamp with a tiny bare flame, no glass, his hands clasped, listening, silent. {ONE}."
   },
   {
    "id": "A57b",
@@ -1164,7 +1163,7 @@
    "refs": [
     "JOSEPH"
    ],
-   "prompt": "{JOSEPH} sits alone on his workbench at night in {SHOP}, his head bowed, his rough hands open on his knees, one small oil lamp beside him. {ONE}."
+   "prompt": "{JOSEPH} sits alone on his workbench at night in {SHOP}, his head bowed, his rough hands open on his knees, beside him one small open clay saucer lamp with a tiny bare flame, no glass. {ONE}."
   },
   {
    "id": "M19b",
@@ -1182,7 +1181,7 @@
    "refs": [
     "JOSEPH"
    ],
-   "prompt": "{BEDROOM}. {JOSEPH} lies asleep on the bed under a brown blanket, his face still troubled, and {ANGELLIGHT}, stands at the foot of the bed and lights the walls. {FORMLESS}. {ONE}."
+   "prompt": "{BEDROOM}. {JOSEPH} lies asleep on the bed under a brown blanket, his face still troubled, and the whole far end of the room beyond the foot of the bed is filled from wall to wall and from floor to ceiling with a wide, soft, even golden-white light like a bright mist, without any edge, column or outline. {FORMLESS}. {ONE}. No lamp, no tools."
   },
   {
    "id": "M20b",
@@ -1237,7 +1236,7 @@
    "refs": [
     "JOSEPH"
    ],
-   "prompt": "{BEDROOM}. Early morning. {JOSEPH} sits up on the bed, wide awake, one hand on his chest, his face clear and resolved. {ONE}. No strange light, only plain grey daylight."
+   "prompt": "{BEDROOM}. Early morning. {JOSEPH} sits up on the bed, wide awake, one hand on his chest, his face clear and resolved. {ONE}. No strange light, only plain grey daylight. No lamp, no bottle, no tools."
   },
   {
    "id": "M24b",
@@ -1638,7 +1637,59 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-ZECHARIAH-HOME": 2,
+  "A39a": 1,
+  "A39b": 1,
+  "A39c": 1,
+  "A40a": 1,
+  "A41b": 2,
+  "A42a": 2,
+  "A43a": 2,
+  "A44a": 1,
+  "A45a": 3,
+  "A46a": 1,
+  "A47a": 3,
+  "A48b": 3,
+  "A49a": 1,
+  "A50a": 2,
+  "A51a": 1,
+  "A52a": 3,
+  "A52b": 3,
+  "A53a": 3,
+  "A53b": 3,
+  "A54a": 2,
+  "A55a": 3,
+  "A56a": 2,
+  "A56b": 2,
+  "A57b": 3,
+  "A58a": 2,
+  "A58b": 2,
+  "A63a": 3,
+  "A65a": 1,
+  "A66a": 1,
+  "A66b": 2,
+  "A76b": 2,
+  "A77a": 1,
+  "A78a": 2,
+  "A79a": 2,
+  "A79b": 1,
+  "A80a": 2,
+  "A80b": 2,
+  "M18a": 3,
+  "M18b": 1,
+  "M18c": 1,
+  "M19b": 2,
+  "M20b": 3,
+  "M20c": 2,
+  "M21a": 2,
+  "M21b": 3,
+  "M22a": 3,
+  "M23b": 1,
+  "M24b": 1,
+  "M25a": 2,
+  "M25b": 1
+ },
  "cues": [],
  "card_title": "The Word Became Flesh",
  "card_notes": [
