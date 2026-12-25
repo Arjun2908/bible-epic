@@ -27,7 +27,8 @@ jobs:
       - name: Gate
         run: |
           python pipeline/bsb.py build
-          python pipeline/gate.py "episodes/$EP/episode.json"
+          python pipeline/reuse.py "episodes/$EP/episode.json" --no-fetch      # merges borrowed pictures, if any: the gate then checks exactly the file that is rendered
+          python pipeline/gate.py "out/$EP/episode.json"
       - name: Fetch media
         run: |
           mkdir -p "out/$EP/narr" /tmp/z
