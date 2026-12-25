@@ -6,9 +6,11 @@ Reads episodes/<id>/layout.json:
   "beat_of": {"A01b": "bmat18_02"}             exceptions, or the whole mapping for ids that do not carry the verse (stills with a "verses" field, as in season 1, need neither)
   "weight": {"E30b": 0.7}                      relative screen time inside its beat (default 1)
   "cut": {"A58a": 4}                           only the first 4 seconds of this still's clip are good (assemble.py then uses at most those, or the painting)
+  "anchor": false                              switches off the word timing below
   "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids, turned into the start times of their shots
-Rules: every still is used once, in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture."""
-import json, os, re, sys
+Rules: every still is used once, in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture.
+Word timing: a still whose prompt opens with words of its verse before a colon ("And pitched his tent: on a grassy hilltop ...") starts when those words are spoken, as long as every shot of the beat keeps at least 2.4 s; otherwise the beat is shared out evenly."""
+import json, os, re, sys, difflib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MAX = 8.0; END = 6.5
 path = sys.argv[1]; ep = json.load(open(path, encoding='utf-8')); D = os.path.dirname(os.path.abspath(path))
 tl = json.load(open(os.path.join(ROOT, 'out', ep['id'], 'narr', 'timeline.json'))); lay = json.load(open(D + '/layout.json'))
@@ -31,10 +33,31 @@ for k, b in enumerate(order):
     else: groups[-1][1] = starts[k + 1]
 assert groups[0][2], 'the first beat has no picture'
 W = lay.get('weight', {}); prompt = {s['id']: s['prompt'] for s in ep['stills']}; shots = []; at = {}
+words = lambda s: re.findall(r"[a-z]+", re.sub(r"[’']", '', s.lower()))
+def anchors(ids, t0, t1):       # start times inside one beat, taken from the words each prompt quotes; None = share out evenly
+    if lay.get('anchor') is False or len(ids) < 2 or any(i in W for i in ids): return None
+    b = [x for x in tl['beats'] if t0 - 0.01 <= x['start'] - 0.3 < t1 - 0.4 or (t0 == 0 and x is tl['beats'][0])]
+    said = []                                                # (word, time) of everything spoken while these pictures are up
+    for x in b:
+        for s in x['segs']:
+            n = max(len(s['text']), 1)
+            for m in re.finditer(r"[A-Za-z’']+", s['text']): said.append((''.join(words(m[0])), s['start'] + (s['end'] - s['start']) * m.start() / n))
+    st = {}; last = 0
+    for k, i in enumerate(ids[1:], 1):
+        head = re.sub(r'\{\w+\}\.?', '', prompt[i]).split(':')[0]; w = words(head) if ':' in prompt[i] else []
+        if not 3 <= len(w) <= 45: continue
+        m = difflib.SequenceMatcher(None, [x[0] for x in said], w, autojunk=False).find_longest_match(last, len(said), 0, len(w))
+        if m.size >= 3 and m.b <= 3: st[k] = said[max(m.a - m.b, last)][1] - 0.25; last = m.a + 1
+    if not st: return None
+    knots = {0: t0, len(ids): t1, **st}; ks = sorted(knots); out = [0.0] * (len(ids) + 1)
+    for a, z in zip(ks, ks[1:]):
+        for k in range(a, z + 1): out[k] = knots[a] + (knots[z] - knots[a]) * (k - a) / (z - a)
+    return out if all(2.4 <= z - a <= 2 * MAX for a, z in zip(out, out[1:])) else None
+synced = 0
 for t0, t1, ids in groups:
-    tot = sum(W.get(i, 1) for i in ids); t = t0
-    for i in ids:
-        d = (t1 - t0) * W.get(i, 1) / tot; at[i] = round(t, 2)
+    tot = sum(W.get(i, 1) for i in ids); t = t0; an = anchors(ids, t0, t1); synced += an is not None
+    for k, i in enumerate(ids):
+        d = an[k + 1] - an[k] if an else (t1 - t0) * W.get(i, 1) / tot; at[i] = round(t, 2)
         parts = [d] if d <= MAX else [d * 0.55, d * 0.45] if d <= 2 * MAX else None
         assert parts, ('one picture for', round(d, 1), 'seconds', i)
         for n, p in enumerate(parts):
@@ -48,6 +71,6 @@ ep['shots'] = shots; c = lay.get('cues', {}); T = lambda v: [at[x] for x in v] i
 ep['cues'] = {k: T(v) for k, v in c.items()}
 json.dump(ep, open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 ds = [s['t1'] - s['t0'] for s in shots[:-1]]
-print(f"{len(shots)} shots, {end / 60:.1f} min, shortest {min(ds):.1f} s, longest {max(ds):.1f} s, average {sum(ds) / len(ds):.1f} s")
+print(f"{len(shots)} shots, {end / 60:.1f} min, shortest {min(ds):.1f} s, longest {max(ds):.1f} s, average {sum(ds) / len(ds):.1f} s, {synced} beats timed by their words")
 for s in shots:
     if s['t1'] - s['t0'] < 2.2: print('  short:', s['art'], round(s['t1'] - s['t0'], 1), 's')
