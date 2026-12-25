@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Builds episodes/s03e05e/episode.json (Numbers 21-26, condensed). Run from the repo root. Lite unit: 720p clips. Shared people and blocks are read word for word from s03e05c and s03e05d."""
-import sys; sys.path.insert(0, 'pipeline')
+import sys, os, json; sys.path.insert(0, 'pipeline')
 import author; from author import *
 ID = 's03e05e'; w = L('s03e05c'); d = L('s03e05d')
 C = {k: w['characters'][k] for k in ['MOSES', 'JOSHUA', 'CALEB']}; C['ELEAZAR_H'] = d['characters']['ELEAZAR_H']
+F = json.load(open('episodes/s03e05g/cast.json')); F = F.get('characters', F)      # Numbers 21-26 is the fortieth year: the old Moses and Joshua of s03e05g, the old Caleb of Joshua 14
+C['MOSES'] = F['MOSES_120']; C['JOSHUA'] = F['JOSHUA_70']
+C['CALEB'] = next(L(u)['characters']['CALEB_85'] for u in sorted(os.listdir('episodes')) if os.path.exists(f'episodes/{u}/episode.json') and 'CALEB_85' in L(u)['characters'])
 C['BALAAM'] = {"name": "Balaam son of Beor", "ref": "refs/REF-BALAAM.jpg", "voice": "bm_fable",
   "desc": "Balaam son of Beor, a famous seer from the Euphrates, about sixty, tall and stooping, with light olive skin, a long, narrow, heavy-lidded face with a big hooked nose, deep folds beside his mouth and restless pale-brown eyes, a bald forehead with long, oiled, dark-grey hair behind and a long, two-pointed grey beard, wearing an ankle-length robe of dull purple-brown wool with a fringed hem, a fringed saffron-yellow shawl over one shoulder and leather sandals"}
 C['BALAK'] = {"name": "Balak king of Moab", "ref": "refs/REF-BALAK.jpg", "voice": "am_onyx -2",
@@ -154,7 +157,7 @@ M('G02b', "Close view: an old man's hand lays one small pebble after another int
 M('G51a', "An immense multitude of young {MEN}, stands shoulder to shoulder, tribe by tribe, on {PLAINM}, to the horizon, in golden evening light. {NOWRITE}, no banners. Very wide view from a height.", "")
 M('G64b', "Close view of {MOSES}, very grave, looking over endless rows of young faces and searching for the old ones, who are not there. {ONE}. {CAMPBG}.", "He slowly moves his eyes along the row. His lips stay closed.", 1, 'I')
 M('G64a', "{EMPTY}. A wide, silent, empty desert at dusk: countless small, low heaps of stones, old graves, half buried by sand, to the horizon. {NOWRITE}, no crosses. Very wide view.", "", 0)
-M('G65a', "Two men who have grown older stand side by side on a hill and look across the Jordan to the green hills of Canaan in the first light: {CALEB}, his hair and beard now streaked with grey, and {JOSHUA}, his hair and beard now streaked with grey. {TWO}. Medium view.", "The two stand still and look across the river; one lays his hand on the other's shoulder and keeps it there.", 2)
+M('G65a', "Two old men stand side by side on a hill and look across the Jordan to the green hills of Canaan in the first light: {CALEB}, on the left, and {JOSHUA}, on the right, both strong and upright. {TWO}. Medium view.", "The two stand still and look across the river; one lays his hand on the other's shoulder and keeps it there.", 2)
 M('G65b', "Close view of {MOSES}, looking after the two men on the hill with love and longing, the evening light on his face. {ONE}. {NOHALO}. {PLAINBG}.", "He looks into the distance and breathes slowly. His lips stay closed.", 1, 'I')
 
 NOTES = [
@@ -162,7 +165,7 @@ NOTES = [
  "Speakers: N narrator; G the LORD; MO Moses; PE the people; ME the messengers to Sihon; BK Balak; PR his princes; BM Balaam; DO the donkey; AN the angel of the LORD.",
  "Still ids: A = chapter 21, B = 22:1-20, C = 22:21-35, D = 22:41 to 23:12, E = 23:19 to 24:25, F = 25, G = 26, then verse and letter; clips V-<still id>. Tags: T from the text, I inferred, D dramatized (Lite clips).",
  "21:9 the snake is on a plain pole without a crossbeam. 22:23 the angel of the LORD is painted as a man with a drawn sword, because the text says he stood there with a sword; no wings are named, so none are shown. 22:28 the donkey stays an ordinary donkey. Whether Balaam knew the LORD or only used His name is not decided.",
- "24:17 the star and the sceptre are painted as a star and a sceptre and not explained. 25:1-3 the immorality is only spoken; everyone is dressed. 25:8 the killing is not shown: Phinehas goes into the tent. 25:9 graves, no bodies. 26:65 Joshua and Caleb are the sheets of s03e05c, greyer by forty years.",
+ "24:17 the star and the sceptre are painted as a star and a sceptre and not explained. 25:1-3 the immorality is only spoken; everyone is dressed. 25:8 the killing is not shown: Phinehas goes into the tent. 25:9 graves, no bodies. 26:65 Joshua and Caleb are the old men of s03e05g and Joshua 14, forty years after the spies; Moses is Moses at a hundred and twenty.",
  "23:19 to 23:21 and other verses out of the middle of an oracle keep their speaker although the opening quotation mark stands in a verse that is left out.",
 ]
 finish(ID, "The Donkey and the Star", "Numbers 21-26", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Numbers 21 to 26.", "The imagery is artistic interpretation."], w['style'], takes=2)
