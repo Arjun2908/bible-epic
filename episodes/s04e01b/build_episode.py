@@ -160,6 +160,9 @@ M('D26b', "Dusk: a cave mouth in a rocky hillside, closed with great, heavy ston
 M('D42a', "On a high place {JOSHUA_70}, stands beside a planted spear and looks out over a wide land of brown hills, green valleys and a far strip of sea in evening light. {ONE}. {NOHALO}. Seen from behind and from the side. Very wide view.", "He stands still and breathes slowly; his cloak stirs a little.", 1)
 M('D43a', "Seen from behind, a long column of {ISRM}, tired and at peace, comes home at evening down into the plain, toward {GCAMP}, where women and children run to meet them. Very wide view.", "The column walks slowly on toward the camp.")
 
+DROP = ['D05b', 'D09b', 'D11b', 'D03b', 'D13c', 'A05a']      # clips that broke the picture (new men, helmets, rockets of fire, runners turning back): the painting is used
+author._clips[:] = [c for c in author._clips if c['from'] not in DROP]
+
 def gaps(c):
     r = []
     for v in range(1, LAST[c] + 1):
