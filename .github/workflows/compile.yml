@@ -7,6 +7,7 @@ on:
       part: {description: "part id from compile/parts.json", required: true}
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: compile-${{ inputs.part }}
   cancel-in-progress: false
@@ -30,9 +31,6 @@ jobs:
           T=$(python -c "import json;p=json.load(open('out/part/part.json'));print(p['title'],'('+p['passage']+')')")
           gh release view "$PART" >/dev/null 2>&1 && gh release edit "$PART" --title "$T" --notes-file /tmp/notes.txt || gh release create "$PART" --title "$T" --notes-file /tmp/notes.txt
           gh release upload "$PART" "out/part/$PART.mp4" --clobber
-      - name: Listen
-        continue-on-error: true
-        run: pip install -q faster-whisper && python pipeline/listen.py "out/part/$PART.mp4" out/part/part.json /tmp/listen.json
       - name: Check frames
         run: |
           python - <<'PY'
@@ -47,7 +45,6 @@ jobs:
           for i in 1 2 3 4 5 6 7 8; do
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p compile/done && cp /tmp/part.json "compile/done/$PART.json" && cp /tmp/joins.jpg "compile/done/$PART.jpg"
-            if [ -f /tmp/listen.json ]; then cp /tmp/listen.json "compile/done/$PART.listen.json"; fi
             git add --sparse compile/done && (git commit -q -m "compiled: $PART" || echo same)
-            if git push -q origin HEAD:main; then exit 0; fi; sleep $((RANDOM % 12 + 3))
+            if git push -q origin HEAD:main; then gh workflow run listen.yml --ref main -f part="$PART"; exit 0; fi; sleep $((RANDOM % 12 + 3))
           done; exit 1

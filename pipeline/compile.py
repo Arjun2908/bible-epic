@@ -59,7 +59,7 @@ def main():
         g = 10 ** ((TARGET - lufs) / 20)      # level by loudness; a limiter with look-ahead catches the few peaks
         run('ffmpeg', '-y', '-loglevel', 'error', '-i', tmp + '/a.wav', '-af', f'volume={g:.5f},alimiter=limit=0.89:attack=4:release=60:level=disabled:latency=1', '-c:a', 'pcm_f32le', tmp + '/b.wav'); y, _ = sf.read(tmp + '/b.wav', dtype='float32')
         assert abs(len(y) - len(x)) < 100, (len(x), len(y)); x = y[:cut * SPF].copy(); m = int(1.4 * SR); x[-m:] *= np.linspace(1, 0, m, dtype=np.float32)[:, None] ** 1.5
-        chapters.append((at, ep.get('card_title', ep['title']), ep['passage'])); print(f"{at / FPS / 60:6.2f} min {u} {ep['passage']}: {cut / FPS:.1f} s, {lufs:.1f} LUFS, gain {20 * math.log10(g):+.1f} dB", flush=True)
+        chapters.append((at, part.get('titles', {}).get(u) or ep.get('card_title', ep['title']), ep['passage'])); print(f"{at / FPS / 60:6.2f} min {u} {ep['passage']}: {cut / FPS:.1f} s, {lufs:.1f} LUFS, gain {20 * math.log10(g):+.1f} dB", flush=True)
         if k: add(f'{tmp}/{u}_0.mp4', k, x[:k * SPF])
         add(f'{tmp}/{u}_tail.mp4', cut - k, x[k * SPF:]); os.remove(src); 
         if os.path.exists(f'{tmp}/{u}_1.mp4'): os.remove(f'{tmp}/{u}_1.mp4')

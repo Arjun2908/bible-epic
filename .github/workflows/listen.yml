@@ -1,0 +1,33 @@
+name: listen
+run-name: "listen ${{ inputs.part }}"
+# Machine transcript of a compiled part against its script (pipeline/listen.py). Started by compile.yml. Free.
+on:
+  workflow_dispatch:
+    inputs:
+      part: {description: "part id", required: true}
+permissions:
+  contents: write
+concurrency:
+  group: listen-${{ inputs.part }}
+  cancel-in-progress: true
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PART: ${{ inputs.part }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline\nepisodes\ncompile\n"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper soundfile && sudo apt-get update -qq && sudo apt-get install -y -q ffmpeg >/dev/null
+      - run: gh release download "$PART" --pattern "$PART.mp4" --dir /tmp && python pipeline/listen.py "/tmp/$PART.mp4" "compile/done/$PART.json" /tmp/listen.json
+      - run: |
+          git config user.name "bible-epic-bot"; git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/listen.json "compile/done/$PART.listen.json"
+            git add --sparse compile/done && (git commit -q -m "listened: $PART" || echo same)
+            if git push -q origin HEAD:main; then exit 0; fi; sleep $((RANDOM % 12 + 3))
+          done; exit 1

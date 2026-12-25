@@ -13,7 +13,7 @@ The xAI credits are used up and Arjun adds no more money. **No picture and no cl
 3. Stop when it prints NOTHING TO DO or NOTHING TO CLAIM.
 
 ## PART (compile)
-`gh workflow run compile.yml --ref main -f part=<id>` (15-60 minutes). At most 8 compile runs at a time, so that films can still be rendered. While it runs, claim something else. When it is done look at `compile/done/<id>.jpg` (title, every join, closing page) and read `compile/done/<id>.listen.json`: the machine transcript against the script. Names are often misheard; that is no fault. A line that is missing, cut off or clearly different is a fault: find the cause (usually `narrate.yml` or a wrong timeline), repair that sequence, render it and compile the part again. Then `--done part-<id>`.
+`gh workflow run compile.yml --ref main -f part=<id>` (15-60 minutes). At most 8 compile runs at a time, so that films can still be rendered. While it runs, claim something else. When it is done look at `compile/done/<id>.jpg` (title, every join, closing page). `listen.yml` starts by itself afterwards; when it is done read `compile/done/<id>.listen.json`: the machine transcript against the script. Names are often misheard; that is no fault. A line that is missing, cut off or clearly different is a fault: find the cause (usually `narrate.yml` or a wrong timeline), repair that sequence, render it and compile the part again. Then `--done part-<id>`.
 
 ## SEQUENCE (finish)
 Most pictures exist. Its `next_step` in `state/` says which are missing.
