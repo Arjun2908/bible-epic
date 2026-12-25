@@ -5,7 +5,7 @@ import author; from author import *
 ID = 's10e01b'; r = L('s10e01a')
 C = {'JOHN_OLD': r['characters']['JOHN_OLD']}
 C['LAMB'] = {"name": "the Lamb", "ref": "refs/REF-LAMB.jpg", "voice": "am_adam 1",
-  "desc": "the Lamb as John saw Him: one young, strong, snow-white lamb with clean, curly wool, standing upright and alive, quiet, noble and full of dignity, with a healed, dark-red scar across the front of its throat, exactly seven short, smooth, ivory horns in one row like a crown on its head and seven clear, wise, golden-brown eyes in its gentle face"}
+  "desc": "the Lamb as John saw Him: one young, strong, snow-white lamb with clean, curly wool, standing upright and alive, quiet, noble and full of dignity, with a healed, dark-red scar across the front of its throat, exactly seven short, smooth, ivory horns in one row like a crown on its head and seven clear, wise, golden-brown eyes in its gentle face, one large eye on each side as every lamb has and five smaller ones between them on the forehead"}
 B = {k: r['blocks'][k] for k in ['HANDS', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOPEOPLE', 'NOHALO', 'FORMLESS', 'NOWRITE', 'SHEETBG', 'EMPTY', 'NOSMILE', 'DARKV', 'THRONE', 'BOW', 'SEA', 'ELDERSR', 'LION', 'CALF', 'MANF', 'EAGLE', 'SOLEMN', 'ROCKBG']}
 B.update({
  "NOTANIMAL": "Reverent and solemn, not cute, not a monster",
@@ -21,9 +21,9 @@ B.update({
  "EARTHLY": "people of the ancient world, in simple tunics and cloaks of brown, grey, green and dull blue",
  "LANDH": "a wide land of green hills, woods, rivers and a deeply cut coast, seen from a very great height",
  "ASHSKY": "a low, heavy, dark sky full of brown-grey smoke",
- "LOCUST": "a great winged locust as John saw it: a body strong and armoured like a small war-horse, a stern, human, bearded face with long, dark, loose hair like a woman's, a circlet like gold on its head, a breastplate of dark iron scales, large, veined, transparent wings and a long, jointed, curled tail with a scorpion's sting",
+ "LOCUST": "a great winged locust as John saw it: a body strong and armoured like a small war-horse, a harsh, pale-grey, clean-shaven, angular human face with cold eyes and very long, straight, black hair like a woman's, a plain ring like gold on its head, a breastplate of dark iron scales, large, veined, transparent wings and a long, jointed, curled tail with a scorpion's sting",
  "LHORSE": "a strong, dark horse with the maned head of a lion",
- "RIDERB": "a rider in a plain, closed helmet, whose face is not seen, with a smooth breastplate painted in three bands of fire red, deep sapphire blue and sulphur yellow",
+ "RIDERB": "a rider in a plain, closed helmet, whose face is not seen",
 })
 VO = {"JN": "bm_lewis -2", "JS": "am_adam 1", "MA": "am_fenrir -1", "EL": "bm_daniel -1", "LC": "am_onyx -2", "SG": "bm_fable -1", "AS": "am_michael", "CR": "bf_emma", "VC": "am_echo -2", "MY": "bf_alice", "KG": "am_puck -2", "SA": "am_eric", "MU": "af_heart", "EA": "bm_fable 1", "GA": "am_fenrir -3"}
 R5 = 'REV'
