@@ -37,3 +37,9 @@ def refs(i, r): next(s for s in stills if s['id'] == i)['refs'] = r
 refs('B17a', ['SAUL']); refs('B17b', [])
 setp('B17a', "Under {POMTREE}: {SAUL}, on his feet, on the left, gives an order to {OFFICER}, who stands before him on the right. {TWO}. {NOWEAP}. {NOHALO}. {POMBG}. Medium view.")
 setp('B17b', "{OFFICER}, walks along a line of standing {TROOPS}, counting them with his open hand. {NOWEAP}. No tents, no buildings. Medium-wide view.")
+setp('B14a', "Seen from behind: in the foreground on the left {JONATHAN}, and on the right {BEARER}, stride forward side by side across a stony hilltop field; both are bareheaded with loose dark curly hair and wear nothing on their heads. Far in front of them a scattered band of small, distant {PRED}, runs away over the field, all of them seen from behind. Dropped spears lie on the ground between. {NOBLOOD}. {INLAND}. Wide view.")
+SELECTS.update(dict(A03b=1,A03c=2,A05b=2,A05d=2,A12a=2,A14c=2,A18a=2,A19b=1,A19c=3,A21b=3,A23a=2,B11b=3,B11c=3,B13c=3,B15a=2,B15c=2,B20b=1,B17a=3,B17b=1,B29b=1,B42b=3,B43b=1,B44b=1))
+def mot(i, new, old=None):   # replace the motion sentence(s) of a clip
+    c = next(c for c in clips if c['from'] == i); m = next(x[4] for x in S if x[0] == i); assert m in c['prompt'], i; c['prompt'] = c['prompt'].replace(m, new)
+mot('A21b', "The tools and the two rough lumps of silver lie perfectly still. Nothing moves but a faint shift of shadow at the edge of the table.")
+RETAKES = {}

@@ -41,6 +41,9 @@ for i, tag, refs, p, m, fl in S:
     q += ' The air stays clear: no dust, no mist and no new smoke.' + ('' if 'c' in fl else ' Camera holds perfectly steady: no zoom, no push-in, no pull-back.') + TAIL
     clips.append({'id': 'V-' + i, 'from': i, 'duration': 8 if 'd' in fl else 6, 'prompt': q})
 exec(open('episodes/s05e01e/fixes.py').read()) if os.path.exists('episodes/s05e01e/fixes.py') else None
+for i, (m, *d) in RETAKES.items():      # retake: replaces the clip of the same still, new id
+    c = next(c for c in clips if c['from'] == i); o = next(x[4] for x in S if x[0] == i)
+    c['id'] = 'V-' + i + (d[0] if d else 'r'); c['prompt'] = 'Animate this painting. ' + m + (' The air stays clear: no dust, no mist and no smoke. Camera holds perfectly steady: no zoom, no push-in, no pull-back.' + TAIL if m[-1] == '.' else '')
 assert len({s['id'] for s in stills}) == len(stills)
 for s in stills:
     for k in re.findall(r'\{(\w+)\}', s['prompt']): assert k in C or k in B, (s['id'], k)
