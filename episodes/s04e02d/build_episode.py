@@ -39,7 +39,7 @@ for k, r in (('ZEBAH', 'REF-ZEBAH'), ('ZALMUNNA', 'REF-ZALMUNNA'), ('ABIM', 'REF
 
 # ===== A: 8:4-12 the pursuit
 M('A04a', "{GIDEON}, wades at the head of a long line of {WEARY}, through {FORD}, the water up to his knees. {NOGORE}. Early morning. Wide view.",
-  "The men stand and lean on their spears in the shallow water and breathe heavily; the water glitters a little." + NIN)
+  "The men stand in the shallow river, tired, and breathe heavily; the river surface is smooth and flat, no wave and no splash." + NIN)
 P('A04b', "Close view of three {WEARY}, faces grey with dust, lips cracked, eyes fixed ahead. {THREE}. {HILLBG}. {NOGORE}.")
 M('A05a', "Before the gate of a small walled town {GIDEON}, on the left, dusty and worn, holds out his open hands and asks for bread; three of {SUCMEN}, stand on the right with folded arms. {FOUR}. {GRAVE}. Medium view.",
   "The man on the left speaks and holds his open hands out; the three on the right stand still with closed lips." + N('four men'))
@@ -49,7 +49,7 @@ M('A07a', "Close view of {GIDEON}, his eyes narrow with cold anger, one hand poi
   "He speaks low and hard and keeps pointing." + N('one man') + LIPS)
 P('A08a', "{GIDEON}, and a line of {WEARY}, climb a stony road toward a small town with one tall, plain, square stone tower; on its wall stand small men and shake their heads. {NOWRITE}. Wide view.")
 M('A09a', "{GIDEON}, seen from behind, stands below the tall, plain, square stone tower of Penuel and points up at it with a stretched-out arm. {ONE}. Low view.",
-  "He stands with his arm stretched up at the tower and lowers it slowly." + N('one man'))
+  "He stands with his arm stretched up at the tower and holds it still." + N('one man'))
 M('A10a', "Evening in a wide desert valley: {MIDC}, small fires, men in striped cloaks lying at ease. {NOGORE}. Very wide view from a height.",
   "The far fires flicker and thin smoke rises; the camels lie still. Dry land, no water." + NIN)
 M('A11a', "Night: {GIDEON}, lies flat on a rocky ridge beside two {ISRM}, and looks down on the fires of a great camp far below. {THREE}. Medium-wide view.",
@@ -97,7 +97,7 @@ M('C31a', "Inside a house in a Canaanite town a proud, dark-haired mother of abo
   "She keeps her hands on the boy's shoulders; he looks straight ahead with a hard face." + N('two people') + SHUT)
 P('C32a', "A quiet burial at evening: men carry a body wholly wrapped in linen on a bier toward a cave grave under an oak, many sons walking behind. {NOHALO}. Wide view.")
 M('C33a', "Night in {SHECHEM}, before {BTEMPLE}: {HEBREWS}, dance in torchlight and lift their hands. Everyone is fully dressed. {NOHALO}. Wide view.",
-  "The torches flicker; the people sway a little with lifted hands and stay in their places." + NIN)
+  "The torches flicker; the people stand with lifted hands and stay in their places." + NIN)
 P('C34a', "{EMPTY}. An old altar of rough field stones, overgrown with grass and thorns, stands forgotten on a hill in grey evening light. Wide view.", 'I')
 P('C35a', "The big farmhouse of fieldstone in the rain, its door shut, a single lamp in the window opening; people hurry past on the road without turning their heads. {NOWRITE}. Medium-wide view.", 'I')
 # ===== D: 9:1-6 Abimelech
@@ -144,12 +144,12 @@ P('F19a', "Far below in the square three of {LEADS}, look up at the mountain and
 M('F20a', "{JOTHAM}, stands black against a red evening sky on the mountain, both fists lifted, and calls down the curse. {ONE}. {NOHALO}. Wide view from below.",
   "He stands with lifted fists and calls down; the red sky does not change." + N('one man'))
 M('F21a', "{JOTHAM}, runs away down the far side of the mountain between thorns and rocks, looking back over his shoulder. {ONE}. Dusk. Wide view.",
-  "He runs on in place with short steps and looks back." + N('one man') + SHUT)
+  "He stands for a moment, out of breath, looking back over his shoulder." + N('one man') + SHUT)
 # ===== G: 9:22-24, 45-57 the end
 M('G22a', "In a dark hall {ABIM}, with a plain gold band on his head and in his crimson cloak, sits on a high wooden chair, alone, his chin on his fist, suspicious. {ONE}. Medium view.",
   "He sits still; only his eyes move slowly to the side." + N('one man') + SHUT + EYES)
 M('G23a', "At a long table by torchlight {ABIM}, sits at one end and four of {LEADS}, at the other; they lift cups to him with false smiles, and one hides a knife behind his back. Exactly five men. {NOGORE}. Medium-wide view.",
-  "They hold up their cups; no one drinks. The man at the end watches them without moving." + N('five men') + SHUT)
+  "They hold up their cups; no one drinks. The man at the end watches them without moving." + N('four men') + SHUT)
 P('G24a', "{EMPTY}. The huge, flat, grey stone in the grass under a black storm sky, one cold ray of light on it. {NOGORE}. Wide view.")
 M('G45a', "{SHECHEM}, burns in the evening: black smoke stands over the broken gate, small fighting men before it. {NOGORE}. Very wide view.",
   "The smoke rises slowly and the far fires flicker." + NIN)
