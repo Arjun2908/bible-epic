@@ -14,7 +14,7 @@ B.update({
  "BABYLON": "Babylon, an immense city of tan mud brick with straight, high, crenellated walls, one great square stepped tower and a broad brown river with date palms; no domes, no arches, no round columns",
  "RUINJ": "the ruins of Jerusalem: broken walls of pale limestone and roofless houses overgrown with thistles on a hill",
  "SKYONLY": "Only sky fills the whole picture from edge to edge: no earth, no ground, no hills, nobody looks on",
- "SERV": "the Servant, a man in a plain, undyed wool tunic with short dark hair, seen only from behind, his face never seen",
+ "SERV": L('s06e04b')['blocks']['SERV'] + ', seen only from behind, his face never seen',      # one servant for Isaiah 42, 49-53 and 61 (decision of s06e04b)
  "IDOLMAN": "a stout woodworker of about forty-five with a round, bald head, a bushy brown beard and a leather apron over a knee-length tan tunic",
  "SHOPBG": "Behind there is only one plain wall of tan mud brick",
  "DESERT": "a wide, bare, stony desert of brown and ochre hills",
