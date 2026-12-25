@@ -77,7 +77,7 @@
   "ISRAEL": "Israelites of the hill country: bearded men with warm olive-brown skin and dark hair in knee-length tunics of plain wool, cream, brown, grey, rust and dull green, with cloth head bands or head cloths, and women in ankle-length long-sleeved wool dresses with plain head scarves",
   "GIBEAH": "Gibeah: a small hill village of low flat-roofed houses of rough grey field stone among terraced fields; no towers, no domes, no arches",
   "VALLEY": "the Valley of Elah in the Judean foothills: two facing hills of dry grass and pale limestone with scattered terebinth and oak trees, and a shallow stony brook along the valley floor",
-  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, in tall headdresses of upright stiff reddish feathers held by a bronze band, short tunics of deep red and blue with tasselled hems and stiff leather breastplates, carrying long spears and large round bronze-faced shields",
+  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which a dense ring of short, stiff, upright reddish-brown feathers stands straight up all round the head; no metal helmets, no crests, no plumes, no cloaks; short dull-red or grey kilts and plain brown leather corselets, carrying long spears and round bronze-faced shields",
   "ISR": "Israelite soldiers, bearded men with warm olive-brown skin and dark hair under plain cloth head bands, in knee-length tunics of cream, brown, grey and dull green wool, with simple spears and round wooden shields, without armour and without helmets",
   "BEARER": "his shield bearer, an ordinary-sized Philistine soldier wearing a tall red-feathered headdress and a dark red cloak and carrying a large round bronze shield",
   "GIANT": "The giant is almost twice as tall as any other man",
@@ -2053,7 +2053,7 @@
   {
    "id": "S16b",
    "refs": [],
-   "prompt": "Close view of {LYRE}, hanging on a wooden peg on a rough stone wall, in soft light. No people. Close view."
+   "prompt": "Close view of {LYRE}, hanging on a wooden peg on a rough grey stone wall inside a dim room, in soft lamplight. Indoors: the stone wall fills the whole background, no sky, no landscape. No people. Close view."
   },
   {
    "id": "S17a",
@@ -2219,7 +2219,7 @@
   {
    "id": "T07a",
    "refs": [],
-   "prompt": "Close view of a gigantic fist closed round a spear shaft as thick as a wooden beam, the heavy grey iron spear point above it. {HANDS}: exactly one hand."
+   "prompt": "Close view of a gigantic fist and a bare, thickly muscled forearm with a broad bronze arm guard, closed round a spear shaft as thick as a wooden beam, the heavy grey iron spear point above it. {HANDS}: exactly one hand. No sleeve."
   },
   {
    "id": "T07b",
@@ -2276,7 +2276,7 @@
   {
    "id": "T11b",
    "refs": [],
-   "prompt": "Close view of three Israelite soldiers with fear in their faces, one biting his lip, one looking away. Exactly three people in the picture. {VALBG}. Close view."
+   "prompt": "Close view of three Israelite soldiers, bearded men with cloth head bands in cream, brown and grey wool tunics, with fear in their faces: one swallows, one looks away, one stares straight ahead. Their hands are not in the picture and nothing is in their mouths. Exactly three people in the picture. {VALBG}. Close view."
   },
   {
    "id": "T12a",
@@ -2361,7 +2361,7 @@
   {
    "id": "T18a",
    "refs": [],
-   "prompt": "Close view of ten small round white cheeses lying on green fig leaves in a flat woven basket. No people. Close view."
+   "prompt": "Close view of ten small round white cheeses lying on green fig leaves on a flat wooden board in two straight rows, five in the front row and five in the back row, a little space between them, no more than ten. No people. Close view."
   },
   {
    "id": "T18b",
@@ -2657,7 +2657,7 @@
   {
    "id": "T38b",
    "refs": [],
-   "prompt": "Close view of a pile of the king's armour on a woven rug: a bronze helmet, a bronze scale-armour coat, a leather belt and a long sheathed sword. No people. {TENTBG}. Close view."
+   "prompt": "Close view of a pile of the king's armour on a woven rug: a plain, round, dome-shaped bronze helmet that is open in front and leaves the whole face free, with no crest, no nose guard and no cheek pieces, a bronze scale-armour coat, a leather belt and a long sheathed bronze sword. No people. {TENTBG}. Close view."
   },
   {
    "id": "T39a",
@@ -2875,7 +2875,7 @@
   {
    "id": "T52b",
    "refs": [],
-   "prompt": "{PHIL}, flee along a dusty road across a plain toward a walled town on a low hill, and {ISR}, run after them. {NOBLOOD}. Very wide view."
+   "prompt": "In a long chase from left to right, {PHIL}, are far ahead on the right, running away along a dusty road toward a walled town on a low hill at the right edge, all seen from behind, and on the left {ISR}, run after them in the same direction. {NOBLOOD}. Very wide view."
   },
   {
    "id": "T52c",
@@ -2897,7 +2897,7 @@
   {
    "id": "T54b",
    "refs": [],
-   "prompt": "In a small, dim tent of brown cloth a huge bronze scale-armour coat, a bronze helmet, a thick spear and a long sheathed sword are leaned together against a tent pole. No people. Medium view."
+   "prompt": "In a small, dim tent of brown cloth a huge bronze scale-armour coat, a plain, round, dome-shaped bronze helmet that is open in front and leaves the whole face free, with no crest, no nose guard and no cheek pieces, a very thick spear and a long sheathed bronze sword are leaned together against a tent pole. No people. Medium view."
   },
   {
    "id": "T55a",
@@ -4037,7 +4037,53 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-ABINADAB": 2,
+  "REF-ABNER": 2,
+  "REF-ELIAB": 1,
+  "REF-JESSE": 2,
+  "REF-SHAMMAH": 1,
+  "S01c": 1,
+  "S01d": 3,
+  "S02c": 3,
+  "S03b": 1,
+  "S04c": 3,
+  "S05b": 1,
+  "S07c": 3,
+  "S13b": 1,
+  "S16a": 1,
+  "S18a": 3,
+  "S19a": 1,
+  "S23b": 1,
+  "T02b": 2,
+  "T03a": 1,
+  "T05b": 1,
+  "T06a": 1,
+  "T08b": 1,
+  "T17b": 1,
+  "T20c": 1,
+  "T24a": 1,
+  "T25a": 1,
+  "T25b": 2,
+  "T25c": 1,
+  "T26c": 1,
+  "T28b": 3,
+  "T34b": 1,
+  "T34c": 1,
+  "T40b": 3,
+  "T44a": 2,
+  "T45b": 1,
+  "T45c": 2,
+  "T46c": 1,
+  "T47a": 1,
+  "T47c": 2,
+  "T49a": 3,
+  "T49d": 2,
+  "T50b": 3,
+  "T52a": 3,
+  "T52c": 3,
+  "T53a": 3
+ },
  "cues": {},
  "card_title": "David and Goliath",
  "card_notes": [
