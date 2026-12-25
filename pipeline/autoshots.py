@@ -7,7 +7,7 @@ Reads episodes/<id>/layout.json:
   "weight": {"E30b": 0.7}                      relative screen time inside its beat (default 1)
   "cut": {"A58a": 4}                           only the first 4 seconds of this still's clip are good (assemble.py then uses at most those, or the painting)
   "anchor": false                              switches off the word timing below
-  "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids, turned into the start times of their shots
+  "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids (or "END", the end card), turned into the start times of their shots
 Rules: every still is used once, in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture.
 Word timing: a still whose prompt opens with words of its verse before a colon ("And pitched his tent: on a grassy hilltop ...") starts when those words are spoken, as long as every shot of the beat keeps at least 2.4 s; otherwise the beat is shared out evenly."""
 import json, os, re, sys, difflib
@@ -63,7 +63,7 @@ for t0, t1, ids in groups:
         for n, p in enumerate(parts):
             shots.append({"t0": round(t, 2), "t1": round(t + p, 2), "art": i, "action": re.sub(r'[{}]', '', prompt[i])[:90], "motion": 'slow push-in' if n == 0 else 'slow push-in, crop'}); t += p
 for a, b in zip(shots, shots[1:]): b['t0'] = a['t1']
-end = shots[-1]['t1']; shots.append({"t0": end, "t1": round(end + END, 2), "art": "END", "action": "End card", "motion": "fade"})
+end = at['END'] = shots[-1]['t1']; shots.append({"t0": end, "t1": round(end + END, 2), "art": "END", "action": "End card", "motion": "fade"})
 for c in ep.get('clips', []):
     c.pop('cut', None)
     if c['from'] in lay.get('cut', {}): c['cut'] = lay['cut'][c['from']]
