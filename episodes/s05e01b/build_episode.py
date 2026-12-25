@@ -26,7 +26,7 @@ B = {
  'ELIBG': "Behind him there is only the plain mud-plastered wall in shadow",
  'MAT': "a reed sleeping mat with a brown wool blanket on the floor",
  'LAMPSTAND': "a golden lampstand with seven branches, each branch holding one small oil lamp, only a few of them still burning with small low flames",
- 'SHILOH': "the town of Shiloh: a small hill town of low, flat-roofed houses of rough pale stone on a rounded hill, among higher terraced hills with olive trees",
+ 'SHILOHTOWN': "the town of Shiloh: a small hill town of low, flat-roofed houses of rough pale stone on a rounded hill, among higher terraced hills with olive trees",
  'GATE': "the town gate of Shiloh, a plain opening in a rough stone wall with heavy timber posts and a timber beam",
  'ISR': "Israelite fighting men, bearded, with black or brown hair and warm brown skin, in knee-length belted tunics of undyed brown, cream and grey wool with cloth head wraps, carrying plain wooden spears and round shields of wood and hide; no helmets, no armour, no banners",
  'ELDERS': "elders of Israel, old bearded men with grey and white hair, in ankle-length tunics and wool mantles of brown, grey and dull blue",

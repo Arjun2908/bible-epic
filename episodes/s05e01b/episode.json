@@ -34,25 +34,47 @@
    "voice": "am_adam -2",
    "desc": "Pharaoh, king of Egypt, a powerful, thick-necked man of about forty-five with reddish-brown skin, a broad, square, clean-shaven face, a heavy jaw, a short straight nose, full, scornful lips and large, heavy-lidded dark eyes lined with black kohl, wearing a royal headcloth of deep-blue and gold stripes that covers all his hair and falls to his shoulders, held by a gold band with a small gold cobra at the brow, a broad collar of gold and carnelian-red beads, a long robe of fine pleated white linen with long sleeves, a wide scarlet sash and gilded leather sandals"
   },
+  "SAMUEL_Y": {
+   "name": "the boy Samuel",
+   "ref": "refs/REF-SAMUEL-YOUTH.jpg",
+   "voice": "af_nova 1",
+   "desc": "Samuel, a slim, serious boy of about twelve with warm olive-brown skin, a heart-shaped face with a small straight nose and large, clear, deep dark-brown eyes, and very long, wavy dark-brown hair that falls loose far down his back, wearing a plain white linen ephod, a simple sleeveless knee-length over-garment tied with a white linen sash, over a small long-sleeved robe of soft blue wool, and bare feet"
+  },
+  "SAMUEL_M": {
+   "name": "Samuel",
+   "ref": "refs/REF-SAMUEL-MAN.jpg",
+   "voice": "am_adam",
+   "desc": "Samuel as a grown man of about thirty, tall, spare and broad-shouldered, with warm olive-brown skin, a long, strong face with a small straight nose, a firm jaw and large, clear, deep dark-brown eyes, very long, wavy, uncut dark-brown hair that falls loose far down his back and a full dark-brown beard, wearing an ankle-length long-sleeved robe of cream wool with a blue woven belt, a plain blue-grey wool mantle and leather sandals"
+  },
   "ELI": {
-   "name": "ELI",
-   "ref": "refs/PENDING.jpg",
-   "desc": "ELI (pending: designed by s05e01a)"
+   "name": "Eli",
+   "ref": "refs/REF-ELI.jpg",
+   "voice": "bm_fable -2",
+   "desc": "Eli the priest, a big, heavy old man who looks about seventy, with light olive-brown skin, a broad, fleshy, tired face with pouches under his grey-brown eyes, a wide nose, white eyebrows and a long, full white beard to the middle of his chest, wearing an ankle-length long-sleeved robe of plain white linen, a wide sash woven in blue, purple and scarlet, a simple wound turban of white linen, and bare feet"
+  },
+  "ELI_OLD": {
+   "name": "Eli",
+   "ref": "refs/REF-ELI-OLD.jpg",
+   "voice": "bm_fable -2",
+   "desc": "Eli the priest, now a very old, very heavy, stooped man who looks about ninety, with pale olive-brown, deeply wrinkled skin, a broad, sagging, sorrowful face with pouches under his clouded grey eyes, a wide nose, white eyebrows and a long, thin white beard to his waist, wearing an ankle-length long-sleeved robe of plain white linen, a wide sash woven in blue, purple and scarlet, a simple wound turban of white linen, and bare feet"
+  },
+  "SAMUEL_B": {
+   "name": "the boy Samuel",
+   "ref": "refs/REF-SAMUEL-BOY.jpg",
+   "voice": "",
+   "desc": "Samuel, a slim, sturdy, serious little boy of about nine with warm olive-brown skin, a boyish heart-shaped face with a small straight nose, straight dark eyebrows, ears that stick out a little and large, clear, deep dark-brown eyes, and very long, wavy dark-brown hair combed back from his forehead and tied at the nape of his neck in one thick tail that hangs down his back, wearing a pure white linen ephod, a simple sleeveless knee-length over-garment tied with a white linen sash, over a small long-sleeved robe of soft blue wool, and bare feet"
   },
   "HOPHNI": {
-   "name": "HOPHNI",
-   "ref": "refs/PENDING.jpg",
-   "desc": "HOPHNI (pending: designed by s05e01a)"
+   "name": "Hophni",
+   "ref": "refs/REF-HOPHNI.jpg",
+   "voice": "",
+   "desc": "Hophni, a big, thick-set priest of about forty with light olive-brown skin, a fleshy, arrogant face with a wide nose, heavy-lidded brown eyes and full lips, short oiled black curls and a thick, square, oiled black beard, wearing an ankle-length robe of fine white linen stretched over a big belly, a wide sash woven in blue, purple and scarlet, and a heavy gold ring on one hand"
   },
   "PHINEHAS": {
-   "name": "PHINEHAS",
-   "ref": "refs/PENDING.jpg",
-   "desc": "PHINEHAS (pending: designed by s05e01a)"
-  },
-  "SAMUEL_Y": {
-   "name": "SAMUEL_Y",
-   "ref": "refs/PENDING.jpg",
-   "desc": "SAMUEL_Y (pending: designed by s05e01a)"
+   "name": "Phinehas",
+   "ref": "refs/REF-PHINEHAS-ELI.jpg",
+   "voice": "",
+   "desc": "Phinehas, a tall, lean priest of about thirty-six with light olive-brown skin, a narrow, foxlike, mocking face with a thin hooked nose, half-closed brown eyes and one raised eyebrow, close-cropped black hair with a deep widow's peak and a short, sharply pointed black goatee, wearing an ankle-length robe of fine white linen, a wide sash woven in blue, purple and scarlet, and a gold armlet"
   }
  },
  "blocks": {
@@ -71,7 +93,7 @@
   "ELIBG": "Behind him there is only the plain mud-plastered wall in shadow",
   "MAT": "a reed sleeping mat with a brown wool blanket on the floor",
   "LAMPSTAND": "a golden lampstand with seven branches, each branch holding one small oil lamp, only a few of them still burning with small low flames",
-  "SHILOH": "the town of Shiloh: a small hill town of low, flat-roofed houses of rough pale stone on a rounded hill, among higher terraced hills with olive trees",
+  "SHILOHTOWN": "the town of Shiloh: a small hill town of low, flat-roofed houses of rough pale stone on a rounded hill, among higher terraced hills with olive trees",
   "GATE": "the town gate of Shiloh, a plain opening in a rough stone wall with heavy timber posts and a timber beam",
   "ISR": "Israelite fighting men, bearded, with black or brown hair and warm brown skin, in knee-length belted tunics of undyed brown, cream and grey wool with cloth head wraps, carrying plain wooden spears and round shields of wood and hide; no helmets, no armour, no banners",
   "ELDERS": "elders of Israel, old bearded men with grey and white hair, in ankle-length tunics and wool mantles of brown, grey and dull blue",
@@ -96,7 +118,6 @@
   "LEVITES": "four Levites, bearded Israelite men in plain ankle-length tunics of white linen with white cloth head wraps",
   "BGHILL": "Behind him there are only grassy hills and an evenly clouded sky: no tents, no walls, no buildings, no animals",
   "BGPEOPLE": "Israelite villagers, the men bearded, in simple knee-length or ankle-length tunics of undyed cream, brown and grey wool, the women with wool head shawls",
-  "SAMUELMAN": "Samuel grown into a young man of about twenty, the same person as on the attached sheet but taller and broad-shouldered, with long, uncut black hair falling past his shoulders and a first short black beard, wearing an ankle-length robe of cream wool with a brown leather belt",
   "PMAN1": "Philistine man, clean-shaven, with white hair and a deeply lined face, in an ankle-length robe of dull blue wool with a fringed hem",
   "EGYPTIANS": "Egyptian men and women with reddish-brown skin, the men clean-shaven, all fully dressed in long white linen tunics",
   "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
@@ -119,8 +140,10 @@
   "FARHILLS": "a line of low, rounded green and grey limestone hills in the distance",
   "RULERSB": "five men seen from behind walking side by side, the five rulers of the Philistines, with short hair, plain gold bands round their heads and ankle-length robes with fringed hems, one crimson, one deep blue, one ochre-yellow, one dark green and one cream",
   "BSHELDER": "an old man of Beth-shemesh, an Israelite with warm brown skin, a long grey beard and a brown wool mantle drawn over his head",
-  "HOLY": "PENDING",
-  "HOUSE": "PENDING"
+  "HOLY": "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards and a hanging curtain woven in blue, purple and scarlet; dim and quiet, no statues, no pictures",
+  "HOUSE": "the sanctuary at Shiloh: one long, high tent covered with dark red-brown hides, its entrance framed by two tall squared wooden doorposts with a hanging curtain woven in blue, purple and scarlet",
+  "NIGHTELI": "In the night the old man wears only a long, plain white linen robe without a sash, and his head is bare, with thin white hair",
+  "INSIDE": "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards, a hanging curtain woven in blue, purple and scarlet, and one golden lampstand with seven small oil flames; dim and quiet, no statues, no pictures"
  },
  "voices": {
   "L": "bm_george -2",
@@ -1720,39 +1743,57 @@
    "prompt": "Character reference sheet of {PHWIFE}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. She is slender and is not pregnant on this sheet; her dress is loose and closed to the neck. She is clearly a grown woman in her thirties, not a girl. {SHEETBG}. The skin is the same warm brown in both views."
   },
   {
+   "id": "REF-SAMUEL-YOUTH",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "SAMUEL_B"
+   ],
+   "prompt": "Character reference sheet of {SAMUEL_Y}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, serious expression, plain warm-grey background. One person only, shown twice. He is the same boy as in the attached portrait three years later: taller and longer-limbed, about twelve, with the same face, eyes and very long loose hair and the same clothes. Empty hands. {SHEETBG}. The skin is the same warm olive-brown in both views."
+  },
+  {
+   "id": "REF-SAMUEL-MAN",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "SAMUEL_B"
+   ],
+   "prompt": "Character reference sheet of {SAMUEL_M}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, serious expression, plain warm-grey background. One person only, shown twice. He is the boy of the attached portrait twenty years later: a mature man of thirty, not a boy and not a teenager, with a full beard, a stronger jaw, a broader neck and shoulders, and the same eyes and nose. No linen ephod. Empty hands. {SHEETBG}. The skin is the same warm olive-brown in both views."
+  },
+  {
    "id": "A01a",
    "verses": "3:1",
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "{HOLY}: {SAMUEL_Y}, stands on the left holding a small clay oil jug and carefully fills one of the small lamps of {LAMPSTAND}; on the right, a few steps behind him, {ELI}, sits on a low wooden stool with his hands folded, listening to him work. {TWO}. {NOHALO}. Medium wide view."
+   "prompt": "{HOLY}: {SAMUEL_Y}, stands on the left holding a small clay oil jug and carefully fills one of the small lamps of {LAMPSTAND}; on the right, a few steps behind him, {ELI_OLD}, sits on a low wooden stool with his hands folded, listening to him work. {TWO}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A01b",
    "verses": "3:1",
    "tag": "I",
    "refs": [],
-   "prompt": "The hill of {SHILOH}, seen from a distance under a wide, heavy, silent grey evening sky with no break in the clouds. {EMPTY}. Very wide view."
+   "prompt": "The hill of {SHILOHTOWN}, seen from a distance under a wide, heavy, silent grey evening sky with no break in the clouds. {EMPTY}. Very wide view."
   },
   {
    "id": "A02a",
    "verses": "3:2",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "{ELIROOM}, at night: {ELI}, lies on his back in the bed under a wool blanket, his clouded, unseeing eyes half open toward the dark ceiling. {ONE}. {NOHALO}. Medium view."
+   "prompt": "{ELIROOM}, at night: {ELI_OLD}, lies on his back in the bed under a wool blanket, his clouded, unseeing eyes half open toward the dark ceiling. {ONE}. {NIGHTELI}. {NOHALO}. Medium view."
   },
   {
    "id": "A02b",
    "verses": "3:2",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Very close view of the face of {ELI}, at night in dim lamplight, his eyes open but dull and clouded pale grey by blindness, looking past us at nothing. {ELIBG}. {ONE}. {NOHALO}."
+   "prompt": "Very close view of the face of {ELI_OLD}, at night in dim lamplight, his eyes open but dull and clouded pale grey by blindness, looking past us at nothing. {ELIBG}. {ONE}. {NIGHTELI}. {NOHALO}."
   },
   {
    "id": "A03a",
@@ -1777,7 +1818,7 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "A dark, silent, windowless inner room hung with heavy curtains of blue, purple and crimson: {ARK}, stands alone in the middle of the bare floor, its gold just visible in a very faint warm glimmer. {NOPEOPLE}. No lamp, no table. Medium wide view."
+   "prompt": "A dark, silent, windowless inner room hung with heavy curtains of blue, purple and scarlet: {ARK}, stands alone in the middle of the bare floor, its gold just visible in a very faint warm glimmer. {NOPEOPLE}. No lamp, no table. Medium wide view."
   },
   {
    "id": "A04a",
@@ -1786,7 +1827,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{HOLY}, at night: {SAMUEL_Y}, has raised himself on one elbow on {MAT}, awake and listening, his lips parted to answer, his face turned up toward the dark. A faint {GODLIGHT} rests on the floor beside him. {ONE}. {NOHALO}. Medium view."
+   "prompt": "{INSIDE}, at night: {SAMUEL_Y}, has raised himself on one elbow on {MAT}, awake and listening, his lips parted to answer, his face turned up toward the dark. A faint {GODLIGHT} rests on the floor beside him. {ONE}. {NOHALO}. Medium view."
   },
   {
    "id": "A05a",
@@ -1803,9 +1844,9 @@
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "{ELIROOM}, at night: {SAMUEL_Y}, stands on the left beside the bed, eager and a little out of breath, one hand on his own chest; {ELI}, has raised himself on one elbow in the bed on the right and turns his blind face toward the boy, puzzled. {TWO}. {NOHALO}. Medium view."
+   "prompt": "{ELIROOM}, at night: {SAMUEL_Y}, stands on the left beside the bed, eager and a little out of breath, one hand on his own chest; {ELI_OLD}, has raised himself on one elbow in the bed on the right and turns his blind face toward the boy, puzzled. {TWO}. {NIGHTELI}. {NOHALO}. Medium view."
   },
   {
    "id": "A05c",
@@ -1831,9 +1872,9 @@
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "{ELIROOM}, at night, seen from the doorway: {SAMUEL_Y}, kneels on the floor at the left side of the bed with his hands on its edge, looking up; {ELI}, sits on the edge of the bed on the right with a blanket round his knees and gently lays one hand on the boy's shoulder. {TWO}. {NOHALO}. Medium wide view."
+   "prompt": "{ELIROOM}, at night, seen from the doorway: {SAMUEL_Y}, kneels on the floor at the left side of the bed with his hands on its edge, looking up; {ELI_OLD}, sits on the edge of the bed on the right with a blanket round his knees and gently lays one hand on the boy's shoulder. {TWO}. {NIGHTELI}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A06c",
@@ -1842,7 +1883,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{HOLY}, at night: {SAMUEL_Y}, sits on {MAT}, pulling the blanket up over his knees and looking back over his shoulder into the darkness with a puzzled frown. {ONE}. {NOHALO}. Medium view."
+   "prompt": "{INSIDE}, at night: {SAMUEL_Y}, sits on {MAT}, pulling the blanket up over his knees and looking back over his shoulder into the darkness with a puzzled frown. {ONE}. {NOHALO}. Medium view."
   },
   {
    "id": "A07a",
@@ -1851,7 +1892,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{HOLY}, at night: {SAMUEL_Y}, small in the picture, sits on {MAT}, on the left, looking up at the great closed curtain of blue, purple and crimson that hangs from wall to wall before him, its folds rising into the dark. {ONE}. {NOHALO}. Very wide view."
+   "prompt": "{INSIDE}, at night: {SAMUEL_Y}, small in the picture, sits on {MAT}, on the left, looking up at the great closed curtain of blue, purple and scarlet that hangs from wall to wall before him, its folds rising into the dark. {ONE}. {NOHALO}. Very wide view."
   },
   {
    "id": "A08a",
@@ -1860,7 +1901,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{HOLY}, at night: a calm, soft white-gold light with no source lies over the floor and the lower folds of the closed curtain, and {SAMUEL_Y}, stands up beside {MAT}, his blanket falling from his shoulders, his face turned toward the light. {ONE}. {NOHALO}. Medium wide view."
+   "prompt": "{INSIDE}, at night: a calm, soft white-gold light with no source lies over the floor and the lower folds of the closed curtain, and {SAMUEL_Y}, stands up beside {MAT}, his blanket falling from his shoulders, his face turned toward the light. {ONE}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A08b",
@@ -1868,18 +1909,18 @@
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "{ELIROOM}, at night: {SAMUEL_Y}, stands in the doorway on the left, half in shadow, looking in; {ELI}, sits upright on the edge of the bed on the right, his face lifted. {TWO}. {NOHALO}. Medium wide view."
+   "prompt": "{ELIROOM}, at night: {SAMUEL_Y}, stands in the doorway on the left, half in shadow, looking in; {ELI_OLD}, sits upright on the edge of the bed on the right, his face lifted. {TWO}. {NIGHTELI}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A08c",
    "verses": "3:8",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Close view, head and shoulders, at night in dim lamplight: {ELI}, his blind, clouded eyes wide and his lips parted in sudden understanding and awe. {ELIBG}. {ONE}. {NOHALO}."
+   "prompt": "Close view, head and shoulders, at night in dim lamplight: {ELI_OLD}, his blind, clouded eyes wide and his lips parted in sudden understanding and awe. {ELIBG}. {ONE}. {NIGHTELI}. {NOHALO}."
   },
   {
    "id": "A09a",
@@ -1887,9 +1928,9 @@
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Close view, at night in dim lamplight, against a plain mud-plastered wall: {ELI}, on the right, holds both shoulders of {SAMUEL_Y}, on the left, and speaks to him gravely and gently, their faces near each other; the boy listens with wide, attentive eyes. {TWO}. {NOHALO}."
+   "prompt": "Close view, at night in dim lamplight, against a plain mud-plastered wall: {ELI_OLD}, on the right, holds both shoulders of {SAMUEL_Y}, on the left, and speaks to him gravely and gently, their faces near each other; the boy listens with wide, attentive eyes. {TWO}. {NIGHTELI}. {NOHALO}."
   },
   {
    "id": "A09b",
@@ -1898,7 +1939,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{HOLY}, at night: {SAMUEL_Y}, lies on his back on {MAT}, covered to the chest, his eyes wide open and his hands folded on the blanket, waiting. {ONE}. {NOHALO}. Seen from a little above, medium view."
+   "prompt": "{INSIDE}, at night: {SAMUEL_Y}, lies on his back on {MAT}, covered to the chest, his eyes wide open and his hands folded on the blanket, waiting. {ONE}. {NOHALO}. Seen from a little above, medium view."
   },
   {
    "id": "A10a",
@@ -1907,7 +1948,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{HOLY}, at night: a great, calm, soft white-gold light with no source, no figure and no shape in it stands before the closed curtain and fills the whole room from floor to ceiling; {SAMUEL_Y}, small, kneels on {MAT}, on the left, seen from the side. {ONE}. {NOHALO}. Very wide view."
+   "prompt": "{INSIDE}, at night: a great, calm, soft white-gold light with no source, no figure and no shape in it stands before the closed curtain and fills the whole room from floor to ceiling; {SAMUEL_Y}, small, kneels on {MAT}, on the left, seen from the side. {ONE}. {NOHALO}. Very wide view."
   },
   {
    "id": "A10b",
@@ -1925,23 +1966,23 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "{HOLY}, at night: seen from behind, {SAMUEL_Y}, sits back on his heels on {MAT}, a small dark outline before a wide, calm, soft white-gold light with no source, no figure and no shape in it. {ONE}. {NOHALO}. Medium wide view."
+   "prompt": "{INSIDE}, at night: seen from behind, {SAMUEL_Y}, sits back on his heels on {MAT}, a small dark outline before a wide, calm, soft white-gold light with no source, no figure and no shape in it. {ONE}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A11b",
    "verses": "3:11",
    "tag": "I",
    "refs": [],
-   "prompt": "In a village lane of {SHILOH}, a small crowd of {BGPEOPLE}, stands frozen in shock, some with their hands pressed over their ears, all looking toward something out of the picture on the left. {IMAGINED}. {NOBLOOD}. Medium wide view."
+   "prompt": "In a village lane of {SHILOHTOWN}, a small crowd of {BGPEOPLE}, stands frozen in shock, some with their hands pressed over their ears, all looking toward something out of the picture on the left. {IMAGINED}. {NOBLOOD}. Medium wide view."
   },
   {
    "id": "A12a",
    "verses": "3:12",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "{IMAGINED}: {ELI}, sits alone in a large, empty, shadowy room on a wooden chair, his head bowed and his hands hanging, and long shadows lie across the bare floor. {ONE}. {NOHALO}. Wide view."
+   "prompt": "{IMAGINED}: {ELI_OLD}, sits alone in a large, empty, shadowy room on a wooden chair, his head bowed and his hands hanging, and long shadows lie across the bare floor. {ONE}. {NOHALO}. Wide view."
   },
   {
    "id": "A13a",
@@ -1958,9 +1999,9 @@
    "verses": "3:13",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "{MEMORY}: {ELI}, stands alone in a doorway with one hand on the doorpost, his face heavy with sorrow, his other hand half raised and then let fall, unable to act. {ONE}. {NOHALO}. Medium view."
+   "prompt": "{MEMORY}: {ELI_OLD}, stands alone in a doorway with one hand on the doorpost, his face heavy with sorrow, his other hand half raised and then let fall, unable to act. {ONE}. {NOHALO}. Medium view."
   },
   {
    "id": "A14a",
@@ -1994,7 +2035,7 @@
    "refs": [
     "SAMUEL_Y"
    ],
-   "prompt": "Early morning at the entrance of {HOUSE}: {SAMUEL_Y}, seen from inside the dark room, from behind, pushes open two tall, plain wooden doors with both hands, and pale morning light falls in past him on the floor. {ONE}. {NOHALO}. Wide view."
+   "prompt": "Early morning at the entrance of the sanctuary tent at Shiloh, set between two tall squared wooden doorposts: {SAMUEL_Y}, seen from inside the dark room, from behind, pushes open two tall, plain wooden doors with both hands, and pale morning light falls in past him on the floor. {ONE}. {NOHALO}. Wide view."
   },
   {
    "id": "A15c",
@@ -2011,9 +2052,9 @@
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "In the morning, {ELIROOM2}: {ELI}, sits on the edge of the bed on the right, one hand stretched out into the empty air as he calls; {SAMUEL_Y}, stands in the doorway on the left, holding on to the doorpost. {TWO}. {NOHALO}. Medium wide view."
+   "prompt": "In the morning, {ELIROOM2}: {ELI_OLD}, sits on the edge of the bed on the right, one hand stretched out into the empty air as he calls; {SAMUEL_Y}, stands in the doorway on the left, holding on to the doorpost. {TWO}. {NOHALO}. Medium wide view."
   },
   {
    "id": "A17a",
@@ -2021,18 +2062,18 @@
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "In plain morning light, against a mud-plastered wall: {ELI}, on the right, sitting, holds the wrist of {SAMUEL_Y}, who stands before him on the left with lowered eyes; the old man's face is urgent and stern. {TWO}. {NOHALO}. Medium close view."
+   "prompt": "In plain morning light, against a mud-plastered wall: {ELI_OLD}, on the right, sitting, holds the wrist of {SAMUEL_Y}, who stands before him on the left with lowered eyes; the old man's face is urgent and stern. {TWO}. {NOHALO}. Medium close view."
   },
   {
    "id": "A17b",
    "verses": "3:17",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Close view, head and shoulders, in plain morning light: {ELI}, his blind, clouded eyes turned slightly past us, speaking with great earnestness, his thick eyebrows drawn together. {ELIBG}. {ONE}. {NOHALO}."
+   "prompt": "Close view, head and shoulders, in plain morning light: {ELI_OLD}, his blind, clouded eyes turned slightly past us, speaking with great earnestness, his thick eyebrows drawn together. {ELIBG}. {ONE}. {NOHALO}."
   },
   {
    "id": "A18a",
@@ -2040,36 +2081,36 @@
    "tag": "T",
    "refs": [
     "SAMUEL_Y",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "In plain morning light, against a mud-plastered wall: {SAMUEL_Y}, stands on the left and speaks with an anxious, honest face, his hands clasped before him; {ELI}, sits on the right with his head bowed, listening. {TWO}. {NOHALO}. Medium view."
+   "prompt": "In plain morning light, against a mud-plastered wall: {SAMUEL_Y}, stands on the left and speaks with an anxious, honest face, his hands clasped before him; {ELI_OLD}, sits on the right with his head bowed, listening. {TWO}. {NOHALO}. Medium view."
   },
   {
    "id": "A18b",
    "verses": "3:18",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Close view, head and shoulders, in plain morning light: {ELI}, has lifted his blind face with quiet, sorrowful acceptance, his eyes closed. {ELIBG}. {ONE}. {NOHALO}."
+   "prompt": "Close view, head and shoulders, in plain morning light: {ELI_OLD}, has lifted his blind face with quiet, sorrowful acceptance, his eyes closed. {ELIBG}. {ONE}. {NOHALO}."
   },
   {
    "id": "A19a",
    "verses": "3:19",
    "tag": "I",
    "refs": [
-    "SAMUEL_Y"
+    "SAMUEL_M"
    ],
-   "prompt": "On a terraced hillside at {SHILOH}, in clear morning light: {SAMUELMAN}, walks along a path beside old olive trees with a plain wooden staff, his head up, calm and strong. {ONE}. {NOHALO}. Wide view."
+   "prompt": "On a terraced hillside at {SHILOHTOWN}, in clear morning light: {SAMUEL_M}, walks along a path beside old olive trees with a plain wooden staff, his head up, calm and strong. {ONE}. {NOHALO}. Wide view."
   },
   {
    "id": "A19b",
    "verses": "3:19",
    "tag": "T",
    "refs": [
-    "SAMUEL_Y"
+    "SAMUEL_M"
    ],
-   "prompt": "In the shade of a big oak tree outside {SHILOH}: {SAMUELMAN}, stands on the left and speaks calmly, one hand open before him, and in front of him on the right a small group of {BGPEOPLE}, sit on the ground and listen closely, not one of them looking away. {NOHALO}. Medium wide view."
+   "prompt": "In the shade of a big oak tree outside {SHILOHTOWN}: {SAMUEL_M}, stands on the left and speaks calmly, one hand open before him, and in front of him on the right a small group of {BGPEOPLE}, sit on the ground and listen closely, not one of them looking away. {NOHALO}. Medium wide view."
   },
   {
    "id": "A20a",
@@ -2090,9 +2131,9 @@
    "verses": "3:21",
    "tag": "T",
    "refs": [
-    "SAMUEL_Y"
+    "SAMUEL_M"
    ],
-   "prompt": "{HOLY}: {SAMUELMAN}, seen from behind, kneels on the bare floor with bowed head before the closed curtain, and a calm, soft white-gold light with no source, no figure and no shape in it rests on the folds of the curtain before him. {ONE}. {NOHALO}. Wide view."
+   "prompt": "{INSIDE}: {SAMUEL_M}, seen from behind, kneels on the bare floor with bowed head before the closed curtain, and a calm, soft white-gold light with no source, no figure and no shape in it rests on the folds of the curtain before him. {ONE}. {NOHALO}. Wide view."
   },
   {
    "id": "B01a",
@@ -2178,7 +2219,7 @@
    "verses": "4:4",
    "tag": "T",
    "refs": [],
-   "prompt": "Four young {ISR2}, hurry up a stony path toward {SHILOH}, seen from behind, in clear daylight. Exactly four men in the picture. Wide view."
+   "prompt": "Four young {ISR2}, hurry up a stony path toward {SHILOHTOWN}, seen from behind, in clear daylight. Exactly four men in the picture. Wide view."
   },
   {
    "id": "B04b",
@@ -2342,16 +2383,16 @@
    "verses": "4:13",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Beside the road at {GATE}: {ELI}, sits on a plain wooden chair with a high back, leaning forward on a staff, his blind face turned toward the road, tense and listening. {ONE}. {NOHALO}. Medium wide view."
+   "prompt": "Beside the road at {GATE}: {ELI_OLD}, sits on a plain wooden chair with a high back, leaning forward on a staff, his blind face turned toward the road, tense and listening. {ONE}. {NOHALO}. Medium wide view."
   },
   {
    "id": "B13b",
    "verses": "4:13",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
    "prompt": "Close view of the two old, heavy hands of a very old man clasped tight on the top of a plain wooden staff, coming from {ELISLEEVES}. {HANDS}. Behind them only his lap in shadow."
   },
@@ -2362,25 +2403,25 @@
    "refs": [
     "BENJAMITE"
    ],
-   "prompt": "In a lane of {SHILOH}, inside the gate: {BENJAMITE}, stands in the middle and gives his report with outstretched, empty hands, and all round him {BGPEOPLE}, cry out in grief, women with their hands on their heads, a man sinking to his knees. {NOBLOOD}. Wide view."
+   "prompt": "In a lane of {SHILOHTOWN}, inside the gate: {BENJAMITE}, stands in the middle and gives his report with outstretched, empty hands, and all round him {BGPEOPLE}, cry out in grief, women with their hands on their heads, a man sinking to his knees. {NOBLOOD}. Wide view."
   },
   {
    "id": "B14a",
    "verses": "4:14",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Beside the road at {GATE}: {ELI}, sitting on his wooden chair, has turned his head sharply toward the town, one hand cupped behind his ear, alarm on his face. {ONE}. {NOHALO}. Medium view."
+   "prompt": "Beside the road at {GATE}: {ELI_OLD}, sitting on his wooden chair, has turned his head sharply toward the town, one hand cupped behind his ear, alarm on his face. {ONE}. {NOHALO}. Medium view."
   },
   {
    "id": "B15a",
    "verses": "4:15",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Very close view of the eyes of {ELI}: deeply wrinkled lids, the eyes wide open, fixed and dull, clouded pale grey all over by blindness, looking at nothing. Plain daylight. {NOHALO}."
+   "prompt": "Very close view of the eyes of {ELI_OLD}: deeply wrinkled lids, the eyes wide open, fixed and dull, clouded pale grey all over by blindness, looking at nothing. Plain daylight. {NOHALO}."
   },
   {
    "id": "B16a",
@@ -2388,18 +2429,18 @@
    "tag": "T",
    "refs": [
     "BENJAMITE",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Beside the road at {GATE}: {BENJAMITE}, on the left, has dropped to one knee, gasping, before {ELI}, who sits on his wooden chair on the right and stretches one hand toward the voice. {TWO}. {NOHALO}. {NOBLOOD}. Medium wide view."
+   "prompt": "Beside the road at {GATE}: {BENJAMITE}, on the left, has dropped to one knee, gasping, before {ELI_OLD}, who sits on his wooden chair on the right and stretches one hand toward the voice. {TWO}. {NOHALO}. {NOBLOOD}. Medium wide view."
   },
   {
    "id": "B16b",
    "verses": "4:16",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Close view, head and shoulders, in daylight: {ELI}, asks a question with a trembling face, his blind eyes wide. Behind him is only a rough stone wall. {ONE}. {NOHALO}."
+   "prompt": "Close view, head and shoulders, in daylight: {ELI_OLD}, asks a question with a trembling face, his blind eyes wide. Behind him is only a rough stone wall. {ONE}. {NOHALO}."
   },
   {
    "id": "B17a",
@@ -2416,18 +2457,18 @@
    "tag": "T",
    "refs": [
     "BENJAMITE",
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Beside the road at {GATE}, seen from behind the shoulder of {BENJAMITE}, who kneels in the foreground on the left with his back to us: {ELI}, on his wooden chair on the right, listens rigid with dread, one hand pressed to his chest. {TWO}. {NOHALO}. Medium view."
+   "prompt": "Beside the road at {GATE}, seen from behind the shoulder of {BENJAMITE}, who kneels in the foreground on the left with his back to us: {ELI_OLD}, on his wooden chair on the right, listens rigid with dread, one hand pressed to his chest. {TWO}. {NOHALO}. Medium view."
   },
   {
    "id": "B18a",
    "verses": "4:18",
    "tag": "T",
    "refs": [
-    "ELI"
+    "ELI_OLD"
    ],
-   "prompt": "Beside the road at {GATE}: {ELI}, on his wooden chair, throws up both hands, his head back, and the chair begins to tip backward on its two back legs. {ONE}. {NOHALO}. {NOBLOOD}. Medium wide view."
+   "prompt": "Beside the road at {GATE}: {ELI_OLD}, on his wooden chair, throws up both hands, his head back, and the chair begins to tip backward on its two back legs. {ONE}. {NOHALO}. {NOBLOOD}. Medium wide view."
   },
   {
    "id": "B18b",
@@ -2443,7 +2484,7 @@
    "refs": [
     "ELI"
    ],
-   "prompt": "{MEMORY}: {ELI}, looking somewhat younger with grey in his white hair, sits in judgment on his wooden chair at {GATE}, one hand raised to settle a dispute, while two {BGPEOPLE}, stand before him and listen. Exactly three people in the picture. {NOHALO}. Medium wide view."
+   "prompt": "{MEMORY}: {ELI}, sits in judgment on his wooden chair at {GATE}, one hand raised to settle a dispute, while two {BGPEOPLE}, stand before him and listen. Exactly three people in the picture. {NOHALO}. Medium wide view."
   },
   {
    "id": "B19a",
@@ -2468,7 +2509,7 @@
    "verses": "4:19",
    "tag": "I",
    "refs": [],
-   "prompt": "Outside a low stone house in {SHILOH}, at night: a line of warm lamplight shows under a plain closed wooden door, and {BGPEOPLE}, three old women, wait beside it with bowed heads. Wide view."
+   "prompt": "Outside a low stone house in {SHILOHTOWN}, at night: a line of warm lamplight shows under a plain closed wooden door, and {BGPEOPLE}, three old women, wait beside it with bowed heads. Wide view."
   },
   {
    "id": "B20a",
@@ -2518,7 +2559,7 @@
    "verses": "4:22",
    "tag": "I",
    "refs": [],
-   "prompt": "The empty inner room of the sanctuary at Shiloh: heavy curtains of blue, purple and crimson stand drawn aside from a bare floor where nothing stands, with four small marks in the dust where something stood; cold grey light. {NOPEOPLE}. No lamp, no table, no chest. Wide view."
+   "prompt": "The empty inner room of the sanctuary at Shiloh: heavy curtains of blue, purple and scarlet stand drawn aside from a bare floor where nothing stands, with four small marks in the dust where something stood; cold grey light. {NOPEOPLE}. No lamp, no table, no chest. Wide view."
   },
   {
    "id": "C01a",

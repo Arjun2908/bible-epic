@@ -1,16 +1,19 @@
 """Characters and blocks shared with s05e01a (copied from its episode file by program) and the ones derived from them here."""
 import json
 PHX = json.load(open('episodes/s03e01e/episode.json'))['characters']['PHARAOH_X']
-PENDING = {k: {"name": k, "ref": "refs/PENDING.jpg", "desc": k + " (pending: designed by s05e01a)"} for k in ('ELI', 'HOPHNI', 'PHINEHAS', 'SAMUEL_Y')}
+SAMUEL_Y = {"name": "the boy Samuel", "ref": "refs/REF-SAMUEL-YOUTH.jpg", "voice": "af_nova 1",
+  "desc": "Samuel, a slim, serious boy of about twelve with warm olive-brown skin, a heart-shaped face with a small straight nose and large, clear, deep dark-brown eyes, and very long, wavy dark-brown hair that falls loose far down his back, wearing a plain white linen ephod, a simple sleeveless knee-length over-garment tied with a white linen sash, over a small long-sleeved robe of soft blue wool, and bare feet"}
+SAMUEL_M = {"name": "Samuel", "ref": "refs/REF-SAMUEL-MAN.jpg", "voice": "am_adam",
+  "desc": "Samuel as a grown man of about thirty, tall, spare and broad-shouldered, with warm olive-brown skin, a long, strong face with a small straight nose, a firm jaw and large, clear, deep dark-brown eyes, very long, wavy, uncut dark-brown hair that falls loose far down his back and a full dark-brown beard, wearing an ankle-length long-sleeved robe of cream wool with a blue woven belt, a plain blue-grey wool mantle and leather sandals"}
 def CAST(a):
-    c = {'PHARAOH_X': PHX}
-    if a is None: c.update(PENDING); return c
-    raise SystemExit('fill in')
-SHEETS2 = []
+    c = {'PHARAOH_X': PHX, 'SAMUEL_Y': SAMUEL_Y, 'SAMUEL_M': SAMUEL_M}
+    for k in ('ELI', 'ELI_OLD', 'SAMUEL_B', 'HOPHNI', 'PHINEHAS'): c[k] = a['characters'][k]
+    return c
+SHEETS2 = [{"id": "REF-SAMUEL-YOUTH", "verses": "ref", "tag": "REF", "refs": ["SAMUEL_B"], "prompt": "Character reference sheet of {SAMUEL_Y}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, serious expression, plain warm-grey background. One person only, shown twice. He is the same boy as in the attached portrait three years later: taller and longer-limbed, about twelve, with the same face, eyes and very long loose hair and the same clothes. Empty hands. {SHEETBG}. The skin is the same warm olive-brown in both views."},
+ {"id": "REF-SAMUEL-MAN", "verses": "ref", "tag": "REF", "refs": ["SAMUEL_B"], "prompt": "Character reference sheet of {SAMUEL_M}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, serious expression, plain warm-grey background. One person only, shown twice. He is the boy of the attached portrait twenty years later: a mature man of thirty, not a boy and not a teenager, with a full beard, a stronger jaw, a broader neck and shoulders, and the same eyes and nose. No linen ephod. Empty hands. {SHEETBG}. The skin is the same warm olive-brown in both views."}]
 def BLOCKS2(a):
     b = {
  'BGPEOPLE': "Israelite villagers, the men bearded, in simple knee-length or ankle-length tunics of undyed cream, brown and grey wool, the women with wool head shawls",
- 'SAMUELMAN': "Samuel grown into a young man of about twenty, the same person as on the attached sheet but taller and broad-shouldered, with long, uncut black hair falling past his shoulders and a first short black beard, wearing an ankle-length robe of cream wool with a brown leather belt",
  'PMAN1': "Philistine man, clean-shaven, with white hair and a deeply lined face, in an ankle-length robe of dull blue wool with a fringed hem",
  'EGYPTIANS': "Egyptian men and women with reddish-brown skin, the men clean-shaven, all fully dressed in long white linen tunics",
  'NOWRITE': "No writing, no hieroglyphs, no signs and no pictures on anything",
@@ -33,7 +36,9 @@ def BLOCKS2(a):
  'FARHILLS': "a line of low, rounded green and grey limestone hills in the distance",
  'RULERSB': "five men seen from behind walking side by side, the five rulers of the Philistines, with short hair, plain gold bands round their heads and ankle-length robes with fringed hems, one crimson, one deep blue, one ochre-yellow, one dark green and one cream",
  'BSHELDER': "an old man of Beth-shemesh, an Israelite with warm brown skin, a long grey beard and a brown wool mantle drawn over his head",
- 'HOLY': 'PENDING', 'HOUSE': 'PENDING',
+ 'HOLY': "inside the sanctuary tent at Shiloh: tall walls of upright gilded wooden boards and a hanging curtain woven in blue, purple and scarlet; dim and quiet, no statues, no pictures",
+ 'HOUSE': "the sanctuary at Shiloh: one long, high tent covered with dark red-brown hides, its entrance framed by two tall squared wooden doorposts with a hanging curtain woven in blue, purple and scarlet",
+ 'NIGHTELI': "In the night the old man wears only a long, plain white linen robe without a sash, and his head is bare, with thin white hair",
+ 'INSIDE': a['blocks']['INSIDE'],
     }
-    if a is not None: raise SystemExit('fill in HOLY and HOUSE')
     return b
