@@ -87,6 +87,7 @@ ep = {"id": "s08e02c", "title": "Baptism, Temptation, First Disciples, part 3 of
       "style": A['style'], "characters": C, "blocks": B, "voices": {"NI": "bm_lewis -1", "JS": "am_adam 1", "DB": "am_eric", "JB": "am_onyx", "SW": "af_nicole"},
       "beats": beats, "stills": stills, "clips": clips, "shots": [], "selects": SEL, "cues": {}, "card_title": "Living Water",
       "card_notes": ["Every spoken word is Scripture: John 3:1\u201321, 26\u201330 and 4:3\u201326.", "The imagery is artistic interpretation."], "notes": notes}
+_r = {c['from'] for c in clips if c['id'].endswith('r')}; ep['clips'] = clips = [c for c in clips if c['id'].endswith('r') or c['from'] not in _r]      # a checked retake replaces the first take
 tok = set(C) | set(B); ids = [s['id'] for s in stills]; assert len(ids) == len(set(ids))
 for s in stills:
     for t in re.findall(r'\{([A-Z0-9_]+)\}', s['prompt']):
