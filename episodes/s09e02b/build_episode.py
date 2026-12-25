@@ -109,4 +109,5 @@ e['reuse'] = []
 for n, (u, x, v) in enumerate([('s08e02a', 'A17a', 37), ('s08e02a', 'A16e', 38), ('s08e03a', 'A34a', 38), ('s08e03a', 'A41b', 38), ('s08e07e', 'L41a', 39), ('s08e08a', 'D24b', 40), ('s08e08b', 'A43a', 41), ('s08e08b', 'C13a', 41)]):
     q = L(u); c = [c['id'] for c in q['clips'] if c['from'] == x]
     e['reuse'].append({"id": f"R{v}{'abcd'[sum(r['v'] == v for r in e['reuse'])]}", "v": v, "unit": u, "still": x, "take": q['selects'][x], "clip": c[-1] if c else None, "tag": "T", "shows": next(s for s in q['stills'] if s['id'] == x)['prompt'][:120]})
+e['clips'] = [c for c in e['clips'] if c['from'] not in ('A01a', 'A06a', 'A43a')]      # still paintings, never animated
 json.dump(e, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
