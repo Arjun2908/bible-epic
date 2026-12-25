@@ -52,7 +52,7 @@ P('B14a', "{JOB_A}, sits on the ash heap at the end of the night and looks towar
 P('B15a', "Close view of {JOB_A}, his face turned to a soft, warm light from the upper left, outside the picture, listening like one who hears his name called; longing and tenderness in his eyes. {ONE}. {FORMLESS}. {NOHALO}. {ASHBG}.")
 
 # ===== C: chapter 15, Eliphaz
-P('C01a', "{ELIPHAZ}, has stood up before {JOB_A}, who sits in the ashes on the left, and leans on a tall, plain wooden staff, stern and cold. {TWO}. {ASHBG}. Medium-wide view.")
+P('C01a', "{ELIPHAZ}, has stood up before {JOB_A}, who sits in the ashes on the left, and looks down at him, his hands folded in his sleeves, stern and cold. No staff. {TWO}. {ASHBG}. Medium-wide view.")
 P('C02a', "Close view of {ELIPHAZ}, speaking with raised brows and cool scorn, a hot wind in his white hair. {ONE}. {ASHBG}.")
 P('C02b', "{EMPTY}. A burning, yellow-brown desert wind sweeps over bare ridges and carries veils of sand through an empty, colourless sky. Very wide view.")
 P('C04a', "{ELIPHAZ}, on the right, points with an outstretched arm down at {JOB_A}, who sits in the ashes on the left and shakes his head slowly. {TWO}. {ASHBG}. Medium view.")
@@ -70,8 +70,8 @@ P('D15a', "Close view: the old hands of a man sew a piece of coarse, dark-brown 
 P('D16a', "Very close view of the eyes of {JOB_A}, red with weeping, deep, dark shadows round them, tears in the wrinkles. {ONE}. The face fills the whole picture.")
 P('D17a', "{JOB_A}, kneels in the ashes, holds up his two empty, open hands and prays with closed eyes. {ONE}. {NOHALO}. {ASHBG}. Medium view.")
 P('D18a', "Seen straight from above: {JOB_A}, lies face down on the bare, cracked earth beside the grey ash, his arms spread, one ear to the ground, crying out into it. {ONE}. No blood. Wide view.")
-P('D19a', "{NIGHTASH}. {JOB_A}, seen from behind, small, stands and looks up at an immense, clear night sky, in which a soft, pale, formless brightness lies high above the stars. {ONE}. {FORMLESS}. {NOHALO}. Very wide view.")
-P('D20a', "{BILDAD}, and {ZOPHAR}, put their heads together in the foreground and whisper with mocking mouths; behind them, out of focus, a man in dark-brown sackcloth sits in the ashes and weeps toward the sky. {THREE}: three men. {ASHBG}. Medium view.")
+P('D19a', "An immense, clear, deep-blue night sky with countless small, white stars fills three quarters of the picture; below, small, on a dark plain, {JOB_A}, seen from behind, stands and looks up to the highest place, where a soft, pale, formless brightness lies above the stars. {ONE}. {FORMLESS}. {NOHALO}. Very wide view.")
+P('D20a', "{BILDAD}, and {ZOPHAR}, put their heads together in the foreground and whisper with mocking mouths; behind them on the right {JOB_A}, sits small in the ashes and weeps, his face lifted to the sky. {THREE}: three men. {ASHBG}. Medium view.")
 P('D21a', "Two neighbours, bearded farmers in brown and blue tunics, stand at a low stone wall between their fields; one pleads with open hands and the other listens, a hand on the wall. {TWO}. Evening light. Medium view.")
 P('E01a', "An open, dark grave shaft in stony ground at dusk, a heap of earth beside it, a small clay lamp that has just gone out on the edge, a last thread of smoke. {NOPEOPLE}. {NOWRITE}. Close view.")
 P('E11a', "A big clay jar lies broken in many pieces on an earthen floor, grain spilled between the shards, in cold morning light. {NOPEOPLE}. {NOWRITE}. Close view.")
@@ -105,7 +105,7 @@ P('G24a', "A mason with an iron chisel and a mallet stands before a high, smooth
 P('G25a', "Close view of {JOB_A}, as he suddenly lifts his head: his eyes are clear and shining, his whole face is seized by a great certainty. {ONE}. {NOHALO}. Dark clouds behind, with one warm, golden edge.")
 P('G25b', "{EMPTY}. Over the dark, wide, dusty earth a great, clear, golden dawn breaks along the whole horizon and drives the night clouds upward. {FORMLESS}. No sun disc, no figure. Very wide view.")
 P('G26a', "{JOB_A}, stands upright on the ash heap, his arms a little spread, his face lifted, in a warm, golden light that falls on him from the right. {ONE}. {FORMLESS}. {NOHALO}. Wide view from below.")
-P('G27a', "Very close view of the eyes of {JOB_A}, wide open, wet and full of longing, a warm, golden light mirrored in them. {ONE}. No figure is seen in the eyes. The face fills the whole picture.")
+P('G27a', "Very close view of the eyes of {JOB_A}, open, wet and full of longing and joy, looking far into the distance past us; warm, golden light on his face. The eyes are quite natural and dark brown, without any glow, glint or shape in them. {ONE}. The face fills the whole picture.")
 P('G27b', "Close view: the thin hand of an old man pressed flat on his breast over coarse dark-brown sackcloth, in warm light from the right. {HANDS}: exactly one hand.")
 
 # ===== H: chapter 20, Zophar
