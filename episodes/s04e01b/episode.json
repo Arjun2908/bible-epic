@@ -1,0 +1,2464 @@
+{
+ "id": "s04e01b",
+ "title": "The Day the Sun Stood Still",
+ "passage": "Joshua 7-10",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. The time of Joshua in the land of Canaan, more than three thousand years ago: everyone fully dressed in simple garments of linen or wool, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No captions, no readable lettering, no hieroglyphs, no borders, no watermark, no modern objects.",
+ "characters": {
+  "JOSHUA_70": {
+   "name": "Joshua son of Nun in his later years",
+   "ref": "refs/REF-JOSHUA-SEVENTY.jpg",
+   "voice": "am_fenrir",
+   "desc": "Joshua son of Nun at about seventy, forty years after the exodus, a strong, broad-shouldered, upright Israelite man with weathered olive-brown skin, a square, earnest, furrowed face with a short straight nose, steady dark eyes under level grey brows, short, curly iron-grey hair and a short, neat, iron-grey beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a wide dark-brown leather belt, a rust-red wool cloak fastened on his left shoulder, a short bronze sword in a plain leather sheath at his belt, and leather sandals; no helmet and no armour"
+  },
+  "ACHAN": {
+   "name": "Achan son of Carmi",
+   "ref": "refs/REF-ACHAN.jpg",
+   "voice": "am_michael",
+   "desc": "Achan, an Israelite man of about forty-five from the tribe of Judah, of middle height and wiry, with olive-brown skin, a narrow, restless face with hollow cheeks, a long, thin nose, close-set dark eyes and a deep crease between his brows, straight, thinning dark-brown hair and a short, uneven dark-brown beard, wearing a knee-length tunic of faded mustard-yellow wool with a rope belt and worn leather sandals"
+  },
+  "KINGAI": {
+   "name": "the king of Ai",
+   "ref": "refs/REF-KING-AI.jpg",
+   "desc": "the king of Ai, a stout, proud Canaanite man of about fifty with olive-brown skin, a fleshy face with a short, flat nose and heavy eyelids, long, oiled black hair tied back, a narrow, pointed black beard without a moustache and a plain, thin gold band round his forehead, wearing an ankle-length wrapped robe of blue and red striped wool with a fringed hem"
+  },
+  "ENVOY": {
+   "name": "the spokesman of the Gibeonites",
+   "ref": "refs/REF-GIBEONITE-ENVOY.jpg",
+   "voice": "bm_fable",
+   "desc": "the spokesman of the Gibeonites, a clever, lean old man of about sixty-five with weathered olive-brown skin, a small, wrinkled face with lively, watchful light-brown eyes, a hooked nose and a thin, long, forked grey beard, a ragged brown cloth wound round his head, wearing a threadbare, many times patched, ankle-length tunic of grey-brown wool, a torn, faded green cloak and old, patched sandals"
+  },
+  "ADONI": {
+   "name": "Adoni-zedek king of Jerusalem",
+   "ref": "refs/REF-ADONI-ZEDEK.jpg",
+   "voice": "bm_george 1",
+   "desc": "Adoni-zedek, the king of Jerusalem, a tall, gaunt Amorite man of about fifty-five with olive-brown skin, a long, severe face with sunken cheeks, a thin nose and cold grey eyes, long grey-black hair to his shoulders, a pointed grey-black beard without a moustache and a high, round, purple felt cap with a gold band, wearing an ankle-length long-sleeved robe of deep purple wool with a wide yellow fringed sash"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "NOPEOPLE": "No people anywhere",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "NOBLOOD": "No blood and no wounds",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOSMILE": "Nobody smiles",
+  "TENTM": "the Tent of Meeting, one long, box-shaped, flat-roofed tent with straight sides, wholly covered with plain brown leather hides, its narrow front closed by one curtain woven in blue, purple and scarlet",
+  "ARKB": "a long, chest-shaped load wholly covered with one solid blue cloth that hangs down on all sides, so that nothing of what is under it can be seen, on two long gold-covered carrying poles",
+  "LEV": "Levites, Israelite men with warm olive-brown skin, curly dark hair and full dark beards, in plain knee-length tunics of undyed cream wool with broad dark-grey woven belts",
+  "ISRM": "Israelite fighting men, bearded, with warm olive-brown skin and curly dark hair, in knee-length belted wool tunics of undyed cream, brown and grey, with bronze-headed spears and plain rectangular shields of brown hide; no helmets, no armour",
+  "PEOPLE": "Israelites: men with warm olive-brown skin, dark hair and full dark beards in knee-length wool tunics of cream, brown and grey, and women in ankle-length long-sleeved wool dresses of dull red, brown and grey-blue with plain linen head scarves",
+  "ELDERSI": "elders of Israel, old bearded Israelite men with grey and white hair, in ankle-length robes of plain brown, grey and dull-blue wool",
+  "AIM": "soldiers of Ai, Canaanite men with olive-brown skin, pointed black beards and long black hair held by a white headband, in knee-length tunics of red and blue striped wool, with bronze spears and small round leather shields; no helmets",
+  "AMOR": "Amorite soldiers, men with olive-brown skin, pointed black beards and round caps of brown leather, in knee-length tunics of yellow wool with dark-blue borders, with bronze spears and small round leather shields",
+  "FIVEK": "the five Amorite kings, five bearded men between forty and sixty with plain gold bands round their heads and ankle-length fringed robes, one purple, one dark green, one crimson, one yellow and one dark blue",
+  "GCAMP": "the camp of Israel at Gilgal: hundreds of low tents of undyed brown and cream cloth on the flat, pale plain beside the Jordan, with a few palm trees and bare brown hills to the west",
+  "CBG": "Behind there are only low brown and cream tents and a pale plain, far off and out of focus: no walls, no buildings",
+  "AI": "the city of Ai: a small, compact hill town of low, flat-roofed houses of rough pale stone and mud brick inside one thick wall of rough field stones with a single plain gate with timber beams, on a stony, brown hill; no domes, no arches, no columns, no towers with battlements",
+  "HILLS": "the stony, brown and olive-green hill country of Canaan, with terraces, scattered oaks and deep, dry valleys",
+  "HBG": "Behind there are only stony, brown hillsides with a few dark oaks, out of focus: no buildings",
+  "GIB": "the city of Gibeon: a large hill city of many low, flat-roofed houses of pale stone inside a long, thick wall of rough stones on a broad, rounded hill among terraces and vineyards; no domes, no arches, no columns",
+  "LOOT": "one folded, splendid cloak woven in deep blue, crimson and gold thread, one plain, flat, tongue-shaped bar of gold as long as a hand and a heap of rough, broken lumps of raw silver",
+  "ENVOYS": "three more ragged Gibeonite men with grey-brown, patched clothes and dusty, bearded faces",
+  "LANCE": "one long bronze battle lance with a plain wooden shaft",
+  "GRAVE": "Every face is grave, the lips closed; nobody smiles"
+ },
+ "voices": {
+  "JO": "am_fenrir",
+  "ME": "am_echo",
+  "G": "bm_george -2",
+  "AC": "am_michael",
+  "GI": "bm_fable",
+  "IS": "am_eric",
+  "AD": "bm_george 1"
+ },
+ "beats": [
+  {
+   "id": "bjos7_01",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The Israelites, however, acted unfaithfully regarding the things devoted to destruction. Achan son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, took some of what was set apart. So the anger of the LORD burned against the Israelites."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_02",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Meanwhile, Joshua sent men from Jericho to Ai, which is near Beth-aven to the east of Bethel, and told them,"
+    },
+    {
+     "sp": "JO",
+     "text": "Go up and spy out the land."
+    },
+    {
+     "sp": "N",
+     "text": "So the men went up and spied out Ai."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_03",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On returning to Joshua, they reported,"
+    },
+    {
+     "sp": "ME",
+     "text": "There is no need to send all the people; two or three thousand men are enough to go up and attack Ai. Since the people of Ai are so few, you need not wear out all our people there."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_04",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So about three thousand men went up, but they fled before the men of Ai."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_05",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the men of Ai struck down about thirty-six of them, chasing them from the gate as far as the quarries and striking them down on the slopes. So the hearts of the people melted and became like water."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_06",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joshua tore his clothes and fell facedown before the ark of the LORD until evening, as did the elders of Israel; and they all sprinkled dust on their heads."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_07",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "O, Lord GOD,"
+    },
+    {
+     "sp": "N",
+     "text": "Joshua said,"
+    },
+    {
+     "sp": "JO",
+     "text": "why did You ever bring this people across the Jordan to deliver us into the hand of the Amorites to be destroyed? If only we had been content to stay on the other side of the Jordan!"
+    }
+   ]
+  },
+  {
+   "id": "bjos7_10",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the LORD said to Joshua,"
+    },
+    {
+     "sp": "G",
+     "text": "Stand up! Why have you fallen on your face?"
+    }
+   ]
+  },
+  {
+   "id": "bjos7_11",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "Israel has sinned; they have transgressed My covenant that I commanded them, and they have taken some of what was devoted to destruction. Indeed, they have stolen and lied, and they have put these things with their own possessions."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_16",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joshua arose early the next morning and had Israel come forward tribe by tribe, and the tribe of Judah was selected."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_18",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And he had the family of Zabdi come forward man by man, and Achan son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, was selected."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_19",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joshua said to Achan,"
+    },
+    {
+     "sp": "JO",
+     "text": "My son, give glory to the LORD, the God of Israel, and make a confession to Him. I urge you to tell me what you have done; do not hide it from me."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_20",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AC",
+     "text": "It is true,"
+    },
+    {
+     "sp": "N",
+     "text": "Achan replied,"
+    },
+    {
+     "sp": "AC",
+     "text": "I have sinned against the LORD, the God of Israel. This is what I did:"
+    }
+   ]
+  },
+  {
+   "id": "bjos7_21",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AC",
+     "text": "When I saw among the spoils a beautiful cloak from Shinar, two hundred shekels of silver, and a bar of gold weighing fifty shekels, I coveted them and took them. They are hidden in the ground inside my tent, with the silver underneath."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_24",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joshua, together with all Israel, took Achan son of Zerah, the silver, the cloak, the bar of gold, his sons and daughters, his oxen and donkeys and sheep, his tent, and everything else he owned, and brought them to the Valley of Achor."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_25",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Why have you brought this trouble upon us?"
+    },
+    {
+     "sp": "N",
+     "text": "said Joshua."
+    },
+    {
+     "sp": "JO",
+     "text": "Today the LORD will bring trouble upon you!"
+    },
+    {
+     "sp": "N",
+     "text": "And all Israel stoned him to death. Then they stoned the others and burned their bodies."
+    }
+   ]
+  },
+  {
+   "id": "bjos7_26",
+   "ref": {
+    "book": "JOS",
+    "ch": 7,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And they heaped over Achan a large pile of rocks that remains to this day. So the LORD turned from His burning anger. Therefore that place is called the Valley of Achor to this day."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_01",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD said to Joshua,"
+    },
+    {
+     "sp": "G",
+     "text": "Do not be afraid or discouraged. Take the whole army with you, and go up and attack Ai. See, I have delivered into your hand the king of Ai, his people, his city, and his land."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_03",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joshua and the whole army set out to attack Ai. Joshua chose 30,000 mighty men of valor and sent them out at night"
+    }
+   ]
+  },
+  {
+   "id": "bjos8_04",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "with these orders:"
+    },
+    {
+     "sp": "JO",
+     "text": "Pay attention. You are to lie in ambush behind the city, not too far from it. All of you must be ready."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_14",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the king of Ai saw the Israelites, he hurried out early in the morning with the men of the city to engage them in battle at an appointed place overlooking the Arabah. But he did not know that an ambush had been set up against him behind the city."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_15",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Joshua and all Israel let themselves be beaten back before them, and they fled toward the wilderness."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_18",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the LORD said to Joshua,"
+    },
+    {
+     "sp": "G",
+     "text": "Hold out your battle lance toward Ai, for into your hand I will deliver the city."
+    },
+    {
+     "sp": "N",
+     "text": "So Joshua held out his battle lance toward Ai,"
+    }
+   ]
+  },
+  {
+   "id": "bjos8_19",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and as soon as he did so, the men in ambush rose quickly from their position. They rushed forward, entered the city, captured it, and immediately set it on fire."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_20",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the men of Ai turned and looked back, the smoke of the city was rising into the sky. They could not escape in any direction, and the troops who had fled to the wilderness now turned against their pursuers."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_25",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "A total of twelve thousand men and women fell that day—all the people of Ai."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_28",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joshua burned Ai and made it a permanent heap of ruins, a desolation to this day."
+    }
+   ]
+  },
+  {
+   "id": "bjos8_30",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At that time Joshua built an altar on Mount Ebal to the LORD, the God of Israel,"
+    }
+   ]
+  },
+  {
+   "id": "bjos8_34",
+   "ref": {
+    "book": "JOS",
+    "ch": 8,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Afterward, Joshua read aloud all the words of the law—the blessings and the curses—according to all that is written in the Book of the Law."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_03",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the people of Gibeon, having heard what Joshua had done to Jericho and Ai,"
+    }
+   ]
+  },
+  {
+   "id": "bjos9_04",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "acted deceptively and set out as envoys, carrying on their donkeys worn-out sacks and old wineskins, cracked and mended."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_05",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They put worn, patched sandals on their feet and threadbare clothing on their bodies, and their whole supply of bread was dry and moldy."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_06",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They went to Joshua in the camp at Gilgal and said to him and the men of Israel,"
+    },
+    {
+     "sp": "GI",
+     "text": "We have come from a distant land; please make a treaty with us."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_12",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "GI",
+     "text": "This bread of ours was warm when we packed it at home on the day we left to come to you. But take a look, it is now dry and moldy."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_14",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the men of Israel sampled their provisions, but did not seek the counsel of the LORD."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_15",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Joshua made a treaty of peace with them to let them live, and the leaders of the congregation swore an oath to them."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_16",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Three days after they had made the treaty with the Gibeonites, the Israelites learned that they were neighbors, living among them."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_22",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joshua summoned the Gibeonites and said,"
+    },
+    {
+     "sp": "JO",
+     "text": "Why did you deceive us by telling us you live far away from us, when in fact you live among us?"
+    }
+   ]
+  },
+  {
+   "id": "bjos9_24",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The Gibeonites answered,"
+    },
+    {
+     "sp": "GI",
+     "text": "Your servants were told clearly that the LORD your God had commanded His servant Moses to give you all the land and wipe out all its inhabitants before you. So we greatly feared for our lives because of you, and that is why we have done this."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_26",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joshua did this and delivered them from the hands of the Israelites, and they did not kill the Gibeonites."
+    }
+   ]
+  },
+  {
+   "id": "bjos9_27",
+   "ref": {
+    "book": "JOS",
+    "ch": 9,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On that day he made them woodcutters and water carriers, as they are to this day for the congregation of the LORD and for the altar at the place He would choose."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_03",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Therefore Adoni-zedek king of Jerusalem sent word to Hoham king of Hebron, Piram king of Jarmuth, Japhia king of Lachish, and Debir king of Eglon, saying,"
+    }
+   ]
+  },
+  {
+   "id": "bjos10_04",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AD",
+     "text": "Come up and help me. We will attack Gibeon, because they have made peace with Joshua and the Israelites."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_05",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the five kings of the Amorites—the kings of Jerusalem, Hebron, Jarmuth, Lachish, and Eglon—joined forces and advanced with all their armies. They camped before Gibeon and made war against it."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_06",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the men of Gibeon sent word to Joshua in the camp at Gilgal:"
+    },
+    {
+     "sp": "GI",
+     "text": "Do not abandon your servants. Come quickly and save us! Help us, because all the kings of the Amorites from the hill country have joined forces against us."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_07",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joshua and his whole army, including all the mighty men of valor, came from Gilgal."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_08",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The LORD said to Joshua,"
+    },
+    {
+     "sp": "G",
+     "text": "Do not be afraid of them, for I have delivered them into your hand. Not one of them shall stand against you."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_09",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After marching all night from Gilgal, Joshua caught them by surprise."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_10",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the LORD threw them into confusion before Israel, who defeated them in a great slaughter at Gibeon, pursued them along the ascent to Beth-horon, and struck them down as far as Azekah and Makkedah."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_11",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As they fled before Israel along the descent from Beth-horon to Azekah, the LORD cast down on them large hailstones from the sky, and more of them were killed by the hailstones than by the swords of the Israelites."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_12",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the day that the LORD gave the Amorites over to the Israelites, Joshua spoke to the LORD in the presence of Israel:"
+    },
+    {
+     "sp": "JO",
+     "text": "O sun, stand still over Gibeon, O moon, over the Valley of Aijalon."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_13",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the sun stood still and the moon stopped until the nation took vengeance upon its enemies. Is this not written in the Book of Jashar?"
+    },
+    {
+     "sp": "N",
+     "text": "So the sun stopped in the middle of the sky and delayed going down about a full day."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_14",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "There has been no day like it before or since, when the LORD listened to the voice of a man, because the LORD fought for Israel."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_16",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the five kings had fled and hidden in the cave at Makkedah."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_22",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joshua said,"
+    },
+    {
+     "sp": "JO",
+     "text": "Open the mouth of the cave and bring those five kings out to me."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_24",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When they had brought the kings to Joshua, he summoned all the men of Israel and said to the army commanders who had accompanied him,"
+    },
+    {
+     "sp": "JO",
+     "text": "Come here and put your feet on the necks of these kings."
+    },
+    {
+     "sp": "N",
+     "text": "So the commanders came forward and put their feet on their necks."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_25",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Do not be afraid or discouraged,"
+    },
+    {
+     "sp": "N",
+     "text": "Joshua said."
+    },
+    {
+     "sp": "JO",
+     "text": "Be strong and courageous, for the LORD will do this to all the enemies you fight."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_26",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After this, Joshua struck down and killed the kings, and he hung their bodies on five trees and left them there until evening."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_42",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     42,
+     42
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And because the LORD, the God of Israel, fought for Israel, Joshua captured all these kings and their land in one campaign."
+    }
+   ]
+  },
+  {
+   "id": "bjos10_43",
+   "ref": {
+    "book": "JOS",
+    "ch": 10,
+    "v": [
+     43,
+     43
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Joshua returned with all Israel to the camp at Gilgal."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-ACHAN",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ACHAN}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-KING-AI",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {KINGAI}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-GIBEONITE-ENVOY",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ENVOY}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-ADONI-ZEDEK",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ADONI}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [
+    "ACHAN"
+   ],
+   "prompt": "Night in the smoking ruins of a burnt city: {ACHAN}, crouches among broken mud bricks and stuffs a splendid blue, crimson and gold cloak into a coarse sack, looking back over his shoulder. {ONE}. A low red glow far behind. Medium view."
+  },
+  {
+   "id": "A01b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night, inside a low brown tent: seen from behind, a man in a mustard-yellow tunic kneels and digs with his bare hands in the earth floor beside a full sack; one tiny clay lamp on the ground. {ONE}. Medium view."
+  },
+  {
+   "id": "A01c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{GCAMP}. Over it hangs one huge, dark, heavy, blue-black storm cloud with a dull red glow deep inside. {FORMLESS}. Very wide view."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "At the edge of the camp {JOSHUA_70}, stands on the left and points with his outstretched arm to the far western hills; two young {ISRM}, stand before him on the right and look where he points. {THREE}. {CBG}. Medium-wide view."
+  },
+  {
+   "id": "A02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two Israelite spies in brown tunics lie flat on their stomachs behind a rock on a stony hilltop, seen from behind, and look down on {AI}, across a valley. {TWO}. Wide view."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Two young bearded Israelite spies in dusty brown tunics report to {JOSHUA_70}, on the right, sure of themselves; one of them makes a small, dismissive gesture with an open hand. {THREE}. {CBG}. Medium view."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from the side, a long, loose column of {ISRM}, climbs a stony path from left to right up toward {AI}. {HILLS}. Wide view."
+  },
+  {
+   "id": "A04b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Before a plain stone city gate with timber beams {AIM}, pour out through the opened gate with lowered spears toward us, shouting. No dead. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Down a steep, stony slope beside old stone quarries {ISRM}, flee toward us in terror, some without their shields; high above behind them, small, stand {AIM}, in pursuit. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "A05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a plain hide shield and a broken spear lying in the dust of a steep path; beside them one worn sandal. {NOPEOPLE}. {NOBLOOD}. Low light."
+  },
+  {
+   "id": "A05c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In the camp at evening Israelite women and children stand close together, their hands before their mouths, and stare at a few exhausted men who come back. {GRAVE}. {CBG}. Medium-wide view."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, standing, tears the neck of his cream tunic with both fists, his head bowed in grief. {ONE}. {CBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A06b",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Seen from the side: {JOSHUA_70}, lies stretched out facedown on the bare ground, his forehead on the earth, his arms before him, in front of the closed curtain, blue, purple and scarlet, of {TENTM}; behind him six {ELDERSI}, lie facedown in the same way, grey dust on their heads. Nobody kneels or stands. Evening light. Wide view."
+  },
+  {
+   "id": "A06c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of an old man's trembling hands letting grey dust fall on his own bowed white head. {ONE}. The face is hidden. Dark evening background."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Close view of {JOSHUA_70}, on his knees, his tunic torn at the neck, dust in his iron-grey hair, his face lifted, crying out in despair with open hands. {ONE}. {NOHALO}. Dark evening sky behind."
+  },
+  {
+   "id": "A07b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Seen from a height at dusk: a wide river winds through a green strip in a pale plain between two dark ranges of hills, the far bank in the last light. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Soft, pale golden light falls from the upper left, from outside the picture, on {JOSHUA_70}, who raises himself on his hands from the ground, startled, and lifts his head. {ONE}. {FORMLESS}. {NOHALO}. Dark ground, dark evening. Medium view."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view, seen as if through the earth: in a shallow pit under a rough mat lie {LOOT}, half covered with soil. {NOPEOPLE}. {NOWRITE}. Dim light."
+  },
+  {
+   "id": "A11b",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Close view of {JOSHUA_70}, listening, his eyes wide with horror at what he hears, soft golden light on one side of his face. {ONE}. {NOHALO}. Dark background."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Early morning: {PEOPLE}, stand in long, separate blocks, tribe beside tribe, on the pale plain before {JOSHUA_70}, who stands alone on a low rock, seen from behind. {NOHALO}. Very wide view."
+  },
+  {
+   "id": "A16b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One great group of several hundred Israelite men comes slowly forward out of the wide crowd that stays behind, with worried faces. {GRAVE}. Morning light. Wide view."
+  },
+  {
+   "id": "A18a",
+   "tag": "T",
+   "refs": [
+    "ACHAN"
+   ],
+   "prompt": "Three bearded Israelite men stand apart in an empty space before the people; the middle one is {ACHAN}, pale, his eyes on the ground; the two others draw back from him to the left and to the right. {THREE}, near; far behind, out of focus, a silent crowd. Medium view."
+  },
+  {
+   "id": "A18b",
+   "tag": "T",
+   "refs": [
+    "ACHAN"
+   ],
+   "prompt": "Close view of {ACHAN}, sweat on his forehead, his lips pressed together, knowing that he is found. {ONE}. Behind him only pale sky."
+  },
+  {
+   "id": "A19a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70",
+    "ACHAN"
+   ],
+   "prompt": "{JOSHUA_70}, on the left lays his hand gently on the shoulder of {ACHAN}, on the right, and looks at him with a father's sorrow. {TWO}. {CBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A20a",
+   "tag": "T",
+   "refs": [
+    "ACHAN"
+   ],
+   "prompt": "Close view of {ACHAN}, lifting his eyes at last, wet with tears, speaking. {ONE}. {CBG}."
+  },
+  {
+   "id": "A21a",
+   "tag": "T",
+   "refs": [
+    "ACHAN"
+   ],
+   "prompt": "Seen as a memory, with dim, dark edges: in a ruined house {ACHAN}, holds up a splendid cloak of deep blue, crimson and gold thread before him in both hands and gazes at it with greedy eyes; at his feet lie lumps of raw silver and one bar of gold. {ONE}. Medium view."
+  },
+  {
+   "id": "A21b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view of a man's hand closing round one plain, flat bar of gold as long as the hand; the other hand rests on rough lumps of raw silver. {HANDS}: exactly two hands. {NOWRITE}. Dim red light."
+  },
+  {
+   "id": "A24a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, walks at the head of a great, silent crowd of {PEOPLE}, along the floor of a bare, stony valley between brown hills, away from the camp; in the middle of them a man in a mustard-yellow tunic is led, and behind him his oxen, donkeys and sheep. {GRAVE}. Wide view."
+  },
+  {
+   "id": "A25a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70",
+    "ACHAN"
+   ],
+   "prompt": "In a bare, stony valley under a dark sky {JOSHUA_70}, stands with one hand lifted, his face full of pain and judgment, and speaks to {ACHAN}, who stands bowed before him with bound hands. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A25b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a wide half circle of Israelite men stands in a bare valley under a dark sky, each with a stone in his lowered hand. The one before whom they stand is not seen. {GRAVE}. {NOBLOOD}. Medium-wide view."
+  },
+  {
+   "id": "A26a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One great, high heap of rough stones alone on the floor of a bare, stony valley, thin grey smoke drifting away beyond it, the storm clouds breaking open to clear evening light. {NOPEOPLE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, stands alone at dawn before his tent with lifted face, upright again, soft golden light on him from above. {ONE}. {FORMLESS}. {NOHALO}. {CBG}. Medium view."
+  },
+  {
+   "id": "B03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night: a long, silent column of {ISRM}, moves up a dark, stony valley in cool moonlight, seen from the side, no torches. {HILLS}. Wide view."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, kneels on one knee in the moonlight before a half circle of five {ISRM}, and draws with a stick in the sand. {NOWRITE}: only a plain ring is drawn. Medium view."
+  },
+  {
+   "id": "B04b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night: {ISRM}, lie close together, hidden behind rocks and thorn bushes on a dark slope, their eyes awake; above them the dark back wall of a small stone city. Medium-wide view."
+  },
+  {
+   "id": "B14a",
+   "tag": "T",
+   "refs": [
+    "KINGAI"
+   ],
+   "prompt": "Early morning: {KINGAI}, hurries out through a plain stone city gate at the head of {AIM}, one arm stretched forward, sure of victory. Medium-wide view."
+  },
+  {
+   "id": "B14b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from high above: on one side of {AI}, before the gate, two small armies face each other; on the other side, behind the city, hundreds of tiny men lie hidden among rocks. {HILLS}. Very wide view."
+  },
+  {
+   "id": "B15a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, and {ISRM}, run toward us down into a dry valley, looking back over their shoulders at the enemy far behind, but without fear in their faces. Medium-wide view."
+  },
+  {
+   "id": "B15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A plain stone city gate with timber beams stands wide open and unguarded; behind it an empty lane between low stone houses, a dog in the sun. {NOPEOPLE}. Quiet. Medium-wide view."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "On a bare hilltop {JOSHUA_70}, stands with his right arm stretched out, holding {LANCE}, level toward a small stone city on the hill across the valley. {ONE}. {NOHALO}. Morning sky behind him. Wide view from below."
+  },
+  {
+   "id": "B18b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of an old, sinewy hand gripping the wooden shaft of a bronze battle lance, held out level, sunlight flashing on the bronze. {HANDS}: exactly one hand. Sky behind."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ISRM}, leap up from behind rocks and thorn bushes on a slope and rush, seen from behind, uphill toward the open back wall gate of a small stone city. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "B19b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Inside a small stone city {ISRM}, run through a lane with burning torches; flames already lick at the timber beams of a flat roof. No other people. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{AIM}, stand on an open plain, seen from behind, and stare back in horror at their city on the hill, from which one huge column of black smoke rises into the sky. Wide view."
+  },
+  {
+   "id": "B20b",
+   "tag": "T",
+   "refs": [
+    "KINGAI"
+   ],
+   "prompt": "Close view of {KINGAI}, turning his head to look back, his mouth closed, his face grey with terror. {ONE}. Smoke-dark sky behind him."
+  },
+  {
+   "id": "B20c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from above: on a plain a crowd of {AIM}, is caught between two lines of {ISRM}, one from the left and one from the right. {NOBLOOD}. No dead. Very wide view."
+  },
+  {
+   "id": "B25a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Evening after a battle: an empty plain with fallen spears, small round leather shields and trampled dust under a red, smoky sky; far off a burning city. {NOPEOPLE}. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "B28a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Grey morning: the burnt-out ruins of a small stone city on a hill, a permanent heap of blackened stones and beams, thin smoke, a few black birds in the air. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "B30a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "On the bare, rocky side of a high mountain {JOSHUA_70}, sets a rough, uncut field stone on a square, waist-high altar of uncut field stones; two {LEV}, bring more stones. {THREE}. {NOHALO}. Clear light. Medium-wide view."
+  },
+  {
+   "id": "B30b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from a height: two broad, bare, rounded mountains face each other across a narrow green valley under a great, calm sky; a tiny altar with a thread of white smoke on the slope of one of them. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "B34a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, stands on a rock in the green valley between two mountains and reads aloud from an open leather scroll that he holds in both hands, before a great multitude of {PEOPLE}. The writing side is turned away from us. {NOWRITE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "B34b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the listening people: an old man, a young mother with a baby, a boy and a dark-skinned foreign woman in an ochre dress stand close together with lifted, earnest faces. {GRAVE}. Green mountainside behind, out of focus."
+  },
+  {
+   "id": "C03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{GIB}. Evening light. Alarmed men stand in groups on the wall and before the gate, small. Wide view."
+  },
+  {
+   "id": "C03b",
+   "tag": "I",
+   "refs": [
+    "ENVOY"
+   ],
+   "prompt": "In a dim stone room by lamplight {ENVOY}, still speaking softly, leans over a low table to four bearded Hivite elders in good, plain robes of green and brown wool and lays a finger to his lips. Exactly five men. Medium view."
+  },
+  {
+   "id": "C04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a pair of hands ties an old, cracked, mended goatskin wine bag and a torn, worn-out sack onto the back of a grey donkey. {HANDS}. {NOWRITE}. Morning light."
+  },
+  {
+   "id": "C04b",
+   "tag": "T",
+   "refs": [
+    "ENVOY"
+   ],
+   "prompt": "{ENVOY}, and {ENVOYS}, walk beside two loaded grey donkeys along a stony road, seen from the side, going from left to right. {FOUR}. {HILLS}. Wide view."
+  },
+  {
+   "id": "C05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: a man's dusty foot in an old, cracked sandal, patched and tied with string, beside the frayed hem of a threadbare tunic, on a stony road."
+  },
+  {
+   "id": "C05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: broken pieces of dry, crumbling bread with grey-green mould lie on a torn cloth on a flat stone. {NOPEOPLE}."
+  },
+  {
+   "id": "C06a",
+   "tag": "T",
+   "refs": [
+    "ENVOY",
+    "JOSHUA_70"
+   ],
+   "prompt": "{ENVOY}, and {ENVOYS}, stand bent with weariness, leaning on sticks, on the left before {JOSHUA_70}, and two of {ELDERSI}, on the right. Exactly seven men. {CBG}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C06b",
+   "tag": "T",
+   "refs": [
+    "ENVOY"
+   ],
+   "prompt": "Close view of {ENVOY}, his face humble and tired, but his eyes sharp and watchful, his open hand on his breast. {ONE}. {CBG}."
+  },
+  {
+   "id": "C12a",
+   "tag": "T",
+   "refs": [
+    "ENVOY",
+    "JOSHUA_70"
+   ],
+   "prompt": "{ENVOY}, holds out a piece of dry, mouldy bread on both open palms to {JOSHUA_70}, who bends over it and looks. {TWO}. {CBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C14a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Two of {ELDERSI}, taste small crumbs of dry bread and nod to one another, while {JOSHUA_70}, stands beside them and thinks. {THREE}. {CBG}. Medium view."
+  },
+  {
+   "id": "C14b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "The closed curtain, blue, purple and scarlet, of {TENTM}, stands quite alone in the evening, nobody before it, sand blown against its foot. {NOPEOPLE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C15a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70",
+    "ENVOY"
+   ],
+   "prompt": "{JOSHUA_70}, on the right and {ENVOY}, on the left clasp each other's right forearm. {TWO}. Behind them, out of focus, bearded elders with lifted right hands. {CBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four of {ELDERSI}, stand side by side with their right hands lifted to heaven in a solemn oath. {FOUR}. {GRAVE}. {CBG}. Medium view."
+  },
+  {
+   "id": "C16a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "An Israelite scout in a brown tunic, breathless, on the left points back to the hills and reports to {JOSHUA_70}, whose face freezes. {TWO}. {CBG}. Medium view."
+  },
+  {
+   "id": "C16b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Seen from a hill: only two valleys away lies {GIB}, in clear morning light, women carrying water at a spring below its wall. Wide view."
+  },
+  {
+   "id": "C22a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70",
+    "ENVOY"
+   ],
+   "prompt": "{JOSHUA_70}, stands on the right, stern, his arms at his sides, and questions {ENVOY}, who stands on the left with bowed head, now without his head cloth, his white head bare. {TWO}. {HBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "C24a",
+   "tag": "T",
+   "refs": [
+    "ENVOY"
+   ],
+   "prompt": "Close view of {ENVOY}, on his knees, looking up with honest fear, his hands open before him. {ONE}. {HBG}."
+  },
+  {
+   "id": "C26a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70",
+    "ENVOY"
+   ],
+   "prompt": "{JOSHUA_70}, stands with outstretched arms between {ENVOY}, who crouches behind him on the left, and three angry {ISRM}, with lowered spears on the right. Exactly five men. {NOBLOOD}. {HBG}. Medium view."
+  },
+  {
+   "id": "C27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Gibeonite men in patched grey-brown tunics split wood with bronze axes at the edge of a forest and load it on donkeys. {HILLS}. Medium-wide view."
+  },
+  {
+   "id": "C27b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In early light a Gibeonite man and two women carry big clay water jars on their shoulders toward a white linen wall, behind which thin white smoke rises straight up. {THREE}. Medium-wide view."
+  },
+  {
+   "id": "D03a",
+   "tag": "T",
+   "refs": [
+    "ADONI"
+   ],
+   "prompt": "On the flat roof of a stone palace {ADONI}, stands with clenched fists and looks out over {HILLS}, a small walled hill city of pale stone houses round him. {ONE}. No domes. Medium-wide view."
+  },
+  {
+   "id": "D03b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four runners in short yellow tunics leave a plain stone city gate and run in different directions along stony paths. {FOUR}. {HILLS}. Wide view from above."
+  },
+  {
+   "id": "D04a",
+   "tag": "T",
+   "refs": [
+    "ADONI"
+   ],
+   "prompt": "Close view of {ADONI}, dictating with a cold, urgent face, one finger lifted. {ONE}. Dark stone wall behind."
+  },
+  {
+   "id": "D05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{FIVEK}, stand side by side on a hill and look toward a distant city. Exactly five men. {GRAVE}. {HBG}. Medium view."
+  },
+  {
+   "id": "D05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from a height: a huge camp of black tents and thousands of {AMOR}, fills the valley round {GIB}. Smoke of many fires. Very wide view."
+  },
+  {
+   "id": "D06a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "A Gibeonite messenger, a young man in a torn green tunic, has fallen on his knees before {JOSHUA_70}, and stretches out both hands to him. {TWO}. {CBG}. Evening light. Medium view."
+  },
+  {
+   "id": "D07a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, with a bronze spear in his hand strides toward us at the head of a great host of {ISRM}, out of the camp in the last evening light. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "D08a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Close view of {JOSHUA_70}, at night, listening while he walks, soft pale light from above on his face, courage in his eyes. {ONE}. {NOHALO}. {FORMLESS}. Dark hills behind."
+  },
+  {
+   "id": "D09a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night march: a long column of {ISRM}, climbs a steep, rocky path by moonlight, seen from below, small against the stars. Wide view."
+  },
+  {
+   "id": "D09b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "First grey light: {ISRM}, storm down a hillside on the right into a camp of black tents, where {AMOR}, stumble half awake out of the tents on the left. {NOBLOOD}. No dead. Wide view."
+  },
+  {
+   "id": "D10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{AMOR}, flee in wild confusion over a mountain pass between rocks, throwing away their shields, seen from the side, from right to left. {NOBLOOD}. No dead. Wide view."
+  },
+  {
+   "id": "D10b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Seen straight from above like a map of clay and sand, without any letters: a brown mountain ridge falls to low green hills and a yellow coast plain on the left, a deep river valley and a dark-blue salt lake on the right; one thin line of tiny running men goes from the ridge down to the south-west. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "D11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Out of a black sky great white hailstones as big as fists crash down on a steep, narrow mountain road, on which {AMOR}, run away from us with their arms and shields over their heads. {NOBLOOD}. No dead. Wide view."
+  },
+  {
+   "id": "D11b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: large, white, jagged hailstones lie among wet stones, and a small round leather shield with a hole broken through it. {NOPEOPLE}. {NOBLOOD}. Dark light."
+  },
+  {
+   "id": "D12a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "On a high, bare ridge {JOSHUA_70}, stands with his face and one open hand lifted to the sky, his army of {ISRM}, small below him; the sun stands high and golden on the left over a far hill city, and a pale, thin, white half moon in the blue sky on the right over a wide valley. {NOHALO}. Very wide view."
+  },
+  {
+   "id": "D12b",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Close view of {JOSHUA_70}, calling out toward the sky with full trust, sweat and dust on his face, sunlight on it. {ONE}. {NOHALO}. Blue sky behind."
+  },
+  {
+   "id": "D13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A blazing, motionless sun in the middle of a wide sky over the hill country, short shadows under the oaks, everything held still in golden light. {HILLS}. Very wide view."
+  },
+  {
+   "id": "D13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A pale, thin, white half moon stands in the clear blue daytime sky over a broad, green valley with fields. Very wide view."
+  },
+  {
+   "id": "D13c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In hard, bright sunlight {ISRM}, press forward over a rocky plain, seen from behind, after a fleeing crowd far ahead. {NOBLOOD}. No dead. Wide view."
+  },
+  {
+   "id": "D14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three Israelite soldiers in dusty tunics stand leaning on their spears and look up at the sky with awe, one hand shading their eyes. {THREE}. {HBG}. Bright light. Medium view."
+  },
+  {
+   "id": "D16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{FIVEK}, crouch close together in the darkness of a rock cave, dirty and terrified, daylight from the narrow mouth on their faces. Exactly five men. Medium view."
+  },
+  {
+   "id": "D22a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "Before a cave mouth in a rocky hillside four {ISRM}, roll a great boulder aside with their shoulders, while {JOSHUA_70}, stands on the right and points at the opening. Exactly five men. Medium-wide view."
+  },
+  {
+   "id": "D24a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{FIVEK}, kneel in a row on the ground with bowed heads and bound hands; before them stands {JOSHUA_70}, and behind them five {ISRM}, stand ready. {GRAVE}. {NOBLOOD}. {HBG}. Medium-wide view."
+  },
+  {
+   "id": "D24b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Low, close view: the sandalled foot of a soldier rests on the shoulder and neck of a man in a fringed purple robe who lies facedown on the ground, his gold headband in the dust. No faces. {NOBLOOD}."
+  },
+  {
+   "id": "D25a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "{JOSHUA_70}, stands before a half circle of six young {ISRM}, his fist on his breast, and speaks courage to them. {HBG}. {NOHALO}. Evening light. Medium view."
+  },
+  {
+   "id": "D26a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Sunset: five bare, dark trees stand side by side in a row on a low hill, black against a red sky, a long way off. Exactly five trees. {NOPEOPLE}: nothing hangs on the trees. Wide view."
+  },
+  {
+   "id": "D26b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Dusk: a cave mouth in a rocky hillside, closed with great, heavy stones. {NOPEOPLE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "D42a",
+   "tag": "T",
+   "refs": [
+    "JOSHUA_70"
+   ],
+   "prompt": "On a high place {JOSHUA_70}, stands beside a planted spear and looks out over a wide land of brown hills, green valleys and a far strip of sea in evening light. {ONE}. {NOHALO}. Seen from behind and from the side. Very wide view."
+  },
+  {
+   "id": "D43a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a long column of {ISRM}, tired and at peace, comes home at evening down into the plain, toward {GCAMP}, where women and children run to meet them. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He pushes the cloak slowly into the sack, then holds still and listens. The red glow stays the same. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. His hands scrape earth out of the small pit, slowly; he is always seen from behind. The flame stays small. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua holds his arm stretched out; the two men nod slowly. Nobody smiles and no teeth show. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men lie still; one slowly turns his head to the other. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man speaks, his lips barely parted, and lowers his hand a little; Joshua listens without moving. Nobody smiles and no teeth show. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men in front walk slowly on, uphill to the right. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04b",
+   "from": "A04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men in front come two steps toward us, their spears lowered. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The fleeing men run down toward us; the small figures above stay far away. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05c",
+   "from": "A05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The women stand still; a child presses closer to its mother. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. His fists hold the torn edges and tremble; his head stays bowed. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. All of them lie still, facedown; only their backs rise and sink a little. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06c",
+   "from": "A06c",
+   "duration": 6,
+   "prompt": "Animate this painting. The dust falls slowly from the hands onto the hair. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks upward, his lips barely parted, his hands open and trembling. Nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. He slowly lifts his head a little toward the light. The light stays the same. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11b",
+   "from": "A11b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and breathes slowly; his eyes stay natural and do not glow. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua stands still, seen from behind. The people stand still. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16b",
+   "from": "A16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The front men walk two slow steps toward us and stop. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two outer men step slowly away from the middle one; he stands still, his eyes lowered. Nobody smiles and no teeth show. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18b",
+   "from": "A18b",
+   "duration": 6,
+   "prompt": "Animate this painting. He swallows and lowers his eyes. His skin stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua speaks quietly, his lips barely parted; Achan looks at the ground. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20a",
+   "from": "A20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks haltingly, his lips barely parted; no teeth show. His face stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21a",
+   "from": "A21a",
+   "duration": 6,
+   "prompt": "Animate this painting. He slowly draws the cloak nearer to himself. The things on the ground lie still. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21b",
+   "from": "A21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The fingers close slowly round the bar. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A24a",
+   "from": "A24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd walks slowly on in the direction it already faces. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25a",
+   "from": "A25a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua speaks, his lips barely parted; Achan bows his head lower. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A25b",
+   "from": "A25b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand quite still; the fingers of the nearest hand close tighter round the stone. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A26a",
+   "from": "A26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The thin smoke drifts slowly away. The stones lie still. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes in slowly and stands more upright. The light stays the same. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men walk quietly on in the direction they already face. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua moves the stick slowly along the ring; the men bend over and look. Nobody smiles and no teeth show. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04b",
+   "from": "B04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men lie still; the nearest one lowers his head a little. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king and the men behind him come two steps toward us. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. They run on toward us; the small figures far behind stay far away. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15b",
+   "from": "B15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dog turns its head a little; nothing else moves. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands like a statue, the lance stretched out and quite still; only his cloak stirs a little. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18b",
+   "from": "B18b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand holds the shaft firmly and does not move. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men run on uphill, away from us, toward the city. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19b",
+   "from": "B19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The torches and the flames burn; the men hurry past to the right. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The black smoke rises slowly. The men stand frozen. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20b",
+   "from": "B20b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still and stares; his eyes do not glow. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far smoke drifts slowly. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B28a",
+   "from": "B28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The thin smoke drifts; the birds stay small and far. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B30a",
+   "from": "B30a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua settles the stone in its place with both hands; the two men stand holding theirs. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B34a",
+   "from": "B34a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua reads, his lips barely moving; the scroll stays open and still. The people stand and listen. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B34b",
+   "from": "B34b",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand still and listen; the mother rocks the baby a very little. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03b",
+   "from": "C03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his finger at his lips; the others look at one another. Nobody smiles and no teeth show. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04a",
+   "from": "C04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands pull the cord tight. The donkey stands still. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04b",
+   "from": "C04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men and the donkeys walk slowly on to the right. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06a",
+   "from": "C06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old spokesman bows a little and speaks; the others stand still. Nobody smiles and no teeth show. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06b",
+   "from": "C06b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks softly, his lips barely parted, and bows his head a very little. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12a",
+   "from": "C12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man holds the bread out; Joshua bends a little closer. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C14a",
+   "from": "C14a",
+   "duration": 6,
+   "prompt": "Animate this painting. One elder chews slowly and nods; Joshua stands still. Nobody smiles and no teeth show. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15a",
+   "from": "C15a",
+   "duration": 6,
+   "prompt": "Animate this painting. They hold each other by the forearm and look each other in the eyes. Nobody smiles and no teeth show. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15b",
+   "from": "C15b",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand still with lifted hands. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C16a",
+   "from": "C16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The scout points and speaks; Joshua slowly turns his eyes to the hills. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C22a",
+   "from": "C22a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua speaks, his lips barely parted; the old man keeps his head bowed. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C24a",
+   "from": "C24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks, his lips barely parted, his open hands trembling a little. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C26a",
+   "from": "C26a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua stands firm with outstretched arms; the spears sink slowly to the ground. Nobody smiles and no teeth show. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27a",
+   "from": "C27a",
+   "duration": 6,
+   "prompt": "Animate this painting. One man lifts a log onto the donkey; the others stand at their work. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C27b",
+   "from": "C27b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three walk slowly on in the direction they already face. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D03a",
+   "from": "D03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still, his jaw set; his sleeves stir a little. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D03b",
+   "from": "D03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four small runners run on, each along his own path. Exactly four people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D04a",
+   "from": "D04a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks, his lips barely parted; his finger stays lifted. Nobody smiles and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D05a",
+   "from": "D05a",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand still; the edges of their robes stir a little. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D05b",
+   "from": "D05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The thin smoke of the fires rises slowly. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D06a",
+   "from": "D06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling man speaks and holds out his hands; Joshua looks down at him, grave. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D07a",
+   "from": "D07a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua and the front men walk two steps toward us. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D08a",
+   "from": "D08a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly and lifts his eyes a little; the light stays the same. Eyes stay natural and do not glow. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D09a",
+   "from": "D09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The column climbs slowly on. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D09b",
+   "from": "D09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men on the right run down the slope; the men at the tents throw up their arms. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D10a",
+   "from": "D10a",
+   "duration": 6,
+   "prompt": "Animate this painting. They run on to the left; a shield lies still on the path. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D11a",
+   "from": "D11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hail falls hard and straight down; the men run on, away from us. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D11b",
+   "from": "D11b",
+   "duration": 6,
+   "prompt": "Animate this painting. A few more hailstones fall and bounce on the stones; the shield lies still. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D12a",
+   "from": "D12a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua stands still with lifted hand. The sun and the moon do not move at all; no second sun and no second moon appears. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D12b",
+   "from": "D12b",
+   "duration": 6,
+   "prompt": "Animate this painting. He calls out, his lips parted a little, his eyes lifted; no teeth show. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D13c",
+   "from": "D13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men run on, away from us; the far crowd stays far away. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D14a",
+   "from": "D14a",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand still and look up; one slowly lowers his hand. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D16a",
+   "from": "D16a",
+   "duration": 6,
+   "prompt": "Animate this painting. They crouch still and breathe hard; one presses back against the rock. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D22a",
+   "from": "D22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men lean into the stone and it moves a very little; Joshua holds his arm out. Exactly five people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D24a",
+   "from": "D24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kings kneel still; Joshua turns his head slowly toward the soldiers. Nobody smiles and no teeth show. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D25a",
+   "from": "D25a",
+   "duration": 6,
+   "prompt": "Animate this painting. Joshua speaks, his lips barely parted; the men stand upright and listen. Nobody smiles and no teeth show. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D42a",
+   "from": "D42a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and breathes slowly; his cloak stirs a little. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D43a",
+   "from": "D43a",
+   "duration": 6,
+   "prompt": "Animate this painting. The column walks slowly on toward the camp. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Day the Sun Stood Still",
+ "card_notes": [
+  "Every spoken word is Scripture: from Joshua 7 to 10, condensed to whole verses.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Joshua 7-10, condensed to whole verses, one beat per verse, cut from the BSB by program. Left out: chapter 7: 8-9, 12-15, 17, 22-23; chapter 8: 2, 5-13, 16-17, 21-24, 26-27, 29, 31-33, 35; chapter 9: 1-2, 7-11, 13, 17-21, 23, 25; chapter 10: 1-2, 15, 17-21, 23, 27-41. Left out are parts of Joshua's prayer and of the LORD's instructions, the selection by clans, details of the ambush, the death of the king of Ai, the reading at Gerizim in full, part of the Gibeonites' speech and the list of the southern cities with their total destruction (10:28-41).",
+  "Speakers: N narrator, JO Joshua, ME the spies, G the LORD, AC Achan, GI the Gibeonites, AD Adoni-zedek. 10:13 the quotation from the Book of Jashar is read by the narrator.",
+  "The killings are told in the words of the text and never shown: 7:25 stones in lowered hands and the heap; 8:20-25 an empty field; 10:26 five trees with nothing on them. 7:24 names Achan's sons and daughters among those who are brought and 7:25 says 'Then they stoned the others'; the words are spoken as they stand, the pictures do not show his family.",
+  "10:12-13: the sun over Gibeon and the moon over Aijalon are painted as the verse says, both standing in one sky; how it happened is not explained.",
+  "God is never pictured: only light. 7:6 'before the ark': Joshua and the elders lie before the closed curtain of the tent in which it stands.",
+  "Sheets: JOSHUA_70 (s03e05g). New: REF-ACHAN, REF-KING-AI, REF-GIBEONITE-ENVOY, REF-ADONI-ZEDEK (no looks in the text: I). Blocks for others: ISRM, GCAMP, GIB, AMOR, FIVEK.",
+  "The date of the conquest is disputed and is not resolved; the site of Ai neither. Map pictures carry no letters. Ids: A = chapter 7, B = 8, C = 9, D = 10, then verse and letter."
+ ]
+}
