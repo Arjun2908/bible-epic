@@ -1,0 +1,2977 @@
+{
+ "id": "s05e02g",
+ "title": "David Rises, part 7 of 7: Ziklag burned, the captives brought back, and the death of Saul",
+ "passage": "1 Samuel 29–31",
+ "translation": "Berean Standard Bible",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. The hill country of Israel in the early Iron Age, about three thousand years ago: everyone fully dressed in simple garments of wool or linen, undyed or dyed in earth colours, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no modern objects.",
+ "characters": {
+  "DAVID_C": {
+   "name": "David",
+   "ref": "refs/REF-DAVID-COMMANDER.jpg",
+   "voice": "am_puck",
+   "desc": "David as a grown man of about twenty-six, of middle height, lean, strong and quick, with a ruddy, sun-flushed complexion, a handsome, open face with bright, clear eyes, dark auburn curly hair to the nape of his neck and a short, neat, dark auburn beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a dark-blue woven border, a wide brown leather belt, a dark-blue wool mantle fastened at his right shoulder with a plain bronze pin, and leather sandals laced to the shin"
+  },
+  "SAUL": {
+   "name": "King Saul",
+   "desc": "King Saul, a tall broad-shouldered Israelite king in his fifties, a head taller than his men, greying dark beard, weary anxious eyes, wearing a simple gold circlet and a deep red wool robe over bronze scale armor",
+   "ref": "refs/REF-SAUL.jpg",
+   "voice": "bm_lewis"
+  },
+  "JONATHAN": {
+   "name": "Jonathan",
+   "ref": "refs/REF-JONATHAN.jpg",
+   "voice": "am_puck -1",
+   "desc": "Jonathan, the son of King Saul, a tall, athletic Israelite man of about twenty-eight with warm olive-brown skin, an open, fearless, warm-hearted face with a straight nose, thick dark brows and bright dark brown eyes, thick wavy black hair to the nape and a short, close-trimmed black beard, wearing a knee-length short-sleeved tunic of deep green wool with a narrow ochre-gold woven border, a sleeveless corselet of plain brown leather over it, a wide brown leather belt with a short sword in a plain leather scabbard at his left hip, and leather sandals laced to the shin"
+  },
+  "ACHISH": {
+   "name": "Achish",
+   "ref": "refs/REF-ACHISH.jpg",
+   "voice": "am_onyx",
+   "desc": "Achish, king of Gath, a stout, clean-shaven Philistine king of about fifty with olive-brown skin, a round, shrewd face with a double chin, heavy eyelids and a small dry mouth, short straight iron-grey hair under a gold head band that carries one row of short, stiff, upright dark-red feathers, wearing an ankle-length robe of deep-blue wool with a dark-red tasselled hem, a broad collar of flat gold plates and soft leather shoes"
+  },
+  "ABIATHAR": {
+   "name": "Abiathar the priest",
+   "ref": "refs/REF-ABIATHAR.jpg",
+   "voice": "am_liam 1",
+   "desc": "Abiathar the priest, a slight, fine-boned Israelite man of about twenty-six with light olive-brown skin, a narrow, sensitive face with large, dark, grieving eyes under thin arched brows, short curly black hair and a short, soft black beard, wearing an ankle-length long-sleeved robe of white linen with a white linen sash, and a plain brown wool cloak over his shoulders, bareheaded, and simple leather sandals"
+  },
+  "ABIGAIL": {
+   "name": "Abigail",
+   "ref": "refs/REF-ABIGAIL.jpg",
+   "voice": "af_sky",
+   "desc": "Abigail, an intelligent and beautiful woman of about twenty-eight, slender and upright, with warm olive-brown skin, an oval face, large, clear, thoughtful hazel eyes under arched dark brows, a fine straight nose and a calm mouth, long dark-brown hair in one thick braid over her shoulder under a loose head scarf of white linen that leaves her whole face seen, wearing an ankle-length long-sleeved dress of deep plum-red wool with a woven belt of saffron-yellow and cream, and leather sandals"
+  },
+  "EGYPTIAN": {
+   "name": "the Egyptian slave",
+   "ref": "refs/REF-EGYPTIAN-SLAVE.jpg",
+   "voice": "am_liam",
+   "desc": "an Egyptian slave, a gaunt man of about twenty-eight with reddish-brown skin, a long, thin, clean-shaven face with cracked lips, hollow cheeks and large tired dark eyes, and short, straight, dusty black hair, wearing a worn, dirty knee-length tunic of coarse tan cloth with short sleeves that covers his chest, a rope belt, and barefoot"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "NOWRITE": "No writing, no letters, no signs and no pictures on anything",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "NOHALO": "No halo, no rays and no glow around any person, and no bright patch behind anyone's head",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "NOBLOOD": "No blood, no wounds and no dead people are to be seen",
+  "NOWEAPON": "No weapons anywhere",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "OPENBG": "No tents, no walls, no buildings and no town",
+  "DMEN": "David's men, bearded, weather-beaten Israelite men with warm olive-brown skin and dark hair, in worn knee-length tunics of cream, brown and grey wool, with simple spears, without armour and without helmets",
+  "NOANIMALS": "No horses, no camels, no chariots",
+  "NIGHTBG": "Behind there is only dark open ground, rocks and the night sky: no tents, no walls, no buildings, no animals",
+  "AHINOAM": "Ahinoam of Jezreel, a sturdy young Israelite woman of about twenty-five with warm brown skin, a round, frank face and thick black hair under a pale yellow head scarf, in an ankle-length long-sleeved dress of dark green wool",
+  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, each wearing a feather crown: a plain bronze head band from which a dense ring of short, stiff, upright reddish-brown feathers stands straight up all round the head; no metal helmets, no crests, no plumes, no cloaks; short dull-red or grey kilts and plain brown leather corselets, carrying long spears and round bronze-faced shields",
+  "WOMEN": "Israelite women of all ages in ankle-length long-sleeved wool dresses of dull red, ochre, blue and brown with linen head scarves",
+  "AMALEK": "Amalekites: lean desert raiders with dark sun-browned skin and black braided hair, in knee-length tunics and cloaks of black-and-ochre striped wool",
+  "THREE": "Exactly three people in the picture, no one else",
+  "MEMORY": "Painted as a memory: soft, dim and amber, the edges of the picture lost in darkness",
+  "NODEAD": "No dead or wounded people, no blood and no bodies are to be seen anywhere",
+  "LORDS": "commanders of the Philistines, clean-shaven, hard-faced men of about fifty with olive-brown skin, in ankle-length robes of dark red and dark blue wool with tasselled hems, each with a plain bronze head band from which a ring of short, stiff, upright reddish-brown feathers stands up",
+  "PCAMPBG": "Behind them there are only pale, plain cloth tents, out of focus, and an open plain: no buildings, no writing",
+  "ZIKLAG": "Ziklag, a small country town of low mud-brick houses on a mound in wide, dry, open grassland, burned down: roofless, blackened mud-brick walls, charred roof beams and grey ash, thin threads of smoke, no flames",
+  "RUINBG": "Behind there are only blackened, roofless mud-brick walls and grey ash: no flames",
+  "CAPTIVES": "Israelite women, old people and children with warm olive-brown skin, in dusty ankle-length wool dresses and tunics of brown, dull red, grey and blue, the women with linen head scarves",
+  "BESOR": "the Brook of Besor: a wide, shallow, calm stream over pale gravel between low, bare, sandy banks in the dry south country; no trees, no buildings",
+  "DESERTBG": "Behind there is only dry, stony, yellow open country and a pale sky: no tents, no walls, no buildings",
+  "PLUNDER": "heaps of plunder: rolled rugs, sacks of grain, bundles of clothing and clay jars",
+  "ELDERSJ": "elders of Judah, dignified old Israelite men with warm olive-brown skin and white or grey beards, in ankle-length wool robes of brown, cream and dark blue with plain cloth head wraps",
+  "TOWN": "a small hill town of low flat-roofed houses of grey field stone and tan mud brick in the hill country of Judah; no towers, no domes, no arches",
+  "GILBOA": "Mount Gilboa, a long, bare, steep ridge of grey rock and dry yellow grass",
+  "SMEN": "Israelite soldiers, bearded men with warm olive-brown skin and dark hair, in knee-length tunics of brown, grey and dull red wool with leather belts, without helmets",
+  "BROTH1": "Abinadab, a son of Saul, a broad-shouldered Israelite man of about twenty-six with a round, frank face and a short brown beard, in a knee-length dark-blue wool tunic and a plain leather corselet",
+  "BROTH2": "Malchishua, a son of Saul, a slim, tall Israelite man of about twenty-four with a narrow face and a thin black beard, in a knee-length ochre wool tunic and a plain leather corselet",
+  "YARMOR": "the king's armour-bearer, a loyal young Israelite man of about twenty-five with a round, honest face, curly black hair and a short black beard, in a knee-length brown wool tunic and a plain leather corselet",
+  "SHAN": "Beth-shan: a walled city on a high, steep mound above a broad green valley, its wall of tan mud brick on a base of big stones; no towers with domes, no arches, no banners",
+  "VALOR": "men of Jabesh-gilead, strong, bearded Israelite men of about thirty to forty-five with warm olive-brown skin, in knee-length dark brown and dark grey wool tunics and cloaks",
+  "BIERS": "simple biers made of two wooden poles with rope webbing, each with one still shape on it that is completely covered from head to foot with a plain dark wool cloth, so that no face, no hand and no skin are seen",
+  "TAMARISK": "a tamarisk tree twice the height of a man, with a slender reddish-brown trunk and a soft crown of feathery grey-green foliage"
+ },
+ "voices": {
+  "DA": "am_puck",
+  "AC": "am_onyx",
+  "PC": "am_fenrir -2",
+  "G": "bm_george -2",
+  "EG": "am_liam",
+  "MN": "am_eric",
+  "WM": "am_echo",
+  "SL": "bm_lewis"
+ },
+ "beats": [
+  {
+   "id": "b29_01",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the Philistines brought all their forces together at Aphek, while Israel camped by the spring in Jezreel."
+    }
+   ]
+  },
+  {
+   "id": "b29_02",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As the Philistine leaders marched out"
+    },
+    {
+     "sp": "N",
+     "text": "David and his men marched behind them with Achish."
+    }
+   ]
+  },
+  {
+   "id": "b29_03",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the commanders of the Philistines asked,"
+    },
+    {
+     "sp": "PC",
+     "text": "What about these Hebrews?"
+    },
+    {
+     "sp": "N",
+     "text": "Achish replied,"
+    },
+    {
+     "sp": "AC",
+     "text": "Is this not David, the servant of King Saul of Israel? He has been with me all these days, even years, and from the day he defected until today I have found no fault in him."
+    }
+   ]
+  },
+  {
+   "id": "b29_04",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the commanders of the Philistines were angry with Achish and told him,"
+    },
+    {
+     "sp": "PC",
+     "text": "Send that man back and let him return to the place you assigned him. He must not go down with us into battle only to become our adversary during the war. What better way for him to regain the favor of his master than with the heads of our men?"
+    }
+   ]
+  },
+  {
+   "id": "b29_05",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PC",
+     "text": "Is this not the David about whom they sing in their dances: ‘Saul has slain his thousands, and David his tens of thousands’?"
+    }
+   ]
+  },
+  {
+   "id": "b29_06",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Achish summoned David and told him,"
+    },
+    {
+     "sp": "AC",
+     "text": "As surely as the LORD lives, you have been upright, and it seems right in my sight that you should march in and out with me in the army, because I have found no fault in you from the day you came to me until this day. But you are not good in the sight of the leaders."
+    }
+   ]
+  },
+  {
+   "id": "b29_07",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AC",
+     "text": "Therefore turn back now and go in peace, so that you will not do anything to displease the leaders of the Philistines."
+    }
+   ]
+  },
+  {
+   "id": "b29_08",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "But what have I done?"
+    },
+    {
+     "sp": "N",
+     "text": "David replied."
+    },
+    {
+     "sp": "DA",
+     "text": "What have you found against your servant, from the day I came to you until today, to keep me from going along to fight against the enemies of my lord the king?"
+    }
+   ]
+  },
+  {
+   "id": "b29_09",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Achish replied,"
+    },
+    {
+     "sp": "AC",
+     "text": "I know that you are as pleasing in my sight as an angel of God. But the commanders of the Philistines have said, ‘He must not go into battle with us.’"
+    }
+   ]
+  },
+  {
+   "id": "b29_10",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AC",
+     "text": "Now then, get up early in the morning, along with your master’s servants who came with you, and go as soon as it is light."
+    }
+   ]
+  },
+  {
+   "id": "b29_11",
+   "ref": {
+    "book": "1SA",
+    "ch": 29,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David and his men got up early in the morning to return to the land of the Philistines. And the Philistines went up to Jezreel."
+    }
+   ]
+  },
+  {
+   "id": "b30_01",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the third day David and his men arrived in Ziklag, and the Amalekites had raided the Negev, attacked Ziklag, and burned it down."
+    }
+   ]
+  },
+  {
+   "id": "b30_02",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They had taken captive the women and all who were there, both young and old. They had not killed anyone, but had carried them off as they went on their way."
+    }
+   ]
+  },
+  {
+   "id": "b30_03",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When David and his men came to the city, they found it burned down and their wives and sons and daughters taken captive."
+    }
+   ]
+  },
+  {
+   "id": "b30_04",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David and the troops with him lifted up their voices and wept until they had no strength left to weep."
+    }
+   ]
+  },
+  {
+   "id": "b30_05",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "David’s two wives, Ahinoam of Jezreel and Abigail the widow of Nabal of Carmel, had been taken captive."
+    }
+   ]
+  },
+  {
+   "id": "b30_06",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And David was greatly distressed because the people spoke of stoning him, because the soul of every man grieved for his sons and daughters. But David found strength in the LORD his God."
+    }
+   ]
+  },
+  {
+   "id": "b30_07",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David said to Abiathar the priest, the son of Ahimelech,"
+    },
+    {
+     "sp": "DA",
+     "text": "Bring me the ephod."
+    },
+    {
+     "sp": "N",
+     "text": "So Abiathar brought it to him,"
+    }
+   ]
+  },
+  {
+   "id": "b30_08",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and David inquired of the LORD:"
+    },
+    {
+     "sp": "DA",
+     "text": "Should I pursue these raiders? Will I overtake them?"
+    },
+    {
+     "sp": "G",
+     "text": "Pursue them,"
+    },
+    {
+     "sp": "N",
+     "text": "the LORD replied,"
+    },
+    {
+     "sp": "G",
+     "text": "for you will surely overtake them and rescue the captives."
+    }
+   ]
+  },
+  {
+   "id": "b30_09",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David and his six hundred men went to the Brook of Besor, where some stayed behind"
+    }
+   ]
+  },
+  {
+   "id": "b30_10",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "because two hundred men were too exhausted to cross the brook. But David and four hundred men continued in pursuit."
+    }
+   ]
+  },
+  {
+   "id": "b30_11",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now his men found an Egyptian in the field and brought him to David. They gave the man water to drink and food to eat—"
+    }
+   ]
+  },
+  {
+   "id": "b30_12",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "a piece of a fig cake and two clusters of raisins. So he ate and was revived, for he had not had any food or water for three days and three nights."
+    }
+   ]
+  },
+  {
+   "id": "b30_13",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David asked him,"
+    },
+    {
+     "sp": "DA",
+     "text": "To whom do you belong, and where are you from?"
+    },
+    {
+     "sp": "EG",
+     "text": "I am an Egyptian,"
+    },
+    {
+     "sp": "N",
+     "text": "he replied,"
+    },
+    {
+     "sp": "EG",
+     "text": "the slave of an Amalekite. My master abandoned me three days ago when I fell ill."
+    }
+   ]
+  },
+  {
+   "id": "b30_14",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "EG",
+     "text": "We raided the Negev of the Cherethites, the territory of Judah, and the Negev of Caleb, and we burned down Ziklag."
+    }
+   ]
+  },
+  {
+   "id": "b30_15",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "Will you lead me to these raiders?"
+    },
+    {
+     "sp": "N",
+     "text": "David asked. And the man replied,"
+    },
+    {
+     "sp": "EG",
+     "text": "Swear to me by God that you will not kill me or deliver me into the hand of my master, and I will lead you to them."
+    }
+   ]
+  },
+  {
+   "id": "b30_16",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So he led David down, and there were the Amalekites spread out over all the land, eating, drinking, and celebrating the great amount of plunder they had taken from the land of the Philistines and the land of Judah."
+    }
+   ]
+  },
+  {
+   "id": "b30_17",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And David struck them down from twilight until the evening of the next day. Not a man escaped, except four hundred young men who fled, riding off on camels."
+    }
+   ]
+  },
+  {
+   "id": "b30_18",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David recovered everything the Amalekites had taken, including his two wives."
+    }
+   ]
+  },
+  {
+   "id": "b30_19",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Nothing was missing, young or old, son or daughter, or any of the plunder the Amalekites had taken. David brought everything back."
+    }
+   ]
+  },
+  {
+   "id": "b30_20",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And he took all the flocks and herds, which his men drove ahead of the other livestock, calling out,"
+    },
+    {
+     "sp": "MN",
+     "text": "This is David’s plunder!"
+    }
+   ]
+  },
+  {
+   "id": "b30_21",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When David came to the two hundred men who had been too exhausted to follow him and who were left behind at the Brook of Besor, they came out to meet him and the troops with him. As David approached the men, he greeted them,"
+    }
+   ]
+  },
+  {
+   "id": "b30_22",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "but all the wicked and worthless men among those who had gone with David said,"
+    },
+    {
+     "sp": "WM",
+     "text": "Because they did not go with us, we will not share with them the plunder we recovered, except for each man’s wife and children. They may take them and go."
+    }
+   ]
+  },
+  {
+   "id": "b30_23",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But David said,"
+    },
+    {
+     "sp": "DA",
+     "text": "My brothers, you must not do this with what the LORD has given us. He has protected us and delivered into our hands the raiders who came against us."
+    }
+   ]
+  },
+  {
+   "id": "b30_24",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "Who will listen to your proposal? The share of the one who went to battle will match the share of the one who stayed with the supplies. They will share alike."
+    }
+   ]
+  },
+  {
+   "id": "b30_25",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And so it has been from that day forward. David established this statute and ordinance for Israel to this very day."
+    }
+   ]
+  },
+  {
+   "id": "b30_26",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When David arrived in Ziklag, he sent some of the plunder to his friends, the elders of Judah, saying,"
+    },
+    {
+     "sp": "DA",
+     "text": "Here is a gift for you from the plunder of the LORD’s enemies."
+    }
+   ]
+  },
+  {
+   "id": "b30_27",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He sent gifts to those in Bethel, Ramoth Negev, and Jattir;"
+    }
+   ]
+  },
+  {
+   "id": "b30_28",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "to those in Aroer, Siphmoth, and Eshtemoa;"
+    }
+   ]
+  },
+  {
+   "id": "b30_29",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "to those in Racal and in the cities of the Jerahmeelites and Kenites;"
+    }
+   ]
+  },
+  {
+   "id": "b30_30",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "to those in Hormah, Bor-ashan, and Athach;"
+    }
+   ]
+  },
+  {
+   "id": "b30_31",
+   "ref": {
+    "book": "1SA",
+    "ch": 30,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and to those in Hebron and in all the places where David and his men had roamed."
+    }
+   ]
+  },
+  {
+   "id": "b31_01",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa."
+    }
+   ]
+  },
+  {
+   "id": "b31_02",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The Philistines hotly pursued Saul and his sons, and they killed Saul’s sons Jonathan, Abinadab, and Malchishua."
+    }
+   ]
+  },
+  {
+   "id": "b31_03",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the battle intensified against Saul, the archers overtook him and wounded him critically."
+    }
+   ]
+  },
+  {
+   "id": "b31_04",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Saul said to his armor-bearer,"
+    },
+    {
+     "sp": "SL",
+     "text": "Draw your sword and run me through with it, or these uncircumcised men will come and run me through and torture me!"
+    },
+    {
+     "sp": "N",
+     "text": "But his armor-bearer was terrified and refused to do it. So Saul took his own sword and fell on it."
+    }
+   ]
+  },
+  {
+   "id": "b31_05",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When his armor-bearer saw that Saul was dead, he too fell on his own sword and died with him."
+    }
+   ]
+  },
+  {
+   "id": "b31_06",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Saul, his three sons, his armor-bearer, and all his men died together that same day."
+    }
+   ]
+  },
+  {
+   "id": "b31_07",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the Israelites along the valley and those on the other side of the Jordan saw that the army of Israel had fled and that Saul and his sons had died, they abandoned their cities and ran away. So the Philistines came and occupied their cities."
+    }
+   ]
+  },
+  {
+   "id": "b31_08",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The next day, when the Philistines came to strip the dead, they found Saul and his three sons fallen on Mount Gilboa."
+    }
+   ]
+  },
+  {
+   "id": "b31_09",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They cut off Saul’s head, stripped off his armor, and sent messengers throughout the land of the Philistines to proclaim the news in the temples of their idols and among their people."
+    }
+   ]
+  },
+  {
+   "id": "b31_10",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They put his armor in the temple of the Ashtoreths and hung his body on the wall of Beth-shan."
+    }
+   ]
+  },
+  {
+   "id": "b31_11",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the people of Jabesh-gilead heard what the Philistines had done to Saul,"
+    }
+   ]
+  },
+  {
+   "id": "b31_12",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "all their men of valor set out, journeyed all night, and retrieved the bodies of Saul and his sons from the wall of Beth-shan. When they arrived at Jabesh, they burned the bodies there."
+    }
+   ]
+  },
+  {
+   "id": "b31_13",
+   "ref": {
+    "book": "1SA",
+    "ch": 31,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then they took their bones and buried them under the tamarisk tree in Jabesh, and they fasted seven days."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-EGYPTIAN-SLAVE",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {EGYPTIAN}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "verses": "29:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PHIL}, stream together in long columns from several directions onto a wide green coastal plain, where rows of plain, pale cloth tents already stand. {NOANIMALS}. Very wide view."
+  },
+  {
+   "id": "A01b",
+   "verses": "29:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SMEN}, camp in the open round a clear spring that comes out at the foot of a bare grey ridge above a broad green valley, some kneeling to drink from their hands. No tents. Medium wide view."
+  },
+  {
+   "id": "A02a",
+   "verses": "29:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Long, ordered ranks of {PHIL}, march past from left to right across a dry plain, seen from the side, spears upright. {NOANIMALS}. Wide view."
+  },
+  {
+   "id": "A02b",
+   "verses": "29:2",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ACHISH"
+   ],
+   "prompt": "At the very end of a long marching column walk {ACHISH}, on the left, and beside him on the right {DAVID_C}, and behind these two come a few of {DMEN}, seen from the front. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "A03a",
+   "verses": "29:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three {LORDS}, stand close together and look with suspicion toward the right, outside the frame; one of them points that way with a stiff arm. {THREE}. {PCAMPBG}. Medium view."
+  },
+  {
+   "id": "A03b",
+   "verses": "29:3",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "{ACHISH}, stands with both hands spread in good-humoured assurance, defending someone, before two {LORDS}, who listen with folded arms. {THREE}. {PCAMPBG}. Medium view."
+  },
+  {
+   "id": "A03c",
+   "verses": "29:3",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view, head and shoulders, of {DAVID_C}, standing and waiting with a still, guarded face. {ONE}. {PCAMPBG}. {NOHALO}."
+  },
+  {
+   "id": "A04a",
+   "verses": "29:4",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "Four {LORDS}, crowd angrily round {ACHISH}, one jabbing a finger at the ground in front of him; Achish leans back with raised hands. Exactly five people in the picture. {PCAMPBG}. Medium view."
+  },
+  {
+   "id": "A04b",
+   "verses": "29:4",
+   "tag": "D",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Painted as a dark fear, in dim bluish light with the edges of the picture lost in shadow: in the middle of a marching army {DAVID_C}, seen from the front, has stopped and turned round against the stream, his hand on the sheathed sword at his belt, and behind him {DMEN}, turn with him, while {PHIL}, in front look back in alarm. {NODEAD}. No drawn swords. Medium wide view."
+  },
+  {
+   "id": "A04c",
+   "verses": "29:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view, head and shoulders, of one of the {LORDS}, his heavy face dark with anger, speaking through tight lips. {ONE}. {PCAMPBG}."
+  },
+  {
+   "id": "A04d",
+   "verses": "29:4",
+   "tag": "T",
+   "refs": [
+    "SAUL",
+    "DAVID_C"
+   ],
+   "prompt": "{MEMORY}. {SAUL}, seated on a plain wooden chair, holds out his hand to {DAVID_C}, who kneels before him with bowed head, reconciled. {TWO}. {NOWEAPON}. Medium view."
+  },
+  {
+   "id": "A05a",
+   "verses": "29:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. {WOMEN}, dance in a long line out of a village gate of field stone, some striking small round hand drums, singing for joy. Medium wide view."
+  },
+  {
+   "id": "A05b",
+   "verses": "29:5",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Two {LORDS}, look at each other grimly, one of them holding up his two hands with the palms toward himself as if weighing one against the other. {TWO}. {PCAMPBG}. Medium close view."
+  },
+  {
+   "id": "A06a",
+   "verses": "29:6",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ACHISH"
+   ],
+   "prompt": "In front of a pale cloth tent {ACHISH}, on the left, faces {DAVID_C}, on the right, and lifts his right hand to swear an oath; David listens with a slightly bowed head. {TWO}. {PCAMPBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A06b",
+   "verses": "29:6",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "Close view, head and shoulders, of {ACHISH}, speaking with real regret, his heavy eyelids lowered. {ONE}. {PCAMPBG}."
+  },
+  {
+   "id": "A06c",
+   "verses": "29:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Five {LORDS}, stand in a row with folded arms and hard, closed faces, looking straight at us. Exactly five people in the picture. {PCAMPBG}. Medium view."
+  },
+  {
+   "id": "A06d",
+   "verses": "29:6",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{MEMORY}. {DAVID_C}, and a few of {DMEN}, stand in a row before the gateway of a mud-brick wall and lay plundered bundles down on the ground as a gift, heads bowed. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "A07a",
+   "verses": "29:7",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ACHISH"
+   ],
+   "prompt": "{ACHISH}, on the left, lays his left hand on the shoulder of {DAVID_C}, on the right, and points with his right arm away toward the far southern hills. {TWO}. {DESERTBG}. Medium view."
+  },
+  {
+   "id": "A07b",
+   "verses": "29:7",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "Close view, head and shoulders, of {ACHISH}, speaking gently, one hand raised in a sign of peace. {ONE}. {PCAMPBG}."
+  },
+  {
+   "id": "A08a",
+   "verses": "29:8",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ACHISH"
+   ],
+   "prompt": "{DAVID_C}, on the right, protests with both open hands held out before {ACHISH}, who stands on the left with lowered eyes. {TWO}. {PCAMPBG}. Medium view."
+  },
+  {
+   "id": "A08b",
+   "verses": "29:8",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view, head and shoulders, of {DAVID_C}, asking earnestly, with knitted brows, but his eyes watchful. {ONE}. {PCAMPBG}. {NOHALO}."
+  },
+  {
+   "id": "A08c",
+   "verses": "29:8",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A few of {DMEN}, stand behind their leader, who is not seen, and exchange quick, uneasy glances; one lays his hand on the arm of another. {PCAMPBG}. Medium view."
+  },
+  {
+   "id": "A09a",
+   "verses": "29:9",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "Medium close view of {ACHISH}, one hand laid flat on his breast, speaking warmly and sadly. {ONE}. {PCAMPBG}."
+  },
+  {
+   "id": "A09b",
+   "verses": "29:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two {LORDS}, stand at the opening of a pale tent; one slashes his flat hand sideways through the air in refusal. {TWO}. {PCAMPBG}. Medium view."
+  },
+  {
+   "id": "A10a",
+   "verses": "29:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ACHISH"
+   ],
+   "prompt": "At night by a low campfire {ACHISH}, on the left, speaks quietly to {DAVID_C}, on the right, and points toward the dark eastern horizon. {TWO}. {NIGHTBG}. Medium view."
+  },
+  {
+   "id": "A10b",
+   "verses": "29:10",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{DMEN}, sleep on the ground wrapped in their cloaks round the last red embers of a fire under a clear night sky. {OPENBG}. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "A11a",
+   "verses": "29:11",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "First grey light: {DAVID_C}, walks at the head of a long band of {DMEN}, away from a camp of pale tents, southward from right to left across a dry plain. Wide view."
+  },
+  {
+   "id": "A11b",
+   "verses": "29:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, a great host of {PHIL}, climbs a pass between green hills toward a broad valley and a long, dark, bare ridge beyond it, under a heavy morning sky. {NOANIMALS}. Very wide view."
+  },
+  {
+   "id": "B01a",
+   "verses": "30:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, and behind him a few of {DMEN}, tired and dusty from a long march, have stopped short on a low rise and stare toward the left, where a thin grey column of smoke stands over the dry grassland far away. Medium wide view."
+  },
+  {
+   "id": "B01b",
+   "verses": "30:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{ZIKLAG}. {EMPTY}. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B01c",
+   "verses": "30:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. {AMALEK}, some on foot with burning torches and some riding tan one-humped camels, rush by night into a small town of low mud-brick houses, a first straw roof already burning. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B02a",
+   "verses": "30:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{CAPTIVES}, are led away in a long line across a dry plain at dawn, walking between {AMALEK}, who ride on tan one-humped camels on both sides; mothers hold their children close. {NODEAD}. No ropes, no chains. Wide view from the side."
+  },
+  {
+   "id": "B02b",
+   "verses": "30:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of an Israelite mother of about thirty-five in a brown wool dress and cream linen head scarf, walking with her little son pressed against her side, looking back over her shoulder. Exactly two people in the picture. {DESERTBG}."
+  },
+  {
+   "id": "B03a",
+   "verses": "30:3",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, stands alone and motionless in the middle of {ZIKLAG}, his arms hanging. {ONE}. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B03b",
+   "verses": "30:3",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Close view: the big, dusty hands of a man hold one small, scorched child's sandal, grey ash on the ground below. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "B03c",
+   "verses": "30:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Among blackened, roofless mud-brick walls {DMEN}, search in the ashes with bare hands, call out, lift a fallen beam. {NODEAD}. No women, no children. Medium wide view."
+  },
+  {
+   "id": "B04a",
+   "verses": "30:4",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, kneels in the ash with his face in his hands, and round him kneel and sit {DMEN}, weeping aloud, some with their foreheads on the ground. {RUINBG}. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "B04b",
+   "verses": "30:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One of David's men, a big, bearded, weather-beaten Israelite of about forty in a torn grey wool tunic, sits exhausted against a blackened wall with his head back and his eyes closed, all strength gone, his open hands lying in the ash. {ONE}. Medium view."
+  },
+  {
+   "id": "B05a",
+   "verses": "30:5",
+   "tag": "T",
+   "refs": [
+    "ABIGAIL"
+   ],
+   "prompt": "{ABIGAIL}, on the right, and {AHINOAM}, on the left, walk side by side as captives over a dry plain, holding each other's hand, weary but upright; the legs of tan camels are seen behind them. Exactly two women in the picture. No ropes, no chains. Medium view."
+  },
+  {
+   "id": "B05b",
+   "verses": "30:5",
+   "tag": "T",
+   "refs": [
+    "ABIGAIL"
+   ],
+   "prompt": "Close view, head and shoulders, of {ABIGAIL}, looking back over her shoulder toward home, sorrowful but unbroken. {ONE}. {DESERTBG}. {NOHALO}."
+  },
+  {
+   "id": "B06a",
+   "verses": "30:6",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, stands alone in the middle with his arms hanging, and in a wide circle round him stand {DMEN}, with bitter, angry faces, several with a stone in the hand. {RUINBG}. {NODEAD}. No stone is thrown. Medium wide view."
+  },
+  {
+   "id": "B06b",
+   "verses": "30:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a man's brown fist closed round a rough stone at his side, his knuckles pale, a sleeve of grey wool above it, black ash behind. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "B06c",
+   "verses": "30:6",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "At dusk {DAVID_C}, kneels alone on a low rise outside the burned town, seen from the side, his face lifted to the wide sky and his open hands resting on his knees, sorrow and new strength in his face. {ONE}. {NOHALO}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "B07a",
+   "verses": "30:7",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ABIATHAR"
+   ],
+   "prompt": "{ABIATHAR}, comes from the right carrying on both forearms a folded garment of plain white linen with long linen ties, an ephod, and holds it out to {DAVID_C}, who stands on the left. {TWO}. {RUINBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B07b",
+   "verses": "30:7",
+   "tag": "T",
+   "refs": [
+    "ABIATHAR"
+   ],
+   "prompt": "Close view from the chest up of {ABIATHAR}, looking gravely down at a folded garment of plain white linen that lies on his forearms. {ONE}. {RUINBG}. {NOHALO}."
+  },
+  {
+   "id": "B08a",
+   "verses": "30:8",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ABIATHAR"
+   ],
+   "prompt": "{DAVID_C}, kneels on the left with bowed head and open hands, asking; on the right stands {ABIATHAR}, wearing a plain white linen ephod over his robe, his eyes closed in prayer. {TWO}. {OPENBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B08b",
+   "verses": "30:8",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view, head and shoulders, of {DAVID_C}, his face lifted, soft golden-white light falling on it from the left, outside the frame, hope and resolve in his eyes. {FORMLESS}. {ONE}. {NOHALO}. Behind him there is only a dark evening sky."
+  },
+  {
+   "id": "B08c",
+   "verses": "30:8",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, has risen and points with a stretched arm toward the south, and {DMEN}, pick up their spears from the ground and gather round him. {RUINBG}. Medium wide view."
+  },
+  {
+   "id": "B09a",
+   "verses": "30:9",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, strides at the head of a very long column of {DMEN}, across dry, stony, yellow open country, seen from the side. {OPENBG}. Wide view."
+  },
+  {
+   "id": "B09b",
+   "verses": "30:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{BESOR}, in hard midday light. {EMPTY}. Wide view."
+  },
+  {
+   "id": "B10a",
+   "verses": "30:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{DMEN}, have sunk down exhausted on the sandy bank of a wide, shallow stream, some lying on their backs, some drinking from their hands, their packs beside them. {OPENBG}. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "B10b",
+   "verses": "30:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, wades knee-deep through a wide, shallow stream at the head of a long line of {DMEN}, seen from the side; on the bank behind them others stay sitting. {OPENBG}. Wide view."
+  },
+  {
+   "id": "B11a",
+   "verses": "30:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three of {DMEN}, have found a man lying in the dry grass of an open field and bend over him: a gaunt young Egyptian with short black hair in a dirty tan tunic, alive, his eyes half open. Exactly four people in the picture. {DESERTBG}. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "B11b",
+   "verses": "30:11",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "EGYPTIAN"
+   ],
+   "prompt": "{DAVID_C}, kneels on the right and holds a clay bowl of water to the lips of {EGYPTIAN}, who sits propped against a rock on the left. {TWO}. {DESERTBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B12a",
+   "verses": "30:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two brown hands hold out a flat piece of pressed fig cake and exactly two clusters of dark raisins on a plain cloth. {HANDS}: exactly two hands. {DESERTBG}."
+  },
+  {
+   "id": "B12b",
+   "verses": "30:12",
+   "tag": "T",
+   "refs": [
+    "EGYPTIAN"
+   ],
+   "prompt": "{EGYPTIAN}, sits on the ground and eats a piece of fig cake, strength coming back into his eyes. {ONE}. {DESERTBG}. Medium close view."
+  },
+  {
+   "id": "B13a",
+   "verses": "30:13",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "EGYPTIAN"
+   ],
+   "prompt": "{DAVID_C}, crouches on the right and questions {EGYPTIAN}, who sits on the ground on the left and answers, one hand on his own chest. {TWO}. {DESERTBG}. Medium view."
+  },
+  {
+   "id": "B13b",
+   "verses": "30:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. A desert raider in a black-and-ochre striped wool cloak rides away on a tan one-humped camel without looking back, and behind him a thin young man in a tan tunic lies on the ground and stretches out one hand after him. {TWO}. {OPENBG}. {NOBLOOD}. Wide view."
+  },
+  {
+   "id": "B13c",
+   "verses": "30:13",
+   "tag": "T",
+   "refs": [
+    "EGYPTIAN"
+   ],
+   "prompt": "{MEMORY}. {EGYPTIAN}, stumbles sick and feverish along behind a tan one-humped camel, holding his head with one hand; on the camel rides a raider in a black-and-ochre striped wool cloak, seen from behind. {TWO}. Exactly one camel. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "B14a",
+   "verses": "30:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. {AMALEK}, riding tan one-humped camels, sweep over the dry hills of the south at dusk, driving stolen sheep and goats before them, a far village burning small on the horizon. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B14b",
+   "verses": "30:14",
+   "tag": "T",
+   "refs": [
+    "EGYPTIAN"
+   ],
+   "prompt": "Close view, head and shoulders, of {EGYPTIAN}, telling what he has seen, ashamed, his eyes lowered. {ONE}. {DESERTBG}."
+  },
+  {
+   "id": "B15a",
+   "verses": "30:15",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "EGYPTIAN"
+   ],
+   "prompt": "{EGYPTIAN}, on the left, has risen to his knees and pleads with clasped hands; {DAVID_C}, stands on the right with his right hand raised to swear an oath. {TWO}. {DESERTBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B15b",
+   "verses": "30:15",
+   "tag": "T",
+   "refs": [
+    "EGYPTIAN"
+   ],
+   "prompt": "Close view of {EGYPTIAN}, pleading, fear in his large dark eyes, his clasped hands under his chin. {ONE}. {DESERTBG}."
+  },
+  {
+   "id": "B15c",
+   "verses": "30:15",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "EGYPTIAN"
+   ],
+   "prompt": "{EGYPTIAN}, on the left, points ahead toward the far hills, and {DAVID_C}, on the right, walks beside him with a hand on his shoulder; behind them follow {DMEN}. {DESERTBG}. Medium wide view."
+  },
+  {
+   "id": "B16a",
+   "verses": "30:16",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "EGYPTIAN"
+   ],
+   "prompt": "At sunset {EGYPTIAN}, on the left, and {DAVID_C}, on the right, lie flat on the crest of a rocky rise, seen from the side, and look down over it; the Egyptian points ahead. {TWO}. No tents. Medium view."
+  },
+  {
+   "id": "B16b",
+   "verses": "30:16",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from a height at sunset: {AMALEK}, are spread out in countless groups over a whole wide plain round small fires, eating, drinking and dancing, with herds and kneeling camels among them. {NODEAD}. No tents. Very wide view."
+  },
+  {
+   "id": "B16c",
+   "verses": "30:16",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four {AMALEK}, sit and lie round a fire beside {PLUNDER}, laughing and drinking from clay cups, one with a stolen blue shawl round his shoulders. Exactly four people in the picture. {OPENBG}. Medium view."
+  },
+  {
+   "id": "B17a",
+   "verses": "30:17",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "At twilight {DAVID_C}, runs down a dark slope toward us at the head of {DMEN}, all with round wooden shields before them and spears held upright. {NODEAD}. {OPENBG}. No enemy is seen. Medium wide view."
+  },
+  {
+   "id": "B17b",
+   "verses": "30:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the last red light {AMALEK}, spring up from their fires in panic, overturn jars and run in all directions, away from dark figures with spears on the ridge behind them. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B17c",
+   "verses": "30:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dense band of young {AMALEK}, flee at a gallop on tan one-humped camels over a yellow plain toward the evening horizon, seen from behind. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B17d",
+   "verses": "30:17",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Evening of the next day: only trampled ground, a few dropped striped cloaks, spears and overturned clay jars lie on a wide empty plain in low red light. {EMPTY}. {NODEAD}. Wide view."
+  },
+  {
+   "id": "B18a",
+   "verses": "30:18",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "ABIGAIL"
+   ],
+   "prompt": "{DAVID_C}, stands in the middle and holds his two wives in his arms: on the left {AHINOAM}, leans her head on his shoulder, on the right {ABIGAIL}, has both hands on his chest and looks up at him. {THREE}. {OPENBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B18b",
+   "verses": "30:18",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, stands beside {PLUNDER}, and lays his hand on a stack of rolled rugs, looking over all that has been won back; behind him {DMEN}, load donkeys. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "B19a",
+   "verses": "30:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A bearded Israelite warrior of about forty in a dusty brown wool tunic has dropped to his knees and presses his little daughter of about five in both arms, her arms round his neck. {TWO}. {OPENBG}. {NOWEAPON}. Medium view."
+  },
+  {
+   "id": "B19b",
+   "verses": "30:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{CAPTIVES}, and {DMEN}, meet on an open plain in the morning light and embrace: a wife her husband, a grandmother her grandson, children run into open arms. {OPENBG}. {NOWEAPON}. Medium wide view."
+  },
+  {
+   "id": "B20a",
+   "verses": "30:20",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{DMEN}, drive a great herd of sheep, goats and red-brown cattle across a dry plain from right to left, one of them walking in front with a raised arm and calling out. {OPENBG}. Wide view from the side."
+  },
+  {
+   "id": "B20b",
+   "verses": "30:20",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, walks smiling and dusty behind a great flock of sheep and goats in golden evening light, and {DMEN}, on both sides of him lift their arms toward him. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "B21a",
+   "verses": "30:21",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{DMEN}, tired but glad, get up from the sandy bank of a wide, shallow stream and come toward us with open hands to greet someone. {OPENBG}. {NOWEAPON}. Medium wide view."
+  },
+  {
+   "id": "B21b",
+   "verses": "30:21",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, on the left, clasps with both hands the hand of one tired, grey-bearded man of his band in a grey wool tunic, on the right, and greets him warmly; a few more of {DMEN}, stand behind. A shallow stream behind them. {OPENBG}. Medium view."
+  },
+  {
+   "id": "B21c",
+   "verses": "30:21",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, and a long train of {DMEN}, women, children, sheep and loaded donkeys, come down toward {BESOR}, from the far side, very small, seen over the shoulders of men who stand waiting on the near bank. Wide view."
+  },
+  {
+   "id": "B22a",
+   "verses": "30:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Five mean-faced, bearded fighting men in dusty brown and grey wool tunics stand close together before {PLUNDER}, with folded arms, blocking the way to it. Exactly five people in the picture. {OPENBG}. Medium view."
+  },
+  {
+   "id": "B22b",
+   "verses": "30:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a scowling, bearded Israelite fighting man of about thirty-five with a broken nose, in a dusty brown wool tunic, speaking with contempt and pointing with his thumb over his shoulder. {ONE}. {DESERTBG}."
+  },
+  {
+   "id": "B22c",
+   "verses": "30:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Tired men of David's band sit on the sandy bank of a shallow stream, their heads low, and hear how others speak of them; one looks at his empty hands. They are {DMEN}. {OPENBG}. {NOWEAPON}. Medium view."
+  },
+  {
+   "id": "B23a",
+   "verses": "30:23",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, stands in the middle between two groups of {DMEN}, one on the left and one on the right, with both arms spread, holding them apart and calming them. {OPENBG}. {NOWEAPON}. Medium wide view."
+  },
+  {
+   "id": "B23b",
+   "verses": "30:23",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view, head and shoulders, of {DAVID_C}, speaking firmly and kindly, his eyes lifted a little. {ONE}. {DESERTBG}. {NOHALO}."
+  },
+  {
+   "id": "B24a",
+   "verses": "30:24",
+   "tag": "I",
+   "refs": [],
+   "prompt": "By a shallow stream at evening two tired men of David's band, bearded, in grey and brown wool tunics, sit on guard among a great pile of packs, rolled cloaks and water skins. {TWO}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "B24b",
+   "verses": "30:24",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two pairs of brown, work-worn hands, coming from a brown sleeve on the left and a grey sleeve on the right, divide a round loaf of bread into two equal halves over a cloth on which two equal heaps of grain lie side by side. {HANDS}: exactly four hands."
+  },
+  {
+   "id": "B25a",
+   "verses": "30:25",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, stands on a low rock with his right hand raised and declares a rule before a large half circle of {DMEN}, who sit and stand before him, the two hundred and the four hundred mixed together. {OPENBG}. {NOWEAPON}. Wide view."
+  },
+  {
+   "id": "B25b",
+   "verses": "30:25",
+   "tag": "D",
+   "refs": [],
+   "prompt": "{ELDERSJ}, of a later time sit in a shady gateway of field stone and see to it that two heaps of goods on the ground before them are made equal; two young warriors stand by and nod. {NOWRITE}. {NOWEAPON}. Medium view."
+  },
+  {
+   "id": "B26a",
+   "verses": "30:26",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Among blackened mud-brick walls that are being built up again {DAVID_C}, on the right, lays a rolled blue cloth on the back of a grey donkey that already carries full baskets and sacks, and two messengers in brown wool tunics hold the halter on the left. {THREE}. Exactly one donkey. Medium view."
+  },
+  {
+   "id": "B26b",
+   "verses": "30:26",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three {ELDERSJ}, stand at the entrance of a small hill town and receive with open hands a full basket and a rolled rug from a dusty young messenger. Exactly four people in the picture. {TOWN}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B27a",
+   "verses": "30:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two messengers in brown wool tunics lead three loaded grey donkeys up a stony road toward {TOWN}, seen from behind. {TWO}. Exactly three donkeys. Wide view."
+  },
+  {
+   "id": "B28a",
+   "verses": "30:28",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a farmyard among olive trees an old Israelite farmer and his wife, about sixty, look with surprise and joy at a sack of grain and two sheep that a dusty young messenger has brought them. {THREE}. Exactly two sheep. Medium view."
+  },
+  {
+   "id": "B29a",
+   "verses": "30:29",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two Kenite herdsmen, lean desert men with dark beards in undyed wool cloaks and cloth head wraps, stand before a wide black goat-hair tent and receive a rolled red rug from a messenger in a brown tunic. {THREE}. Medium view."
+  },
+  {
+   "id": "B30a",
+   "verses": "30:30",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At evening families of a small village of Judah share out bundles of clothing and baskets from one loaded donkey in an open square, children holding up their hands. {TOWN}. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "B31a",
+   "verses": "30:31",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Hebron: an old town of grey field-stone houses with flat roofs among vineyards and great oaks in a green upland valley, in warm evening light; two men with a loaded donkey, very small, come up the road to it. No towers, no domes, no arches. Wide view."
+  },
+  {
+   "id": "B31b",
+   "verses": "30:31",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{MEMORY}. {DAVID_C}, and a line of {DMEN}, walk along the crest of a bare desert ridge as fugitives, small against a wide sky. Wide view."
+  },
+  {
+   "id": "C01a",
+   "verses": "31:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SMEN}, flee in disorder up the slope of {GILBOA}, away from a dense dark mass of soldiers with long spears far down in the valley. {NODEAD}. Wide view."
+  },
+  {
+   "id": "C01b",
+   "verses": "31:1",
+   "tag": "I",
+   "refs": [],
+   "prompt": "The slope of {GILBOA}, under a dark sky: dropped round wooden shields, spears and torn cloaks lie scattered in the yellow grass. {EMPTY}. {NODEAD}. Wide view."
+  },
+  {
+   "id": "C02a",
+   "verses": "31:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dense line of {PHIL}, climbs a steep, rocky slope toward us with levelled shields and upright spears. {NODEAD}. {NOANIMALS}. Medium wide view."
+  },
+  {
+   "id": "C02b",
+   "verses": "31:2",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "On a rocky slope three brothers stand shoulder to shoulder behind their round shields: in the middle {JONATHAN}; on the left {BROTH1}; on the right {BROTH2}. Their faces are firm and without fear. {THREE}. {NODEAD}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "C02c",
+   "verses": "31:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a rocky slope in failing light lie three round wooden shields side by side in the yellow grass, and beside the middle one a bow and a cloak of deep green wool with a narrow ochre-gold woven border. {EMPTY}. {NODEAD}. Medium close view."
+  },
+  {
+   "id": "C03a",
+   "verses": "31:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A row of Philistine archers, clean-shaven men with olive-brown skin, each with a plain bronze head band from which a ring of short, stiff, upright reddish-brown feathers stands up, in short dull-red kilts and brown leather corselets, kneel on a rock ledge and draw their bows, aiming to the left, outside the frame. {OPENBG}. Medium view from the side."
+  },
+  {
+   "id": "C03b",
+   "verses": "31:3",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "{SAUL}, has sunk to one knee on a steep, bare, rocky slope, his left hand pressed to his side over his robe, his face grey with pain; several arrows stick in the ground round him. {ONE}. {NOBLOOD}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "C04a",
+   "verses": "31:4",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "{SAUL}, sits on the ground against a rock on a bare mountain slope under a dark sky and speaks with a desperate face to {YARMOR}, who kneels beside him and leans close. {TWO}. {NOWEAPON}. {NOBLOOD}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "C04b",
+   "verses": "31:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view from the chest up of {YARMOR}, terrified, shaking his head and holding both empty hands up in front of him in refusal. {ONE}. {NOWEAPON}. Behind him there is only a dark, stormy sky."
+  },
+  {
+   "id": "C04c",
+   "verses": "31:4",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A simple gold circlet lies alone in the dry yellow grass of a bare mountain slope under a heavy, dark sky, a fold of a deep red wool robe at the edge of the picture. {EMPTY}. {NODEAD}. {NOWEAPON}. Close view."
+  },
+  {
+   "id": "C05a",
+   "verses": "31:5",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Two round shields, a large bronze one and a plain wooden one, lean side by side against a grey rock on a bare mountain slope at dusk. {EMPTY}. {NODEAD}. Medium view."
+  },
+  {
+   "id": "C05b",
+   "verses": "31:5",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view from the chest up of {YARMOR}, his head bowed low and both hands over his face, in failing light, a dark sky behind him. {ONE}. {NOWEAPON}. {NODEAD}."
+  },
+  {
+   "id": "C06a",
+   "verses": "31:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{GILBOA}, lies silent and dark against the last red band of evening light, a single line of far birds above it. {EMPTY}. {NODEAD}. Very wide view."
+  },
+  {
+   "id": "C07a",
+   "verses": "31:7",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a green hillside across a broad valley Israelite men and women in plain wool clothes stand close together, shade their eyes and see with horror what has happened on a far, dark ridge. {NOWEAPON}. Medium wide view."
+  },
+  {
+   "id": "C07b",
+   "verses": "31:7",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Families of Israel with bundles, children and a few loaded donkeys hurry out of the gate of a small stone hill town and down a road, looking back in fear. {NODEAD}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C07c",
+   "verses": "31:7",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{PHIL}, walk through the open gate into an empty small stone town, one pushing open a house door, a forgotten basket lying in the street. {NODEAD}. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "C08a",
+   "verses": "31:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In grey morning light {PHIL}, move over a bare mountain slope and gather up dropped shields, spears and cloaks from the grass. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "C08b",
+   "verses": "31:8",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four {PHIL}, seen from behind, have stopped on the crest of a bare slope and look down in silence at something hidden behind a big grey rock; one points. Exactly four people in the picture. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "C09a",
+   "verses": "31:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two Philistine soldiers, clean-shaven, in dull-red kilts and leather corselets with bronze head bands and short upright reddish-brown feathers, carry away on a pole between them a king's bronze scale armour, empty, hanging by its shoulders. {TWO}. {NODEAD}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "C09b",
+   "verses": "31:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A Philistine runner in a dull-red kilt and leather corselet, with a bronze head band and short upright reddish-brown feathers, runs along a road over a green coastal plain toward a far walled city of tan mud brick, one arm raised in triumph. {ONE}. Wide view."
+  },
+  {
+   "id": "C09c",
+   "verses": "31:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In an open street of tan mud-brick houses a crowd of clean-shaven Philistine townsmen and women in robes and tunics of deep red and dark blue wool cheers with raised arms at a messenger's news. {NOWRITE}. No statues. Medium wide view."
+  },
+  {
+   "id": "C10a",
+   "verses": "31:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A king's empty bronze scale armour and a large round bronze shield lie on a low stone bench inside a dim Philistine temple hall with whitewashed mud-brick walls and two smooth wooden columns, lit by one clay lamp. {EMPTY}. No statue, no idol and no picture is to be seen. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C10b",
+   "verses": "31:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SHAN}, seen from the dark valley below at dusk, dark birds circling slowly above the wall. {EMPTY}. {NODEAD}. Nothing hangs on the wall. Very wide view."
+  },
+  {
+   "id": "C11a",
+   "verses": "31:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the square of a stone hill town at evening the people of Jabesh-gilead, bearded men and women with linen head scarves in plain wool clothes, hear the words of a breathless messenger; some cover their faces, an old man tears the neckline of his robe. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "C11b",
+   "verses": "31:11",
+   "tag": "D",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "{MEMORY}. {SAUL}, younger in the memory, strong and upright, sword sheathed, stands before the people of a freed stone town, who stretch out thankful hands to him. {NODEAD}. Medium wide view."
+  },
+  {
+   "id": "C12a",
+   "verses": "31:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{VALOR}, march fast in single file by night along a mountain path under a clear starry sky, wrapped in dark cloaks, without torches. Wide view."
+  },
+  {
+   "id": "C12b",
+   "verses": "31:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Deep night at the foot of a high, dark city wall of mud brick on big stones: {VALOR}, bend low in the shadow, and four of them lift a bier on which one still shape lies, completely covered from head to foot with a plain dark wool cloth, so that no face, no hand and no skin are seen. Nothing hangs on the wall. {NOBLOOD}. Medium wide view."
+  },
+  {
+   "id": "C12c",
+   "verses": "31:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Before dawn {VALOR}, wade through a calm, shallow river carrying {BIERS}, on their shoulders. Exactly four biers, one behind the other. Wide view from the side."
+  },
+  {
+   "id": "C12d",
+   "verses": "31:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind, the people of Jabesh stand in silence at daybreak on a hill before a great, high fire of wood whose light falls on their bowed heads; nothing but wood is seen in the fire. {NODEAD}. {OPENBG}. Wide view."
+  },
+  {
+   "id": "C13a",
+   "verses": "31:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Under {TAMARISK}, four {VALOR}, kneel and lay large flat stones over a freshly closed grave. Exactly four people in the picture. No bones are seen. {OPENBG}. Medium view."
+  },
+  {
+   "id": "C13b",
+   "verses": "31:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The people of Jabesh, men and women in plain dark wool clothes, sit on the bare ground with bowed heads, silent and fasting, empty bowls turned upside down beside them. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "C13c",
+   "verses": "31:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{TAMARISK}, stands alone on a low hill against a quiet evening sky, a low heap of flat stones at its foot. {EMPTY}. Wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The columns walk slowly on toward the tents in the directions they already face. All figures stay small. The air stays clear: no dust clouds, no mist. The hills, the ground and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. Two men drink from their cupped hands; the others sit still and look out over the valley. The water stays calm and flat. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ranks march slowly on from left to right in step, all spears upright. The feather crowns keep their shape. The air stays clear: no dust clouds, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men and the band behind them walk slowly toward us, staying the same size in the picture. David looks at the ground. The dark-blue mantle hangs still and does not blow or open like a cape. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man keeps pointing to the right and speaks sharply; the other two narrow their eyes. His lips barely part: his mouth never opens wide and no teeth show. Exactly three people from beginning to end. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks calmly and turns his open hands a little; the two others do not move. His lips barely part: his mouth never opens wide and no teeth show. Exactly three people from beginning to end. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03c",
+   "from": "A03c",
+   "duration": 6,
+   "prompt": "Animate this painting. He waits without moving; only his eyes shift once to the left and back. His mouth stays shut. His eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angry man keeps jabbing his finger at the ground; the king shakes his head slowly with raised hands. Mouths never open wide. Exactly five people from beginning to end. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04b",
+   "from": "A04b",
+   "duration": 6,
+   "prompt": "Animate this painting. David stands turned against the stream and does not move; the men behind him slowly raise their heads. No sword is drawn and nobody strikes. The dark-blue mantle hangs still and does not blow or open like a cape. The dim light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04c",
+   "from": "A04c",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with tight lips and cuts the air once with his flat hand. His lips barely part: his mouth never opens wide and no teeth show. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04d",
+   "from": "A04d",
+   "duration": 6,
+   "prompt": "Animate this painting. The seated king holds out his hand and the kneeling man bows lower. Both mouths stay shut. Exactly two people from beginning to end. The amber light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The women dance slowly on in a line and strike their hand drums lightly. Mouths never open wide. The number of women stays the same. The amber light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05b",
+   "from": "A05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man lowers one hand and raises the other a little, as if weighing them; his neighbour nods. Both mouths stay shut. Exactly two people from beginning to end. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds up his hand and speaks solemnly; David listens and does not move. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly and shakes his head a little with regret. His lips barely part: his mouth never opens wide and no teeth show. The row of feathers keeps its shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06c",
+   "from": "A06c",
+   "duration": 6,
+   "prompt": "Animate this painting. The five men stand like a wall with folded arms; one slowly shakes his head. All mouths stay shut. Exactly five people from beginning to end. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06d",
+   "from": "A06d",
+   "duration": 6,
+   "prompt": "Animate this painting. The men set the bundles down and straighten up slowly. The amber light stays the same. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king keeps his hand on David's shoulder and his arm pointing away; David looks where he points. Both mouths stay shut. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07b",
+   "from": "A07b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks gently and lowers his raised hand. His lips barely part: his mouth never opens wide and no teeth show. The row of feathers keeps its shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. David speaks urgently and moves his open hands a little; the king looks down and shakes his head. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08b",
+   "from": "A08b",
+   "duration": 6,
+   "prompt": "Animate this painting. He asks a question, then waits, his eyes watchful. His lips barely part: his mouth never opens wide and no teeth show. His eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08c",
+   "from": "A08c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men glance at one another; one slowly shakes his head. All mouths stay shut. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks warmly with his hand on his breast and sighs. His lips barely part: his mouth never opens wide and no teeth show. The row of feathers keeps its shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09b",
+   "from": "A09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man holds his flat hand out in refusal and shakes his head once. Both mouths stay shut. Exactly two people from beginning to end. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king points to the horizon and speaks quietly; David nods once. The fire burns low and steady. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10b",
+   "from": "A10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The sleeping men breathe quietly; one turns his head a little. The embers glow faintly and light no flame. Every star stays exactly where it is. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The band walks slowly on from right to left in the direction it already faces, all keeping their size. The air stays clear: no dust clouds, no mist. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11b",
+   "from": "A11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The great host walks slowly away toward the dark ridge, seen from behind. The air stays clear: no dust clouds, no mist. The hills, the ground and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand still and stare; David slowly takes one step forward. The far smoke stays thin and small. The dark-blue mantle hangs still and does not blow or open like a cape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01b",
+   "from": "B01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The thin smoke rises a very little. Everything else lies still: the walls, the ash and the beams stay as they are. No flames appear. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01c",
+   "from": "B01c",
+   "duration": 6,
+   "prompt": "Animate this painting. The raiders move on toward the houses with their torches held up; the one roof burns steadily. The fire does not grow. Nobody is struck. The number of camels stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The long line walks slowly on in the direction it already faces, the riders beside it. The mothers keep their arms round the children. All figures keep their size. The air stays clear: no dust clouds, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02b",
+   "from": "B02b",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks slowly on, looks back once more and draws the boy closer. Both faces stay grave, lips closed. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still among the walls, then slowly lets his head sink. The thin smoke rises a very little. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03b",
+   "from": "B03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands close slowly round the little sandal. It keeps its shape and size. Exactly two hands. Nothing falls. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03c",
+   "from": "B03c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men search slowly among the ashes; two lift the end of a charred beam together. The number of men stays the same. No flames appear. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men weep, their shoulders shaking; David keeps his face in his hands. Nobody stands up and nobody smiles. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04b",
+   "from": "B04b",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits without moving and breathes heavily. His eyes stay closed. His face stays as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two women walk slowly toward us hand in hand, staying the same size in the picture. Their faces stay grave and their lips closed. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05b",
+   "from": "B05b",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks back, then slowly turns her eyes forward and lifts her chin. Her mouth stays shut and her face stays dry. Her head scarf stays in place. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The angry men stand in their circle and stare at him; one weighs the stone in his hand. No arm is raised and no stone is thrown. David stands still. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06b",
+   "from": "B06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The fist slowly tightens round the stone and stays at his side. Exactly one hand. The stone keeps its size. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06c",
+   "from": "B06c",
+   "duration": 6,
+   "prompt": "Animate this painting. He draws a deep breath and slowly straightens his back, his face lifted. His mouth stays shut and his face stays dry. The sky and its light stay exactly as they are. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The priest comes one slow step nearer and holds out the folded white garment on his forearms; it stays in his arms. David bows his head. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07b",
+   "from": "B07b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks down at the white linen and slowly bows his head. His mouth stays shut. The garment stays folded on his arms. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. David prays with quiet words, his head bowed; the priest stands still with closed eyes. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08b",
+   "from": "B08b",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens, and his face grows firm; he nods once. His mouth stays shut. The light stays exactly as it is painted: no rays, no shape. His eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08c",
+   "from": "B08c",
+   "duration": 6,
+   "prompt": "Animate this painting. David holds his arm stretched toward the south; the men lift their spears and turn that way. All spears stay upright. The dark-blue mantle hangs still and does not blow or open like a cape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The long column marches quickly on in the direction it already faces, all keeping their size. The air stays clear: no dust clouds, no mist. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09b",
+   "from": "B09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The shallow water glitters a little and stays calm and flat: no waves, no foam. Nothing else moves. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The tired men sit and lie on the bank and breathe heavily; one drinks from his hand. Nobody stands up. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men wade slowly on through the shallow water in the direction they already face. Small ripples only: no waves, no foam. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. One of the men kneels and lays a hand on the lying man's shoulder; the lying man slowly turns his head. Exactly four people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11b",
+   "from": "B11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The Egyptian drinks slowly from the bowl that David holds steady. No water spills. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hold the food still and move it forward a very little. The piece of fig cake and the two clusters stay the same. Exactly two hands. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12b",
+   "from": "B12b",
+   "duration": 6,
+   "prompt": "Animate this painting. He chews slowly and lifts his head, his eyes growing clearer. The piece of cake stays in his hand. His eyes stay natural dark brown. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The Egyptian answers in a low voice with his hand on his chest; David listens closely. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13b",
+   "from": "B13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The rider moves slowly away on the camel and does not look back; the man on the ground slowly lets his hand sink. Exactly one camel. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13c",
+   "from": "B13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The sick man slows and sinks to his knees; the rider goes slowly on and does not look back. Exactly two people from beginning to end. Exactly one camel. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The riders move on in the direction they already face behind the flock. The far fire stays small. The air stays clear: no dust clouds, no mist. The number of camels stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14b",
+   "from": "B14b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly with lowered eyes, then looks up for a moment. His lips barely part: his mouth never opens wide and no teeth show. His eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling man pleads with clasped hands; David holds his hand raised and nods gravely. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15b",
+   "from": "B15b",
+   "duration": 6,
+   "prompt": "Animate this painting. He pleads with quiet, urgent words, his clasped hands trembling a little. His lips barely part: his mouth never opens wide and no teeth show. His face stays dry. His eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15c",
+   "from": "B15c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men walk slowly toward us, the Egyptian pointing the way; the men behind follow. All keep about the same size. The dark-blue mantle hangs still and does not blow or open like a cape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16a",
+   "from": "B16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The Egyptian points ahead; David raises his head a very little and looks. Both stay lying flat. Both mouths stay shut. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16b",
+   "from": "B16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The small groups move a little round their fires; some dance slowly. All figures stay small. The fires stay small and steady. No clouds of smoke. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16c",
+   "from": "B16c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men drink and nod to one another; one raises his cup. Mouths never open wide. Exactly four people from beginning to end. The fire stays low. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men run forward together, spears upright, staying about the same size in the picture. Nobody falls and nobody strikes. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17b",
+   "from": "B17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The raiders run away to the left and right; the dark figures on the ridge stand still. Nobody is struck and nobody falls. The fires stay small. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17c",
+   "from": "B17c",
+   "duration": 6,
+   "prompt": "Animate this painting. The camels gallop away toward the horizon, seen from behind the whole time. The air stays clear: no dust clouds, no mist. The number of camels stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17d",
+   "from": "B17d",
+   "duration": 6,
+   "prompt": "Animate this painting. A corner of one cloak lifts a very little in the wind. Nothing else moves. The light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. David draws both women closer; they lean against him and close their eyes. All mouths stay shut. Exactly three people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18b",
+   "from": "B18b",
+   "duration": 6,
+   "prompt": "Animate this painting. David slowly runs his hand over the rolled rug and looks round; the men behind him tie a load. The heaps stay as they are. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The father holds the child tightly and rocks her a little; she keeps her arms round his neck. Both faces stay hidden against each other. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19b",
+   "from": "B19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The families hold each other close and sway gently. Faces stay glad with closed lips. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The herd walks slowly on from right to left; the man in front keeps his arm raised and calls. His lips barely part: his mouth never opens wide and no teeth show. The air stays clear: no dust clouds, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20b",
+   "from": "B20b",
+   "duration": 6,
+   "prompt": "Animate this painting. David walks slowly on behind the flock; the men beside him keep their arms raised toward him. Lips stay closed. The dark-blue mantle hangs still and does not blow or open like a cape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men come a few slow steps nearer with open hands, staying about the same size. Lips stay closed. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21b",
+   "from": "B21b",
+   "duration": 6,
+   "prompt": "Animate this painting. David holds the man's hand in both of his and nods warmly. Lips stay closed. The number of men stays the same. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21c",
+   "from": "B21c",
+   "duration": 6,
+   "prompt": "Animate this painting. The long train comes slowly nearer in the distance, all figures staying small; the men in front stand and look, seen from behind. The water stays calm. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The five men stand with folded arms and shake their heads. All mouths stay shut and nobody smiles. Exactly five people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22b",
+   "from": "B22b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with contempt and jerks his thumb once. His lips barely part: his mouth never opens wide and no teeth show. He does not smile. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22c",
+   "from": "B22c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men sit with lowered heads; one slowly closes his empty hands. Nobody speaks. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. David keeps his arms spread and speaks calmly to both sides; the men listen. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue mantle hangs still and does not blow or open like a cape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23b",
+   "from": "B23b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks firmly and kindly. His lips barely part: his mouth never opens wide and no teeth show. His eyes stay natural and do not glow. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24a",
+   "from": "B24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men sit still among the packs and look out over the plain. Nothing in the pile moves. Exactly two people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24b",
+   "from": "B24b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands draw the two halves of the loaf slowly apart and hold them still. The two heaps of grain stay equal and do not move. Exactly four hands. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. David speaks solemnly with his hand raised; the men listen and nod. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue mantle hangs still and does not blow or open like a cape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25b",
+   "from": "B25b",
+   "duration": 6,
+   "prompt": "Animate this painting. One old man moves his open hand from one heap to the other; the two young men nod. The two heaps stay equal. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B26a",
+   "from": "B26a",
+   "duration": 6,
+   "prompt": "Animate this painting. David lays the rolled cloth on the donkey's load and pats it; the two messengers hold the halter. The donkey stands still. Exactly three people from beginning to end. The dark-blue mantle hangs still and does not blow or open like a cape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B26b",
+   "from": "B26b",
+   "duration": 6,
+   "prompt": "Animate this painting. The messenger holds out the basket and the first old man lays his hands on it and nods. Exactly four people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27a",
+   "from": "B27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men and the three donkeys walk slowly up the road, seen from behind. The air stays clear: no dust clouds, no mist. The hills, the ground and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B28a",
+   "from": "B28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old wife lays her hand on her heart; the farmer bends and touches the sack. The two sheep stand still. Exactly three people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B29a",
+   "from": "B29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The messenger lays the rolled rug over the arms of one herdsman, who holds it from then on; the other bows his head. Exactly three people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B30a",
+   "from": "B30a",
+   "duration": 6,
+   "prompt": "Animate this painting. A woman hands a folded cloth to a child, who holds it; the others wait. The number of people stays the same. The donkey stands still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31a",
+   "from": "B31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two small figures and the donkey walk slowly up the road. Everything else stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31b",
+   "from": "B31b",
+   "duration": 6,
+   "prompt": "Animate this painting. The line walks slowly along the crest in the direction it already faces. All figures stay small. The amber light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01a",
+   "from": "C01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men run and stumble up the slope away from us; the dark mass in the valley stays far off. Nobody falls and nobody is struck. The number of men stays about the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01b",
+   "from": "C01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dry grass trembles a little and a corner of a cloak lifts. Nothing else moves. The light does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02a",
+   "from": "C02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The line climbs slowly toward us behind its shields, spears upright. The feather crowns keep their shape. The number of men stays the same. The air stays clear: no dust clouds, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02b",
+   "from": "C02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three brothers draw closer together behind their shields and look straight ahead. All mouths stay shut. Exactly three people from beginning to end. No one attacks them. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02c",
+   "from": "C02c",
+   "duration": 6,
+   "prompt": "Animate this painting. The dry grass moves a little round the shields. The three shields, the bow and the green cloak lie perfectly still. The light does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03a",
+   "from": "C03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The archers hold their bows drawn and aim to the left. No arrow flies during the clip. The feather crowns keep their shape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03b",
+   "from": "C03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes heavily on one knee and presses his hand to his side; he slowly lifts his head. No arrow flies. No blood is seen. His robe hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04a",
+   "from": "C04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks a few hard, urgent words; the young man listens in dismay. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end. Hands stay empty. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04b",
+   "from": "C04b",
+   "duration": 6,
+   "prompt": "Animate this painting. He shakes his head slowly, his empty hands raised in refusal. His mouth stays shut and his face stays dry. Exactly two hands. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04c",
+   "from": "C04c",
+   "duration": 6,
+   "prompt": "Animate this painting. The dry grass trembles round the gold circlet, which lies perfectly still. The light does not change and the circlet does not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05a",
+   "from": "C05a",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but a few blades of dry grass. The two shields stay exactly as they are. The light does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05b",
+   "from": "C05b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stays with his face hidden in his hands; his shoulders rise and fall. He does not lift his head. The light does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06a",
+   "from": "C06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far birds drift very slowly. The mountain and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07a",
+   "from": "C07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stare across the valley; a woman slowly puts her hand over her mouth. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07b",
+   "from": "C07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The families hurry down the road in the direction they already face, all keeping their size. The air stays clear: no dust clouds, no mist. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07c",
+   "from": "C07c",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers walk slowly on into the empty street; one pushes a door open. The feather crowns keep their shape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08a",
+   "from": "C08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soldiers bend and pick up shields and spears from the grass. The feather crowns keep their shape. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08b",
+   "from": "C08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men stand and look down behind the rock; one keeps pointing. We see only their backs. Exactly four people from beginning to end. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09a",
+   "from": "C09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men walk slowly on with the pole between them; the empty scale armour sways a very little. Exactly two people from beginning to end. The feather crowns keep their shape. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09b",
+   "from": "C09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The runner runs lightly on in the direction he already faces, staying the same size in the picture. The air stays clear: no dust clouds, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09c",
+   "from": "C09c",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd rejoices and lifts its arms. Mouths never open wide. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C10a",
+   "from": "C10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The small lamp flame stays small and steady. The armour and the shield lie perfectly still. Nothing glows. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C10b",
+   "from": "C10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The far birds circle very slowly above the wall. The city and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11a",
+   "from": "C11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people listen in horror; one woman covers her face and the old man bows his head. Nobody smiles. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11b",
+   "from": "C11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people hold out their thankful hands; the king stands still and looks at them. The amber light stays the same. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12a",
+   "from": "C12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men walk quickly on in single file in the direction they already face. Every star stays exactly where it is. All figures keep their size. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12b",
+   "from": "C12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men lift the covered bier slowly to their shoulders and hold it level. The shape stays completely covered and still. The number of men stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12c",
+   "from": "C12c",
+   "duration": 6,
+   "prompt": "Animate this painting. The men wade slowly on through the calm water, keeping the biers level. The shapes stay completely covered and still. Small ripples only: no waves, no foam. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12d",
+   "from": "C12d",
+   "duration": 6,
+   "prompt": "Animate this painting. The fire burns steadily at the same height; the people stand with bowed heads, seen from behind. No sparks and no clouds of smoke fly up. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13a",
+   "from": "C13a",
+   "duration": 6,
+   "prompt": "Animate this painting. Two of the men set one flat stone slowly in its place and rest their hands on it. Exactly four people from beginning to end. The tree stays as it is. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13b",
+   "from": "C13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people sit still with bowed heads. Nobody speaks, nobody eats and nobody stands up. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13c",
+   "from": "C13c",
+   "duration": 8,
+   "prompt": "Animate this painting. The feathery branches sway very gently. The stones lie still. The light and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": [],
+ "card_title": "The Fall of Saul",
+ "card_notes": [
+  "Every spoken word is Scripture: 1 Samuel 29:1–31:13.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: 1 Samuel 29:1-11, 30:1-31 and 31:1-13 (55 verses, one beat per verse), cut from the BSB text by program with a check that every word is spoken. One verse is not complete: in 29:2 the local BSB snapshot has a typing error ('marched out eith their units of hundreds and thousands'), so only 'As the Philistine leaders marched out' and 'David and his men marched behind them with Achish.' are spoken, to be shown with an ellipsis between them. The gate is unchanged. No other slips found. No psalm is tied to these chapters by its title, so none is used. Speakers: N narrator, PC the Philistine commanders, AC Achish, DA David, G the LORD (30:8), EG the Egyptian, MN David's men (30:20), WM the worthless men (30:22), SL Saul.",
+  "Still ids: A = chapter 29, B = chapter 30, C = chapter 31, then verse number and letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized, REF character sheet (not used in the film, no clip).",
+  "DAVID_C is the sheet of s05e02b (one adult David for 1 Samuel 18-31, agreed in STATE.md), SAUL that of pilot 2, JONATHAN of s05e01e, ACHISH of s05e02c, ABIATHAR of s05e02d, ABIGAIL of s05e02e, word for word; Ahinoam is the block of s05e02f. New sheet: REF-EGYPTIAN-SLAVE (30:11-16 only). Saul's sons Abinadab and Malchishua and the armour-bearer are blocks. Looks and ages are I.",
+  "29:3-5: whether David would really have fought Israel is not told; his face stays unreadable and 29:4 (the turning in battle) is painted as the commanders' fear. 29:6 a Philistine swears by the LORD: spoken as written.",
+  "30:2 the captives walk without ropes or chains and nobody is hurt (T: 'they had not killed anyone'). 30:7 the ephod is a plain linen garment (I); how the LORD answered through it is not told and not shown: 30:8 is light on David's face, no figure. 30:12 one piece of fig cake and exactly two clusters of raisins. 30:14 the raid is a memory. 30:17 the slaughter is spoken as written and not shown: the attack, the flight and an empty field; neither excused nor judged. The numbers (600, 200, 400) are never shown as a crowd that could be counted.",
+  "30:27-31 the towns are pictured as gifts arriving in unnamed places; only Hebron is singled out. Most of these sites are uncertain and none is marked.",
+  "31:1-6 nobody is shown dying or dead: fleeing men, dropped shields, the three brothers standing and then three shields and Jonathan's green cloak in the grass. 31:3 Saul is wounded, without blood. 31:4-5 how Saul and the armour-bearer died is spoken as written and NOT pictured in any way: no drawn sword, only their faces before it, the king's circlet in the grass and two shields. Assembly must not add anything to that. How 31:4 fits the Amalekite's tale in 2 Samuel 1 is for s05e03a.",
+  "31:9-10 the beheading and the hanging on the wall are spoken only; the pictures show the empty armour, a messenger, and the city wall from far away with nothing on it. No idol is shown; 'the Ashtoreths' is spoken as written. 31:11 the memory (D) is Saul's rescue of Jabesh in chapter 11. 31:12 the bodies are covered shapes; the burning is a wood fire seen over the people's heads. 31:13 no bones are shown.",
+  "Narration is not generated in this unit; shots are laid at assembly."
+ ]
+}
