@@ -104,8 +104,8 @@ S('B14a', "{JESUS}, sits on a mat with {CHILD}, asleep in his arms against his s
 # ===== Matthew 18:21-35
 S('C21a', "{PETER}, on the left, comes close to {JESUS}, on the right, and asks him something with a troubled face and one open hand. {TWO}. {HOUSEBG}. {TASSEL}. {GRAVE}. Medium view.",
   "The man on the left asks a quiet question; the man on the right listens with closed lips. Exactly two men." + LIPS + MANT)
-S('C21b', "Close view of {PETER}, who looks down at his own two broad hands, counting on his fingers, his brow furrowed. {ONE}. {HOUSEBG}. His lips are closed.",
-  "He looks down at his hands and moves one finger a very little. His hands keep their shape and size. Exactly one man with two hands.", 'D')
+S('C21b', "Close view of {PETER}, who holds up his broad left hand, open and with all five fingers spread, before his chest and touches its fingertips one after another with the forefinger of his right hand, counting to himself, his brow furrowed. Both hands are empty: he holds nothing. {ONE}. {HOUSEBG}. His lips are closed.",
+  "He looks at his spread hand and moves the pointing finger a very little. His hands keep their shape and size. Exactly one man with two hands.", 'D')
 S('C22a', "Close view of {JESUS}, who answers with calm, serious kindness and looks at someone outside the picture on the left. {ONE}. {HOUSEBG}. From the chest up.",
   "He speaks a few calm words and keeps looking to the left. Exactly one man." + LIPS + EYES + MANT)
 S('C23a', "In {HALL}: {KING}, sits on a plain, high-backed stone seat on the right; before him stand three {STEWARDS}, one with a flat wooden tablet in his arms, its face turned away from us. Exactly four men. {NOWRITE}. {GRAVE}. Wide view.",
@@ -165,7 +165,7 @@ S('D55a', "{JESUS}, on the right, has turned round and looks sternly at {JAMES_Z
 S('D56a', "In the evening {JESUS}, and a small group of {DISC}, all seen from behind, walk along a stony road away from us toward another small village of flat-roofed stone houses on the next hill, with two or three lit doorways. {TASSEL}. A calm, clear dusk sky. Wide view.",
   "The small group walks slowly on, seen from behind the whole time; the village stays as it is painted." + AIR + SKY)
 S('D57a', "On {ROAD}: {YOUNG}, has come running up from the left and speaks eagerly to {JESUS}, on the right, one hand on his own chest. {TWO}. {TASSEL}. Medium view.",
-  "The young man speaks a few eager words with his hand on his chest; the man on the right listens quietly. Nobody takes a step. Exactly two men." + LIPS + MANT + SKY)
+  "The young man on the left speaks a few eager words with one hand held out; the man on the right listens quietly with his hand on his own chest. Nobody takes a step. Exactly two men." + LIPS + MANT + SKY)
 S('D58a', "A red fox lies curled in the entrance of its den under the roots of an old olive tree and looks out with bright eyes, at dusk. Exactly one fox. {NOPEOPLE}. Close view.",
   "The fox lies still, blinks and turns one ear. Exactly one fox." + SKY)
 S('D58b', "A small brown bird sits in its nest of straw and twigs in the fork of an almond branch, under a pale evening sky. Exactly one bird. {NOPEOPLE}. Close view.",
@@ -179,7 +179,7 @@ S('D59b', "{SON}, stands with bowed head before the dark mouth of a rock-cut fam
 S('D60a', "Close view of {JESUS}, who speaks with urgent, serious kindness to someone outside the picture on the right. {ONE}. {ROADBG}. From the chest up, in clear daylight.",
   "He speaks a few earnest words and keeps looking to the right. Exactly one man." + LIPS + EYES + MANT)
 S('D61a', "On {ROAD}: {THIRD}, in the middle, speaks to {JESUS}, on the left, but his head is turned back over his shoulder toward a small farmhouse far off on the right, before which a few tiny figures stand. {TASSEL}. Medium-wide view.",
-  "The stocky man looks back over his shoulder toward the farmhouse; the man in the cream mantle waits quietly. The tiny figures stay tiny and far away. Nobody takes a step." + MANT + SKY)
+  "The stocky man speaks a few hesitant words, one hand open; the man in the cream mantle waits quietly with closed lips. The tiny figures stay tiny and far away. Nobody takes a step." + MANT + SKY)
 S('D62a', "Close view: two brown, work-worn hands of a man, coming from short sleeves of orange-brown wool, grip the plain wooden handle of a simple ancient plough; below, its wooden share is sunk in dark, damp earth. {HANDS}. Exactly two hands.",
   "The two hands grip the handle firmly and do not let go; the plough stays where it is in the earth. Exactly two hands.")
 S('D62b', "On a wide brown field in clear morning light: {THIRD}, holds the handle of a simple wooden plough drawn by two brown oxen, but looks back over his shoulder; behind him the furrow he has made runs crooked and winding. {ONE}. Exactly two oxen. Wide view.",
