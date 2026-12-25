@@ -2,6 +2,9 @@
 
 All 48 parts (37 Story, 11 Companion) are compiled and listened to; `next_task.py` prints NOTHING TO DO. A worker that finds this has nothing to do and stops. Waiting on Arjun: watching and listening, and where to publish.
 
+- 26 Dec 2026 05:30 IST: companion-11 compiled once more (its title said "Romans to Jude"; Jude is not in it, now "Romans to 1 John"). Status page refreshed (48 of 48). NOTIFICATION SENT to Arjun that everything is ready: do not send it again.
+- Tools for a later fix without generation: `pipeline/compose/` puts a person from a character sheet into an existing painting.
+
 # COMPILE PHASE (25 Dec 2026, 19:30 UTC, Arjun: "Not adding more money, let's find the best way to compile what we have")
 
 Generation is over; read `COMPILE.md`. Nothing is blocked: all remaining work is free. The notes below about the refused requests are kept only for their lists of missing pictures. Do not test xAI again.
