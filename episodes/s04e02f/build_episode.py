@@ -78,7 +78,7 @@ M('A09a', "{JEPHTHAH}, leans forward with one foot on a rock and asks a hard que
 M('A10a', "Three of {ELDERG}, stand side by side, the middle one in dark green, and each lifts his open right hand toward the wide sky to swear. {THREE}. {GRAVE}. {NOHALO}. {TOB}. Medium view from a little below.",
   "They stand still with their right hands lifted; the middle one speaks." + N('three men') + LIPS)
 M('A11a', "On {MIZPAHG}: {PEOPLEJ}, crowd round {JEPHTHAH}, who stands on a flat rock while {ELDER}, puts a bronze-headed spear into his hand. {NOHALO}. {GRAVE}. Medium-wide view.",
-  "The two men hold the spear upright between them and stand still; the crowd looks on without moving." + NIN + SHUT)
+  "The two men hold the spear between them exactly as it is painted and stand still; the crowd looks on without moving." + NIN + SHUT)
 P('A11b', "On {MIZPAHG}, at the edge of the cliff: {JEPHTHAH}, stands with his head uncovered and lowered and his open hands lifted before a wide morning sky full of quiet golden light; the people stand small and silent far behind him. {FORMLESS}. {NOHALO}. Wide view.")
 # ===== 11:12-28 words before war
 M('A12a', "{JEPHTHAH}, stands before {ICAMP}, and speaks to {MESS}, who listen with bowed heads. {THREE}. {GRAVE}. Medium view.",
@@ -105,19 +105,18 @@ M('A28a', "Close view of {AKING}, his head turned scornfully away, his heavy lid
   "He slowly lowers his hand and keeps his face turned away." + N('one man') + SHUT)
 # ===== 11:29-33 Spirit, vow, victory
 M('A29a', "{JEPHTHAH}, stands on a windy height, his face lifted, his cloak and the grass and the oak branches pressed to one side by a great wind, wide, clear light over the whole land. {ONE}. {FORMLESS}. {NOHALO}. No bird. Medium-wide view.",
-  "The grass and the oak leaves bend in the wind; the man stands firm and still." + N('one man') + SHUT)
+  "The grass and the oak leaves bend in the wind; the man stands firm and still and his cloak keeps its painted shape." + N('one man') + SHUT)
 P('A29b', "{JEPHTHAH}, marches at the head of a long column of {ISRM}, down a wooded ridge of {GILEAD}. {NOGORE}. Morning. Wide view.")
 M('A30a', "Night before the battle: {JEPHTHAH}, kneels alone on bare rock with both arms lifted to a dark sky full of stars, far below him the camp fires of the enemy. {ONE}. {NOHALO}. Medium-wide view.",
   "He kneels still with lifted arms and speaks; every star stays exactly where it is." + N('one man') + LIPS)
-M('A31a', "Painted as a thought in soft, warm light: {HOUSEJ}, seen straight from the front, its dark wooden door still closed, a swept yard before it in the evening sun. {NOPEOPLE}. No animals. Wide view.",
-  "A still life: the light on the closed door stays as it is; only a few oak leaves tremble.", 'I')
+P('A31a', "Painted as a thought in soft, warm light: {HOUSEJ}, seen straight from the front, its dark wooden door still closed, a swept yard before it in the evening sun. {NOPEOPLE}. No animals. Wide view.", 'I')
 P('A31b', "Close view of {JEPHTHAH}, by night, his eyes shut tight and his jaw set, sweat on his forehead, having said too much. {ONE}. {NOHALO}. Dark rock behind him.", 'I')
 M('A32a', "{JEPHTHAH}, with his short bronze sword pointing forward, runs down a slope at the head of a wave of {ISRM}, with lowered spears; dust and early light. No enemy is seen. {NOGORE}. Medium-wide view.",
   "The men lean forward and shout; they stay in their places as painted, only the cloaks and the grass move." + NIN)
 P('A32b', "A great host of {AMMON}, seen from behind, flees in disorder over a wide plain, shields and spears thrown away on the ground. {NOGORE}. Wide view.")
 M('A33a', "Seen from high above: a wide highland at evening with many small walled towns on hill after hill to the horizon, and from each one rises a thin column of dark smoke. {NOPEOPLE}. {NOGORE}. Very wide view.",
   "The thin columns of smoke rise very slowly." )
-P('A33b', "Before {JEPHTHAH}, who stands upright with a grave face, kneel four of {AMMON}, bareheaded, and lay their spears and round shields on the ground. Exactly five men. {GRAVE}. {NOGORE}. Medium view.", 'I')
+P('A33b', "Before {JEPHTHAH}, who stands upright with a grave face, kneel four of {AMMON}, bareheaded, and lay their spears and round shields on the ground. Behind them there is only open, trampled grassland and low, empty hills under a grey sky: no buildings, no columns, no ruins, no rock walls. Exactly five men. {GRAVE}. {NOGORE}. Medium view.", 'I')
 # ===== 11:34-40 the daughter
 M('A34a', "Evening gold: {JEPHTHAH}, comes home, tired and with a smile, up the path to {HOUSEJ}, seen from behind; the dark wooden door stands a little open. {ONE}. {NOHALO}. Wide view.",
   "He walks slowly on with small steps, seen from behind; the door does not move." + N('one man'))
@@ -142,8 +141,7 @@ M('A38b', "On a high, bare mountainside {DAUGHTER}, sits on a rock with her arms
 P('A38c', "Night in the mountains: seven grown Israelite women in long wool dresses and head scarves stand far apart along a dark ridge under the moon with bowed heads, small black silhouettes. {NOHALO}. Very wide view.")
 M('A39a', "{DAUGHTER}, comes back alone up the path to {HOUSEJ}, seen from behind, in the last light, upright, her hands empty; in the doorway far ahead waits the small, dark figure of her father. {TWO}. {GRAVE}. Wide view.",
   "She walks slowly on with small steps, seen from behind; the man in the doorway does not move." + N('two people'))
-M('A39b', "Dusk: {DRUM}, as flat and shallow as a plate, lies alone on the swept ground before the closed door of a stone house, a door of plain, upright dark planks without crossbars. {NOPEOPLE}. No fire. Low, close view.",
-  "A still life: nothing moves; only the dim light stays as it is.", 'I')
+P('A39b', "Dusk: {DRUM}, as flat and shallow as a plate, lies alone on the swept ground before the closed door of a stone house, a door of plain, upright dark planks without crossbars. {NOPEOPLE}. No fire. Low, close view.", 'I')
 P('A39c', "{JEPHTHAH}, sits alone in a dark room on the floor against a bare stone wall, his head sunk into his hands. {ONE}. {NOHALO}. One cold ray of light on the floor. Medium-wide view.", 'I')
 M('A40a', "Many of {FRIENDS}, walk in a long line up a green mountain path in the early light, seen from the side, some with {DRUM}, hanging silent at their side. {GRAVE}. Wide view.",
   "The women walk slowly on in the direction they already face." + NIN + SHUT)
@@ -156,7 +154,7 @@ M('B01b', "Before {HOUSEJ}: one tall captain of {EPHR}, on the left with a burni
 M('B02a', "Close view of {JEPHTHAH}, answering, older and harder now, more grey in his beard, a cold, tired anger in his eyes. {ONE}. {NOHALO}. Behind him only the dark wooden door.",
   "He speaks low and coldly, his head still." + N('one man') + LIPS + EYES)
 P('B02b', "Painted as a memory: {JEPHTHAH}, stands on a hilltop beside a tall signal fire at night and looks out over dark, empty hills; nobody comes. {ONE}. {NOHALO}. Wide view.", 'I')
-M('B03a', "{JEPHTHAH}, steps close to the tall captain of {EPHR}, and holds his own two open, empty palms up before him; torchlight on both faces. {TWO}. {NOGORE}. {GRAVE}. Medium-close side view.",
+M('B03a', "{JEPHTHAH}, steps close to the tall captain of {EPHR}, and holds his own two open, empty palms up before him. They stand outdoors in grey daylight; behind them there is only the plain, rough fieldstone wall of a farmhouse and an old oak. No torches. {TWO}. {NOGORE}. {GRAVE}. Medium-close side view.",
   "The man with the open palms speaks; the captain stares back with closed lips." + N('two men') + LIPS)
 P('B03b', "Close view of the tall captain of {EPHR}, his jaw set, red torchlight on his face, too proud to give way, two of his men behind him out of focus. {THREE}. {NOGORE}.", 'I')
 P('B04a', "{GILM}, come from all sides out of the oak woods in the grey light and gather round {JEPHTHAH}, who stands on a rock and points toward the west. {NOGORE}. {GRAVE}. Wide view.")
