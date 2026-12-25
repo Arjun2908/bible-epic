@@ -74,9 +74,9 @@ for t0, t1, ids in groups:
     tot = sum(W.get(i, 1) for i in ids); t = t0; an = anchors(ids, t0, t1); synced += an is not None
     for k, i in enumerate(ids):
         d = an[k + 1] - an[k] if an else (t1 - t0) * W.get(i, 1) / tot; at.setdefault(i, round(t, 2))
-        parts = [d] if d <= MAX else [d * 0.55, d * 0.45] if d <= 1.8 * MAX else [d / 2] * 2 if d <= 2 * MAX else [d / 3] * 3 if PAINT and d <= 3 * MAX else None
+        parts = [d] if d <= MAX else [d * 0.55, d * 0.45] if d <= 1.8 * MAX else [d / 2] * 2 if d <= 2 * MAX else [d / 3] * 3 if d <= 3 * MAX else None
         assert parts, ('one picture for', round(d, 1), 'seconds', i)
-        mv = lay.get('motion', {}).get(i); mv = [mv] if isinstance(mv, str) else list(mv or []); dm = (*MOVES[nth % len(MOVES)], 'pull back') if PAINT else ('slow push-in', 'pull back'); nth += 1
+        mv = lay.get('motion', {}).get(i); mv = [mv] if isinstance(mv, str) else list(mv or []); dm = (*MOVES[nth % len(MOVES)], 'pull back') if PAINT else ('slow push-in', 'pull back', 'pan'); nth += 1
         for n, p in enumerate(parts):
             shots.append({"t0": round(t, 2), "t1": round(t + p, 2), "art": i, "action": re.sub(r'[{}]', '', prompt[i])[:90], "motion": mv[n] if n < len(mv) else dm[n]}); t += p
 for a, b in zip(shots, shots[1:]): b['t0'] = a['t1']
