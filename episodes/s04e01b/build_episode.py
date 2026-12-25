@@ -168,7 +168,7 @@ NOTES = ["Text: Joshua 7-10, condensed to whole verses, one beat per verse, cut 
  "God is never pictured: only light. 7:6 'before the ark': Joshua and the elders lie before the closed curtain of the tent in which it stands.",
  "Sheets: JOSHUA_70 (s03e05g). New: REF-ACHAN, REF-KING-AI, REF-GIBEONITE-ENVOY, REF-ADONI-ZEDEK (no looks in the text: I). Blocks for others: ISRM, GCAMP, GIB, AMOR, FIVEK.",
  "The date of the conquest is disputed and is not resolved; the site of Ai neither. Map pictures carry no letters. Ids: A = chapter 7, B = 8, C = 9, D = 10, then verse and letter."]
-STYLE = a['style'].replace("The time of Moses in ancient Egypt and the deserts beside it, more than three thousand years ago", "The time of Joshua in the land of Canaan, more than three thousand years ago"); assert 'Joshua' in STYLE
+STYLE = L('s04e01a')['style']
 finish(ID, "The Day the Sun Stood Still", "Joshua 7-10", C, B, {'JO': 'am_fenrir', 'ME': 'am_echo', 'G': a['voices']['G'], 'AC': 'am_michael', 'GI': 'bm_fable', 'IS': 'am_eric', 'AD': 'bm_george 1'}, NOTES, ["Every spoken word is Scripture: from Joshua 7 to 10, condensed to whole verses.", "The imagery is artistic interpretation."], STYLE, takes=2)
 LT = dict(A=7, B=8, C=9, D=10); have = {(LT[s['id'][0]], int(s['id'][1:3])) for s in author._stills if s['tag'] != 'REF'}
 want = {(c, v) for c, vs in V.items() for v in vs}; assert have == want, have ^ want
