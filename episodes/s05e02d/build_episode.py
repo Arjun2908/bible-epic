@@ -224,8 +224,8 @@ S('W04b', '23:4', 'T', ['DAVID_M'], "Close view of {DAVID_M}, looking up, sure n
   "He looks up, breathes in slowly and nods once." + SHUT + EYES + LIGHT)
 S('W05a', '23:5', 'T', ['DAVID_M'], "At daybreak: {DAVID_M}, strides downhill at the head of his men, a plain spear upright in his hand; behind him come {BAND}. {SPEARS}. {ONLYD}. {HILLSJ}. Wide view.",
   "The men stride slowly toward us and stay at almost the same distance. All spears stay upright." + SHUT + AIR)
-S('W05b', '23:5', 'T', ['DAVID_M'], "In the foreground, seen from behind, {DAVID_M}, with a round leather shield on his left arm, runs down a dry slope away from us at the head of about ten Israelite men with bare heads of dark curly hair, in brown, grey and green wool tunics, also seen from behind, carrying wooden clubs. These Israelites wear nothing on their heads: no feathers. Far below, small, on the valley floor beside heaps of golden grain, stand the enemies: {PHIL}. {NOBLOOD}. {NODEAD}. Wide view.",
-  "The men run on down the slope away from us; the far soldiers below turn. Nobody is struck and nobody falls." + AIR)
+S('W05b', '23:5', 'T', ['DAVID_M'], "A charge: {DAVID_M}, with a round leather shield on his left arm and a wooden club in his right hand, runs down a dry, stony slope toward the right at the head of about ten bearded Israelite men with bare, dark curly heads, in brown, grey and green wool tunics, carrying wooden clubs and plain spears. No headdresses and no feathers anywhere. No enemies are in the picture. {ONLYD}. {NOBLOOD}. {NODEAD}. Side view, medium-wide.",
+  "The men run on to the right in the direction they already face and stay in the picture. Nobody is struck and nobody falls." + SHUT + AIR)
 S('W05c', '23:5', 'T', [], "{PHIL}, flee away from us across a dry plain in disorder, seen from behind; dropped round shields and a few feathered headdresses lie on the ground in the foreground. {NOBLOOD}. {NODEAD}. Wide view.",
   "The far soldiers run on away from us and grow smaller; the things on the ground lie still." + AIR + SAME)
 S('W05d', '23:5', 'T', [], "Driving captured livestock: {BAND}, walk beside a herd of brown cattle, sheep and goats up a dusty road toward the open gates of {KEILAH}. Wide view from the side.",
@@ -282,8 +282,8 @@ S('W17b', '23:17', 'I', ['DAVID_M', 'JONATHAN'], "What is hoped for: {DAVID_M}, 
   "The two men look ahead calmly and breathe. The golden haze stays as it is." + SHUT + LIGHT)
 S('W17c', '23:17', 'T', ['DAVID_M'], "Close view of {DAVID_M}, listening among trees, new courage coming into his tired face. {ONE}. {NOHALO}. {WOODBG}.",
   "He listens, breathes in, and slowly lifts his head." + SHUT + EYES + SAME)
-S('W18a', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, stand facing each other and swear an oath: each grips the other's right forearm firmly with his right hand, and each lifts his left hand high, open, toward the sky. {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
-  "The two men stand still with clasped right hands and lifted left hands and look at each other." + SHUT + LIGHT)
+S('W18a', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "In a clearing among low oaks: {JONATHAN}, on the left, and {DAVID_M}, on the right, kneel side by side on the ground, facing us, each with one hand on the other's shoulder and the other hand lifted, open, toward the sky, swearing a covenant before the LORD. {GODLIGHT}. {TWO}. {NOLIGHTFIG}. {NOHALO}. Medium-wide view.",
+  "The two men kneel still, one hand on the other's shoulder and one hand lifted, and look up." + SHUT + LIGHT)
 S('W18b', '23:18', 'T', ['JONATHAN', 'DAVID_M'], "Evening at the edge of the wood: in the foreground on the right {DAVID_M}, stands under an oak, seen from behind, his hand lifted in farewell; far off, small on the stony path, {JONATHAN}, looks back once. {TWO}. {OPENBG}. Wide view.",
   "The far man stands and looks back; the one in front holds up his hand and lowers it slowly." + SHUT + AIR + SAME)
 
