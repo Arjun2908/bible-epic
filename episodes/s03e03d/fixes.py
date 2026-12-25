@@ -43,3 +43,11 @@ R('B19a', STILL + " The golden light lies softly on the rocks." + SKY)
 R('B21a', STILL + " The rocks and the dark cleft stay exactly as they are painted." + SKY)
 R('B21b', "The old man stands still upon the rock and breathes. The haze behind him stays as thin as it is painted: no mist and no fog drifts in." + SHUT + CAPE + SKY)
 R('B22b', STILL + " The dark shadow in the cleft and the golden light around the rock stay exactly as they are painted." + SKY)
+# second retakes: naming a "white streak" or "line" in SKY painted streaks across the sky in three clips; these leave the sky's faults unnamed
+def R2(i, motion):
+    R(i, motion); next(c for c in clips if c['from'] == i)['id'] = 'V-' + i + 'r2'
+CALM = " The painted sky is a still painting and stays exactly as it is."
+R2('A04d', "A still life: the golden statue stands in even, dull daylight and nothing moves." + IDOL + CALM)
+R2('A12b', "A still life: the abandoned shelters lie in the warm haze and nothing moves; every cloth hangs dead still." + CALM)
+R2('A19d', "A still life: the broken stones lie exactly where they are painted and nothing moves. The dusk stays as dim as it is painted." + CALM)
+R2('B05c', "A silent, sorrowful moment: everyone stands almost still with bowed head and closed lips, grave and ashamed; only their fingers move a little on the rings and bracelets in their own hands." + CALM)
