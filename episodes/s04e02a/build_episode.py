@@ -138,4 +138,4 @@ style = f['style'].replace('in the time of Joshua', 'in the time of the judges')
 finish(ID, "They Did Not Know the LORD", "Judges 1-3, selected", C, B, VO, NOTES, ["Every spoken word is Scripture: whole verses from Judges 1 to 3.", "The imagery is artistic interpretation."], style, takes=2)
 have = {x['id'] for x in author._beats}; assert set(ORDER) <= have, set(ORDER) - have; print('beats without a picture:', sorted(have - set(ORDER)))
 json.dump({"letters": {}, "beat_of": {**{i: k for k, o in ORDER.items() for i in o}, 'C21a': 'bjdg3_16'}, "skip": ['C16b'],      # C21a came out as the sword strapped to the right thigh: it belongs to 3:16
-  "cues": {"tension": ["C19b", "C22a"], "swell": ["C27a", "C28a"], "strike": None, "resolve": "C30b"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
+  "again": {'bjdg2_14': ['C13b'], 'bjdg2_17': ['B12b', 'C07a'], 'bjdg2_18': ['B16a'], 'bjdg2_19': ['B11a'], 'bjdg3_08': ['B18a'], 'bjdg3_12': ['C07a'], 'bjdg3_22': ['C21b']}, "cues": {"tension": ["C19b", "C22a"], "swell": ["C27a", "C28a"], "strike": None, "resolve": "C30b"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
