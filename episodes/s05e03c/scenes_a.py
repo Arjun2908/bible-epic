@@ -58,7 +58,7 @@ S('A08d', V+'8', 'T', ['DAVID_K'], "Close view from the chest up of {DAVID_K}, l
   "He draws a slow breath and his jaw tightens; he lifts his eyes from the floor and looks straight to the left. He does not smile. His lips stay closed.")
 S('A09a', V+'9', 'T', ['DAVID_K', 'RECHAB', 'BAANAH'], "In {HHALL}: {DAVID_K}, stands on the right with his right hand raised as in an oath and speaks sternly; before him on the left {RECHAB}, and {BAANAH}, have risen and stand with uncertain faces. {THREE}. {NOSWORD}. Medium view.",
   "The king speaks a few stern words, his raised hand steady; the two other men listen with closed lips and do not move.", 'L')
-S('A09b', V+'9', 'I', ['DAVID_C'], "{DAVID_C}, stands alone on a high desert rock at first light with his face turned up and both hands open, a man who has escaped. Far below lies a maze of bare, dark gullies. {MEMORY}. {ONE}. {OPENBG}. Wide view.",
+S('A09b', V+'9', 'I', ['DAVID_M'], "{DAVID_M}, stands alone on a high desert rock at first light with his face turned up and both hands open, a man who has escaped. Far below lies a deep, bare desert ravine. {MEMORY}. {ONE}. {OPENBG}. Wide view.",
   "He stands still and breathes deeply, his face turned up. The dawn light stays as it is painted.")
 S('A10a', V+'10', 'T', ['AMAL'], "{MEMORY}: before a low, blackened mud-brick wall {AMAL}, kneels and holds out in both hands a plain narrow gold crown band, looking up with a sly, hopeful smile. {ONE}. {ZIKBG}. Medium view.",
   "The kneeling man holds the gold band out in both hands and looks up; it stays the same size and shape in his hands.")
@@ -84,7 +84,7 @@ S('B01a', V+'1', 'T', [], "Seen from the walls of an old hill town: from every s
   "The long lines move slowly on toward the town in the direction they already face, staying small and far away.")
 S('B01b', V+'1', 'T', ['DAVID_K'], "In front of the stone gate of {HEBRON}: on the right {DAVID_K}, stands and listens; on the left an old white-bearded elder in a brown robe speaks for the many, his open hand on his own forearm, and behind him stand close together {JELDERS}, and other Israelite men of all the tribes. {UNARMED}. Medium wide view.",
   "The old elder speaks a few warm words, his hand on his own forearm; the king and the others listen with closed lips.", 'L')
-S('B02a', V+'2', 'T', ['DAVID_C'], "{MEMORY}: {DAVID_C}, walks at the head of a column of bearded Israelite soldiers in wool tunics {ARMS}, leading them out of a small stone gate toward us, his face eager, a sheathed sword at his belt. Medium wide view.",
+S('B02a', V+'2', 'T', ['DAVID_M'], "{MEMORY}: {DAVID_M}, walks at the head of a column of bearded Israelite soldiers in wool tunics {ARMS}, leading them out of a small stone gate toward us, his face eager, a sheathed sword at his belt. Medium wide view.",
   "The young commander takes a few slow steps toward us at the head of his men, staying the same size; every spear stays upright.")
 S('B02b', V+'2', 'T', ['DAVID'], "{MEMORY}: {DAVID}, stands on a green hillside among his grazing white sheep with a plain straight staff in his hand, his face lifted. {GODLIGHT} rests on him and on the flock. {FORMLESS}. {ONE}. No buildings. Wide view.",
   "The shepherd stands still with lifted face; the sheep go on grazing. The light stays exactly as it is painted: no rays and no shape in it.")

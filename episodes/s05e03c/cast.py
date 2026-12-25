@@ -2,7 +2,7 @@
 import json
 L = lambda u: json.load(open(f'episodes/{u}/episode.json'))
 a3, b1, b2, d2 = L('s05e03a'), L('s05e01b'), L('s05e02b'), L('s05e02d')
-C = {k: a3['characters'][k] for k in ['DAVID_C', 'DAVID_K', 'JOAB', 'ISHB', 'AMAL']}
+C = {k: a3['characters'][k] for k in ['DAVID_M', 'DAVID_K', 'JOAB', 'ISHB', 'AMAL']}
 C['ARK'] = b1['characters']['ARK']; C['MICHAL'] = b2['characters']['MICHAL']; C['ABIATHAR'] = d2['characters']['ABIATHAR']; C['DAVID'] = b2['characters']['DAVID']
 def N(key, name, ref, desc, voice=''): C[key] = {'name': name, 'ref': f'refs/{ref}.jpg', 'desc': desc, 'voice': voice}
 N('DAVID_E', 'David', 'REF-DAVID-EPHOD', "David as king, a man of about thirty-five, of middle height, lean, strong and quick, with a ruddy, sun-flushed complexion, a handsome, open face with bright, clear eyes, dark auburn curly hair to the nape of his neck and a short, neat, dark auburn beard, bareheaded, wearing an ankle-length long-sleeved robe of fine white linen and over it a linen ephod, a plain sleeveless knee-length over-garment of thicker white linen tied round the waist with a white linen sash, and barefoot", 'am_puck')
