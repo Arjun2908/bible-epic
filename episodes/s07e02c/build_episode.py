@@ -21,7 +21,7 @@ B.update({
  "MOUTHD": "the round opening of a deep pit in a paved yard between high mud-brick walls",
  "STONE": "one huge, flat, round, rough stone slab",
  "DREAM": "Painted as a dream vision by night, in deep blue, black and dark gold",
- "SEAN": "a boundless, black, storm-torn sea at night",
+ "SEAN": "a boundless, black, storm-torn sea at night from edge to edge of the picture, without any land, shore, city, building or person",
  "BEAST4": "one huge, black, monstrous beast, like no animal on earth, with massive shoulders, dull grey iron teeth and bronze claws",
  "FIRETH": "a high throne made wholly of fire, with blazing wheels of fire at its sides, and on it only one dazzling, snow-white, formless radiance: no figure, no person, no face, no hands and no body is seen in it",
  "HEAV": "The whole background is only deep blue-black space with golden radiance: no hills, no mountains, no land",
@@ -80,11 +80,11 @@ M('A20a', "{DARIUS}, on his knees beside a big, round stone that has been pushed
 M('A20b', "Seen from the bottom of a deep, dark pit: high above, a narrow, bright gap beside a round stone, and in it the small, dark head of a man bending over. View straight up.", "")
 M('A21a', "Deep in {DEN}, one pale shaft of morning light falls on {DANIEL_O}, who sits upright and unhurt on the straw among four {LIONS}, that lie peacefully round him. {ONE}. {NOHALO}. {NOGORE}. Wide view.", "The lions lie still and breathe; the old man lifts his face to the light.", 1)
 M('A22a', "Close view of {DANIEL_O}, looking up out of the dark, a quiet joy on his face, his hand on the mane of a big, sleeping lion. {ONE}. {NOHALO}. {NOGORE}.", "He speaks calmly upward; the lion sleeps." + LIPS, 1)
-M('A22b', "Painted as a memory: in {DEN}, at night, a tall, still, grave man in a softly shining white robe, without wings, stands between an old, white-haired man, who sits on the ground, and {LIONS}, that lie down with closed jaws. {TWO}. {NOHALO}. Wide view.", "", 2)
+M('A22b', "Painted as a memory: in {DEN}, at night, a tall, still, grave man in a softly shining white robe, without wings, stands between {DANIEL_O}, who sits on the ground, and {LIONS}, that lie down with closed jaws. {TWO}. {NOHALO}. Wide view.", "", 2)
 M('A23a', "In bright morning light men pull {DANIEL_O}, up on ropes out of {MOUTHD}, and {DARIUS}, runs toward him with open arms. {NOHALO}. {NOGORE}. Medium-wide view.", "The men hold the ropes; the king stands with open arms, overjoyed.")
 M('A23b', "{DARIUS}, holds {DANIEL_O}, by both shoulders and looks him over from head to foot, amazed. {TWO}. {NOHALO}. Morning light. Medium view.", "The two stand still; the king shakes his head in wonder.", 2)
 M('A24a', "Seen from behind: a group of {SATR}, is led away by {PGUARD}, with lowered heads through a dark gate into a yard. {NOGORE}. No women and no children. Wide view.", "They walk slowly on, away from us, into the dark gate.")
-M('A24b', "Night over a paved yard: a round, black opening in the ground, and beside it lie several low felt caps in the dust. {NOPEOPLE}. {NOGORE}. Wide view.", "", tag='I')
+M('A24b', "Night over a paved yard: a round, black opening in the ground, and beside it lie five empty, soft, crumpled cloth caps in dull red, ochre and green, dropped in the dust. {NOPEOPLE}. {NOGORE}. Wide view.", "", tag='I')
 M('A26a', "{DARIUS}, stands on the steps of his throne in {HALLP}, and speaks a decree with a raised hand; a kneeling scribe before him holds a blank clay tablet. {TWO}. {NOWRITE}. Medium-wide view.", "Only the king speaks, solemnly; the scribe does not move." + LIPS, 2)
 M('A26b', "Messengers on fast horses ride out in different directions from the high gate of a huge city of tan mud brick at sunrise. Seen from above. Very wide view.", "The riders gallop on, away from the gate.")
 M('A27a', "{DANIEL_O}, stands on a flat roof under a clear, starry sky, seen from behind, and lifts both open hands. {ONE}. {NOHALO}. Wide view.", "He stands still with lifted hands; the stars stay fixed.", 1)
@@ -94,14 +94,14 @@ M('A28a', "In a sunlit garden court with a pool {DANIEL_O}, walks slowly with a 
 M('B01a', "Night. {DANIEL_O}, lies asleep on a simple bed, his face restless, in dim blue light from a square window. {ONE}. {NOHALO}. Medium view.", "He sleeps restlessly; his head moves a very little.", 1)
 M('B01b', "Early morning. {DANIEL_O}, sits at a low table and writes with a reed pen on a sheet that is turned away from us, pale and shaken. {ONE}. {NOWRITE}. Plain whitewashed wall behind him. Medium view.", "", 1)
 M('B02a', "{DREAM}: {SEAN}, whipped up from four sides at once by mighty winds, waves like mountains crash together under torn clouds. {NOPEOPLE}. Very wide view.", "")
-M('B03a', "{DREAM}: out of {SEAN}, rise four huge, dark, different shapes of beasts, half hidden in spray and darkness. {NOPEOPLE}. Very wide view.", "")
+M('B03a', "{DREAM}: out of {SEAN}, rise the heads and shoulders of exactly four huge animals, half hidden in spray and darkness: far left a lion, next to it a bear, next a spotted leopard, and far right a black, horned monster. No dragons, no snakes. {NOPEOPLE}. Very wide view.", "")
 M('B04a', "{DREAM}: a huge, tawny lion with two mighty eagle's wings stands on a black shore, the storm in its mane. One single animal. {NOPEOPLE}. Wide view.", "The lion breathes heavily; its wings move a very little.", 0)
 M('B04b', "{DREAM}: the same lion, now without wings, stands upright on its two hind legs like a man on a black shore, torn feathers falling round it. One single animal. {NOPEOPLE}. Wide view.", "")
-M('B05a', "{DREAM}: a gigantic, dark-brown bear, one shoulder raised higher than the other, stands on a black shore and holds three long, white rib bones crosswise between its teeth. One single animal. {NOPEOPLE}. {NOBLOOD}. Medium-wide view.", "The bear stands and growls; the three bones stay between its teeth.", 0)
+M('B05a', "{DREAM}: a gigantic, dark-brown bear, one shoulder raised higher than the other, stands on bare black rock and holds exactly three long, thin, curved, white rib bones side by side between its teeth. One single animal. Behind it only black sea and night sky, no city, no buildings. {NOPEOPLE}. {NOBLOOD}. Medium-wide view.", "The bear stands and growls; the three bones stay between its teeth.", 0)
 M('B05b', "{DREAM}: close view of the small, burning eyes and the broad, dark snout of a gigantic bear in the night. {NOPEOPLE}. {NOBLOOD}. The eyes are natural, without glow.", "")
 M('B06a', "{DREAM}: a huge, black-spotted leopard with exactly four heads side by side on four necks, two on the left and two on the right, and four bird's wings on its back, two on each side, stands facing us, exactly from the front, on a black shore. One single animal. {NOPEOPLE}. Wide view.", "")
 M('B06b', "{DREAM}: close view of the black-spotted back of a huge leopard with folded, grey-brown bird's wings on it, wet with sea spray. No head is seen. {NOPEOPLE}.", "")
-M('B07a', "{DREAM}: {BEAST4}, strides out of the black sea, seen from low down, fire-lit smoke behind it. {NOPEOPLE}. {NOBLOOD}. Wide view.", "The beast stands and snorts; smoke drifts behind it.", 0)
+M('B07a', "{DREAM}: {BEAST4}, strides out of the black sea, seen from low down, fire-lit smoke behind it. Only sea and sky, no city, no buildings. {NOPEOPLE}. {NOBLOOD}. Wide view.", "The beast stands and snorts; smoke drifts behind it.", 0)
 M('B07b', "{DREAM}: close view of huge, dull grey iron teeth in the open, black jaws of a beast. {NOPEOPLE}. {NOBLOOD}.", "")
 M('B07c', "{DREAM}: broken city walls and crushed towers under one gigantic, black foot with bronze claws. {NOPEOPLE}. {NOBLOOD}. Wide view.", "")
 M('B08a', "{DREAM}: close view of the top of a black, monstrous head with a thick row of long, dark, curved horns; in the middle between them stands one small, pale horn with two human eyes and a small, open human mouth in it, and beside it three big horns lie broken off. {NOPEOPLE}. {NOBLOOD}.", "")

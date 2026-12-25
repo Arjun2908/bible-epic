@@ -45,7 +45,7 @@
   "MOUTHD": "the round opening of a deep pit in a paved yard between high mud-brick walls",
   "STONE": "one huge, flat, round, rough stone slab",
   "DREAM": "Painted as a dream vision by night, in deep blue, black and dark gold",
-  "SEAN": "a boundless, black, storm-torn sea at night",
+  "SEAN": "a boundless, black, storm-torn sea at night from edge to edge of the picture, without any land, shore, city, building or person",
   "BEAST4": "one huge, black, monstrous beast, like no animal on earth, with massive shoulders, dull grey iron teeth and bronze claws",
   "FIRETH": "a high throne made wholly of fire, with blazing wheels of fire at its sides, and on it only one dazzling, snow-white, formless radiance: no figure, no person, no face, no hands and no body is seen in it",
   "HEAV": "The whole background is only deep blue-black space with golden radiance: no hills, no mountains, no land",
@@ -1060,8 +1060,10 @@
   {
    "id": "A22b",
    "tag": "T",
-   "refs": [],
-   "prompt": "Painted as a memory: in {DEN}, at night, a tall, still, grave man in a softly shining white robe, without wings, stands between an old, white-haired man, who sits on the ground, and {LIONS}, that lie down with closed jaws. {TWO}. {NOHALO}. Wide view."
+   "refs": [
+    "DANIEL_O"
+   ],
+   "prompt": "Painted as a memory: in {DEN}, at night, a tall, still, grave man in a softly shining white robe, without wings, stands between {DANIEL_O}, who sits on the ground, and {LIONS}, that lie down with closed jaws. {TWO}. {NOHALO}. Wide view."
   },
   {
    "id": "A23a",
@@ -1091,7 +1093,7 @@
    "id": "A24b",
    "tag": "I",
    "refs": [],
-   "prompt": "Night over a paved yard: a round, black opening in the ground, and beside it lie several low felt caps in the dust. {NOPEOPLE}. {NOGORE}. Wide view."
+   "prompt": "Night over a paved yard: a round, black opening in the ground, and beside it lie five empty, soft, crumpled cloth caps in dull red, ochre and green, dropped in the dust. {NOPEOPLE}. {NOGORE}. Wide view."
   },
   {
    "id": "A26a",
@@ -1149,7 +1151,7 @@
    "id": "B03a",
    "tag": "T",
    "refs": [],
-   "prompt": "{DREAM}: out of {SEAN}, rise four huge, dark, different shapes of beasts, half hidden in spray and darkness. {NOPEOPLE}. Very wide view."
+   "prompt": "{DREAM}: out of {SEAN}, rise the heads and shoulders of exactly four huge animals, half hidden in spray and darkness: far left a lion, next to it a bear, next a spotted leopard, and far right a black, horned monster. No dragons, no snakes. {NOPEOPLE}. Very wide view."
   },
   {
    "id": "B04a",
@@ -1167,7 +1169,7 @@
    "id": "B05a",
    "tag": "T",
    "refs": [],
-   "prompt": "{DREAM}: a gigantic, dark-brown bear, one shoulder raised higher than the other, stands on a black shore and holds three long, white rib bones crosswise between its teeth. One single animal. {NOPEOPLE}. {NOBLOOD}. Medium-wide view."
+   "prompt": "{DREAM}: a gigantic, dark-brown bear, one shoulder raised higher than the other, stands on bare black rock and holds exactly three long, thin, curved, white rib bones side by side between its teeth. One single animal. Behind it only black sea and night sky, no city, no buildings. {NOPEOPLE}. {NOBLOOD}. Medium-wide view."
   },
   {
    "id": "B05b",
@@ -1191,7 +1193,7 @@
    "id": "B07a",
    "tag": "T",
    "refs": [],
-   "prompt": "{DREAM}: {BEAST4}, strides out of the black sea, seen from low down, fire-lit smoke behind it. {NOPEOPLE}. {NOBLOOD}. Wide view."
+   "prompt": "{DREAM}: {BEAST4}, strides out of the black sea, seen from low down, fire-lit smoke behind it. Only sea and sky, no city, no buildings. {NOPEOPLE}. {NOBLOOD}. Wide view."
   },
   {
    "id": "B07b",
@@ -1591,7 +1593,36 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-DANIEL-OLD": 1,
+  "REF-DARIUS-MEDE": 2,
+  "A04a": 2,
+  "A05a": 2,
+  "A07a": 1,
+  "A07c": 1,
+  "A09a": 1,
+  "A11a": 1,
+  "A17a": 1,
+  "A17b": 1,
+  "A20b": 2,
+  "A24a": 1,
+  "A26b": 1,
+  "B04a": 1,
+  "B05b": 2,
+  "B06a": 1,
+  "B06b": 1,
+  "B07b": 1,
+  "B07c": 1,
+  "B08a": 2,
+  "B09a": 1,
+  "B09b": 2,
+  "B10a": 1,
+  "B10b": 2,
+  "B11a": 2,
+  "B13a": 1,
+  "B13b": 2,
+  "B14a": 2
+ },
  "cues": {},
  "card_title": "The Den of Lions",
  "card_notes": [
