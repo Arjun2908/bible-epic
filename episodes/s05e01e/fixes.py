@@ -50,3 +50,14 @@ RETAKES.update({
  'A14c': ["Only the shadow on the ground grows very slowly a little longer. Everything else is a still painting and stays exactly as it is: the stones, the grey ash, the charred wood, the cracked empty ground. The place stays deserted from beginning to end: nobody is seen and nobody comes."],
  'A20a': ["Seen from behind, the men walk slowly on down the road away from us, toward the green plain and the sea. Their tools stay resting on their shoulders the whole time. No one turns round, no one stops."],
 })
+RETAKES.update({
+ 'B04a': ["Everything is a still painting and stays exactly as it is: the cliffs, the stones and the sky. Only the dry grass at the front stirs a little. The clouds do not move, change or grow and no new cloud, smoke or vapour appears."],
+ 'B11a': ["The two men stand side by side with their arms at their sides, then slowly lift their faces and look up. The younger man carries only the round shield on his back: no sword and no hilt ever appears behind him."],
+ 'B12b': ["Only the man in green speaks, looking back over his shoulder; his lips barely part. The man in orange listens with closed lips from beginning to end and nods once."],
+ 'B13d': ["He stands on the clifftop and slowly turns his head to look across the field. His arms stay as they are painted. The sword stays short and dull, dark bronze-brown the whole time: it never shines, flashes, grows longer or turns white or silver."],
+ 'B21a': ["The bearded men take one slow step toward us and stop, their hands open. Their faces stay serious and their mouths stay closed from beginning to end. The camp and the soldiers behind stay exactly as they are painted."],
+ 'B22a': ["The men stand at the mouth of the cave and among the thorn bushes and look down the hill; the one in front lifts his head. The same men stay in the same places at the same size, with the same things in their hands from beginning to end. The dark cave stays dark."],
+ 'B26b': ["The closed fist trembles a little and stays where it is, beside the honeycomb, from beginning to end. The honey hangs in its drops and does not fall."],
+ 'B27a': ["He stands still and looks down at the honeycomb; his arm presses the staff down a very little. The honeycomb stays exactly the same size and shape on the dry leaves: no honey flows out over the ground and nothing glows."],
+})
+SELECTS['B14a'] = 2
