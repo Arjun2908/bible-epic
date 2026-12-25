@@ -2,10 +2,10 @@
  "id": "s09e01a",
  "status": "stills",
  "claimed_at": "2026-12-25T09:09:27+00:00",
- "images": 267,
+ "images": 264,
  "clip_seconds": 0,
- "next_step": "HOLD, GENERATE NOTHING until Arjun himself confirms the 23,500 dollar cap (commit 043f4e4 only reports his approval). Stills run 1 is stored (89 stills x 3 takes incl. sheet, $18.95); being reviewed now at no cost.",
- "notes": "Acts 1:1-2, 12-26 and Acts 2: 84 beats, 1303 words, 89 film stills + 1 sheet; episode file pushed, gate PASS, nothing generated",
- "updated_at": "2026-12-25T13:28:10+00:00",
+ "next_step": "HOLD: generate nothing until Arjun himself confirms the 23,500 dollar cap (see the STATE.md note of this worker). Then: (1) stills run 2, only=A14b,D46b,B13a,C25a,C29a with redo=true (new prompts are in the file; the sheet REF-JAMES-BROTHER is committed); review, add the five takes to selects.json, rebuild. (2) clips in 3 batches with only=, about 89 x 6 s, roughly 115 to 135 dollars. (3) check clips, bank. Never run mode=clips without only= before all stills are in selects.",
+ "notes": "Acts 1:1-2, 12-26 and Acts 2: 84 beats, 1303 words, 89 film stills + 1 sheet. Run 1 (51790868368, 18.95 dollars) stored: 87 film stills x 3 takes + the sheet, all reviewed, 84 selected in selects.json. No usable take: B13a (glass cups), C25a (gable roof), C29a (David's tomb open). Not yet made: A14b, D46b. Motions adapted to the chosen takes for A13a, C32a, C36b, D43a, D45a, D45b (the receiver is an old man, not a widow).",
+ "updated_at": "2026-12-25T13:29:39+00:00",
  "cost_usd": 18.95
 }

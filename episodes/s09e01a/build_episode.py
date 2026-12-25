@@ -51,7 +51,7 @@ S('A02a', "{MEMORY}. {JESUS}, sits among {PETER}, {JOHN_Z}, and {ANDREW}, on a g
 S('A12a', "{OLIVET}. {PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, seen from behind, walk down a stony path toward {JERUS}, which lies across the valley. {FOUR}. {EMPTYH}. Wide view.",
   "The four men walk slowly on down the path, seen from behind the whole time; the city stays as it is painted. Exactly four men." + AIR + SKY)
 S('A13a', "{PETER}, and {JOHN_Z}, climb a plain outside staircase of limestone, from left to right, toward the open door of an upper room on the flat-roofed house. {TWO}. Clear daylight. Medium-wide view.",
-  "They climb slowly on in side view, from left to right. Exactly two men." + SKY)
+  "They climb slowly on up the steps toward the doorway they already face. Exactly two men." + SKY)
 S('A13b', "In {UPPER}: {JAMES_Z}, {ANDREW}, {PHILIP}, and {THOMAS}, sit side by side on the mats and look toward us, quiet and thoughtful. {FOUR}. {GRAVE}. Medium view.",
   "The four men sit still and breathe; one slowly folds his hands. Exactly four men.")
 S('A13c', "In {UPPER}: {MATTHEW}, stands in the middle; on his left stand two bearded Galilean men, one in moss-green, one in cream-and-brown stripes; on his right two more, one in grey, one in dark ochre. Exactly five men in one row. {GRAVE}. {EMPTYH}. Medium view.",
@@ -128,8 +128,8 @@ S('B11a', "A row of faces in the crowd, seen from the side in clear morning ligh
   "The four people listen with wonder and do not move from their places; their lips stay closed. Exactly four people.")
 S('B12a', "In {STREET}: five bearded men from different lands stand in a ring, perplexed, with open hands and raised brows, and ask one another. Exactly five men. {STBG}. Medium view.",
   "One of the men asks a short question; the four others look at one another. Nobody takes a step. Exactly five men." + LIPS)
-S('B13a', "{MOCKERS}, stand with folded arms at the edge of a crowd and scoff; one of them tips an invisible cup to his lips with his empty hand. {THREE}. {STBG}. Medium view.",
-  "The three men sneer; the one with the raised empty hand keeps it before his mouth. Nobody holds a cup. Exactly three men.")
+S('B13a', "{MOCKERS}, stand side by side at the edge of a crowd, all three with their arms folded over their chests, and look mockingly at something outside the picture on the right, their lips closed. {THREE}. Nobody holds anything: no cup, no glass, no jar. {STBG}. Medium view.",
+  "The three men stand with folded arms and look mockingly to the right; one slowly shakes his head a little. Their arms stay folded. Exactly three men.")
 
 # ===== Acts 2:14-36 Peter's sermon
 S('C14a', "On {STEPS}: {PETER}, stands in front and lifts one hand to the crowd; behind him in a row stand {JOHN_Z}, {JAMES_Z}, {ANDREW}, and {THOMAS}. Exactly five men. Seen from below. Medium-wide view.",
@@ -164,20 +164,20 @@ S('C23b', "Close view of several faces in the crowd, two bearded Judean men and 
   "The three stand still and lower their eyes. Exactly three people. Their faces stay dry.", 'I')
 S('C24a', "In the first light of dawn the great, solid, round stone lies rolled away from the low, square doorway of a tomb cut in pale rock; the inside is empty, and soft white light rests on a stone bench with folded linen. {NOPEOPLE}. {NOWRITE}. {FORMLESS}. Wide view.",
   "A still life: nothing moves. The soft light stays exactly as it is painted: no beams and no figure appear.")
-S('C25a', "{MEMORY}. {DAVID_O}, stands on the roof of his cedar house at evening, a small lyre in his arm, and sings with a calm, happy face. {ONE}. {NOHALO}. Medium view.",
+S('C25a', "{MEMORY}. {DAVID_O}, stands on a wide, perfectly flat roof terrace of plain clay with a low, straight stone parapet, at evening under a dull blue sky, a small lyre in his arm, and sings with a calm, happy face. The floor under his feet is level: no gable, no slope, no tiles, no shingles. {ONE}. {NOHALO}. Medium view.",
   "He sings quietly, his fingers moving a little on the strings. Exactly one man." + LIPS + SKY)
 S('C27a', "A deep, black gorge between towering walls of rock, seen from far below; high above, a narrow strip of clear, bright sky. {EMPTY}. View looking up.",
   "A still painting: nothing moves. The strip of sky stays exactly as it is.", 'I')
 S('C28a', "{EMPTY}. A narrow, pale path leads up out of a dark valley over a green hill into wide, clear morning light. {FORMLESS}. No sun. Wide view.",
   "Only the grass at the edge of the path stirs a very little. The light stays exactly as it is painted." + SKY, 'I')
-S('C29a', "An old rock-cut tomb in Jerusalem: a plain, square doorway in a low limestone face, closed with a heavy, dusty, round stone, dry grass growing before it; two men in tasselled mantles stand before it with bowed heads. {TWO}. {NOWRITE}. No columns, no statues. Medium-wide view.",
+S('C29a', "An old rock-cut tomb in Jerusalem: leaning upright against a low limestone face one huge, thick, rough, dusty slab of grey stone covers the mouth of the burial cave completely like a lid; the rock around the slab is closed and solid: no dark opening, no doorway, no lintel; dry grass grows before it; two men in tasselled mantles stand before it with bowed heads. {TWO}. {NOWRITE}. No columns, no statues. Medium-wide view.",
   "The two men stand still with bowed heads; the stone does not move. Exactly two men." + SKY, 'I')
 S('C30a', "{MEMORY}. {DAVID_O}, sits on a plain cedar chair and looks, deep in thought, into a soft golden light on the right, one hand raised as in an oath. {ONE}. {FORMLESS}. {NOHALO}. Medium view.",
   "He sits still, his hand raised; the soft light stays exactly the same size, shape and brightness. Exactly one man." + EYES)
 S('C30b', "An empty, plain, high-backed cedar throne with a purple cloth laid over its arm in a quiet hall, soft daylight falling on the seat. {NOPEOPLE}. {NOWRITE}. {IMAGINED}.",
   "A still life: nothing moves. The soft light stays exactly as it is painted.", 'I')
 S('C32a', "On {STEPS}: {PETER}, in the middle with one arm stretched out to those beside him, {JOHN_Z}, and {JAMES_Z}, on his left, {ANDREW}, and {THOMAS}, on his right, all with firm, open faces. Exactly five men in one row. Medium view.",
-  "The man in the middle speaks, his arm stretched out and still; the others stand firm and nod once. Exactly five men." + LIPS)
+  "The man in the middle speaks, his arm stretched out and still; the others stand firm and still. Exactly five men." + LIPS)
 S('C33a', "{EMPTY}. High above the clouds an immeasurable height of golden-white radiance, wide, calm and glorious, over a deep blue sea of cloud without any land. {FORMLESS}. Looking up.",
   "A still painting: nothing moves. The radiance glimmers very softly and stays the same size. No beams, no rays and no shape appear.", 'I')
 S('C34a', "Close view of {DAVID_O}, very old, looking up in wonder and humility, his hand on his heart. {ONE}. {MEMORY}. {NOHALO}.",
@@ -187,7 +187,7 @@ S('C35a', "A plain, low wooden footstool stands on the bare stone floor of a gre
 S('C36a', "On {STEPS}: {PETER}, stands with both arms stretched out over the crowd, whose heads are seen from behind at the bottom of the picture, his face burning with earnestness. {STBG}. Exactly one man on the steps. View from below.",
   "He speaks with stretched-out arms that stay where they are painted; the crowd in front stands still. Exactly one man on the steps." + LIPS)
 S('C36b', "{MEMORY}. {JESUS}, seen from the front against a clear, pale sky, looks at us with calm majesty and great kindness, his lips closed. {ONE}. {NOHALO}. Head and shoulders.",
-  "He looks at us quietly and breathes; his lips stay closed. Exactly one man." + EYES + MANT + SKY)
+  "He looks at us quietly and breathes; his lips stay closed. The dark background stays dark and empty. Exactly one man." + EYES + MANT)
 
 # ===== Acts 2:37-47
 S('D37a', "In {STREET}: {NATIONS}, stands stricken: in front an old Judean man with a white beard beats his breast with bowed head, beside him a Parthian covers his face with one hand. Medium view.",
@@ -211,13 +211,13 @@ S('D42a', "In {HOUSER}: {JOHN_Z}, sits and teaches with one open hand; round him
 S('D42b', "Close view: the hands of a man, coming from rust-brown sleeves, break one flat, round loaf of bread in two over a low wooden table with one plain clay cup; the open hands of others wait at the edge of the table. Only hands and forearms are in the frame, no faces. Exactly one loaf.",
   "The two hands hold the two halves of the loaf still; a few crumbs lie on the table and do not move. Nothing is poured.")
 S('D43a', "In a lane in Jerusalem {JAMES_Z}, takes by both hands a lame man of about forty with a brown beard, who stands up from his mat, amazed; three neighbours look on with awe. Exactly five people. {STBG}. Medium view.",
-  "The lame man stands and holds on to the other's hands, amazed; the three neighbours stand still. Exactly five people.", 'I')
+  "The two men hold each other's hands firmly and look at each other, the man on the ground amazed; the three neighbours stand still. Exactly five people.", 'I')
 S('D44a', "In a courtyard with one fig tree men and women of different lands and ages sit together in one large circle on mats and share bread, olives and figs from clay bowls. {EMPTYH}. Clear daylight. Wide view from above.",
   "The people sit in their places and talk quietly; each keeps the place he is painted in." )
 S('D45a', "A well-dressed man of about fifty in a blue mantle lays a small, open leather purse with weighed silver pieces into the hands of {ANDREW}, on the right. {TWO}. {STBG}. Medium view.",
-  "The man on the right holds the purse with both hands and keeps it to the end; the giver's hands are empty and hang down. Nothing falls. Exactly two men.")
-S('D45b', "At the door of a poor house {PHILIP}, gives a basket of bread and a folded woollen blanket to an old widow in dark grey with a thin little boy at her side. {THREE}. Medium view.",
-  "The old widow holds the basket with both arms and keeps it to the end; the man lets it go. Exactly three people.")
+  "Both men hold the purse still between them; the silver lies in it and does not move. Nothing falls and nothing is taken out. Exactly two men.")
+S('D45b', "At the door of a poor house {PHILIP}, gives a basket of bread and a folded woollen blanket to a poor old man in dark grey with a thin little boy at his side. {THREE}. Medium view.",
+  "The basket stays where it is between the two men, held by both of them; the old man looks up gratefully and the boy watches. Exactly three people.")
 S('D46a', "In {COURTT}: {PETER}, {JOHN_Z}, {JAMES_Z}, and {MATTHEW}, stand together in the front with open, lifted hands and pray; a crowd of worshippers, men and women, stands behind them. {NOHALO}. Wide view.",
   "The four men in front pray quietly with lifted hands; the crowd behind stands still." + AIR + SKY)
 S('D46b', "In {HOUSER}: {MARY_M}, {JAMES_B}, {THOMAS}, and two women with linen shawls sit round a low table with bread, olives and lentils and look at one another with glad faces, lips closed. Exactly five people. Medium view.",
