@@ -1,0 +1,3437 @@
+{
+ "id": "s05e02c",
+ "title": "David Rises, part 3 of 7: Jonathan's arrows, the holy bread and the madman of Gath",
+ "passage": "1 Samuel 20-21; Psalms 56:3-4; 34:4, 6, 18",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. The hill country of Israel in the early Iron Age, about three thousand years ago: everyone fully dressed in simple garments of wool or linen, undyed or dyed in earth colours, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no modern objects.",
+ "characters": {
+  "SAUL": {
+   "name": "King Saul",
+   "desc": "King Saul, a tall broad-shouldered Israelite king in his fifties, a head taller than his men, greying dark beard, weary anxious eyes, wearing a simple gold circlet and a deep red wool robe over bronze scale armor",
+   "ref": "refs/REF-SAUL.jpg",
+   "voice": "bm_lewis"
+  },
+  "ABNER": {
+   "name": "Abner",
+   "ref": "refs/REF-ABNER.jpg",
+   "desc": "Abner, commander of Saul's army, a hard, compact, muscular man of about forty-five with sun-browned skin, a scar across his left cheek, a short broken nose and steady grey-brown eyes, short iron-grey hair under a plain bronze-studded leather cap and a close-cut iron-grey beard, wearing a thigh-length brown leather corselet over a knee-length dark-blue wool tunic, a sheathed bronze-hilted sword at his left hip and high leather sandals"
+  },
+  "GOLIATH": {
+   "name": "Goliath",
+   "desc": "Goliath, a colossal Philistine warrior nearly ten feet tall who towers far above every other man, clean-shaven with a weathered scarred face, wearing a bronze helmet that leaves his forehead bare, a bronze scale-armor coat to the thighs, bronze greaves on his shins, a bronze javelin slung across his back, a sheathed sword at his side, and carrying a huge spear with a thick wooden shaft and an iron point",
+   "ref": "refs/REF-GOLIATH.jpg",
+   "voice": "am_fenrir -3st"
+  },
+  "DAVID_C": {
+   "name": "David",
+   "ref": "refs/REF-DAVID-COMMANDER.jpg",
+   "voice": "am_puck",
+   "desc": "David as a grown man of about twenty-six, of middle height, lean, strong and quick, with a ruddy, sun-flushed complexion, a handsome, open face with bright, clear eyes, dark auburn curly hair to the nape of his neck and a short, neat, dark auburn beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a dark-blue woven border, a wide brown leather belt, a dark-blue wool mantle fastened at his right shoulder with a plain bronze pin, and leather sandals laced to the shin"
+  },
+  "JONATHAN": {
+   "name": "Jonathan",
+   "ref": "refs/REF-JONATHAN.jpg",
+   "voice": "am_puck -1",
+   "desc": "Jonathan, the son of King Saul, a tall, athletic Israelite man of about twenty-eight with warm olive-brown skin, an open, fearless, warm-hearted face with a straight nose, thick dark brows and bright dark brown eyes, thick wavy black hair to the nape and a short, close-trimmed black beard, wearing a knee-length short-sleeved tunic of deep green wool with a narrow ochre-gold woven border, a sleeveless corselet of plain brown leather over it, a wide brown leather belt with a short sword in a plain leather scabbard at his left hip, and leather sandals laced to the shin"
+  },
+  "AHIM": {
+   "name": "Ahimelech",
+   "ref": "refs/REF-AHIMELECH.jpg",
+   "voice": "bm_daniel",
+   "desc": "Ahimelech the priest, a slight, narrow-shouldered man of about fifty-five with light olive-brown skin, a thin, kindly, worried face with a high forehead, a long straight nose and gentle grey-brown eyes, and a neat, short grey beard, wearing an ankle-length long-sleeved robe of plain white linen, a wide sash woven in blue, purple and scarlet, a simple wound turban of white linen, and bare feet"
+  },
+  "DOEG": {
+   "name": "Doeg",
+   "ref": "refs/REF-DOEG.jpg",
+   "desc": "Doeg the Edomite, a thickset, powerful man of about forty with ruddy, sunburnt red-brown skin, a heavy, square face with a low brow, a crooked nose and narrow, watchful light-brown eyes, coarse dark-red hair cropped short and a thick, blunt dark-red beard, wearing a knee-length tunic of dark-brown wool, a wide leather belt, a rough grey-and-black striped wool cloak and heavy leather sandals"
+  },
+  "ACHISH": {
+   "name": "Achish",
+   "ref": "refs/REF-ACHISH.jpg",
+   "voice": "am_onyx",
+   "desc": "Achish, king of Gath, a stout, clean-shaven Philistine king of about fifty with olive-brown skin, a round, shrewd face with a double chin, heavy eyelids and a small dry mouth, short straight iron-grey hair under a gold head band that carries one row of short, stiff, upright dark-red feathers, wearing an ankle-length robe of deep-blue wool with a dark-red tasselled hem, a broad collar of flat gold plates and soft leather shoes"
+  },
+  "BOY": {
+   "name": "the arrow boy",
+   "ref": "refs/REF-ARROW-BOY.jpg",
+   "desc": "the arrow boy, a small, quick Israelite boy of about nine with warm brown skin, a round, eager face with a snub nose and big dark eyes, and a mop of short curly black hair, wearing a knee-length short-sleeved tunic of faded mustard-yellow wool with a rope belt and small sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREEP": "Exactly three people in the picture, no one else",
+  "NOBLOOD": "No blood and no wounds",
+  "IMAGINED": "Painted as something spoken of that has not yet happened: in soft, pale golden light, with the edges of the picture fading into haze",
+  "HILLSJ": "the bare, rolling limestone hill country of Judah, with dry grass, thorn bushes and a few scattered oaks",
+  "GIBEAH": "Gibeah: a small hill village of low flat-roofed houses of rough grey field stone among terraced fields; no towers, no domes, no arches",
+  "BETHLEHEM": "Bethlehem: a small hill village of low, flat-roofed houses of rough field stone among terraces with olive trees and barley; no towers, no domes, no arches",
+  "SHALL": "the hall of Saul's house at Gibeah, a long, plain room with walls of rough grey field stone, wooden posts, a beamed ceiling and a floor of beaten earth with woven rugs; no arches, no marble, no banners",
+  "SHALLBG": "Behind there are only a rough grey stone wall and a wooden post in shadow: indoors, no animals, no tents, no windows",
+  "SEAT": "a plain, heavy wooden chair on a low step",
+  "SERVANTS": "Saul's servants, bearded men with warm olive-brown skin in plain ankle-length tunics of brown, grey and cream wool, without weapons",
+  "LAMP": "one small clay oil lamp",
+  "ISRAEL": "Israelites of the hill country: bearded men with warm olive-brown skin and dark hair in knee-length tunics of plain wool, cream, brown, grey, rust and dull green, with cloth head bands or head cloths, and women in ankle-length long-sleeved wool dresses with plain head scarves",
+  "PHIL": "Philistine soldiers, clean-shaven men with olive-brown skin, in tall headdresses of upright stiff reddish feathers held by a bronze band, short tunics of deep red and blue with tasselled hems and stiff leather breastplates, carrying long spears and large round bronze-faced shields",
+  "VALLEY": "the Valley of Elah in the Judean foothills: two facing hills of dry grass and pale limestone with scattered terebinth and oak trees, and a shallow stony brook along the valley floor",
+  "GIANT": "The giant is almost twice as tall as any other man",
+  "ARMED": "He wears the full bronze armour, helmet and greaves, the bronze javelin on his back",
+  "BEARER": "his shield bearer, an ordinary-sized Philistine soldier wearing a tall red-feathered headdress and a dark red cloak and carrying a large round bronze shield",
+  "SLING": "a woven wool sling",
+  "MEMORY": "Painted as a memory: in soft, slightly faded colours, with the edges of the picture fading into haze",
+  "FIELD": "a wide, open field of dry golden grass and low thorn bushes between bare, rounded limestone hills",
+  "FIELDBG": "Behind there is only dry golden grass, low bare hills and sky, out of focus: no tents, no walls, no buildings, no animals, no jars",
+  "EZEL": "one huge, rough, grey limestone boulder, higher than a man and as wide as an ox cart, standing alone in the dry grass",
+  "NEWMOON": "the thinnest possible sliver of a new moon, a fine curved thread of light low in the evening sky",
+  "FEAST": "a long, low wooden table spread with round loaves of bread, a clay dish of roast meat, clay bowls of olives and figs and plain clay cups: no knives, no tools, no candles",
+  "EMPTYSEAT": "one empty wooden stool with a folded sheepskin on it, and before it on the table a clean, empty clay bowl and an untouched loaf",
+  "SPEAR": "a long spear with a plain, dark wooden shaft and a leaf-shaped bronze head",
+  "BOW": "a strong, simply curved wooden bow",
+  "QUIVER": "a leather quiver of arrows",
+  "ARROW": "a slender wooden arrow with grey feathers and a small bronze head",
+  "CALM": "His mouth is closed",
+  "NOWEAP": "He carries no weapon, no bag and no staff",
+  "NOBH": "Nob: a small, quiet hill village of low flat-roofed houses of rough pale field stone on a bare ridge among a few cypress and olive trees; no towers, no domes, no arches",
+  "SANCT": "the priests' holy place at Nob, a plain, high room with bare walls of pale field stone, a floor of flat stones and, across its far end, one great heavy curtain woven in broad bands of blue, purple and scarlet; no altar, no statues, no pictures, no arches",
+  "SANCTBG": "Behind there are only a bare pale stone wall and the edge of a blue, purple and scarlet curtain in shadow: indoors, no windows, no animals",
+  "HOLYBREAD": "large, round, flat loaves of golden-brown bread",
+  "GOLDTABLE": "a small, plain table overlaid with gold",
+  "EPHOD": "a priest's ephod, a sleeveless over-garment woven in stripes of gold, blue, purple, scarlet and white, hanging on a simple wooden stand",
+  "GSWORD": "a giant's sword, far bigger than an ordinary sword: a very long, broad, straight blade of dull grey metal with a heavy bronze hilt",
+  "WRAPPED": "a very long, heavy sword-shaped bundle wrapped from end to end in thick dark-brown cloth",
+  "GATH": "Gath: a large Philistine city on a broad, pale hill above a green plain, with a high wall of tawny mud brick on a base of big stones and flat-roofed houses behind it; no towers with domes, no arches",
+  "GGATE": "the city gate of Gath: a square opening in a high mud-brick wall under one straight wooden beam, no arch, with two tall, heavy doors of rough, dark planks",
+  "GHALL": "the hall of the king of Gath, a long room with two round, dark-red wooden pillars on stone bases, a low round hearth of clay in the middle and white plastered walls with one plain red band painted along them; no arches, no statues, no pictures, no writing",
+  "GHALLBG": "Behind there are only a plain white plastered wall with one red band and a dark-red wooden pillar, out of focus: indoors, no animals",
+  "PMEN": "the servants of Achish, clean-shaven Philistine men with olive-brown skin and short dark hair under rolled red cloth bands, in knee-length tunics of deep red and dark blue with tasselled hems, without weapons",
+  "MAD": "his curly hair is tangled and wild and full of dust, his clothes are dirty and pulled crooked, his eyes are wide and rolling and stare at nothing, and saliva shines wet on his short beard",
+  "KEEPBG": "a dry, stony track winding down through the low foothills toward a wide green plain",
+  "WOMEN": "Israelite women, grown women in ankle-length long-sleeved wool dresses of cream, rust, blue and green with plain head scarves, dancing in a line with small hide hand drums",
+  "ROYAL": "He is the only one with a gold circlet and the only one in a deep red robe",
+  "SHEPH": "Israelite herdsmen in short brown wool tunics"
+ },
+ "voices": {
+  "DA": "am_puck",
+  "JO": "am_puck -1",
+  "SL": "bm_lewis",
+  "AH": "bm_daniel",
+  "PS": "am_echo",
+  "AC": "am_onyx"
+ },
+ "beats": [
+  {
+   "id": "b20_01",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David fled from Naioth in Ramah. He came to Jonathan and asked,"
+    },
+    {
+     "sp": "DA",
+     "text": "What have I done? What is my iniquity? How have I sinned against your father, that he wants to take my life?"
+    }
+   ]
+  },
+  {
+   "id": "b20_02",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Far from it!"
+    },
+    {
+     "sp": "N",
+     "text": "Jonathan replied."
+    },
+    {
+     "sp": "JO",
+     "text": "You will not die. Indeed, my father does nothing, great or small, without telling me. So why would he hide this matter from me? This cannot be true!"
+    }
+   ]
+  },
+  {
+   "id": "b20_03",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But David again vowed,"
+    },
+    {
+     "sp": "DA",
+     "text": "Your father knows very well that I have found favor in your eyes, and he has said, ‘Jonathan must not know of this, or he will be grieved.’ As surely as the LORD lives and as you yourself live, there is but a step between me and death."
+    }
+   ]
+  },
+  {
+   "id": "b20_04",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jonathan said to David,"
+    },
+    {
+     "sp": "JO",
+     "text": "Whatever you desire, I will do for you."
+    }
+   ]
+  },
+  {
+   "id": "b20_05",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David told him,"
+    },
+    {
+     "sp": "DA",
+     "text": "Look, tomorrow is the New Moon, and I am supposed to dine with the king. Instead, let me go and hide in the field until the third evening from now."
+    }
+   ]
+  },
+  {
+   "id": "b20_06",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "If your father misses me at all, tell him, ‘David urgently requested my permission to hurry to Bethlehem, his hometown, because there is an annual sacrifice for his whole clan.’"
+    }
+   ]
+  },
+  {
+   "id": "b20_07",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "If he says, ‘Good,’ then your servant is safe, but if he is enraged, you will know he has evil intentions."
+    }
+   ]
+  },
+  {
+   "id": "b20_08",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "Therefore show kindness to your servant, for you have brought me into a covenant with you before the LORD. If there is iniquity in me, then kill me yourself; why should you bring me to your father?"
+    }
+   ]
+  },
+  {
+   "id": "b20_09",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Never!"
+    },
+    {
+     "sp": "N",
+     "text": "Jonathan replied."
+    },
+    {
+     "sp": "JO",
+     "text": "If I ever found out that my father had evil intentions against you, would I not tell you?"
+    }
+   ]
+  },
+  {
+   "id": "b20_10",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David asked Jonathan,"
+    },
+    {
+     "sp": "DA",
+     "text": "Who will tell me if your father answers you harshly?"
+    }
+   ]
+  },
+  {
+   "id": "b20_11",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Come,"
+    },
+    {
+     "sp": "N",
+     "text": "he replied,"
+    },
+    {
+     "sp": "JO",
+     "text": "let us go out to the field."
+    },
+    {
+     "sp": "N",
+     "text": "So the two of them went out into the field,"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "id": "b20_12",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and Jonathan said,"
+    },
+    {
+     "sp": "JO",
+     "text": "By the LORD, the God of Israel, I will sound out my father by this time tomorrow or the next day. If he is favorable toward you, will I not send for you and tell you?"
+    }
+   ]
+  },
+  {
+   "id": "b20_13",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "But if my father intends to bring evil on you, then may the LORD punish me, and ever so severely, if I do not tell you and send you on your way in safety. May the LORD be with you, just as He has been with my father."
+    }
+   ]
+  },
+  {
+   "id": "b20_14",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "And as long as I live, treat me with the LORD’s loving devotion, that I may not die,"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "id": "b20_15",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "and do not ever cut off your loving devotion from my household—not even when the LORD cuts off every one of David’s enemies from the face of the earth."
+    }
+   ]
+  },
+  {
+   "id": "b20_16",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Jonathan made a covenant with the house of David, saying,"
+    },
+    {
+     "sp": "JO",
+     "text": "May the LORD hold David’s enemies accountable."
+    }
+   ]
+  },
+  {
+   "id": "b20_17",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Jonathan had David reaffirm his vow out of love for him, for Jonathan loved David as he loved himself."
+    }
+   ]
+  },
+  {
+   "id": "b20_18",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jonathan said to David,"
+    },
+    {
+     "sp": "JO",
+     "text": "Tomorrow is the New Moon, and you will be missed, because your seat will be empty."
+    }
+   ]
+  },
+  {
+   "id": "b20_19",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "When you have stayed three days, hurry down to the place you hid on the day this trouble began, and remain beside the stone Ezel."
+    }
+   ]
+  },
+  {
+   "id": "b20_20",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "I will shoot three arrows to the side of it, as if I were aiming at a target."
+    }
+   ]
+  },
+  {
+   "id": "b20_21",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Then I will send a boy and say, ‘Go, find the arrows!’ Now, if I expressly say to him, ‘Look, the arrows are on this side of you; bring them,’ then come, because as surely as the LORD lives, it is safe for you and there is no danger."
+    }
+   ]
+  },
+  {
+   "id": "b20_22",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "But if I say to the young man, ‘Look, the arrows are beyond you,’ then you must go, for the LORD has sent you away."
+    }
+   ]
+  },
+  {
+   "id": "b20_23",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "And as for the matter you and I have discussed, the LORD is a witness between you and me forever."
+    }
+   ]
+  },
+  {
+   "id": "b20_24",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So David hid in the field, and when the New Moon had come, the king sat down to eat."
+    }
+   ]
+  },
+  {
+   "id": "b20_25",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He sat in his usual place by the wall, opposite Jonathan and beside Abner, but David’s place was empty."
+    }
+   ]
+  },
+  {
+   "id": "b20_26",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Saul said nothing that day because he thought,"
+    },
+    {
+     "sp": "SL",
+     "text": "Something has happened to David to make him ceremonially unclean—surely he is unclean."
+    }
+   ]
+  },
+  {
+   "id": "b20_27",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But on the day after the New Moon, the second day, David’s place was still empty, and Saul asked his son Jonathan,"
+    },
+    {
+     "sp": "SL",
+     "text": "Why hasn’t the son of Jesse come to the meal either yesterday or today?"
+    }
+   ]
+  },
+  {
+   "id": "b20_28",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jonathan answered,"
+    },
+    {
+     "sp": "JO",
+     "text": "David urgently requested my permission to go to Bethlehem,"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "id": "b20_29",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "saying, ‘Please let me go, because our clan is holding a sacrifice in the city, and my brother has told me to be there. So now, if I have found favor in your eyes, please let me go and see my brothers.’ That is why he has not come to the king’s table."
+    }
+   ]
+  },
+  {
+   "id": "b20_30",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Saul’s anger burned against Jonathan, and he said to him,"
+    },
+    {
+     "sp": "SL",
+     "text": "You son of a perverse and rebellious woman! Do I not know that you have chosen the son of Jesse to your own shame and to the shame of the mother who bore you?"
+    }
+   ]
+  },
+  {
+   "id": "b20_31",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SL",
+     "text": "For as long as the son of Jesse lives on this earth, neither you nor your kingdom shall be established. Now send for him and bring him to me, for he must surely die!"
+    }
+   ]
+  },
+  {
+   "id": "b20_32",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JO",
+     "text": "Why must he be put to death?"
+    },
+    {
+     "sp": "N",
+     "text": "Jonathan replied."
+    },
+    {
+     "sp": "JO",
+     "text": "What has he done?"
+    }
+   ]
+  },
+  {
+   "id": "b20_33",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Saul hurled his spear at Jonathan to kill him. So Jonathan knew that his father was determined to kill David."
+    }
+   ]
+  },
+  {
+   "id": "b20_34",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jonathan got up from the table in fierce anger and did not eat any food that second day of the month, for he was grieved by his father’s shameful treatment of David."
+    }
+   ]
+  },
+  {
+   "id": "b20_35",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the morning Jonathan went out to the field for the appointment with David, and a small boy was with him."
+    }
+   ]
+  },
+  {
+   "id": "b20_36",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He said to the boy,"
+    },
+    {
+     "sp": "JO",
+     "text": "Run and find the arrows I shoot."
+    },
+    {
+     "sp": "N",
+     "text": "And as the boy ran, Jonathan shot an arrow beyond him."
+    }
+   ]
+  },
+  {
+   "id": "b20_37",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the boy reached the place where Jonathan’s arrow had fallen, Jonathan called to him,"
+    },
+    {
+     "sp": "JO",
+     "text": "Isn’t the arrow beyond you?"
+    }
+   ]
+  },
+  {
+   "id": "b20_38",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jonathan cried out,"
+    },
+    {
+     "sp": "JO",
+     "text": "Hurry! Make haste! Do not delay!"
+    },
+    {
+     "sp": "N",
+     "text": "So the boy picked up the arrow and returned to his master."
+    }
+   ]
+  },
+  {
+   "id": "b20_39",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     39,
+     39
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the boy did not know anything; only Jonathan and David knew the arrangement."
+    }
+   ]
+  },
+  {
+   "id": "b20_40",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     40,
+     40
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Jonathan gave his equipment to the boy and said,"
+    },
+    {
+     "sp": "JO",
+     "text": "Go, take it back to the city."
+    }
+   ]
+  },
+  {
+   "id": "b20_41",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     41,
+     41
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the young man had gone, David got up from the south side of the stone, fell facedown, and bowed three times. Then he and Jonathan kissed each other and wept together—though David wept more."
+    }
+   ]
+  },
+  {
+   "id": "b20_42",
+   "ref": {
+    "book": "1SA",
+    "ch": 20,
+    "v": [
+     42,
+     42
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Jonathan said to David,"
+    },
+    {
+     "sp": "JO",
+     "text": "Go in peace, for the two of us have sworn in the name of the LORD, saying, ‘May the LORD be a witness between you and me, and between your descendants and mine forever.’"
+    },
+    {
+     "sp": "N",
+     "text": "Then David got up and departed, and Jonathan went back into the city."
+    }
+   ]
+  },
+  {
+   "id": "b21_01",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David came to Nob, to Ahimelech the priest. And when Ahimelech met David, he trembled and asked him,"
+    },
+    {
+     "sp": "AH",
+     "text": "Why are you alone? Why is no one with you?"
+    }
+   ]
+  },
+  {
+   "id": "b21_02",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "The king has given me a mission,"
+    },
+    {
+     "sp": "N",
+     "text": "David replied."
+    },
+    {
+     "sp": "DA",
+     "text": "He told me no one is to know about the mission on which I am sending you. And I have directed my young men to meet me at a certain place."
+    }
+   ]
+  },
+  {
+   "id": "b21_03",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "Now then, what do you have on hand? Give me five loaves of bread, or whatever can be found."
+    }
+   ]
+  },
+  {
+   "id": "b21_04",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AH",
+     "text": "There is no common bread on hand,"
+    },
+    {
+     "sp": "N",
+     "text": "the priest replied,"
+    },
+    {
+     "sp": "AH",
+     "text": "but there is some consecrated bread—provided that the young men have kept themselves from women."
+    }
+   ]
+  },
+  {
+   "id": "b21_05",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "David answered,"
+    },
+    {
+     "sp": "DA",
+     "text": "Women have indeed been kept from us, as is usual when I set out. And the bodies of the young men are holy even on common missions. How much more so today!"
+    }
+   ]
+  },
+  {
+   "id": "b21_06",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the priest gave him the consecrated bread, since there was no bread there but the Bread of the Presence, which had been removed from before the LORD and replaced with hot bread on the day it was taken away."
+    }
+   ]
+  },
+  {
+   "id": "b21_07",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now one of Saul’s servants was there that day, detained before the LORD. And his name was Doeg the Edomite, the chief shepherd for Saul."
+    }
+   ]
+  },
+  {
+   "id": "b21_08",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then David asked Ahimelech,"
+    },
+    {
+     "sp": "DA",
+     "text": "Is there not a spear or sword on hand here? For I have brought neither my sword nor my weapons with me, because the king’s mission was urgent."
+    }
+   ]
+  },
+  {
+   "id": "b21_09",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The priest replied,"
+    },
+    {
+     "sp": "AH",
+     "text": "The sword of Goliath the Philistine, whom you killed in the Valley of Elah, is here; it is wrapped in a cloth behind the ephod. If you want, you may take it. For there is no other but this one here."
+    },
+    {
+     "sp": "N",
+     "text": "And David said,"
+    },
+    {
+     "sp": "DA",
+     "text": "There is none like it; give it to me."
+    }
+   ]
+  },
+  {
+   "id": "b21_10",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "That day David fled from Saul and went to Achish king of Gath."
+    }
+   ]
+  },
+  {
+   "id": "b21_11",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But the servants of Achish said to him,"
+    },
+    {
+     "sp": "PS",
+     "text": "Is this not David, the king of the land? Did they not sing about him in their dances, saying: ‘Saul has slain his thousands, and David his tens of thousands’?"
+    }
+   ]
+  },
+  {
+   "id": "b21_12",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now David took these words to heart and was very much afraid of Achish the king of Gath."
+    }
+   ]
+  },
+  {
+   "id": "p56_03",
+   "ref": {
+    "book": "PSA",
+    "ch": 56,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "When I am afraid, I put my trust in You."
+    }
+   ]
+  },
+  {
+   "id": "p56_04",
+   "ref": {
+    "book": "PSA",
+    "ch": 56,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "In God, whose word I praise— in God I trust. I will not be afraid. What can man do to me?"
+    }
+   ]
+  },
+  {
+   "id": "b21_13",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So he changed his behavior before them and feigned madness in their hands; he scratched on the doors of the gate and let his saliva run down his beard."
+    }
+   ]
+  },
+  {
+   "id": "b21_14",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Achish said to his servants,"
+    },
+    {
+     "sp": "AC",
+     "text": "Look, you can see that the man is insane! Why have you brought him to me?"
+    }
+   ]
+  },
+  {
+   "id": "b21_15",
+   "ref": {
+    "book": "1SA",
+    "ch": 21,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AC",
+     "text": "Am I in need of madmen, that you have brought this man to rave in my presence? Must this man come into my house?"
+    }
+   ]
+  },
+  {
+   "id": "p34_04",
+   "ref": {
+    "book": "PSA",
+    "ch": 34,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "I sought the LORD, and He answered me; He delivered me from all my fears."
+    }
+   ]
+  },
+  {
+   "id": "p34_06",
+   "ref": {
+    "book": "PSA",
+    "ch": 34,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "This poor man called out, and the LORD heard him; He saved him from all his troubles."
+    }
+   ]
+  },
+  {
+   "id": "p34_18",
+   "ref": {
+    "book": "PSA",
+    "ch": 34,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "The LORD is near to the brokenhearted; He saves the contrite in spirit."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-AHIMELECH",
+   "verses": "",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {AHIM}: full-body front view and a head-and-shoulders portrait side by side, the same person twice, plain warm-grey background, standing calmly with empty hands. {SHEETBG}."
+  },
+  {
+   "id": "REF-DOEG",
+   "verses": "",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {DOEG}: full-body front view and a head-and-shoulders portrait side by side, the same person twice, plain warm-grey background, standing calmly with empty hands. {SHEETBG}."
+  },
+  {
+   "id": "REF-ACHISH",
+   "verses": "",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ACHISH}: full-body front view and a head-and-shoulders portrait side by side, the same person twice, plain warm-grey background, standing calmly with empty hands. {SHEETBG}."
+  },
+  {
+   "id": "REF-ARROW-BOY",
+   "verses": "",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BOY}: full-body front view and a head-and-shoulders portrait side by side, the same person twice, plain warm-grey background, standing calmly with empty hands. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "verses": "20:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "At first light on a stony hill path: {DAVID_C}, runs hard toward us along the path, looking back over his shoulder, dusty and out of breath. {NOWEAP}. {ONE}. {FIELDBG}. Wide view."
+  },
+  {
+   "id": "A01b",
+   "verses": "20:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "At the corner of a plain field-stone house in the village of Gibeah at dawn: {DAVID_C}, dusty and breathless, grips the arm of {JONATHAN}, who has just stepped out and stares at him in surprise. {TWO}. Medium view."
+  },
+  {
+   "id": "A01c",
+   "verses": "20:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of the face and shoulders of {DAVID_C}, pleading, his brow drawn together, dust on his cheeks, one open hand pressed to his chest. {ONE}. Behind him there is only a rough grey field-stone wall, out of focus."
+  },
+  {
+   "id": "A02a",
+   "verses": "20:2",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "Close view of the face and shoulders of {JONATHAN}, shaking his head in disbelief, sure of himself and warm. {ONE}. Behind him there is only a rough grey field-stone wall, out of focus."
+  },
+  {
+   "id": "A02b",
+   "verses": "20:2",
+   "tag": "I",
+   "refs": [
+    "SAUL",
+    "JONATHAN"
+   ],
+   "prompt": "As a memory: {SAUL}, seated on {SEAT}, leans over to speak privately to {JONATHAN}, who stands beside him and bends to listen. {SHALLBG}. {TWO}. {MEMORY}. Medium view."
+  },
+  {
+   "id": "A03a",
+   "verses": "20:3",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "Beside a rough grey field-stone wall: {DAVID_C}, lifts his right hand toward the sky as he swears an oath, looking straight at {JONATHAN}, who listens with growing alarm. {TWO}. Medium view."
+  },
+  {
+   "id": "A03b",
+   "verses": "20:3",
+   "tag": "I",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "In a shadowed corner of a stone hall: {SAUL}, stands half turned away with a finger laid on his closed lips, brooding over a secret. {SHALLBG}. {ONE}. Medium close view."
+  },
+  {
+   "id": "A03c",
+   "verses": "20:3",
+   "tag": "D",
+   "refs": [],
+   "prompt": "Seen from straight above: two feet in worn leather sandals, a man's, standing at the very edge of a cliff of pale limestone, the toes at the brink, and far below a deep dark ravine in blue shadow. Only the feet and the hem of a wool tunic are in the frame. Very close view."
+  },
+  {
+   "id": "A04a",
+   "verses": "20:4",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "{JONATHAN}, lays both hands firmly on the shoulders of {DAVID_C}, and looks him in the eyes with complete loyalty. {TWO}. Behind them there is only a rough grey field-stone wall. Medium close view."
+  },
+  {
+   "id": "A05a",
+   "verses": "20:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Evening over {GIBEAH}, dark against a clear dusk sky, and above it {NEWMOON}. No people anywhere. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "A05b",
+   "verses": "20:5",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "{DAVID_C}, crouches and draws his plan with one finger in the dust while {JONATHAN}, crouches opposite and watches closely. The marks are only two plain lines and one round pebble, no letters. {TWO}. Behind them there is only a rough grey field-stone wall. Medium view."
+  },
+  {
+   "id": "A05c",
+   "verses": "20:5",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "As something planned: {DAVID_C}, lies flat on his stomach hidden in tall dry grass, only his head and shoulders showing between the stems, watching. {ONE}. {IMAGINED}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A06a",
+   "verses": "20:6",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something spoken of: {BETHLEHEM}. In the lane a large family of {ISRAEL}, walks together up to a yard where a table is laid with bread. {IMAGINED}. No animals. Wide view."
+  },
+  {
+   "id": "A06b",
+   "verses": "20:6",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something spoken of: a wide family circle of {ISRAEL}, old men, mothers and children, seated on mats in a yard under an old olive tree, sharing bread and roast meat. {IMAGINED}. No knives. Medium view."
+  },
+  {
+   "id": "A07a",
+   "verses": "20:7",
+   "tag": "I",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "{SAUL}, leans back in {SEAT}, with an open, easy look and one hand raised in mild consent. {SHALLBG}. {ONE}. Medium view."
+  },
+  {
+   "id": "A07b",
+   "verses": "20:7",
+   "tag": "I",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "The same king in sudden rage: {SAUL}, leans forward out of the darkness, his jaw set hard, his fist clenched on the arm of a heavy wooden chair, half his face in black shadow. {SHALLBG}. {ONE}. Close view."
+  },
+  {
+   "id": "A08a",
+   "verses": "20:8",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "{DAVID_C}, kneels on one knee and holds both his empty open hands out to {JONATHAN}, begging him for kindness. {TWO}. Behind them there is only a rough grey field-stone wall in cool morning light. Medium view."
+  },
+  {
+   "id": "A08b",
+   "verses": "20:8",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As a memory: two men's hands, one sun-browned and one paler, clasp each other firmly by the forearm; a folded robe, a sheathed sword and {BOW}, lie on the grass below. {HANDS}. {MEMORY}. Very close view."
+  },
+  {
+   "id": "A09a",
+   "verses": "20:9",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "{JONATHAN}, pulls {DAVID_C}, up by both arms from his knees, shocked and fierce with love. {TWO}. Behind them there is only a rough grey field-stone wall. Medium view."
+  },
+  {
+   "id": "A10a",
+   "verses": "20:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of the face of {DAVID_C}, seen in three-quarter profile, anxious, looking along an empty lane between low stone houses as if someone might come. {ONE}. Medium close view."
+  },
+  {
+   "id": "A11a",
+   "verses": "20:11",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "Seen from behind: {DAVID_C}, and {JONATHAN}, walk side by side out of the village along a path into {FIELD}, in clear morning light. {TWO}. Wide view."
+  },
+  {
+   "id": "A11b",
+   "verses": "20:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{FIELD}, in clear morning light, and far off in the middle of it {EZEL}. {EMPTY}. Very wide view from a low hill."
+  },
+  {
+   "id": "A12a",
+   "verses": "20:12",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "In {FIELD}: {JONATHAN}, raises his right hand to heaven and swears, his face lifted, while {DAVID_C}, stands before him listening. {TWO}. No tents, no walls. Medium view."
+  },
+  {
+   "id": "A12b",
+   "verses": "20:12",
+   "tag": "I",
+   "refs": [
+    "JONATHAN",
+    "SAUL"
+   ],
+   "prompt": "As something planned: {JONATHAN}, stands before the chair of {SAUL}, and studies the king's face carefully. {SHALLBG}. {TWO}. {IMAGINED}. Medium view."
+  },
+  {
+   "id": "A12c",
+   "verses": "20:12",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something planned: a lone runner, an Israelite servant in a plain brown wool tunic, runs along a hill path at sunrise carrying a message in his memory, both hands empty. Exactly one person. {IMAGINED}. {HILLSJ}. Wide view."
+  },
+  {
+   "id": "A13a",
+   "verses": "20:13",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "Close view of {JONATHAN}, his right hand flat on his heart, grave and unflinching as he takes a curse on himself if he fails his friend. {ONE}. {FIELDBG}."
+  },
+  {
+   "id": "A13b",
+   "verses": "20:13",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "As something planned: {DAVID_C}, seen from behind, walks away alone over a ridge into a wide, dim valley with one clear band of light at the horizon. {NOWEAP}. {ONE}. {IMAGINED}. Wide view."
+  },
+  {
+   "id": "A13c",
+   "verses": "20:13",
+   "tag": "I",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "As a memory: {SAUL}, in his strong days, stands on a hilltop at sunrise with {SPEAR}, upright in his hand, looking out over his land, calm and sure. {ONE}. {MEMORY}. Wide view."
+  },
+  {
+   "id": "A14a",
+   "verses": "20:14",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "In {FIELD}: {JONATHAN}, now the one who pleads, holds the hand of {DAVID_C}, between both of his own and looks at him with grave, clear eyes that see what is coming. {TWO}. No tents, no walls. Medium close view."
+  },
+  {
+   "id": "A15a",
+   "verses": "20:15",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something spoken of: the doorway of a well-built stone house at dusk, where a mature Israelite mother of about thirty-five in a blue wool dress and head scarf stands with one hand on the shoulder of a small boy of five in a cream tunic, warm lamplight behind them. Exactly two people. {IMAGINED}. Medium view."
+  },
+  {
+   "id": "A15b",
+   "verses": "20:15",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something spoken of: a wide dark plain where broken spears, split shields and torn banners without any sign lie scattered in the grass, and above them a great storm cloud is passing away. {EMPTY}. {NOBLOOD}, no bodies. {IMAGINED}. Very wide view."
+  },
+  {
+   "id": "A16a",
+   "verses": "20:16",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "In {FIELD}: {JONATHAN}, and {DAVID_C}, stand face to face and clasp each other by the right forearm, sealing a covenant, under a wide bright sky. {TWO}. {NOHALO}. Medium wide view."
+  },
+  {
+   "id": "A17a",
+   "verses": "20:17",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of {DAVID_C}, his right hand raised in an oath, deeply moved, looking at someone just outside the picture. {ONE}. {FIELDBG}."
+  },
+  {
+   "id": "A17b",
+   "verses": "20:17",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "In {FIELD}: {JONATHAN}, embraces {DAVID_C}, as a brother, heads side by side, one hand on the back of his friend's shoulder. Heads and shoulders only. {TWO}. Close view."
+  },
+  {
+   "id": "A18a",
+   "verses": "20:18",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something foreseen: the king's table in a stone hall, {FEAST}, and at its near side {EMPTYSEAT}. No people are in the picture. {IMAGINED}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A19a",
+   "verses": "20:19",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "{JONATHAN}, points across the grass with an outstretched arm to {EZEL}, some distance away; {DAVID_C}, follows his arm with his eyes. {TWO}. {FIELDBG}. Wide view."
+  },
+  {
+   "id": "A19b",
+   "verses": "20:19",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, lays his palm flat against the rough face of {EZEL}, and looks it over as a hiding place. {ONE}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A20a",
+   "verses": "20:20",
+   "tag": "I",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "As something planned: {JONATHAN}, in side view, stands in the open field with {BOW}, drawn, one arrow on the string, aiming low over the grass from left to right. {QUIVER} hangs at his hip. {ONE}. {IMAGINED}. {FIELDBG}. Medium wide view."
+  },
+  {
+   "id": "A20b",
+   "verses": "20:20",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Three arrows, exactly three and no more, lie side by side with clear gaps between them on a flat grey stone: each {ARROW}. {EMPTY}. Very close view."
+  },
+  {
+   "id": "A21a",
+   "verses": "20:21",
+   "tag": "I",
+   "refs": [
+    "BOY"
+   ],
+   "prompt": "As something planned: {BOY}, bends in dry grass and picks up an arrow, looking back cheerfully over his shoulder. {ONE}. {IMAGINED}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A21b",
+   "verses": "20:21",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "As something hoped for: {DAVID_C}, steps out from behind a huge grey boulder into full, clear sunlight, his face open with relief. {NOWEAP}. {ONE}. {NOHALO}. {IMAGINED}. {FIELDBG}. Medium wide view."
+  },
+  {
+   "id": "A22a",
+   "verses": "20:22",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something feared: one single arrow stands slanting in the dry earth far out in an empty field, and beyond it a pale path leads away to distant dark hills. The arrow is {ARROW}. {EMPTY}. {IMAGINED}. Wide view from close to the ground."
+  },
+  {
+   "id": "A22b",
+   "verses": "20:22",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "Close view of two faces in profile: {JONATHAN}, on the left, and {DAVID_C}, on the right, look at each other in silence, both knowing what the second sign would mean. {TWO}. {FIELDBG}."
+  },
+  {
+   "id": "A23a",
+   "verses": "20:23",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "Seen from far off: two small figures, {JONATHAN}, and {DAVID_C}, stand together in the middle of {FIELD}, under an immense sky full of slow, lit clouds. {TWO}. No figure and no face in the clouds. Very wide view."
+  },
+  {
+   "id": "A24a",
+   "verses": "20:24",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "At dusk: {DAVID_C}, sits hidden with his back against the shadowed side of a huge grey boulder, knees drawn up, his mantle or cloak pulled round him, alone, looking up. {NOWEAP}. {ONE}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A24b",
+   "verses": "20:24",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "New Moon evening: {SAUL}, lowers himself into his place at the king's table, {FEAST}, in {SHALL}. Two clay oil lamps burn on the table. Servants, {SERVANTS}, stand back along the wall. {ROYAL}. Wide view."
+  },
+  {
+   "id": "A25a",
+   "verses": "20:25",
+   "tag": "T",
+   "refs": [
+    "SAUL",
+    "ABNER",
+    "JONATHAN"
+   ],
+   "prompt": "In {SHALL}: a long low table, {FEAST}. On the far side, with his back to the rough stone wall, sits {SAUL}, in the middle; beside him on the right sits {ABNER}. On the near side, opposite the king and seen from the side, sits {JONATHAN}. Next to Jonathan is one empty wooden stool. {THREEP}. Two small clay oil lamps. Wide view."
+  },
+  {
+   "id": "A25b",
+   "verses": "20:25",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTYSEAT}, at the edge of the king's table, in warm lamplight, with deep shadow behind. No people are in the picture, no hands. Close view."
+  },
+  {
+   "id": "A26a",
+   "verses": "20:26",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Close view of {SAUL}, at table in lamplight, a piece of bread forgotten in his hand, his suspicious eyes turned sideways toward something outside the picture. {ONE}. {SHALLBG}."
+  },
+  {
+   "id": "A26b",
+   "verses": "20:26",
+   "tag": "T",
+   "refs": [
+    "SAUL",
+    "JONATHAN"
+   ],
+   "prompt": "Across a lamplit table of bread and clay cups: in the foreground, seen from the side, {JONATHAN}, keeps his eyes lowered on his bowl, tense; across from him {SAUL}, watches the empty stool and says nothing. {TWO}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A27a",
+   "verses": "20:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The next day: the same empty place at the king's table in plain grey daylight, {EMPTYSEAT}. No people are in the picture. A bare rough stone wall behind. Close view from the side."
+  },
+  {
+   "id": "A27b",
+   "verses": "20:27",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "In grey daylight at the table: {SAUL}, leans forward with one finger pointed at an empty wooden stool, demanding an answer from someone outside the picture. {ONE}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A27c",
+   "verses": "20:27",
+   "tag": "T",
+   "refs": [
+    "SAUL",
+    "ABNER",
+    "JONATHAN"
+   ],
+   "prompt": "In {SHALL}, in grey daylight, at the long table with bread and clay bowls: {SAUL}, with his back to the wall stares across at {JONATHAN}; beside the king {ABNER}, has stopped eating and looks down at his bowl. One wooden stool is empty. {THREEP}. Medium wide view."
+  },
+  {
+   "id": "A28a",
+   "verses": "20:28",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "{JONATHAN}, seated at the table in grey daylight, answers with a calm, careful face, one open hand resting on the wood beside a loaf of bread. {ONE}. {SHALLBG}. Medium close view."
+  },
+  {
+   "id": "A28b",
+   "verses": "20:28",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something told: {BETHLEHEM}, seen across a valley in soft light with a pale road leading up to it. {EMPTY}. {IMAGINED}. Very wide view."
+  },
+  {
+   "id": "A29a",
+   "verses": "20:29",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something told: seven grown brothers, {ISRAEL}, men only, stand in one row before a low stone wall in a village yard, looking out expectantly for someone who is on his way. {IMAGINED}. Medium view."
+  },
+  {
+   "id": "A29b",
+   "verses": "20:29",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "SAUL"
+   ],
+   "prompt": "Over the shoulder of {SAUL}, whose back and gold circlet are dark in the foreground, we see {JONATHAN}, seated across the table finishing his story and holding the king's gaze. {TWO}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A30a",
+   "verses": "20:30",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Close view of {SAUL}, his face dark with fury, veins standing in his forehead, brows driven down, teeth clenched, lamplight from below. {ONE}. {SHALLBG}. {NOBLOOD}."
+  },
+  {
+   "id": "A30b",
+   "verses": "20:30",
+   "tag": "T",
+   "refs": [
+    "SAUL",
+    "JONATHAN"
+   ],
+   "prompt": "{SAUL}, has risen to his full height behind the table and points down with a straight arm at {JONATHAN}, who sits rigid on the near side with his head up. Clay cups are overturned on the table. {TWO}. {SHALLBG}. Medium wide view."
+  },
+  {
+   "id": "A30c",
+   "verses": "20:30",
+   "tag": "I",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "Close view of {JONATHAN}, stung by an insult, his face burning, jaw tight, eyes bright and steady, refusing to answer. {ONE}. {SHALLBG}."
+  },
+  {
+   "id": "A31a",
+   "verses": "20:31",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{SEAT}, empty, with a simple gold circlet lying on it, in a dark stone hall, one narrow shaft of grey daylight falling across it. {EMPTY}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A31b",
+   "verses": "20:31",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "{SAUL}, brings his fist down on the table among the bread and bowls, giving an order that a man must die, his other arm flung out toward the door. {ONE}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A32a",
+   "verses": "20:32",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "{JONATHAN}, has stood up from the table and spreads both empty hands wide in protest, asking what the man has done, brave and indignant. {ONE}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A33a",
+   "verses": "20:33",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "{SAUL}, standing, has seized {SPEAR}, and draws it back over his shoulder with his right hand, his robe swinging, lamplight and shadow behind him. {ONE}. {NOBLOOD}. {SHALLBG}. Medium wide view, dynamic diagonal composition."
+  },
+  {
+   "id": "A33b",
+   "verses": "20:33",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "The instant after: {JONATHAN}, has thrown himself aside, one arm up, and behind him {SPEAR}, stands quivering in the wooden post where he had been standing, its bronze head sunk in the wood. He is unhurt. {ONE}. {NOBLOOD}. {SHALLBG}. Medium view."
+  },
+  {
+   "id": "A33c",
+   "verses": "20:33",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: the bronze head of a spear sunk deep in a rough wooden post, with long splinters round it, deep shadow behind. No people, no hands. {NOBLOOD}."
+  },
+  {
+   "id": "A34a",
+   "verses": "20:34",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "{JONATHAN}, strides away from the table toward us in fierce anger, his face set, his untouched bread and bowl left behind him on the table. {ONE}. {SHALLBG}. Medium wide view."
+  },
+  {
+   "id": "A34b",
+   "verses": "20:34",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "Alone in a dark stone passage: {JONATHAN}, leans his forehead and one forearm against the rough wall, grieving for his friend. {ONE}. No lamp. Medium close view, seen from the side."
+  },
+  {
+   "id": "A35a",
+   "verses": "20:35",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "BOY"
+   ],
+   "prompt": "Early morning: {JONATHAN}, with {BOW}, in his hand and {QUIVER}, on his back, walks out into {FIELD}, and {BOY}, trots beside him, his head no higher than the man's belt. {TWO}. Wide view."
+  },
+  {
+   "id": "A35b",
+   "verses": "20:35",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, crouches behind the shadowed side of a huge grey boulder and listens, one hand on the stone, not daring to look out. {NOWEAP}. {ONE}. {FIELDBG}. Medium close view."
+  },
+  {
+   "id": "A36a",
+   "verses": "20:36",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "BOY"
+   ],
+   "prompt": "In {FIELD}: {JONATHAN}, bends down with one hand on the shoulder of {BOY}, and points out over the field, telling him to run. {TWO}. Medium view."
+  },
+  {
+   "id": "A36b",
+   "verses": "20:36",
+   "tag": "T",
+   "refs": [
+    "BOY"
+   ],
+   "prompt": "{BOY}, runs as fast as he can through tall dry grass, in side view from left to right, arms pumping, both hands empty. {ONE}. {FIELDBG}. Medium wide view."
+  },
+  {
+   "id": "A36c",
+   "verses": "20:36",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "{JONATHAN}, stands in side view and draws {BOW}, to its full bend, the arrow at his cheek, aiming high and far from left to right, his eyes full of sorrow. {ONE}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A36d",
+   "verses": "20:36",
+   "tag": "T",
+   "refs": [],
+   "prompt": "One arrow in flight, high over {FIELD}, very small against a wide pale morning sky; far below, a tiny running boy in a yellow tunic. Exactly one arrow. Very wide view."
+  },
+  {
+   "id": "A37a",
+   "verses": "20:37",
+   "tag": "T",
+   "refs": [
+    "BOY"
+   ],
+   "prompt": "{BOY}, stops short in the grass and turns his head back to listen, one hand behind his ear; beyond him in the distance an arrow stands slanting in the earth. {ONE}. {FIELDBG}. Medium wide view."
+  },
+  {
+   "id": "A37b",
+   "verses": "20:37",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "{JONATHAN}, the bow lowered in his left hand, cups his right hand beside his mouth and calls across the field, his face tight with pain. {ONE}. {FIELDBG}. Medium close view."
+  },
+  {
+   "id": "A37c",
+   "verses": "20:37",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view behind a huge grey boulder: {DAVID_C}, has closed his eyes and leans the back of his head against the rough stone; he has heard the sign and understands. {ONE}. {FIELDBG}."
+  },
+  {
+   "id": "A38a",
+   "verses": "20:38",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "BOY"
+   ],
+   "prompt": "{JONATHAN}, small in the foreground and seen from behind, waves his arm urgently toward the far hills; far out in the field {BOY}, bends to pull an arrow from the ground. {TWO}. {FIELDBG}. Wide view."
+  },
+  {
+   "id": "A38b",
+   "verses": "20:38",
+   "tag": "T",
+   "refs": [
+    "BOY",
+    "JONATHAN"
+   ],
+   "prompt": "{BOY}, out of breath and proud, holds up one arrow in both hands to {JONATHAN}, who looks not at him but over his head toward a great grey boulder. {TWO}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A39a",
+   "verses": "20:39",
+   "tag": "T",
+   "refs": [
+    "BOY"
+   ],
+   "prompt": "Close view of {BOY}, looking up, cheerful and quite unaware of anything, an arrow against his shoulder. {ONE}. {FIELDBG}."
+  },
+  {
+   "id": "A40a",
+   "verses": "20:40",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "BOY"
+   ],
+   "prompt": "{JONATHAN}, hangs {QUIVER}, over the shoulder of {BOY}, who already holds the long bow in his arms, nearly as tall as he is. {TWO}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A40b",
+   "verses": "20:40",
+   "tag": "T",
+   "refs": [
+    "BOY"
+   ],
+   "prompt": "Seen from behind: {BOY}, walks away along a pale path toward the distant village on its hill, the big bow over his shoulder and the quiver on his back. {ONE}. Low bare hills. Wide view."
+  },
+  {
+   "id": "A41a",
+   "verses": "20:41",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, rises stiffly from the shadowed south side of {EZEL}, one hand on the stone, looking toward someone in the open field. {NOWEAP}. {ONE}. {FIELDBG}. Medium wide view."
+  },
+  {
+   "id": "A41b",
+   "verses": "20:41",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "In the open grass beside a huge grey boulder: {DAVID_C}, lies facedown, his forehead on the ground, knees and hands on the earth, bowing low before {JONATHAN}, who stands before him with his empty hands half held out. {TWO}. {FIELDBG}. Wide view."
+  },
+  {
+   "id": "A41c",
+   "verses": "20:41",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "{JONATHAN}, and {DAVID_C}, hold each other by the shoulders in farewell, and Jonathan kisses his friend's cheek as a brother, both men overcome with sorrow. Heads and shoulders only. {TWO}. {FIELDBG}. Close view."
+  },
+  {
+   "id": "A41d",
+   "verses": "20:41",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "Close view: {DAVID_C}, his face buried against the shoulder of {JONATHAN}, bowed with grief, while his friend holds him and looks away over the field with full eyes. {TWO}. {FIELDBG}."
+  },
+  {
+   "id": "A42a",
+   "verses": "20:42",
+   "tag": "T",
+   "refs": [
+    "JONATHAN",
+    "DAVID_C"
+   ],
+   "prompt": "{JONATHAN}, stands before {DAVID_C}, one hand on his friend's shoulder and the other raised to heaven, speaking a blessing and an oath; morning light on the grass. {TWO}. {NOHALO}. {FIELDBG}. Medium view."
+  },
+  {
+   "id": "A42b",
+   "verses": "20:42",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something spoken of: two lines of descendants, on the left a father, a son and a small grandson in cream wool, on the right a father, a son and a small grandson in brown wool, stand facing each other on a hilltop at dawn, and the two small boys in the middle hold hands. Exactly six people. {IMAGINED}. Wide view."
+  },
+  {
+   "id": "A42c",
+   "verses": "20:42",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "JONATHAN"
+   ],
+   "prompt": "Very wide view from above of {FIELD}, with one great grey boulder in the middle: on the left {DAVID_C}, small, walks away toward empty dark hills; on the right {JONATHAN}, small, walks away toward a far village on a hill. A wide empty space lies between them. {TWO}."
+  },
+  {
+   "id": "A42d",
+   "verses": "20:42",
+   "tag": "T",
+   "refs": [
+    "JONATHAN"
+   ],
+   "prompt": "At the low stone gate of the village of Gibeah: {JONATHAN}, seen from behind, has stopped with one hand on the gatepost and looks back over his shoulder at the empty field. {ONE}. Medium view."
+  },
+  {
+   "id": "B01a",
+   "verses": "21:1",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Late afternoon: {DAVID_C}, alone, tired and hungry, climbs a stony path toward {NOBH}. {NOWEAP}. {ONE}. Wide view."
+  },
+  {
+   "id": "B01b",
+   "verses": "21:1",
+   "tag": "T",
+   "refs": [
+    "AHIM",
+    "DAVID_C"
+   ],
+   "prompt": "At the plain doorway of a stone building in the village of Nob: {AHIM}, comes out and stops, trembling, his hands drawn up to his chest, staring at {DAVID_C}, who stands before him alone. {TWO}. Medium wide view."
+  },
+  {
+   "id": "B01c",
+   "verses": "21:1",
+   "tag": "T",
+   "refs": [
+    "AHIM"
+   ],
+   "prompt": "Close view of {AHIM}, frightened, his eyes searching past his visitor for soldiers who are not there. {ONE}. Behind him there is only a pale field-stone wall, out of focus."
+  },
+  {
+   "id": "B01d",
+   "verses": "21:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The empty path up to {NOBH}, seen from the doorway of a stone building: not one person on it, long evening shadows. {EMPTY}. Wide view."
+  },
+  {
+   "id": "B02a",
+   "verses": "21:2",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "AHIM"
+   ],
+   "prompt": "{DAVID_C}, leans close to {AHIM}, and speaks in confidence, one hand half raised for secrecy, his eyes sliding away from the priest's. {TWO}. Behind them there is only a pale field-stone wall. Medium close view."
+  },
+  {
+   "id": "B02b",
+   "verses": "21:2",
+   "tag": "I",
+   "refs": [
+    "SAUL",
+    "DAVID_C"
+   ],
+   "prompt": "As something told: {SAUL}, seated on {SEAT}, gives an order with a raised finger to {DAVID_C}, who bows his head before him. {TWO}. {SHALLBG}. {IMAGINED}. Medium view."
+  },
+  {
+   "id": "B02c",
+   "verses": "21:2",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As something told: a small band of young {ISRAEL}, men only, unarmed, wait seated under one big oak in a lonely hollow of the hills at dusk. {IMAGINED}. Wide view."
+  },
+  {
+   "id": "B03a",
+   "verses": "21:3",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, holds out one hand with its five fingers spread, asking for bread, his face hollow with hunger. {ONE}. Behind him there is only a pale field-stone wall, out of focus. Medium close view."
+  },
+  {
+   "id": "B04a",
+   "verses": "21:4",
+   "tag": "T",
+   "refs": [
+    "AHIM"
+   ],
+   "prompt": "In a plain storeroom of pale field stone: {AHIM}, turns over an empty wide basket to show that there is nothing in it, shaking his head. {ONE}. Bare shelves of rough wood behind him. Medium view."
+  },
+  {
+   "id": "B04b",
+   "verses": "21:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {SANCT}: a basket lined with white linen and filled with {HOLYBREAD}, stands on a plain wooden bench in a soft beam of daylight. {EMPTY}. Medium close view."
+  },
+  {
+   "id": "B04c",
+   "verses": "21:4",
+   "tag": "T",
+   "refs": [
+    "AHIM",
+    "DAVID_C"
+   ],
+   "prompt": "In a plain stone doorway: {AHIM}, raises one careful finger as he sets a condition, and {DAVID_C}, listens. {TWO}. {SANCTBG}. Medium view."
+  },
+  {
+   "id": "B05a",
+   "verses": "21:5",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of {DAVID_C}, answering firmly, his chin up, one hand laid flat on his chest. {ONE}. {SANCTBG}."
+  },
+  {
+   "id": "B05b",
+   "verses": "21:5",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As a memory of the field: a small troop of {ISRAEL}, men only, marches in good order along a hill road at dawn, faces grave and disciplined, bundles on their backs. {MEMORY}. {HILLSJ}. Wide view."
+  },
+  {
+   "id": "B06a",
+   "verses": "21:6",
+   "tag": "T",
+   "refs": [
+    "AHIM",
+    "DAVID_C"
+   ],
+   "prompt": "In {SANCT}: {AHIM}, lays {HOLYBREAD}, in the two open hands of {DAVID_C}, who bows his head. {TWO}. Medium view."
+  },
+  {
+   "id": "B06b",
+   "verses": "21:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{GOLDTABLE}, stands before a heavy curtain of blue, purple and scarlet: on it two even stacks of {HOLYBREAD}, fresh and warm, and a small gold bowl. {EMPTY}. {SANCTBG}. Medium close view."
+  },
+  {
+   "id": "B06c",
+   "verses": "21:6",
+   "tag": "T",
+   "refs": [
+    "AHIM"
+   ],
+   "prompt": "As a memory of the same day: {AHIM}, in side view, sets a fresh round loaf on {GOLDTABLE}, before the great curtain of blue, purple and scarlet. {ONE}. {MEMORY}. Medium view."
+  },
+  {
+   "id": "B07a",
+   "verses": "21:7",
+   "tag": "T",
+   "refs": [
+    "DOEG"
+   ],
+   "prompt": "Half hidden in the shadow of a plain stone doorway: {DOEG}, stands and watches in silence, arms at his sides, his narrow eyes on something in the light. {ONE}. Behind him there is only shadow. Medium view."
+  },
+  {
+   "id": "B07b",
+   "verses": "21:7",
+   "tag": "T",
+   "refs": [
+    "DOEG",
+    "DAVID_C",
+    "AHIM"
+   ],
+   "prompt": "In {SANCT}: in the bright middle distance {DAVID_C}, and {AHIM}, talk together with their heads close; in the dark foreground, large and seen from behind and the side, {DOEG}, listens beside a stone doorpost. {THREEP}. Medium wide view."
+  },
+  {
+   "id": "B07c",
+   "verses": "21:7",
+   "tag": "I",
+   "refs": [
+    "DOEG"
+   ],
+   "prompt": "As a memory: {DOEG}, stands on a hillside among big flocks of white and brown sheep, a plain straight wooden staff in his hand, giving orders with a pointing arm to two {SHEPH}. Exactly three people. {MEMORY}. {HILLSJ}. Wide view."
+  },
+  {
+   "id": "B08a",
+   "verses": "21:8",
+   "tag": "T",
+   "refs": [
+    "DAVID_C",
+    "AHIM"
+   ],
+   "prompt": "{DAVID_C}, opens his empty hands and looks round the bare room for a weapon while {AHIM}, watches uneasily. {TWO}. {SANCTBG}. Medium view."
+  },
+  {
+   "id": "B09a",
+   "verses": "21:9",
+   "tag": "T",
+   "refs": [
+    "AHIM"
+   ],
+   "prompt": "In {SANCT}: {AHIM}, points with an open hand to {EPHOD}, and behind it, leaning against the wall in shadow, {WRAPPED}. {ONE}. Medium wide view."
+  },
+  {
+   "id": "B09b",
+   "verses": "21:9",
+   "tag": "I",
+   "refs": [
+    "GOLIATH"
+   ],
+   "prompt": "As a memory: {GOLIATH}, stands on a dry valley floor against a stormy sky, seen from far below so that he towers over us, his sheathed sword at his side. {ARMED}. {ONE}. {MEMORY}. Low, wide view."
+  },
+  {
+   "id": "B09c",
+   "verses": "21:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two hands of an old priest in white linen sleeves fold back thick dark-brown cloth from the heavy bronze hilt of {GSWORD}, lying on a stone bench. {HANDS}. {SANCTBG}. Very close view."
+  },
+  {
+   "id": "B09d",
+   "verses": "21:9",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, stands holding {GSWORD}, flat across both open palms, looking down at it in silence and remembering. {ONE}. {SANCTBG}. Medium view."
+  },
+  {
+   "id": "B09e",
+   "verses": "21:9",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of the face of {DAVID_C}, lit from below by a faint grey reflection from a blade, grave and resolved. Only the top of the bronze hilt shows at the edge of the picture. {ONE}. {SANCTBG}."
+  },
+  {
+   "id": "B10a",
+   "verses": "21:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Seen from behind: {DAVID_C}, hurries down {KEEPBG}, a long cloth-wrapped bundle on his back, long shadows of evening round him. {ONE}. No buildings. Wide view."
+  },
+  {
+   "id": "B10b",
+   "verses": "21:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{GATH}, in hazy noon light, seen from the plain below. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "B10c",
+   "verses": "21:10",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "{DAVID_C}, small and alone, walks up to {GGATE}, keeping his head low. {NOWEAP}. {ONE}. Wide view from behind."
+  },
+  {
+   "id": "B11a",
+   "verses": "21:11",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "In {GHALL}: {ACHISH}, sits in a carved wooden chair with a low back, while four men, {PMEN}, stand before him and all talk at once, one of them pointing back toward the door. Exactly five people. Medium wide view."
+  },
+  {
+   "id": "B11b",
+   "verses": "21:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two men, {PMEN}, lean their heads together and stare at someone outside the picture, one with his hand half over his mouth, recognizing an enemy. {TWO}. {GHALLBG}. Medium close view."
+  },
+  {
+   "id": "B11c",
+   "verses": "21:11",
+   "tag": "I",
+   "refs": [],
+   "prompt": "As a memory: {WOMEN}, on a sunlit village road. {MEMORY}. No men. Wide view."
+  },
+  {
+   "id": "B11d",
+   "verses": "21:11",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "As a memory: {DAVID_C}, stands at the head of a rejoicing crowd of {ISRAEL}, on a village road, embarrassed and smiling a little with closed lips. {MEMORY}. Medium wide view."
+  },
+  {
+   "id": "B12a",
+   "verses": "21:12",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of {DAVID_C}, among shadows, suddenly understanding that he has been recognized, his eyes wide with fear, his lips pressed together. {ONE}. {GHALLBG}."
+  },
+  {
+   "id": "B12b",
+   "verses": "21:12",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "In {GHALL}: {DAVID_C}, stands alone in the middle of a ring of six men, {PMEN}, who close in round him with suspicious faces. He is the only bearded man. {NOBLOOD}. Medium wide view from a little above."
+  },
+  {
+   "id": "P56a",
+   "verses": "Psalm 56:3",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "In a small, dark room of mud brick with one narrow bar of moonlight: {DAVID_C}, sits on the bare floor against the wall with his hands clasped round his knees and his face lifted, praying. {NOWEAP}. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "P56b",
+   "verses": "Psalm 56:4",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of {DAVID_C}, in near darkness, eyes closed, the fear leaving his face, a soft plain light on his brow and cheek. {ONE}. {NOHALO}. Behind him there is only a dark mud-brick wall."
+  },
+  {
+   "id": "B13a",
+   "verses": "21:13",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "In {GHALL}: {DAVID_C}, but now acting the madman, {MAD}; he sways with his head tilted and his arms hanging crooked, and two men, {PMEN}, hold him by the arms and lean away from him in disgust. Exactly three people. Medium view."
+  },
+  {
+   "id": "B13b",
+   "verses": "21:13",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "At {GGATE}: {DAVID_C}, acting the madman, {MAD}; he kneels close against one of the rough wooden doors and claws at the planks with his fingernails, leaving pale crooked scratches. No letters, no signs. {ONE}. Medium view from the side."
+  },
+  {
+   "id": "B13c",
+   "verses": "21:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: a man's sun-browned fingers scrape down old dark wooden planks, leaving short, pale, crooked scratches in the wood. No letters, no signs. {NOBLOOD}. {HANDS}."
+  },
+  {
+   "id": "B13d",
+   "verses": "21:13",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Close view of {DAVID_C}, acting the madman, {MAD}; his head lolls to one side and his mouth hangs a little open. {ONE}. Behind him there are only rough dark wooden planks."
+  },
+  {
+   "id": "B14a",
+   "verses": "21:14",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "{ACHISH}, half risen from his carved chair, throws out one plump hand toward the door in annoyance and disgust. {ONE}. {GHALLBG}. Medium view."
+  },
+  {
+   "id": "B14b",
+   "verses": "21:14",
+   "tag": "T",
+   "refs": [
+    "ACHISH",
+    "DAVID_C"
+   ],
+   "prompt": "In {GHALL}: in the foreground {DAVID_C}, acting the madman, {MAD}, crouches on the floor, scratching at the boards of a wooden door; far back {ACHISH}, stares at him from his chair, one hand over his nose. {TWO}. Medium wide view."
+  },
+  {
+   "id": "B15a",
+   "verses": "21:15",
+   "tag": "T",
+   "refs": [
+    "ACHISH"
+   ],
+   "prompt": "Close view of {ACHISH}, weary and scornful, one eyebrow raised, his heavy face turned to servants outside the picture. {ONE}. {GHALLBG}."
+  },
+  {
+   "id": "B15b",
+   "verses": "21:15",
+   "tag": "T",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Two men, {PMEN}, push {DAVID_C}, out between the tall wooden doors of the city gate into bright daylight; his hair is wild and dusty and his clothes pulled crooked. Exactly three people. {NOBLOOD}. Medium wide view."
+  },
+  {
+   "id": "P34a",
+   "verses": "Psalm 34:4",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "On the open road below a green plain: {DAVID_C}, his hair still tangled and dusty, stands upright and sane, wipes his beard with the back of his hand and looks back at a distant walled city on a hill. {NOWEAP}. {ONE}. Medium wide view."
+  },
+  {
+   "id": "P34b",
+   "verses": "Psalm 34:6",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "On a bare hilltop at first light: {DAVID_C}, on his knees, his empty hands open and raised a little, his face lifted in thanks. {NOWEAP}. {ONE}. {NOHALO}. No figure and no shape in the sky. {FIELDBG}. Medium wide view."
+  },
+  {
+   "id": "P34c",
+   "verses": "Psalm 34:18",
+   "tag": "I",
+   "refs": [
+    "DAVID_C"
+   ],
+   "prompt": "Seen from behind: {DAVID_C}, very small, walks alone along a ridge toward the dark, broken hills of Judah under a wide, clear dawn sky. {NOWEAP}. {ONE}. {HILLSJ}. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He runs a few strides along the path and glances back over his shoulder. He stays in the middle distance and about the same size. His hands stay empty. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dusty man grips his friend's arm and speaks low and urgently; his lips barely part. The friend listens, his brow tight with concern. Both stay where they stand. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A01c",
+   "from": "A01c",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks earnestly and low, his open hand on his chest; his lips barely part, his mouth never opens wide and no teeth show. His brow stays drawn with worry. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He shakes his head slowly, once, and speaks low; his lips barely part and no teeth show. He keeps facing us. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks low to the younger man beside him, who listens and nods slightly. Both stay in their places. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man with the raised hand keeps it raised and speaks solemnly, his lips barely parting. His friend's face grows troubled. Neither takes a step. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still, his finger on his lips, and his eyes move slowly to one side. Nothing else moves. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A03c",
+   "from": "A03c",
+   "duration": 6,
+   "prompt": "Animate this painting. The hem of the tunic stirs a little. The feet stay exactly where they are at the edge and do not slip. No stone falls and no dust rises. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man keeps both hands on his friend's shoulders and speaks quietly; his lips barely part. His friend looks back at him and breathes out. Their hands stay where they are painted. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The thin crescent stays exactly where and as it is painted. The olive leaves in the foreground stir very slightly. No star falls, no line of light crosses the sky and no cloud forms. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A05b",
+   "from": "A05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the blue mantle's finger rests in the dust and he looks up and speaks low; his friend looks from the ground to his face. No new marks appear on the ground. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A05c",
+   "from": "A05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The grass stems sway very gently in front of him and only his eyes move. He stays lying down. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand talking in the lane and one or two take a small step. The hillside and houses stay as they are painted. No smoke rises. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The family sits together; an old man slowly holds out a piece of bread to the child beside him and the child takes it. The others stay seated. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king gives one small, easy nod with his mouth closed and lowers his hand to the arm of the chair. He stays seated facing us. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A07b",
+   "from": "A07b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares ahead without moving, breathing hard through his nose; his fist tightens on the arm of the chair. His mouth stays closed. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling man speaks quietly with his open hands held out; the hands stay empty. The standing man looks down at him, moved. Neither changes his place. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A08b",
+   "from": "A08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hands keep their firm clasp on each other's forearms; the grip tightens slightly. Everything else stays exactly as it is painted. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man holds his friend firmly by both arms and shakes his head; his lips barely part as he speaks. They stay close together and neither steps away. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. His eyes search the lane and he speaks one low sentence, his lips barely parting. The lane stays empty: no one appears in it. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men walk slowly away from us along the path, side by side, keeping the same distance from each other. We see only their backs. The air stays clear. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A11b",
+   "from": "A11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dry grass in the foreground ripples very gently. The boulder, the hills and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man keeps his hand raised toward the sky and speaks solemnly, his lips barely parting. The other man listens without moving. The grass stirs gently. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A12b",
+   "from": "A12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The younger man stands with his arms at his sides and watches the king's face; the king looks down in thought. Neither takes a step. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A12c",
+   "from": "A12c",
+   "duration": 6,
+   "prompt": "Animate this painting. The runner runs steadily along the path in the direction he already faces and stays small and in the middle distance. The air stays clear: no dust. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly with his hand on his heart, his lips barely parting. The wind moves a lock of his hair. His hand stays where it is. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A13b",
+   "from": "A13b",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly away from us along the ridge; we see only his back. The band of light at the horizon stays exactly as it is painted: no sun disc, no rays. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A13c",
+   "from": "A13c",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks out over the land. The spear stays upright. The grass at his feet stirs. The sky stays as it is painted. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A14a",
+   "from": "A14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The pleading man keeps his friend's hand between both of his and speaks low, his lips barely parting. The friend listens with a serious face. The hands stay as they are painted. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 6,
+   "prompt": "Animate this painting. Mother and boy stand quietly in the doorway; she keeps her hand on his shoulder and he leans against her. The lamplight stays steady. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A15b",
+   "from": "A15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The grass moves gently around the fallen shields. The cloud drifts away very slowly. Nothing on the ground moves and no lightning appears. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men keep their firm clasp of forearms and look each other in the eyes. Neither lets go and neither steps away. The grass stirs around their feet. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A17a",
+   "from": "A17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his hand raised and speaks quietly, his lips barely parting. His face stays calm and earnest, as it is painted. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A17b",
+   "from": "A17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men hold the embrace without moving their hands and breathe slowly. Their faces stay calm and serious. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing on the table moves. The soft light on the wall wavers very slightly. The stool stays empty and no one enters. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man keeps his arm stretched toward the boulder and speaks; his friend looks at the boulder and nods once. Neither takes a step. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A19b",
+   "from": "A19b",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his palm on the stone and slowly looks along it. He stays where he stands. The grass stirs. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A20a",
+   "from": "A20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the bow drawn and steady; only his chest rises with a breath. He does not let the arrow go. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A20b",
+   "from": "A20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The feathers of the three arrows tremble very slightly in the breeze. The arrows stay lying where they are: three, no more. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A21a",
+   "from": "A21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy straightens a little with the one arrow in his hand and looks back over his shoulder with closed, smiling lips. He stays where he is. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A21b",
+   "from": "A21b",
+   "duration": 6,
+   "prompt": "Animate this painting. He takes one slow step out from beside the boulder and stops, his shoulders easing. His hands stay empty and at his sides. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A22a",
+   "from": "A22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The feathers of the arrow tremble slightly. The path and the hills stay exactly as they are painted. No one appears. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A22b",
+   "from": "A22b",
+   "duration": 6,
+   "prompt": "Animate this painting. They look at each other in silence, mouths closed. The man in the blue mantle on the right lowers his eyes slowly. Neither turns away. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The clouds drift very slowly. The two small figures stand still together. No rays, no sun disc and no shape appear in the sky. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A24a",
+   "from": "A24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits still, breathes out and looks up at the darkening sky. The grass moves gently. No light and no fire appears. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A24b",
+   "from": "A24b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king settles into his seat and rests his hands on the table. The servants stand still along the wall. The two small lamp flames burn steadily. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A25a",
+   "from": "A25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men sit in their places; the king slowly turns his eyes to the empty stool. No one stands up and no one sits on the empty stool. The lamp flames burn steadily. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A25b",
+   "from": "A25b",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but the soft lamplight, which wavers very slightly on the bowl. The stool stays empty and no hand enters. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A26a",
+   "from": "A26a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the bread still and only his eyes move slowly to the side and back. His mouth stays closed. He does not eat. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A26b",
+   "from": "A26b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king watches the empty stool in silence. The younger man keeps his eyes down and his shoulders stiff. Neither speaks; both mouths stay closed. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A27a",
+   "from": "A27a",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves. The grey daylight stays exactly as it is. The stool stays empty and no hand enters. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A27b",
+   "from": "A27b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king keeps his finger pointed at the empty stool and speaks sharply but low; his lips barely part. He stays seated. The stool stays empty. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A27c",
+   "from": "A27c",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stares across the table. The man beside him keeps his eyes on his bowl. The younger man slowly lifts his head. Everyone stays seated. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A28a",
+   "from": "A28a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks evenly, his lips barely parting, his hand resting on the table. He keeps his eyes on someone across the table. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A28b",
+   "from": "A28b",
+   "duration": 6,
+   "prompt": "Animate this painting. The leaves in the foreground stir gently. The village, the road and the sky stay as they are painted. No one appears on the road. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A29a",
+   "from": "A29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The brothers stand in their row and look out along the road; one shifts his weight. No one steps out of the row and no one new appears. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A29b",
+   "from": "A29b",
+   "duration": 6,
+   "prompt": "Animate this painting. The younger man finishes speaking, closes his mouth and holds the king's gaze. The king in the foreground does not move: we see only his back. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A30a",
+   "from": "A30a",
+   "duration": 6,
+   "prompt": "Animate this painting. He glares across the table, breathing hard, his jaw clenched; he speaks through his teeth. His mouth never opens wide. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A30b",
+   "from": "A30b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stands over the table with his arm pointed at the seated man, his chest heaving. The seated man does not flinch. The cups stay where they lie. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A30c",
+   "from": "A30c",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds quite still, mouth closed, and breathes slowly through his nose. His eyes stay steady and dry. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A31a",
+   "from": "A31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The shaft of grey daylight fades very slightly. The gold circlet stays exactly where it lies. No one enters. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A31b",
+   "from": "A31b",
+   "duration": 6,
+   "prompt": "Animate this painting. His fist rests hard on the table and he speaks between clenched teeth. His other arm stays stretched toward the door. The bowls stay on the table. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A32a",
+   "from": "A32a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his empty hands spread and speaks firmly; his lips barely part. He stays standing where he is, facing across the table. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A33a",
+   "from": "A33a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the spear drawn back over his shoulder, his arm trembling with rage. He does not let it go. The spear keeps its size and shape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A33b",
+   "from": "A33b",
+   "duration": 6,
+   "prompt": "Animate this painting. The shaft of the spear quivers slightly in the post. The man, unhurt, stares at it, breathing hard. He stays where he is and does not touch the spear. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A33c",
+   "from": "A33c",
+   "duration": 6,
+   "prompt": "Animate this painting. The wooden shaft trembles very slightly and grows still. Nothing else moves and nothing falls. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A34a",
+   "from": "A34a",
+   "duration": 6,
+   "prompt": "Animate this painting. He takes one slow step toward us and stops, his fists closed and his face set. His hands are empty. The table behind him stays as it is painted. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A34b",
+   "from": "A34b",
+   "duration": 6,
+   "prompt": "Animate this painting. He leans against the wall and his shoulders rise and fall with slow, heavy breaths. His face stays half hidden and dry. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A35a",
+   "from": "A35a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man and the boy walk slowly forward side by side in the direction they already face. The boy stays beside him. The bow stays in the man's hand. The air stays clear. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A35b",
+   "from": "A35b",
+   "duration": 6,
+   "prompt": "Animate this painting. He crouches still with his hand on the stone and turns his head slightly to listen. He does not stand up. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A36a",
+   "from": "A36a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man points over the field and speaks to the boy, who looks eagerly where he points. The boy stays beside him for the whole clip. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A36b",
+   "from": "A36b",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy runs through the grass from left to right, staying about the same size in the picture. His hands stay empty. The air stays clear. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A36c",
+   "from": "A36c",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the bow at full draw, perfectly steady, and breathes once. He does not let the arrow go. The bow and the arrow keep their shape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A36d",
+   "from": "A36d",
+   "duration": 6,
+   "prompt": "Animate this painting. The small arrow glides on slowly across the sky in the direction it points, staying the same small size. The tiny boy runs far below. No line or trail follows the arrow. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A37a",
+   "from": "A37a",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy stands still with his hand at his ear and listens. The far arrow stays standing in the earth. He does not walk. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A37b",
+   "from": "A37b",
+   "duration": 6,
+   "prompt": "Animate this painting. He calls across the field with his hand beside his mouth; his mouth opens only a little. His brow stays drawn with grief. The bow stays lowered. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A37c",
+   "from": "A37c",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his eyes closed, his head against the stone, and lets out one slow breath. Nothing else moves. His face stays dry and no breath is seen. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A38a",
+   "from": "A38a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man keeps his arm stretched toward the hills. The boy far away pulls at the one arrow and stays small and far away. Neither comes nearer. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A38b",
+   "from": "A38b",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy holds the one arrow up in both hands and keeps holding it. The man looks over the boy's head into the distance. Neither moves away. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A39a",
+   "from": "A39a",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy looks up and blinks, his lips closed in a small smile. The arrow stays against his shoulder. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A40a",
+   "from": "A40a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man settles the strap of the quiver on the boy's shoulder. The boy keeps the bow in his arms from start to finish. Neither steps away. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A40b",
+   "from": "A40b",
+   "duration": 6,
+   "prompt": "Animate this painting. The boy walks slowly away from us along the path; we see only his back. He stays small. The air stays clear. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A41a",
+   "from": "A41a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands up a little straighter with his hand on the stone and looks across the field. He stays beside the stone. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A41b",
+   "from": "A41b",
+   "duration": 6,
+   "prompt": "Animate this painting. The bowing man stays down with his forehead on the ground for the whole clip and does not rise. The standing man looks down at him, his hands half held out and empty. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A41c",
+   "from": "A41c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men hold each other and stay so, their eyes closed, grave with sorrow, the corners of their mouths down. No smile and no teeth. Their hands stay where they are painted. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A41d",
+   "from": "A41d",
+   "duration": 6,
+   "prompt": "Animate this painting. The bowed man's shoulders rise and fall with heavy breaths. His friend holds him and looks into the distance, grave. Their faces stay exactly as they are painted. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A42a",
+   "from": "A42a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man keeps one hand on his friend's shoulder and the other raised, and speaks quietly; his lips barely part. His friend bows his head slightly. The light stays as it is painted. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A42b",
+   "from": "A42b",
+   "duration": 6,
+   "prompt": "Animate this painting. The six stand quietly in their places; the two small boys keep holding hands. No one walks and no one new appears. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A42c",
+   "from": "A42c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two small figures walk slowly away from each other, one to the left and one to the right, and end further apart than they began. Neither turns back. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-A42d",
+   "from": "A42d",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands with his hand on the gatepost and looks back. Then he slowly lowers his eyes. He stays where he is. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He climbs slowly along the path in the direction he already faces, one hand on his knee for a moment. No one else appears. The air stays clear. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B01b",
+   "from": "B01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The priest stands trembling slightly, his hands held at his chest. The man in the blue mantle stands still before him. Neither takes a step. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B01c",
+   "from": "B01c",
+   "duration": 6,
+   "prompt": "Animate this painting. His eyes move slowly from side to side and he speaks one low, nervous question, his lips barely parting. His hands do not appear. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B01d",
+   "from": "B01d",
+   "duration": 6,
+   "prompt": "Animate this painting. The leaves of the olive trees stir slightly. The path stays completely empty. The light does not change. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the blue mantle speaks low, his lips barely parting, his eyes avoiding the priest's. The priest listens, his brow wrinkled. Both stay where they are. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B02b",
+   "from": "B02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king keeps his finger raised and speaks low; the man before him keeps his head bowed. Neither takes a step. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B02c",
+   "from": "B02c",
+   "duration": 6,
+   "prompt": "Animate this painting. The young men sit still under the oak and one looks out toward the hills. The leaves stir gently. No one stands up and no fire is lit. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his spread hand out, palm up, and speaks low, his lips barely parting. The hand keeps its shape and stays empty. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The priest holds the empty basket and slowly shakes his head. Nothing falls out of the basket. He stays where he stands. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B04b",
+   "from": "B04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The soft daylight on the bread stays as it is. Nothing moves but a corner of the linen, very slightly. No steam and no smoke rises. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B04c",
+   "from": "B04c",
+   "duration": 6,
+   "prompt": "Animate this painting. The priest keeps one finger raised and speaks gravely, his lips barely parting. The other man nods once. Both stay in place. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks firmly and low, his lips barely parting, his hand on his chest. He keeps facing the same way. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B05b",
+   "from": "B05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men walk steadily on in the direction they already face, keeping their distance from one another. Their number stays the same. The air stays clear. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bread now lies in the man in the blue mantle's hands and stays there to the end; the priest slowly draws back his own empty hands. The priest does not bow. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B06b",
+   "from": "B06b",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything on the table stays exactly as it is painted. The curtain behind sways almost not at all. No steam, no smoke and no light rises. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B06c",
+   "from": "B06c",
+   "duration": 6,
+   "prompt": "Animate this painting. The priest lays the loaf on the stack and keeps his hands on it. The number of loaves stays the same. The curtain hangs still. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands motionless in the shadow with his mouth closed. Only his eyes move slowly, following someone. He does not step out. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B07b",
+   "from": "B07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men in the distance go on talking. The man in the dark foreground stays quite still and listens. No one turns round. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B07c",
+   "from": "B07c",
+   "duration": 6,
+   "prompt": "Animate this painting. The big man keeps his arm pointed; the two herdsmen stand and listen. The sheep graze where they are, each the same size as it is painted. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the blue mantle holds his empty hands open and speaks low, his eyes moving round the room. The priest watches him. Their hands stay empty. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The priest keeps his open hand toward the shadowed corner and speaks low. The ephod and the bundle stay exactly where they are. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B09b",
+   "from": "B09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The giant stands still and only the clouds drift very slowly behind him. He does not raise his spear and does not step forward. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B09c",
+   "from": "B09c",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hold back the fold of cloth and stay still. The hilt stays dull bronze and does not shine or flash. No writing appears on the blade. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B09d",
+   "from": "B09d",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds the great sword level on his palms and looks down at it, breathing slowly. The sword keeps its size and its dull colour. He does not raise it. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B09e",
+   "from": "B09e",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his eyes slowly from the hilt and looks ahead, his mouth closed. His eyes keep their natural dark colour. The hilt stays where it is. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks quickly away from us down the track; we see only his back. The bundle stays on his back. The air stays clear. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The grass in the foreground ripples gently. The city, the hill and the sky stay exactly as they are painted. No smoke rises. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B10c",
+   "from": "B10c",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly toward the gate; we see only his back and he stays small. The doors stay as they are painted. No one comes out. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four servants speak excitedly to the seated king; one keeps his arm pointed toward the door. The king listens. No one walks and their number stays the same. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B11b",
+   "from": "B11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men stare; one whispers behind his hand. Their eyes stay on the same place outside the picture. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B11c",
+   "from": "B11c",
+   "duration": 6,
+   "prompt": "Animate this painting. The women sway in their line and tap their small drums gently. Each keeps her place in the line. They do not turn round. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B11d",
+   "from": "B11d",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still at the front and lowers his eyes. The people behind him stand and lift their hands a little. No one comes forward. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds very still and only his eyes move, first left, then right. He swallows. His mouth stays closed. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B12b",
+   "from": "B12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men in the ring stand and stare at the man in the blue mantle in the middle, who turns his head from one to another. No one touches him and their number stays the same. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-P56a",
+   "from": "P56a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits still with his face lifted and speaks in a whisper, his lips barely parting. The bar of moonlight stays exactly as it is painted: it does not grow or brighten. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-P56b",
+   "from": "P56b",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his eyes closed for the whole clip and breathes slowly; his brow smooths. The light on his face does not change. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The wild-haired man sways and rolls his head slowly, his eyes staring at nothing. The two men keep hold of his arms and lean away. No one is struck. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B13b",
+   "from": "B13b",
+   "duration": 6,
+   "prompt": "Animate this painting. He drags his fingernails slowly down the planks and his head rolls a little. The scratches stay plain crooked lines and form no letters. The door stays shut. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B13c",
+   "from": "B13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The fingers scrape slowly downward a little way and stop. The scratches stay plain lines. The hand keeps its shape and size. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B13d",
+   "from": "B13d",
+   "duration": 6,
+   "prompt": "Animate this painting. His head rolls slowly to one side and his eyes wander. His beard stays exactly as wet as it is painted: nothing more runs down and nothing drips. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king keeps his hand flung out and speaks crossly, his lips barely parting; he shakes his head once. He stays at his chair. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B14b",
+   "from": "B14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The crouching man rocks slowly and paws at the door. The king far back stares and stays in his chair. No one else appears. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks drily, his lips barely parting, one eyebrow raised, and gives a small shake of the head. The feathers on his head band stay upright and the same size. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-B15b",
+   "from": "B15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men stand in the gateway with their hands against the wild-haired man's back; he stumbles one step out and stops. The two men stay in the gateway. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-P34a",
+   "from": "P34a",
+   "duration": 6,
+   "prompt": "Animate this painting. He lowers his hand from his beard, looks at the distant city and slowly breathes out. He stays where he stands. The city stays small and far away. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-P34b",
+   "from": "P34b",
+   "duration": 6,
+   "prompt": "Animate this painting. He kneels with his open hands raised a little and speaks quietly, his lips barely parting. The sky stays as it is painted: no sun disc, no rays, no bird and no shape appears. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  },
+  {
+   "id": "V-P34c",
+   "from": "P34c",
+   "duration": 8,
+   "prompt": "Animate this painting. He walks slowly away along the ridge, small and alone; we see only his back. The sky stays exactly as it is painted: no sun disc, no rays, no star. The blue mantle hangs still: it does not blow, lift, spread or open like a cape. Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Arrows Beyond",
+ "card_notes": [
+  "Every spoken word is Scripture: 1 Samuel 20:1–21:15; Psalms 56:3–4 and 34:4, 6, 18.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: 1 Samuel 20:1-42 and 21:1-15 in full, one beat per verse, no verse skipped or abridged, with Psalm 56:3-4 after 21:12 and Psalm 34:4, 6 and 18 after 21:15 (1668 words). The beats are cut from the BSB text by program and the build checks every word. The two Psalms are used because their own titles place them here: Psalm 56 'when the Philistines seized him in Gath', Psalm 34 'when he pretended to be insane before Abimelech, so that the king drove him away'. The title of Psalm 34 says Abimelech and 1 Samuel says Achish; the film does not show or resolve that. Speakers: N narrator, DA David, JO Jonathan, SL Saul, AH Ahimelech, PS the servants of Achish, AC Achish. Words quoted inside a speech stay in the speaker's voice.",
+  "Still ids: A = chapter 20, B = chapter 21, P = Psalms, then the verse number and a letter; clips are V-<still id> (r at the end marks a retake). Tags: T from the text, I inferred, D dramatized, REF character sheet (not used in the film, no clip).",
+  "Sheets: SAUL and GOLIATH are the pilot's, ABNER is s05e02a's, DAVID_C (grown and bearded: 21:13 names his beard) is s05e02b's, JONATHAN is s05e01e's, all with their description text word for word. New here: AHIM (Ahimelech, who returns in 22:9-19), DOEG (22:9-22), ACHISH (returns in chapters 27-29) and BOY (the arrow boy, only here). Their looks and ages are I.",
+  "20:1-23 the talk begins at a house in Gibeah and moves to the field, as 20:11 says. Things spoken of but not yet done (the feast at Bethlehem, the arrows, David's enemies cut off) are painted as IMAGINED; the family sacrifice is only David's message and is shown as spoken, not as something that took place. 20:3 'but a step' is one foot at the edge of a drop (D). 20:16 the covenant is a clasp of forearms; no animals are cut.",
+  "20:19 Ezel is one great boulder; its place is not known. 20:25 the seats follow the BSB: Saul by the wall, Jonathan opposite him, Abner beside him, David's place empty. 20:26 and 27 the two days are told by the same empty seat in different light. 20:30-31 Saul's insult is spoken as written and Jonathan's mother is not pictured. 20:33 the spear is thrown and misses; nobody is hurt (the text only says he hurled it to kill him).",
+  "20:35-40 the boy is about nine (the text says a small boy, and then calls him a young man). 20:41 David comes out from the south side of the stone, facedown; three bows are spoken, not counted. The kiss is on the cheek, in farewell (I).",
+  "21:1-9 Nob: whether the old tabernacle stood there is not said in the text and not decided: a plain stone room with a curtain (I, from 'before the LORD', the Bread of the Presence and the ephod). The number of loaves given is not stated, so it is not countable. David's story of a mission is spoken as written and not judged on screen; the 'young men' he mentions are not shown as present. 21:7 Doeg is only seen watching. 21:9 Goliath's sword is first a wrapped bundle behind the ephod, then unwrapped.",
+  "21:10-15 what became of the sword at Gath is not told, so David is shown there with nothing in his hands. 'Seized' in the title of Psalm 56 and 'in their hands' in 21:13 are shown as servants holding his arms, no blows. 21:13 the scratching leaves marks on the planks, never letters. God is never pictured in the Psalm verses, only morning light on the land.",
+  "Narration is not generated in this unit; shots are laid at assembly."
+ ]
+}
