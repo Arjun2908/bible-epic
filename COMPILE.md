@@ -15,6 +15,8 @@ The xAI credits are used up and Arjun adds no more money. **No picture and no cl
 ## PART (compile)
 `gh workflow run compile.yml --ref main -f part=<id>` (15-60 minutes). At most 8 compile runs at a time, so that films can still be rendered. While it runs, claim something else. When it is done look at `compile/done/<id>.jpg` (title, every join, closing page). `listen.yml` starts by itself afterwards; when it is done read `compile/done/<id>.listen.json`: the machine transcript against the script. Names are often misheard; that is no fault. A line that is missing, cut off or clearly different is a fault: find the cause (usually `narrate.yml` or a wrong timeline), repair that sequence, render it and compile the part again. Then `--done part-<id>`.
 
+Flags checked on 25 Dec, 23:25 UTC: all 31 flagged lines of the 47 finished parts are misheard names or numbers written as digits, no fault. 1 Samuel 30:5 (story-17) and John 4:15 (story-27) looked cut off in the transcript; the recorded voice was measured there and speaks to the end of the line.
+
 ## SEQUENCE (finish)
 Most pictures exist. Its `next_step` in `state/` says which are missing.
 - Put the missing ids into `skip` in `layout.json` and cover their words with neighbouring pictures of the same moment (`again`), or borrow a picture from another sequence (`reuse`, `layreuse.sh`).
