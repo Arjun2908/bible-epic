@@ -1,0 +1,2539 @@
+{
+ "id": "s02e04b",
+ "title": "Joseph, part 2 of 6: Potiphar's house and the prison",
+ "passage": "Genesis 39-40",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and deep blue. Ancient Egypt in the age of the patriarchs, almost four thousand years ago: everyone fully dressed in simple garments of linen or wool, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no hieroglyphs, no borders, no watermark, no modern objects.",
+ "characters": {
+  "JOSEPH": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-YOUTH.jpg",
+   "voice": "am_adam 1",
+   "desc": "Joseph, a handsome, well-built youth of seventeen with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing a plain knee-length short-sleeved tunic of undyed cream wool with a narrow brown cloth belt, and simple leather sandals"
+  },
+  "JOSEPH_S": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-SERVANT.jpg",
+   "voice": "am_adam 1",
+   "desc": "Joseph, a handsome, well-built young man in his early twenties with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing a knee-length short-sleeved tunic of plain white linen with a dark-blue woven belt, and simple leather sandals"
+  },
+  "JOSEPH_C": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-CLOAK.jpg",
+   "voice": "am_adam 1",
+   "desc": "Joseph, a handsome, well-built young man in his early twenties with smooth warm brown skin, no beard at all, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, and curly black hair that covers the tops of his ears, wearing over his knee-length white linen tunic a long saffron-yellow wool cloak that hangs from both shoulders to his calves and is fastened at the breast with a small bronze pin, and simple leather sandals"
+  },
+  "JOSEPH_P": {
+   "name": "Joseph",
+   "ref": "refs/REF-JOSEPH-PRISON.jpg",
+   "voice": "am_adam 1",
+   "desc": "Joseph, a handsome, well-built man of about twenty-seven with warm brown skin, a heart-shaped face, large bright dark eyes with long lashes under fine brows, a small straight nose, longer curly black hair down to the nape of his neck and a short, soft, untrimmed black beard, wearing a plain knee-length short-sleeved tunic of coarse grey-brown wool with a rope belt, barefoot"
+  },
+  "POTIPHAR": {
+   "name": "Potiphar",
+   "ref": "refs/REF-POTIPHAR.jpg",
+   "voice": "am_onyx -1",
+   "desc": "Potiphar, an Egyptian officer, a tall, powerful, thick-necked man of about forty-five with reddish-brown skin, a clean-shaven square face with a heavy jaw, a broad nose and stern dark eyes under thick black brows, short black hair, wearing an ankle-length short-sleeved robe of pleated white linen, a broad collar of dark-red and blue beads, a wide dark-red leather belt, bronze armbands and leather sandals"
+  },
+  "WIFE": {
+   "name": "Potiphar's wife",
+   "ref": "refs/REF-POTIPHARS-WIFE.jpg",
+   "voice": "bf_emma",
+   "desc": "Potiphar's wife, a proud, beautiful Egyptian woman of about thirty with reddish-brown skin, a long face with a pointed chin and dark eyes lined with black kohl, straight black hair in many thin braids to her shoulders under a narrow gold headband, wearing an ankle-length, high-necked, long-sleeved robe of pleated sea-green linen that covers her completely, with a turquoise bead collar and a white sash, and leather sandals"
+  },
+  "WARDEN": {
+   "name": "the prison warden",
+   "ref": "refs/REF-WARDEN.jpg",
+   "voice": "bm_george",
+   "desc": "the prison warden, a stout, broad Egyptian man of about fifty-five with reddish-brown skin, a shaved bald head, a round clean-shaven face with bushy grey eyebrows and tired, shrewd eyes, wearing a calf-length sleeved tunic of coarse tan linen with a broad black leather belt, and leather sandals"
+  },
+  "CUPB": {
+   "name": "the chief cupbearer",
+   "ref": "refs/REF-CUPBEARER.jpg",
+   "voice": "bm_fable",
+   "desc": "the chief cupbearer, a slim Egyptian man of about forty with reddish-brown skin, a narrow clean-shaven face with a long thin nose and anxious dark eyes, neat chin-length straight black hair, wearing an ankle-length short-sleeved robe of white linen with a deep-blue sash, and leather sandals"
+  },
+  "BAKER": {
+   "name": "the chief baker",
+   "ref": "refs/REF-BAKER.jpg",
+   "voice": "am_eric -1",
+   "desc": "the chief baker, a big, round-bellied Egyptian man of about fifty with reddish-brown skin, a completely shaved bald head, a broad fleshy clean-shaven face with full cheeks and small worried eyes, wearing an ankle-length short-sleeved robe of white linen with an ochre-yellow sash, and leather sandals"
+  },
+  "PHARAOH": {
+   "name": "Pharaoh",
+   "ref": "refs/REF-PHARAOH-JOSEPH.jpg",
+   "voice": "bm_lewis -1",
+   "desc": "Pharaoh, the king of Egypt, a heavy-set, dignified man of about fifty-five with reddish-brown skin, a wide clean-shaven face with full lips, a broad nose and heavy-lidded dark eyes lined with black kohl, wearing a plain white linen headcloth that covers all his hair and falls to his shoulders, held by a gold band with a small gold cobra at the brow, a broad collar of gold and dark-red beads, a long robe of fine pleated white linen with long sleeves, a dark-red and gold belt, and gilded leather sandals"
+  }
+ },
+ "blocks": {
+  "ONE": "Exactly one person in the picture, no one else",
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "TRADERS": "Ishmaelite and Midianite traders: lean, sun-hardened desert men with reddish-brown skin and black beards, in long loose tunics of tan, white and faded indigo wool with cloth head wraps",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "VISION": "Painted as a dream: the edges of the picture dissolve into deep blue-violet darkness and the light is soft and strange",
+  "EGYPT": "the land of Egypt: a broad, slow, blue-green river fringed with papyrus reeds and date palms, with bright green fields on both banks and tawny desert cliffs beyond; no pyramids, no sphinx, no obelisks",
+  "COURT": "the courtyard of a wealthy Egyptian house, with plain whitewashed mud-brick walls, a shady porch on slim wooden columns painted dull red, and two date palms; no pyramids, no statues, no writing",
+  "ROOM": "inside a cool, airy room of a wealthy Egyptian house, with plain whitewashed walls, slim wooden columns painted dull red, reed mats on the floor, low wooden stools and chests; indoors: no animals, no statues, no pictures and no writing on the walls",
+  "SERVANTS": "Egyptian household servants with reddish-brown skin and straight black hair cut at the jaw, the men clean-shaven in knee-length belted white linen tunics with short sleeves that cover the chest, the women in long, plain, sleeved white linen dresses",
+  "GUARDS": "Egyptian guards, clean-shaven men with reddish-brown skin and short black hair, in knee-length belted white linen tunics with short sleeves that cover the chest, and brown leather belts",
+  "OFFICIALS": "Pharaoh's officials, clean-shaven Egyptian men with reddish-brown skin and shoulder-length black hair, wearing ankle-length sleeved robes of pleated white linen and broad collars of coloured beads",
+  "PRISON": "inside a large, dim prison room with thick, bare mud-brick walls, a low ceiling of palm logs and a floor of packed earth with straw mats, lit by daylight falling from one small square opening high in the wall; no iron, no bars, no chains, no torches",
+  "NIGHTP": "inside a dim prison room at night, with thick, bare mud-brick walls and a floor of packed earth with straw mats, lit only by soft blue moonlight from one small square opening high in the wall; no lamp, no fire, no bars, no chains",
+  "PRISONERS": "prisoners, thin Egyptian and Asiatic men in worn, knee-length tunics of grey or tan cloth that cover the chest",
+  "HALL": "a pillared hall of the royal palace, with tall wooden columns painted red, blue and green, a floor of polished stone and linen hangings; no statues, no hieroglyphs or writing anywhere",
+  "CUP": "a plain, smooth gold cup without handles, as large as a man's fist",
+  "CLOAK": "a crumpled saffron-yellow wool cloak with a small bronze pin",
+  "VINE": "one grapevine with a short brown trunk that divides into exactly three long branches, one reaching left, one straight up and one right",
+  "BASKETS": "exactly three flat, round, wide wicker baskets stacked one on top of another"
+ },
+ "voices": {
+  "O": "am_adam 1",
+  "P": "bf_emma",
+  "C": "bm_fable",
+  "K": "am_eric -1"
+ },
+ "beats": [
+  {
+   "id": "b39_01",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Meanwhile, Joseph had been taken down to Egypt, where an Egyptian named Potiphar, an officer of Pharaoh and captain of the guard, bought him from the Ishmaelites who had taken him there."
+    }
+   ]
+  },
+  {
+   "id": "b39_02",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the LORD was with Joseph, and he became a successful man, serving in the household of his Egyptian master."
+    }
+   ]
+  },
+  {
+   "id": "b39_03",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When his master saw that the LORD was with him and made him prosper in all he did,"
+    }
+   ]
+  },
+  {
+   "id": "b39_04",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Joseph found favor in his sight and became his personal attendant. Potiphar put him in charge of his household and entrusted him with everything he owned."
+    }
+   ]
+  },
+  {
+   "id": "b39_05",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "From the time that he put Joseph in charge of his household and all he owned, the LORD blessed the Egyptian’s household on account of him. The LORD’s blessing was on everything he owned, both in his house and in his field."
+    }
+   ]
+  },
+  {
+   "id": "b39_06",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Potiphar left all that he owned in Joseph’s care; he did not concern himself with anything except the food he ate. Now Joseph was well-built and handsome,"
+    }
+   ]
+  },
+  {
+   "id": "b39_07",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and after some time his master’s wife cast her eyes upon Joseph and said,"
+    },
+    {
+     "sp": "P",
+     "text": "Sleep with me."
+    }
+   ]
+  },
+  {
+   "id": "b39_08",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But he refused."
+    },
+    {
+     "sp": "O",
+     "text": "Look,"
+    },
+    {
+     "sp": "N",
+     "text": "he said to his master’s wife,"
+    },
+    {
+     "sp": "O",
+     "text": "with me here, my master does not concern himself with anything in his house, and he has entrusted everything he owns to my care."
+    }
+   ]
+  },
+  {
+   "id": "b39_09",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "No one in this house is greater than I am. He has withheld nothing from me except you, because you are his wife. So how could I do such a great evil and sin against God?"
+    }
+   ]
+  },
+  {
+   "id": "b39_10",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Although Potiphar’s wife spoke to Joseph day after day, he refused to go to bed with her or even be near her."
+    }
+   ]
+  },
+  {
+   "id": "b39_11",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "One day, however, Joseph went into the house to attend to his work, and not a single household servant was inside."
+    }
+   ]
+  },
+  {
+   "id": "b39_12",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "She grabbed Joseph by his cloak and said,"
+    },
+    {
+     "sp": "P",
+     "text": "Sleep with me!"
+    },
+    {
+     "sp": "N",
+     "text": "But leaving his cloak in her hand, he escaped and ran outside."
+    }
+   ]
+  },
+  {
+   "id": "b39_13",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When she saw that he had left his cloak in her hand and had run out of the house,"
+    }
+   ]
+  },
+  {
+   "id": "b39_14",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "she called her household servants."
+    },
+    {
+     "sp": "P",
+     "text": "Look,"
+    },
+    {
+     "sp": "N",
+     "text": "she said,"
+    },
+    {
+     "sp": "P",
+     "text": "this Hebrew has been brought to us to make sport of us. He came to me so he could sleep with me, but I screamed as loud as I could."
+    }
+   ]
+  },
+  {
+   "id": "b39_15",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "P",
+     "text": "When he heard me scream for help, he left his cloak beside me and ran out of the house."
+    }
+   ]
+  },
+  {
+   "id": "b39_16",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Potiphar’s wife kept Joseph’s cloak beside her until his master came home."
+    }
+   ]
+  },
+  {
+   "id": "b39_17",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then she told him the same story:"
+    },
+    {
+     "sp": "P",
+     "text": "The Hebrew slave you brought us came to me to make sport of me,"
+    }
+   ]
+  },
+  {
+   "id": "b39_18",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "P",
+     "text": "but when I screamed for help, he left his cloak beside me and ran out of the house."
+    }
+   ]
+  },
+  {
+   "id": "b39_19",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When his master heard the story his wife told him, saying,"
+    },
+    {
+     "sp": "P",
+     "text": "This is what your slave did to me,"
+    },
+    {
+     "sp": "N",
+     "text": "he burned with anger."
+    }
+   ]
+  },
+  {
+   "id": "b39_20",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Joseph’s master took him and had him thrown into the prison where the king’s prisoners were confined. While Joseph was there in the prison,"
+    }
+   ]
+  },
+  {
+   "id": "b39_21",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "the LORD was with him and extended kindness to him, granting him favor in the eyes of the prison warden."
+    }
+   ]
+  },
+  {
+   "id": "b39_22",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the warden put all the prisoners under Joseph’s care, so that he was responsible for all that was done in the prison."
+    }
+   ]
+  },
+  {
+   "id": "b39_23",
+   "ref": {
+    "book": "GEN",
+    "ch": 39,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The warden did not concern himself with anything under Joseph’s care, because the LORD was with Joseph and gave him success in whatever he did."
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "b40_01",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Some time later, the king’s cupbearer and baker offended their master, the king of Egypt."
+    }
+   ]
+  },
+  {
+   "id": "b40_02",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Pharaoh was angry with his two officers, the chief cupbearer and the chief baker,"
+    }
+   ]
+  },
+  {
+   "id": "b40_03",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and imprisoned them in the house of the captain of the guard, the same prison where Joseph was confined."
+    }
+   ]
+  },
+  {
+   "id": "b40_04",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The captain of the guard assigned them to Joseph, and he became their personal attendant. After they had been in custody for some time,"
+    }
+   ]
+  },
+  {
+   "id": "b40_05",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "both of these men—the Egyptian king’s cupbearer and baker, who were being held in the prison—had a dream on the same night, and each dream had its own meaning."
+    }
+   ]
+  },
+  {
+   "id": "b40_06",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Joseph came to them in the morning, he saw that they were distraught."
+    }
+   ]
+  },
+  {
+   "id": "b40_07",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So he asked the officials of Pharaoh who were in custody with him in his master’s house,"
+    },
+    {
+     "sp": "O",
+     "text": "Why are your faces so downcast today?"
+    }
+   ]
+  },
+  {
+   "id": "b40_08",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "C",
+     "text": "We both had dreams,"
+    },
+    {
+     "sp": "N",
+     "text": "they replied,"
+    },
+    {
+     "sp": "C",
+     "text": "but there is no one to interpret them."
+    },
+    {
+     "sp": "N",
+     "text": "Then Joseph said to them,"
+    },
+    {
+     "sp": "O",
+     "text": "Don’t interpretations belong to God? Tell me your dreams."
+    }
+   ]
+  },
+  {
+   "id": "b40_09",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the chief cupbearer told Joseph his dream:"
+    },
+    {
+     "sp": "C",
+     "text": "In my dream there was a vine before me,"
+    }
+   ]
+  },
+  {
+   "id": "b40_10",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "C",
+     "text": "and on the vine were three branches. As it budded, its blossoms opened and its clusters ripened into grapes."
+    }
+   ]
+  },
+  {
+   "id": "b40_11",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "C",
+     "text": "Pharaoh’s cup was in my hand, and I took the grapes, squeezed them into his cup, and placed the cup in his hand."
+    }
+   ]
+  },
+  {
+   "id": "b40_12",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Joseph replied,"
+    },
+    {
+     "sp": "O",
+     "text": "This is the interpretation: The three branches are three days."
+    }
+   ]
+  },
+  {
+   "id": "b40_13",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "Within three days Pharaoh will lift up your head and restore your position. You will put Pharaoh’s cup in his hand, just as you did when you were his cupbearer."
+    }
+   ]
+  },
+  {
+   "id": "b40_14",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "But when it goes well for you, please remember me and show me kindness by mentioning me to Pharaoh, that he might bring me out of this prison."
+    }
+   ]
+  },
+  {
+   "id": "b40_15",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "For I was kidnapped from the land of the Hebrews, and even here I have done nothing for which they should have put me in this dungeon."
+    }
+   ]
+  },
+  {
+   "id": "b40_16",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the chief baker saw that the interpretation was favorable, he said to Joseph,"
+    },
+    {
+     "sp": "K",
+     "text": "I too had a dream: There were three baskets of white bread on my head."
+    }
+   ]
+  },
+  {
+   "id": "b40_17",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "K",
+     "text": "In the top basket were all sorts of baked goods for Pharaoh, but the birds were eating them out of the basket on my head."
+    }
+   ]
+  },
+  {
+   "id": "b40_18",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Joseph replied,"
+    },
+    {
+     "sp": "O",
+     "text": "This is the interpretation: The three baskets are three days."
+    }
+   ]
+  },
+  {
+   "id": "b40_19",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "O",
+     "text": "Within three days Pharaoh will lift off your head and hang you on a tree. Then the birds will eat the flesh of your body."
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "b40_20",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the third day, which was Pharaoh’s birthday, he held a feast for all his officials, and in their presence he lifted up the heads of the chief cupbearer and the chief baker."
+    }
+   ]
+  },
+  {
+   "id": "b40_21",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Pharaoh restored the chief cupbearer to his position, so that he once again placed the cup in Pharaoh’s hand."
+    }
+   ]
+  },
+  {
+   "id": "b40_22",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Pharaoh hanged the chief baker, just as Joseph had described to them in his interpretation."
+    }
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "b40_23",
+   "ref": {
+    "book": "GEN",
+    "ch": 40,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The chief cupbearer, however, did not remember Joseph; he forgot all about him."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-POTIPHAR",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {POTIPHAR}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "REF-POTIPHARS-WIFE",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {WIFE}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "REF-WARDEN",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {WARDEN}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "REF-CUPBEARER",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {CUPB}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "REF-BAKER",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BAKER}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "REF-PHARAOH-JOSEPH",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {PHARAOH}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "REF-JOSEPH-SERVANT",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "Character reference sheet of {JOSEPH_S}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same person as in the attached portrait about five years older, now a grown young man with the same face and curly black hair and a completely smooth, beardless chin; he wears white linen."
+  },
+  {
+   "id": "REF-JOSEPH-CLOAK",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "Character reference sheet of {JOSEPH_C}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same person as in the attached portrait about five years older, now a grown young man with the same face and curly black hair and a completely smooth, beardless chin; he wears a long saffron-yellow cloak."
+  },
+  {
+   "id": "REF-JOSEPH-PRISON",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "Character reference sheet of {JOSEPH_P}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, no staff, empty hands. {SHEETBG}. The skin is the same colour in both views. He is the same person as in the attached portrait about ten years older, with the same face and eyes; now he has a short, soft black beard and longer hair, and wears a coarse prison tunic. He is clean and healthy, not gaunt."
+  },
+  {
+   "id": "A01a",
+   "verses": "39:1",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A small caravan of a few tan one-humped camels and robed walking men, seen from behind and far off, comes down a dry track toward {EGYPT}. Very wide view in hot morning light. No tents."
+  },
+  {
+   "id": "A01b",
+   "verses": "39:1",
+   "tag": "T",
+   "refs": [
+    "JOSEPH",
+    "POTIPHAR"
+   ],
+   "prompt": "{JOSEPH}, his wrists tied in front of him with a rope, stands on the left with lowered eyes, while {POTIPHAR}, stands on the right with folded arms and studies him closely. Behind the youth stands one of the {TRADERS}. Exactly three people in the picture. The background is {COURT}. Medium view."
+  },
+  {
+   "id": "A01c",
+   "verses": "39:1",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of a trader's sun-browned hand closing round a small leather bag that lies in his palm, while the hand of an Egyptian man with a bronze armband draws back from it. {HANDS}: exactly two hands, one of each man. No coins. Behind them there is only a plain whitewashed wall."
+  },
+  {
+   "id": "A02a",
+   "verses": "39:2",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S"
+   ],
+   "prompt": "{JOSEPH_S}, carries a large clay water jar on his shoulder across {COURT}, walking from left to right with a calm, upright bearing, morning sunlight falling warmly over him from the open sky. {ONE}. No halo and no rays. Wide view."
+  },
+  {
+   "id": "A02b",
+   "verses": "39:2",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S"
+   ],
+   "prompt": "{JOSEPH_S}, stands bending over a wooden chest, folding white linen cloths with care, a small contented smile on his face. {ONE}. {ROOM}. Soft morning light falls on him from the side. Medium view."
+  },
+  {
+   "id": "A03a",
+   "verses": "39:3",
+   "tag": "T",
+   "refs": [
+    "POTIPHAR",
+    "JOSEPH_S"
+   ],
+   "prompt": "In the near foreground on the right {POTIPHAR}, stands in the shade of a porch, seen in profile, watching with thoughtful interest; in the sunlit courtyard beyond him on the left {JOSEPH_S}, directs the stacking of clay jars. {TWO}. The background is {COURT}. Medium view."
+  },
+  {
+   "id": "A03b",
+   "verses": "39:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a pair of young brown hands lifting ripe figs and bunches of dark grapes out of a full wicker basket; around it stand more baskets heaped high with grain, onions and fruit. {HANDS}. {ROOM}."
+  },
+  {
+   "id": "A04a",
+   "verses": "39:4",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S",
+    "POTIPHAR"
+   ],
+   "prompt": "{POTIPHAR}, sits on a low chair on the right, looking up with a pleased, trusting face at {JOSEPH_S}, who stands on the left with a folded white cloth over his arm, attending him. {TWO}. {ROOM}. Medium view."
+  },
+  {
+   "id": "A04b",
+   "verses": "39:4",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S",
+    "POTIPHAR"
+   ],
+   "prompt": "{POTIPHAR}, stands beside {JOSEPH_S}, with one heavy hand laid on the young man's shoulder, and with his other arm outstretched shows him the whole wide courtyard, the storerooms and the date palms. {TWO}. The background is {COURT}. Medium view, seen from the front."
+  },
+  {
+   "id": "A05a",
+   "verses": "39:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A wide field of ripe golden barley beside a blue-green river, with a few {SERVANTS}, cutting the barley with short wooden sickles set with flint, sheaves standing in long rows. Date palms and tawny cliffs beyond; no pyramids. Wide view in warm evening light."
+  },
+  {
+   "id": "A05b",
+   "verses": "39:5",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S"
+   ],
+   "prompt": "{JOSEPH_S}, stands at the edge of a green field of flax and barley, holding an ear of barley in his fingers and looking at it with quiet joy. {ONE}. Fields, date palms and a river behind; no buildings, no pyramids. Medium view, warm light."
+  },
+  {
+   "id": "A05c",
+   "verses": "39:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Inside a storeroom with plain mud-brick walls three {SERVANTS}, pour golden grain from baskets into tall clay storage jars; the room is full of full jars, heaped onions and bundles of flax. Exactly three people in the picture. Medium view."
+  },
+  {
+   "id": "A06a",
+   "verses": "39:6",
+   "tag": "T",
+   "refs": [
+    "POTIPHAR"
+   ],
+   "prompt": "{POTIPHAR}, sits alone at ease at a small low table, eating: roast duck, flat bread, figs and a cup before him; he looks relaxed and without a care. {ONE}. {ROOM}. Medium view."
+  },
+  {
+   "id": "A06b",
+   "verses": "39:6",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C"
+   ],
+   "prompt": "{JOSEPH_C}, walks calmly toward us along a porch with slim dull-red wooden columns, a small bundle of short wooden tally sticks in his hand, while two {SERVANTS}, step back respectfully to let him pass. Exactly three people in the picture. The background is {COURT}. Medium view."
+  },
+  {
+   "id": "A06c",
+   "verses": "39:6",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C"
+   ],
+   "prompt": "Close view of the face of {JOSEPH_C}, handsome, open and unaware that he is being looked at, his eyes lowered on his work. Head and shoulders only. {ONE}. Behind him there is only a plain whitewashed wall in soft shade."
+  },
+  {
+   "id": "A07a",
+   "verses": "39:7",
+   "tag": "T",
+   "refs": [
+    "WIFE",
+    "JOSEPH_C"
+   ],
+   "prompt": "In the near foreground on the left {WIFE}, stands half behind a dull-red wooden column, seen in profile, watching with narrowed eyes; far across the sunlit courtyard on the right {JOSEPH_C}, small in the distance, walks past carrying a basket, not noticing her. {TWO}. The background is {COURT}. Wide view."
+  },
+  {
+   "id": "A07b",
+   "verses": "39:7",
+   "tag": "T",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "Close view of the face of {WIFE}, her chin lifted, looking straight at someone just out of the picture on the right with a bold, demanding look, speaking. Head and shoulders only. {ONE}. Behind her there is only a plain whitewashed wall in shadow."
+  },
+  {
+   "id": "A08a",
+   "verses": "39:8",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C",
+    "WIFE"
+   ],
+   "prompt": "{JOSEPH_C}, stands on the right, both open hands raised in front of him in refusal, taking a step back, his face shocked and firm; {WIFE}, stands several paces away from him on the left. There is a wide empty space between the two and they do not touch. {TWO}. {ROOM}. Medium-wide view."
+  },
+  {
+   "id": "A08b",
+   "verses": "39:8",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C"
+   ],
+   "prompt": "{JOSEPH_C}, stands beside a low table with clay jars, a bundle of short wooden tally sticks and folded linen, his open hand held out toward the goods of the house, speaking seriously to someone out of the picture. {ONE}. {ROOM}. Medium view."
+  },
+  {
+   "id": "A08c",
+   "verses": "39:8",
+   "tag": "I",
+   "refs": [
+    "POTIPHAR"
+   ],
+   "prompt": "{POTIPHAR}, seen from behind, walks away through a wide wooden gateway of his courtyard into the bright morning, his house left behind him in good order. {ONE}. The background is {COURT}. Wide view."
+  },
+  {
+   "id": "A09a",
+   "verses": "39:9",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C"
+   ],
+   "prompt": "Close view of the face of {JOSEPH_C}, speaking with earnest, troubled eyes, his brows drawn together, looking at someone just out of the picture on the left. Head and shoulders only. {ONE}. Behind him there is only a plain whitewashed wall."
+  },
+  {
+   "id": "A09b",
+   "verses": "39:9",
+   "tag": "I",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "{WIFE}, sits on a low chair, seen from the side, turning a broad gold ring on her finger, a ring of a married woman, her face hard and offended as she listens. {ONE}. {ROOM}. Medium view."
+  },
+  {
+   "id": "A09c",
+   "verses": "39:9",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C"
+   ],
+   "prompt": "{JOSEPH_C}, stands alone in an open doorway, lifting his eyes to the bright sky outside, one hand laid on his breast, his face solemn. Daylight falls on his face. {ONE}. Plain whitewashed walls. No halo, no rays. Medium view."
+  },
+  {
+   "id": "A10a",
+   "verses": "39:10",
+   "tag": "T",
+   "refs": [
+    "WIFE",
+    "JOSEPH_C"
+   ],
+   "prompt": "{WIFE}, stands in a doorway on the left with one hand on the door frame, calling to {JOSEPH_C}, who walks away from her to the right with his face turned aside, carrying a clay jar. They are several paces apart and do not touch. {TWO}. The background is {COURT}. Medium-wide view."
+  },
+  {
+   "id": "A10b",
+   "verses": "39:10",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C"
+   ],
+   "prompt": "{JOSEPH_C}, sits sorting small clay grain measures by the light of one small clay oil lamp in the evening, and turns his face firmly away from a tall shadow of a woman that falls across the whitewashed wall behind him. {ONE}: the woman herself is not seen, only her soft shadow on the wall. {ROOM}. Medium view."
+  },
+  {
+   "id": "A11a",
+   "verses": "39:11",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_C"
+   ],
+   "prompt": "{JOSEPH_C}, seen from behind, walks from the bright courtyard into the open dark doorway of the quiet house. The courtyard is completely deserted. {ONE}. The background is {COURT}. Wide view."
+  },
+  {
+   "id": "A11b",
+   "verses": "39:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An empty room: {ROOM}. A broom leans against the wall, baskets and folded linen stand about, sunlight falls in a bright patch on the reed mats. There is no person anywhere in the picture. Wide view."
+  },
+  {
+   "id": "A12a",
+   "verses": "39:12",
+   "tag": "T",
+   "refs": [
+    "WIFE",
+    "JOSEPH_C"
+   ],
+   "prompt": "{WIFE}, fully dressed, stands on the left and grips with one fist the hem of the long yellow cloak of {JOSEPH_C}, who stands on the right, fully dressed, pulling away from her at arm's length with his face turned toward the door in alarm. Only her fist on the cloak touches him. {TWO}. {ROOM}. Medium view."
+  },
+  {
+   "id": "A12b",
+   "verses": "39:12",
+   "tag": "T",
+   "refs": [
+    "WIFE",
+    "JOSEPH_S"
+   ],
+   "prompt": "{JOSEPH_S}, runs away from us out through a doorway into bright daylight on the right; on the left {WIFE}, stands in the room with {CLOAK}, hanging from her outstretched hand. The young man wears only his white tunic and belt and has no cloak. {TWO}. {ROOM}. Medium-wide view."
+  },
+  {
+   "id": "A12c",
+   "verses": "39:12",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S"
+   ],
+   "prompt": "{JOSEPH_S}, runs across a sunlit courtyard toward us, breathless, looking back over his shoulder in distress, wearing his white tunic and belt and no cloak. {ONE}. The background is {COURT}. Wide view."
+  },
+  {
+   "id": "A13a",
+   "verses": "39:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a woman's hand with a sleeve of pleated sea-green linen, clutching {CLOAK}, the cloth hanging down in heavy folds. {HANDS}: exactly one hand. Behind it there is only a plain whitewashed wall in shadow."
+  },
+  {
+   "id": "A13b",
+   "verses": "39:13",
+   "tag": "T",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "{WIFE}, stands looking at an open, empty doorway full of daylight, {CLOAK}, in her hands; her face changes from shock to cold anger. {ONE}. {ROOM}. Medium view, seen from the side."
+  },
+  {
+   "id": "A14a",
+   "verses": "39:14",
+   "tag": "T",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "{WIFE}, stands on the left holding up {CLOAK}, and speaks to five {SERVANTS}, who have hurried in and stand facing her with shocked faces. Exactly six people in the picture. {ROOM}. Medium-wide view."
+  },
+  {
+   "id": "A14b",
+   "verses": "39:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three {SERVANTS}, two women and one man, stand close together, listening with wide, uneasy eyes, one of the women with her hand over her mouth. Exactly three people in the picture. {ROOM}. Close view."
+  },
+  {
+   "id": "A14c",
+   "verses": "39:14",
+   "tag": "T",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "Close view of {WIFE}, speaking bitterly with a hurt, false look, one hand pressed to the bead collar at her throat. Head and shoulders. {ONE}. Behind her there is only a plain whitewashed wall in shadow."
+  },
+  {
+   "id": "A15a",
+   "verses": "39:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A crumpled heap of saffron-yellow wool, a cloak with a small bronze pin, lies on a reed mat in a patch of sunlight beside the hem of a sea-green pleated dress and a sandalled foot. No faces in the picture. Close view from above."
+  },
+  {
+   "id": "A15b",
+   "verses": "39:15",
+   "tag": "T",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "{WIFE}, points with an outstretched arm at the open doorway on the right, looking at two {SERVANTS}, a man and a woman, who stand on the left and turn their heads to look at the door. Exactly three people in the picture. {ROOM}. Medium view."
+  },
+  {
+   "id": "A16a",
+   "verses": "39:16",
+   "tag": "T",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "{WIFE}, sits waiting on a low couch in the late afternoon light, {CLOAK}, laid beside her on the couch, her hand resting on it, her cold eyes fixed on the door. {ONE}. {ROOM}. Medium view."
+  },
+  {
+   "id": "A17a",
+   "verses": "39:17",
+   "tag": "T",
+   "refs": [
+    "WIFE",
+    "POTIPHAR"
+   ],
+   "prompt": "{POTIPHAR}, has just come in at a doorway on the right, still holding his plain staff, and stops short; {WIFE}, stands on the left and holds out {CLOAK}, toward him. {TWO}. {ROOM}. Evening light. Medium view."
+  },
+  {
+   "id": "A17b",
+   "verses": "39:17",
+   "tag": "T",
+   "refs": [
+    "WIFE"
+   ],
+   "prompt": "Close view of the face of {WIFE}, looking up at someone taller just out of the picture, speaking with an injured look, her eyes sharp and watchful. Head and shoulders only. {ONE}. Behind her there is only a plain whitewashed wall in evening light."
+  },
+  {
+   "id": "A18a",
+   "verses": "39:18",
+   "tag": "T",
+   "refs": [
+    "WIFE",
+    "POTIPHAR"
+   ],
+   "prompt": "{WIFE}, seen from the side on the left, lays {CLOAK}, across the low table between herself and {POTIPHAR}, who bends over it and stares at it, his fists on the table. {TWO}. {ROOM}. Evening light. Medium view."
+  },
+  {
+   "id": "A18b",
+   "verses": "39:18",
+   "tag": "D",
+   "refs": [
+    "JOSEPH_S"
+   ],
+   "prompt": "{JOSEPH_S}, sits alone on the ground against a whitewashed courtyard wall in the evening, wearing his white tunic and no cloak, his arms round his knees, looking anxiously toward the house. {ONE}. The background is {COURT}. Medium view."
+  },
+  {
+   "id": "A19a",
+   "verses": "39:19",
+   "tag": "T",
+   "refs": [
+    "POTIPHAR"
+   ],
+   "prompt": "Close view of the face of {POTIPHAR}, burning with anger: his jaw clenched, his nostrils flared, his brows drawn down. Head and shoulders only. {ONE}. Behind him there is only a plain whitewashed wall in reddish evening light."
+  },
+  {
+   "id": "A19b",
+   "verses": "39:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a powerful man's fist with a bronze armband at the wrist, crushing a fold of saffron-yellow wool cloth on a low wooden table. {HANDS}: exactly one hand. Behind it there is only shadow."
+  },
+  {
+   "id": "A20a",
+   "verses": "39:20",
+   "tag": "T",
+   "refs": [
+    "POTIPHAR",
+    "JOSEPH_S"
+   ],
+   "prompt": "{POTIPHAR}, stands on the left with his arm stretched out, pointing away, his face hard; on the right two {GUARDS}, hold {JOSEPH_S}, by both arms. The young man looks at his master in silent grief. He wears his white tunic and no cloak. Exactly four people in the picture. The background is {COURT}, in evening light. Medium view."
+  },
+  {
+   "id": "A20b",
+   "verses": "39:20",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S"
+   ],
+   "prompt": "Two {GUARDS}, push {JOSEPH_S}, through a low, heavy wooden door in a thick mud-brick wall into darkness. He wears a white tunic. Exactly three people in the picture. Seen from the side in dim evening light. No bars, no chains. Medium view."
+  },
+  {
+   "id": "A20c",
+   "verses": "39:20",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_S"
+   ],
+   "prompt": "{JOSEPH_S}, sits alone on a straw mat with his back against the wall, looking up at the small opening high above, his white tunic dusty. {ONE}. {PRISON}. Wide view."
+  },
+  {
+   "id": "A21a",
+   "verses": "39:21",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "{JOSEPH_P}, kneels on a straw mat with his open hands resting on his knees and his eyes lifted; soft, warm daylight from the small high opening falls gently on his calm face, while the rest of the room lies in deep shadow. {ONE}. {PRISON}. No halo. Medium view."
+  },
+  {
+   "id": "A21b",
+   "verses": "39:21",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P",
+    "WARDEN"
+   ],
+   "prompt": "{WARDEN}, stands on the right with one hand on his belt, looking with surprise and liking at {JOSEPH_P}, who on the left gives a cup of water to an old, sick prisoner lying on a mat. Exactly three people in the picture. {PRISON}. Medium view."
+  },
+  {
+   "id": "A22a",
+   "verses": "39:22",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P",
+    "WARDEN"
+   ],
+   "prompt": "{WARDEN}, stands in the middle of the room with one hand on the shoulder of {JOSEPH_P}, and with the other hand shows him the prisoners: six {PRISONERS}, sitting along the wall on straw mats. {PRISON}. Medium-wide view."
+  },
+  {
+   "id": "A22b",
+   "verses": "39:22",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "{JOSEPH_P}, walks along a row of seated {PRISONERS}, handing out round flat loaves of bread from a wicker basket on his arm; a thin man looks up at him gratefully and takes a loaf. {PRISON}. Medium view."
+  },
+  {
+   "id": "A23a",
+   "verses": "39:23",
+   "tag": "T",
+   "refs": [
+    "WARDEN"
+   ],
+   "prompt": "{WARDEN}, sits dozing on a stool beside an open wooden door, his arms folded over his belly, his staff leaning on the wall, without a care. {ONE}. A plain mud-brick wall behind him, afternoon light. Medium view."
+  },
+  {
+   "id": "A23b",
+   "verses": "39:23",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "{JOSEPH_P}, stands in the middle of the prison room giving calm directions, one hand raised, to four {PRISONERS}, who sweep the floor, carry a water jar and stack straw mats; everything is clean and in order. Exactly five people in the picture. {PRISON}. Wide view."
+  },
+  {
+   "id": "A23c",
+   "verses": "39:23",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "Close view of the face of {JOSEPH_P}, calm and thoughtful, soft daylight on one side of it, a quiet trust in his eyes. Head and shoulders only. {ONE}. Behind him there is only a dark mud-brick wall. No halo."
+  },
+  {
+   "id": "B01a",
+   "verses": "40:1",
+   "tag": "T",
+   "refs": [
+    "PHARAOH",
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "{PHARAOH}, sits on a raised gilded chair on the right and stares with cold displeasure at {CUPB}, and {BAKER}, who stand side by side before him on the left with frightened faces, bowing. Exactly three people in the picture. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "B02a",
+   "verses": "40:2",
+   "tag": "T",
+   "refs": [
+    "PHARAOH"
+   ],
+   "prompt": "Close view of the face of {PHARAOH}, angry, his heavy brows drawn together, his mouth a hard closed line. Head and shoulders only. {ONE}. Behind him there is only shadow and one painted column."
+  },
+  {
+   "id": "B03a",
+   "verses": "40:3",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "Four {GUARDS}, lead {CUPB}, and {BAKER}, through a gateway in a high, plain mud-brick wall. The two officers walk side by side in the middle with bowed heads. Exactly six people in the picture. Plain sky above; no pyramids. Wide view."
+  },
+  {
+   "id": "B03b",
+   "verses": "40:3",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "{CUPB}, and {BAKER}, stand close together just inside a dark prison room, looking round them in dismay at the bare walls. {TWO}. {PRISON}. Medium view."
+  },
+  {
+   "id": "B04a",
+   "verses": "40:4",
+   "tag": "T",
+   "refs": [
+    "POTIPHAR",
+    "JOSEPH_P"
+   ],
+   "prompt": "{POTIPHAR}, stands on the left at an open wooden prison door, one arm stretched out toward the inner room, giving an order to {JOSEPH_P}, who stands on the right, listening with bowed head. {TWO}. {PRISON}. Medium view."
+  },
+  {
+   "id": "B04b",
+   "verses": "40:4",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P",
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "{JOSEPH_P}, sets a clay bowl of food and flat bread down before {CUPB}, and {BAKER}, who sit side by side on straw mats against the wall. Exactly three people in the picture. {PRISON}. Medium view."
+  },
+  {
+   "id": "B05a",
+   "verses": "40:5",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "{CUPB}, and {BAKER}, lie asleep on straw mats on the ground, a little apart from each other, under rough blankets, their faces restless. {TWO}. {NIGHTP}. Wide view."
+  },
+  {
+   "id": "B05b",
+   "verses": "40:5",
+   "tag": "T",
+   "refs": [
+    "CUPB"
+   ],
+   "prompt": "Close view of the sleeping face of {CUPB}, his head on a rolled blanket, his brow moving in a dream, blue moonlight on his face. {ONE}. Behind him there is only darkness."
+  },
+  {
+   "id": "B05c",
+   "verses": "40:5",
+   "tag": "T",
+   "refs": [
+    "BAKER"
+   ],
+   "prompt": "Close view of the sleeping face of {BAKER}, sweat on his forehead, his fleshy face twisted with fear in a dream, blue moonlight on it. {ONE}. Behind him there is only darkness."
+  },
+  {
+   "id": "B06a",
+   "verses": "40:6",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P",
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "In grey early morning light {JOSEPH_P}, comes in on the left with a jug of water and stops, looking with concern at {CUPB}, and {BAKER}, who sit hunched on their mats on the right with downcast, troubled faces. Exactly three people in the picture. {PRISON}. Medium view."
+  },
+  {
+   "id": "B07a",
+   "verses": "40:7",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "Close view of {CUPB}, and {BAKER}, sitting side by side, both looking down at the ground with deeply worried faces. Heads and shoulders. {TWO}. Behind them there is only a dark mud-brick wall."
+  },
+  {
+   "id": "B07b",
+   "verses": "40:7",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "{JOSEPH_P}, crouches on his heels, leaning forward with a kind, questioning face, speaking to someone just out of the picture on the right. {ONE}. {PRISON}. Medium-close view."
+  },
+  {
+   "id": "B08a",
+   "verses": "40:8",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "{CUPB}, lifts both empty hands helplessly as he speaks, while {BAKER}, beside him on the straw mat stares ahead with a gloomy face. {TWO}. {PRISON}. Medium view."
+  },
+  {
+   "id": "B08b",
+   "verses": "40:8",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "Close view of the face of {JOSEPH_P}, speaking with quiet certainty, his eyes raised a little toward the daylight that falls on his face. Head and shoulders only. {ONE}. Behind him there is only a dark mud-brick wall. No halo."
+  },
+  {
+   "id": "B08c",
+   "verses": "40:8",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P",
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "{JOSEPH_P}, sits down on the ground on the left, facing {CUPB}, and {BAKER}, who sit on the right and lean toward him to talk. Exactly three people in the picture. {PRISON}. Medium view."
+  },
+  {
+   "id": "B09a",
+   "verses": "40:9",
+   "tag": "T",
+   "refs": [
+    "CUPB"
+   ],
+   "prompt": "{CUPB}, begins to tell his dream: he leans forward, his eyes wide and far away, one hand raised with open fingers before him as if he saw something in the air. {ONE}. There is nothing in the air. {PRISON}. Medium-close view."
+  },
+  {
+   "id": "B10a",
+   "verses": "40:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{VINE}, its branches still bare except for small green buds. The branches are clearly separate; exactly three branches, no more. No people. {VISION}. Wide, frontal view."
+  },
+  {
+   "id": "B10b",
+   "verses": "40:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{VINE}, each of the three branches covered with green leaves and heavy with bunches of ripe dark-purple grapes. The branches are clearly separate; exactly three branches, no more. No people. {VISION}. Wide, frontal view."
+  },
+  {
+   "id": "B11a",
+   "verses": "40:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a man's two hands: the right hand squeezes a bunch of ripe dark-purple grapes and red juice runs down into {CUP}, which the left hand holds beneath it. {HANDS}: exactly two hands, with short white linen sleeves out of the frame. {VISION}."
+  },
+  {
+   "id": "B11b",
+   "verses": "40:11",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "PHARAOH"
+   ],
+   "prompt": "{CUPB}, bows and holds out {CUP}, with both hands toward {PHARAOH}, who sits on a gilded chair on the right and takes hold of the cup with one hand. There is only this one cup in the picture. {TWO}. {VISION}. Medium view."
+  },
+  {
+   "id": "B12a",
+   "verses": "40:12",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P",
+    "CUPB"
+   ],
+   "prompt": "{JOSEPH_P}, sits on the left facing {CUPB}, and holds up his right hand with exactly three fingers raised, thumb and little finger folded down, explaining. {TWO}. {PRISON}. Medium view."
+  },
+  {
+   "id": "B13a",
+   "verses": "40:13",
+   "tag": "T",
+   "refs": [
+    "CUPB"
+   ],
+   "prompt": "Close view of the face of {CUPB}, listening, hope slowly dawning in his wide eyes, daylight on his face. Head and shoulders only. {ONE}. Behind him there is only a dark mud-brick wall."
+  },
+  {
+   "id": "B13b",
+   "verses": "40:13",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "PHARAOH"
+   ],
+   "prompt": "{CUPB}, in a fresh white robe, kneels upright with lifted face before {PHARAOH}, who sits on a gilded chair on the right and stretches out his open hand over him in pardon. {TWO}. {VISION}. Medium view."
+  },
+  {
+   "id": "B13c",
+   "verses": "40:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of two hands of a slim man with reddish-brown skin setting {CUP}, full of dark-red wine, into the open palm of a king's hand with a broad gold bracelet and a white pleated sleeve. {HANDS}: exactly three hands. {VISION}."
+  },
+  {
+   "id": "B14a",
+   "verses": "40:14",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P",
+    "CUPB"
+   ],
+   "prompt": "{JOSEPH_P}, lays his hand on the forearm of {CUPB}, and looks into his face with an earnest plea. {TWO}. {PRISON}. Close view."
+  },
+  {
+   "id": "B14b",
+   "verses": "40:14",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "{JOSEPH_P}, stands beneath the small high opening in the wall and looks up at the patch of blue sky, his hand resting on the rough mud-brick wall, longing in his face. {ONE}. {PRISON}. Medium view."
+  },
+  {
+   "id": "B15a",
+   "verses": "40:15",
+   "tag": "T",
+   "refs": [
+    "JOSEPH"
+   ],
+   "prompt": "{JOSEPH}, his wrists tied in front of him with a rope, is led across a stony land by {TRADERS}, two of them walking beside a tan camel. He looks back over his shoulder toward green hills. Exactly three people in the picture. {VISION}. Wide view."
+  },
+  {
+   "id": "B15b",
+   "verses": "40:15",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "Close view of the face of {JOSEPH_P}, speaking with old grief in his eyes, his brows drawn together, looking just past us. Head and shoulders only. {ONE}. Behind him there is only a dark mud-brick wall."
+  },
+  {
+   "id": "B15c",
+   "verses": "40:15",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "{JOSEPH_P}, sits on the ground deep below in a dark, narrow prison room, seen from high above through the small opening in the thick wall, tiny in one patch of daylight on the packed earth floor. {ONE}. No bars, no chains. High view from above."
+  },
+  {
+   "id": "B16a",
+   "verses": "40:16",
+   "tag": "T",
+   "refs": [
+    "BAKER",
+    "CUPB"
+   ],
+   "prompt": "{BAKER}, leans forward eagerly with a hopeful smile, one plump hand on his own breast, beginning to speak, while {CUPB}, sits smiling with relief behind him. {TWO}. {PRISON}. Medium view."
+  },
+  {
+   "id": "B16b",
+   "verses": "40:16",
+   "tag": "T",
+   "refs": [
+    "BAKER"
+   ],
+   "prompt": "{BAKER}, stands upright and carries on his head {BASKETS}, filled with round loaves of white bread; one hand steadies the stack. Exactly three baskets. {ONE}. {VISION}. Medium view, frontal."
+  },
+  {
+   "id": "B17a",
+   "verses": "40:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a wide, flat wicker basket heaped with all sorts of baked goods: round golden loaves, twisted rolls, honey cakes with dates and small cakes shaped as cones. No people. {VISION}."
+  },
+  {
+   "id": "B17b",
+   "verses": "40:17",
+   "tag": "T",
+   "refs": [
+    "BAKER"
+   ],
+   "prompt": "Dark birds, crows and kites, crowd round the topmost of {BASKETS}, on the head of {BAKER}, and peck at the baked goods in it, while he looks up in horror, unable to stop them. {ONE}. {VISION}. Medium view."
+  },
+  {
+   "id": "B18a",
+   "verses": "40:18",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "Close view of the face of {JOSEPH_P}, who has fallen silent, his eyes full of sorrow and pity, looking at someone just out of the picture on the right. Head and shoulders only. {ONE}. Behind him there is only a dark mud-brick wall."
+  },
+  {
+   "id": "B19a",
+   "verses": "40:19",
+   "tag": "T",
+   "refs": [
+    "BAKER"
+   ],
+   "prompt": "Close view of the face of {BAKER}, the smile gone, his eyes wide with dread, his full cheeks pale and damp. Head and shoulders only. {ONE}. Behind him there is only a dark mud-brick wall."
+  },
+  {
+   "id": "B19b",
+   "verses": "40:19",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A single bare, dead tree stands black against a pale, stormy evening sky on an empty rise of ground, and a few dark birds circle above it. Nothing hangs on the tree. {EMPTY}. {VISION}. Wide view."
+  },
+  {
+   "id": "B20a",
+   "verses": "40:20",
+   "tag": "T",
+   "refs": [
+    "PHARAOH"
+   ],
+   "prompt": "A great birthday feast: {PHARAOH}, sits on a raised gilded chair in the middle, one empty hand lifted in greeting, while {OFFICIALS}, sit at low tables on both sides laden with bread, fruit, roast geese and clay wine jars. {HALL}. Wide view."
+  },
+  {
+   "id": "B20b",
+   "verses": "40:20",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "BAKER"
+   ],
+   "prompt": "{CUPB}, and {BAKER}, stand side by side in the middle of the hall with bowed heads between two {GUARDS}, while {OFFICIALS}, seated behind low tables, stare at them. {HALL}. Medium-wide view."
+  },
+  {
+   "id": "B20c",
+   "verses": "40:20",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "BAKER",
+    "PHARAOH"
+   ],
+   "prompt": "{PHARAOH}, stands on the right with one hand stretched out toward {CUPB}, and {BAKER}, who raise their heads side by side to look at him, one with hope, the other with fear. Exactly three people in the picture. {HALL}. Medium view."
+  },
+  {
+   "id": "B21a",
+   "verses": "40:21",
+   "tag": "T",
+   "refs": [
+    "CUPB",
+    "PHARAOH"
+   ],
+   "prompt": "{CUPB}, in a fresh white robe, stands bowing slightly on the left and places {CUP}, in the hand of {PHARAOH}, who sits on a gilded chair on the right. There is only this one cup in the picture. {TWO}. {HALL}. Medium view."
+  },
+  {
+   "id": "B21b",
+   "verses": "40:21",
+   "tag": "T",
+   "refs": [
+    "CUPB"
+   ],
+   "prompt": "{CUPB}, walks upright and smiling through a sunlit palace doorway, a tall clay wine jar in his arms. {ONE}. {HALL}. Medium view."
+  },
+  {
+   "id": "B22a",
+   "verses": "40:22",
+   "tag": "T",
+   "refs": [
+    "BAKER"
+   ],
+   "prompt": "Two {GUARDS}, seen from behind, lead {BAKER}, also seen from behind, away along a dusty road out of a gateway toward an empty rise of ground under a heavy grey sky. Exactly three people in the picture. No tree, no pyramids. Wide view."
+  },
+  {
+   "id": "B23a",
+   "verses": "40:23",
+   "tag": "T",
+   "refs": [
+    "CUPB"
+   ],
+   "prompt": "At a feast {CUPB}, laughs softly with a cup in his hand among three of {OFFICIALS}, seated at a low table with fruit and bread, all at ease. Exactly four people in the picture. {HALL}. Medium view."
+  },
+  {
+   "id": "B23b",
+   "verses": "40:23",
+   "tag": "T",
+   "refs": [
+    "JOSEPH_P"
+   ],
+   "prompt": "{JOSEPH_P}, sits alone on the prison floor in the evening, looking toward a closed wooden door, waiting, the last daylight fading on his face. {ONE}. {PRISON}. Wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far-off camels walk on slowly in the direction they already face; the river glitters softly. No smoke, no dust clouds. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The big man in white slowly looks the youth up and down; the youth breathes and keeps his eyes lowered; the trader stands still. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01c",
+   "from": "A01c",
+   "duration": 6,
+   "prompt": "Animate this painting. The trader's fingers close slowly round the small leather bag and hold it; the other hand draws back a little. The bag stays closed: nothing falls out of it. Exactly two hands. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man walks a few slow steps forward in the direction he already faces, the jar steady on his shoulder. The sunlight stays exactly as it is painted: no rays, no beams. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man smooths the folded linen with slow, careful hands. The light stays as it is. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The big man in the foreground watches and slowly nods once; the young man beyond him points quietly to the row of jars. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands slowly lift one bunch of grapes a little and lower it again. The baskets stay full and unchanged. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The seated man looks up and gives a slow, approving nod; the young man bows his head a little. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04b",
+   "from": "A04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The older man moves his outstretched arm slowly across the courtyard; the young man looks where he points and nods. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The barley sways gently; the reapers work slowly, bending and straightening. The river glitters. No clouds form. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05b",
+   "from": "A05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man turns the ear of barley slowly in his fingers and smiles a little; the field sways behind him. The light stays as it is painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05c",
+   "from": "A05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The three servants tip their baskets slowly and a small stream of grain runs into the jars. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The big man lifts a piece of bread slowly and chews, at ease. He stays seated and the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man in the yellow cloak takes a few slow steps and stays fully in the picture; the two servants bow their heads a little. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06c",
+   "from": "A06c",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man breathes calmly and blinks; he glances up for a moment, then lowers his eyes again. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman follows the young man with her eyes without moving from the column; he walks a few slow steps, stays small and far away the whole time. Exactly two people. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07b",
+   "from": "A07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman speaks a few low words and holds her gaze; one eyebrow lifts slightly. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man shakes his head slowly and speaks earnestly, his open hands raised; the woman stands still and watches him. They stay the same wide distance apart and never touch. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08b",
+   "from": "A08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man speaks quietly and moves his open hand a little toward the goods on the table. Nothing on the table changes. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08c",
+   "from": "A08c",
+   "duration": 6,
+   "prompt": "Animate this painting. The big man walks slowly away from us through the gateway and becomes a little smaller. He never turns round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man speaks low and earnestly, his eyes steady. His face stays dry. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09b",
+   "from": "A09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman slowly turns the ring on her finger; her face hardens. The ring stays small. She stays seated. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09c",
+   "from": "A09c",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man lifts his eyes a little more to the sky and breathes deeply. The daylight stays exactly as it is painted: no sun disc, no rays. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman says a few words from the doorway and stays where she is; the young man keeps walking slowly away without looking at her. Exactly two people. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10b",
+   "from": "A10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man lowers his head and keeps working with slow hands; the shadow on the wall stays still. The small lamp flame burns calmly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man walks two or three slow steps toward the doorway, away from us. He never turns round. The courtyard stays empty. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11b",
+   "from": "A11b",
+   "duration": 6,
+   "prompt": "Animate this painting. A thin linen curtain at the doorway stirs very gently. Nothing else moves. Nobody appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman holds the cloth of the cloak tight; the young man leans away from her and pulls. They stay at arm's length. Exactly two people. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12b",
+   "from": "A12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man runs out through the doorway into the light and gets smaller; the woman stands where she is, the cloak hanging from her hand. The cloak stays in her hand the whole time. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12c",
+   "from": "A12c",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man runs a few steps and stays fully in the picture from head to feet, the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The fingers tighten slowly round the yellow cloth; the folds sway slightly. The cloth keeps its colour. Exactly one hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13b",
+   "from": "A13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman breathes hard and lowers her eyes from the doorway to the cloak in her hands. The cloak stays in her hands. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14a",
+   "from": "A14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman shakes the yellow cloak a little and speaks; the servants look at one another. Exactly six people from beginning to end. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14b",
+   "from": "A14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three servants listen; one glances at another. Nobody speaks. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14c",
+   "from": "A14c",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman speaks low and quickly and presses her hand to her collar. Her face stays dry: no tears. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hem of the green dress stirs very slightly. The yellow cloak lies perfectly still and keeps its shape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15b",
+   "from": "A15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman holds her arm out toward the doorway and speaks; the two servants look at the door. Exactly three people. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman sits still and waits; her fingers tap slowly on the yellow cloth. The cloak stays beside her. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17a",
+   "from": "A17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman holds the cloak out and speaks; the big man stands still and looks at it. She keeps the cloak in her hands the whole time. Exactly two people. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A17b",
+   "from": "A17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman speaks quietly, watching the other's face. Her face stays dry. Her lips barely part: her mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18a",
+   "from": "A18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man stares down at the yellow cloak; the woman draws her hands back and watches him. The cloak stays on the table. Exactly two people. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A18b",
+   "from": "A18b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man breathes and lifts his head to look toward the house. He stays seated. His face stays dry. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man's jaw tightens and he breathes heavily through his nose. His mouth stays closed. His eyes stay natural and do not glow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19b",
+   "from": "A19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The fist slowly tightens on the yellow cloth. The cloth keeps its colour. Exactly one hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20a",
+   "from": "A20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The master holds his arm out and does not move; the guards hold the young man's arms; he looks at his master and lowers his head. Exactly four people. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20b",
+   "from": "A20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The guards push the young man slowly forward toward the dark doorway; he stoops to enter. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A20c",
+   "from": "A20c",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man breathes slowly and lifts his face toward the small opening. The daylight stays as it is painted: no rays grow. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21a",
+   "from": "A21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man breathes quietly and his face grows peaceful; his hands hold nothing and do not glow. The light stays exactly as it is painted; no figure, no bird and no shape ever appears in it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21b",
+   "from": "A21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The younger man holds the cup steadily for the old man to drink; the stout warden watches and nods slowly. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22a",
+   "from": "A22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The stout warden speaks and moves his open hand slowly toward the seated men; the bearded young man listens and nods. The seated men stay seated. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22b",
+   "from": "A22b",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man bends and holds out a loaf; the thin man takes it with both hands and bows his head. The others stay seated. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23a",
+   "from": "A23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The stout man breathes deeply and slowly, his head nodding a little. He stays seated and his eyes stay closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23b",
+   "from": "A23b",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man points quietly; the four men work slowly. Exactly five people from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A23c",
+   "from": "A23c",
+   "duration": 6,
+   "prompt": "Animate this painting. The man breathes calmly, blinks and slowly raises his eyes toward the light. The light stays as it is painted. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king sits still and looks down coldly; the slim man and the heavy bald man bow their heads lower. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king's eyes narrow slightly and his nostrils flare; his mouth stays closed. He does not close his eyes. His eyes stay natural. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03a",
+   "from": "B03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The guards and the two officers walk slowly forward in the direction they already face. Exactly six people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B03b",
+   "from": "B03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man looks slowly up at the walls; the heavy bald man wrings his hands. Exactly two people. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04a",
+   "from": "B04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The big man speaks gravely and points into the room with his open hand; the bearded young man nods. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B04b",
+   "from": "B04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man sets the bowl down on the ground and draws back his hands; the two seated men look at him. The bowl stays on the ground. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two sleeping men breathe slowly; one turns his head a little on the mat. Their eyes stay closed. The moonlight stays as it is. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05b",
+   "from": "B05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The sleeping man's eyelids tremble and his brow tightens; his eyes stay closed. He breathes slowly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05c",
+   "from": "B05c",
+   "duration": 6,
+   "prompt": "Animate this painting. The sleeping man breathes uneasily and moves his head a little; his eyes stay closed. His mouth stays closed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B06a",
+   "from": "B06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man stands still and looks at the two men; the two sit with bowed heads and sigh. He holds the jug the whole time. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men breathe heavily and keep their eyes on the ground; the bald man shakes his head slowly. Both keep facing us. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07b",
+   "from": "B07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man tilts his head and speaks gently, his open hand resting on his knee. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man speaks and spreads his empty hands a little; the heavy bald man nods gloomily. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08b",
+   "from": "B08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man speaks quietly and lifts his eyes a little toward the light. The light stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08c",
+   "from": "B08c",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man makes a small inviting gesture with his open hand; the two men look at each other. Exactly three people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man speaks slowly, his raised hand moving a little. Nothing appears in the air. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The buds on the three branches swell very slowly and small green leaves unfold. The three branches keep their shape and place: exactly three branches the whole time. No light appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10b",
+   "from": "B10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The heavy bunches of grapes sway very slightly and the leaves stir. Exactly three branches the whole time; the grapes stay the same size. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand slowly squeezes the grapes and a thin line of red juice runs into the gold cup. The cup does not overflow and keeps its size. Exactly two hands. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11b",
+   "from": "B11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man holds the cup forward; the king's fingers close round it and he keeps hold of it to the end. Only one cup. The king does not bow. Exactly two people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B12a",
+   "from": "B12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man speaks calmly and keeps his three raised fingers still the whole time; the slim man looks at the hand. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13a",
+   "from": "B13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man listens; his brow slowly relaxes and he begins to smile a little with closed lips. His face stays dry. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13b",
+   "from": "B13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds his open hand out calmly; the kneeling man lifts his face to him in relief. Exactly two people. No light grows. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B13c",
+   "from": "B13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim hands set the cup down in the king's palm and draw slowly back; the king's hand closes round the cup and keeps it. The wine does not spill. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14a",
+   "from": "B14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bearded young man speaks low and earnestly, his hand resting on the other's arm; the slim man nods. Exactly two people. His face stays dry. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B14b",
+   "from": "B14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man breathes deeply and looks up at the small patch of sky; his fingers move slightly on the wall. The light stays as it is painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The traders, the camel and the youth walk slowly forward in the direction they already face; the youth looks back. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15b",
+   "from": "B15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man speaks quietly, swallows and lowers his eyes for a moment. His face stays dry: no tears. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15c",
+   "from": "B15c",
+   "duration": 6,
+   "prompt": "Animate this painting. The small figure sits still and slowly lifts his head. The patch of daylight stays the same size and shape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16a",
+   "from": "B16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The heavy bald man speaks eagerly and taps his breast with his hand; the slim man behind him stays seated. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16b",
+   "from": "B16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The heavy man stands still and balances the stack; the three baskets stay perfectly steady on his head and nothing falls. Exactly three baskets. His arm does not change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but a soft change of shadow over the bread. Every loaf stays the same size and in its place. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17b",
+   "from": "B17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The birds peck at the bread and flap their wings; the man looks up in fear and stands still. The three baskets stay on his head. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man looks steadily and sadly, breathes in, and speaks a few low words. His face stays dry. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The heavy man stares; his lips press together and he slowly shakes his head. His mouth stays closed. No tears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19b",
+   "from": "B19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark birds circle slowly above the bare tree. Nothing hangs on the tree and nothing appears on it. The clouds stay as they are painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king slowly lowers his hand; the seated officials turn their heads toward him and nod to one another. Everyone stays seated. No fire flares. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20b",
+   "from": "B20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two officers stand with bowed heads and breathe anxiously; the seated men behind them watch. Nobody walks. No mouth opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20c",
+   "from": "B20c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men slowly raise their heads and look at the king; the king keeps his hand stretched out. Exactly three people from beginning to end. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man lets go of the cup and draws back his hands; the king holds the cup and keeps it to the end. The king does not bow. Only one cup. Exactly two people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21b",
+   "from": "B21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man takes two slow steps, smiling with closed lips, and stays fully in the picture. He holds the jar the whole time. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men walk slowly away from us and become smaller. They never turn round. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The slim man smiles and lifts his cup a little; the others nod. Everyone stays seated. Exactly four people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23b",
+   "from": "B23b",
+   "duration": 8,
+   "prompt": "Animate this painting. The man sits still and watches the door; after a moment he slowly lowers his head. The door stays closed. The light does not change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Potiphar's House; The Cupbearer and the Baker",
+ "card_notes": [
+  "Every spoken word is Scripture: Genesis 39:1–40:23, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Genesis 39:1-23 and 40:1-23 in full, no verses skipped or abridged (46 verses, one beat per verse). Speakers: N narrator, O Joseph, P Potiphar's wife, C the chief cupbearer (also for the words both men say in 40:8), K the chief baker. The words quoted inside 39:12 and 39:19 are Potiphar's wife's. Every verse was read in the local BSB snapshot; no slips found.",
+  "Still tags: T = from the text, I = inferred, D = dramatized, REF = character reference sheet (not used in the film, no clip). A = chapter 39, B = chapter 40, then the verse number and a letter; clips are V-<still id>.",
+  "New sheets: JOSEPH_S (REF-JOSEPH-SERVANT, white tunic), JOSEPH_C (REF-JOSEPH-CLOAK, the same with the cloak of 39:12), JOSEPH_P (REF-JOSEPH-PRISON, bearded: 41:14 says he shaved before he went to Pharaoh), all derived from REF-JOSEPH-YOUTH of s02e04a; POTIPHAR, WIFE, WARDEN, CUPB, BAKER; PHARAOH (REF-PHARAOH-JOSEPH), the Pharaoh of Joseph, who must be reused for Genesis 41, 45 and 47. He is not the Pharaoh of Genesis 12. All looks, costumes and colours are I; that Joseph was well-built and handsome is T (39:6).",
+  "Which Pharaoh and which dynasty is not decided: no pyramids, statues or writing are shown.",
+  "39:1: the BSB says Ishmaelites; 37:36 says Midianites. The same traders are painted and the question is not resolved. The price is not shown.",
+  "39:2-6, 39:21-23: that the LORD was with Joseph is shown only as ordinary daylight and as work that prospers, never as a figure.",
+  "39:7-18: the words are spoken as written; nothing sexual is shown. Potiphar's wife is an adult, fully covered, and stands apart from Joseph in every picture except 39:12, where only her fist on his cloak touches him; he flees in his tunic and belt (the text says he left his cloak). 39:14-18 show her telling the story, never a picture of the false story itself.",
+  "39:19-20: the text says his master burned with anger, not at whom; the picture does not decide it. 39:22: the warden (39:21) and the captain of the guard (40:3-4) are painted as two different men; 40:4 does not name the captain, and that he is Potiphar follows from 39:1 (I).",
+  "40:1: the offence is not told and is not pictured. 40:10-11, 40:16-17: the dreams are painted as dreams (block VISION) with exactly three branches and three baskets.",
+  "40:13, 40:19-22: 'lift up your head' and 'lift off your head' are spoken as written. The hanging of the baker is not shown: a bare, empty tree with birds (I) and the man being led away."
+ ]
+}
