@@ -5,7 +5,7 @@ import json, os
 D = 'episodes/s08e06d'; ep = json.load(open(f'{D}/episode.json')); tl = json.load(open(f'{D}/narr/timeline.json'))['beats']
 PLAN = {
  '24_01': [('A01a', ''), ('A01b', 'to point out')], '24_02': [('A02a', ''), ('A02b', 'not one stone')], '24_03': [('A03a', ''), ('A03b', 'Tell us')], '24_04': [('A04a', '')], '24_05': [('A05a', '')],
- '24_06': [('A06a', ''), ('A06b', 'but see to it')], '24_07': [('A07a', ''), ('A07b', 'There will be'), ('A07c', 'and earthquakes')], '24_08': [('A08a', '')], '24_09': [('A09a', ''), ('A09b', 'and you will be hated')],
+ '24_06': [('A06a', ''), ('A06b', 'but see to it')], '24_07': [('A07a', ''), ('A07b', 'There will be'), ('A07c', 'in various places')], '24_08': [('A08a', '')], '24_09': [('A09a', ''), ('A09b', 'and you will be hated')],
  '24_10': [('A10a', '')], '24_11': [('A11a', '')], '24_12': [('A12a', '')], '24_13': [('A13a', '')], '24_14': [('A14a', ''), ('A14b', 'as a testimony')],
  '24_29': [('B29a', ''), ('B29b', 'and the moon'), ('B29c', 'and the powers')], '24_30': [('B30a', ''), ('B30b', 'and all the tribes'), ('B30c', 'They will see')], '24_31': [('B31a', ''), ('B31b', 'and they will gather')],
  '24_32': [('B32a', ''), ('B32b', 'As soon as')], '24_33': [('B33a', '')], '24_34': [('B34a', '')], '24_35': [('B35a', '')], '24_36': [('B36a', ''), ('B36b', 'not even the angels')], '24_37': [('B37a', '')],
