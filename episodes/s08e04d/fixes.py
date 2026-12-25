@@ -9,3 +9,5 @@ P('B37b', "Seen from inside a stone house through its wide open door: outside, i
   "The people come slowly on toward the open door and stay outside; the door frame does not move.")
 P('C23b', "On a path {JESUS}, stands on the left, silent and serious. On the right {JAMES_Z}, speaks to him with a stern, impatient face, his arm stretched out behind him, pointing away to the right edge of the picture. Between them, farther back, stands {JOHN_Z}. {THREE}. {ONLYJ}. {TYREBG}. {NOHALO}. {GRAVE}. Medium view.",
   "The man in slate-blue speaks urgently and keeps his arm pointing back; the man in the cream mantle listens." + LIPS + CAPE + KEEP)
+# landscapes and objects held as pictures, without a clip (budget)
+clips[:] = [c for c in clips if c['from'] not in ['B35b', 'B38a', 'B62a']]
