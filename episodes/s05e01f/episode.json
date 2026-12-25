@@ -1,0 +1,2060 @@
+{
+ "id": "s05e01f",
+ "title": "Samuel and Saul, part 6 of 6: Saul rejected as king",
+ "passage": "1 Samuel 15",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm light, rich earthy palette of ochre, umber, olive and deep blue. Israel in the early Iron Age, about 1050 BC: everyone fully dressed in simple garments of wool or linen, tools of wood, stone, clay and bronze, nothing man-made beyond what the scene describes. Cinematic 16:9 landscape composition. No text, no writing, no borders, no watermark, no modern objects.",
+ "characters": {
+  "SAMUEL_OLD": {
+   "name": "Samuel",
+   "ref": "refs/REF-SAMUEL-OLD.jpg",
+   "voice": "am_michael -1",
+   "desc": "Samuel as an old man of about seventy-five, thin and a little stooped but dignified, with warm brown, deeply wrinkled skin, a long, grave, gentle face with high cheekbones and clear, deep-set dark brown eyes under white brows, very long, wavy, never-cut snow-white hair that falls loose over his shoulders and down to his waist, and a long, full, snow-white beard, wearing an ankle-length long-sleeved tunic of undyed cream linen with a plain leather belt, a long dark-blue wool robe open at the front with a broad cream-and-brown woven hem, and simple leather sandals"
+  },
+  "SAUL": {
+   "name": "Saul",
+   "ref": "refs/REF-SAUL.jpg",
+   "voice": "",
+   "desc": "King Saul, a tall broad-shouldered Israelite king in his fifties, a head taller than his men, greying dark beard, weary anxious eyes, wearing a simple gold circlet and a deep red wool robe over bronze scale armor"
+  },
+  "AGAG": {
+   "name": "Agag",
+   "ref": "refs/REF-AGAG.jpg",
+   "voice": "am_fenrir -1",
+   "desc": "Agag, king of the Amalekites, a heavily built desert chieftain of about fifty with dark sun-browned skin, a broad, fleshy, pockmarked face with a hooked nose and small sly dark eyes, a long black moustache and a black beard tied at the end with a bronze ring, black hair in many thin braids to his shoulders under a rolled black-and-ochre striped headcloth with a gold band, wearing an ankle-length long-sleeved robe of saffron-orange wool with a black fringed hem, a wide black leather belt and desert sandals"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREEP": "Exactly three people in the picture, no one else",
+  "OPENBG": "No tents, no walls, no buildings and no town",
+  "NOBLOOD": "No blood and no wounds",
+  "ELDERS": "the elders of Israel: dignified old Israelite men with grey or white beards and short hair under plain head cloths, in ankle-length robes of brown, grey, dull green and cream wool",
+  "ONLYS": "He is the only man with long loose hair and the only one in a dark-blue robe",
+  "HILLS": "the bare, rolling limestone hill country of Benjamin, with dry grass, thorn bushes and scattered oaks",
+  "HILLBG": "Behind there is only open grassy hillside and sky: no tents, no walls, no buildings, no animals, no jars",
+  "ABHOUSE": "a low, plain, flat-roofed house of rough field stone standing alone on the top of a hill",
+  "TOWN": "a small Israelite hill town of low flat-roofed houses of rough field stone and mud plaster inside a low stone wall, on a terraced hill with olive trees; no towers, no domes, no arches",
+  "ALTAR": "a low, square altar of rough unhewn field stones",
+  "NOLIGHTFIG": "No figure, no face, no hand, no wings and no human shape in the light or in the clouds",
+  "LAMP": "one small clay oil lamp",
+  "STAFF": "a plain, straight walking staff of wood, its top end straight and cut off plain, with no crook and no hook",
+  "NOPE": "No people anywhere",
+  "TROOPS": "Israelite soldiers, bearded men with warm brown skin and curly dark hair in plain knee-length wool tunics of cream, brown and grey with leather belts, with wooden shields covered in brown hide and simple spears held upright; no helmets, no armour, no horses and no banners",
+  "HOST": "a vast army of Israelite foot soldiers, bearded men in plain cream, brown and grey wool tunics with upright spears, far too many to count, filling the whole plain to the horizon; no horses, no chariots, no banners, no helmets",
+  "AMALEK": "Amalekites: lean desert raiders with dark sun-browned skin and black braided hair, in knee-length tunics and cloaks of black-and-ochre striped wool",
+  "NEGEV": "the dry southern desert: wide, stony, tawny plains with low bare hills, dry gravel stream beds and scattered thorn bushes",
+  "ACITY": "the city of Amalek: a rough desert stronghold on a low bare hill, a low wall of piled stones with small mud-brick huts and many long, low, flat-roofed tents of woven black goat-hair cloth inside it; no towers, no domes, no arches",
+  "KENITES": "Kenites: a peaceful desert people, bearded men and grown women with sun-browned skin, in long plain robes of undyed cream and pale grey-blue wool with white head cloths",
+  "HERDS": "fine, fat, healthy animals: big reddish-brown cattle, plump white fat-tailed sheep and well-grown calves",
+  "GILGAL": "Gilgal: a wide, flat, grassy plain near the Jordan with a ring of rough, unshaped standing stones, each about as high as a man's chest, and low bare hills far away; no buildings, no walls, no tents",
+  "GBG": "Behind there is only the grassy plain, one or two rough standing stones and a flat grey sky: no tents, no walls, no buildings",
+  "MONUMENT": "a tall, narrow, single standing stone of pale limestone, roughly squared and smooth on one side, about twice as high as a man, with no writing, no carving and no picture on it",
+  "PROFILE": "He is seen in three-quarter profile, his head tilted back, and does not look at the viewer",
+  "RAMAH": "outside a plain house of rough field stone in the hill town of Ramah",
+  "TEAR": "a torn strip of cloth: a hand-long piece of dark-blue wool with a broad cream-and-brown woven hem and ragged, frayed edges",
+  "IDOLS": "two small crude idols of baked clay, a hand high, with blank faces",
+  "KSWORD": "a plain, straight, broad bronze sword with a wooden grip",
+  "NOKILL": "No fighting, no bodies, no blood and no wounds are seen anywhere",
+  "GREYLIGHT": "flat, even grey daylight"
+ },
+ "voices": {
+  "SM": "am_michael -1",
+  "SA": "bm_lewis",
+  "G": "bm_george -2",
+  "MS": "am_liam",
+  "AG": "am_fenrir -1"
+ },
+ "beats": [
+  {
+   "id": "b15_01",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Samuel said to Saul,"
+    },
+    {
+     "sp": "SM",
+     "text": "The LORD sent me to anoint you king over His people Israel. Now therefore, listen to the words of the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b15_02",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "This is what the LORD of Hosts says: ‘I witnessed what the Amalekites did to the Israelites when they opposed them on their way up from Egypt."
+    }
+   ]
+  },
+  {
+   "id": "b15_03",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "Now go and attack the Amalekites and devote to destruction all that belongs to them. Do not spare them, but put to death men and women, children and infants, oxen and sheep, camels and donkeys.’"
+    }
+   ]
+  },
+  {
+   "id": "b15_04",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Saul summoned the troops and numbered them at Telaim—200,000 foot soldiers and 10,000 men of Judah."
+    }
+   ]
+  },
+  {
+   "id": "b15_05",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Saul came to the city of Amalek and lay in wait in the valley."
+    }
+   ]
+  },
+  {
+   "id": "b15_06",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And he warned the Kenites,"
+    },
+    {
+     "sp": "SA",
+     "text": "Since you showed kindness to all the Israelites when they came up out of Egypt, go on and get away from the Amalekites. Otherwise I will sweep you away with them."
+    },
+    {
+     "sp": "N",
+     "text": "So the Kenites moved away from the Amalekites."
+    }
+   ]
+  },
+  {
+   "id": "b15_07",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Saul struck down the Amalekites all the way from Havilah to Shur, which is east of Egypt."
+    }
+   ]
+  },
+  {
+   "id": "b15_08",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He captured Agag king of Amalek alive, but devoted all the others to destruction with the sword."
+    }
+   ]
+  },
+  {
+   "id": "b15_09",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Saul and his troops spared Agag, along with the best of the sheep and cattle, the fat calves and lambs, and the best of everything else. They were unwilling to devote them"
+    },
+    {
+     "sp": "N",
+     "text": "but they devoted to destruction all that was despised and worthless."
+    }
+   ]
+  },
+  {
+   "id": "b15_10",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the word of the LORD came to Samuel, saying,"
+    }
+   ],
+   "pause": 0.15
+  },
+  {
+   "id": "b15_11",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "G",
+     "text": "I regret that I have made Saul king, for he has turned away from following Me and has not carried out My instructions."
+    },
+    {
+     "sp": "N",
+     "text": "And Samuel was distressed and cried out to the LORD all that night."
+    }
+   ]
+  },
+  {
+   "id": "b15_12",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Early in the morning Samuel got up to confront Saul, but he was told,"
+    },
+    {
+     "sp": "MS",
+     "text": "Saul has gone to Carmel, and behold, he has set up a monument for himself and has turned and gone down to Gilgal."
+    }
+   ]
+  },
+  {
+   "id": "b15_13",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Samuel reached him, Saul said to him,"
+    },
+    {
+     "sp": "SA",
+     "text": "May the LORD bless you. I have carried out the LORD’s instructions."
+    }
+   ]
+  },
+  {
+   "id": "b15_14",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Samuel replied,"
+    },
+    {
+     "sp": "SM",
+     "text": "Then what is this bleating of sheep and lowing of cattle that I hear?"
+    }
+   ]
+  },
+  {
+   "id": "b15_15",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Saul answered,"
+    },
+    {
+     "sp": "SA",
+     "text": "The troops brought them from the Amalekites; they spared the best sheep and cattle to sacrifice to the LORD your God, but the rest we devoted to destruction."
+    }
+   ]
+  },
+  {
+   "id": "b15_16",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "Stop!"
+    },
+    {
+     "sp": "N",
+     "text": "exclaimed Samuel."
+    },
+    {
+     "sp": "SM",
+     "text": "Let me tell you what the LORD said to me last night."
+    },
+    {
+     "sp": "SA",
+     "text": "Tell me,"
+    },
+    {
+     "sp": "N",
+     "text": "Saul replied."
+    }
+   ]
+  },
+  {
+   "id": "b15_17",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Samuel said,"
+    },
+    {
+     "sp": "SM",
+     "text": "Although you were once small in your own eyes, have you not become the head of the tribes of Israel? The LORD anointed you king over Israel"
+    }
+   ]
+  },
+  {
+   "id": "b15_18",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "and sent you on a mission, saying, ‘Go and devote to destruction the sinful Amalekites. Fight against them until you have wiped them out.’"
+    }
+   ]
+  },
+  {
+   "id": "b15_19",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "So why did you not obey the LORD? Why did you rush upon the plunder and do evil in the sight of the LORD?"
+    }
+   ]
+  },
+  {
+   "id": "b15_20",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SA",
+     "text": "But I did obey the LORD,"
+    },
+    {
+     "sp": "N",
+     "text": "Saul replied."
+    },
+    {
+     "sp": "SA",
+     "text": "I went on the mission that the LORD gave me. I brought back Agag king of Amalek and devoted the Amalekites to destruction."
+    }
+   ]
+  },
+  {
+   "id": "b15_21",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SA",
+     "text": "The troops took sheep and cattle from the plunder, the best of the things devoted to destruction, in order to sacrifice them to the LORD your God at Gilgal."
+    }
+   ]
+  },
+  {
+   "id": "b15_22",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Samuel declared:"
+    },
+    {
+     "sp": "SM",
+     "text": "Does the LORD delight in burnt offerings and sacrifices as much as in obedience to His voice? Behold, obedience is better than sacrifice, and attentiveness is better than the fat of rams."
+    }
+   ]
+  },
+  {
+   "id": "b15_23",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "For rebellion is like the sin of divination, and arrogance is like the wickedness of idolatry. Because you have rejected the word of the LORD, He has rejected you as king."
+    }
+   ]
+  },
+  {
+   "id": "b15_24",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Saul said to Samuel,"
+    },
+    {
+     "sp": "SA",
+     "text": "I have sinned; I have transgressed the LORD’s commandment and your instructions, because I feared the people and obeyed their voice."
+    }
+   ]
+  },
+  {
+   "id": "b15_25",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SA",
+     "text": "Now therefore, please forgive my sin and return with me so I can worship the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b15_26",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "I will not return with you,"
+    },
+    {
+     "sp": "N",
+     "text": "Samuel replied."
+    },
+    {
+     "sp": "SM",
+     "text": "For you have rejected the word of the LORD, and He has rejected you as king over Israel."
+    }
+   ]
+  },
+  {
+   "id": "b15_27",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As Samuel turned to go, Saul grabbed the hem of his robe, and it tore."
+    }
+   ]
+  },
+  {
+   "id": "b15_28",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Samuel said to him,"
+    },
+    {
+     "sp": "SM",
+     "text": "The LORD has torn the kingdom of Israel from you today and has given it to your neighbor who is better than you."
+    }
+   ]
+  },
+  {
+   "id": "b15_29",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SM",
+     "text": "Moreover, the Glory of Israel does not lie or change His mind, for He is not a man, that He should change His mind."
+    }
+   ]
+  },
+  {
+   "id": "b15_30",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "SA",
+     "text": "I have sinned,"
+    },
+    {
+     "sp": "N",
+     "text": "Saul replied."
+    },
+    {
+     "sp": "SA",
+     "text": "Please honor me now before the elders of my people and before Israel. Come back with me, so that I may worship the LORD your God."
+    }
+   ]
+  },
+  {
+   "id": "b15_31",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Samuel went back with Saul, and Saul worshiped the LORD."
+    }
+   ]
+  },
+  {
+   "id": "b15_32",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Samuel said,"
+    },
+    {
+     "sp": "SM",
+     "text": "Bring me Agag king of the Amalekites."
+    },
+    {
+     "sp": "N",
+     "text": "Agag came to him cheerfully, for he thought,"
+    },
+    {
+     "sp": "AG",
+     "text": "Surely the bitterness of death is past."
+    }
+   ]
+  },
+  {
+   "id": "b15_33",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But Samuel declared:"
+    },
+    {
+     "sp": "SM",
+     "text": "As your sword has made women childless, so your mother will be childless among women."
+    },
+    {
+     "sp": "N",
+     "text": "And Samuel hacked Agag to pieces before the LORD at Gilgal."
+    }
+   ]
+  },
+  {
+   "id": "b15_34",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Samuel went to Ramah, but Saul went up to his home in Gibeah of Saul."
+    }
+   ]
+  },
+  {
+   "id": "b15_35",
+   "ref": {
+    "book": "1SA",
+    "ch": 15,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And to the day of his death, Samuel never again visited Saul. Samuel mourned for Saul, and the LORD regretted that He had made Saul king over Israel."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-AGAG",
+   "verses": "ref",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {AGAG}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No weapons, empty hands. {SHEETBG}. The skin is the same colour in both views."
+  },
+  {
+   "id": "F01a",
+   "verses": "15:1",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "In {GREYLIGHT} on an open stony hilltop: {SAMUEL_OLD}, on the left, leaning on {STAFF}, speaks gravely to {SAUL}, who stands on the right and listens. {TWO}. {HILLBG}. Medium view from the side."
+  },
+  {
+   "id": "F01b",
+   "verses": "15:1",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: an old man's wrinkled hand, coming from a dark-blue wool sleeve, holds a small closed flask of plain brown clay stopped with wax. Only one hand is in the frame, no face. {HILLBG}."
+  },
+  {
+   "id": "F01c",
+   "verses": "15:1",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Close view of {SAMUEL_OLD}, speaking with stern, steady eyes, one finger raised, looking at someone out of the picture on the right. Head and shoulders. {ONE}. {HILLBG}. {NOHALO}."
+  },
+  {
+   "id": "F02a",
+   "verses": "15:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Long ago in the desert, painted as a memory in pale, dusty light with the edges fading into haze: a weary line of Israelite men, women and old people with bundles walks along a stony valley, and on the ridge above them stand the dark figures of {AMALEK}, watching them. No one is fighting. {OPENBG}. Wide view."
+  },
+  {
+   "id": "F02b",
+   "verses": "15:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as a memory in pale, dusty light: in a stony desert valley a crowd of {AMALEK}, with spears held upright, blocks the way through the pass, seen from behind the shoulders of a few frightened Israelite travellers. {NOKILL}. Medium wide view."
+  },
+  {
+   "id": "F03a",
+   "verses": "15:3",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Close view of {SAUL}, listening, his face growing heavy and grave. Head and shoulders. {ONE}. {HILLBG}."
+  },
+  {
+   "id": "F03b",
+   "verses": "15:3",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Dusk over {NEGEV}, with {ACITY}, small and dark far away under a heavy, low, blood-dark band of evening cloud. Very wide view."
+  },
+  {
+   "id": "F03c",
+   "verses": "15:3",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Very close view: {KSWORD}, lies across a flat grey stone in cold light, with a dry thorn twig beside it. {NOPE}. {NOBLOOD}."
+  },
+  {
+   "id": "F04a",
+   "verses": "15:4",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "On a rocky rise at the edge of a wide dry plain: {SAUL}, stands with one arm raised, seen from behind, calling together {HOST}, below him. Wide view."
+  },
+  {
+   "id": "F04b",
+   "verses": "15:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HOST}, seen from high above in long, dense blocks with paths between them, in warm morning light. {OPENBG}. Very wide view."
+  },
+  {
+   "id": "F04c",
+   "verses": "15:4",
+   "tag": "I",
+   "refs": [],
+   "prompt": "In a dry valley: a line of {TROOPS}, files past a seated scribe-like old man in a brown robe who drops small pebbles one by one into a clay jar to count them. No writing, no tablets. Medium view."
+  },
+  {
+   "id": "F05a",
+   "verses": "15:5",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "At dawn in {NEGEV}: {SAUL}, crouches behind a rock on the slope of a dry stream bed and looks toward {ACITY}, on its hill in the distance. {ONE}. Medium wide view."
+  },
+  {
+   "id": "F05b",
+   "verses": "15:5",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Before dawn, in the shadowed bed of a dry desert valley: hundreds of {TROOPS}, crouch and lie hidden among boulders and thorn bushes, silent, waiting. Wide view."
+  },
+  {
+   "id": "F06a",
+   "verses": "15:6",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "In the desert in {GREYLIGHT}: {SAUL}, on the left, one open hand held out in friendship, speaks to three {KENITES}, who stand on the right and listen. Exactly four people. {OPENBG}. Medium view."
+  },
+  {
+   "id": "F06b",
+   "verses": "15:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as a memory in pale, dusty light: in the desert long ago, {KENITES}, hold out bread and full clay water jars to weary Israelite travellers sitting on the ground. {OPENBG}. Medium view."
+  },
+  {
+   "id": "F06c",
+   "verses": "15:6",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A caravan of {KENITES}, with laden donkeys and small flocks of goats moves away from us across {NEGEV}, leaving a dark stone-walled hill behind on the far left. {NOKILL}. Wide view."
+  },
+  {
+   "id": "F07a",
+   "verses": "15:7",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from a height: across {NEGEV}, a long, dark, broad column of {TROOPS}, advances like a flood, and far ahead of it tiny figures in striped cloaks flee toward the horizon. {NOKILL}. Very wide view."
+  },
+  {
+   "id": "F07b",
+   "verses": "15:7",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. A map-like view from very high above: a vast tawny desert between a strip of blue sea on the one side and a far green river land on the other, with a single thin track running across it. No writing, no lines, no buildings. Very wide view."
+  },
+  {
+   "id": "F07c",
+   "verses": "15:7",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A deserted desert camp: long, low, flat-roofed tents of woven black goat-hair cloth sagging and torn, a spear and a striped cloak dropped on the stony ground, a cooking pot overturned. {NOPE}. {NOKILL}. Medium wide view."
+  },
+  {
+   "id": "F08a",
+   "verses": "15:8",
+   "tag": "T",
+   "refs": [
+    "AGAG",
+    "SAUL"
+   ],
+   "prompt": "On stony desert ground: {AGAG}, on the right, his wrists bound in front of him with rope, stands before {SAUL}, on the left, who looks him up and down. {TWO}. {OPENBG}. {NOKILL}. Medium view."
+  },
+  {
+   "id": "F08b",
+   "verses": "15:8",
+   "tag": "T",
+   "refs": [
+    "AGAG"
+   ],
+   "prompt": "Close view of {AGAG}, a prisoner, his sly eyes looking sideways, measuring his chances. Head and shoulders. {ONE}. Behind him only pale desert and sky."
+  },
+  {
+   "id": "F08c",
+   "verses": "15:8",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Evening over the silent hill of {ACITY}: no person, no animal and no light is left; the gate stands open and dark. {NOKILL}. Wide view."
+  },
+  {
+   "id": "F09a",
+   "verses": "15:9",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "In a pen of piled stones: {SAUL}, stands with his hands on his belt and looks with pleasure over {HERDS}, which crowd round him, while two soldiers in brown wool tunics point out the best. Exactly three people. Medium view."
+  },
+  {
+   "id": "F09b",
+   "verses": "15:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a soldier's two brown hands feel the thick white fleece of a plump, healthy lamb that stands before him. {HANDS}. Dry ground behind."
+  },
+  {
+   "id": "F09c",
+   "verses": "15:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long drove of {HERDS}, is driven past by {TROOPS}, on foot with staffs, through a dry valley. {OPENBG}. Wide view."
+  },
+  {
+   "id": "F09d",
+   "verses": "15:9",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On stony ground at dusk: a heap of worthless things, broken clay jars, torn striped blankets, cracked wooden bowls and a worn saddle, burning slowly with low flames. {NOPE}. Medium view."
+  },
+  {
+   "id": "F10a",
+   "verses": "15:10",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Night in a plain room of rough field stone: {SAMUEL_OLD}, sits up on a sleeping mat, awake, listening, in the light of {LAMP}. {ONE}. No window. {NOHALO}. Medium view."
+  },
+  {
+   "id": "F10b",
+   "verses": "15:10",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Night on the flat roof of a stone house: {SAMUEL_OLD}, stands small and alone under a wide dark sky, and a soft golden light with no source falls from high above on the roof and on his white hair. {ONE}. {NOLIGHTFIG}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "F11a",
+   "verses": "15:11",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Night: a soft, formless golden light rests on the bare hills of Benjamin and slowly withdraws from one dark hilltop, which lies in shadow. {NOLIGHTFIG}. Very wide view."
+  },
+  {
+   "id": "F11b",
+   "verses": "15:11",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Painted as something remembered, in dim light with the edges fading into darkness: {SAUL}, seen from behind, walks away from us down a stony path into shadow. {ONE}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "F11c",
+   "verses": "15:11",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Close view at night of {SAMUEL_OLD}, his face lifted toward the dark sky in deep sorrow, his mouth a little open as he prays, the inner ends of his eyebrows raised. {PROFILE}. {ONE}. {NOHALO}."
+  },
+  {
+   "id": "F11d",
+   "verses": "15:11",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "The dead of night in a plain room of rough field stone: {SAMUEL_OLD}, lies bowed on his knees with his forehead near the floor and his white hair fallen forward, beside {LAMP}, which burns low. {ONE}. No window. Medium view."
+  },
+  {
+   "id": "F12a",
+   "verses": "15:12",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "First grey light {RAMAH}: {SAMUEL_OLD}, sets out along a stony path with {STAFF}, his face tired and set. {ONE}. Medium wide view."
+  },
+  {
+   "id": "F12b",
+   "verses": "15:12",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "On a country road in early morning: a young Israelite man in a plain brown tunic, on the right, points back over his shoulder and tells {SAMUEL_OLD}, on the left, what he has seen. {TWO}. {HILLBG}. Medium view."
+  },
+  {
+   "id": "F12c",
+   "verses": "15:12",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "On a bare hilltop at Carmel in the hill country of Judah: {MONUMENT}, stands freshly raised, with ropes and wooden levers lying at its foot, and before it stands {SAUL}, with his chin raised, looking up at it with pride. {ONE}. {OPENBG}. Wide view from a little below."
+  },
+  {
+   "id": "F12d",
+   "verses": "15:12",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. {MONUMENT}, alone on a bare hilltop in low evening light, its long dark shadow lying across the dry grass. Wide view."
+  },
+  {
+   "id": "F13a",
+   "verses": "15:13",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAUL}, comes forward from the right with both arms open in greeting, smiling, toward {SAMUEL_OLD}, who stands stiff and unmoved on the left, both hands on his staff. {TWO}. Medium wide view."
+  },
+  {
+   "id": "F13b",
+   "verses": "15:13",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Close view of {SAUL}, speaking with a broad, confident look, his brows raised. Head and shoulders. {ONE}. {GBG}."
+  },
+  {
+   "id": "F14a",
+   "verses": "15:14",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Close view of {SAMUEL_OLD}, his head turned to one side, one hand raised to his ear, listening, his eyes narrowed. Head and shoulders. {ONE}. {GBG}. {NOHALO}."
+  },
+  {
+   "id": "F14b",
+   "verses": "15:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At {GILGAL}: behind a low fence of piled thorn branches stands a great crowd of {HERDS}, some of them with lifted heads and open mouths, bleating and lowing. {NOPE}. Medium view."
+  },
+  {
+   "id": "F15a",
+   "verses": "15:15",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAUL}, waves one hand carelessly toward a group of {TROOPS}, who stand far behind him with the cattle, and speaks with an easy smile to someone out of the picture on the left. Medium view."
+  },
+  {
+   "id": "F15b",
+   "verses": "15:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At {GILGAL}: {ALTAR}, stands ready with a neat stack of split wood on it, unlit, and beside it two fat white rams tied with ropes. {NOPE}. No fire, no smoke. Medium view."
+  },
+  {
+   "id": "F16a",
+   "verses": "15:16",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, on the left, thrusts out one open palm to silence {SAUL}, on the right, who breaks off with his hand still half raised. {TWO}. Medium view from the side."
+  },
+  {
+   "id": "F16b",
+   "verses": "15:16",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Close view of {SAUL}, his smile gone, looking uneasily at someone out of the picture on the left. Head and shoulders. {ONE}. {GBG}."
+  },
+  {
+   "id": "F17a",
+   "verses": "15:17",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Close view of {SAMUEL_OLD}, speaking with sorrow and firmness, his eyes steady on someone out of the picture on the right. {ONE}. {GBG}. {NOHALO}."
+  },
+  {
+   "id": "F17b",
+   "verses": "15:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as a memory in soft, pale, dusty light with the edges fading into haze: a very tall young man in a plain cream wool tunic, seen from behind, kneels on a stony path with bowed head before an old man in a dark-blue robe with long white hair, who holds a small clay flask above him, closed. {TWO}. {OPENBG}. Medium view."
+  },
+  {
+   "id": "F18a",
+   "verses": "15:18",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, on the left, points with his whole arm toward the far southern desert, and {SAUL}, on the right, looks at the ground. {TWO}. Medium wide view."
+  },
+  {
+   "id": "F19a",
+   "verses": "15:19",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a stony camp at dusk: a crowd of {TROOPS}, with their spears laid down, press greedily round heaps of plunder, striped rugs, bronze bowls and full sacks, pulling things out with both hands. {NOKILL}. Medium view."
+  },
+  {
+   "id": "F19b",
+   "verses": "15:19",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "Close view from the side: {SAMUEL_OLD}, on the left, leans forward and looks hard into the face of {SAUL}, on the right, who turns his eyes away. {TWO}. {GBG}. Medium close view."
+  },
+  {
+   "id": "F20a",
+   "verses": "15:20",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAUL}, stands with one hand pressed to his breastplate, protesting, his brows drawn together. {ONE}. {GBG}. Medium view."
+  },
+  {
+   "id": "F20b",
+   "verses": "15:20",
+   "tag": "T",
+   "refs": [
+    "AGAG"
+   ],
+   "prompt": "At {GILGAL}: {AGAG}, his wrists bound in front of him, sits on the grass against a rough standing stone, guarded by two {TROOPS}. Exactly three people. Medium view."
+  },
+  {
+   "id": "F21a",
+   "verses": "15:21",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At {GILGAL}: {TROOPS}, lead fat calves and sheep by ropes through the ring of standing stones toward {ALTAR}, on which there is no fire. Wide view."
+  },
+  {
+   "id": "F21b",
+   "verses": "15:21",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Close view of {SAUL}, speaking fast, one hand open, sweat on his forehead. Head and shoulders. {ONE}. {GBG}."
+  },
+  {
+   "id": "F22a",
+   "verses": "15:22",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, stands very upright with his staff in one hand and the other hand raised, speaking with great authority, seen from a little below. {ONE}. {GBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "F22b",
+   "verses": "15:22",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: on {ALTAR}, burned-out black wood and cold grey ash, with no fire and no smoke, under a flat grey sky. {NOPE}."
+  },
+  {
+   "id": "F22c",
+   "verses": "15:22",
+   "tag": "I",
+   "refs": [],
+   "prompt": "On a bare hillside in warm morning light: an old Israelite shepherd in a plain cream wool tunic stands with his head tilted, listening, and his flock of sheep stands quietly round him, every head turned toward him. {ONE}. {OPENBG}. Medium wide view."
+  },
+  {
+   "id": "F23a",
+   "verses": "15:23",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a dark corner by {LAMP}: a bearded man's two hands in brown wool sleeves throw a few small bones and pebbles on a cloth to tell the future. {HANDS}. No writing."
+  },
+  {
+   "id": "F23b",
+   "verses": "15:23",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a dark stone niche lit from one side: {IDOLS}, stand side by side, dusty, with a withered garland before them. {NOPE}. No writing."
+  },
+  {
+   "id": "F23c",
+   "verses": "15:23",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, on the left, speaks the sentence with one arm stretched out toward {SAUL}, on the right, who has gone rigid, his face stricken. {TWO}. Medium view from the side."
+  },
+  {
+   "id": "F23d",
+   "verses": "15:23",
+   "tag": "I",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Close view of {SAUL}, stunned, staring straight ahead, his face drained; the simple gold circlet sits heavy on his brow. {ONE}. {GBG}."
+  },
+  {
+   "id": "F24a",
+   "verses": "15:24",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAUL}, stands bowed with both open hands held out before him, confessing. {ONE}. {GBG}. Medium view."
+  },
+  {
+   "id": "F24b",
+   "verses": "15:24",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a stony camp: a large crowd of {TROOPS}, seen from the front, stands close together, demanding, with outstretched arms and pointing hands, their faces eager. {OPENBG}. {NOKILL}. Medium wide view."
+  },
+  {
+   "id": "F25a",
+   "verses": "15:25",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAUL}, on the right, has sunk to one knee and looks up pleading at {SAMUEL_OLD}, on the left, who stands and looks down at him with sorrow. {TWO}. Medium view."
+  },
+  {
+   "id": "F26a",
+   "verses": "15:26",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Close view of {SAMUEL_OLD}, shaking his head, his eyes full of tenderness and sorrow, the inner ends of his eyebrows raised, not angry. {ONE}. {GBG}. {NOHALO}."
+  },
+  {
+   "id": "F27a",
+   "verses": "15:27",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, on the left, has turned his back to go; behind him {SAUL}, on his knees on the right, has caught hold of the hem at the back of the dark-blue robe with one hand. {TWO}. Medium wide view from the side."
+  },
+  {
+   "id": "F27b",
+   "verses": "15:27",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: a strong brown fist with a red wool cuff grips the broad cream-and-brown woven hem of a dark-blue wool robe, and the cloth is tearing apart along a long, ragged rip. {HANDS}. One hand only. Grass behind."
+  },
+  {
+   "id": "F28a",
+   "verses": "15:28",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, on the left, has turned back and looks down at {SAUL}, who kneels on the right and stares at {TEAR}, in his open hand. {TWO}. Medium view."
+  },
+  {
+   "id": "F28b",
+   "verses": "15:28",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: {TEAR}, lies across a man's open brown palm. Only one hand is in the frame, no face. Grass behind."
+  },
+  {
+   "id": "F28c",
+   "verses": "15:28",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. A quiet evening hillside near a small hill town in Judah: a flock of sheep grazes on the slope, and a shepherd's staff, a small leather bag and a sling lie on a rock in the foreground. Wide view."
+  },
+  {
+   "id": "F29a",
+   "verses": "15:29",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "Close view of {SAMUEL_OLD}, speaking, his eyes lifted toward the sky. {PROFILE}. {ONE}. {GBG}. {NOHALO}."
+  },
+  {
+   "id": "F29b",
+   "verses": "15:29",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Immense, unmoving, dark mountains under a vast, calm evening sky with one broad, soft band of formless golden light behind them. {NOLIGHTFIG}. Very wide view."
+  },
+  {
+   "id": "F30a",
+   "verses": "15:30",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAUL}, still on his knees on the right, points with one hand toward a group of {ELDERS}, who wait far behind, and pleads with {SAMUEL_OLD}, who stands on the left. {ONLYS}. Medium wide view."
+  },
+  {
+   "id": "F30b",
+   "verses": "15:30",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At {GILGAL}: a group of {ELDERS}, stand together leaning on their staffs, waiting and looking at one another uncertainly. {GBG}. Medium view."
+  },
+  {
+   "id": "F31a",
+   "verses": "15:31",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}, seen from behind: {SAMUEL_OLD}, on the left, and {SAUL}, on the right, walk side by side, a pace apart, toward {ALTAR}, inside the ring of standing stones, where {ELDERS}, wait. Wide view."
+  },
+  {
+   "id": "F31b",
+   "verses": "15:31",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "At {GILGAL}: {SAUL}, kneels with his forehead and both palms pressed to the ground before {ALTAR}, on which there is no fire. {ONE}. Medium view from the side."
+  },
+  {
+   "id": "F32a",
+   "verses": "15:32",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, stands beside a rough standing stone and commands with one arm stretched out and one finger pointing at the ground before him. {ONE}. {GBG}. Medium view."
+  },
+  {
+   "id": "F32b",
+   "verses": "15:32",
+   "tag": "T",
+   "refs": [
+    "AGAG"
+   ],
+   "prompt": "At {GILGAL}: {AGAG}, his wrists still bound in front of him, comes walking toward us with an easy, cheerful smile, his head high, between two {TROOPS}. Exactly three people. Medium wide view."
+  },
+  {
+   "id": "F32c",
+   "verses": "15:32",
+   "tag": "T",
+   "refs": [
+    "AGAG"
+   ],
+   "prompt": "Close view of {AGAG}, letting out his breath in relief, with a sly, cheerful smile, his lips closed. {ONE}. {GBG}."
+  },
+  {
+   "id": "F33a",
+   "verses": "15:33",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "AGAG"
+   ],
+   "prompt": "At {GILGAL}: {SAMUEL_OLD}, on the left, stands like iron before {AGAG}, on the right, whose smile has vanished and who shrinks back with bound hands raised. {TWO}. No weapon is seen. Medium view from the side."
+  },
+  {
+   "id": "F33b",
+   "verses": "15:33",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: an old man's wrinkled hand, coming from a dark-blue wool sleeve, closes round the wooden grip of {KSWORD}, which lies on a flat stone. Only one hand is in the frame, no face. {NOBLOOD}."
+  },
+  {
+   "id": "F33c",
+   "verses": "15:33",
+   "tag": "I",
+   "refs": [],
+   "prompt": "At {GILGAL}, under a dark sky: the long black shadow of an old man with long loose hair, a sword raised in his hand, falls across the face of a rough standing stone and the grass; the man himself is out of the picture. {NOPE}. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "F33d",
+   "verses": "15:33",
+   "tag": "I",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "At {GILGAL}, at dusk: seen from behind, {SAMUEL_OLD}, stands alone before {ALTAR}, his head bowed, {KSWORD}, hanging point down in his hand. {ONE}. {NOBLOOD}. Nothing lies on the ground. Wide view."
+  },
+  {
+   "id": "F34a",
+   "verses": "15:34",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD",
+    "SAUL"
+   ],
+   "prompt": "A parting of the ways at evening among {HILLS}: seen from high behind, {SAMUEL_OLD}, walks away along the left path, and {SAUL}, walks away along the right path, far apart from each other, both with their backs to us. {TWO}. {OPENBG}. Very wide view."
+  },
+  {
+   "id": "F34b",
+   "verses": "15:34",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "Evening outside the gate of {TOWN}: {SAUL}, seen from behind, climbs the last steps of the path to the gateway, his shoulders bent. {ONE}. Medium wide view."
+  },
+  {
+   "id": "F35a",
+   "verses": "15:35",
+   "tag": "T",
+   "refs": [
+    "SAMUEL_OLD"
+   ],
+   "prompt": "In a plain room of rough field stone in {GREYLIGHT}: {SAMUEL_OLD}, sits alone on a low stool with his torn robe in his lap, its ragged hem in his hands, grieving; the inner ends of his eyebrows are raised. {ONE}. No window. Medium view."
+  },
+  {
+   "id": "F35b",
+   "verses": "15:35",
+   "tag": "T",
+   "refs": [
+    "SAUL"
+   ],
+   "prompt": "In a bare hall with walls of rough field stone, dim: {SAUL}, sits alone on a plain stone seat, leaning forward, staring at the empty doorway. {ONE}. No throne, no writing. Medium wide view."
+  },
+  {
+   "id": "F35c",
+   "verses": "15:35",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. Night over {HILLS}: on two separate dark hills, far apart, one tiny light burns in a small stone house on each; between them lies a deep, dark valley. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-F01a",
+   "from": "F01a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the white-haired old man speaks, quietly and gravely; the king listens with closed lips and does not move. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F01b",
+   "from": "F01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand holds the closed flask still and one thumb moves slowly over it. The flask stays closed and nothing pours from it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F01c",
+   "from": "F01c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks sternly to someone at the right. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F02a",
+   "from": "F02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The line of weary people walks slowly on in the direction they already face; the dark figures on the ridge stand still and watch. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F02b",
+   "from": "F02b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two groups stand facing each other and do not move; the travellers draw closer together. Every spear stays upright. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F03a",
+   "from": "F03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king listens gravely and slowly lowers his eyes. His lips stay shut and he does not smile. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F03b",
+   "from": "F03b",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything lies still. The dark band of cloud hangs over the far hill and the light slowly dims. No fire and no smoke appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F03c",
+   "from": "F03c",
+   "duration": 6,
+   "prompt": "Animate this painting. A still life: nothing moves. The sword stays dull bronze and does not flash. Only the light dims very slightly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F04a",
+   "from": "F04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stands with his arm raised, his back to us, and does not turn round. The great crowd below stands still; every spear stays upright. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F04b",
+   "from": "F04b",
+   "duration": 6,
+   "prompt": "Animate this painting. The great crowd stands still in its blocks. Every spear stays upright. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F04c",
+   "from": "F04c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man holds a pebble over the jar and the soldiers stand waiting in line. No one walks out of the picture. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F05a",
+   "from": "F05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king crouches behind the rock and watches; only his head turns a little. The far stronghold stays as it is painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F05b",
+   "from": "F05b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hidden men wait without moving; one slowly lowers his head. No one stands up. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F06a",
+   "from": "F06a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the king speaks, his open hand held out; the three listen with closed lips and one bows his head. Exactly four people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F06b",
+   "from": "F06b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people hold out the bread and the jars, and the travellers reach up their hands. Nothing is poured. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F06c",
+   "from": "F06c",
+   "duration": 6,
+   "prompt": "Animate this painting. The caravan moves slowly on, away from us, in the direction it already faces. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F07a",
+   "from": "F07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The dark column moves slowly forward and the tiny figures far ahead move away. The column does not grow new shapes. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F07b",
+   "from": "F07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The land lies still under slow light. No lines, no letters and no clouds appear. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F07c",
+   "from": "F07c",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves but one torn edge of black cloth, which stirs a little. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F08a",
+   "from": "F08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men look at each other in silence; the bound man lifts his chin a little. The rope stays on his wrists. Exactly two people. Lips stay shut. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F08b",
+   "from": "F08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The prisoner looks slowly sideways and back. His lips stay shut and he does not smile. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F08c",
+   "from": "F08c",
+   "duration": 6,
+   "prompt": "Animate this painting. Everything is silent and still, and the evening light dims slowly. No fire and no smoke appears, and no one comes into view. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F09a",
+   "from": "F09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king looks over the animals and nods slowly; the two soldiers stand beside him. The animals shift in place. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F09b",
+   "from": "F09b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands press gently into the fleece; the lamb stands quietly and blinks. Exactly two hands. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F09c",
+   "from": "F09c",
+   "duration": 6,
+   "prompt": "Animate this painting. The animals and the men walk slowly on in the direction they already face. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F09d",
+   "from": "F09d",
+   "duration": 6,
+   "prompt": "Animate this painting. The low flames burn quietly and stay the same small size. The things in the heap keep their shape. No sparks fly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F10a",
+   "from": "F10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man sits quite still, listening, and slowly lifts his head. The lamp flame stays small. The walls stay exactly as they are painted: no window appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F10b",
+   "from": "F10b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stands and listens with his face lifted. The light stays exactly as it is painted: no sun disc, no rays, no bird and no shape of any kind in it. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F11a",
+   "from": "F11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The soft light fades very slowly from the dark hilltop. No sun disc, no rays, no star and no shape of any kind appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F11b",
+   "from": "F11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king walks slowly away from us into the shadow and does not turn round. His red robe hangs still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F11c",
+   "from": "F11c",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man prays in a low, grieving voice, his head tilted back. His face stays exactly as it is painted: he does not smile. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F11d",
+   "from": "F11d",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stays bowed low on his knees; his shoulders rise and fall slowly. The lamp flame stays small. No window appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F12a",
+   "from": "F12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man takes a few slow, firm steps along the path and stays fully in the picture from head to feet. The dark-blue robe hangs still and does not open like a cape. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F12b",
+   "from": "F12b",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the young man speaks; the old man listens with closed lips and leans on his staff. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F12c",
+   "from": "F12c",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stands before the tall stone and looks up at it. The stone stays plain: no writing and no carving appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F12d",
+   "from": "F12d",
+   "duration": 6,
+   "prompt": "Animate this painting. The long shadow lies still on the grass; the grass stirs very slightly. The stone stays plain: no writing appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F13a",
+   "from": "F13a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the king speaks, his arms open; the old man stands stiff, listens with closed lips and does not smile. They do not touch. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F13b",
+   "from": "F13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks confidently and nods. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F14a",
+   "from": "F14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man listens with his hand at his ear, then turns his eyes back to someone at the right. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F14b",
+   "from": "F14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The animals bleat and low and shift in place behind the fence. No animal comes nearer. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F15a",
+   "from": "F15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks and moves his hand a little toward the men behind him; they stand still. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F15b",
+   "from": "F15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two rams stand quietly by the altar. No fire, no smoke and no light appears on the altar. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F16a",
+   "from": "F16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man holds out his open palm; the king falls silent and slowly lowers his hand. Exactly two people. They do not touch. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F16b",
+   "from": "F16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king says two quiet words and swallows. He does not smile. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F17a",
+   "from": "F17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks firmly and sadly. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F17b",
+   "from": "F17b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man stays kneeling with bowed head; the old man holds the closed flask still. Nothing is poured. Exactly two people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F18a",
+   "from": "F18a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the old man speaks, his arm stretched out; the king keeps his eyes on the ground and his lips closed. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F19a",
+   "from": "F19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men pull at the rugs and lift the bowls. They stay round the heap and no one runs. No one strikes anyone. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F19b",
+   "from": "F19b",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the old man speaks, low and hard; the king keeps his eyes turned away and his lips closed. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F20a",
+   "from": "F20a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king protests, his hand pressed to his chest, and shakes his head a little. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F20b",
+   "from": "F20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The bound man sits and looks about him; the two guards stand still and every spear stays upright. Exactly three people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F21a",
+   "from": "F21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men lead the animals slowly on in the direction they already face. No fire and no smoke appears on the altar. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F21b",
+   "from": "F21b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks fast and anxiously, his eyes moving from side to side. He does not smile. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F22a",
+   "from": "F22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks with great authority, his hand raised. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F22b",
+   "from": "F22b",
+   "duration": 6,
+   "prompt": "Animate this painting. A still life: nothing moves. The ash stays cold and grey: no fire, no glow and no smoke appears. Only the light dims very slightly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F22c",
+   "from": "F22c",
+   "duration": 6,
+   "prompt": "Animate this painting. The shepherd stands listening; the sheep stand quietly round him. No one walks away. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F23a",
+   "from": "F23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hover over the bones and pebbles, which lie still on the cloth. The flame stays small. Exactly two hands. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F23b",
+   "from": "F23b",
+   "duration": 6,
+   "prompt": "Animate this painting. A still life: nothing moves. The two clay figures do not move or change. Only the light dims very slightly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F23c",
+   "from": "F23c",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the old man speaks, his arm stretched out; the king stands rigid with closed lips. Exactly two people. They do not touch. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F23d",
+   "from": "F23d",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stares ahead and slowly shuts his eyes. The circlet stays on his head. He does not smile. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F24a",
+   "from": "F24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks low with bowed head, his empty hands held out. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F24b",
+   "from": "F24b",
+   "duration": 6,
+   "prompt": "Animate this painting. The crowd presses together with outstretched arms; no one steps forward and no one strikes anyone. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F25a",
+   "from": "F25a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the kneeling king speaks, looking up; the old man looks down at him in sorrow with closed lips and does not touch him. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F26a",
+   "from": "F26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man slowly shakes his head and speaks a few words. His face stays as it is painted. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F27a",
+   "from": "F27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man has stopped with his back turned; the kneeling king holds on to the hem with one hand and does not let go. Exactly two people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F27b",
+   "from": "F27b",
+   "duration": 6,
+   "prompt": "Animate this painting. The fist pulls and the rip in the cloth opens a little wider. The cloth stays cloth. Exactly one hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F28a",
+   "from": "F28a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the old man speaks, looking down; the kneeling king stares at the torn cloth, which stays in his open hand in full view. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F28b",
+   "from": "F28b",
+   "duration": 6,
+   "prompt": "Animate this painting. The open hand trembles very slightly; the torn cloth stays in it and does not change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F28c",
+   "from": "F28c",
+   "duration": 6,
+   "prompt": "Animate this painting. The sheep graze quietly in place, small and far away. The staff, the bag and the sling lie still. No one comes into view. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F29a",
+   "from": "F29a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks quietly with his eyes lifted. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F29b",
+   "from": "F29b",
+   "duration": 6,
+   "prompt": "Animate this painting. The mountains and the band of light stay exactly as they are painted. No sun disc, no rays and no shape of any kind appears. Only thin cloud drifts very slowly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F30a",
+   "from": "F30a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the kneeling king speaks, his hand toward the men behind him; the old man listens with closed lips. The elders far behind stand still. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F30b",
+   "from": "F30b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old men wait and look at one another; one strokes his beard. They stay where they stand and keep their number. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F31a",
+   "from": "F31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men walk slowly on, away from us, a pace apart, and do not turn round. The elders stand still. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F31b",
+   "from": "F31b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king stays bowed to the ground and breathes slowly. No fire, no smoke and no light appears on the altar. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F32a",
+   "from": "F32a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man speaks a short, hard command, his arm stretched out. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F32b",
+   "from": "F32b",
+   "duration": 6,
+   "prompt": "Animate this painting. The bound man strolls a few slow steps with an easy smile and closed lips; the two guards walk beside him. Exactly three people, who stay fully in the picture. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F32c",
+   "from": "F32c",
+   "duration": 6,
+   "prompt": "Animate this painting. He nods to himself with a small, sly, closed-lipped smile. No breath is seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F33a",
+   "from": "F33a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the old man speaks, hard and quiet; the bound man's eyes widen and he stands still. Exactly two people. They do not touch. His lips barely part: his mouth never opens wide and no teeth show. The dark-blue robe hangs still and does not open like a cape. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F33b",
+   "from": "F33b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand closes firmly round the grip. The sword stays on the stone, dull bronze, and does not flash. Exactly one hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F33c",
+   "from": "F33c",
+   "duration": 6,
+   "prompt": "Animate this painting. The black shadow with the raised sword stays still on the stone, and the light darkens. No one comes into the picture and no blood is seen. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F33d",
+   "from": "F33d",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man stands with bowed head, his back to us, and does not turn round. The sword hangs still, point down. Nothing appears on the ground. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F34a",
+   "from": "F34a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two small figures walk slowly away along their separate paths, farther and farther apart, and do not turn round. Exactly two people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F34b",
+   "from": "F34b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king climbs slowly on toward the gateway, his back to us, and does not turn round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F35a",
+   "from": "F35a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man sits still and his thumb moves slowly over the ragged hem. His face stays exactly as it is painted: he does not smile. No window appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F35b",
+   "from": "F35b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king sits and stares at the empty doorway; his hands close slowly. No one comes in. He does not smile. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F35c",
+   "from": "F35c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two tiny lights burn steadily and stay the same small size. No star falls and nothing moves in the valley. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Obedience Is Better than Sacrifice",
+ "card_notes": [
+  "Every spoken word is Scripture: 1 Samuel 15:1–35.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: 1 Samuel 15:1-35, one beat per verse, 889 words. Every verse is spoken in full except two words of 15:9: the local BSB snapshot misprints 'destruction' as 'distruction', so the beat stops at 'They were unwilling to devote them' and goes on with 'but they devoted to destruction all that was despised and worthless' (captions show an ellipsis there). If the snapshot is ever corrected, restore the words 'to destruction' at assembly. Beats are cut from the BSB text by program and the build checks every word. Speakers: N narrator, SM Samuel, SA Saul, G God (15:11), MS the one who tells Samuel (15:12), AG Agag (15:32). The LORD's words that Samuel quotes in 15:2-3 and 15:18 stay in Samuel's voice.",
+  "Still ids: F + verse number + letter; clips are V-<still id> (an r at the end marks a retake). Tags: T from the text, I inferred, D dramatized, REF character sheet.",
+  "Sheets: SAMUEL_OLD is refs/REF-SAMUEL-OLD.jpg of s05e01c; SAUL is refs/REF-SAUL.jpg of the pilot (King Saul in his fifties), both with their description text word for word. New: refs/REF-AGAG.jpg (AGAG, this chapter only; his looks are I).",
+  "15:2-3, 7-8: the war is told by an army on the march, far fleeing figures, a dropped cloak and an empty town. No killing and no bodies are shown, and no women or children in danger: 15:3 is spoken as written, over Saul's face, a dark horizon and a sword on a stone. The command and its difficulty are not explained or softened on screen. 15:2 the Amalekites barring the way is from Exodus 17:8.",
+  "15:4 the 200,000 and the 10,000 are a host too large to count. 15:5 the city of Amalek, a rough stone-walled desert stronghold, is I. 15:6 the kindness of the Kenites is bread and water (I). 15:7 Havilah and Shur are not marked on the map-like view.",
+  "15:10-11: the word of the LORD is voice and formless light only. 15:11 'I regret' and 15:29 'does not change His mind' are both spoken as written; the tension is not resolved on screen. 15:12 Carmel is the town in Judah, a bare hilltop; the monument is one plain tall stone without inscription (I).",
+  "15:12-33 Gilgal is a ring of rough standing stones on a plain (I, from Joshua 4:20, as in s05e01c). No sacrifice is shown on the altar.",
+  "15:27: the BSB's 'Saul grabbed the hem of his robe' is taken as Samuel's robe, torn at the woven hem. The torn strip reappears in 15:28, and the torn robe in 15:35 (I). 15:28 'your neighbor who is better than you' is not named: a flock and a shepherd's things on a rock, no person (I; 16:11 says David kept the sheep).",
+  "15:32 follows the BSB, 'cheerfully' (other translations read 'trembling' or 'in chains'); his bound hands are I. 15:33: the execution is not shown: a hand on a sword, a shadow on a stone, then Samuel alone with bowed head. No body, no blood.",
+  "Narration is not generated in this unit; shots are laid at assembly."
+ ]
+}
