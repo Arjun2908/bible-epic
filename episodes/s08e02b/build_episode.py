@@ -245,11 +245,11 @@ NOTES = [
  "Still ids: C = John 1, D = John 2, then verse and letter; clips are V-<still id>. Tags: T from the text, I inferred, D dramatized, REF character sheet (not used in the film, no clip).",
  "New sheets for the season: PETER, ANDREW, JOHN_Z, JAMES_Z, PHILIP, NATHANAEL, MARY_M. The Gospels describe none of them: faces, ages and clothes are I. James and John, the sons of Zebedee, are not named in this passage and are not shown.",
  "1:35-40 the second disciple is not named by the text: he is painted only from behind and is not identified with John.",
- "1:36 the lamb is a picture of the words 'Lamb of God', nothing more. 1:42 Simon and the rock (Cephas, Peter). 1:51 the angels are men in shining robes without wings, as in the other units.",
+ "1:36 the lamb is a picture of the words 'Lamb of God', nothing more. 1:51 the angels are men in shining robes without wings, as in the other units.",
  "2:4 is spoken as written and not softened or explained; Jesus's face is grave and gentle (I). 2:6 exactly six stone jars. 2:9 the change itself is not shown: clear water to the brim, then a jug of wine.",
  "2:12 'His mother and brothers': four brothers as in Mark 6:3 (I); how they were related is not discussed. 2:15 the whip of cords is held, nobody and no animal is struck.",
  "2:18, 2:20 'the Jews' are the leaders of the temple; Jesus, his disciples, the sellers and the crowd are Jews as well and are painted so. 2:20 scaffolding on the temple is I from 'forty-six years'.",
- "2:19-22 'the temple of His body': hand on his chest, then an open, empty tomb and the disciples remembering later (told in 2:22 itself)."]
+ "2:19-22 'the temple of His body': his hand on his chest, then an open, empty tomb and the disciples remembering later (told in 2:22 itself)."]
 ep = {"id": U, "title": "Come and See", "passage": "John 1:35-51; 2:1-22", "translation": a1['translation'], "takes": 3, "style": a1['style'], "characters": C, "blocks": B,
       "voices": {"JS": C['JESUS']['voice'], "JB": C['BAPTIST'].get('voice') or "am_fenrir", "DI": "am_eric", "AD": "am_eric", "PH": "am_puck 1", "NA": "bm_lewis 1", "M": "af_heart -1", "MB": "bm_fable", "LE": "bm_daniel"},
       "beats": beats, "stills": stills, "clips": clips, "shots": [], "selects": old.get('selects', {}), "cues": {},
