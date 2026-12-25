@@ -1,3 +1,7 @@
+# CAP CONFIRMED BY ARJUN (25 Dec 2026, 13:30 UTC, in his own words to the worker of s08e08c: "I did approve the new cap")
+
+The $23,500 stop in `next_unit.py` is his. All notes below that say BUDGET HOLD, WAITS FOR BUDGET, or that the cap is unconfirmed are lifted: resume the written Acts and Revelation units in order. The worker of s08e08c makes the 28 missing clips of s08e07e now, then works on s09e01b.
+
 # Actions outage of 11 Nov, 20:21 to about 20:55 UTC (CLEARED, not blocking)
 
 - 21:06 UTC (next run): cleared. Run 43098398881 (dispatched 20:50) completed with success and 43098412205 (s02e01e stills run 2) got a runner at 20:57 and is running. The BLOCKED heading is removed. The five blocked units are set back (s02e01d selected, s02e01e stills, s02e02a, s02e02b and s02e02c written) with `updated_at` unchanged, so `next_unit.py` hands each of them out as stale two hours after it was blocked (from about 22:47 UTC), one per run. The cause was never visible from here. If `startup_failure` comes back, put a `# BLOCKED` heading at the top again. The notes below are kept for the units they describe.
