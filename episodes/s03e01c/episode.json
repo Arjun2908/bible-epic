@@ -1140,7 +1140,7 @@
     "MOSES",
     "AARON"
    ],
-   "prompt": "Wide view. {MOSES} and {AARON} walk side by side up a broad earth road toward the tall painted gateway of {PALACE}. Moses holds {STAFF}. The two old men look small before the high white wall. Early morning light. {TWO}. {OPENBG} other than the palace wall."
+   "prompt": "Wide view. Two old men, seen from behind, walk away from us side by side up a broad earth road toward the tall painted gateway of {PALACE}, straight ahead of them: on the left {MOSES}, and on the right {AARON}. We see only their backs, never their faces. Moses holds {STAFF}. The two old men look small before the high white wall. Early morning light. {TWO}. {OPENBG} other than the palace wall."
   },
   {
    "id": "E01b",
@@ -1148,9 +1148,10 @@
    "tag": "T",
    "refs": [
     "MOSES",
-    "AARON"
+    "AARON",
+    "PHARAOH_X"
    ],
-   "prompt": "Wide view inside {HALL}. In the foreground, seen from behind, stand two old men: {MOSES}, holding {STAFF}, and beside him {AARON}. Far in front of them, at the end of the hall, a king in a blue-and-gold headcloth sits on {THRONE}, small with distance, with a few officials in white linen standing at the sides. {INDOORS}."
+   "prompt": "Wide view inside {HALL}. In the foreground, seen from behind, stand two old men: {MOSES}, holding {STAFF}, and beside him {AARON}. Far in front of them, at the end of the hall, {PHARAOH_X} sits on {THRONE}, small with distance, with a smooth face and no beard, with a few officials in white linen standing at the sides. {INDOORS}."
   },
   {
    "id": "E01c",
@@ -1545,7 +1546,7 @@
    "refs": [
     "MOSES"
    ],
-   "prompt": "Very close view of the face of {MOSES} at night, raised, his brow knotted with anguish and his eyes dark and searching. {ONE}. {NIGHTBG}. {NOHALO}."
+   "prompt": "Close view of {MOSES} at night, seen in three-quarter profile from his left side, his head tilted back and his face turned up to the dark sky, his brow knotted with anguish, his eyes searching the sky above the picture. He does not look at the viewer. {ONE}. {NIGHTBG}. {NOHALO}."
   },
   {
    "id": "E23b",
@@ -1645,7 +1646,7 @@
    "refs": [
     "ABRAHAM"
    ],
-   "prompt": "{ABRAHAM} stands leaning on a wooden staff on a hillside in {CANAAN}, looking across the valley at a small walled hill town that is not his. Behind him stands one large, low tent of woven black goat-hair cloth stretched wide over wooden poles with ropes and pegs, its front open: a cloth tent, not a hut, not a heap, no straw. {ONE}. No animals, no goats anywhere."
+   "prompt": "{ABRAHAM} stands leaning on a wooden staff on a hillside in {CANAAN}, looking across the valley at a small walled hill town that is not his. A little way behind him stands one long, low nomad tent of smooth woven black goat-hair cloth, dark as charcoal, its flat roof hanging in soft folds between a few wooden poles: a cloth tent, not a hut and not a cone, with no straw, no thatch, no branches, no reeds and no fur. {ONE}. No animals, no goats anywhere."
   },
   {
    "id": "F05a",
@@ -2003,7 +2004,7 @@
    "id": "V-E01a",
    "from": "E01a",
    "duration": 6,
-   "prompt": "Animate this painting. The two old men walk slowly forward toward the gateway with steady steps. The charcoal-grey mantle hangs still and does not blow, lift or open like a cape. The air stays clear: no dust, no smoke and no mist. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The two old men walk slowly forward toward the gateway with steady steps, away from us. We see only their backs the whole time. The charcoal-grey mantle hangs still and does not blow, lift or open like a cape. The air stays clear: no dust, no smoke and no mist. Exactly two people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-E01b",
@@ -2063,7 +2064,7 @@
    "id": "V-E04a",
    "from": "E04a",
    "duration": 6,
-   "prompt": "Animate this painting. He holds his arm out, pointing, and speaks angrily in a low voice, his brow drawn down. His lips barely part: his mouth never opens wide and no teeth show. He stays where he stands. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He holds his arm out, pointing, and speaks angrily in a low voice, his brow drawn down. His lips barely part: his mouth never opens wide and no teeth show. He stays seated. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-E04b",
@@ -2081,7 +2082,7 @@
    "id": "V-E05b",
    "from": "E05b",
    "duration": 6,
-   "prompt": "Animate this painting. He stands still with both hands on the low wall and slowly turns his head to look along the river. His robe hangs still. The tiny crowds far below stay small. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He stands still, his arms hanging, and slowly turns his head a little to look along the river. His robe hangs still. The tiny crowds far below stay small. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-E06a",
@@ -2716,7 +2717,46 @@
   "F25a": 1,
   "F25b": 1,
   "F26b": 2,
-  "F29a": 3
+  "F29a": 3,
+  "E01c": 1,
+  "E02a": 2,
+  "E03a": 1,
+  "E04a": 1,
+  "E05b": 2,
+  "E06a": 1,
+  "E08b": 1,
+  "E13b": 2,
+  "E14a": 3,
+  "E14c": 1,
+  "E15b": 1,
+  "E16b": 3,
+  "E17a": 3,
+  "E18a": 2,
+  "E19a": 3,
+  "E20a": 1,
+  "E20b": 2,
+  "E21a": 1,
+  "E21b": 3,
+  "E22a": 2,
+  "E22b": 3,
+  "E23c": 2,
+  "F01a": 2,
+  "F01b": 1,
+  "F03a": 1,
+  "F03d": 1,
+  "F09a": 3,
+  "F09c": 2,
+  "F10a": 2,
+  "F11a": 2,
+  "F12a": 2,
+  "F12b": 3,
+  "F13a": 1,
+  "F13b": 1,
+  "F26a": 1,
+  "F27a": 2,
+  "F28a": 3,
+  "F30a": 2,
+  "F30b": 2
  },
  "cues": [],
  "card_title": "Moses",
