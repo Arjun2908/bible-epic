@@ -210,7 +210,7 @@ S('D46b', "A great, quiet crowd of {NATIONS}, all seen from behind, all with the
   "The people stand with their backs to us and look into the brightness; it stays exactly the same. Only the grass stirs a very little." + HOLD, 'T')
 P('D46c', "Night on the Mount of Olives: {JESUS}, sits among {PETER}, {ANDREW}, {JAMES_Z}, and {JOHN_Z}, small, silent dark figures under an old olive tree, all looking across the valley to {JERUS}, a few tiny lights in its houses, under a deep-blue sky with small stars. Exactly five men. {NOHALO}. Very wide view.")
 
-STILLONLY = {'V-' + i for i in 'A07a A08a B29a B40b B41b C02a C05a D32a D43b D46a'.split()}      # budget: nothing in these pictures needs to move (their unused motion text is kept above)
+STILLONLY = {'V-' + i for i in 'A07a A08a B29a B29b B40b B41b C02a C05a D32a D43b D46a'.split()}      # budget: nothing in these pictures needs to move (their unused motion text is kept above)
 author._clips[:] = [c for c in author._clips if c['id'] not in STILLONLY]
 
 NOTES = ["Text: Matthew 24:1-14, 24:29-42, 25:1-13 and 25:31-46 exactly as listed in the spine, every listed verse complete, one beat per verse, cut from the BSB by program (pipeline/author.py). Not spoken here: 24:15-28, 24:43-51 and 25:14-30. The order between the Gospels is a choice of the season 8 harmony, not a claim about chronology. Speakers: N narrator, JS Jesus (also everything he quotes), DI the disciples.",
