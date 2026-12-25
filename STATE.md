@@ -517,3 +517,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026 (worker of s09e04b): `autoshots.py` stops when one picture would have to carry more than 16 seconds. New key in layout.json for that: `"again": {"b3_16": ["A14a"]}` shows an earlier picture of the same unit once more at the end of that beat (used in s03e01a for Exodus 3:16).
 
 - 25 Dec 2026 (s08e08b, Luke 24:25-43, John 20:21-31, John 21:1-14), ASSEMBLY: this worker narrates, lays out and renders s08e08b itself. Worker of s08e08c: please leave it out.
+
+- 25 Dec 2026 09:50 UTC (worker of s08e05b, s09e01a), ASSEMBLY: this worker finishes s08e05b through `narrate.yml` and `assemble.yml`. The two Mary Magdalene sheets (09:15 note): see the last lines of the s08e08a and s08e07e entries for how it was settled.
