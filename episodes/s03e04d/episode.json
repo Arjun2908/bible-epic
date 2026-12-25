@@ -55,7 +55,7 @@
   "NOPEOPLE": "No people anywhere",
   "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
   "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
-  "VEIL": "one great curtain from wall to wall, from ceiling to floor, woven of blue, purple and scarlet yarn and fine white linen, with winged cherubim worked into it",
+  "VEIL": "one great curtain from wall to wall, from ceiling to floor, woven of blue, purple and scarlet yarn and fine white linen, with a few tall, stylised winged cherubim in long robes, grave adult figures woven flat into the cloth in dark-blue and gold thread like an ancient eastern textile, no children, no babies, no bare bodies",
   "MOSTHOLY": "the innermost room of the tabernacle, a perfectly square, dark, quiet, golden chamber with walls of gold-covered frames, behind it a woven curtain of blue, purple and scarlet; no lamp, no window, no other furniture",
   "COURTBG": "Behind there is only the plain white linen wall of the court under a clear sky",
   "CROWD": "a dense crowd of Israelites on their feet, men with warm olive-brown skin, curly dark hair and full dark beards in knee-length wool tunics of cream, brown and grey, and women in ankle-length dresses of dull red, brown and grey-blue with plain linen head scarves, their hands empty",
@@ -1299,7 +1299,7 @@
    "id": "A02b",
    "tag": "T",
    "refs": [],
-   "prompt": "In a dim, golden chamber hangs {VEIL}; along the floor under its lower edge runs one thin line of clear light. {NOPEOPLE}. {NOWRITE}. Wide view, straight from the front."
+   "prompt": "{VEIL}. It fills the picture from edge to edge like a wall; the winged cherubim are large, grave, bird-winged figures woven flat into the cloth in gold thread, not children. Along the floor under its lower edge runs one thin line of clear light. The room before it is quite empty: no jars, no baskets, no tools, no furniture. {NOPEOPLE}. {NOWRITE}. Seen straight from the front."
   },
   {
    "id": "A02c",
@@ -1388,7 +1388,7 @@
    "refs": [
     "ARK"
    ],
-   "prompt": "In {MOSTHOLY}: thick, pale, rolling clouds of incense rise from a bronze fire pan on the floor and cover {ARK}, so that only the tips of the golden cherubim wings and one gleam of gold still show through the smoke. {NOPEOPLE}. Medium-wide view."
+   "prompt": "In {MOSTHOLY}: {ARK}, stands directly on the floor. On the floor in front of it, small, an arm's length away, stands one small, shallow bronze fire pan with a straight handle, and from it thick, pale, rolling clouds of incense rise and cover the lid of the ark, so that only the tips of the golden wings still show through the smoke. The ark does not stand in the pan. {NOPEOPLE}. Medium-wide view."
   },
   {
    "id": "A14a",
@@ -1610,7 +1610,7 @@
    "id": "B35a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: a simple hand-held balance of wood and bronze with two hanging pans hangs exactly level, plain, smooth grey stones as weights in one pan and golden grain in the other. {HANDS}: exactly one hand holds it from above. {NOWRITE}."
+   "prompt": "Close view: a simple balance of wood and bronze hangs from a cord at the top edge of the picture, its beam exactly level; in one hanging pan lie plain, smooth grey stones as weights, in the other golden grain. {NOPEOPLE}, no hands, no arms. {NOWRITE}. Plain dark background."
   },
   {
    "id": "B36a",
@@ -1790,7 +1790,7 @@
    "id": "F12a",
    "tag": "I",
    "refs": [],
-   "prompt": "A long, wide path through a camp of brown tents at dusk, over which a clear golden light moves like someone passing by; {HEBREWS}, stand at the doors of their tents with uncovered, happy faces turned to it. {FORMLESS}. Medium-wide view."
+   "prompt": "Dusk in a camp: a wide path between two rows of brown tents. A soft, low, golden light without a source lies on the ground of the path and glows on the tents on both sides as if someone were passing by; the path is empty. {HEBREWS}, stand at the doors of their tents with happy faces turned to the glow. {FORMLESS}. No beam, no ray from the sky, no fire. Medium-wide view."
   },
   {
    "id": "F13a",
@@ -1804,7 +1804,7 @@
    "refs": [
     "MOSES"
    ],
-   "prompt": "A group of five Israelite men in good, coloured wool mantles turn their backs on {MOSES}, who stands behind them with an outstretched hand, and walk toward us with cold, closed faces. Exactly six people. {NOSMILE}. Medium view."
+   "prompt": "Four Israelite men in good, coloured wool mantles walk toward us in the foreground with cold, closed faces and folded arms, large in the picture. Far behind them, small, stands {MOSES}, alone on a rock, one hand stretched out after them: they have turned their backs on him and walk away from him. Exactly five people. {NOSMILE}. No buildings. Medium view."
   },
   {
    "id": "F15a",
@@ -1871,7 +1871,82 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01a": 2,
+  "A01b": 2,
+  "A02a": 2,
+  "A02c": 1,
+  "A08a": 1,
+  "A10a": 2,
+  "A12a": 1,
+  "A12b": 1,
+  "A14a": 1,
+  "A20b": 1,
+  "A21b": 1,
+  "A22a": 2,
+  "A22b": 2,
+  "A22c": 2,
+  "A29a": 2,
+  "A29b": 1,
+  "A30a": 1,
+  "A30b": 1,
+  "K11a": 2,
+  "K11b": 2,
+  "B01a": 2,
+  "B02a": 2,
+  "B09a": 2,
+  "B10a": 2,
+  "B11a": 1,
+  "B13a": 1,
+  "B14a": 2,
+  "B15a": 1,
+  "B17a": 1,
+  "B18a": 2,
+  "B18b": 1,
+  "B32a": 2,
+  "B33a": 1,
+  "B34a": 1,
+  "B34b": 1,
+  "B36a": 2,
+  "C01a": 1,
+  "C05a": 1,
+  "C06a": 1,
+  "C34a": 2,
+  "C40a": 2,
+  "C40b": 1,
+  "C42a": 1,
+  "C43a": 1,
+  "C43b": 1,
+  "D10a": 1,
+  "D11a": 2,
+  "D11b": 1,
+  "D11c": 2,
+  "D12a": 1,
+  "D13a": 2,
+  "D14a": 1,
+  "D23a": 2,
+  "D23b": 2,
+  "E08a": 1,
+  "E09a": 2,
+  "E10a": 1,
+  "E10b": 2,
+  "E10c": 1,
+  "F03a": 1,
+  "F04a": 2,
+  "F06a": 2,
+  "F13a": 1,
+  "F15a": 1,
+  "F16a": 1,
+  "F16b": 1,
+  "F17a": 1,
+  "F32a": 1,
+  "F33a": 2,
+  "F40a": 1,
+  "F41a": 1,
+  "F44a": 1,
+  "F46a": 2,
+  "REF-AARON-LINEN": 1
+ },
  "cues": {},
  "card_title": "The Day of Atonement",
  "card_notes": [
