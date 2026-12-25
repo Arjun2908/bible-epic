@@ -74,10 +74,727 @@
   }
  },
  "blocks": {
-  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere"
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "MEMORY": "Painted as a memory of long ago: soft, dim and amber, the edges of the picture lost in darkness",
+  "CROWD": "a crowd of first-century Jewish men and women with olive-brown skin, the men bearded, in ankle-length tunics and mantles of undyed cream, brown, grey and dull blue wool with tassels at the corners, the women with linen head shawls",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "GALILEE": "the green hills of Galilee in spring, with grass, red and yellow wild flowers, olive trees and grey field stones, and far off the blue of a lake",
+  "GBG": "Behind there is only a green hillside with olive trees, out of focus: no buildings",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "MOUNT": "a high, broad, grassy hillside in Galilee in spring, with wild flowers and grey field stones, above a wide blue lake far below; no buildings on the hill",
+  "MOUNTBG": "Behind there are only the green hillside, the far blue lake and the sky, out of focus: no buildings",
+  "ONLYJ": "Jesus is the only man in a cream mantle",
+  "TWELVE": "exactly twelve men, all bearded, in knee-length tunics of different earth colours",
+  "VILL": "a small Galilean village of low, flat-roofed houses of dark field stone; no domes, no towers, no arches",
+  "STREET": "in a narrow lane of a small Galilean village between low, flat-roofed houses of rough field stone; no domes, no towers, no arches, no signs",
+  "HOUSEIN": "inside the single room of a small village house with rough stone walls, a beamed ceiling and woven mats, at night; indoors: no windows, no sky, no animals",
+  "SOLDIER": "a Roman soldier of the first century, a clean-shaven man of about thirty in a plain iron helmet, a shirt of iron mail over a knee-length off-white wool tunic, a sword at his side and heavy leather sandals",
+  "TAXMAN": "a tax collector, a well-fed, bearded Jewish man of about forty in an ankle-length plum-coloured tunic with a money bag at his belt",
+  "PHARISEES": "scribes and Pharisees, grave, bearded Jewish men in ankle-length pale wool tunics and long mantles with tassels at the corners",
+  "SCROLL": "a large parchment scroll on two plain wooden rollers"
  },
- "voices": {},
- "beats": [],
+ "voices": {
+  "JS": "am_adam 1"
+ },
+ "beats": [
+  {
+   "id": "l6_12",
+   "ref": {
+    "book": "LUK",
+    "ch": 6,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In those days Jesus went out to the mountain to pray, and He spent the night in prayer to God."
+    }
+   ]
+  },
+  {
+   "id": "l6_13",
+   "ref": {
+    "book": "LUK",
+    "ch": 6,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When daylight came, He called His disciples to Him and chose twelve of them, whom He also designated as apostles:"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "l6_14",
+   "ref": {
+    "book": "LUK",
+    "ch": 6,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Simon, whom He named Peter, and his brother Andrew; James and John; Philip and Bartholomew;"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "l6_15",
+   "ref": {
+    "book": "LUK",
+    "ch": 6,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Matthew and Thomas; James son of Alphaeus and Simon called the Zealot;"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "l6_16",
+   "ref": {
+    "book": "LUK",
+    "ch": 6,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Judas son of James, and Judas Iscariot, who became a traitor."
+    }
+   ]
+  },
+  {
+   "id": "m5_01",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Jesus saw the crowds, He went up on the mountain and sat down. His disciples came to Him,"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "m5_02",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and He began to teach them, saying:"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "m5_03",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are the poor in spirit, for theirs is the kingdom of heaven."
+    }
+   ]
+  },
+  {
+   "id": "m5_04",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are those who mourn, for they will be comforted."
+    }
+   ]
+  },
+  {
+   "id": "m5_05",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are the meek, for they will inherit the earth."
+    }
+   ]
+  },
+  {
+   "id": "m5_06",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are those who hunger and thirst for righteousness, for they will be filled."
+    }
+   ]
+  },
+  {
+   "id": "m5_07",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are the merciful, for they will be shown mercy."
+    }
+   ]
+  },
+  {
+   "id": "m5_08",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are the pure in heart, for they will see God."
+    }
+   ]
+  },
+  {
+   "id": "m5_09",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are the peacemakers, for they will be called sons of God."
+    }
+   ]
+  },
+  {
+   "id": "m5_10",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of heaven."
+    }
+   ]
+  },
+  {
+   "id": "m5_11",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Blessed are you when people insult you, persecute you, and falsely say all kinds of evil against you because of Me."
+    }
+   ]
+  },
+  {
+   "id": "m5_12",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Rejoice and be glad, because great is your reward in heaven, for in the same way they persecuted the prophets before you."
+    }
+   ]
+  },
+  {
+   "id": "m5_13",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "You are the salt of the earth. But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men."
+    }
+   ]
+  },
+  {
+   "id": "m5_14",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "You are the light of the world. A city on a hill cannot be hidden."
+    }
+   ]
+  },
+  {
+   "id": "m5_15",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Neither do people light a lamp and put it under a basket. Instead, they set it on a stand, and it gives light to everyone in the house."
+    }
+   ]
+  },
+  {
+   "id": "m5_16",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven."
+    }
+   ]
+  },
+  {
+   "id": "m5_17",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them."
+    }
+   ]
+  },
+  {
+   "id": "m5_18",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "For I tell you truly, until heaven and earth pass away, not a single jot, not a stroke of a pen, will disappear from the Law until everything is accomplished."
+    }
+   ]
+  },
+  {
+   "id": "m5_19",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "So then, whoever breaks one of the least of these commandments and teaches others to do likewise will be called least in the kingdom of heaven; but whoever practices and teaches them will be called great in the kingdom of heaven."
+    }
+   ]
+  },
+  {
+   "id": "m5_20",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven."
+    }
+   ]
+  },
+  {
+   "id": "m5_38",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "You have heard that it was said, ‘Eye for eye and tooth for tooth.’"
+    }
+   ]
+  },
+  {
+   "id": "m5_39",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     39,
+     39
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "But I tell you not to resist an evil person. If someone slaps you on your right cheek, turn to him the other also;"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "m5_40",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     40,
+     40
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "if someone wants to sue you and take your tunic, let him have your cloak as well;"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "m5_41",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     41,
+     41
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "and if someone forces you to go one mile, go with him two miles."
+    }
+   ]
+  },
+  {
+   "id": "m5_42",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     42,
+     42
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Give to the one who asks you, and do not turn away from the one who wants to borrow from you."
+    }
+   ]
+  },
+  {
+   "id": "m5_43",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     43,
+     43
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’"
+    }
+   ]
+  },
+  {
+   "id": "m5_44",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     44,
+     44
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "But I tell you, love your enemies and pray for those who persecute you,"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "m5_45",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     45,
+     45
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "that you may be sons of your Father in heaven. He causes His sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous."
+    }
+   ]
+  },
+  {
+   "id": "m5_46",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     46,
+     46
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "If you love those who love you, what reward will you get? Do not even tax collectors do the same?"
+    }
+   ]
+  },
+  {
+   "id": "m5_47",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     47,
+     47
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "And if you greet only your brothers, what are you doing more than others? Do not even Gentiles do the same?"
+    }
+   ]
+  },
+  {
+   "id": "m5_48",
+   "ref": {
+    "book": "MAT",
+    "ch": 5,
+    "v": [
+     48,
+     48
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Be perfect, therefore, as your heavenly Father is perfect."
+    }
+   ]
+  },
+  {
+   "id": "n6_01",
+   "ref": {
+    "book": "MAT",
+    "ch": 6,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven."
+    }
+   ]
+  },
+  {
+   "id": "n6_02",
+   "ref": {
+    "book": "MAT",
+    "ch": 6,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "So when you give to the needy, do not sound a trumpet before you, as the hypocrites do in the synagogues and on the streets, to be honored by men. Truly I tell you, they already have their full reward."
+    }
+   ]
+  },
+  {
+   "id": "n6_03",
+   "ref": {
+    "book": "MAT",
+    "ch": 6,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "But when you give to the needy, do not let your left hand know what your right hand is doing,"
+    }
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "n6_04",
+   "ref": {
+    "book": "MAT",
+    "ch": 6,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "so that your giving may be in secret. And your Father, who sees what is done in secret, will reward you."
+    }
+   ]
+  }
+ ],
  "stills": [
   {
    "id": "REF-THOMAS",
@@ -113,15 +830,1016 @@
    "tag": "REF",
    "refs": [],
    "prompt": "Character reference sheet of {JUDAS_I}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands, no halo. {SHEETBG}. The skin is the same in both views."
+  },
+  {
+   "id": "L12a",
+   "verses": "LUK 6:12",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, climbs alone up a steep, grassy hillside at dusk, the last light behind him. {ONE}. {NOHALO}. No buildings. Wide view."
+  },
+  {
+   "id": "L12b",
+   "verses": "LUK 6:12",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, kneels alone in prayer on a bare hilltop at night under a sky full of small stars, his open hands lifted a little. {ONE}. {NOHALO}. No buildings. Wide view."
+  },
+  {
+   "id": "L13a",
+   "verses": "LUK 6:13",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "At sunrise {JESUS}, stands on {MOUNT}, one arm stretched out, calling down to a crowd of men and women who come up the slope toward him. {ONLYJ}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "L13b",
+   "verses": "LUK 6:13",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, stands in the middle on {MOUNT}, facing us. On his left stand exactly six bearded men side by side in one row, none hidden behind another: one in rust-brown, one in dull green, one in slate-blue, one in wine-red, one in ochre-yellow, one in brown stripes. On his right stand exactly six more bearded men side by side in one row, none hidden: one in plum-brown, one in moss-green, one in grey, one in charcoal, one in faded blue-grey, one in plain tan. Six on the left and six on the right, twelve men in all, and Jesus: exactly thirteen men. {NOHALO}. Wide view."
+  },
+  {
+   "id": "L14a",
+   "verses": "LUK 6:14",
+   "tag": "T",
+   "refs": [
+    "PETER",
+    "ANDREW"
+   ],
+   "prompt": "Two brothers side by side: on the left {PETER}, and on the right {ANDREW}. {TWO}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "L14b",
+   "verses": "LUK 6:14",
+   "tag": "T",
+   "refs": [
+    "JAMES_Z",
+    "JOHN_Z"
+   ],
+   "prompt": "Two brothers side by side: on the left {JAMES_Z}, and on the right {JOHN_Z}. {TWO}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "L14c",
+   "verses": "LUK 6:14",
+   "tag": "T",
+   "refs": [
+    "PHILIP"
+   ],
+   "prompt": "On the left {PHILIP}, looks toward us with a frank face; beside him on the right stands a tall man in a cream-and-brown striped tunic and dark-olive mantle, who is seen from behind so that his face is not shown. {TWO}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "L15b",
+   "verses": "LUK 6:15",
+   "tag": "T",
+   "refs": [
+    "JAMES_A",
+    "SIMON_Z"
+   ],
+   "prompt": "Two men side by side: on the left {JAMES_A}, and on the right {SIMON_Z}. {TWO}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "L16a",
+   "verses": "LUK 6:16",
+   "tag": "T",
+   "refs": [
+    "JUDAS_J"
+   ],
+   "prompt": "{JUDAS_J}, stands with folded hands and a kind, astonished face. {ONE}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "L16b",
+   "verses": "LUK 6:16",
+   "tag": "T",
+   "refs": [
+    "JUDAS_I"
+   ],
+   "prompt": "{JUDAS_I}, stands a little apart, in the shade of an oak, looking on with an open, attentive face. {ONE}. {MOUNTBG}. Medium view."
+  },
+  {
+   "id": "M01a",
+   "verses": "MAT 5:1",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Seen from behind, {JESUS}, stands on a rise and looks down on {CROWD}, that streams up toward him from the shore of a blue lake. {ONLYJ}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "M01b",
+   "verses": "MAT 5:1",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, sits down on a large grey field stone on {MOUNT}, while several bearded disciples in earth-coloured tunics come and sit down on the grass before him. {ONLYJ}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "M02a",
+   "verses": "MAT 5:2",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, sits on a large grey field stone on {MOUNT}, speaking, one open hand held out in front of him. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "M03a",
+   "verses": "MAT 5:3",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of the face of {JESUS}, speaking gently, his eyes resting on someone before him. {ONE}. {NOHALO}. {MOUNTBG}."
+  },
+  {
+   "id": "M03b",
+   "verses": "MAT 5:3",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A poor man of about fifty in a patched, worn tunic sits on the grass at the edge of a listening crowd and lifts his face in wonder. {NOHALO}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "M04a",
+   "verses": "MAT 5:4",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A widow of about sixty in a dark-brown dress and black shawl weeps quietly while a younger woman in a cream shawl puts an arm round her shoulders. {TWO}. {GBG}. Medium close view."
+  },
+  {
+   "id": "M05a",
+   "verses": "MAT 5:5",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A barefoot old farmer with a gentle, weathered face, in a plain brown tunic, kneels and lets dark soil run through his fingers at the edge of a wide green field at sunrise. {ONE}. No buildings. Wide view."
+  },
+  {
+   "id": "M06a",
+   "verses": "MAT 5:6",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A thin young man in a grey tunic drinks clear water from his two cupped hands at a small spring among rocks, his eyes closed. {ONE}. {GBG}. Medium close view."
+  },
+  {
+   "id": "M07a",
+   "verses": "MAT 5:7",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A bearded man in a brown tunic kneels in {STREET}, and holds a cup of water to the lips of a sick old man who sits against the wall. {TWO}. Medium view."
+  },
+  {
+   "id": "M08a",
+   "verses": "MAT 5:8",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A small girl of about seven in a cream wool dress lifts her face to the morning light with open, clear eyes. {ONE}. {NOHALO}. {GBG}. Close view."
+  },
+  {
+   "id": "M09a",
+   "verses": "MAT 5:9",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A grey-bearded man in a dull blue mantle stands between two angry younger men and joins their right hands. {THREE}. {STREET}. Medium view."
+  },
+  {
+   "id": "M10a",
+   "verses": "MAT 5:10",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A bearded man in a torn brown tunic is pushed out through a village gateway by two men with hard faces; he goes with his head held up, unhurt. {THREE}. No weapons. Medium wide view."
+  },
+  {
+   "id": "M10b",
+   "verses": "MAT 5:10",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A small group of men and women in plain mantles walks along a hill road at sunrise with bundles on their backs, calm and unafraid. No buildings. Wide view."
+  },
+  {
+   "id": "M11a",
+   "verses": "MAT 5:11",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, sits on a large grey field stone on {MOUNT}, leaning forward, looking earnestly from face to face at several disciples who sit close before him, seen from behind. {ONLYJ}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "M11b",
+   "verses": "MAT 5:11",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Three people in a village doorway point and jeer at a quiet young woman in a grey-blue dress who walks past with her eyes lowered. {FOUR}. {STREET}. Medium view."
+  },
+  {
+   "id": "M12a",
+   "verses": "MAT 5:12",
+   "tag": "T",
+   "refs": [
+    "PETER",
+    "JOHN_Z"
+   ],
+   "prompt": "{PETER}, and {JOHN_Z}, sit side by side on the grass, listening, joy breaking over their faces. {TWO}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "M12b",
+   "verses": "MAT 5:12",
+   "tag": "I",
+   "refs": [],
+   "prompt": "An old prophet with a white beard in a rough hairy cloak, his wrists bound with rope, stands upright before a king who is seen only as a dark shape on a throne. {TWO}. {MEMORY}. Medium wide view."
+  },
+  {
+   "id": "M13a",
+   "verses": "MAT 5:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a woman's hand dropping coarse white salt from her fingers into a clay cooking pot. {HANDS}. {HOUSEIN}."
+  },
+  {
+   "id": "M13b",
+   "verses": "MAT 5:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A man's hand holds a lump of grey, dull salt and lets the powder fall. {HANDS}. Behind there is only a plain rough stone wall. Close view."
+  },
+  {
+   "id": "M13c",
+   "verses": "MAT 5:13",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A strewn patch of grey salt lies on a dusty road, and the sandalled feet of several passing men tread on it. Only feet and hems of robes are in the picture, no faces. Close view."
+  },
+  {
+   "id": "M14a",
+   "verses": "MAT 5:14",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of {JESUS}, speaking with quiet joy, one hand opened toward his hearers. {ONE}. {NOHALO}. {MOUNTBG}."
+  },
+  {
+   "id": "M14b",
+   "verses": "MAT 5:14",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At night a town of low flat-roofed stone houses on the top of a dark hill shines with many small golden lights that can be seen from far away. {EMPTY}. No domes, no towers. Very wide view."
+  },
+  {
+   "id": "M15a",
+   "verses": "MAT 5:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A woman's hands lower a woven basket over a small burning clay oil lamp on the floor of a dark room. {HANDS}. {HOUSEIN}. Close view."
+  },
+  {
+   "id": "M15b",
+   "verses": "MAT 5:15",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{HOUSEIN}. A small clay oil lamp with one flame stands on a tall plain wooden stand and lights the faces of a family: a father, a mother and two children, who sit round it on mats. Exactly two adults and two children. Medium wide view."
+  },
+  {
+   "id": "M16a",
+   "verses": "MAT 5:16",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A bearded man in a green tunic and his wife in a dull-red dress and cream shawl set bread and a pot of food before a poor old couple at their door. {FOUR}. {STREET}. Medium view."
+  },
+  {
+   "id": "M16b",
+   "verses": "MAT 5:16",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{GALILEE}, at sunrise, soft golden light spreading over fields and small terraces. {EMPTY}. {FORMLESS}. Wide view."
+  },
+  {
+   "id": "M17a",
+   "verses": "MAT 5:17",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, sits on a large grey field stone on {MOUNT}, shaking his head firmly with one hand held up flat. {ONE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "M17b",
+   "verses": "MAT 5:17",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SCROLL}, lies half unrolled on a plain wooden table in a shaft of daylight; its columns of writing are only faint, unreadable brown lines. {NOPEOPLE}. A plain stone room. Close view."
+  },
+  {
+   "id": "M18a",
+   "verses": "MAT 5:18",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of an old scribe's hand holding a reed pen just above a sheet of parchment, a small clay ink pot beside it; the writing is only faint, unreadable strokes. {HANDS}. A plain stone room."
+  },
+  {
+   "id": "M18b",
+   "verses": "MAT 5:18",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Wide mountains and a vast sky with great clouds over a still lake at evening. {EMPTY}. Very wide view."
+  },
+  {
+   "id": "M19a",
+   "verses": "MAT 5:19",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A bearded teacher in a brown mantle sits on a stone bench and turns his face away from a rolled scroll lying beside him as he speaks to two boys of about ten. Exactly one man and two boys. {STREET}. Medium view."
+  },
+  {
+   "id": "M19b",
+   "verses": "MAT 5:19",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A kind grey-bearded teacher in a cream tunic and blue-grey mantle kneels to help two boys of about ten lift a heavy bundle for an old woman. Exactly one man, two boys and one old woman. {STREET}. Medium view."
+  },
+  {
+   "id": "M20a",
+   "verses": "MAT 5:20",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, sits on a large grey field stone on {MOUNT}, speaking gravely, both hands resting on his knees, a large crowd sitting on the grass before him, seen from behind. {ONLYJ}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "M20b",
+   "verses": "MAT 5:20",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three {PHARISEES}, stand listening at the edge of a crowd on a green hillside, thoughtful and serious. {THREE}. {MOUNTBG}. Medium view."
+  },
+  {
+   "id": "M38a",
+   "verses": "MAT 5:38",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Three old bearded judges sit side by side on a stone bench at a town gate; before them two men stand and accuse each other with pointing hands. Exactly five men. {NOWRITE}. No weapons, no wounds. Medium wide view."
+  },
+  {
+   "id": "M39a",
+   "verses": "MAT 5:39",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of {JESUS}, looking straight at his hearers, calm and strong, speaking. {ONE}. {NOHALO}. {MOUNTBG}."
+  },
+  {
+   "id": "M39b",
+   "verses": "MAT 5:39",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A bearded man in a brown tunic stands quite still with his arms at his sides and turns the other side of his face toward an angry man in a dark mantle, who has lowered his open hand. {TWO}. No blood, no weapons. {STREET}. Medium close view."
+  },
+  {
+   "id": "M40a",
+   "verses": "MAT 5:40",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A bearded man in a long cream undertunic holds out his folded brown wool cloak to a richly dressed man who already has a folded tunic over his arm. {TWO}. {STREET}. Medium view."
+  },
+  {
+   "id": "M41a",
+   "verses": "MAT 5:41",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SOLDIER}, points down a road and a Galilean villager in a brown tunic lifts the soldier's heavy leather pack on to his own shoulder. {TWO}. No buildings. Medium view."
+  },
+  {
+   "id": "M41b",
+   "verses": "MAT 5:41",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a long road past a plain round stone milestone without any writing, a Galilean villager in a brown tunic walks on with a heavy leather pack on his shoulder beside {SOLDIER}, who looks at him in surprise. {TWO}. No buildings. Wide view."
+  },
+  {
+   "id": "M42a",
+   "verses": "MAT 5:42",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A bearded man in a green tunic puts bread into the open hands of a ragged old beggar who sits by the road. {TWO}. {GBG}. Medium view."
+  },
+  {
+   "id": "M42b",
+   "verses": "MAT 5:42",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of one hand putting a few small silver coins into another, worn hand. {HANDS}. The background is only a plain rough stone wall."
+  },
+  {
+   "id": "M43a",
+   "verses": "MAT 5:43",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Two neighbors talk across a low stone wall with friendly faces, while a man alone on the road behind them passes under their cold sidelong glance. {THREE}. Outside {VILL}. Medium wide view."
+  },
+  {
+   "id": "M44a",
+   "verses": "MAT 5:44",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of {JESUS}, speaking with deep compassion, his eyes full of love. {ONE}. {NOHALO}. {MOUNTBG}."
+  },
+  {
+   "id": "M44b",
+   "verses": "MAT 5:44",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A bearded man in a brown tunic kneels and binds the injured foot of a man in a dark mantle with a strip of clean linen; the man in the dark mantle looks at him, ashamed. {TWO}. No blood. {GBG}. Medium view."
+  },
+  {
+   "id": "M44c",
+   "verses": "MAT 5:44",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A woman of about forty in a grey dress and cream shawl kneels in prayer by one small clay oil lamp, her brow drawn with pain. {ONE}. {NOHALO}. {HOUSEIN}. Medium close view."
+  },
+  {
+   "id": "M45a",
+   "verses": "MAT 5:45",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The sun rises over two farms side by side in a green valley, the same warm light on both fields; in each field one small farmer stands. {TWO}. Very wide view."
+  },
+  {
+   "id": "M45b",
+   "verses": "MAT 5:45",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Soft grey rain falls on two neighboring fields of young grain, and on two farmers, one on each side of a low stone wall, who both lift their faces to it. {TWO}. Wide view."
+  },
+  {
+   "id": "M46a",
+   "verses": "MAT 5:46",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{TAXMAN}, embraces another richly dressed man of his own trade beside a low table with small heaps of plain coins, both laughing. {TWO}. {STREET}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "M47a",
+   "verses": "MAT 5:47",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two bearded brothers in brown and blue tunics greet each other warmly on a road while a stranger in a foreign yellow tunic stands alone beside them, unnoticed. {THREE}. {GBG}. Medium view."
+  },
+  {
+   "id": "M47b",
+   "verses": "MAT 5:47",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two foreign merchants, clean-shaven men in yellow and green tunics with cloaks pinned at the shoulder, clasp hands in greeting beside their loaded donkeys. Exactly two men. {GBG}. Medium view."
+  },
+  {
+   "id": "M48a",
+   "verses": "MAT 5:48",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, sits on a large grey field stone on {MOUNT}, his face lifted a little toward the wide open sky, his hands open on his knees. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "N01a",
+   "verses": "MAT 6:1",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, sits on a large grey field stone on {MOUNT}, leaning forward with one finger lifted in warning, kind but serious, before several seated disciples seen from behind. {ONLYJ}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "N01b",
+   "verses": "MAT 6:1",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A richly dressed bearded man in a long blue mantle stands in the middle of a village square with his hands raised high in prayer, watching from the corner of his eye who is looking; four villagers look at him. Exactly five people. {VILL}. Medium wide view."
+  },
+  {
+   "id": "N01c",
+   "verses": "MAT 6:1",
+   "tag": "T",
+   "refs": [
+    "THOMAS",
+    "SIMON_Z"
+   ],
+   "prompt": "{THOMAS}, and {SIMON_Z}, sit side by side on the grass, listening intently. {TWO}. {MOUNTBG}. Medium close view."
+  },
+  {
+   "id": "N02a",
+   "verses": "MAT 6:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A servant blows a long, thin, straight trumpet of beaten silver in a crowded street while his master, a bearded man in a long blue mantle, holds up a coin for all to see before a beggar on the ground. {STREET}. Medium wide view."
+  },
+  {
+   "id": "N02b",
+   "verses": "MAT 6:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the plain stone hall of a synagogue with stone benches along the walls a bearded man in a long blue mantle lets coins fall loudly into a bronze bowl while several men on the benches nod to him in admiration. {NOWRITE}. Medium wide view."
+  },
+  {
+   "id": "N02c",
+   "verses": "MAT 6:2",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a bearded man in a long blue mantle smiling with self-satisfaction, his eyes half closed. {ONE}. The background is only a plain stone wall."
+  },
+  {
+   "id": "N03a",
+   "verses": "MAT 6:3",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a man's right hand quietly slipping a small cloth bag into the open hand of a poor woman in the half-dark, while his left hand hangs hidden in the folds of his brown mantle. {HANDS}. {STREET}."
+  },
+  {
+   "id": "N04a",
+   "verses": "MAT 6:4",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At night a man in a brown mantle, seen only from behind, sets a basket of bread down on the doorstep of a poor, dark house. {ONE}. {VILL}. Medium view."
+  },
+  {
+   "id": "N04b",
+   "verses": "MAT 6:4",
+   "tag": "I",
+   "refs": [],
+   "prompt": "At first light a poor mother with two small children opens her door and finds a basket of bread on the step, her hand flying to her heart. Exactly one woman and two children. {VILL}. Medium view."
+  },
+  {
+   "id": "N04c",
+   "verses": "MAT 6:4",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A quiet street of low stone houses lies empty before dawn under a wide sky in which the first soft golden light appears. {EMPTY}. {FORMLESS}. Wide view."
   }
  ],
- "clips": [],
+ "clips": [
+  {
+   "id": "V-L12a",
+   "from": "L12a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks steadily on up the hill in the direction he already faces. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L12b",
+   "from": "L12b",
+   "duration": 6,
+   "prompt": "Animate this painting. He prays, breathing slowly; his lips move. The sky does not change: no star moves and nothing falls. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L13a",
+   "from": "L13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He beckons once with his outstretched hand; the people walk slowly up the slope. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L13b",
+   "from": "L13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The men stand still and look toward the man in the middle, who slowly turns his head from one side to the other. Exactly thirteen men from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L14a",
+   "from": "L14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two brothers look ahead; the broad one draws a deep breath and the tall one smiles a little. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L14b",
+   "from": "L14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two brothers look ahead; the younger one glances at the older and back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L14c",
+   "from": "L14c",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the left smiles a little; the other stands still, his face turned away the whole time. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L15b",
+   "from": "L15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The small man lowers his eyes; the lean man looks straight ahead, breathing deeply. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L16a",
+   "from": "L16a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks ahead, moved, and nods slowly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-L16b",
+   "from": "L16b",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks on without moving; the shadow of the leaves shifts softly on his mantle. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M01a",
+   "from": "M01a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly up the slope; the man on the rise stands still with his back to us. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M01b",
+   "from": "M01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The disciples settle on the grass; the seated man looks at them. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M02a",
+   "from": "M02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He begins to speak quietly and turns his open hand a little. His mouth never opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M03a",
+   "from": "M03a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his eyes warm and steady. His mouth never opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M03b",
+   "from": "M03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his face and his eyes widen slowly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M04a",
+   "from": "M04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The younger woman draws her closer; the widow leans her head on her shoulder. No tears run. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M05a",
+   "from": "M05a",
+   "duration": 6,
+   "prompt": "Animate this painting. A little soil runs from his fingers; the young grain stirs in the wind. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M06a",
+   "from": "M06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He drinks slowly from his hands and breathes out. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M07a",
+   "from": "M07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling man holds the cup steady and the old man drinks slowly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M08a",
+   "from": "M08a",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks up and smiles a little. The light does not change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M09a",
+   "from": "M09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two younger men look down, then at each other, and their hands close. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M10a",
+   "from": "M10a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks out slowly with his head up; the two men stop in the gateway. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M10b",
+   "from": "M10b",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly on in the direction they already face. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M11a",
+   "from": "M11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks earnestly and looks slowly from one to another. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M11b",
+   "from": "M11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young woman walks slowly on; the three whisper and point. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M12a",
+   "from": "M12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men listen; the broad one begins to smile and looks at the other. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M12b",
+   "from": "M12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man lifts his head and stands firm; the dark shape does not move. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M13a",
+   "from": "M13a",
+   "duration": 6,
+   "prompt": "Animate this painting. A few grains of salt fall from her fingers into the pot. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M13b",
+   "from": "M13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The grey powder trickles slowly from his fingers. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M13c",
+   "from": "M13c",
+   "duration": 6,
+   "prompt": "Animate this painting. The sandalled feet walk slowly past over the grey salt. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M14a",
+   "from": "M14a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks with quiet joy and nods once. His mouth never opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M14b",
+   "from": "M14b",
+   "duration": 6,
+   "prompt": "Animate this painting. The tiny lights flicker very faintly; the sky does not change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M15a",
+   "from": "M15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The basket sinks slowly lower over the lamp; the flame stays small. The basket does not catch fire. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M15b",
+   "from": "M15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The flame flickers gently and stays the same size; the children look at it and smile. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M16a",
+   "from": "M16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old woman takes the bread and bows her head in thanks. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M16b",
+   "from": "M16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The light rests on the hills; the grass moves softly in the wind. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M17a",
+   "from": "M17a",
+   "duration": 6,
+   "prompt": "Animate this painting. He shakes his head once and speaks firmly, then lowers his hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M17b",
+   "from": "M17b",
+   "duration": 6,
+   "prompt": "Animate this painting. Dust drifts in the shaft of light. The scroll does not move or change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M18a",
+   "from": "M18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand hovers and the pen touches the parchment lightly. No new writing appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M18b",
+   "from": "M18b",
+   "duration": 6,
+   "prompt": "Animate this painting. The clouds drift very slowly; the lake stays still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M19a",
+   "from": "M19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man waves one hand carelessly; the two boys look at each other. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M19b",
+   "from": "M19b",
+   "duration": 6,
+   "prompt": "Animate this painting. They lift the bundle together and the old woman nods her thanks. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M20a",
+   "from": "M20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks gravely; the crowd listens without moving. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M20b",
+   "from": "M20b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men listen; one strokes his beard and looks at the ground. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M38a",
+   "from": "M38a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men point at each other; the old judge in the middle lifts one hand to quiet them. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M39a",
+   "from": "M39a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks calmly and firmly. His mouth never opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M39b",
+   "from": "M39b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in brown slowly turns his head; the angry man hesitates and does not lift his hand. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M40a",
+   "from": "M40a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in cream holds the cloak out; the other man slowly takes it. At the end the richly dressed man holds it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M41a",
+   "from": "M41a",
+   "duration": 6,
+   "prompt": "Animate this painting. The villager settles the pack on his shoulder; the soldier watches. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M41b",
+   "from": "M41b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men walk slowly on in the direction they already face; the soldier turns his head to look at the villager. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M42a",
+   "from": "M42a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man closes his hands round the bread; the standing man is left empty-handed. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M42b",
+   "from": "M42b",
+   "duration": 6,
+   "prompt": "Animate this painting. The coins slide into the worn hand and it closes slowly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M43a",
+   "from": "M43a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two at the wall lean together; the man on the road walks slowly past. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M44a",
+   "from": "M44a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks softly; his eyes stay steady and warm. His mouth never opens wide. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M44b",
+   "from": "M44b",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling man ties the linen gently; the other lowers his eyes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M44c",
+   "from": "M44c",
+   "duration": 6,
+   "prompt": "Animate this painting. Her lips move in silent prayer; the small flame flickers gently. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M45a",
+   "from": "M45a",
+   "duration": 6,
+   "prompt": "Animate this painting. The warm light rests on both fields; the two tiny farmers bend to their work. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M45b",
+   "from": "M45b",
+   "duration": 6,
+   "prompt": "Animate this painting. The rain falls softly and evenly on both sides; the two men stand with lifted faces. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M46a",
+   "from": "M46a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men clap each other on the shoulder and laugh quietly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M47a",
+   "from": "M47a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two brothers talk; the stranger looks at them and lowers his eyes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M47b",
+   "from": "M47b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men shake hands and smile; a donkey flicks its ears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-M48a",
+   "from": "M48a",
+   "duration": 6,
+   "prompt": "Animate this painting. He looks up, breathes in slowly and lowers his eyes again to his hearers. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N01a",
+   "from": "N01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks seriously and moves his lifted finger once. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N01b",
+   "from": "N01b",
+   "duration": 6,
+   "prompt": "Animate this painting. He keeps his hands high and glances sideways; the villagers look on. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N01c",
+   "from": "N01c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men listen; the one on the left frowns in thought and nods slowly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N02a",
+   "from": "N02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The servant blows the trumpet; the master holds the coin high and looks round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N02b",
+   "from": "N02b",
+   "duration": 6,
+   "prompt": "Animate this painting. A few coins fall into the bowl; the seated men nod. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N02c",
+   "from": "N02c",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his chin a little and his smile widens slightly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N03a",
+   "from": "N03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The bag passes into the woman's hand and her fingers close round it. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N04a",
+   "from": "N04a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sets the basket down without a sound and slowly straightens. We see only his back. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N04b",
+   "from": "N04b",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks down at the bread and slowly lifts her face; the children crouch by the basket. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-N04c",
+   "from": "N04c",
+   "duration": 6,
+   "prompt": "Animate this painting. The soft light rests above the roofs. No sun disc and no rays appear. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
  "shots": [],
  "selects": {},
  "cues": {},
- "card_title": "",
- "card_notes": [],
+ "card_title": "The Sermon on the Mount",
+ "card_notes": [
+  "Every spoken word is Scripture: Luke 6:12–16; Matthew 5:1–20, 5:38–48 and 6:1–4.",
+  "The imagery is artistic interpretation."
+ ],
  "notes": [
-  "Sheets only so far."
+  "Text: Luke 6:12-16, Matthew 5:1-20, 5:38-48 and 6:1-4, each verse in full, one beat per verse, only the verses listed in the spine (5:21-37 is not spoken). Read verse by verse in the local snapshot; no slips found. N is the narrator, JS Jesus. Putting Luke's list of the Twelve directly before Matthew's sermon is a choice of the season 8 harmony, not a claim about chronology, and whether Luke 6:20-49 and Matthew 5-7 are one sermon or two is not decided.",
+  "Still ids: L = Luke 6, M = Matthew 5, N = Matthew 6, then verse and letter; clips are V-<still id>. Tags: T from the text, I inferred, REF character sheet.",
+  "Jesus is refs/REF-JESUS.jpg with its text word for word (I, historical assumption decided by Arjun). He teaches sitting down (5:1, T). The Father is never pictured: light on the land, or an open sky.",
+  "New sheets: THOMAS, JAMES_A, SIMON_Z, JUDAS_J, JUDAS_I. The Gospels describe none of them; faces, ages and clothes are I. Judas Iscariot is an ordinary man; 'who became a traitor' is carried by the words and by his standing a little apart, not by an evil face. Peter, Andrew, James, John and Philip are the sheets of s08e02b. Bartholomew is painted with his face turned away: whether he is Nathanael (John 1) is a common view the text does not state. 'Zealot' is not explained.",
+  "The mountain is not named by the text; it is a grassy hillside above the lake (I).",
+  "The sayings are pictured as small scenes of first-century village life (I). 5:10-12 persecution and 5:39 the slap: a raised or just lowered hand, no wound. 5:12 the prophet before the king is an unnamed prophet.",
+  "5:18 'jot' and 'stroke of a pen' are a pen over a scroll whose writing is not shown as legible. 5:38 the law of 'eye for eye' (Exodus 21:24) is elders at judgment, nothing violent.",
+  "5:41 'forces you to go one mile': a soldier making a villager carry his pack, the usual explanation of the custom (I). 5:46-47 tax collectors and Gentiles are shown greeting each other without mockery.",
+  "5:20, 5:43 and 6:2: scribes, Pharisees and 'hypocrites' are painted as ordinary men of their time, not as caricatures; Jesus, his disciples and the crowd are Jews as they are. 6:2 'trumpet' is shown as a real trumpet in an imagined scene; the text may be a figure of speech."
  ]
 }
