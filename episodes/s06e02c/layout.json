@@ -1,6 +1,42 @@
 {
- "letters": {"A": "b2ki6_", "B": "b2ki7_", "C": "b2ki8_"},
- "skip": ["C05a", "C29a"],
- "again": {"b2ki8_05": ["C04a", "C05a"], "b2ki8_29": ["C28b", "C29a"]},
- "cues": {"tension": ["A14a", "A17a"], "swell": ["A17b", "A18a"], "strike": null, "resolve": "B16a"}
+ "letters": {
+  "A": "b2ki6_",
+  "B": "b2ki7_",
+  "C": "b2ki8_"
+ },
+ "skip": [
+  "C05a",
+  "C29a",
+  "A02a",
+  "A21a"
+ ],
+ "again": {
+  "b2ki8_05": [
+   "C04a",
+   "C05a"
+  ],
+  "b2ki8_29": [
+   "C28b",
+   "C29a"
+  ],
+  "b2ki6_02": [
+   "A01a"
+  ],
+  "b2ki6_21": [
+   "A20a"
+  ]
+ },
+ "cues": {
+  "tension": [
+   "A14a",
+   "A17a"
+  ],
+  "swell": [
+   "A17b",
+   "A18a"
+  ],
+  "strike": null,
+  "resolve": "B16a"
+ },
+ "max": 8
 }
