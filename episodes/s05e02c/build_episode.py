@@ -56,6 +56,7 @@ B.update({
 
 stills = []; clips = []
 MAN = " The blue mantle hangs still: it does not blow, lift, spread or open like a cape."
+GRAVE = " His face stays grave: no smile and no teeth show."
 ST = " Camera holds perfectly steady: no zoom, no pan, no pull-back. Keep the oil-painting look and the same faces and clothes. No new people or objects appear."
 RET = load(HERE + 'retakes.json', {}); FIX = load(HERE + 'prompts.json', {}); SEL = load(HERE + 'selects.json', {})
 def S(i, v, tag, refs, prompt, motion, dur=6):
@@ -64,7 +65,7 @@ def S(i, v, tag, refs, prompt, motion, dur=6):
     if i in RET and RET[i] is None: return
     r = RET.get(i); n = 'r' if r else ''
     if isinstance(r, list): n = 'r' * len(r); r = r[-1]
-    clips.append({"id": 'V-' + i + n, "from": i, "duration": dur, "prompt": "Animate this painting. " + (r or motion) + (MAN if 'DAVID_C' in refs else '') + ST})
+    clips.append({"id": 'V-' + i + n, "from": i, "duration": dur, "prompt": "Animate this painting. " + (r or motion) + (MAN if 'DAVID_C' in refs else '') + (GRAVE if {'DAVID_C', 'JONATHAN'} & set(refs) and i not in ('A21b', 'B11d') else '') + ST})
 def REF(i, k):
     c = C[k]; stills.append({"id": i, "verses": "", "tag": "REF", "refs": [], "prompt": "Character reference sheet of {%s}: full-body front view and a head-and-shoulders portrait side by side, the same person twice, plain warm-grey background, standing calmly with empty hands. {SHEETBG}." % k})
 
