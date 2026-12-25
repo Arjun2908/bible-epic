@@ -105,6 +105,7 @@ retakes = J('retakes.json')
 for n, c in enumerate(clips):
     if c['from'] in retakes:
         r = retakes[c['from']]; clips[n] = dict(c, id='V-' + c['from'] + r[0], prompt="Animate this painting. " + r[1] + ST + T)
+clips = [c for c in clips if c['from'] not in ('B13c', 'B43c')]      # nothing moves in these two pictures: used as stills, no clip (budget)
 ep = {"id": "s08e04b", "title": "Parables and Wonders, part 2 of 4: The storm, Legion, the woman and the daughter of Jairus", "passage": "Mark 4:35-41; 5:1-43", "translation": "Berean Standard Bible", "takes": 3,
       "style": a['style'], "characters": C, "blocks": B,
       "voices": {"JS": "am_adam 1", "DI": "am_eric", "US": "am_fenrir -3", "JA": "bm_daniel", "WO": "af_sarah", "MS": "am_liam"},
