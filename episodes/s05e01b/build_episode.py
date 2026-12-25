@@ -112,6 +112,8 @@ notes = [
  "6:4-5, 17-18 the gold tumors are five smooth rounded lumps of gold and the rats five small golden figures (shape I). The rats that ravage the land (6:5) are shown in a grain field and a storeroom.",
  "6:7-14 the cows are two, without a driver (T from 6:9, 6:12); the calves are penned up. The burnt offering is wood burning on stones, seen from a distance, with no slaughter. The rock is T; its shape is I.",
  "6:19 follows the BSB main text, seventy men. The looking into the ark is shown from behind, the lid only touched; the deaths are not shown, only the mourning. 6:21 ends the unit with the messengers; the men of Kiriath-jearim (7:1) belong to the next unit.",
+ "Samuel: REF-SAMUEL-YOUTH (about twelve) and REF-SAMUEL-MAN (about thirty, for 3:19-21) wear their uncut hair (1:11) in one braid. The braid is I: loose hair made the boy read as a girl and the man as the usual picture of Jesus. 3:20 'Dan to Beersheba' is a view of the land without names. The lampstand has exactly seven lamps in every chosen take; the text of 3:3 says only that the lamp had not yet gone out.",
+ "Clips: ids ending in b or c are retakes; the rejected mp4s stay in the release zips, so assemble only the clips listed here.",
  "Narration is not generated in this unit; shots are laid at assembly.",
 ]
 ep = {"id": "s05e01b", "title": "Samuel and Saul, part 2 of 6: The word at Shiloh and the ark among the Philistines", "passage": "1 Samuel 3-6", "translation": "Berean Standard Bible", "takes": 3,
