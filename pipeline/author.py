@@ -2,7 +2,7 @@
 """Small helper for writing episode files (used by episodes/<id>/build_episode.py from s08e05a on). Run the build script from the repo root.
   from author import *
   beats(ID, [('MRK',8,22,26), ...], {('MRK',8,23):'JS', ...}, skip={...})   one beat per verse, cut from the BSB; words inside the double quotation marks go to the speaker named for that verse (or a list of speakers, one per quotation)
-  S(id, prompt, motion, tag='T', dur=6)     a still and its clip; refs are read from the {CHARACTER} tokens in the prompt
+  S(id, prompt, motion, tag='T', dur=6)     a still and its clip (motion '' = a still without a clip); refs are read from the {CHARACTER} tokens in the prompt
   REF(id, prompt)                           a character sheet (no clip)
   finish(...)                               checks every token, keeps selects.json and retakes.json, writes episode.json"""
 import json, sys, re, os
@@ -34,7 +34,7 @@ def beats(passages, sp, skip=()):
 def REF(i, prompt, refs=()): _stills.append({"id": i, "tag": 'REF', "refs": list(refs), "prompt": prompt})
 def S(i, prompt, motion, tag='T', dur=6, refs=None):
     _stills.append({"id": i, "tag": tag, "refs": refs, "prompt": prompt})
-    _clips.append({"id": "V-" + i, "from": i, "duration": dur, "prompt": "Animate this painting. " + motion + ST})
+    if motion: _clips.append({"id": "V-" + i, "from": i, "duration": dur, "prompt": "Animate this painting. " + motion + ST})
 def finish(ID, title, passage, C, B, VO, notes, card_notes, style, takes=3):
     D = f'episodes/{ID}'; J = lambda n: json.load(open(f'{D}/{n}')) if os.path.exists(f'{D}/{n}') else {}
     fx = J('stillfixes.json'); rt = J('retakes.json')           # stillfixes: still id -> new prompt; retakes: clip id -> new motion (new clip id gets the suffix r)
