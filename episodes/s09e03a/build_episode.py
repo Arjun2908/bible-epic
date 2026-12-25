@@ -202,7 +202,7 @@ S('E13a', "Before the plain gate of Lystra: {PRIESTZ}, comes along with {BULLS},
 P('E13b', "{EMPTY}. Just outside a small country town of mud-brick houses stands one small, plain, square stone temple with four smooth, simple pillars in front and an altar of stone blocks before it, on a wide grassy plain under a bright sky. {NOWRITE}. No statues. Wide view.", 'I')
 S('E14a', "Close view of {BARNABAS}, horrified, tearing the neck of his sea-green tunic with both hands. {ONE}. {LYSBG}. His chest stays covered by a cream undertunic.",
   "He holds the torn edge of his tunic in both fists and breathes hard. The cloth tears no further. Exactly one man." + LIPS + FR)
-S('E14b', "{PAUL}, and {BARNABAS}, the necks of their tunics torn over cream undertunics, stand in the thick of the crowd of {LYCA}, with open palms held out against them and cry out, horrified and pleading, to stop them; their brows are drawn up in distress, not one of them is glad. Medium view.",
+S('E14b', "{PAUL}, on the left, and {BARNABAS}, on the right, both with torn tunic necks over cream undertunics, rush forward with both their own arms stretched out wide to the sides, palms open, to hold the people back; both cry out in horror, brows drawn up. It is these two men who stretch out their arms. Around them stand {LYCA}, startled, silent, every arm of the crowd hanging down at the side. Medium view.",
   "The two men call out with spread arms; the people round them stand still and stare. No one falls." + LIPS + FR)
 S('E15a', "Close view of {PAUL}, the neck of his tunic torn over a cream undertunic, striking his own breast with his open hand: only a man. {ONE}. {LYSBG}.",
   "He speaks passionately, his open hand resting on his breast." + LIPS + EYES + FR)
