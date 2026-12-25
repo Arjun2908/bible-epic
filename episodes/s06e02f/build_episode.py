@@ -87,7 +87,6 @@ P('B01b', "In {THRONEJ}: {AMAZIAH}, sits on the seat in all his splendour, very 
 P('B03a', "{AMAZIAH}, stands in {TCOURT}, before {TEMPLE_P}, and bows his head a little; but his eyes look sideways, to see who is watching. {NOHALO}. Medium-wide view.", 'I')
 P('B04a', "On a green hilltop under old oaks people of Judah stand round a small altar of rough stones, from which thick smoke of incense rises; far off below lies {JERU}. Wide view.")
 P('B05a', "At night in a stone corridor {JSOLD}, lead away two men in rich servants' robes with bound hands; {AMAZIAH}, looks on from the steps. {NOBLOOD}. {NOHALO}. {GRAVE}. Medium-wide view.")
-P('B06a', "A frightened mother and her three half-grown sons in plain robes stand before {AMAZIAH}, who lets the raised sword of a guard be lowered with a movement of his hand. {NOBLOOD}. {NOHALO}. {HALLBG}. Medium view.")
 P('B06b', "Close view: an old priest's brown finger rests on an open leather scroll that lies on a table, lit by a clay lamp; the writing is hidden under his hand and in shadow. {HANDS}: exactly one hand. {NOWRITE}.")
 P('C05a', "Thousands of {JSOLD}, stand in square blocks on a wide plain below a walled hill city, officers walking between the rows. Very wide view from above.")
 P('C05b', "At a wooden table in the open air an officer of Judah lays small stones into clay bowls to count, while young men with spears and shields step forward one by one before {AMAZIAH}. {NOHALO}. {NOWRITE}. Medium view.", 'I')
@@ -97,13 +96,11 @@ P('C08a', "Close view of {MANGOD}, speaking with calm, great earnestness, one ha
 P('C09a', "{AMAZIAH}, frowns and points with one hand to an open sack of silver bars on the ground, anxious about his money. {ONE}. {NOHALO}. Open plain behind him. Medium view.")
 P('C09b', "{MANGOD}, opens his empty hands toward a wide, sunlit land with vineyards, wheat fields and flocks behind him. {ONE}. {NOHALO}. Medium-wide view.", 'I')
 P('C10a', "{ISOLD}, march away along a road in a long line, furious, shaking their fists back at the walls of a city on a hill. {NOBLOOD}. Medium-wide view.")
-P('C11a', "{AMAZIAH}, in a corselet of small bronze scales over his blue robe, leads {JSOLD}, down into a wide, glaring white valley of salt between red cliffs. {NOHALO}. {NOBLOOD}. Wide view.")
 P('C11b', "The white salt valley at evening, empty, with dropped shields and spears of the beaten army scattered over the crust, red cliffs glowing behind. {EMPTY}. {NOBLOOD}. Very wide view.")
 P('C14a', "A train of ox carts comes up the road to {JERU}; on the first cart, tied with ropes, stand {SEIRGODS}. Soldiers walk beside it. {NOWRITE}. Medium-wide view.")
 P('C14b', "In a dim room {AMAZIAH}, bows down with his forehead to the floor before {SEIRGODS}, on a stone shelf; smoke rises from a clay bowl before them. {ONE}. {NOHALO}. {NOWRITE}. Medium-wide view.")
 P('C15a', "{PROPHET}, stands in the doorway of the dim room, daylight behind him, and points at {SEIRGODS}, on their stone shelf. {ONE}. {NOHALO}. {NOWRITE}. Medium view.")
 P('C15b', "Close view of one squat idol of red clay with blank round eyes; a crack runs through its face, a spider has spun its web from its arm to the wall. {NOPEOPLE}. {NOWRITE}.", 'I')
-P('C16a', "{AMAZIAH}, on the left, red with anger, cuts {PROPHET}, on the right, short with a sharp movement of his hand; a guard behind the king lays his hand on his sword. {THREE}. {NOHALO}. Medium view.")
 P('C16b', "{PROPHET}, already turned to go, looks back once more over his shoulder with deep, sad certainty. {ONE}. {NOHALO}. {HALLBG}. Medium-close view.")
 P('B08a', "{AMAZIAH}, stands with a proud smile before two messengers with travelling cloaks and sends them off with an outstretched arm. {THREE}. {NOHALO}. {HALLBG}. Medium view.")
 P('B09a', "In {PALACE}: {JEHOASH}, leans back on the throne and laughs scornfully at two messengers from Judah, who stand before him with stiff faces. {THREE}. {NOHALO}. Medium-wide view.", 'I')
@@ -117,12 +114,10 @@ P('B13a', "{AMAZIAH}, his gold circlet gone, his blue robe torn and dusty, stand
 P('B13b', "{ISOLD}, with crowbars and ropes break down a long piece of the high, pale limestone wall of a hill city; great blocks fall in a cloud of dust. Wide view.")
 P('B14a', "{ISOLD}, carry golden bowls, lampstands and silver vessels in their arms out of the open, gold-covered doors of a great pale stone house; an old priest in white linen covers his face with his hands. {NOWRITE}. Medium view.")
 P('B14b', "Young men and boys in fine robes, tied together by one rope, walk as hostages beside loaded ox carts away from a city with a broken wall. Evening. {GRAVE}. Medium-wide view.")
-P('B19a', "Night: {AMAZIAH}, older now, with grey in his hair, wrapped in a dark cloak, gallops alone on a horse along a road between hills and looks back in fear. {ONE}. {NOHALO}. Medium-wide view.")
 P('B19b', "The dark, square stone gateway of the town of Lachish at night, a few men with torches and drawn short swords slip in. {NOBLOOD}. No arch. Medium-wide view.")
 P('B20a', "At dawn a covered bier, hung between two horses one behind the other, is led slowly up the road to {JERU}; a few men walk beside it with bowed heads. {GRAVE}. Wide view.")
 P('B21a', "In {TCOURT}: a slender, earnest boy of sixteen with dark curls in a white tunic stands on a step while an old priest in white linen sets a gold circlet on his head; the crowd lifts its hands. {NOHALO}. Medium-wide view.")
 P('B23a', "In {PALACE}: {JEROBOAM2}, sits broad and splendid on the throne, bowls of silver and carved ivory round him. {ONE}. {NOHALO}. Medium-wide view.")
-P('B24a', "{JEROBOAM2}, stands before a golden statue of a young bull on a stone block in a hilltop shrine and lets incense fall on glowing coals; priests bow behind him. {NOHALO}. {NOWRITE}. Medium-wide view.")
 P('B25a', "Very high view over the whole land, from snowy mountains in the far north down a long green valley with one lake and one winding river to a dead, blue-grey salt sea in the south, in clear light. {EMPTY}. {NOWRITE}.")
 P('B25b', "{JONAHB}, stands in a sunny village square before a few listening farmers and speaks with raised hand, a small stone village on a hill of Galilee behind him. {NOHALO}. Medium-wide view.")
 P('B26a', "A freed Israelite farmer and an old slave with a scarred, shaved head sit side by side in the dust against a wall, equally thin and worn, and share one crust of bread. {TWO}. Medium view.")
@@ -136,10 +131,11 @@ NOTES = [
  "Still ids: A = 2 Kings 13, B = 2 Kings 14, C = 2 Chronicles 25, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
  "Elisha's age (about eighty-five) is I: he was called under Ahab, about fifty years earlier. 13:21: the dead man is wrapped in linen, the bones are only hinted at under the mantle (the mantle is D).",
  "13:5: the text does not name the deliverer, so none is shown. 13:6: the Asherah pole is a plain pole without carving, because its form is not known.",
+ "Five planned pictures (14:6 the spared children, 14:19 the flight by night, 14:24 the king at the bull shrine, 25:11 the march into the salt valley, 25:16 the king silencing the prophet) were not made, because the xAI account refused all requests from 25 Dec 2026, 19:03 UTC; these verses use the other pictures of the scene (the bull shrine of 13:2 stands again under 14:24).",
  "Battles are shown without blows and without dead. The faces of the kings are I. Jonah (14:25) is seen only from behind: s06e02g designs him.",
 ]
 finish(ID, "The Arrow of Victory", "2 Kings 13-14, 2 Chronicles 25 (selected verses)", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 2 Kings 13-14 and 2 Chronicles 25.", "The imagery is artistic interpretation."], a2['style'], takes=2)
-json.dump({"letters": {"A": "b2ki13_", "B": "b2ki14_", "C": "b2ch25_"}, "min_shot": 2.6, "cues": {"tension": ["C20a", "B13b"], "swell": ["A17b", "A17d"], "strike": None, "resolve": "B25a"},
+json.dump({"letters": {"A": "b2ki13_", "B": "b2ki14_", "C": "b2ch25_"}, "min_shot": 2.6, "again": {"b2ki14_06": ["B05a"], "b2ch25_16": ["C15a"], "b2ki14_24": ["A02a"]}, "cues": {"tension": ["C20a", "B13b"], "swell": ["A17b", "A17d"], "strike": None, "resolve": "B25a"},
            **(json.load(open(f'episodes/{ID}/layout_extra.json')) if os.path.exists(f'episodes/{ID}/layout_extra.json') else {})}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
 import collections
 pics = collections.Counter(s['id'][:3] for s in author._stills if s['tag'] != 'REF'); L2 = {('2KI', 13): 'A', ('2KI', 14): 'B', ('2CH', 25): 'C'}
