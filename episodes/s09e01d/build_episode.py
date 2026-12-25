@@ -41,11 +41,11 @@ S('A01c', "Close view of {WIDOWS}: one of them alone, her tired eyes lowered to 
 S('A01d', "In {YARDJ}: on the left three {GRECIAN}, complain with worried, displeased faces, one of them pointing back out of the picture on the left; on the right three {HEBRAIC}, listen with frowns. Exactly six men, a clear gap between the two groups. Medium view.",
   "Only the foremost man on the left speaks, low and displeased; the three on the right listen with closed lips. The gap between the groups stays. Exactly six men." + LIPS + FR)
 S('A02a', "In {YARDJ}: {PETER}, stands on a low stone step on the left with {ANDREW}, {JAMES_Z}, and {JOHN_Z}, close behind him, and speaks to a great crowd of {BELIEVERS}, seen from behind in the foreground. Wide view.",
-  "Peter speaks and lifts one open hand a little; the three behind him stand still with closed lips. The crowd is seen from behind the whole time and no one turns round." + FR)
+  "Peter speaks earnestly, his arms hanging at his sides; the three beside him stand still with closed lips. The crowd is seen from behind the whole time and no one turns round." + FR)
 S('A02b', "Close view of {PETER}, speaking seriously and kindly, one hand on his chest. {ONE}. {YARDBG}.",
   "He speaks seriously, his hand resting on his chest. His head stays as it is painted." + LIPS + EYES + FR)
 S('A03a', "In {YARDJ}: {BELIEVERS}, talk together in small groups; in the middle an old white-bearded man lays his hand on the shoulder of {STEPHEN}, and looks round at the others for their agreement. Medium-wide view.",
-  "The old man keeps his hand on the younger man's shoulder and speaks quietly; the younger man stands with lowered eyes and closed lips. The others stay where they stand." + LIPS + FR)
+  "The old man keeps his hand on the younger man's shoulder and speaks quietly; the younger man stands still with closed lips. The others stay where they stand." + LIPS + FR)
 S('A04a', "In {ROOM}: {PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, kneel side by side in prayer with open hands. {FOUR}: four men. {NOHALO}. Grey morning light. Medium view.",
   "The four men kneel still and pray, their lips moving a very little. No light grows. Exactly four men." + FR)
 S('A05a', "Close view of {STEPHEN}, listening to someone outside the picture on the left, clear-eyed, calm and glad, his lips closed. {ONE}. {YARDBG}.",
@@ -67,7 +67,7 @@ S('A07b', "In {COURTB}: a long line of priests, bearded Jewish men in plain whit
 S('B08a', "In {LANE}: {STEPHEN}, kneels beside the mat of a sick young man, who sits up with a clear, astonished face and grasps his arm; an old mother behind them holds both hands before her mouth. {THREE}: two men, one woman. Medium view.",
   "The young man sits upright and holds the other's arm, amazed; the old mother stands still. No light appears. Exactly three people." + FR, 'I')
 S('B08b', "In {LANE}: {CROWD}, press round {STEPHEN}, in the middle, who helps an old lame man take his first upright steps, his crutch lying on the ground behind him. Medium-wide view.",
-  "The old man stands upright and holds Stephen's hands, looking down at his own feet; the crowd watches and stays where it stands. The crutch stays on the ground." + FR, 'I')
+  "The old man stands upright on his own feet and holds Stephen's arm; neither takes a step; the crowd watches and stays where it stands. The crutch stays on the ground." + FR, 'I')
 S('B09a', "In {SYNG}: {STEPHEN}, stands alone on the left; on the right four {OPPON}, have risen from the stone bench and argue against him with sharp gestures. Exactly five men. Wide view.",
   "Only the foremost of the four on the right speaks, sharply; Stephen listens with closed lips, his arms at his sides. The gap between them stays. Exactly five men." + LIPS + FR)
 S('B10a', "{STEPHEN}, answers with quiet authority, one open hand held out before him, his eyes on someone outside the picture on the right. {ONE}. {SYNBG}. {NOHALO}. Medium-close view.",
