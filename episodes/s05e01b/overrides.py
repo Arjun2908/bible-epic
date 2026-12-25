@@ -1,5 +1,8 @@
 # Clip retakes: still id -> (suffix, new motion prompt). The rejected mp4s stay in the release zips; use only the clips listed in episode.json.
 RETAKES = {
+ 'A13a': ('b', "The two priests in white glance at each other with a contemptuous sneer; the forks and the meat stay where they are. The man in brown behind them does not smile: his mouth stays closed, its corners turned down, and he keeps his troubled, unhappy face and lowers his eyes. The fire keeps its size. Exactly three people from beginning to end."),
+ 'A14a': ('b', "Nothing moves except the dark clouds, which drift almost unnoticeably. The altar is one solid, rigid, heavy block of metal: its sides stay flat, straight and closed, and nothing on it bends, opens, lifts or flaps. No fire, no spark and no smoke."),
+ 'C04b': ('b', "This is a still life of dead stone. The stone head and the two stone hands are solid rock: no finger bends or moves, the eyes and mouth do not move, and nothing changes its shape or place. Only the cold light grows very slightly paler."),
  'C02b': ('b', "The four men bend lower and set the golden chest gently down until its feet rest on the floor; it goes only downward and is never lifted. The priests stand still and watch. The statue is stone and never moves. " + CARRY),
  'C03a': ('b', "Nothing moves. The fallen statue lies on its face, whole, and stays exactly as it is painted. The light stays the same: no beams, no rays, no dust. " + ARKST),
  'C07b': ('b', "Only the small far men in the doorway shift a little. The light stays exactly as painted: no sunbeams, no rays, no dust, no smoke. " + ARKST),
