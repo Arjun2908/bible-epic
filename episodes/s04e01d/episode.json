@@ -7,10 +7,10 @@
  "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. The land of Canaan in the time of Joshua, more than three thousand years ago: where people are described they are Israelites or Canaanites of that time, fully dressed in simple garments of linen or wool; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
  "characters": {
   "JOSHUA": {
-   "name": "Joshua son of Nun in his later years",
-   "ref": "refs/REF-JOSHUA-SEVENTY.jpg",
-   "voice": "am_fenrir",
-   "desc": "Joshua son of Nun at about seventy, forty years after the exodus, a strong, broad-shouldered, upright Israelite man with weathered olive-brown skin, a square, earnest, furrowed face with a short straight nose, steady dark eyes under level grey brows, short, curly iron-grey hair and a short, neat, iron-grey beard, wearing a knee-length short-sleeved tunic of undyed cream wool with a wide dark-brown leather belt, a rust-red wool cloak fastened on his left shoulder, a short bronze sword in a plain leather sheath at his belt, and leather sandals; no helmet and no armour"
+   "name": "Joshua son of Nun in his old age",
+   "ref": "refs/REF-JOSHUA-OLD.jpg",
+   "voice": "am_fenrir -1",
+   "desc": "Joshua son of Nun in his old age, a broad-shouldered Israelite man who looks about eighty-five, slightly bent but still dignified, with weathered olive-brown skin, a square, earnest face with a short straight nose, many deep wrinkles, hollow cheeks and steady dark eyes under bushy white brows, short, thin, curly snow-white hair and a short, neat, snow-white beard, wearing an ankle-length long-sleeved tunic of undyed cream wool with a wide dark-brown leather belt, a rust-red wool cloak fastened on his left shoulder and leather sandals, and leaning on a plain, straight wooden staff; no weapon, no helmet and no armour"
   },
   "CALEB": {
    "name": "Caleb son of Jephunneh",
@@ -25,10 +25,10 @@
    "desc": "Moses at eighty, a tall, upright, sinewy old man who looks about seventy, with sun-darkened olive-brown skin, a long, strong-boned, deeply lined face with a high forehead, a straight nose and deep-set, intense dark eyes under heavy straight grey brows, thick, curly iron-grey hair to his shoulders and a full, long iron-grey beard, wearing a calf-length long-sleeved tunic of undyed tan wool with a brown leather belt, a charcoal-grey wool mantle with one broad crimson stripe along its edge over his shoulders, and worn leather sandals"
   },
   "ELEAZAR_H": {
-   "name": "Eleazar in the high priest's garments",
-   "ref": "refs/REF-ELEAZAR-HIGH-PRIEST.jpg",
+   "name": "Eleazar the high priest in his old age",
+   "ref": "refs/REF-ELEAZAR-OLD.jpg",
    "voice": "",
-   "desc": "Eleazar, the third son of Aaron, a sturdy, calm Israelite man of about forty with warm olive-brown skin, a square, open face with a rounded nose, straight dark brows and steady dark brown eyes, short, straight black hair and a full, evenly trimmed, round black beard, now in the holy garments of the high priest: an ankle-length tunic of white linen whose long, wide sleeves cover both arms down to the wrists; over it a plain sleeveless robe entirely of blue cloth that reaches below his knees, and only at the lower hem of this blue robe hangs a row of small woven pomegranates and small golden bells in turn; over that an ephod, a short, sleeveless, closed, apron-like garment from the shoulders to the upper thighs, woven of gold, blue, purple, scarlet and white threads, with a straight plain lower edge without bells, held by a woven waistband of the same work, with one dark onyx stone set in gold on each shoulder; on his chest one square breastpiece with exactly twelve different gemstones in four rows of three, hung on two golden chains; on his head a wound turban of white linen with one narrow plate of plain gold tied to its front by a blue cord; barefoot"
+   "desc": "Eleazar, the third son of Aaron, now an old man of about seventy, sturdy and calm, with warm olive-brown, wrinkled skin, a square, open face with a rounded nose, grey brows and steady dark brown eyes, short, straight grey hair and a full, evenly trimmed, round, grey-white beard, in the holy garments of the high priest: an ankle-length tunic of white linen whose long, wide sleeves cover both arms down to the wrists; over it a plain sleeveless robe entirely of blue cloth that reaches below his knees, and only at the lower hem of this blue robe hangs a row of small woven pomegranates and small golden bells in turn; over that an ephod, a short, sleeveless, closed, apron-like garment from the shoulders to the upper thighs, woven of gold, blue, purple, scarlet and white threads, with a straight plain lower edge without bells, held by a woven waistband of the same work, with one dark onyx stone set in gold on each shoulder; on his chest one square breastpiece with exactly twelve different gemstones in four rows of three, hung on two golden chains; on his head a wound turban of white linen with one narrow plate of plain gold tied to its front by a blue cord; barefoot"
   },
   "MAHLAH": {
    "name": "Mahlah",
@@ -89,7 +89,7 @@
   "AC": "af_bella",
   "MA": "bf_isabella -1",
   "SJ": "am_onyx",
-  "JO": "am_fenrir"
+  "JO": "am_fenrir -1"
  },
  "beats": [
   {
@@ -1305,7 +1305,7 @@
     "JOSHUA",
     "CALEB_85"
    ],
-   "prompt": "{JOSHUA}, bends over {SANDMAP}, and lays one white pebble on the highest sand hill; {CALEB_85}, kneels on the other side and looks at it. {TWO}. {NOHALO}. {CAMPBG}. Medium view from above."
+   "prompt": "{JOSHUA}, sits on a low stone, bends over {SANDMAP}, and lays one white pebble on the highest sand hill; {CALEB_85}, kneels on the other side and looks at it with empty hands. {TWO}. {NOHALO}. {CAMPBG}. Medium view from above."
   },
   {
    "id": "B14a",
@@ -1313,7 +1313,7 @@
    "refs": [
     "CALEB_85"
    ],
-   "prompt": "At dawn {CALEB_85}, with a spear in his hand leads a column of {TROOPS}, up a steep path toward a town wall of huge rough stones high above. {NOGORE}. Wide view."
+   "prompt": "Seen from behind: {CALEB_85}, with a spear in his hand climbs a steep, rocky path at dawn, away from us, up toward the closed gate of a town wall of huge rough stones high above him; {TROOPS}, climb beside and behind him, all with their backs to us. {NOGORE}. Wide view."
   },
   {
    "id": "B14b",
@@ -1347,11 +1347,11 @@
    "id": "B17b",
    "tag": "T",
    "refs": [
-    "CALEB_85",
     "ACSAH",
-    "OTHNIEL"
+    "OTHNIEL",
+    "CALEB_85"
    ],
-   "prompt": "Wedding: {CALEB_85}, stands in the middle and lays the hand of {ACSAH}, on the left into the hand of {OTHNIEL}, on the right. {THREE}. {NOHALO}. Warm lamplight of evening, dark tent cloth behind. Medium view."
+   "prompt": "Before a plain wall of dark woven tent cloth, in warm evening light from the left: {ACSAH}, on the left and {OTHNIEL}, on the right stand facing each other and hold each other's right hand; {CALEB_85}, stands between and behind them and lays both his hands over their joined hands. {THREE}. {NOHALO}. No furniture, no lamps, no candles, no barrels, no jars. Medium view."
   },
   {
    "id": "B18a",
@@ -1536,7 +1536,7 @@
     "ELEAZAR_H",
     "JOSHUA"
    ],
-   "prompt": "{MAHLAH}, and {SIST}, exactly five women, stand on the left before {ELEAZAR_H}, and {JOSHUA}, on the right. Exactly seven people. {NOHALO}. {CAMPBG}. Medium-wide view."
+   "prompt": "{MAHLAH}, and {SIST}, exactly five women, stand close together on the left, seen from the side, and look to the right at {ELEAZAR_H}, and {JOSHUA}, who stand on the right, turned toward the women, and listen. Exactly seven people. {NOHALO}. {CAMPBG}. Medium-wide view."
   },
   {
    "id": "D04b",
@@ -1611,7 +1611,7 @@
    "refs": [
     "JOSHUA"
    ],
-   "prompt": "Close view of {JOSHUA}, answering with a firm, half amused look and one lifted grey eyebrow. {ONE}. {NOHALO}. {CAMPBG}. Head and shoulders."
+   "prompt": "Close view of {JOSHUA}, answering firmly, with a wry, knowing look in his eyes. {ONE}. {NOHALO}. {CAMPBG}. Head and shoulders."
   },
   {
    "id": "D15b",
@@ -1637,7 +1637,7 @@
    "refs": [
     "JOSHUA"
    ],
-   "prompt": "{JOSHUA}, stands on the left and lays his hand on the shoulder of the foremost of {JOSEPHMEN}, and speaks to them with fire in his face. Exactly six people. {NOHALO}. {CAMPBG}. Medium view."
+   "prompt": "{JOSHUA}, stands on the left, turned toward {JOSEPHMEN}, on the right, and speaks to them with fire in his old face, his free hand clenched to a fist before his chest. Exactly six people. {NOHALO}. {CAMPBG}. Medium view."
   },
   {
    "id": "D18a",
@@ -1702,7 +1702,6 @@
   "C10a": 2,
   "C10b": 2,
   "D05a": 1,
-  "D06a": 1,
   "D11a": 1,
   "D11b": 1,
   "D12a": 2,
@@ -1710,7 +1709,26 @@
   "D14b": 2,
   "D15b": 2,
   "D16a": 2,
-  "D18a": 2
+  "D18a": 2,
+  "A06a": 1,
+  "A07a": 2,
+  "A07b": 2,
+  "A08b": 2,
+  "A09a": 2,
+  "A10b": 2,
+  "A11a": 2,
+  "A12c": 1,
+  "A14a": 1,
+  "B16a": 2,
+  "B17a": 1,
+  "B18a": 1,
+  "B18b": 2,
+  "B18c": 1,
+  "B19a": 1,
+  "B19d": 2,
+  "D03a": 2,
+  "D03b": 1,
+  "D04b": 1
  },
  "cues": {},
  "card_title": "Give Me This Hill Country",
@@ -1724,7 +1742,7 @@
   "LEFT OUT: 14:3 (the eastern tribes, told in chapter 13), most of the border points of Judah (15:3, 5-7, 9-11), the full lists of its cities (15:22-31, 34-35, 37-47, 49-50, 52-60; the first and last verse of a list are spoken, so the totals named in the text stay true), the borders of Ephraim (16:5-9), the clans and borders of Manasseh (17:2, 7-10).",
   "Speakers: N narrator, CA Caleb, AC Acsah, MA the daughters of Zelophehad (voice of Mahlah), SJ the sons of Joseph, JO Joshua.",
   "Still ids: A = Joshua 14, B = 15, C = 16, D = 17, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
-  "New sheets: REF-CALEB-85 (from REF-CALEB; 14:10 names his age), REF-ACSAH, REF-OTHNIEL (faces and ages are I; Judges 1 and 3 reuse them). The others are taken word for word: Joshua (s03e05g), Eleazar as high priest (s03e05d), Caleb at forty and Moses (s03e05c), Mahlah and her sisters (s03e05f).",
+  "New sheets: REF-CALEB-85 (from REF-CALEB; 14:10 names his age), REF-ACSAH, REF-OTHNIEL (faces and ages are I; Judges 1 and 3 reuse them). The others are taken word for word: Joshua in his old age (JOSHUA_OLD of s04e01c, from 13:1 on), Eleazar in his old age (ELEAZAR_OLD of s04e01e), Caleb at forty and Moses (s03e05c), Mahlah and her sisters (s03e05f).",
   "MAP MONTAGE: the land is shown from high above, without any writing or border lines, because a painted border would claim more than is known of many of these places. The land modelled in sand with pebbles is D. How the lots were drawn is not told: jar and pebble are I.",
   "15:17 'son of Caleb's brother Kenaz' is spoken as the BSB has it. 15:18 is spoken as the BSB has it (she urged him). 14:12 and 15:14: the sons of Anak are driven out and flee; no killing is shown. 15:63, 16:10, 17:12-13: spoken and shown as failures of Israel; forced labour is shown without whips or chains and not praised. 17:16 iron chariots: wood with iron fittings (I).",
   "Shots are laid with autoshots.py (paintings mode: no view over 6 seconds)."
