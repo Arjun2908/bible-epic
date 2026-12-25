@@ -86,7 +86,7 @@ P('B11b', "Far view over {JERUS}, by night, silent in pale moonlight, one dark, 
 # ===== 12:12-17 at Mary's house
 S('C12a', "In {ALANE}: {PETER}, seen from behind, goes along the wall in his dark-grey cloak toward {OGATE}, over which a little warm light shines from the yard behind. {ONE}. Wide view.",
   "He stands close to the wall and looks toward the gate, seen from behind." + E1 + FROZEN, 'T')
-S('C12b', "At night in {ROOM}, by lamplight: many {BELIEVERS}, sit and kneel close together in prayer; in the middle {MARYM}, with closed eyes, and beside her {MARK}, his head bowed. {GRAVE}. {NOHALO}. Medium-wide view.",
+S('C12b', "At deep night in {ROOM}, dark except for the glow of a few small clay oil lamps on the floor, no daylight and no window: many {BELIEVERS}, sit and kneel close together in prayer; in the middle {MARYM}, with closed eyes, and beside her {MARK}, his head bowed. {GRAVE}. {NOHALO}. Medium-wide view.",
   "They pray in silence; each keeps the posture he is painted in." + SHUT + HOLD + FROZEN, 'T')
 S('C13a', "At {OGATE}: {PETER}, seen from the side, knocks with his knuckles and looks back over his shoulder down the empty lane. {ONE}. Medium view.",
   "He knocks softly twice; the gate stays shut." + E1 + SHUT + FROZEN, 'T')
@@ -94,17 +94,17 @@ S('C13b', "In a small, dark courtyard at night: {RHODA}, with a small open clay 
   "She listens closely; the lamp stays level. The gate stays shut." + E1 + " Her lips stay closed." + FROZEN, 'T')
 S('C14a', "Close view of {RHODA}, by lamplight, both her eyes wide with sudden joy, one hand flown to her mouth. {ONE}. Behind her only a dark plank gate, shut.",
   "Her eyes widen with joy and she presses her hand to her mouth." + E1 + EYES + FROZEN, 'T')
-S('C14b', "In {ROOM}, by lamplight: {RHODA}, has run in on the left, out of breath, and points back behind her with a stretched arm; several kneeling {BELIEVERS}, on the right look up at her, startled. {GRAVE}. Medium view.",
+S('C14b', "At deep night in {ROOM}, dark except for the glow of a few small clay oil lamps on the floor, no daylight and no window: {RHODA}, has run in on the left, out of breath, and points back behind her with a stretched arm; several kneeling {BELIEVERS}, on the right look up at her, startled. {GRAVE}. Medium view.",
   "She speaks breathlessly and keeps pointing behind her; the others only look at her, their lips stay closed." + THEIR + HOLD + FROZEN, 'T')
-S('C15a', "In {ROOM}, by lamplight: {MARK}, and a grey-bearded man in brown shake their heads at {RHODA}, who stands before them with both fists pressed to her breast and insists. {THREE}. Medium view.",
+S('C15a', "At deep night in {ROOM}, dark except for the glow of a few small clay oil lamps on the floor, no daylight and no window: {MARK}, and a grey-bearded man in brown shake their heads at {RHODA}, who stands before them with both fists pressed to her breast and insists. {THREE}. Medium view.",
   "The grey-bearded man speaks and shakes his head slightly; the woman nods firmly, again and again." + E3 + THEIR + FROZEN, 'T')
 S('C16a', "Close view: a strong, sun-browned fist, coming out of a dark-grey wool sleeve, knocks against the plain upright planks of a shut wooden gate by moonlight. {HANDS}. Exactly one hand.",
   "The hand knocks softly again and again. The gate stays shut. Exactly one hand." + FROZEN, 'T')
 S('C16b', "The outer gate of a house stands open at night: outside in the moonlight on the right stands {PETER}, smiling a little with closed lips; inside on the left, by the light of a small lamp, {MARYM}, {MARK}, and {RHODA}, stare at him, thunderstruck. {FOUR}. {NOHALO}. Medium view.",
   "The three inside stare at him without moving; he looks at them warmly. Exactly four people from beginning to end." + SHUT + HOLD + FROZEN, 'T')
-S('C17a', "In {ROOM}, by lamplight: {PETER}, stands on the right with one hand held up, palm outward, asking for silence; close round him on the left many {BELIEVERS}, with joyful, astonished faces, some with a hand over their mouths. {NOHALO}. Medium view.",
+S('C17a', "At deep night in {ROOM}, dark except for the glow of a few small clay oil lamps on the floor, no daylight and no window: {PETER}, stands on the right with one hand held up, palm outward, asking for silence; close round him on the left many {BELIEVERS}, with joyful, astonished faces, some with a hand over their mouths. {NOHALO}. Medium view.",
   "He keeps his hand held up, his lips closed; the others look at him and grow still." + HOLD + FROZEN, 'T')
-S('C17b', "In {ROOM}, by lamplight: {PETER}, sits on the mat and tells his story, holding his two bare wrists out before him; {MARK}, and {MARYM}, bend forward and look at his wrists in wonder. {THREE}. {NOHALO}. Medium-close view.",
+S('C17b', "At deep night in {ROOM}, dark except for the glow of a few small clay oil lamps on the floor, no daylight and no window: {PETER}, sits on the mat and tells his story, holding his two bare wrists out before him; {MARK}, and {MARYM}, bend forward and look at his wrists in wonder. {THREE}. {NOHALO}. Medium-close view.",
   "He speaks quietly and holds his wrists still; the other two look at them, their lips stay closed." + E3 + LIPS + FROZEN, 'T')
 S('C17c', "In {ALANE}, just before dawn: {PETER}, in his dark-grey cloak with a small bundle, seen from behind, walks away from us down the empty lane toward a pale strip of sky. {ONE}. Wide view.",
   "He walks slowly on the spot, always seen from behind." + E1 + FROZEN, 'T')
