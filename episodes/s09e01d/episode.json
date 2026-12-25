@@ -730,7 +730,8 @@
    "id": "V-B10a",
    "from": "B10a",
    "duration": 6,
-   "prompt": "Animate this painting. He speaks calmly and clearly, his open hand still. His head stays as it is painted and the light does not change. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. He speaks calmly and clearly, his open hand still. His head stays as it is painted and the light does not change. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 2.2
   },
   {
    "id": "V-B10b",
@@ -748,7 +749,8 @@
    "id": "V-C12a",
    "from": "C12a",
    "duration": 6,
-   "prompt": "Animate this painting. The crowd stands and murmurs angrily; Stephen stands upright and looks at them. No one takes a step and no one touches him. Every hand stays empty. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The crowd stands and murmurs angrily; Stephen stands upright and looks at them. No one takes a step and no one touches him. Every hand stays empty. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear.",
+   "cut": 2
   },
   {
    "id": "V-C12b",
@@ -787,7 +789,253 @@
    "prompt": "Animate this painting. Nobody moves: all look at the one man in the middle, who stands quite still. The light stays exactly as it is painted. Everything else in the picture is a still painting and stays exactly as it is painted. No one new enters from any side. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   }
  ],
- "shots": [],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 3.91,
+   "art": "A01a",
+   "action": "In YARDJ: BELIEVERS, stand close together, so many that they fill the whole courtyard and ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 3.91,
+   "t1": 7.82,
+   "art": "A01b",
+   "action": "In YARDJ: at a long, low wooden table two bearded men in brown tunics hand flat loaves of ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 7.82,
+   "t1": 11.74,
+   "art": "A01c",
+   "action": "Close view of WIDOWS: one of them alone, her tired eyes lowered to the empty wooden bowl i",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 11.74,
+   "t1": 15.65,
+   "art": "A01d",
+   "action": "In YARDJ: on the left three GRECIAN, complain with worried, displeased faces, one of them ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 15.65,
+   "t1": 20.28,
+   "art": "A02a",
+   "action": "In YARDJ: PETER, stands on a low stone step on the left with ANDREW, JAMES_Z, and JOHN_Z, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 20.28,
+   "t1": 24.91,
+   "art": "A02b",
+   "action": "Close view of PETER, speaking seriously and kindly, one hand on his chest. ONE. YARDBG.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 24.91,
+   "t1": 29.55,
+   "art": "A03a",
+   "action": "In YARDJ: BELIEVERS, talk together in small groups; in the middle an old white-bearded man",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 29.55,
+   "t1": 33.35,
+   "art": "A03a",
+   "action": "In YARDJ: BELIEVERS, talk together in small groups; in the middle an old white-bearded man",
+   "motion": "pull back"
+  },
+  {
+   "t0": 33.35,
+   "t1": 37.78,
+   "art": "A04a",
+   "action": "In ROOM: PETER, JOHN_Z, JAMES_Z, and ANDREW, kneel side by side in prayer with open hands.",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 37.78,
+   "t1": 43.11,
+   "art": "A05a",
+   "action": "Close view of STEPHEN, listening to someone outside the picture on the left, clear-eyed, c",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 43.11,
+   "t1": 48.43,
+   "art": "A05b",
+   "action": "Close view of PHILIP_E, looking to the right, eager and thoughtful, his lips closed. ONE. ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 48.43,
+   "t1": 53.76,
+   "art": "A05c",
+   "action": "In YARDJ: exactly five men stand side by side in one single row and face us, none hidden b",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 53.76,
+   "t1": 57.1,
+   "art": "A06a",
+   "action": "In ROOM: seven men kneel in one row, seen from the side, with bowed heads, at the left end",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 57.1,
+   "t1": 60.44,
+   "art": "A06b",
+   "action": "Close view: PETER, on the right, his eyes closed in prayer, lays both his strong hands on ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 60.44,
+   "t1": 66.31,
+   "art": "A07a",
+   "action": "At evening in a street of Jerusalem ANDREW, stands in an open doorway and speaks to a doze",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 66.31,
+   "t1": 72.19,
+   "art": "A07b",
+   "action": "In COURTB: a long line of priests, bearded Jewish men in plain white linen robes with woun",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 72.19,
+   "t1": 76.21,
+   "art": "B08a",
+   "action": "In LANE: STEPHEN, kneels beside the mat of a sick young man, who sits up with a clear, ast",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 76.21,
+   "t1": 80.23,
+   "art": "B08b",
+   "action": "In LANE: CROWD, press round STEPHEN, in the middle, who helps an old lame man take his fir",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 80.23,
+   "t1": 88.06,
+   "art": "B09a",
+   "action": "In SYNG: STEPHEN, stands alone on the left; on the right four OPPON, have risen from the s",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 88.06,
+   "t1": 94.46,
+   "art": "B09a",
+   "action": "In SYNG: STEPHEN, stands alone on the left; on the right four OPPON, have risen from the s",
+   "motion": "pull back"
+  },
+  {
+   "t0": 94.46,
+   "t1": 97.4,
+   "art": "B10a",
+   "action": "STEPHEN, answers with quiet authority, one open hand held out before him, his eyes on some",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 97.4,
+   "t1": 100.33,
+   "art": "B10b",
+   "action": "In SYNG: four OPPON, have sunk back on the stone bench, silent, one staring at the floor, ",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 100.33,
+   "t1": 104.87,
+   "art": "C11a",
+   "action": "In a dim corner of LANE, at dusk: the heavy man in the dark-blue mantle, seen from behind,",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 104.87,
+   "t1": 108.58,
+   "art": "C11a",
+   "action": "In a dim corner of LANE, at dusk: the heavy man in the dark-blue mantle, seen from behind,",
+   "motion": "pull back"
+  },
+  {
+   "t0": 108.58,
+   "t1": 111.76,
+   "art": "C12a",
+   "action": "In LANE: an angry crowd of bearded men in brown, grey and blue mantles, among them two old",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 111.76,
+   "t1": 114.95,
+   "art": "C12b",
+   "action": "Two GUARDS, hold STEPHEN, by both arms and lead him away to the right along a high limesto",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 114.95,
+   "t1": 118.13,
+   "art": "C12c",
+   "action": "In CHALL: STEPHEN, stands alone in the middle of the floor, seen from behind, before the h",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 118.13,
+   "t1": 122.48,
+   "art": "C13a",
+   "action": "In CHALL: WITN, stand on the right; the thin one points with a stretched-out arm to the le",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 122.48,
+   "t1": 126.83,
+   "art": "C13c",
+   "action": "Close view: one large, closed old scroll of parchment on two plain wooden rollers, wrapped",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 126.83,
+   "t1": 131.26,
+   "art": "C14b",
+   "action": "Remembered from long ago: MOSES, stands on a rocky height in the desert, facing us, and ho",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 131.26,
+   "t1": 134.88,
+   "art": "C14b",
+   "action": "Remembered from long ago: MOSES, stands on a rocky height in the desert, facing us, and ho",
+   "motion": "pull back"
+  },
+  {
+   "t0": 134.88,
+   "t1": 138.65,
+   "art": "C15a",
+   "action": "Close view of five seated COUNCIL, with CAIAPHAS, in the middle, who all stare at the same",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 138.65,
+   "t1": 142.43,
+   "art": "C15b",
+   "action": "Close view of STEPHEN, facing us, his face full of deep, untroubled peace. His forehead, c",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 142.43,
+   "t1": 146.2,
+   "art": "C15c",
+   "action": "In CHALL: STEPHEN, stands alone in the middle of the dim floor, small and upright, his cal",
+   "motion": "slow push-in"
+  },
+  {
+   "t0": 146.2,
+   "t1": 152.7,
+   "art": "END",
+   "action": "End card",
+   "motion": "fade"
+  }
+ ],
  "selects": {
   "REF-STEPHEN": 3,
   "REF-PHILIP-EVANGELIST": 2,
@@ -823,7 +1071,16 @@
   "C14b": 2,
   "A05b": 2
  },
- "cues": {},
+ "cues": {
+  "tension": [
+   100.33,
+   118.13
+  ],
+  "swell": [
+   138.65
+  ],
+  "resolve": 146.2
+ },
  "card_title": "The Seven",
  "card_notes": [
   "Every spoken word is Scripture: Acts 6, complete.",
