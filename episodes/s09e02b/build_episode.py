@@ -106,7 +106,7 @@ notes = ["Text: Acts 10 complete, one beat per verse, cut from the BSB text by p
 finish(ID, 'What God Has Made Clean', 'Acts 10', C, B, VO, notes, ['Every spoken word is Scripture: Acts 10, complete.', 'The imagery is artistic interpretation.'], b['style'].replace('where people are described they are Jewish people of that land, fully dressed in simple tunics and mantles of wool or linen', 'where people are described they are Jews and Romans of that time, as each picture says, fully dressed in simple tunics and mantles of wool or linen'))
 p = f'episodes/{ID}/episode.json'; e = json.load(open(p))
 e['reuse'] = []
-for n, (u, x, v) in enumerate([('s08e02a', 'A17a', 37), ('s08e02a', 'A16e', 38), ('s08e03a', 'A34a', 38), ('s08e03a', 'A41b', 38), ('s08e07e', 'L41a', 39), ('s08e08a', 'D24b', 40), ('s08e08b', 'A43a', 41), ('s08e08b', 'C13a', 41)]):
+for n, (u, x, v) in enumerate([('s08e02a', 'A17a', 37), ('s08e02a', 'A16e', 38), ('s08e03a', 'A34a', 38), ('s08e03a', 'A41b', 38), ('s08e07e', 'M46a', 39), ('s08e08a', 'D24b', 40), ('s08e08b', 'A43a', 41), ('s08e08b', 'C13a', 41)]):
     q = L(u); c = [c['id'] for c in q['clips'] if c['from'] == x]
     e['reuse'].append({"id": f"R{v}{'abcd'[sum(r['v'] == v for r in e['reuse'])]}", "v": v, "unit": u, "still": x, "take": q['selects'][x], "clip": c[-1] if c else None, "tag": "T", "shows": next(s for s in q['stills'] if s['id'] == x)['prompt'][:120]})
 e['clips'] = [c for c in e['clips'] if c['from'] not in ('A01a', 'A06a', 'A43a')]      # still paintings, never animated

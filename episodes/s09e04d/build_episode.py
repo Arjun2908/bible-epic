@@ -81,7 +81,7 @@ S('A03a', "On a harbour street of Sidon before a plain house door: an old, beard
 P('A04a', "{COASTER}, very small, sails close under the high, green, mountainous coast of a big island on the right; on the left the open sea is rough and streaked with wind. Seen from high above. {NOWRITE}. Very wide view.")
 P('A05a', "{EMPTY}. A river-mouth harbour town of plain, flat-roofed white houses below steep, dark-green mountains on a deep-blue sea, seen from far out over the water in evening light. {NOWRITE}. Very wide view.")
 S('A06a', "At a harbour quay {SHIPA}, lies high above the people; up a long plank to its deck walk {JULIUS}, in front, then {PAUL_OLD}, then a line of {PRISONERS}, and {SOLDIERS}, seen from the side, walking from left to right. {NOWRITE}. Wide view.",
-  "The line of men walks slowly up the plank from left to right; the ship is a still painting." + WATER + SKY)
+  "The line of men walks slowly on in the direction they already face, close along the side of the ship; the ship is a still painting." + WATER + SKY)
 P('A07a', "{SHIPA}, its big sail slack and wrinkled, labours slowly along a steep, rocky headland in hard, gusty light, white foam at the foot of the cliffs. {NOWRITE}. Wide view.")
 P('A07b', "{EMPTY}. A painted map-like view from very high above, like a bird's eye: a long, narrow, mountainous, tawny island lying from left to right in a dark-blue sea, with small white lines of surf along its coasts. No ship, no clouds. {NOWRITE}.", 'I')
 S('A08a', "{SHIPA}, its sail rolled up, lies at anchor in {HAVEN}, in late, yellow light. {NOWRITE}. Wide view.",
@@ -227,7 +227,7 @@ P('F12a', "{EMPTY}. A great, bright harbour city of white and ochre houses with 
 P('F13a', "{TWINSHIP}, its sail filled from behind, runs north through a narrow, blue strait between two green, mountainous coasts, seen from high above. {NOWRITE}. Very wide view.")
 P('F13b', "{EMPTY}. A wide, blue bay with a busy harbour of plain warehouses, long stone moles and many small wooden sailing ships, a gentle green mountain far behind. {NOWRITE}. Very wide view.")
 S('F14a', "In a small harbour street four believers of the place, two men and two women in simple tunics and mantles, embrace {PAUL_OLD}, and {ARIST}, with joy; a step aside stands {JULIUS}, and waits patiently. Exactly seven people. {NOWRITE}. Medium view.",
-  "They hold one another by the arms, glad; the centurion stands still." + E('seven people') + SHUT + FROZEN)
+  "They hold one another by the arms, glad; the centurion stands still." + E('six people') + SHUT + FROZEN)
 S('F14b', "On {ROAD}: seen from behind, a small group walks away from us toward the far city: {PAUL_OLD}, {LUKE}, {ARIST}, {JULIUS}, and three {SOLDIERS}. Exactly seven men, all seen from behind. Morning haze. Wide view.",
   "The group walks slowly on away from us, seen from behind the whole time." + E('seven men') + SKY)
 S('F15a', "On {ROAD}: about ten men and women of Rome in simple tunics and mantles of many colours come toward us with open arms, joy in their faces, lips closed; in the foreground, seen from behind, {PAUL_OLD}, has stopped. {NOWRITE}. Medium-wide view.",
