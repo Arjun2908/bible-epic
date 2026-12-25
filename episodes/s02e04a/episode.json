@@ -61,6 +61,7 @@
   "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
   "NOHALO": "No halo, no rays and no glow around any person",
   "VISION": "Painted as a dream: the edges of the picture dissolve into deep blue-violet darkness and the light is soft and strange",
+  "MOURN": "Jacob, the same lean man as in the attached sheet with iron-grey hair and beard, now in mourning: he wears a torn sand-yellow tunic and, tied round his waist in place of any belt, a wide wrap of coarse, dark-brown, hairy sackcloth that hangs from his waist to his knees over the tunic; there is no blue belt",
   "TWO": "Exactly two people in the picture, no one else",
   "THREE": "Exactly three people in the picture, no one else",
   "CAMPBG": "Behind there is only the dark cloth wall of a tent: no sky, no animals, no buildings",
@@ -1868,8 +1869,10 @@
    "id": "A18a",
    "verses": "37:18",
    "tag": "T",
-   "refs": [],
-   "prompt": "Far away on {DOTHAN}, one small figure of a youth comes walking toward us alone, seen from the front with his face and the front of his body turned to us, in a long robe with bright upright stripes of crimson, yellow, blue and green that stands out as the only bright colour in the whole pale plain; in the near foreground the dark shoulders and heads of three herdsmen, seen from behind, watch him come. Exactly four people in the picture. Wide view."
+   "refs": [
+    "JOSEPH_R"
+   ],
+   "prompt": "{JOSEPH_R}, comes walking toward us alone across {DOTHAN}, in the middle distance, seen from the front, the bright stripes of his robe the only strong colour in the pale plain; in the near foreground at the bottom of the picture are the dark heads and shoulders of three herdsmen, seen from behind, watching him come. Exactly four people in the picture. No tents, no buildings. Wide view."
   },
   {
    "id": "A18b",
@@ -1933,7 +1936,7 @@
    "refs": [
     "REUBEN_M"
    ],
-   "prompt": "{REUBEN_M}, stands beside {PITMOUTH}, pointing down into it with one hand and holding up the other hand flat in warning. {ONE}. {OPEN}. Medium view."
+   "prompt": "{REUBEN_M}, stands on solid ground on the left, at a safe distance from {PITMOUTH}, which lies in the ground on the right of the picture; he points at the hole with one hand and holds up the other hand flat in warning. Both his feet are on the flat ground and the hole is beside him, not under him. {ONE}. {OPEN}. Medium wide view from the side."
   },
   {
    "id": "A22b",
@@ -2193,7 +2196,7 @@
    "refs": [
     "JACOB_G"
    ],
-   "prompt": "{JACOB_G}, now wearing a rough strip of dark-brown sackcloth wrapped round his waist over his torn sand-yellow tunic, sits on the bare ground with ashes on his grey hair, staring at nothing. {ONE}. {CAMPBG}. Medium view."
+   "prompt": "{MOURN}. He sits on the bare ground with grey ashes on his hair, staring at nothing. {ONE}. {CAMPBG}. Medium view."
   },
   {
    "id": "A35a",
@@ -2202,7 +2205,7 @@
    "refs": [
     "JACOB_G"
    ],
-   "prompt": "{JACOB_G}, sits on the ground and turns his face away with one hand raised in refusal, while two young women in plain wool dresses and head scarves kneel beside him and two of the {BROS}, stand behind them with bowed heads. Exactly five people in the picture. {INTENT}. Medium view."
+   "prompt": "{MOURN}. He sits on the ground and turns his face away with one hand raised in refusal, while two young women in plain wool dresses and head scarves kneel beside him and two of the {BROS}, stand behind them with bowed heads. Exactly five people in the picture. {INTENT}. Medium view."
   },
   {
    "id": "A35b",
@@ -2220,7 +2223,7 @@
    "refs": [
     "JACOB_G"
    ],
-   "prompt": "{JACOB_G}, small and alone, sits on the ground outside a black tent at dusk with his face in his hands, a folded striped robe on his knees. {ONE}. Wide view."
+   "prompt": "{MOURN}. He sits alone at dusk on the ground in front of a low tent of woven black goat-hair cloth, his face in his hands, and across his knees lies a folded robe with bright broad stripes of crimson, saffron-yellow, deep blue and green. {ONE}. Medium wide view."
   },
   {
    "id": "A36a",
@@ -2247,7 +2250,7 @@
    "refs": [
     "JUDAH"
    ],
-   "prompt": "{JUDAH}, walks away alone down a hillside with a plain wooden staff and a small bundle, leaving a far camp of black tents behind him on the ridge. {ONE}. No buildings. Wide view."
+   "prompt": "{JUDAH}, comes walking down a hillside toward us, seen from the front, with a plain wooden staff in his hand and a small bundle on his shoulder; far behind his back, on the ridge he has left, stand a few small low black tents. {ONE}. No buildings. Wide view."
   },
   {
    "id": "B01b",
@@ -3716,7 +3719,30 @@
   "A16a": 1,
   "A16b": 2,
   "A17a": 1,
-  "A17b": 3
+  "A17b": 3,
+  "A18b": 2,
+  "A21a": 1,
+  "A21b": 2,
+  "A22b": 1,
+  "A22c": 2,
+  "A23a": 1,
+  "A26a": 2,
+  "A26b": 1,
+  "A27a": 1,
+  "A27b": 3,
+  "A28c": 2,
+  "A29a": 1,
+  "A29b": 3,
+  "A30a": 3,
+  "A32a": 1,
+  "A33a": 2,
+  "A33b": 1,
+  "A35b": 1,
+  "B01b": 3,
+  "B02a": 3,
+  "B02b": 1,
+  "B03a": 3,
+  "B05b": 3
  },
  "cues": {},
  "card_title": "The Robe and the Pit; Judah and Tamar",
