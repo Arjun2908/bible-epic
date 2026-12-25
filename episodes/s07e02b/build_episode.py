@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds episodes/s07e02b/episode.json (Daniel 4-5, condensed; a lite unit). Run from the repo root."""
-import sys, os; sys.path.insert(0, 'pipeline')
+import sys, os; sys.path.insert(0, 'pipeline'); sys.argv += ['', '', '']; sys.path.insert(0, 'episodes/s07e02b')
 import author; from author import *
 ID = 's07e02b'; a = L('s04e01a'); nb = L('s06e05b')
 def ch(name, ref, voice, desc): return {"name": name, "ref": f"refs/REF-{ref}.jpg", "voice": voice, "desc": desc}
@@ -35,8 +35,8 @@ def say(c, v, base='N', quotes=(), open_=False, part=None):      # as in s06e03d
         elif p.strip():
             assert quotes or not inq, (c, v); segs.append({"sp": quotes[min(q, len(quotes) - 1)] if inq else base, "text": p.strip()}); n += len(p.split())
     author._beats.append({"id": f"bdan{c}_{v:02d}", "ref": {"book": 'DAN', "ch": c, "v": [v, v]}, "segs": segs})
-for x in [(4, 4, 'NE'), (4, 5, 'NE'), (4, 8, 'NE'), (4, 10, 'NE'), (4, 11, 'NE'), (4, 12, 'NE'), (4, 13, 'NE'), (4, 14, 'NE'), (4, 15, 'NE'), (4, 16, 'NE'), (4, 19, 'N', ('NE', 'DA', 'DA')),
-          (4, 22, 'N', 'DA', 1), (4, 25, 'N', 'DA', 1), (4, 26, 'N', 'DA', 1), (4, 27, 'N', 'DA', 1), (4, 29), (4, 30, 'N', 'NE'), (4, 31, 'N', 'V'), (4, 33), (4, 34, 'NE', 'NE'), (4, 36, 'NE'), (4, 37, 'NE'),
+for x in [(4, 4, 'NE'), (4, 5, 'NE'), (4, 10, 'NE'), (4, 11, 'NE'), (4, 12, 'NE'), (4, 13, 'NE'), (4, 14, 'NE'), (4, 15, 'NE'), (4, 16, 'NE'), (4, 19, 'N', ('NE', 'DA', 'DA')),
+          (4, 22, 'N', 'DA', 1), (4, 25, 'N', 'DA', 1), (4, 26, 'N', 'DA', 1), (4, 27, 'N', 'DA', 1), (4, 29), (4, 30, 'N', 'NE'), (4, 31, 'N', 'V'), (4, 33), (4, 34, 'NE', 'NE'), (4, 37, 'NE'),
           (5, 1), (5, 3), (5, 4), (5, 5), (5, 6), (5, 7, 'N', 'BE'), (5, 8), (5, 10, 'N', 'QU'), (5, 11, 'N', 'QU', 1, "There is a man in your kingdom who has the spirit of the holy gods in him."), (5, 12, 'N', 'QU', 1, "Summon Daniel, therefore, and he will give you the interpretation."),
           (5, 13, 'N', 'BE'), (5, 16, 'N', 'BE', 1), (5, 17, 'N', 'DO'), (5, 18, 'N', 'DO', 1), (5, 20, 'N', 'DO', 1), (5, 22, 'N', 'DO', 1), (5, 23, 'N', 'DO', 1), (5, 24, 'N', 'DO', 1), (5, 25, 'N', 'DO', 1), (5, 26, 'N', 'DO', 1), (5, 27, 'N', 'DO', 1), (5, 28, 'N', 'DO', 1), (5, 29), (5, 30), (5, 31)]: say(*x)
 print(len(author._beats), 'beats', n, 'words')
@@ -126,8 +126,19 @@ P('G30b', "The banquet hall, empty and dark: overturned tables, a golden headban
 P('G31a', "At daybreak {DARIUS}, walks up a broad flight of steps to an empty throne, between rows of soldiers with tall spears. {NOGORE}. {NOHALO}. Wide view.", "He walks slowly one step up; the soldiers stand like statues.", 0)
 P('G31b', "Sunrise over {BABYLON}, quiet, under an immense, golden sky. {NOPEOPLE}. Very wide view.")
 B['BABGUARD'] = "foreign soldiers, bearded men in long-sleeved tunics and soft felt caps with short spears"
-notes = ["Text: Daniel 4:4-5, 8, 10-16, 19, 22, 25-27, 29-31, 33-34, 36-37; 5:1, 3-8, 10, 11a, 12b, 13, 16-18, 20, 22-31; one beat per verse, cut from the BSB by program. Only 5:11 and 5:12 are partial. A condensed tier 2 unit (lite).",
- "LEFT OUT: the greeting (4:1-3), the wise men who fail (4:6-7), 4:9, 17-18 and 20-21, 23-24 (repeat the dream), 28, 32 (repeats 25), 35; 5:2, 9, 14-15, 19, 21 (repeats chapter 4).",
+# ===== compile phase: only existing paintings; the pictures that were never made are replaced under their own ids (see extras.py)
+import extras as X
+WHO = {'neb': 'Nebuchadnezzar', 'bel': 'Belshazzar', 'que': 'the queen', 'dan': 'Daniel in his old age', 'dar': 'King Darius'}; sel = json.load(open(f'episodes/{ID}/selects.json')); new = {}
+for i, v in X.P.items(): new[i] = 'Portrait of ' + WHO[next(k for k in ('neb', 'bel', 'que', 'dan', 'dar') if v[0] is getattr(X, k, None) or any(v[0] is getattr(X, k + n, None) for n in '12'))] + ', cut from his or her character sheet (extras.py)'
+for i, (s, k) in X.T.items(): new[i] = f'The other take of {s} (take {k}, extras.py)'
+for i, s in X.B.items(): new[i] = f'Borrowed from s06e03e {s} (extras.py)'
+new['D05c'] = 'The hand at the wall, cut from D05b (extras.py)'
+author._stills[:] = [s for s in author._stills if s['id'] not in new and s['id'] in sel and s['id'] not in ('G30a',)]
+for i, d in new.items(): S(i, d, '', 'I', refs=[])
+author._stills.sort(key=lambda s: ('REF' not in s['id'], s['id'])); author._clips.clear(); sel.update({i: 1 for i in new}); json.dump(sel, open(f'episodes/{ID}/selects.json', 'w'))
+notes = ["Text: Daniel 4:4-5, 10-16, 19, 22, 25-27, 29-31, 33-34, 37; 5:1, 3-8, 10, 11a, 12b, 13, 16-18, 20, 22-31; one beat per verse, cut from the BSB by program. Only 5:11 and 5:12 are partial. A condensed tier 2 unit (lite).",
+ "COMPILE PHASE: generation ended before 38 of the 71 pictures and all clips were made. The film uses the 27 finished paintings, portraits cut from the character sheets, second takes and two landscapes of s06e03e. Nebuchadnezzar is shown as on his sheet (about thirty-five; Daniel 4 gives no date), Daniel's face only in chapter 5, where he is old.",
+ "LEFT OUT: the greeting (4:1-3), the wise men who fail (4:6-7), 4:8-9, 17-18 and 20-21, 23-24 (repeat the dream), 28, 32 (repeats 25), 35-36; 5:2, 9, 14-15, 19, 21 (repeats chapter 4).",
  "Speakers: N narrator, NE Nebuchadnezzar (tells 4:4-16 and 34-37 himself, as in the text), DA Daniel at about fifty, V the voice from heaven, BE Belshazzar, QU the queen, DO Daniel at about eighty.",
  "Still ids: A = 4:4-16, B = 4:19-27, C = 4:29-37, D = 5:1-8, E = 5:10-16, F = 5:17-28, G = 5:29-31, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
  "New sheets: NEB_50 and NEB_F (from REF-NEBUCHADNEZZAR of s06e05b), DANIEL_50 (from REF-DANIEL-YOUNG of s07e02a); DANIEL_80 is DANIEL_O and DARIUS is that of s07e02c, BELSH, QUEENB. Ages are I: Daniel 4 is not dated, Daniel 5 plays about sixty-six years after his exile.",
