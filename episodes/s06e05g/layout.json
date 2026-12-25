@@ -1,29 +1,350 @@
 {
- "letters": {
-  "J": "bjol1_",
-  "K": "bjol2_",
-  "N": "bnam1_",
-  "O": "bnam3_",
-  "H": "bhab1_",
-  "I": "bhab2_",
-  "L": "bhab3_",
-  "Y": "bzep1_",
-  "Z": "bzep3_",
-  "X": "boba1_"
- },
- "beat_of": {
-  "Z03a": "bzep2_03"
+ "max": 6,
+ "anchor": false,
+ "skip": [
+  "H01a",
+  "H02a",
+  "H02b",
+  "H03a",
+  "H05a",
+  "H06a",
+  "I01a",
+  "I02a",
+  "I03a",
+  "I04a",
+  "I04b",
+  "I14a",
+  "I20a",
+  "I20b",
+  "J01a",
+  "J02a",
+  "J03a",
+  "J04a",
+  "J04b",
+  "J04c",
+  "J12a",
+  "K01a",
+  "K01b",
+  "K02a",
+  "K02b",
+  "K12a",
+  "K13a",
+  "K13b",
+  "K25a",
+  "K28a",
+  "K28b",
+  "K28c",
+  "K29a",
+  "K32a",
+  "K32b",
+  "L17a",
+  "L17b",
+  "L18a",
+  "L19a",
+  "L19b",
+  "N01a",
+  "N01b",
+  "N03a",
+  "N05a",
+  "N06a",
+  "N07a",
+  "N08a",
+  "N15b",
+  "O18a",
+  "O19a",
+  "O19b",
+  "PHA1",
+  "PHA2",
+  "PHAD",
+  "PHAR",
+  "PHAT",
+  "PJO1",
+  "PJO2",
+  "PNA1",
+  "PNA2",
+  "POB1",
+  "POB2",
+  "PZE1",
+  "PZE2",
+  "REF-HABAKKUK",
+  "REF-JOEL",
+  "REF-NAHUM",
+  "REF-OBADIAH-PROPHET",
+  "REF-ZEPHANIAH",
+  "X01a",
+  "X03a",
+  "X03b",
+  "X04a",
+  "X10a",
+  "X11a",
+  "X12a",
+  "X15a",
+  "X17a",
+  "X21a",
+  "X21b",
+  "XOH02bt2",
+  "XOH06at1",
+  "XOI14at2",
+  "XOJ03at2",
+  "XOJ04ct1",
+  "XOJ12at2",
+  "XOK01bt2",
+  "XOK02at1",
+  "XOK02bt1",
+  "XOK25at2",
+  "XOK32at2",
+  "XOK32bt2",
+  "XOL17at2",
+  "XON05at1",
+  "XON06at1",
+  "XON15bt2",
+  "XOO18at2",
+  "XOX03at2",
+  "XOX11at2",
+  "XOX15at1",
+  "XOX17at1",
+  "XOY14at1",
+  "XOY15at1",
+  "Y01a",
+  "Y14a",
+  "Y14b",
+  "Y15a",
+  "Z03a",
+  "Z14a",
+  "Z14b",
+  "Z15a",
+  "Z16a",
+  "Z17a",
+  "Z17b"
+ ],
+ "again": {
+  "bjol1_01": [
+   "PJO1"
+  ],
+  "bjol1_02": [
+   "PJO2",
+   "XOK01bt2"
+  ],
+  "bjol1_03": [
+   "J03a",
+   "XOJ03at2"
+  ],
+  "bjol1_04": [
+   "J04a",
+   "J04b",
+   "J04c"
+  ],
+  "bjol1_12": [
+   "J12a",
+   "PJO2",
+   "XOJ12at2"
+  ],
+  "bjol2_01": [
+   "K01a",
+   "K01b"
+  ],
+  "bjol2_02": [
+   "K02a",
+   "K02b",
+   "XOK02at1"
+  ],
+  "bjol2_12": [
+   "K12a",
+   "K12a"
+  ],
+  "bjol2_13": [
+   "K13a",
+   "PJO2",
+   "K12a"
+  ],
+  "bjol2_25": [
+   "K25a",
+   "XOJ04ct1",
+   "XOK25at2"
+  ],
+  "bjol2_28": [
+   "K28a",
+   "K28b",
+   "K28c"
+  ],
+  "bjol2_29": [
+   "K29a"
+  ],
+  "bjol2_32": [
+   "K32a",
+   "K32b",
+   "XOK32at2"
+  ],
+  "bnam1_01": [
+   "PNA1",
+   "N01b"
+  ],
+  "bnam1_03": [
+   "N03a",
+   "PNA2"
+  ],
+  "bnam1_05": [
+   "N05a",
+   "XON05at1"
+  ],
+  "bnam1_06": [
+   "N06a",
+   "XON06at1"
+  ],
+  "bnam1_07": [
+   "N07a"
+  ],
+  "bnam1_08": [
+   "N08a"
+  ],
+  "bnam1_15": [
+   "N15b",
+   "XON15bt2",
+   "PNA2"
+  ],
+  "bnam3_18": [
+   "O18a",
+   "XOO18at2"
+  ],
+  "bnam3_19": [
+   "O19a",
+   "O19b"
+  ],
+  "bhab1_01": [
+   "PHA1"
+  ],
+  "bhab1_02": [
+   "PHA2",
+   "H02b"
+  ],
+  "bhab1_03": [
+   "H03a",
+   "XOH02bt2"
+  ],
+  "bhab1_05": [
+   "PHA2",
+   "XOK02bt1"
+  ],
+  "bhab1_06": [
+   "H06a",
+   "XOH06at1"
+  ],
+  "bhab2_01": [
+   "PHAT",
+   "PHA1"
+  ],
+  "bhab2_02": [
+   "PHAT",
+   "PHA1"
+  ],
+  "bhab2_03": [
+   "PHA1",
+   "XOK02at1",
+   "PHAT"
+  ],
+  "bhab2_04": [
+   "I04a",
+   "I04b"
+  ],
+  "bhab2_14": [
+   "I14a",
+   "XOI14at2"
+  ],
+  "bhab2_20": [
+   "I20a",
+   "I20b"
+  ],
+  "bhab3_17": [
+   "L17a",
+   "L17b",
+   "XOL17at2"
+  ],
+  "bhab3_18": [
+   "PHAR"
+  ],
+  "bhab3_19": [
+   "L19a",
+   "PHAD"
+  ],
+  "bzep1_01": [
+   "PZE1",
+   "XOK32bt2",
+   "PZE2"
+  ],
+  "bzep1_14": [
+   "Y14a",
+   "Y14b"
+  ],
+  "bzep1_15": [
+   "Y15a",
+   "XOY14at1",
+   "XOY15at1"
+  ],
+  "bzep2_03": [
+   "Z03a",
+   "PZE1"
+  ],
+  "bzep3_14": [
+   "Z14a",
+   "Z14b"
+  ],
+  "bzep3_15": [
+   "Z15a",
+   "PZE1"
+  ],
+  "bzep3_16": [
+   "Z16a"
+  ],
+  "bzep3_17": [
+   "Z17a",
+   "Z17b"
+  ],
+  "boba1_01": [
+   "POB1",
+   "POB2",
+   "XOX03at2"
+  ],
+  "boba1_03": [
+   "X03a",
+   "X03b"
+  ],
+  "boba1_04": [
+   "X04a",
+   "X04a"
+  ],
+  "boba1_10": [
+   "X10a"
+  ],
+  "boba1_11": [
+   "X11a",
+   "XOX11at2"
+  ],
+  "boba1_12": [
+   "X12a",
+   "X12a"
+  ],
+  "boba1_15": [
+   "X15a",
+   "XOX15at1"
+  ],
+  "boba1_17": [
+   "X17a",
+   "XOX17at1"
+  ],
+  "boba1_21": [
+   "X21b",
+   "X21a"
+  ]
  },
  "cues": {
   "tension": [
-   "H05a",
-   "I01a"
+   "PHA2",
+   "H06a"
   ],
   "swell": [
    "Z14a",
    "Z17b"
   ],
-  "strike": null,
-  "resolve": "L18a"
+  "resolve": "PHAR"
  }
 }
