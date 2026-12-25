@@ -110,7 +110,7 @@ S('B18b', "Close view of {SLAVEG}, her face suddenly calm and clear, her eyes aw
   "Her shoulders sink and she breathes out; her eyes grow quiet." + E1 + SHUT + EYES + FROZEN, 'T')
 # ===== 16:19-24 seized, beaten, jailed
 S('C19a', "On {MARKET}: {OWNERS}, red with anger, drag {PAUL}, and {SILAS}, by their mantles toward the low stone platform; {TOWNSMEN}, crowd round. {NOWRITE}. Medium-wide view.",
-  "The two owners pull at the mantles; the two prisoners stand their ground. No one takes a step." + SHUT + FROZEN, 'T')
+  "The two owners hold the prisoners by the arm and pull a little; the two prisoners look down. No one takes a step." + SHUT + FROZEN, 'T')
 S('C20a', "On {MARKET}: {MAGIS}, sit on plain chairs on the low platform on the right; before them on the left {OWNERS}, point with stretched arms at {PAUL}, and {SILAS}, who stand between them. Exactly six men. {NOWRITE}. Medium-wide view.",
   "One of the owners speaks and points; the magistrates listen with cold faces." + THEIR + HOLD + FROZEN, 'T')
 S('C21a', "Close view of one of the owners, a sleek, clean-shaven man of about forty-five in a saffron-yellow tunic, accusing someone with a scornful face and one pointing finger. {ONE}. Behind him, out of focus, a crowd in the sun.",
