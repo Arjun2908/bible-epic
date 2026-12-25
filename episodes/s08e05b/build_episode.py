@@ -214,7 +214,7 @@ S('E33a', "In {WADI}: {SAMARITAN}, comes down the track on foot, leading {DONKEY
   "He stands still, holds the halter and looks to the right; the donkey stands beside him. Exactly one man and one donkey." + AIR + SKY)
 S('E33b', "Close view of the face of {SAMARITAN}, looking down, moved to the heart with compassion, his brow drawn together, his lips closed. {ONE}. {WADIBG}.",
   "He looks down with deep compassion and breathes in; his face stays dry and his lips stay closed. Exactly one man." + EYES)
-S('E34a', "In {WADI}: {SAMARITAN}, kneels on the ground beside {HURT}, holds up his head on one arm and winds a strip of clean white linen round his brow. {TWO}. Medium view.",
+S('E34a', "In {WADI}: {SAMARITAN}, kneels on the ground beside {HURT}, holds up his head on one arm and winds a strip of clean white linen round his brow. {TWO}. Medium-close view: both men are seen only from the waist up, no legs and no feet are in the picture.",
   "The kneeling man carefully holds the linen strip against the other's brow; the wounded man lies still with closed eyes. Exactly two men with two arms each.")
 S('E34b', "Close view: the brown hands of a man, coming from dull red woollen sleeves, one holding a small round clay flask, the other pressing a folded white linen cloth, damp with oil and wine, gently on the bruised forearm of another man; a second small clay flask stands on the stones. {HANDS}. Exactly two clay flasks. No blood.",
   "The hand presses the folded cloth gently on the forearm and stays there; the other hand holds the flask upright and still. Nothing is poured and nothing drips.")
@@ -223,7 +223,7 @@ S('E34c', "On the track in {WADI}: {HURT}, sits bent forward on {DONKEY}, a stri
 S('E34e', "At night in {INNROOM}: {SAMARITAN}, sits on the floor beside the bed, supports the head of {HURT}, who lies under a woollen blanket with a linen bandage round his brow, and holds a clay cup to his lips. {TWO}. Medium view.",
   "He holds the cup still at the other's lips and supports his head; the lying man breathes slowly. The small lamp flame stays small. Exactly two men and one cup.")
 S('E35a', "Morning in the yard of a plain stone inn: {SAMARITAN}, on the left, lays two small silver coins into the open hand of {KEEPER}, on the right. {TWO}. {GRAVE}. Medium view.",
-  "The innkeeper keeps his open hand still with the coins in it to the end; the man on the left draws his empty hand back. Exactly two men.")
+  "The hands stay where they are painted and hold still: one coin lies in the innkeeper's open palm, the other is just being laid beside it. The innkeeper nods once with closed lips. Exactly two men and exactly two coins from beginning to end.")
 S('E35b', "Close view: exactly two small, thin, worn silver coins lie on the broad, open palm of a man, coming from a brown sleeve. {HANDS}. Exactly one hand and exactly two coins, side by side. {NOWRITE}. Behind it only a rough stone wall in shadow.",
   "The open hand holds still; the two coins lie side by side in the palm and do not move. Exactly two coins from beginning to end.")
 S('E35c', "Before the gate of {INN}, in clear morning light: {SAMARITAN}, stands beside {DONKEY}, one hand on its neck, and says something earnest to {KEEPER}, who nods. {TWO}. Exactly one donkey. Medium-wide view.",
@@ -248,7 +248,7 @@ S('F40c', "In {MROOM}: {MARTHA}, stands flushed and upset on the left, both hand
   "The standing woman speaks a few upset words; the seated man looks up at her calmly with closed lips; the seated woman does not move. Exactly three people." + LIPS.replace('His', 'Her').replace('his', 'her') + MANT)
 S('F41a', "{JESUS}, sits on a cushion on the right and looks up with great kindness at {MARTHA}, who stands before him on the left and lets her hands sink. {TWO}. {MBG}. {TASSEL}. Medium view.",
   "He speaks a few gentle words; she stands still and listens with closed lips, her hands hanging at her sides. They do not touch. Exactly two people." + LIPS + MANT)
-S('F42b', "In {MROOM}, in the last warm light of day: {JESUS}, sits on a cushion on the right; {MARY_B}, sits at his feet and listens; and now {MARTHA}, too, has sat down on the mat beside her sister, her hands resting in her lap. {THREE}. {TASSEL}. {GRAVE}. Medium-wide view.",
+S('F42b', "Seen from the side in {MROOM}, in the last warm light of day: on the right {JESUS}, sits on a cushion, turned to the left, and speaks to the two women; on the left, turned to the right toward him and looking up at his face, sit side by side on the mat {MARY_B}, with her shawl over her hair, and beside her {MARTHA}, who has at last sat down, her hands resting in her lap. {THREE}. Both women are seen in profile. {TASSEL}. {GRAVE}. Medium-wide view.",
   "All three sit still; he speaks quietly and the two women listen with closed lips. Exactly three people." + LIPS + MANT, 'D')
 
 NOTES = {
