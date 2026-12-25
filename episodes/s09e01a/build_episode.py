@@ -3,6 +3,10 @@
 import sys; sys.path.insert(0, 'pipeline')
 from author import *
 import author, bsb
+author.ST = " Everything else in the picture is a still painting and stays exactly as it is painted, the sky too." + author.ST
+_S = author.S
+def S(i, prompt, motion, tag='T', dur=6, refs=None):      # a motion prompt that asks for no motion is a picture without a clip (saves its cost)
+    _S(i, prompt, '' if motion.startswith(('A still life: nothing moves', 'A still painting: nothing moves')) else motion, tag, dur, refs)
 ID = 's09e01a'; a = L('s08e01a'); b = L('s08e02b'); t3 = L('s08e03b'); r = L('s08e08c'); o = L('s05e04f')
 C = {**{k: r['characters'][k] for k in ['JESUS', 'PETER', 'ANDREW', 'JAMES_Z', 'JOHN_Z', 'THOMAS', 'PHILIP', 'MATTHEW']}, 'MARY_M': b['characters']['MARY_M'], 'DAVID_O': o['characters']['DAVID_O']}
 C['JAMES_B'] = {"name": "James the brother of the Lord", "ref": "refs/REF-JAMES-BROTHER.jpg", "voice": "bm_daniel",
