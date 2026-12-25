@@ -28,7 +28,7 @@
    "name": "Dinah",
    "ref": "refs/REF-DINAH.jpg",
    "voice": "",
-   "desc": "Dinah, a young woman of about eighteen, slender, with warm brown skin, a long oval face, soft hazel-brown eyes under straight dark brows, a straight nose and a small gentle mouth, her dark-brown hair in two long braids that hang in front of her shoulders, a head scarf of pale saffron-yellow linen lying loosely over the back of her head so that her whole face is seen, wearing a loose ankle-length long-sleeved dress of undyed cream wool, high at the neck, with a woven belt of olive green and brown, and simple leather sandals"
+   "desc": "Dinah, a mature adult woman of about thirty, tall and full-grown, with warm brown skin, a long oval face with strong cheekbones, a firm jaw and fine lines at the corners of her soft hazel-brown eyes, straight dark brows, a long straight nose and a serious mouth, her dark-brown hair pinned up in a knot under a head shawl of saffron-yellow linen that covers her hair and falls over her shoulders, wearing a loose ankle-length long-sleeved dress of undyed cream wool, high at the neck, with a woven belt of olive green and brown, and simple leather sandals"
   },
   "SHECHEM_S": {
    "name": "Shechem son of Hamor",
@@ -183,7 +183,7 @@
   "NIGHTTENT": "inside a tent of black goat-hair cloth at night, with wooden poles, woven rugs on the ground, a sleeping mat and one small clay oil lamp burning with a single flame; indoors: no animals, no sky",
   "NOTENTS": "No tents, no walls, no buildings anywhere",
   "BABY": "a newborn baby wrapped tightly in plain undyed cream wool swaddling cloth so that only the small face and the top of the head show",
-  "WOMENLAND": "daughters of the land: young Canaanite women with light olive-brown skin and long black hair under narrow woven headbands, in ankle-length long-sleeved wrapped dresses of wool dyed dull red, blue and ochre with fringed hems",
+  "WOMENLAND": "daughters of the land: mature adult Canaanite women of about thirty with strong, grown faces, light olive-brown skin and long black hair under narrow woven headbands, in ankle-length long-sleeved wrapped dresses of wool dyed dull red, blue and ochre with fringed hems",
   "SCAMP": "Jacob's camp near Shechem: several low, wide tents of black goat-hair cloth pitched on open spring grass among old olive trees in a green valley, with flocks and kneeling tan camels beside them",
   "SBG": "The background is only open spring grass, a few olive trees, green hills and sky: no tents, no walls, no buildings, no animals, no jars",
   "CBG": "The background is only grassy slopes, grey rock, olive and oak trees and sky: no tents, no walls, no buildings, no town, no flags",
@@ -219,7 +219,8 @@
   "ASHER": "Asher, a well-fed man of about twenty-one with deep brown skin, a round smiling face, short black hair and a thin black beard, in a knee-length tunic of undyed cream wool with a yellow belt",
   "JOSEPH_Y": "Joseph, a handsome, slender, beardless youth of about fifteen with warm brown skin, a heart-shaped face, large bright dark eyes and curly black hair, in a plain knee-length tunic of undyed cream wool",
   "MAMRE": "the oaks of Mamre: a grove of huge old oak trees with massive trunks and wide dark-green crowns on a grassy hillside in the hill country of Canaan, with a few low tents of black goat-hair cloth pitched in their shade",
-  "BIER": "a simple bier made of two long wooden poles with rope webbing between them, on which lies a still shape wrapped from head to foot in plain undyed cream linen with a plain dark-brown wool mantle laid lengthwise over it: no face, no hands and no skin are seen"
+  "BIER": "a simple bier made of two long wooden poles with rope webbing between them, on which lies a still shape wrapped from head to foot in plain undyed cream linen with a plain dark-brown wool mantle laid lengthwise over it: no face, no hands and no skin are seen",
+  "ADULT": "She is unmistakably a mature grown woman of thirty, as tall as the other adults, with a lined adult face and no braids"
  },
  "voices": {
   "J": "am_michael",
@@ -1311,7 +1312,7 @@
    "verses": "ref",
    "tag": "REF",
    "refs": [],
-   "prompt": "Character reference sheet of {DINAH}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands. {SHEETBG}."
+   "prompt": "Character reference sheet of {DINAH}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm expression, plain warm-grey background. One person only, shown twice. No tools, no weapons, empty hands. {SHEETBG}. {ADULT}."
   },
   {
    "id": "REF-SHECHEM",
@@ -1409,7 +1410,7 @@
    "refs": [
     "DINAH"
    ],
-   "prompt": "Bright morning in a green valley in the hill country of Canaan: {DINAH}, walks alone, light-footed and smiling, along a path through spring grass and wild flowers, away from {SCAMP}, which lie behind her. {ONE}. Medium wide view."
+   "prompt": "Bright morning in a green valley in the hill country of Canaan: {DINAH}, walks alone, calm and upright, along a path through spring grass and wild flowers, away from {SCAMP}, which lie behind her. {ONE}. Medium wide view. {ADULT}."
   },
   {
    "id": "A01b",
@@ -1419,7 +1420,7 @@
     "DINAH",
     "LEAH_M"
    ],
-   "prompt": "Morning in front of one {TENT}: {LEAH_M}, on the left, straightens the yellow scarf on the head of her daughter, {DINAH}, who stands on the right and smiles at her. {TWOWOMEN}. No animals. Medium close view."
+   "prompt": "Morning in front of one {TENT}: {LEAH_M}, on the left, straightens the yellow scarf on the head of her daughter, {DINAH}, who stands on the right and smiles at her. {TWOWOMEN}. No animals. Medium close view. {ADULT}."
   },
   {
    "id": "A01c",
@@ -1428,7 +1429,7 @@
    "refs": [
     "DINAH"
    ],
-   "prompt": "On a sunny open place by a stone well outside the wall of a small Canaanite town: {DINAH}, on the left, talks and laughs with three {WOMENLAND}, who stand round her on the right with clay water jars. Exactly four women in the picture, no men. Medium view."
+   "prompt": "On a sunny open place by a stone well outside the wall of a small Canaanite town: {DINAH}, on the left, talks and laughs with three {WOMENLAND}, who stand round her on the right with clay water jars. Exactly four women in the picture, no men. Medium view. {ADULT}."
   },
   {
    "id": "A02a",
@@ -1438,7 +1439,7 @@
     "SHECHEM_S",
     "DINAH"
    ],
-   "prompt": "In {STREET}: in the foreground on the left, seen from the side in shadow, {SHECHEM_S}, stands against a wall and watches; farther down the sunlit street on the right, small, {DINAH}, walks alone and does not notice him. {TWO}. Medium view."
+   "prompt": "In {STREET}: in the foreground on the left, seen from the side in shadow, {SHECHEM_S}, stands against a wall and watches; farther down the sunlit street on the right, small, {DINAH}, walks alone and does not notice him. {TWO}. Medium view. {ADULT}."
   },
   {
    "id": "A02b",
@@ -1462,7 +1463,7 @@
     "DINAH",
     "SHECHEM_S"
    ],
-   "prompt": "By day in {SHALL}: {DINAH}, sits on the low bench at the far left, wrapped in a striped blanket, turned away from him toward the wall, her face closed and full of grief; at the far right, several paces away from her, {SHECHEM_S}, kneels on the mat and speaks to her softly with one open hand held out. They do not touch. {TWO}. Medium view."
+   "prompt": "By day in {SHALL}: {DINAH}, sits on the low bench at the far left, wrapped in a striped blanket, turned away from him toward the wall, her face closed and full of grief; at the far right, several paces away from her, {SHECHEM_S}, kneels on the mat and speaks to her softly with one open hand held out. They do not touch. {TWO}. Medium view. {ADULT}."
   },
   {
    "id": "A03b",
@@ -1471,7 +1472,7 @@
    "refs": [
     "DINAH"
    ],
-   "prompt": "Close view, head and shoulders, of {DINAH}, indoors in dim light, looking up toward a small high window whose light falls on her face; her eyes are red with weeping, her face still. Behind her is only a plain whitewashed wall. {ONE}. {NOHALO}."
+   "prompt": "Close view, head and shoulders, of {DINAH}, indoors in dim light, looking up toward a small high window whose light falls on her face; her eyes are red with weeping, her face still. Behind her is only a plain whitewashed wall. {ONE}. {NOHALO}. {ADULT}."
   },
   {
    "id": "A04a",
@@ -1844,7 +1845,7 @@
     "SIMEON",
     "LEVI"
    ],
-   "prompt": "At sunrise before an open house door in {STREET}: {DINAH}, a striped blanket round her shoulders, comes out of the doorway into the light; {LEVI}, on the right, holds her gently by the hand, and {SIMEON}, on the left, stands guard beside her with {SWORD}, pointed at the ground. {THREEP}. {NOBODIES}. Medium view."
+   "prompt": "At sunrise before an open house door in {STREET}: {DINAH}, a striped blanket round her shoulders, comes out of the doorway into the light; {LEVI}, on the right, holds her gently by the hand, and {SIMEON}, on the left, stands guard beside her with {SWORD}, pointed at the ground. {THREEP}. {NOBODIES}. Medium view. {ADULT}."
   },
   {
    "id": "A26c",
@@ -1855,7 +1856,7 @@
     "SIMEON",
     "LEVI"
    ],
-   "prompt": "Early morning in a green valley, seen from behind: {DINAH}, a striped blanket round her shoulders, walks between her brothers {SIMEON}, on her left, and {LEVI}, on her right, away from us along a path through the grass toward far black tents. {THREEP}. {NOBODIES}. Wide view."
+   "prompt": "Early morning in a green valley, seen from behind: {DINAH}, a striped blanket round her shoulders, walks between her brothers {SIMEON}, on her left, and {LEVI}, on her right, away from us along a path through the grass toward far black tents. {THREEP}. {NOBODIES}. Wide view. {ADULT}."
   },
   {
    "id": "A27a",
@@ -1946,7 +1947,7 @@
     "DINAH",
     "LEAH_M"
    ],
-   "prompt": "{NIGHTTENT}: {DINAH}, sits on the rug with her head on the shoulder of her mother, {LEAH_M}, who holds her close with both arms. {TWOWOMEN}. {TENTBG}. Medium close view."
+   "prompt": "{NIGHTTENT}: {DINAH}, sits on the rug with her head on the shoulder of her mother, {LEAH_M}, who holds her close with both arms. {TWOWOMEN}. {TENTBG}. Medium close view. {ADULT}."
   },
   {
    "id": "B01a",
@@ -2430,25 +2431,25 @@
  ],
  "clips": [
   {
-   "id": "V-A01a",
+   "id": "V-A01ad",
    "from": "A01a",
    "duration": 6,
-   "prompt": "Animate this painting. She walks lightly forward along the path toward us, her braids swinging, looking ahead with a small smile. The tents behind stay exactly as they are painted. No smoke and no mist rises anywhere. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. She walks lightly forward along the path toward us, looking ahead with a small smile. The tents behind stay exactly as they are painted. No smoke and no mist rises anywhere. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A01b",
+   "id": "V-A01bd",
    "from": "A01b",
    "duration": 6,
-   "prompt": "Animate this painting. The older woman smooths the yellow scarf on her daughter's head and lets her hands rest on her shoulders; the young woman smiles at her. The scarf stays on her head. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The older woman smooths the yellow scarf on her daughter's head and lets her hands rest on her shoulders; the daughter smiles at her. The scarf stays on her head. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A01c",
+   "id": "V-A01cd",
    "from": "A01c",
    "duration": 6,
-   "prompt": "Animate this painting. The four young women talk together; one of them touches the sleeve of the woman in cream and they smile. They stay where they stand. Exactly four women from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The four women talk together; one of them touches the sleeve of the woman in cream and they smile. They stay where they stand. Exactly four women from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A02a",
+   "id": "V-A02ad",
    "from": "A02a",
    "duration": 6,
    "prompt": "Animate this painting. He stands still and slowly turns his head to follow her with his eyes; far down the street she takes a few slow steps, stays small and does not look round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
@@ -2466,13 +2467,13 @@
    "prompt": "Animate this painting. Everything is still. Only one fold of the yellow scarf on the ground stirs very slightly. No dust, no smoke and no mist rises anywhere, the door stays shut and no one comes. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A03a",
+   "id": "V-A03ad",
    "from": "A03a",
    "duration": 6,
    "prompt": "Animate this painting. He speaks softly, his open hand held out; she does not look at him and draws the blanket closer round her shoulders. He stays where he is and does not come nearer. They never touch. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A03b",
+   "id": "V-A03bd",
    "from": "A03b",
    "duration": 6,
    "prompt": "Animate this painting. She looks up toward the light and breathes slowly, then lowers her eyes. Her face stays dry: no tears run. The light does not change. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
@@ -2724,13 +2725,13 @@
    "prompt": "Animate this painting. The two men shrink back against the wall with open empty hands, staring in terror. The dark shadow on the wall between them does not strike and stays a flat shadow. No blood is seen, and the man who casts the shadow never comes into the picture. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A26b",
+   "id": "V-A26bd",
    "from": "A26b",
    "duration": 6,
    "prompt": "Animate this painting. The tall brother leads his sister gently out of the doorway by the hand; she looks at the ground. The stocky brother keeps his sword pointed at the ground. Exactly three people from beginning to end. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A26cr",
+   "id": "V-A26cd",
    "from": "A26c",
    "duration": 6,
    "prompt": "Animate this painting. The three walk slowly on away from us along the path, close together; she turns her face forward again. They stay about the same size. No dust, no smoke and no mist rises from the ground. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
@@ -2796,10 +2797,10 @@
    "prompt": "Animate this painting. The stocky brother speaks a few words very quietly through nearly closed lips: he does not shout, his mouth never opens wide and no teeth show. The tall one stares straight ahead with his jaw set and his lips shut. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
-   "id": "V-A31b",
+   "id": "V-A31bd",
    "from": "A31b",
    "duration": 6,
-   "prompt": "Animate this painting. The mother holds her daughter close and strokes her hair; the daughter's eyes close. Her face stays dry: no tears run. The lamp flickers. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The mother holds her daughter close and strokes her shoulder; the daughter's eyes close. Her face stays dry: no tears run. The lamp flickers. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B01ar",
@@ -3140,7 +3141,6 @@
  ],
  "shots": [],
  "selects": {
-  "REF-DINAH": 3,
   "REF-SHECHEM": 3,
   "REF-HAMOR": 1,
   "REF-LEVI": 2,
@@ -3193,12 +3193,6 @@
   "B28a": 3,
   "B29a": 1,
   "REF-SIMEON": 1,
-  "A01a": 1,
-  "A01b": 1,
-  "A01c": 1,
-  "A02a": 1,
-  "A03a": 1,
-  "A03b": 1,
   "A04a": 1,
   "A05a": 2,
   "A05b": 1,
@@ -3219,7 +3213,6 @@
   "A26a": 1,
   "A27a": 2,
   "A30b": 3,
-  "A31b": 1,
   "B01a": 2,
   "B02a": 2,
   "B03a": 1,
@@ -3260,8 +3253,6 @@
   "A17a": 2,
   "A25b": 1,
   "A25c": 3,
-  "A26b": 2,
-  "A26c": 3,
   "A30a": 2,
   "A31a": 2,
   "B23a": 2,
@@ -3280,7 +3271,7 @@
  "notes": [
   "Text: Genesis 34:1-31 and 35:1-29 in full, no verses skipped or abridged (60 verses, one beat per verse, 1255 words). The beats are cut from the BSB text by program (narrator outside double quotation marks, the named speaker inside) and the build checks that every word of every verse is spoken. Speakers: N narrator; SH Shechem; HA Hamor (34:20-23 names Hamor and Shechem together: one voice, Hamor's); SO Jacob's sons (34:14-17 and 34:31, one voice); J Jacob; G God (the voice used since Genesis 1); MW the midwife. The local BSB snapshot was read verse by verse; no slips found.",
   "Still tags: T = from the text, I = inferred, D = dramatized, REF = character reference sheet (not used in the film, no clip). Still 'verses' are chapter:verse. Still ids: A = chapter 34, B = chapter 35, then the verse number and a letter; clips are V-<still id>.",
-  "Genesis 34:2. The assault is never shown: a man watching (A02a), a hand gripping a sleeved wrist (A02b), then a closed door and her fallen scarf (A02c). Dinah is painted as a grown young woman of about eighteen and is always fully clothed; the text gives no age. 34:3 'spoke to her tenderly' is shown as the text says it, at a distance, with Dinah turned away (her reaction is I: the text does not give it). 34:26 is the first mention that she was in Shechem's house, so A03a is set there.",
+  "Genesis 34:2. The assault is never shown: a man watching (A02a), a hand gripping a sleeved wrist (A02b), then a closed door and her fallen scarf (A02c). Dinah is painted as an unmistakably mature adult woman of about thirty (rule from s02e02a) and is always fully clothed; the text gives no age. 34:3 'spoke to her tenderly' is shown as the text says it, at a distance, with Dinah turned away (her reaction is I: the text does not give it). 34:26 is the first mention that she was in Shechem's house, so A03a is set there.",
   "Genesis 34:15, 24. Circumcision is not shown: flint knives on linen (I, from Exodus 4:25 and Joshua 5:2), a line of clothed men before a curtained door.",
   "Genesis 34:25-29. No killing, no bodies and no blood are shown: two swords, an open gate, two shadows on a wall, Hamor and Shechem starting up in terror, then an empty street. Only Simeon and Levi carry swords. The plunder and the taking of the women and children are shown because the text states them; no one is bound or struck. The film does not judge the brothers beyond Jacob's own words in 34:30 and their answer in 34:31.",
   "Life stages. Dinah was a little girl in Genesis 33 (block GIRL) and is grown here, so some years have passed at Shechem (I; the text does not say how many). New sheets for this stage, reused by later units with this text word for word: REF-JACOB-GREY (JACOB_G, looks about sixty; fits Genesis 35-37), REF-RACHEL-MID, REF-LEAH-MID, REF-BILHAH-MID, REF-ZILPAH-MID, REF-ESAU-GREY (for Isaac's burial only; Genesis 36 may use it or ESAU_M), REF-DINAH, REF-SIMEON, REF-LEVI, REF-REUBEN (all three about twenty-four), REF-SHECHEM and REF-HAMOR (this chapter only). The other sons are description blocks: JUDAH, ISSACHAR, ZEBULUN, DAN, NAPHTALI, GAD, ASHER, JOSEPH_Y. Genesis 37 onward should make sheets from these texts.",
