@@ -1,0 +1,1868 @@
+{
+ "id": "s07e03f",
+ "title": "Esther Becomes Queen, Haman's Decree",
+ "passage": "Esther 1-3",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. Susa in the Persian Empire in the days of King Xerxes, almost two thousand five hundred years ago: where people are described they are fully dressed in long garments of wool, linen or silk; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "XERXES": {
+   "name": "King Xerxes",
+   "ref": "refs/REF-XERXES.jpg",
+   "voice": "bm_fable",
+   "desc": "Xerxes king of Persia, a tall, handsome, heavy-shouldered man of about thirty-eight with light-brown skin, a long, proud face with a high-bridged, curved nose, large, heavy-lidded dark eyes and thick arched brows, black hair in rows of tight curls to his neck and a long, square-cut black beard in rows of tight curls, wearing a tall, plain, cylindrical golden crown, an ankle-length robe of deep purple wool with very wide, pleated sleeves and a broad golden-yellow border, a golden belt and soft saffron-yellow shoes"
+  },
+  "VASHTI": {
+   "name": "Queen Vashti",
+   "ref": "refs/REF-VASHTI.jpg",
+   "voice": "",
+   "desc": "Queen Vashti, a stately, beautiful Persian woman of about thirty-five with light-brown skin, a long, noble face with a straight nose, a strong chin and calm, proud, dark-green eyes, black hair in many thin plaits under a long, sheer white veil, wearing a high, narrow golden crown with small points, and a high-necked, long-sleeved, floor-length robe of emerald-green silk with a golden belt"
+  },
+  "ESTHER": {
+   "name": "Esther",
+   "ref": "refs/REF-ESTHER.jpg",
+   "voice": "af_heart",
+   "desc": "Esther, a grown Jewish woman of about twenty-three, graceful and upright, with warm olive skin, a softly rounded, heart-shaped, unmistakably adult face, a small straight nose, large, clear, dark-brown eyes with a thoughtful, steady look and long, wavy, dark-brown hair, wearing a high-necked, long-sleeved, ankle-length dress of plain soft-blue wool with a white woven belt and a cream linen head scarf lying loosely over her hair"
+  },
+  "ESTHER_Q": {
+   "name": "Queen Esther",
+   "ref": "refs/REF-ESTHER-QUEEN.jpg",
+   "voice": "af_heart",
+   "desc": "Queen Esther, a grown Jewish woman of about twenty-four, graceful and upright, with warm olive skin, a softly rounded, heart-shaped, unmistakably adult face, a small straight nose, large, clear, dark-brown eyes with a thoughtful, steady look and long, wavy, dark-brown hair, wearing a narrow golden crown with small, round pearls over a long white veil, and a high-necked, long-sleeved, floor-length robe of deep blue silk with a silver-embroidered border and a wide silver belt"
+  },
+  "MORDECAI": {
+   "name": "Mordecai",
+   "ref": "refs/REF-MORDECAI.jpg",
+   "voice": "am_michael",
+   "desc": "Mordecai, a Jewish man of about fifty-five, lean, straight-backed and dignified, with warm olive-brown skin, a narrow, intelligent face with a high, lined forehead, a long, straight nose and kind, watchful brown eyes, short, wavy grey hair under a small, plain, wound cream head cloth and a full, neat, grey beard, wearing an ankle-length robe of plain brown wool with a dark-blue woven sash, a grey wool mantle with tassels at its corners and leather sandals"
+  },
+  "HAMAN": {
+   "name": "Haman the Agagite",
+   "ref": "refs/REF-HAMAN.jpg",
+   "voice": "am_echo -2",
+   "desc": "Haman the Agagite, a vain, richly dressed man of about forty-eight, of middle height and well-fed, with sallow light-brown skin, a broad, smooth face with a short, thick nose, small, cold, light-brown eyes set close together under thin plucked brows, a thin mouth, oiled black hair to his collar and a short, pointed, perfumed black beard, wearing a round, stiff, dark-red felt cap, an ankle-length robe of crimson silk with a pattern of plain golden dots, a heavy golden chain and a black, fur-edged mantle"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "NOPEOPLE": "No people anywhere",
+  "NOWRITE": "No writing, no hieroglyphs, no signs and no pictures on anything",
+  "NOBLOOD": "No blood and no wounds",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "NOSMILE": "Nobody smiles",
+  "GRAVE": "Every face is grave, the lips closed; nobody smiles",
+  "PPAL": "a vast hall in the Persian royal palace of Susa with tall, very slender, fluted, pale stone columns that carry a flat ceiling of dark cedar beams, walls of plain glazed bricks in blue and ochre, and a floor of polished red stone; no arches, no domes, no figures on the walls",
+  "PBG": "Behind there is only a plain wall of glazed blue and ochre bricks, out of focus",
+  "SUSA": "Susa, a great Persian city of flat-roofed mud-brick houses at a river in a wide plain, above it on a high, straight terrace the long, flat-roofed royal palace with tall, slender columns; no domes, no arches, no towers",
+  "KGATE": "the king's gate in Susa: a high, broad, square gate building of glazed ochre and blue brick with a flat lintel of cedar wood and a paved square before it; no arch, no statues",
+  "GUARDP": "Persian guards, bearded men in ankle-length, pleated robes of yellow and brown with plain round felt caps, each with one tall, upright spear",
+  "NOBLESP": "Persian and Median nobles, bearded men between thirty and sixty with curled black or grey hair and round felt caps, in long, pleated robes of blue, ochre, white, green and dark red",
+  "EUN": "palace officials, clean-shaven men of about forty with short black hair and plain white caps, in long, straight, pale-yellow robes with brown sashes",
+  "WOMENP": "Persian noblewomen between twenty-five and sixty in high-necked, long-sleeved, floor-length robes of many colours with light veils over their hair",
+  "HAREMC": "a quiet inner courtyard of the palace with a rectangular pool, pomegranate trees and plain, straight wooden pillars round it, in warm light; no arches",
+  "HEGAI": "a clean-shaven, friendly, grey-haired palace official of about sixty with a round face, in a long pale-yellow robe with a brown sash and a plain white cap",
+  "YOUNGW": "grown women in their twenties from many provinces, light and dark-skinned, in high-necked, long-sleeved, ankle-length dresses of many colours with veils over their hair",
+  "COURIER": "a Persian royal courier, a lean, short-bearded man in a knee-length brown riding coat, loose trousers and a soft felt cap, a leather bag at his side",
+  "JEWS": "Jewish families in the Persian empire, men with beards and head cloths, women with head scarves and children, in plain wool clothes of brown, cream, grey and blue"
+ },
+ "voices": {
+  "X": "bm_fable",
+  "ME": "bm_lewis",
+  "AT": "am_liam",
+  "KS": "am_eric",
+  "HA": "am_echo -2"
+ },
+ "beats": [
+  {
+   "id": "best1_01",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "This is what happened in the days of Xerxes, who reigned over 127 provinces from India to Cush."
+    }
+   ]
+  },
+  {
+   "id": "best1_02",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In those days King Xerxes sat on his royal throne in the citadel of Susa."
+    }
+   ]
+  },
+  {
+   "id": "best1_03",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the third year of his reign, Xerxes held a feast for all his officials and servants. The military leaders of Persia and Media were there, along with the nobles and princes of the provinces."
+    }
+   ]
+  },
+  {
+   "id": "best1_05",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At the end of this time, in the garden court of the royal palace, the king held a seven-day feast for all the people in the citadel of Susa, from the least to the greatest."
+    }
+   ]
+  },
+  {
+   "id": "best1_06",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Hangings of white and blue linen were fastened with cords of fine white and purple material to silver rings on the marble pillars. Gold and silver couches were arranged on a mosaic pavement of porphyry, marble, mother-of-pearl, and other costly stones."
+    }
+   ]
+  },
+  {
+   "id": "best1_07",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Beverages were served in an array of goblets of gold, each with a different design, and the royal wine flowed freely, according to the king’s bounty."
+    }
+   ]
+  },
+  {
+   "id": "best1_09",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Queen Vashti also gave a banquet for the women in the royal palace of King Xerxes."
+    }
+   ]
+  },
+  {
+   "id": "best1_10",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the seventh day, when the king’s heart was merry with wine, he ordered the seven eunuchs who served him—Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carkas—"
+    }
+   ]
+  },
+  {
+   "id": "best1_11",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "to bring Queen Vashti before him, wearing her royal crown, to display her beauty to the people and officials. For she was beautiful to behold."
+    }
+   ]
+  },
+  {
+   "id": "best1_12",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Queen Vashti, however, refused to come at the king’s command brought by his eunuchs. And the king became furious, and his anger burned within him."
+    }
+   ]
+  },
+  {
+   "id": "best1_13",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king consulted the wise men who knew the times, for it was customary for him to confer with the experts in law and justice."
+    }
+   ]
+  },
+  {
+   "id": "best1_15",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "X",
+     "text": "According to law,"
+    },
+    {
+     "sp": "N",
+     "text": "he asked,"
+    },
+    {
+     "sp": "X",
+     "text": "what should be done with Queen Vashti, since she refused to obey the command of King Xerxes delivered by the eunuchs?"
+    }
+   ]
+  },
+  {
+   "id": "best1_16",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And in the presence of the king and his princes, Memucan replied,"
+    },
+    {
+     "sp": "ME",
+     "text": "Queen Vashti has wronged not only the king, but all the princes and the peoples in all the provinces of King Xerxes."
+    }
+   ]
+  },
+  {
+   "id": "best1_19",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "ME",
+     "text": "So if it pleases the king, let him issue a royal decree, and let it be recorded in the laws of Persia and Media so that it cannot be repealed, that Vashti shall never again enter the presence of King Xerxes, and that her royal position shall be given to a woman better than she."
+    }
+   ]
+  },
+  {
+   "id": "best1_21",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The king and his princes were pleased with this counsel; so the king did as Memucan had advised."
+    }
+   ]
+  },
+  {
+   "id": "best1_22",
+   "ref": {
+    "book": "EST",
+    "ch": 1,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "He sent letters to all the provinces of the kingdom, to each province in its own script and to each people in their own language, proclaiming that every man should be master of his own household."
+    }
+   ]
+  },
+  {
+   "id": "best2_01",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Some time later, when the anger of King Xerxes had subsided, he remembered Vashti and what she had done, and what had been decreed against her."
+    }
+   ]
+  },
+  {
+   "id": "best2_02",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king’s attendants proposed,"
+    },
+    {
+     "sp": "AT",
+     "text": "Let a search be made for beautiful young virgins for the king,"
+    }
+   ]
+  },
+  {
+   "id": "best2_04",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "AT",
+     "text": "Then let the young woman who pleases the king become queen in place of Vashti."
+    },
+    {
+     "sp": "N",
+     "text": "This suggestion pleased the king, and he acted accordingly."
+    }
+   ]
+  },
+  {
+   "id": "best2_05",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now there was at the citadel of Susa a Jewish man from the tribe of Benjamin named Mordecai son of Jair, the son of Shimei, the son of Kish."
+    }
+   ]
+  },
+  {
+   "id": "best2_07",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And Mordecai had brought up Hadassah (that is, Esther), the daughter of his uncle, because she did not have a father or mother. The young woman was lovely in form and appearance, and when her father and mother had died, Mordecai had taken her in as his own daughter."
+    }
+   ]
+  },
+  {
+   "id": "best2_08",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the king’s command and edict had been proclaimed, many young women gathered at the citadel of Susa under the care of Hegai. Esther was also taken to the palace and placed under the care of Hegai, the custodian of the women."
+    }
+   ]
+  },
+  {
+   "id": "best2_09",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the young woman pleased him and obtained his favor, so he quickly provided her with beauty treatments and the special diet. He assigned to her seven select maidservants from the palace and transferred her with them to the best place in the harem."
+    }
+   ]
+  },
+  {
+   "id": "best2_10",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Esther did not reveal her people or her lineage, because Mordecai had instructed her not to do so."
+    }
+   ]
+  },
+  {
+   "id": "best2_11",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And every day Mordecai would walk back and forth in front of the court of the harem to learn about Esther’s welfare and what was happening to her."
+    }
+   ]
+  },
+  {
+   "id": "best2_15",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Esther was the daughter of Abihail, the uncle from whom Mordecai had adopted her as his own daughter. And when it was her turn to go to the king, she did not ask for anything except what Hegai, the king’s trusted official in charge of the harem, had advised. And Esther found favor in the eyes of everyone who saw her."
+    }
+   ]
+  },
+  {
+   "id": "best2_16",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "She was taken to King Xerxes in the royal palace in the tenth month, the month of Tebeth, in the seventh year of his reign."
+    }
+   ]
+  },
+  {
+   "id": "best2_17",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the king loved Esther more than all the other women, and she found grace and favor in his sight more than all of the other virgins. So he placed the royal crown upon her head and made her queen in place of Vashti."
+    }
+   ]
+  },
+  {
+   "id": "best2_18",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the king held a great banquet, Esther’s banquet, for all his officials and servants. He proclaimed a tax holiday in the provinces and gave gifts worthy of the king’s bounty."
+    }
+   ]
+  },
+  {
+   "id": "best2_21",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In those days, while Mordecai was sitting at the king’s gate, Bigthan and Teresh, two of the king’s eunuchs who guarded the entrance, grew angry and conspired to assassinate King Xerxes."
+    }
+   ]
+  },
+  {
+   "id": "best2_22",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Mordecai learned of the plot, he reported it to Queen Esther, and she informed the king on Mordecai’s behalf."
+    }
+   ]
+  },
+  {
+   "id": "best2_23",
+   "ref": {
+    "book": "EST",
+    "ch": 2,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After the report had been investigated and verified, both officials were hanged on the gallows. And all this was recorded in the Book of the Chronicles in the presence of the king."
+    }
+   ]
+  },
+  {
+   "id": "best3_01",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After these events, King Xerxes honored Haman son of Hammedatha, the Agagite, elevating him to a position above all the princes who were with him."
+    }
+   ]
+  },
+  {
+   "id": "best3_02",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "All the royal servants at the king’s gate bowed down and paid homage to Haman, because the king had commanded that this be done for him. But Mordecai would not bow down or pay homage."
+    }
+   ]
+  },
+  {
+   "id": "best3_03",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the royal servants at the king’s gate asked Mordecai,"
+    },
+    {
+     "sp": "KS",
+     "text": "Why do you disobey the command of the king?"
+    }
+   ]
+  },
+  {
+   "id": "best3_04",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Day after day they warned him, but he would not comply. So they reported it to Haman to see whether Mordecai’s behavior would be tolerated, since he had told them he was a Jew."
+    }
+   ]
+  },
+  {
+   "id": "best3_05",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Haman saw that Mordecai would not bow down or pay him homage, he was filled with rage."
+    }
+   ]
+  },
+  {
+   "id": "best3_06",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when he learned the identity of Mordecai’s people, he scorned the notion of laying hands on Mordecai alone. Instead, he sought to destroy all of Mordecai’s people, the Jews, throughout the kingdom of Xerxes."
+    }
+   ]
+  },
+  {
+   "id": "best3_07",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In the twelfth year of King Xerxes, in the first month, the month of Nisan, the Pur (that is, the lot) was cast before Haman to determine a day and month. And the lot fell on the twelfth month, the month of Adar."
+    }
+   ]
+  },
+  {
+   "id": "best3_08",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Haman informed King Xerxes,"
+    },
+    {
+     "sp": "HA",
+     "text": "There is a certain people scattered and dispersed among the peoples of every province of your kingdom. Their laws are different from everyone else’s, and they do not obey the king’s laws. So it is not in the king’s best interest to tolerate them."
+    }
+   ]
+  },
+  {
+   "id": "best3_09",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "HA",
+     "text": "If it pleases the king, let a decree be issued to destroy them, and I will deposit ten thousand talents of silver into the royal treasury to pay those who carry it out."
+    }
+   ]
+  },
+  {
+   "id": "best3_10",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the king removed the signet ring from his finger and gave it to Haman son of Hammedatha, the Agagite, the enemy of the Jews."
+    }
+   ]
+  },
+  {
+   "id": "best3_11",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "X",
+     "text": "Keep your money,"
+    },
+    {
+     "sp": "N",
+     "text": "said the king to Haman."
+    },
+    {
+     "sp": "X",
+     "text": "These people are given to you to do with them as you please."
+    }
+   ]
+  },
+  {
+   "id": "best3_12",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "On the thirteenth day of the first month, the royal scribes were summoned and the order was written exactly as Haman commanded the royal satraps, the governors of each province, and the officials of each people, in the script of each province and the language of every people. It was written in the name of King Xerxes and sealed with the royal signet ring."
+    }
+   ]
+  },
+  {
+   "id": "best3_13",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And the letters were sent by couriers to each of the royal provinces with the order to destroy, kill, and annihilate all the Jews—young and old, women and children—and to plunder their possessions on a single day, the thirteenth day of Adar, the twelfth month."
+    }
+   ]
+  },
+  {
+   "id": "best3_15",
+   "ref": {
+    "book": "EST",
+    "ch": 3,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The couriers left, spurred on by the king’s command, and the edict was issued in the citadel of Susa. Then the king and Haman sat down to drink, but the city of Susa was in confusion."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-XERXES",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {XERXES}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-VASHTI",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {VASHTI}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-ESTHER",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {ESTHER}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-MORDECAI",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {MORDECAI}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-HAMAN",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {HAMAN}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-ESTHER-QUEEN",
+   "tag": "REF",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "Character reference sheet of the same woman in new clothes, {ESTHER_Q}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same blue robe, veil and crown both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Morning light over {SUSA}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A02a",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "{XERXES}, sits on a high golden throne in {PPAL}, a long golden staff in his right hand; on each side of the throne stand two {GUARDP}. Exactly five people. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {PPAL}: {NOBLESP}, about thirty of them, sit at long, low tables with silver dishes, bread, fruit and golden cups. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A03b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of three {NOBLESP}, an old man with a grey beard, a stern man of fifty and a dark-skinned prince of forty, side by side at a rich table. {THREE}. {PBG}."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a wide palace garden between cypress trees and long, straight water basins hundreds of people of every rank, rich and poor, sit together on rugs and cushions and feast. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "A05b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "At a low garden table a poor old potter in a patched tunic and a rich merchant in a green robe sit side by side and share a dish of figs. {TWO}. Cypress trees behind. Medium view."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a garden court hangings of white and violet-blue linen are fastened with white and purple cords to silver rings on slender marble pillars. {NOPEOPLE}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "A06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: golden and silver couches with cushions stand on a gleaming floor laid in patterns of red porphyry, white marble and shimmering mother-of-pearl. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: exactly five golden goblets, each of a quite different shape, stand on a table, and a servant's hand pours dark-red wine into one of them from a silver jug. {HANDS}: exactly one hand. {NOWRITE}."
+  },
+  {
+   "id": "A09a",
+   "tag": "T",
+   "refs": [
+    "VASHTI"
+   ],
+   "prompt": "In a bright, separate hall of the palace {VASHTI}, sits at the head of a low table with fruit and flowers, and round it sit about ten {WOMENP}. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "{XERXES}, flushed with wine, a golden goblet in his hand, leans back on his golden couch and gives an order with a sweeping gesture to {EUN}, seven of them, who stand before him in one row. {PBG}. Medium-wide view."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a high, narrow golden crown with small points lies on a dark cushion that two hands carry. {HANDS}: exactly two hands. {PBG}."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [
+    "VASHTI"
+   ],
+   "prompt": "{VASHTI}, stands upright among her women, lifts one hand calmly in refusal and looks at a palace official, who bows before her on the left. {PBG}. Medium view."
+  },
+  {
+   "id": "A12b",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "Close view of {XERXES}, his face dark with rage, his fist clenched on the arm of the couch. {ONE}. {PBG}."
+  },
+  {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "In {PPAL}: {XERXES}, sits on his throne on the left, and before him stand seven {NOBLESP}, old and thoughtful, side by side in one row. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "Medium view of {XERXES}, on his throne, asking angrily, one hand held out. {ONE}. {PBG}."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A tall, grey-bearded Persian prince in a dark-blue pleated robe and a round felt cap has stepped forward and speaks to the king with lifted finger; behind him stand three other nobles. {FOUR}. {PBG}. Medium view."
+  },
+  {
+   "id": "A16b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of the tall, grey-bearded Persian prince in a dark-blue pleated robe and a round felt cap, speaking coolly and gravely. {ONE}. {PBG}."
+  },
+  {
+   "id": "A19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: the hand of a scribe holds a reed pen above a blank roll of fine leather on a board. {HANDS}: exactly one hand. {NOWRITE}: the leather is quite blank."
+  },
+  {
+   "id": "A19b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "An empty high-backed golden seat beside the king's throne, a long white veil lying across it. {NOPEOPLE}. {PBG}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "A21a",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "{XERXES}, on his throne, nods and holds his hand out in agreement to the tall, grey-bearded Persian prince in a dark-blue robe, who bows. {TWO}. {PBG}. Medium view."
+  },
+  {
+   "id": "A22a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At dawn five riders, {COURIER}, and four others dressed like him, gallop out of {KGATE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "A22b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a village square a herald in a Persian robe calls out from a stone block to a crowd of men and women of many peoples; the women look at one another in silence. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "B01a",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "{XERXES}, stands alone at evening between two slender columns of a palace terrace and looks out over the plain, thoughtful. {ONE}. Medium view."
+  },
+  {
+   "id": "B02a",
+   "tag": "T",
+   "refs": [
+    "XERXES"
+   ],
+   "prompt": "{XERXES}, sits in a chair, his chin on his hand, and before him stand two young, short-bearded attendants in plain white robes, who speak to him. {THREE}. {PBG}. Medium view."
+  },
+  {
+   "id": "B04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a high, plain golden crown lies alone on a purple cloth in a beam of light. {NOPEOPLE}. {PBG}."
+  },
+  {
+   "id": "B05a",
+   "tag": "T",
+   "refs": [
+    "MORDECAI"
+   ],
+   "prompt": "{MORDECAI}, walks alone through a busy street of Susa between mud-brick houses in morning light, his mantle drawn round him. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "B05b",
+   "tag": "T",
+   "refs": [
+    "MORDECAI"
+   ],
+   "prompt": "Close view of {MORDECAI}, with kind, watchful eyes. {ONE}. A plain mud-brick wall behind, out of focus."
+  },
+  {
+   "id": "B07a",
+   "tag": "T",
+   "refs": [
+    "MORDECAI",
+    "ESTHER"
+   ],
+   "prompt": "In a plain, clean room {MORDECAI}, sits at a low table with bread and lamplight, and {ESTHER}, sits across from him and listens to him with affection. {TWO}. A plain mud-brick wall behind. Medium view."
+  },
+  {
+   "id": "B07b",
+   "tag": "T",
+   "refs": [
+    "MORDECAI"
+   ],
+   "prompt": "Remembered in soft, hazy light: {MORDECAI}, but younger, with dark hair and beard, holds the hand of a small, sad orphan girl of about six in a grey dress at the door of his house. {TWO}. Medium view."
+  },
+  {
+   "id": "B07c",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "Close view of {ESTHER}, looking to the left with a thoughtful, steady look. {ONE}. {NOHALO}. A plain ochre wall behind, out of focus."
+  },
+  {
+   "id": "B08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A long line of {YOUNGW}, with bundles in their arms walks up the broad steps to {KGATE}; two {EUN}, stand at the top. {GRAVE}. Wide view."
+  },
+  {
+   "id": "B08b",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "{ESTHER}, with a small bundle in her arms, turns round once more at the palace gate and looks back; behind her the high, dark doorway. {ONE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "B09a",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "In {HAREMC}: {HEGAI}, shows {ESTHER}, with an open hand the way to a bright room; seven maidservants in plain cream dresses stand behind in one row. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "B09b",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "In a bright, plain room with cushions {ESTHER}, sits before a dish of fruit and bread, and a maidservant in a plain cream dress sets a small alabaster jar down beside her. {TWO}. {PBG}. Medium view."
+  },
+  {
+   "id": "B10a",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "Close view of {ESTHER}, one finger laid on her closed lips, thoughtful, alone in the shade of a pomegranate tree. {ONE}. {NOHALO}."
+  },
+  {
+   "id": "B11a",
+   "tag": "T",
+   "refs": [
+    "MORDECAI"
+   ],
+   "prompt": "Outside a high palace wall with a closed cedar door {MORDECAI}, walks back and forth alone, his hands behind his back, his face full of care. {ONE}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B15a",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "{ESTHER}, stands in a simple white, long-sleeved, high-necked robe without any jewellery; on the right {HEGAI}, holds out a tray of golden jewellery, which she declines with a small, friendly gesture. {TWO}. {PBG}. Medium view."
+  },
+  {
+   "id": "B15b",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "Close view of {ESTHER}, in a simple white, high-necked robe, calm and friendly, without any jewellery. {ONE}. {PBG}. {NOHALO}."
+  },
+  {
+   "id": "B15c",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "In {HAREMC}: maidservants in plain cream dresses and two {EUN}, turn their heads with friendly faces to {ESTHER}, who walks past them in a simple white, high-necked, long-sleeved robe. Exactly six people. Medium-wide view."
+  },
+  {
+   "id": "B16a",
+   "tag": "T",
+   "refs": [
+    "ESTHER"
+   ],
+   "prompt": "Seen from behind, {ESTHER}, small, in a white robe and a long white veil, walks between two rows of tall columns through {PPAL}, toward a distant golden throne. {ONE}. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "B17a",
+   "tag": "T",
+   "refs": [
+    "XERXES",
+    "ESTHER_Q"
+   ],
+   "prompt": "In {PPAL}: {XERXES}, on the right, sets a narrow golden crown with pearls on the head of {ESTHER_Q}, who stands before him on the left with lowered eyes. {TWO}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B17b",
+   "tag": "T",
+   "refs": [
+    "ESTHER_Q"
+   ],
+   "prompt": "Close view of {ESTHER_Q}, looking ahead with a grave, clear look. {ONE}. {PBG}. {NOHALO}."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [
+    "XERXES",
+    "ESTHER_Q"
+   ],
+   "prompt": "At a festive table in {PPAL}, sit {XERXES}, and {ESTHER_Q}, side by side in the middle, and on both sides of them many {NOBLESP}, lift their golden cups to her. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "B18b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a square in a small town a Persian official in a yellow robe hands out gifts of bread and cloth to cheerful poor people. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "B21a",
+   "tag": "T",
+   "refs": [
+    "MORDECAI"
+   ],
+   "prompt": "In the shadow of {KGATE}, two {EUN}, stand close together and whisper, one with a hand on the hilt of a dagger in his sash; some way off {MORDECAI}, sits on a stone bench and listens. {THREE}. Evening. Medium-wide view."
+  },
+  {
+   "id": "B22a",
+   "tag": "T",
+   "refs": [
+    "MORDECAI",
+    "ESTHER_Q"
+   ],
+   "prompt": "In {HAREMC}: {MORDECAI}, on the left, speaks quietly and urgently to {ESTHER_Q}, on the right, who listens, startled. {TWO}. Medium view."
+  },
+  {
+   "id": "B22b",
+   "tag": "T",
+   "refs": [
+    "ESTHER_Q",
+    "XERXES"
+   ],
+   "prompt": "{ESTHER_Q}, bends to {XERXES}, who sits on his throne, and tells him something gravely; he looks up at her, alarmed. {TWO}. {PBG}. Medium view."
+  },
+  {
+   "id": "B23a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Two {GUARDP}, stand with crossed spears before a closed, dark door in a brick wall. {TWO}. {NOWRITE}. Evening light. Medium view."
+  },
+  {
+   "id": "B23b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: hands roll up a thick leather scroll and tie it with a red cord; many other closed scrolls lie on a shelf behind. {HANDS}: exactly two hands. {NOWRITE}."
+  },
+  {
+   "id": "C01a",
+   "tag": "T",
+   "refs": [
+    "XERXES",
+    "HAMAN"
+   ],
+   "prompt": "In {PPAL}: {XERXES}, sits on his throne and holds out his hand; {HAMAN}, stands beside him on a lower step on a seat of honour above a row of bowing {NOBLESP}. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C02a",
+   "tag": "T",
+   "refs": [
+    "HAMAN",
+    "MORDECAI"
+   ],
+   "prompt": "Before {KGATE}: {HAMAN}, walks past with lifted chin, and on both sides {EUN}, and servants, about fifteen men, bow down to the ground; only {MORDECAI}, stands upright among them, his hands at his sides. Wide view."
+  },
+  {
+   "id": "C02b",
+   "tag": "T",
+   "refs": [
+    "MORDECAI"
+   ],
+   "prompt": "Close view of {MORDECAI}, upright, calm and fearless, looking straight ahead over the backs of bowing men. {ONE}. Behind him only a brick wall, out of focus."
+  },
+  {
+   "id": "C03a",
+   "tag": "T",
+   "refs": [
+    "MORDECAI"
+   ],
+   "prompt": "At {KGATE}, three {EUN}, stand round {MORDECAI}, and question him with open hands; he listens calmly. {FOUR}. Medium view."
+  },
+  {
+   "id": "C04a",
+   "tag": "T",
+   "refs": [
+    "HAMAN",
+    "MORDECAI"
+   ],
+   "prompt": "A palace official bends to the ear of {HAMAN}, and points with his thumb behind him, where, small in the distance, {MORDECAI}, sits at the gate. {THREE}. Medium view."
+  },
+  {
+   "id": "C04b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: a row of bowing men before a brick gate, and beyond them one single upright man in a brown robe and a grey mantle against the evening light. {NOWRITE}. Wide view."
+  },
+  {
+   "id": "C05a",
+   "tag": "T",
+   "refs": [
+    "HAMAN",
+    "MORDECAI"
+   ],
+   "prompt": "{HAMAN}, in front, has stopped and turns his head with a furious look to {MORDECAI}, who stands upright behind him on the right. {TWO}. Behind them only a brick wall. Medium view."
+  },
+  {
+   "id": "C05b",
+   "tag": "T",
+   "refs": [
+    "HAMAN"
+   ],
+   "prompt": "Close view of {HAMAN}, his eyes narrowed with rage, his jaw clenched. {ONE}. {PBG}."
+  },
+  {
+   "id": "C06a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from a dark window opening, the back of a man in a black, fur-edged mantle, who looks down on a street in which small {JEWS}, walk home at evening. {NOWRITE}. Medium-wide view."
+  },
+  {
+   "id": "C06b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of four {JEWS}, an old man, a mother with a baby and a boy, at a simple evening meal, unsuspecting. Exactly three people and one baby. A plain wall behind."
+  },
+  {
+   "id": "C07a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: on a dark table small cubes of baked clay, the lots, are rolling out of a hand; behind, out of focus, a crimson sleeve. {HANDS}: exactly one hand. {NOWRITE}."
+  },
+  {
+   "id": "C07b",
+   "tag": "T",
+   "refs": [
+    "HAMAN"
+   ],
+   "prompt": "At night by lamplight {HAMAN}, bends with two old Persian soothsayers in dark robes over a table with small clay cubes on it. {THREE}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C08a",
+   "tag": "T",
+   "refs": [
+    "HAMAN",
+    "XERXES"
+   ],
+   "prompt": "In {PPAL}: {HAMAN}, stands bowed on the left with one hand on his chest and speaks flatteringly to {XERXES}, who sits on his throne on the right and listens, bored. {TWO}. Medium-wide view."
+  },
+  {
+   "id": "C08b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from high above: a wide land with many rivers and towns, and on its roads small, scattered groups of travellers. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "C09a",
+   "tag": "T",
+   "refs": [
+    "HAMAN"
+   ],
+   "prompt": "Close view of {HAMAN}, speaking with a cold, false smile, his lips barely open. {ONE}. {PBG}."
+  },
+  {
+   "id": "C09b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: open wooden chests full of rough silver bars stand in a row by torchlight. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "C10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: the hand of the king in a wide purple sleeve lays a heavy golden signet ring into the open hand of a man in a crimson sleeve. {HANDS}: exactly two hands. {NOWRITE}."
+  },
+  {
+   "id": "C11a",
+   "tag": "T",
+   "refs": [
+    "XERXES",
+    "HAMAN"
+   ],
+   "prompt": "{XERXES}, leans back on his throne on the right and waves his hand carelessly; {HAMAN}, on the left, bows low, the golden ring on his finger. {TWO}. {PBG}. Medium view."
+  },
+  {
+   "id": "C12a",
+   "tag": "T",
+   "refs": [
+    "HAMAN"
+   ],
+   "prompt": "In a long room by lamplight about ten scribes in plain white robes sit at low tables, each bent over a blank sheet of leather with a reed pen; {HAMAN}, stands behind them and dictates. {NOWRITE}: all sheets are blank. Wide view."
+  },
+  {
+   "id": "C12b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a golden signet ring is pressed into a round lump of dark-red wax on a rolled, tied letter. {HANDS}: exactly one hand. {NOWRITE}."
+  },
+  {
+   "id": "C12c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a high stack of rolled, tied and sealed letters lies on a table beside a burning oil lamp; a scribe's hand lays one more on top. {HANDS}: exactly one hand. {NOWRITE}."
+  },
+  {
+   "id": "C13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At dawn many mounted couriers in brown riding coats and felt caps gallop away from {SUSA}, on different roads into the wide land. {NOWRITE}. Very wide view."
+  },
+  {
+   "id": "C13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A frightened Jewish family, a father, a mother with a small child in her arms and an old grandmother, stand pressed together in the doorway of their house and look to the left. Exactly four people. {GRAVE}. {NOBLOOD}. Medium view."
+  },
+  {
+   "id": "C13c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of an old Jewish man with a white beard, who shuts his eyes in horror, a hand before his mouth. {ONE}. A plain wall behind."
+  },
+  {
+   "id": "C15a",
+   "tag": "T",
+   "refs": [
+    "XERXES",
+    "HAMAN"
+   ],
+   "prompt": "In {PPAL}, by lamplight {XERXES}, and {HAMAN}, sit across from each other at a small table and drink from golden cups, at ease. {TWO}. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "C15b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On a square in Susa a dense crowd of bewildered people of many nations stands before a wall and talks in confusion, hands lifted, heads shaken. {NOWRITE}: nothing hangs on the wall. {NOBLOOD}. Wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. Thin morning mist drifts very slowly over the river. Nothing else moves. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits upright and still like a statue; the guards stand still. All lips stay closed; nobody smiles. Exactly five people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men talk quietly and lift their cups a little, each on his place. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The far crowd moves gently; servants stand still with their jugs. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The linen hangings stir a very little in the wind. No person appears. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The queen speaks quietly to a woman beside her; the others listen, each on her place. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds his hand stretched out and speaks; the seven men bow their heads a little. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hold the cushion still; light glides over the gold. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The queen keeps her hand lifted and does not move; the official stays bowed. All lips stay closed; nobody smiles. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12b",
+   "from": "A12b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares ahead, breathing heavily through his nose; his fist trembles. His lips stay pressed together. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king leans forward; the seven old men stand still. All lips stay closed; nobody smiles. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15a",
+   "from": "A15a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks angrily, his hand held out and still, his head still. His lips barely part: his mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man in dark blue speaks, his finger lifted; the three others listen. His lips barely part: his mouth never opens wide and no teeth show. Exactly four people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A19a",
+   "from": "A19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The pen stays above the blank leather and does not write. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A21a",
+   "from": "A21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king nods once; the other stays bowed. All lips stay closed; nobody smiles. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A22a",
+   "from": "A22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The riders gallop on in the direction they already face. No dust rises. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B01a",
+   "from": "B01a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks out into the distance; his lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B02a",
+   "from": "B02a",
+   "duration": 6,
+   "prompt": "Animate this painting. One of the two young men speaks; the king listens, his chin on his hand. His lips barely part: his mouth never opens wide and no teeth show. Exactly three people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B05a",
+   "from": "B05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly on toward us; the people behind him stay small and still. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07a",
+   "from": "B07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly; she listens, her hands in her lap. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07b",
+   "from": "B07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two stand hand in hand and do not move; the wind stirs her hair a little. All lips stay closed; nobody smiles. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B07c",
+   "from": "B07c",
+   "duration": 6,
+   "prompt": "Animate this painting. She stands still and breathes calmly; only her eyes move a little. Her lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08a",
+   "from": "B08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The women walk slowly up the steps, seen from behind. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B08b",
+   "from": "B08b",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks back and does not move; the wind stirs her scarf a little. Her lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B09a",
+   "from": "B09a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old official points the way and bows a little; Esther stands still. The maidservants stand still. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B10a",
+   "from": "B10a",
+   "duration": 6,
+   "prompt": "Animate this painting. She stands still, her finger on her lips, and looks to the side. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11a",
+   "from": "B11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly along the wall in the direction he already faces. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B15a",
+   "from": "B15a",
+   "duration": 6,
+   "prompt": "Animate this painting. She keeps her hand lifted in a friendly refusal; the old man lowers the tray a little. All lips stay closed; nobody smiles. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B16a",
+   "from": "B16a",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks slowly on, away from us, seen from behind the whole time. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king's hands rest on the crown on her head; she stands still with lowered eyes. All lips stay closed; nobody smiles. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17b",
+   "from": "B17b",
+   "duration": 6,
+   "prompt": "Animate this painting. She looks ahead and does not move; she breathes calmly. Her lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. The guests hold their cups lifted; the king and the queen sit still. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18b",
+   "from": "B18b",
+   "duration": 6,
+   "prompt": "Animate this painting. The official holds out a loaf and a woman takes it; the others wait, glad. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men whisper, their heads close together; the man on the bench sits still and listens. Exactly three people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man speaks, quietly; the queen listens with closed lips. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22b",
+   "from": "B22b",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the queen speaks, quietly; the king listens with closed lips. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two guards stand still. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23b",
+   "from": "B23b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hold the closed scroll still. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C01a",
+   "from": "C01a",
+   "duration": 6,
+   "prompt": "Animate this painting. Haman lifts his chin a little; the nobles stay bowed; the king sits still. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02a",
+   "from": "C02a",
+   "duration": 6,
+   "prompt": "Animate this painting. Haman walks slowly on in the direction he already faces; the bowing men stay down; the one upright man does not move. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C02b",
+   "from": "C02b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands quite still and looks ahead; his lips stay closed. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C03a",
+   "from": "C03a",
+   "duration": 6,
+   "prompt": "Animate this painting. One of the three officials speaks; Mordecai listens with closed lips. His lips barely part: his mouth never opens wide and no teeth show. Exactly four people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C04a",
+   "from": "C04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The official whispers; Haman listens and narrows his eyes. All lips stay closed; nobody smiles. Exactly three people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05a",
+   "from": "C05a",
+   "duration": 6,
+   "prompt": "Animate this painting. Haman stares, breathing heavily; Mordecai stands still. All lips stay closed; nobody smiles. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C05b",
+   "from": "C05b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares ahead; his jaw stays clenched and his lips closed. The skin of his face stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06a",
+   "from": "C06a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man at the window stands still; the small people below walk slowly on. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C06b",
+   "from": "C06b",
+   "duration": 6,
+   "prompt": "Animate this painting. They sit still over their bread; the boy leans against the old man. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07a",
+   "from": "C07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The cubes come to rest on the table; the hand stays open. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C07b",
+   "from": "C07b",
+   "duration": 6,
+   "prompt": "Animate this painting. The three bend over the table and keep still. All lips stay closed; nobody smiles. Exactly three people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C08a",
+   "from": "C08a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man in crimson speaks; the king listens with closed lips. His lips barely part: his mouth never opens wide and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C09a",
+   "from": "C09a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his eyes cold, his head still. His lips barely part: his mouth never opens wide and no teeth show. Exactly one person from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C10a",
+   "from": "C10a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ring lies in the open hand; both hands keep still. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C11a",
+   "from": "C11a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king waves his hand once, slowly; the other stays bowed. All lips stay closed; nobody smiles. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12a",
+   "from": "C12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The scribes sit bent over their sheets; Haman speaks, his hand lifted. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C12b",
+   "from": "C12b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand presses the ring down and keeps still. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13a",
+   "from": "C13a",
+   "duration": 6,
+   "prompt": "Animate this painting. The small riders gallop on, away from the city. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C13b",
+   "from": "C13b",
+   "duration": 6,
+   "prompt": "Animate this painting. They stand pressed together and keep still, breathing fast. Exactly four people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15a",
+   "from": "C15a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hold their cups and look at each other; Haman nods a little. Exactly two people from beginning to end; nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C15b",
+   "from": "C15b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people talk to one another in dismay, each on his place. Nobody enters the picture. Nobody turns to look at the viewer. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Esther Becomes Queen, Haman's Decree",
+ "card_notes": [
+  "Every spoken word is Scripture: selected verses of Esther 1 to 3.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: selected, whole verses of Esther 1 to 3; every word verbatim BSB, one beat per verse. Left out, never summed up: 1:4, 8, 14, 17-18, 20; 2:3, 6, 12-14, 19-20; 3:14. Read verse by verse; no slips found. Lite unit (art_mode), clips at 720p.",
+  "Speakers: N narrator, X Xerxes, ME Memucan, AT the king's attendants, KS the royal servants at the gate, HA Haman.",
+  "Still ids: A = chapter 1, B = 2, C = 3, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
+  "New sheets: XERXES, VASHTI, ESTHER, ESTHER_Q (the queen, from 2:17 on; also for Esther 4-10), MORDECAI, HAMAN. Their looks are I. The text gives no ages; Esther is painted as a grown woman of about twenty-three. The palace follows what is known of Persian halls (slender columns, flat cedar ceilings, glazed brick: I).",
+  "Why Vashti refused (1:12) the text does not say, and the film does not say it; she is painted with dignity. The gathering of the women (2:8) and the nights with the king (2:12-14) are handled without any picture that would suggest them; 2:14 is not spoken. Neither the search nor the decree of 1:22 is approved by the pictures.",
+  "2:23 the hanging of the two conspirators is spoken; the picture is a closed door with guards and a scroll. 3:13 the planned killing is spoken; the pictures are riders and frightened families, no violence.",
+  "3:2 why Mordecai did not bow is not explained beyond verse 4 ('he had told them he was a Jew'). 3:7 the lot: small clay cubes thrown on a table (I). God is not named in the book; no light from heaven is painted."
+ ]
+}
