@@ -1129,7 +1129,7 @@
    "id": "A04c",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of the dark planks and ribs of a wooden ship in a storm: a plank bends and splits, water sprays in through the seam. {NOPEOPLE}. {NOWRITE}."
+   "prompt": "Close view from inside a dark wooden ship: between two thick, curved ribs one plank of the hull has cracked, and thin jets of water spray in through the crack. The rest of the hull is whole. {NOPEOPLE}. {NOWRITE}. No sky, no sea is seen."
   },
   {
    "id": "A05a",
@@ -1350,8 +1350,10 @@
   {
    "id": "B03a",
    "tag": "T",
-   "refs": [],
-   "prompt": "{DEEP}: a man in a rust-red tunic sinks slowly on his back with spread arms, silver bubbles rising from him to the far, bright surface. {ONE}. Wide view from the side."
+   "refs": [
+    "JONAH_W"
+   ],
+   "prompt": "{DEEP}: {JONAH_W}, sinks slowly on his back with spread arms, silver bubbles rising from him to the far, bright surface. {ONE}. Wide view from the side."
   },
   {
    "id": "B03b",
@@ -1503,7 +1505,7 @@
    "id": "C05b",
    "tag": "I",
    "refs": [],
-   "prompt": "On the steps of a house a rich woman of about forty takes off her golden necklace and lays it down; beside her a poor porter hands her a dark-brown sackcloth like his own. {TWO}. {GRAVE}. Medium view."
+   "prompt": "On the steps of a house a rich woman of about forty in a dark-blue fringed robe lays her golden necklace down on the stone with one hand and has already drawn a shapeless garment of rough dark-brown sackcloth over her shoulders; beside her kneels a poor porter who wears the same sackcloth. {TWO}. {GRAVE}. Medium view."
   },
   {
    "id": "C05c",
@@ -1742,7 +1744,48 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-JONAH": 1,
+  "REF-CAPTAIN-JOPPA": 1,
+  "REF-KING-NINEVEH": 2,
+  "REF-SHIP-TARSHISH": 1,
+  "REF-GREAT-FISH": 2,
+  "A02a": 2,
+  "A02b": 1,
+  "A03c": 1,
+  "A04a": 2,
+  "A05a": 1,
+  "A05b": 1,
+  "A07a": 2,
+  "A07b": 1,
+  "A09b": 1,
+  "A13a": 1,
+  "A15b": 1,
+  "A15c": 1,
+  "B02b": 2,
+  "B03b": 1,
+  "B06a": 1,
+  "B06b": 1,
+  "B08a": 2,
+  "C03c": 1,
+  "C04c": 1,
+  "C05a": 2,
+  "C05c": 1,
+  "C07a": 2,
+  "C07b": 2,
+  "C08a": 1,
+  "C08b": 2,
+  "C10a": 2,
+  "C10b": 2,
+  "D02c": 1,
+  "D06a": 2,
+  "D07a": 2,
+  "D07b": 1,
+  "D10a": 1,
+  "D11b": 1,
+  "D11c": 1,
+  "D11d": 1
+ },
  "cues": {},
  "card_title": "Should I Not Care About Nineveh?",
  "card_notes": [
