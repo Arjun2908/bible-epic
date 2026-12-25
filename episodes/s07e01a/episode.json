@@ -54,6 +54,7 @@
   "NOFIG": "In the light there is no figure, no face, no hand, no body and no human shape",
   "HEAVBG": "The whole picture is only cloud, fire and light from edge to edge: no earth, no ground, no landscape, no onlookers",
   "WHEEL": "one tremendous, high, upright wheel of clear, shining, sea-green beryl stone, and inside it, set crosswise at a right angle, a second wheel of the same size, so that it could roll to all four sides",
+  "FOURC": "four heavenly creatures, all four alike and each just like the one on the reference sheet: upright, bronze-golden, with a man's face in front, a lion's face on the left, an ox's face on the right and an eagle's head above, two wings raised and two folded round the body, and bronze hooves",
   "WIND": "a strong, invisible wind that tears at his hair, his robe and his cloak",
   "ELDJ": "elders of Judah in exile, grey-bearded men between fifty and seventy in worn ankle-length robes of brown, grey and dull blue with plain head cloths"
  },
@@ -1078,8 +1079,10 @@
   {
    "id": "A11a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Seen from above and from afar: four tall, winged creatures of bronze and brown-gold feathers stand in a square, one at each corner, back to back; each has two wings spread upward that touch the wing tips of its neighbours, and two folded round its body. Exactly four creatures. {HEAVBG}. Wide view."
+   "refs": [
+    "CHER"
+   ],
+   "prompt": "Seen from above and from afar: {FOURC} stand in a square, one at each corner, back to back; each has two wings spread upward that touch the wing tips of its neighbours, and two folded round its body. Exactly four creatures. {HEAVBG}. Wide view."
   },
   {
    "id": "A13a",
@@ -1110,14 +1113,18 @@
   {
    "id": "A20a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Four tall, winged creatures of bronze and brown-gold feathers rise from the ground into a stormy sky, and beside each one of them rises one great upright wheel of green stone. Exactly four creatures and four wheels. Seen from below. {NOPEOPLE}. Wide view."
+   "refs": [
+    "CHER"
+   ],
+   "prompt": "{FOURC} rise from the ground into a stormy sky, and beside each one of them rises one great upright wheel of green stone. Exactly four creatures and four wheels. Seen from below. {NOPEOPLE}. Wide view."
   },
   {
    "id": "A22a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Above the raised wing tips of four heavenly creatures at the lower edge of the picture an immense, flat, clear vault spreads out like ice or crystal, sparkling, awesome, light streaming down through it. {HEAVBG}. {NOPEOPLE}. Wide view from below."
+   "refs": [
+    "CHER"
+   ],
+   "prompt": "At the lower edge of the picture stand {FOURC}, and above their raised wing tips an immense, flat, clear vault spreads out like ice or crystal, sparkling, awesome, light streaming down through it. {HEAVBG}. {NOPEOPLE}. Wide view from below."
   },
   {
    "id": "A24a",
@@ -1128,20 +1135,22 @@
   {
    "id": "A24b",
    "tag": "T",
-   "refs": [],
-   "prompt": "Four tall, winged creatures of bronze and brown-gold feathers stand quite still in a row in glowing cloud, their heads raised, all their wings lowered. Exactly four creatures. {HEAVBG}. {NOPEOPLE}. Wide view."
+   "refs": [
+    "CHER"
+   ],
+   "prompt": "{FOURC} stand quite still in a row in glowing cloud, their heads raised, all their wings lowered. Exactly four creatures. {HEAVBG}. {NOPEOPLE}. Wide view."
   },
   {
    "id": "A26a",
    "tag": "T",
    "refs": [],
-   "prompt": "High on a vault of clear crystal stands one great, plain throne of deep-blue sapphire stone, and on it and above it burns {GLORY}. {NOFIG}. {HEAVBG}. Seen from far below. Wide view."
+   "prompt": "One great, high-backed, straight, plain royal throne, cut from a single block of deep-blue, shining sapphire, stands on a wide, clear floor of crystal high above the clouds; on its seat and all round it burns {GLORY}. {NOFIG}. Only cloud and light fill the lower half of the picture: no crowd, no spectators, no silhouettes, no ground. Seen straight from the front. Wide view."
   },
   {
    "id": "A27a",
    "tag": "T",
    "refs": [],
-   "prompt": "Nearer view: over the seat of a great throne of deep-blue sapphire stands one tall, upright blaze, above clear as glowing amber, below like leaping fire, too bright to look into. {NOFIG}. {HEAVBG}."
+   "prompt": "Nearer view, straight from the front: a high-backed, straight throne cut from deep-blue, shining sapphire, its back and two arms clearly seen; on its seat stands a tall, upright blaze, above clear as glowing amber, below like leaping fire, so bright that the throne glows. {NOFIG}. Only cloud and light fill the lower half of the picture: no crowd, no spectators, no silhouettes, no ground."
   },
   {
    "id": "A28a",
@@ -1177,7 +1186,7 @@
    "id": "B03a",
    "tag": "T",
    "refs": [],
-   "prompt": "In a steep street of {CITY}: a crowd of Judeans, men and women in brown, blue and red wool, stands with folded arms and turned-away faces, some stop their ears with their hands. {GRAVE}. Medium-wide view."
+   "prompt": "Seen from the front: a crowd of Judeans, men and women in brown, blue and red wool, stands in a narrow stone street with folded arms, stubborn faces and hard, closed mouths; two men in front stop their ears with their hands and turn their heads away. {GRAVE}. Medium view."
   },
   {
    "id": "B06a",
@@ -1211,7 +1220,7 @@
    "id": "B10a",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view: a parchment scroll lies open across the picture, unrolled by one hand of light at its right end; its front and the back that is turned up at the curled end are both densely covered with rows of tiny, dark, blurred, unreadable strokes. Glowing cloud behind."
+   "prompt": "Close view: a parchment scroll lies unrolled across the whole picture on soft, glowing, golden cloud; its front, and its back where the end curls up, are both densely covered with rows of tiny, dark, blurred, unreadable strokes. {NOPEOPLE}. No hands. {HEAVBG}."
   },
   {
    "id": "B10b",
@@ -1329,7 +1338,7 @@
    "id": "D03c",
    "tag": "T",
    "refs": [],
-   "prompt": "In the deep shadow of a high, square stone gateway sits one heavy idol: a stern, blank-eyed stone figure of dark basalt on a block, smoke of incense before it. A statue of stone. {NOPEOPLE}. {NOWRITE}. Medium view."
+   "prompt": "In the deep shadow of a high, square stone gateway stands one heavy idol: an upright, square block of dark basalt, higher than a man, roughly carved into a stern, bearded face with blank eyes, without arms or legs, on a stone step, a clay bowl of smoking incense before it. A statue of stone. {NOPEOPLE}. {NOWRITE}. Medium view."
   },
   {
    "id": "D11a",
@@ -1341,7 +1350,7 @@
    "id": "D11b",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of one distinguished Judean of about fifty with a well-kept grey-black beard and a fine dark-green robe, holding a smoking bronze censer, his face lit from below, his eyes evasive. {ONE}. Dark background."
+   "prompt": "Close view of one distinguished Judean of about fifty with a well-kept grey-black beard and a fine dark-green robe, who holds a small, flat, open bronze pan with a long handle, coals and rising smoke in it; his face is lit from below, his eyes are evasive. {ONE}. Dark background."
   },
   {
    "id": "D12a",
@@ -1361,7 +1370,7 @@
    "id": "D16b",
    "tag": "T",
    "refs": [],
-   "prompt": "Close view of five men in long robes, bent low toward the right with their hands stretched out, red sunlight on their faces, a pale stone wall behind their backs. Exactly five men. {NOHALO}."
+   "prompt": "Close view from the side of three grey-bearded men in long robes who kneel side by side, their arms stretched out toward the right, their eyes on a low, golden morning sun outside the picture; behind their backs on the left, out of focus, two bronze pillars and a golden door. {THREE}. {NOHALO}. Their hands are empty."
   },
   {
    "id": "E04a",
@@ -1380,20 +1389,26 @@
   {
    "id": "E18a",
    "tag": "T",
-   "refs": [],
-   "prompt": "The tall golden double door of a pale stone house stands open and dark; the last shimmer of golden light moves away from its threshold over the paving toward the right edge. {NOFIG}. {NOPEOPLE}. Medium-wide view."
+   "refs": [
+    "TEMPLE_P"
+   ],
+   "prompt": "Close to the front of {TEMPLE_P}: the golden double door between the two bronze pillars stands open and is dark inside; a soft cloud of golden light has left the threshold and floats away over the paving toward the right edge. {NOFIG}. {NOPEOPLE}. Quite empty paving: no jars. Medium-wide view."
   },
   {
    "id": "E18b",
    "tag": "T",
-   "refs": [],
-   "prompt": "Above the raised wings of four tall, winged creatures of bronze and brown-gold feathers, who stand side by side, floats {GLORY}. Exactly four creatures. {NOFIG}. {HEAVBG}. Wide view."
+   "refs": [
+    "CHER"
+   ],
+   "prompt": "Above the raised wings of {FOURC}, who stand side by side, floats {GLORY}. Exactly four creatures. {NOFIG}. {HEAVBG}. Wide view."
   },
   {
    "id": "E19a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Over a high, square stone gateway in a long, pale city wall hang in the morning air four tall, winged creatures of bronze and brown-gold feathers, one great wheel of green stone beside each, and above them {GLORY}. {NOFIG}. {NOPEOPLE}. Seen from outside, from below. Very wide view."
+   "refs": [
+    "CHER"
+   ],
+   "prompt": "Over a high, square stone gateway in a long, pale city wall hang in the morning air {FOURC}, one great wheel of green stone beside each, and above them {GLORY}. {NOFIG}. {NOPEOPLE}. Seen from outside, from below. Very wide view."
   },
   {
    "id": "E20a",
@@ -1450,8 +1465,10 @@
   {
    "id": "F22a",
    "tag": "T",
-   "refs": [],
-   "prompt": "Four tall, winged creatures of bronze and brown-gold feathers spread their wings wide over the flat roofs of a pale stone city at evening, great green wheels beside them, above them {GLORY}. Exactly four creatures. {NOFIG}. Very wide view."
+   "refs": [
+    "CHER"
+   ],
+   "prompt": "{FOURC} spread their wings wide over the flat roofs of a pale stone city at evening, great green wheels beside them, above them {GLORY}. Exactly four creatures. {NOFIG}. Very wide view."
   },
   {
    "id": "F23a",
@@ -1500,7 +1517,41 @@
  ],
  "clips": [],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-EZEKIEL": 1,
+  "REF-CHERUB-EZEKIEL": 1,
+  "A02a": 1,
+  "A04a": 2,
+  "A04b": 2,
+  "A05a": 1,
+  "A07a": 1,
+  "A10b": 1,
+  "A13a": 1,
+  "A16a": 1,
+  "A18a": 1,
+  "A24a": 1,
+  "A28a": 1,
+  "B06a": 1,
+  "B06b": 1,
+  "B10b": 1,
+  "C15b": 1,
+  "C17a": 1,
+  "D03b": 2,
+  "D11a": 1,
+  "D12a": 1,
+  "D16a": 2,
+  "E04a": 1,
+  "E04b": 1,
+  "F16a": 1,
+  "F17a": 1,
+  "F17b": 1,
+  "F19a": 1,
+  "F19b": 1,
+  "F20a": 1,
+  "F23a": 2,
+  "F23b": 1,
+  "F25b": 1
+ },
  "cues": {},
  "card_title": "By the River Kebar",
  "card_notes": [

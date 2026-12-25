@@ -20,6 +20,7 @@ B.update({
  "NOFIG": "In the light there is no figure, no face, no hand, no body and no human shape",
  "HEAVBG": "The whole picture is only cloud, fire and light from edge to edge: no earth, no ground, no landscape, no onlookers",
  "WHEEL": "one tremendous, high, upright wheel of clear, shining, sea-green beryl stone, and inside it, set crosswise at a right angle, a second wheel of the same size, so that it could roll to all four sides",
+ "FOURC": "four heavenly creatures, all four alike and each just like the one on the reference sheet: upright, bronze-golden, with a man's face in front, a lion's face on the left, an ox's face on the right and an eagle's head above, two wings raised and two folded round the body, and bronze hooves",
  "WIND": "a strong, invisible wind that tears at his hair, his robe and his cloak",
  "ELDJ": "elders of Judah in exile, grey-bearded men between fifty and seventy in worn ankle-length robes of brown, grey and dull blue with plain head cloths",
 })
@@ -41,7 +42,8 @@ def R(c, v, unit, still, tag='I'):
     k = sum(1 for r in _reuse if (r['ch'], r['v']) == (c, v)); i = f"R{c}{v:02d}{'abcdef'[k]}"; put(c, v, i)
     if still not in e['selects']: print('NOT YET SELECTED THERE:', unit, still)
     _reuse.append({"id": i, "ch": c, "v": v, "unit": unit, "still": still, "take": e['selects'].get(still, 1), "clip": clip[0], "tag": tag, "shows": re.sub(r'[{}]', '', s['prompt'])[:140]})
-def P(i, prompt, tag='T'): put(CH[i[0]], int(i[1:3]), i); S(i, prompt, '', tag)
+GROUP = ('A11a', 'A15a', 'A20a', 'A22a', 'A24b', 'E18b', 'E19a', 'F22a')      # several creatures: the sheet is attached without naming the token
+def P(i, prompt, tag='T'): put(CH[i[0]], int(i[1:3]), i); S(i, prompt, '', tag, refs=['CHER'] if i in GROUP else None)
 REF('REF-EZEKIEL', "Character reference sheet of {EZEKIEL}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times, empty hands, lips closed. {SHEETBG}.")
 REF('REF-CHERUB-EZEKIEL', "Reference painting of {CHER}. It stands alone and complete in the middle of the picture, seen straight from the front, from the tips of its raised wings down to its bronze hooves. The man's face looks at us; joined to it on the left side of the picture a lion's face in profile looks to the left, and on the right side of the picture an ox's face in profile looks to the right; behind them the beak and crown of an eagle rise. Exactly four wings: two raised, two folded round the body. Solemn, awesome, noble, not a monster. {SHEETBG}. {NOPEOPLE}. {NOWRITE}.")
 
@@ -58,17 +60,17 @@ P('A06a', "{CHER}, stands in glowing cloud and small flames, seen straight from 
 P('A07a', "Close view of two straight legs like burnished bronze, that end in the cloven, polished hooves of a calf, standing on glowing cloud; sparks are mirrored in the metal; the lower feathers of two great wings above them. {HEAVBG}. {NOPEOPLE}.")
 P('A10a', "Close view of the head of {CHER}, with three of its faces: in the middle, looking at us, the calm, beardless face of a man, on the left side a lion's face looking left, on the right side an ox's face looking right. Exactly one head. {HEAVBG}.")
 P('A10b', "Close view in profile of the fourth face of a heavenly creature: the noble head of a golden-brown eagle with a clear amber eye, brown-gold wings raised behind it, firelight on the feathers. {HEAVBG}.")
-P('A11a', "Seen from above and from afar: four tall, winged creatures of bronze and brown-gold feathers stand in a square, one at each corner, back to back; each has two wings spread upward that touch the wing tips of its neighbours, and two folded round its body. Exactly four creatures. {HEAVBG}. Wide view.")
+P('A11a', "Seen from above and from afar: {FOURC} stand in a square, one at each corner, back to back; each has two wings spread upward that touch the wing tips of its neighbours, and two folded round its body. Exactly four creatures. {HEAVBG}. Wide view.")
 P('A13a', "Between tall, half-seen, winged forms at the left and right edges burn heaps of glowing coals, and flames like torches run back and forth; white lightning springs out of the fire. {HEAVBG}. {NOPEOPLE}. Wide view.")
 P('A15a', "{CHER}, stands on dark, flat ground on the left, and beside it on the right stands {WHEEL}, as high as the creature itself. Exactly one creature. Clouds and firelight behind. {NOWRITE}. Wide view.")
 P('A16a', "{WHEEL}. It stands alone on dark ground before glowing cloud, light shining through the green stone. {NOPEOPLE}. {NOWRITE}. Medium view.")
 P('A18a', "Very close view of the high, curved rim of a wheel of sea-green beryl stone; the rim is covered all along with many calm, open, living, dark eyes. {NOPEOPLE}. {NOWRITE}. Glowing cloud behind.")
-P('A20a', "Four tall, winged creatures of bronze and brown-gold feathers rise from the ground into a stormy sky, and beside each one of them rises one great upright wheel of green stone. Exactly four creatures and four wheels. Seen from below. {NOPEOPLE}. Wide view.")
-P('A22a', "Above the raised wing tips of four heavenly creatures at the lower edge of the picture an immense, flat, clear vault spreads out like ice or crystal, sparkling, awesome, light streaming down through it. {HEAVBG}. {NOPEOPLE}. Wide view from below.")
+P('A20a', "{FOURC} rise from the ground into a stormy sky, and beside each one of them rises one great upright wheel of green stone. Exactly four creatures and four wheels. Seen from below. {NOPEOPLE}. Wide view.")
+P('A22a', "At the lower edge of the picture stand {FOURC}, and above their raised wing tips an immense, flat, clear vault spreads out like ice or crystal, sparkling, awesome, light streaming down through it. {HEAVBG}. {NOPEOPLE}. Wide view from below.")
 P('A24a', "A tremendous waterfall and wild, white, roaring water between black rocks, spray in golden light. {EMPTY}. Wide view.", 'I')
-P('A24b', "Four tall, winged creatures of bronze and brown-gold feathers stand quite still in a row in glowing cloud, their heads raised, all their wings lowered. Exactly four creatures. {HEAVBG}. {NOPEOPLE}. Wide view.")
-P('A26a', "High on a vault of clear crystal stands one great, plain throne of deep-blue sapphire stone, and on it and above it burns {GLORY}. {NOFIG}. {HEAVBG}. Seen from far below. Wide view.")
-P('A27a', "Nearer view: over the seat of a great throne of deep-blue sapphire stands one tall, upright blaze, above clear as glowing amber, below like leaping fire, too bright to look into. {NOFIG}. {HEAVBG}.")
+P('A24b', "{FOURC} stand quite still in a row in glowing cloud, their heads raised, all their wings lowered. Exactly four creatures. {HEAVBG}. {NOPEOPLE}. Wide view.")
+P('A26a', "One great, high-backed, straight, plain royal throne, cut from a single block of deep-blue, shining sapphire, stands on a wide, clear floor of crystal high above the clouds; on its seat and all round it burns {GLORY}. {NOFIG}. Only cloud and light fill the lower half of the picture: no crowd, no spectators, no silhouettes, no ground. Seen straight from the front. Wide view.")
+P('A27a', "Nearer view, straight from the front: a high-backed, straight throne cut from deep-blue, shining sapphire, its back and two arms clearly seen; on its seat stands a tall, upright blaze, above clear as glowing amber, below like leaping fire, so bright that the throne glows. {NOFIG}. Only cloud and light fill the lower half of the picture: no crowd, no spectators, no silhouettes, no ground.")
 P('A28a', "After rain: one complete, bright rainbow stands in a dark-blue cloud over a wide, wet, flat plain with a shining river. {EMPTY}. Very wide view.")
 P('A28b', "{EZEKIEL}, has fallen facedown on the ground among the reeds, his forehead and both open hands in the dust, his face quite hidden, and over him lies strong golden light. {ONE}. {NOFIG}. {NOHALO}. Medium view.")
 
@@ -76,12 +78,12 @@ P('A28b', "{EZEKIEL}, has fallen facedown on the ground among the reeds, his for
 P('B01a', "Close view of {EZEKIEL}, on the ground on his elbows, lifting his dusty face a little, his eyes full of awe, golden light on him from the right. {ONE}. {NOFIG}. {NOHALO}.")
 P('B02a', "{EZEKIEL}, stands upright on a river bank, just raised to his feet by {WIND}, his arms a little away from his body, his face lifted. {ONE}. {NOFIG}. {NOHALO}. Medium-wide view.")
 R(2, 3, 's03e03d', 'A08b', 'T')
-P('B03a', "In a steep street of {CITY}: a crowd of Judeans, men and women in brown, blue and red wool, stands with folded arms and turned-away faces, some stop their ears with their hands. {GRAVE}. Medium-wide view.")
+P('B03a', "Seen from the front: a crowd of Judeans, men and women in brown, blue and red wool, stands in a narrow stone street with folded arms, stubborn faces and hard, closed mouths; two men in front stop their ears with their hands and turn their heads away. {GRAVE}. Medium view.")
 P('B06a', "Close view of four hard, hostile faces of bearded Judean men side by side, their mouths scornful, their eyes narrow. {FOUR}: four men. Dim light, a mud-brick wall behind.")
 P('B06b', "Low, close view: dry thorn branches and briers on cracked brown earth, and between them two dark scorpions with raised tails; behind them, out of focus, the sandaled feet and the linen hem of a man who stands still. {HANDS}: no hands are seen.")
 P('B08a', "Close view of {EZEKIEL}, standing, listening, his lips just parted, his eyes wide and steady. {ONE}. {FACE}. {NOFIG}. {NOHALO}. {PLAINBG}.")
 P('B09a', "Out of a dense, golden-white, shining cloud on the right one strong, calm hand and forearm reach out and hold a rolled-up scroll of pale parchment toward {EZEKIEL}, on the left, who looks at it, astonished. Only one hand comes out of the cloud, no other part of a body. {NOHALO}. Medium view.")
-P('B10a', "Close view: a parchment scroll lies open across the picture, unrolled by one hand of light at its right end; its front and the back that is turned up at the curled end are both densely covered with rows of tiny, dark, blurred, unreadable strokes. Glowing cloud behind.")
+P('B10a', "Close view: a parchment scroll lies unrolled across the whole picture on soft, glowing, golden cloud; its front, and its back where the end curls up, are both densely covered with rows of tiny, dark, blurred, unreadable strokes. {NOPEOPLE}. No hands. {HEAVBG}.")
 P('B10b', "Three women in black shawls sit on the ground in ashes beside a cold hearth and weep, one with her hands stretched to the sky. {THREE}. {NOBLOOD}. Grey light. Medium view.", 'I')
 
 # ===== C: chapter 3, sweet as honey, seven days, the watchman
@@ -101,19 +103,19 @@ P('C17b', "Close view of {EZEKIEL}, standing upright, grave and resolved, daybre
 P('D01a', "In a dim, low room of brown mud brick {EZEKIEL}, sits on a mat on the right, and before him on the floor sit five {ELDJ}, waiting. Exactly six people. {GRAVE}. {NOHALO}. One clay lamp. Medium-wide view.")
 P('D03a', "High between earth and heaven, among torn clouds, {EZEKIEL}, hangs upright in the air, his hair blown straight upward, his robe streaming, far below him a brown land with a river. {ONE}. {NOHALO}. No wings. Wide view.")
 P('D03b', "{AIR}: from high in the clouds one looks down on a pale walled city on a ridge among brown hills, and in it on a wide paved court a tall, long, pale golden, flat-roofed house. {EMPTY}. Very wide view.")
-P('D03c', "In the deep shadow of a high, square stone gateway sits one heavy idol: a stern, blank-eyed stone figure of dark basalt on a block, smoke of incense before it. A statue of stone. {NOPEOPLE}. {NOWRITE}. Medium view.")
+P('D03c', "In the deep shadow of a high, square stone gateway stands one heavy idol: an upright, square block of dark basalt, higher than a man, roughly carved into a stern, bearded face with blank eyes, without arms or legs, on a stone step, a clay bowl of smoking incense before it. A statue of stone. {NOPEOPLE}. {NOWRITE}. Medium view.")
 P('D11a', "In a dark, windowless stone room a great many {ELDJ}, crowd in rows, each swinging a small bronze censer, thick clouds of incense between them; on the walls behind them crude carved outlines of snakes, lizards and beasts. {GRAVE}. No writing. Wide view.")
-P('D11b', "Close view of one distinguished Judean of about fifty with a well-kept grey-black beard and a fine dark-green robe, holding a smoking bronze censer, his face lit from below, his eyes evasive. {ONE}. Dark background.")
+P('D11b', "Close view of one distinguished Judean of about fifty with a well-kept grey-black beard and a fine dark-green robe, who holds a small, flat, open bronze pan with a long handle, coals and rising smoke in it; his face is lit from below, his eyes are evasive. {ONE}. Dark background.")
 P('D12a', "An old man of Judah kneels alone in a dark, narrow stone chamber before a small bronze bull statuette in a wall niche and looks back over his shoulder toward the door, as if somebody could see him. {ONE}. {NOWRITE}. One clay lamp. Medium view.")
 P('D16a', "Early morning in {COURT}: in front, seen from the side, about twenty-five men in long robes bow low to the right, toward a great, red, rising sun; behind them on the left, unheeded, stands {TEMPLE_P}. {NOHALO}. Wide view.")
-P('D16b', "Close view of five men in long robes, bent low toward the right with their hands stretched out, red sunlight on their faces, a pale stone wall behind their backs. Exactly five men. {NOHALO}.")
+P('D16b', "Close view from the side of three grey-bearded men in long robes who kneel side by side, their arms stretched out toward the right, their eyes on a low, golden morning sun outside the picture; behind their backs on the left, out of focus, two bronze pillars and a golden door. {THREE}. {NOHALO}. Their hands are empty.")
 
 # ===== E: chapter 10, the glory leaves the threshold
 P('E04a', "{TEMPLE_P}: over the threshold of its open golden door, between the two bronze pillars, stands {GLORY}, and thick, luminous cloud pours out of the doorway. {NOFIG}. {NOPEOPLE}. Wide view.")
 P('E04b', "{COURT}, quite filled with a flood of golden brightness and drifting luminous cloud, so that walls and paving almost vanish in it. {NOFIG}. {NOPEOPLE}. Wide view.")
-P('E18a', "The tall golden double door of a pale stone house stands open and dark; the last shimmer of golden light moves away from its threshold over the paving toward the right edge. {NOFIG}. {NOPEOPLE}. Medium-wide view.")
-P('E18b', "Above the raised wings of four tall, winged creatures of bronze and brown-gold feathers, who stand side by side, floats {GLORY}. Exactly four creatures. {NOFIG}. {HEAVBG}. Wide view.")
-P('E19a', "Over a high, square stone gateway in a long, pale city wall hang in the morning air four tall, winged creatures of bronze and brown-gold feathers, one great wheel of green stone beside each, and above them {GLORY}. {NOFIG}. {NOPEOPLE}. Seen from outside, from below. Very wide view.")
+P('E18a', "Close to the front of {TEMPLE_P}: the golden double door between the two bronze pillars stands open and is dark inside; a soft cloud of golden light has left the threshold and floats away over the paving toward the right edge. {NOFIG}. {NOPEOPLE}. Quite empty paving: no jars. Medium-wide view.")
+P('E18b', "Above the raised wings of {FOURC}, who stand side by side, floats {GLORY}. Exactly four creatures. {NOFIG}. {HEAVBG}. Wide view.")
+P('E19a', "Over a high, square stone gateway in a long, pale city wall hang in the morning air {FOURC}, one great wheel of green stone beside each, and above them {GLORY}. {NOFIG}. {NOPEOPLE}. Seen from outside, from below. Very wide view.")
 P('E20a', "{EZEKIEL}, stands on pale stone paving and looks up, one hand before his mouth, recognising what he sees; moving golden light on his face and robe. {ONE}. {NOFIG}. {NOHALO}. Behind him only a plain, pale stone wall. Medium view.")
 
 # ===== F: chapter 11, a heart of flesh; the glory on the mountain
@@ -124,7 +126,7 @@ P('F17b', "Seen from behind: an old man in a worn brown cloak and a girl of abou
 P('F19a', "Close view: two rough, open hands hold a cold, grey, heavy stone, about as big as a fist. {HANDS}: exactly two hands. Dark background, cold light.", 'I')
 P('F19b', "Close view: a bearded man of about forty-five with a hard, closed, scarred face bursts into tears, his whole face softening, both hands laid on his chest. {ONE}. {FACE}. Warm light from the side, dark background.", 'I')
 P('F20a', "On a green hillside a great, glad crowd of men, women and children in plain wool clothes of brown, cream, blue and red stands close together with lifted faces in soft golden light. {NOFIG}. {NOHALO}. Wide view.")
-P('F22a', "Four tall, winged creatures of bronze and brown-gold feathers spread their wings wide over the flat roofs of a pale stone city at evening, great green wheels beside them, above them {GLORY}. Exactly four creatures. {NOFIG}. Very wide view.")
+P('F22a', "{FOURC} spread their wings wide over the flat roofs of a pale stone city at evening, great green wheels beside them, above them {GLORY}. Exactly four creatures. {NOFIG}. Very wide view.")
 P('F23a', "Evening: over the top of a long hill with olive trees, east of a walled, pale stone city, stands {GLORY}. Between the hill and the city lies a deep, dark valley. {NOFIG}. {NOPEOPLE}. Very wide view.")
 P('F23b', "{TEMPLE_P}, at dusk, grey and lifeless, no light in its open door, dead leaves on the platform. {NOPEOPLE}. {NOWRITE}. Wide view.", 'I')
 P('F24a', "{EZEKIEL}, is carried by {WIND}, through a glowing evening sky toward a flat plain with a shining river. {ONE}. {NOHALO}. No wings. Seen from behind. Wide view.")
