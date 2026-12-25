@@ -68,8 +68,17 @@
 - Review sheets and manifests: committed under `review/`.
 
 ## Budget and deadline
-- xAI credits: about $25,000. They did not expire on 30 Nov 2026 as expected and have no known expiry now (Arjun, 24 Dec 2026). Generation stops itself at an estimated $23,500 spent (raised from $20,000 by Arjun, 25 Dec 2026).
+- xAI credits: about $25,000. They did not expire on 30 Nov 2026 as expected and have no known expiry now (Arjun, 24 Dec 2026). Generation stops itself at an estimated $24,800 spent (raised from $20,000 to $23,500 and then to $24,800 by Arjun, 25 Dec 2026).
 - Plan: 3 takes per still and one 6-8 s clip for every still. Track counts in `STATE.md`; Arjun can read exact spend in the xAI console.
+
+## Outside the core (tier 2, decided by Arjun on 25 Dec 2026)
+These 113 units start only when every core unit is banked. `next_unit.py` prints the unit's ART MODE and writes it into the state file as `art_mode`; `generate.py` obeys it.
+- **lite** (38 stories, listed in `tier2_plan.json`): one clip per still from `grok-imagine-video-1.5-lite` at 720p, enlarged to 1080p at assembly. Lite follows prompts less strictly: in the test extra men and donkeys walked into a counted group. So look at five moments of EVERY clip, repeat the exact number of people and "nobody enters the picture" in the motion prompt, and redo a clip that breaks the text (about $0.19 each). If two redos fail, leave the clip out and use the painting. Use Lite only through `art_mode`; never for a core unit.
+- **paintings** (the other 75): NO clips and an empty `clips` list. The camera moves carry the picture, so: no shot longer than 6 seconds, vary the `motion` words from shot to shot (push-in, pull back, pan, tilt, eyes, crop), and prefer pictures full of action, faces and detail that reward a moving camera.
+- Size: like the leaner Gospel units, about 65-80 stills, 2 takes per still (the generator caps it), about 230 images at most. Aim for $30 or less for a lite unit and $10 for a paintings unit.
+- These units condense: pick whole, connected passages that stand on their own and never cut a verse so that its meaning changes. List what was left out.
+- If money runs short `next_unit.py` turns a story into a paintings unit by itself. Do not override it.
+- The worker who banks the third lite unit writes the average real cost of the lite units, and what share of clips had to be redone, into `STATE.md`.
 
 ## Scheduled runs (several run in parallel, every hour)
 Each run works through units one after another: each unit is one sequence from `story-spine.json` (about 8 minutes of film, 60-90 stills).

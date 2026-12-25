@@ -6,8 +6,9 @@
 State file: {"id", "status": claimed|written|stills|selected|clips|banked|blocked, "claimed_at", "updated_at", "images", "clip_seconds", "cost_usd" (copy from review/<id>/manifest.json), "next_step", "notes"}
 A unit not updated for STALE_HOURS and not banked may be resumed by any run. Update the file (and push) after every step."""
 import sys, os, json, glob, datetime as dt
+from art_mode import PLAN, planned
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STALE_HOURS = 2.0; BUDGET_USD = 23500; PRICE_IMAGE = 0.07; PRICE_CLIP_SECOND = 0.22    # deliberately pessimistic prices
+STALE_HOURS = 2.0; BUDGET_USD = 24800; PRICE_IMAGE = 0.07; PRICE_CLIP_SECOND = 0.22    # deliberately pessimistic prices
 DEADLINE = dt.date(2027, 12, 31); GOSPELS_NO_LATER_THAN = dt.date(2027, 12, 31)   # Arjun, 24 Dec 2026: the xAI credits did not expire on 30 Nov; no known expiry now
 now = dt.datetime.now(dt.timezone.utc)
 units = json.load(open(os.path.join(ROOT, 'story-spine.json')))['units']
@@ -36,9 +37,18 @@ pick = next((u for u in order if u['id'] in state and state[u['id']]['status'] n
 resume = pick is not None
 if pick is None: pick = next((u for u in order if u['id'] not in state), None)
 if pick is None: print('NOTHING TO CLAIM: every unit is banked or in progress' + (f' ({len(tier1_open)} core units still open; tier 2 waits for them).' if tier1_open else '.')); sys.exit(5)
+art = state.get(pick['id'], {}).get('art_mode') or planned(pick)
+if art == 'lite' and not resume:      # keep enough money back for every other open unit; if that no longer fits, this one becomes paintings only
+    usd = PLAN['usd']; keep = 0
+    for u in units:
+        s = state.get(u['id'], {})
+        if u.get('tier') == 1 or u['id'] == pick['id'] or s.get('status') in ('banked', 'blocked'): continue
+        m = s.get('art_mode') or planned(u); keep += max(0, usd['paintings' if m == 'lite' and not s else m] - (s.get('cost_usd') or 0))
+    if est + keep + usd['lite'] > BUDGET_USD: art = 'paintings'; print(f'MONEY: ${est:,.0f} spent and ${keep:,.0f} kept for other units, so this story gets paintings instead of clips.')
+print('ART MODE: ' + {'full': 'full (1080p clips)', 'lite': 'lite (720p clips from the Lite model; see "Outside the core" in PIPELINE.md)', 'paintings': 'paintings (NO clips; see "Outside the core" in PIPELINE.md)'}[art])
 print(('RESUME ' if resume else 'NEW ') + json.dumps(pick, ensure_ascii=False))
 if resume: print('previous state: ' + json.dumps(state[pick['id']], ensure_ascii=False))
 if '--claim' in sys.argv:
     s = state.get(pick['id'], dict(id=pick['id'], status='claimed', claimed_at=now.isoformat(timespec='seconds'), images=0, clip_seconds=0, next_step='write episode file', notes=''))
-    s['updated_at'] = now.isoformat(timespec='seconds')
+    s['updated_at'] = now.isoformat(timespec='seconds'); s['art_mode'] = art
     json.dump(s, open(os.path.join(ROOT, 'state', pick['id'] + '.json'), 'w'), indent=1); print('claimed', pick['id'])

@@ -134,7 +134,9 @@ class Clip:
             self.i += 1; self.cur = fr
         fr = self.cur
         if fr.shape[1] != W or fr.shape[0] != H:
-            s = max(W / fr.shape[1], H / fr.shape[0]); fr = cv2.resize(fr, (int(math.ceil(fr.shape[1] * s)), int(math.ceil(fr.shape[0] * s))), interpolation=cv2.INTER_CUBIC)
+            small = fr.shape[1] < W      # 720p clips from the Lite model: enlarge with Lanczos and sharpen lightly
+            s = max(W / fr.shape[1], H / fr.shape[0]); fr = cv2.resize(fr, (int(math.ceil(fr.shape[1] * s)), int(math.ceil(fr.shape[0] * s))), interpolation=cv2.INTER_LANCZOS4 if small else cv2.INTER_CUBIC)
+            if small: fr = cv2.addWeighted(fr, 1.6, cv2.GaussianBlur(fr, (0, 0), 1.6), -0.6, 0)
             y0 = (fr.shape[0] - H) // 2; x0 = (fr.shape[1] - W) // 2; fr = fr[y0:y0 + H, x0:x0 + W]
         return fr
 

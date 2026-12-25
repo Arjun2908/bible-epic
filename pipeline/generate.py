@@ -7,6 +7,7 @@ import sys, os, json, argparse, time, io, traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import art_mode
 
 def full_prompt(ep, still):
     p = still['prompt']
@@ -39,6 +40,9 @@ def main():
     mpath = out + '/manifest.json'
     man = json.load(open(mpath)) if os.path.exists(mpath) else {'episode': ep['id'], 'stills': {}, 'clips': {}, 'log': []}
     only = {x.strip() for x in a.only.split(',') if x.strip()}
+    art = art_mode.mode(ep['id'])
+    if a.mode == 'clips' and art == 'paintings': print(f"{ep['id']} is a paintings-only unit (tier2_plan.json): no clips are made."); return
+    if art == 'lite': os.environ.update(art_mode.LITE_ENV)      # must be set before xai is imported
     if not a.dry_run: import xai
     if a.redo.lower() == 'true' and only:
         import glob
@@ -50,7 +54,7 @@ def main():
         stills = [s for s in ep['stills'] if not only or s['id'] in only]
         if a.mode == 'probe': stills = [s for s in ep['stills'] if s['id'] in (only or {ep['stills'][0]['id']})]
         for s in stills:
-            takes = a.takes or s.get('takes', ep.get('takes', 3))
+            takes = a.takes or min(s.get('takes', ep.get('takes', 3)), 3 if art == 'full' else 2)
             todo = [k for k in range(1, takes + 1) if not os.path.exists(f"{out}/stills/{s['id']}_t{k}.jpg")]
             if not todo: continue
             def job(s=s, todo=todo):
