@@ -231,7 +231,7 @@ P('E11a', "{EMPTY}. From a wide, black plain full of red glow one endless column
 S('E12a', "At night on a bare hill {SAINTS}, about seven of them, sit close together under one cloak and keep watch, looking toward the first grey light at the horizon. {NOHALO}. {NOSMILE}. Medium-wide view.",
   "They sit still and look toward the horizon." + SHUT + SKY + FR)
 S('E13a', "{JOHN_OLD}, writes with a reed pen on a sheet of papyrus on his knees, his face wet with tears and yet comforted; the sheet is seen from behind, so that no writing is seen. {ONE}. {ROCKBG}. {NOWRITE}. {NOHALO}. Medium view.",
-  "His hand moves slowly behind the sheet; he breathes quietly." + N('one man') + SHUT + EYES + FR)
+  "He rests the pen on the blank sheet without moving it and breathes quietly, his eyes lowered; no line and no letter appears on the sheet." + N('one man') + SHUT + EYES + FR)
 S('E13b', "Close view of an old woman who has just died in peace, lying on a plain bed under a wool blanket with closed eyes and folded, work-worn hands, warm morning light on her quiet face. {ONE}. {NOHALO}. Plain, bare wall.",
   "Nothing moves; only the warm light lies on her face.", 'I')
 S('E14a', "On a broad, bright, white cloud in a deep-blue sky sits {JESUS_R}, facing us, with one plain golden crown on his head, and holds {SICKLE}, in his right hand, resting on his knee. {ONE}. No halo. Wide, solemn view.",
