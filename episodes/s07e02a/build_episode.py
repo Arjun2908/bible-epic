@@ -17,7 +17,7 @@ B.update({
  "THRONE": "a high-backed throne of dark wood and ivory on three plain steps",
  "YOUTHS": "four Judean youths of about eighteen with olive-brown skin and short black hair in plain, ankle-length cream linen tunics",
  "ASHP": "Ashpenaz, the chief of the court officials, a heavy, beardless Babylonian man of about fifty with a smooth, worried, kind face, in an ankle-length fringed robe of violet wool and a low round cap",
- "WISE": "astrologers of Babylon, elderly men with long, grey, curled beards in ankle-length robes of white linen with dark-blue fringed shawls and tall, plain, black felt caps",
+ "WISE": "astrologers of Babylon, lean Mesopotamian men between forty and sixty with light-brown skin, clean-shaven faces and completely shaved, bare heads, in ankle-length, fringed robes of saffron-yellow and white linen; no beards, no hats, no caps",
  "ARIOCH": "Arioch, the commander of the king's guard, a scarred, powerful Babylonian man of about forty-five with a square, curled black beard, a pointed bronze helmet and a knee-length dark-red fringed tunic with a wide leather belt",
  "ROOMD": "a simple room with plain, tan mud-brick walls, woven mats on the floor and one small open clay oil lamp; no glass, no chairs",
  "GSTATUE": "an immensely tall, very slender statue of a standing man, all of shining gold, ten times as high as it is wide, as high as a tower, on a low square base",
@@ -64,7 +64,7 @@ M('A11a', "{DANIEL}, stands before a steward, a thin, bearded Babylonian man of 
 P('A12a', "Close view of a plain wooden table: clay bowls with lentils, beans, cucumbers, leeks and green herbs, and one clay jug of clear water. {NOPEOPLE}. {NOWRITE}.")
 M('A14a', "{YOUTHS}, sit round a low table with clay bowls of green vegetables and clay cups of water, eating and laughing quietly; at the far end of the hall other youths sit at rich, golden plates. {NOHALO}. {PALACE}. Medium-wide view.",
   "The four in front eat calmly and smile a little; those far behind sit still." + NIN)
-P('A15a', "Close view of four healthy, bright young Judean faces side by side in morning light, and behind them, out of focus, some pale, puffy, tired ones. {NOHALO}.")
+P('A15a', "Close view of four healthy, bright faces of beardless Judean youths of about eighteen side by side in morning light, all men, bareheaded, short black hair, plain cream tunics; behind them, out of focus, three other beardless youths of the same age with pale, puffy, tired faces. {NOHALO}.")
 M('A17a', "At night {DANIEL}, sits by a small clay lamp over soft clay tablets, and on the wall behind him lies a quiet, golden light without a source. {ONE}. {FORMLESS}. {NOWRITE}. {NOHALO}. {ROOMD}. Medium view.",
   "He reads quietly; only his eyes move; the small flame flickers." + N('one man') + SHUT + EYES)
 M('A19a', "{NEBUCH}, sits on {THRONE}, and leans forward, surprised, to {DANIEL}, who stands before him with three other young Judeans in cream tunics. Exactly five men. {PALACE}. {NOHALO}. Medium-wide view.",
@@ -93,7 +93,7 @@ M('B19a', "Night: {DANIEL}, lies on his mat with open eyes, and quiet, deep gold
 M('B20a', "{DANIEL}, stands on a flat roof in the first light of dawn with lifted open hands and praises God. {ONE}. {NOHALO}. The roofs of Babylon far below. Medium view.",
   "He stands with lifted hands and speaks quietly, his head still." + N('one man') + LIPS)
 P('B21a', "{EMPTY}. One wide sky over a plain: on the left summer sun over ripe fields, on the right winter clouds over bare trees, one single continuous landscape. Very wide view.")
-P('B21b', "Painted as a thought: a golden crown lies on dark steps before an empty throne, and a beam of morning light moves over it. {NOPEOPLE}. {NOWRITE}. Close view.", 'I')
+P('B21b', "Painted as a thought: a plain golden headband, a smooth circlet as wide as a man's head, without points and without jewels, lies on dark brick steps before a plain, empty, square wooden chair in quiet morning light. No arch. {NOPEOPLE}. {NOWRITE}. Close view.", 'I')
 P('B22a', "{EMPTY}. Deep darkness between black rocks, and far within it a clear, warm light. {FORMLESS}. Wide view.")
 M('B25a', "{ARIOCH}, comes hurriedly before {THRONE}, with {NEBUCH}, and points back with his thumb at {DANIEL}, who stands quietly behind him. {THREE}. {PALACE}. {NOHALO}. Medium-wide view.",
   "The man with the helmet speaks and points; the king and the young man stand and sit still with closed lips." + N('three men') + LIPS)
