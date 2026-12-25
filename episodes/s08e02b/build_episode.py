@@ -100,14 +100,10 @@ S('C40a', '1:40', 'T', ['ANDREW'], "Close view of {ANDREW}, by lamplight, his ey
   "He breathes in slowly and a quiet joy comes into his face; his lips stay closed." + EYES + SAME)
 S('C41a', '1:41', 'T', ['ANDREW', 'PETER'], "On a village path at dusk: {ANDREW}, on the left, has hurried up to {PETER}, on the right, holds him by the arm and tells him great news. {TWO}. Behind them there is only a low stone wall and olive trees, out of focus. Medium view.",
   "The man in green speaks eagerly and quietly, holding the other's arm; the broad man listens, astonished, his mouth closed." + LIPS + MANT + SAME)
-S('C41b', '1:41', 'T', ['PETER'], "Close view of {PETER}, listening, startled and full of doubt and hope at once. {ONE}. {NOHALO}. Behind him there are only olive leaves in dusk, out of focus.",
-  "He listens, his brow lifts a little and he breathes in." + SHUT + EYES + SAME)
 S('C42a', '1:42', 'T', ['ANDREW', 'PETER', 'JESUS'], "In front of {LODGE}: {ANDREW}, on the left, brings his brother {PETER}, in the middle, by the arm to {JESUS}, who stands on the right and looks at Peter steadily. {THREE}: three men. {NOHALO}. Medium view.",
   "The man in the cream mantle looks steadily at the broad man in the middle; the two brothers stand still before him." + SHUT + MANT + SAME)
 S('C42b', '1:42', 'T', ['JESUS'], "Close view, head and shoulders, of {JESUS}, looking straight at someone just beside us with a deep, kind, knowing look, speaking. {ONE}. {NOHALO}. Behind him there is only a rough stone wall, out of focus.",
   "He speaks a few quiet words and looks steadily ahead." + LIPS + EYES + SAME)
-S('C42c', '1:42', 'I', ['PETER'], "{PETER}, stands with one hand on a great, solid boulder of pale rock and looks down at it, thinking. {ONE}. {RIVBG}. Medium view.",
-  "He rests his hand on the rock and looks at it, breathing slowly." + SHUT + MANT + SAME)
 # ============ 1:43-51 Philip and Nathanael
 S('C43a', '1:43', 'T', ['JESUS', 'ANDREW', 'PETER'], "In clear morning light on a road that climbs out of the pale Jordan valley toward green hills: {JESUS}, walks in front, and behind him walk {ANDREW}, and {PETER}. {THREE}: three men. {OPENBG}. Wide side view.",
   "The three men walk slowly on in the direction they already face and stay in the picture." + SHUT + MANT + AIR + SAME)
@@ -131,14 +127,10 @@ S('C47a', '1:47', 'T', ['JESUS', 'PHILIP', 'NATHANAEL'], "On a country road: {JE
   "The man in the cream mantle speaks quietly and looks at the tall man; the two others come one slow step nearer." + LIPS + MANT + AIR + SAME)
 S('C47b', '1:47', 'T', ['JESUS'], "Close view of {JESUS}, out of doors, with a warm, glad look in his dark eyes, his lips closed in a slight smile. {ONE}. {NOHALO}. {GBG}.",
   "He speaks a few quiet words with a warm look." + LIPS + EYES + SAME)
-S('C48a', '1:48', 'T', ['NATHANAEL'], "Close view of {NATHANAEL}, standing on a road, astonished, his eyes fixed on someone outside the picture on the right, his hand halfway to his chest. {ONE}. {NOHALO}. {GBG}.",
-  "He stands astonished and asks a short, quiet question, his hand held still." + LIPS + SAME)
 S('C48b', '1:48', 'T', ['NATHANAEL'], "Seen from far away and from above: {NATHANAEL}, sits alone and small in the deep shade of {FIG}, his head bowed, on a sunny green hillside. {ONE}. {OPENBG}. Wide view.",
   "He sits quite still in the shade; the big leaves stir a little." + LIGHT)
 S('C49a', '1:49', 'T', ['NATHANAEL', 'JESUS'], "On a country road: {NATHANAEL}, on the left, stands with bowed head and open hands before {JESUS}, on the right, and confesses his faith. {TWO}. {NOHALO}. {GBG}. Medium view.",
   "The tall man speaks quietly with open hands; the man in the cream mantle looks at him, his mouth closed." + LIPS + MANT + SAME)
-S('C49b', '1:49', 'T', ['NATHANAEL'], "Close view of {NATHANAEL}, all doubt gone, his candid face full of awe. {ONE}. {NOHALO}. {GBG}.",
-  "He speaks a few quiet words, full of awe." + LIPS + EYES + SAME)
 S('C50a', '1:50', 'T', ['JESUS', 'NATHANAEL'], "Close view of two men facing each other: {JESUS}, on the right, has laid his hand on the shoulder of {NATHANAEL}, on the left, and speaks to him. {TWO}. {NOHALO}. {GBG}.",
   "The man in the cream mantle speaks quietly, his hand resting still on the other's shoulder; the other listens, his mouth closed." + LIPS + MANT + SAME)
 S('C51a', '1:51', 'T', ['JESUS', 'NATHANAEL', 'PHILIP', 'ANDREW', 'PETER'], "On a green hillside: {JESUS}, stands on the right, one hand lifted toward the sky, and speaks to four men who stand before him on the left and look up: {NATHANAEL}, {PHILIP}, {ANDREW}, and {PETER}. Exactly five men. {NOHALO}. {OPENBG}. Medium-wide view.",
@@ -150,8 +142,6 @@ S('D01a', '2:1', 'T', [], "{CANA}, on a spring evening: lamps shine in the doorw
   "The people walk slowly on up the lane toward the house." + AIR + LIGHT)
 S('D01b', '2:1', 'T', [], "In {YARD}: {BRIDEGROOM}, and {BRIDE}, sit side by side in the middle behind a low table with bread, olives and figs; round them sit and stand {GUESTS}, glad, with clay cups. Wide view.",
   "The guests turn to one another gladly with closed lips; the bride and the bridegroom look at each other. The lamps burn quietly." + SAME)
-S('D01c', '2:1', 'T', ['MARY_M'], "In {YARD}: {MARY_M}, stands among a few women guests in the background and watches over the feast with attentive eyes, her hands folded. Medium view, she is nearest to us.",
-  "She stands with folded hands and her eyes move over the feast; the women behind her talk quietly." + SHUT + SAME)
 S('D02a', '2:2', 'T', ['JESUS', 'ANDREW', 'PETER', 'PHILIP', 'NATHANAEL'], "In {YARD}: at a low table sit on mats, from left to right, {ANDREW}, {PETER}, then {JESUS}, in the middle, then {PHILIP}, and {NATHANAEL}, with bread and clay cups before them. Exactly five men. {NOHALO}. {YARDBG}. Medium-wide view.",
   "The five men sit at the table; the man in the middle breaks his bread quietly; the others look at him gladly with closed lips. Exactly five men from beginning to end." + SAME)
 S('D03a', '2:3', 'T', [], "Close view: two hands of a servant in grey-brown wool sleeves hold a big clay wine jug quite upside down over a clay cup, and not a drop comes out: it is empty. {HANDS}. {YARDBG}.",
@@ -166,13 +156,13 @@ S('D04b', '2:4', 'T', ['MARY_M'], "Close view of {MARY_M}, by warm lamplight, li
   "She listens and slowly nods once." + SHUT + SAME)
 S('D05a', '2:5', 'T', ['MARY_M'], "{MARY_M}, stands on the left and speaks to three of {SERVANTS}, who stand before her on the right, and points with her open hand toward someone outside the picture on the left. {FOUR}: one woman and three men. {YARDBG}. Medium view.",
   "The woman speaks quietly, her open hand held out; the three servants listen and look where she points." + LIPS + SAME)
-S('D06a', '2:6', 'T', [], "By the wall of a courtyard stand {JARS}: count them from left to right, one, two, three, four, five, six, and no more. {NOPEOPLE}. {NOWRITE}. Lamplight. Wide view straight from the front.",
+S('D06a', '2:6', 'T', [], "By the wall of a courtyard stand {JARS}: count them from left to right, one, two, three, four, five, six, and no more. {NOPEOPLE}. {NOWRITE}. Soft warm evening light falls evenly on the bare wall; there is no lamp, no lantern and no light fitting anywhere in the picture. Wide view straight from the front.",
   "Nothing moves; the lamplight lies still on the six stone jars.")
 S('D06b', '2:6', 'I', [], "Close view: an old Jewish man's hands are held over a clay basin and a second pair of hands holds a small stone cup above them, washing before the meal; clear water lies in the basin. {HANDS}. {YARDBG}.",
-  "The hands hold still over the basin; nothing pours and nothing splashes.")
+  "The thin stream of water runs evenly from the cup over the cupped hands into the basin and stays thin and clear; the hands hold still.")
 S('D07a', '2:7', 'T', ['JESUS'], "By a limestone wall in the courtyard: {JESUS}, stands on the left beside the first of a row of big stone water jars and speaks to two of {SERVANTS}, who stand on the right with empty wooden buckets. {THREE}: three men. {NOHALO}. Medium-wide view.",
   "The man in the cream mantle speaks quietly and holds one open hand toward the jars; the two servants listen." + LIPS + MANT + SAME)
-S('D07b', '2:7', 'T', [], "At a village well at dusk three of {SERVANTS}, lift dripping wooden buckets and set off with full buckets toward a house with lamps. {THREE}: three men. Medium-wide view.",
+S('D07b', '2:7', 'T', [], "At a village well at dusk three of {SERVANTS}, lift dripping wooden buckets and set off with full buckets toward a low village house of rough limestone with a completely flat roof and one lit doorway; no sloping roofs, no tiles, no upper storey. {THREE}: three men. Medium-wide view.",
   "The three men stand with the full buckets and take one slow step toward the house. The water stays in the buckets." + SHUT + SAME)
 S('D07c', '2:7', 'T', [], "Close view from above into a big, wide jar of pale limestone, filled to the very brim with clear water in which lamplight is reflected. No people, no hands.",
   "The clear water lies still and full to the brim, trembling only very slightly. Its colour does not change.")
@@ -208,7 +198,7 @@ S('D15a', '2:15', 'T', [], "Close view: a working man's strong olive-brown hands
 S('D15b', '2:15', 'T', ['JESUS'], "In {COURTB}: {JESUS}, strides forward from the left, {WHIP}, raised in his right hand, his left arm stretched out; before him cattle and sheep hurry away to the right and {SELLERS}, draw back with raised hands. {TASSEL}. {NOHURT}. {NOHALO}. Wide view.",
   "The sheep and cattle hurry on to the right in the direction they already face; the man in the cream mantle stands with his arm stretched out and points the way. The cords hang still. Nobody is struck." + MANT + AIR)
 S('D15c', '2:15', 'T', [], "Sheep and brown cattle run out through a wide, plain, square stone gateway of the temple courts into the daylight, a few men hurrying after them. {NOHURT}. No arches. Medium-wide view.",
-  "The animals run on out through the gateway, away from us." + AIR + SAME)
+  "The animals hurry on in the direction they already face, and the men behind them drive them with empty, open hands." + AIR + SAME)
 S('D15d', '2:15', 'T', ['JESUS'], "In the colonnade: {JESUS}, on the left, with both hands on the edge of a low wooden table that he has just tipped over; coins lie scattered over the paving, and two of {CHANGERS}, on the right, have started back from their stools. {THREE}: three men. {NOHALO}. {COURTBG}. Medium view.",
   "The man in the cream mantle holds the edge of the tipped table; the two men on the right shrink back. The coins lie still on the ground and none flies through the air." + SHUT + MANT + SAME)
 S('D15e', '2:15', 'T', [], "Close view of the paved floor of a temple court: overturned low wooden tables, fallen stools and a great many plain silver and bronze coins scattered over pale stone in sunlight. {NOPEOPLE}. {NOWRITE}.",
@@ -227,14 +217,10 @@ S('D20a', '2:20', 'T', [], "Close view of {LEADERS}: three of them side by side,
   "The man in the middle speaks with raised eyebrows; the two others look at each other." + LIPS + SAME)
 S('D20b', '2:20', 'T', [], "The temple of Jerusalem in the time of Herod seen from below: huge blocks of white limestone, wooden scaffolding and ladders on one unfinished colonnade, and Jewish stonemasons in plain brown tunics dressing a great stone; the tall, plain, square white sanctuary with gold trim rises beyond. No domes, no crosses, no statues. {NOWRITE}. Wide view.",
   "The masons work slowly in their places." + AIR + SAME)
-S('D21a', '2:21', 'T', ['JESUS'], "Close view of {JESUS}, in quiet light, looking down, his open hand on his chest; behind him, faint and out of focus, the square white front of the temple. {ONE}. {NOHALO}.",
-  "He stands still with his hand on his chest and breathes slowly." + SHUT + EYES + SAME)
 S('D22a', '2:22', 'T', [], "{TOMB}. {NOPEOPLE}. {FORMLESS}. {IMAGINED}. No cross anywhere. Medium-wide view.",
   "Nothing moves; the soft dawn light lies still on the stone and on the folded linen." + LIGHT)
 S('D22b', '2:22', 'T', ['PETER', 'ANDREW', 'PHILIP', 'NATHANAEL'], "Scene {UPROOM}: round a low table sit {PETER}, {ANDREW}, {PHILIP}, and {NATHANAEL}, and Peter, leaning forward with one hand lifted, has just remembered a word; the others look at him with dawning understanding. {FOUR}: four men. {IMAGINED}. Medium view.",
   "The broad man speaks quietly with one hand lifted; the three others look at him and one slowly nods. Exactly four men from beginning to end." + LIPS + SAME)
-S('D22c', '2:22', 'I', ['PETER'], "Close view of {PETER}, by lamplight, his eyes wet and shining with faith, one hand on a closed parchment scroll. {ONE}. {NOHALO}. {NOWRITE}. Behind him there is only a whitewashed wall in shadow.",
-  "He looks ahead, breathes in slowly and lays his hand flat on the scroll. His face stays exactly as it is painted." + SHUT + EYES + SAME)
 
 SPK = {(1, 36): 'JB', (1, 38): ['JS', 'DI', 'DI'], (1, 39): 'JS', (1, 41): 'AD', (1, 42): 'JS', (1, 43): 'JS', (1, 45): 'PH', (1, 46): ['NA', 'PH'], (1, 47): 'JS', (1, 48): ['NA', 'JS'], (1, 49): 'NA', (1, 50): 'JS', (1, 51): 'JS',
        (2, 3): 'M', (2, 4): 'JS', (2, 5): 'M', (2, 7): 'JS', (2, 8): 'JS', (2, 10): 'MB', (2, 16): 'JS', (2, 17): 'N', (2, 18): 'LE', (2, 19): 'JS', (2, 20): 'LE'}
