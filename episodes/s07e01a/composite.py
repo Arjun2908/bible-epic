@@ -1,4 +1,4 @@
-"""How the pictures listed as MADE in build_episode.py were painted together from takes of this unit (some of them rejected takes that no longer lie on the release). Results: extra.zip on the release."""
+"""How the pictures listed as MADE in build_episode.py were painted together from takes of this unit (some of them rejected takes that no longer lie on the release). Results: made/ beside this file."""
 import sys; sys.path.insert(0, "pipeline"); import cutout; cutout.D = "out/s07e01a/stills/"; cutout.X = "out/s07e01a/made/"; X = cutout.X
 from cutout import *
 R=np.random.default_rng(1)

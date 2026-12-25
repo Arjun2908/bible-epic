@@ -1,6 +1,6 @@
 """Cut painted figures out of their character sheets and set them into other paintings (compile phase, no credits). Written for s07e01a; example: episodes/s07e01a/composite.py.
 Set D (folder with trailing slash that holds the takes) and X (output folder) first. cut2: full figure on the plain grey sheet background; cutp: portrait half of a sheet; put: paste with height, position, brightness, tint, flip.
-Then zip stills/<new id>_t1.jpg, upload it to the unit release as extra.zip (assemble.yml unzips every zip) and select take 1. Always look at the result: edges, feet, holes in white cloth. Needs opencv-python-headless."""
+Then commit the results as episodes/<id>/made/<new id>_t1.jpg (reuse.py copies them in at assembly) and select take 1. Always look at the result: edges, feet, holes in white cloth. Needs opencv-python-headless."""
 import cv2,numpy as np
 D=''; X=''
 def put(bg,im,al,box,h,cx,by,bright=1.0,tint=None,flip=False):

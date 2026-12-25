@@ -10,6 +10,7 @@ def main():
     path = sys.argv[1]; ep = json.load(open(path, encoding='utf-8')); root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(path))))
     only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 and sys.argv[2] == '--units' else None
     out = os.path.join(root, 'out', ep['id']); os.makedirs(out + '/stills', exist_ok=True); os.makedirs(out + '/clips', exist_ok=True); missing = []
+    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(path)), 'made', '*_t1.jpg')): shutil.copy(f, out + '/stills/')      # pictures made in code without credits (pipeline/cutout.py), kept in the repo
     for r in ep.get('reuse', []):                                  # a picture that lies in the repo (a crop of a character sheet, a map, a text card): {"id", "tag", "file": "episodes/<id>/art/X.jpg", "note"}
         if r.get('file'): shutil.copy(os.path.join(root, r['file']), f"{out}/stills/{r['id']}_t1.jpg")
     lent = [r for r in ep.get('reuse', []) if not r.get('file')]
