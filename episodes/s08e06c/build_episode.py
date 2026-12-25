@@ -170,7 +170,7 @@ S('F11a', "A dignified old Jewish householder of about seventy with a white bear
 
 # ===== G: Matthew 23:37-39
 S('G37a', "{JESUS}, stands on the left on the steps of the temple court and looks out over the flat roofs of {JERUS}, on the right, his face full of grief, tears in his eyes, one hand stretched out toward the city. {ONE}. A heavy grey and golden evening sky, no sun. Medium-wide view.",
-  "He speaks in grief; his outstretched hand sinks a very little. The city is a still painting." + LIPS + MANT + SKY)
+  "He stands like a portrait and speaks quietly in grief; his outstretched hand stays where it is. The city and the hills are a still painting and nothing new appears on them." + LIPS + MANT + SKY)
 S('G37b', "Close view: a brown hen sits on straw beside a mud-brick wall and gathers her small yellow-brown chicks under her spread wings; some chicks look out from under the feathers. No people. Warm light.",
   "The hen settles her wings a very little and the chicks press close to her. No chick runs away and none appears. The hen stays sitting.")
 P('G38a', "{COURTB}, wholly empty at nightfall: bare paving, long shadows, one dry leaf on the stone. {NOPEOPLE}: the whole court is deserted. A dark blue evening sky. Very wide view.", 'I')
