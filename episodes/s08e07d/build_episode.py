@@ -31,7 +31,7 @@ SP = {('MAT', 27, 4): ['JU', 'CP', 'CP'], ('MAT', 27, 6): 'CP', ('MAT', 27, 9): 
  ('JHN', 19, 3): 'SO', ('JHN', 19, 4): 'PI', ('JHN', 19, 5): 'PI', ('JHN', 19, 6): ['CP', 'PI', 'PI'], ('JHN', 19, 7): 'CP', ('JHN', 19, 9): 'PI', ('JHN', 19, 10): 'PI', ('JHN', 19, 11): 'JS', ('JHN', 19, 12): 'CP', ('JHN', 19, 14): 'PI', ('JHN', 19, 15): ['CP', 'PI', 'CP']}
 SP[('JHN', 18, 37)] = ['PI', 'JS', 'JS']
 beats([('MAT', 27, 1, 10), ('JHN', 18, 28, 40), ('LUK', 23, 6, 12), ('JHN', 19, 1, 16)], SP)
-def P(i, prompt, tag='I'): S(i, prompt, '', tag); author._clips.pop()       # a picture without a clip
+def P(i, prompt, tag='I'): S(i, prompt, '', tag)       # a picture without a clip (author.S makes none for an empty motion)
 STAY = " Everyone else stays exactly in place."; THEIR = " Lips barely part: no mouth opens wide and no teeth show."; SHUT = " Lips stay closed; the face stays as serious as it is painted."
 REF('REF-PILATE', "Character reference sheet of {PILATE}: full-body front view standing and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, empty hands. {SHEETBG}.")
 REF('REF-JESUS-MOCKED', "Character reference sheet of {JESUS_M}: full-body front view standing and a head-and-shoulders portrait side by side, plain dark-grey background. The attached portrait shows the same man; keep his face, his hair and his beard exactly. One person only, shown twice, empty hands. No blood, no wounds. {NOHALO}. {SHEETBG}.", ['JESUS'])

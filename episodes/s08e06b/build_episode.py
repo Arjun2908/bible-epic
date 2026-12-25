@@ -37,7 +37,7 @@ SP = {**JSALL, ('MAT', 20, 21): ['JS', 'MZ'], ('MAT', 20, 22): ['JS', 'JS', 'BR'
  ('LUK', 19, 5): 'JS', ('LUK', 19, 7): 'CR', ('LUK', 19, 8): 'ZA', ('LUK', 19, 9): 'JS', ('LUK', 19, 10): 'JS', ('JHN', 12, 5): 'JU', ('JHN', 12, 7): 'JS', ('JHN', 12, 8): 'JS', ('LUK', 19, 33): 'OW', ('LUK', 19, 34): 'DI', ('LUK', 19, 38): 'CR', ('LUK', 19, 39): 'PH'}
 SP[('LUK', 18, 41)] = ['JS', 'BM', 'BM']; SP[('LUK', 18, 42)] = ['JS', 'JS']; SP[('MAT', 20, 23)] = ['JS', 'JS']
 beats([('MAT', 20, 17, 28), ('LUK', 18, 35, 43), ('LUK', 19, 1, 10), ('JHN', 12, 1, 8), ('LUK', 19, 28, 44)], SP)
-def P(i, prompt, tag='I'): S(i, prompt, '', tag); author._clips.pop()       # a picture without a clip
+def P(i, prompt, tag='I'): S(i, prompt, '', tag)       # a picture without a clip (author.S makes none for an empty motion)
 STAY = " Everyone else stays exactly in place."; THEIR = " Lips barely part: no mouth opens wide and no teeth show."; SHUT = " Lips stay closed; the face stays as serious as it is painted."
 REF('REF-BLIND-JERICHO', "Character reference sheet of {BLINDJ}: full-body front view standing and a head-and-shoulders portrait side by side, plain warm-grey background. His eyes are open, plain dark brown. One person only, shown twice, empty hands. {SHEETBG}.")
 REF('REF-ZACCHAEUS', "Character reference sheet of {ZACCH}: full-body front view standing and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, empty hands. {SHEETBG}.")
