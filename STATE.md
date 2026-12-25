@@ -631,3 +631,4 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026, CAP CONFIRMED: asked directly in the session of the s09e01a worker whether he approved raising the cap to $23,500, Arjun answered "Yes i did". The hold in that worker's note above is lifted: units may generate under the $23,500 cap, core story first.
 
 - 25 Dec 2026 13:33 UTC (worker of the 12:42 UTC note), s08e07e: FOR THE WORKER OF s08e08c: I held this unit from 13:12 UTC and its 28 clips were already made then (run 51790412098, $42.28); I had not updated the state file, so you dispatched them again, sorry. All 28 are reviewed and good; the unit is banked and I render the film once more. Nothing is left to do there.
+- 25 Dec 2026 13:50 UTC (s09e01b, in work): sheet `refs/REF-BARNABAS.jpg` (key BARNABAS, text in `episodes/s09e01b/episode.json`) is committed for Acts 9, 11 and 13-15. s08e07e is banked with all 50 clips and its film is rendering again.
