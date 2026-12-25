@@ -16,7 +16,7 @@ B.update({
  "PALACE": "a hall in the palace of Samaria with plain walls of smooth, dressed cream-coloured stone, small panels of carved ivory, square wooden pillars and a low throne of dark wood inlaid with ivory; no arches, no windows, no round columns",
  "PALBG": "Behind there is only a plain wall of cream-coloured stone, out of focus",
  "DRY": "a parched land: cracked, grey-brown earth, dead bushes and leafless trees under a hard, white, cloudless sky",
- "DRYBG": "Behind there are only bare, dry, brown hills under a hard, white sky, out of focus",
+ "DRYBG": "Behind there are only bare, dry, brown hills under a hazy, dusty, pale-ochre sky, painted with visible brushstrokes, out of focus",
  "CHERITH": "a narrow, deep, rocky ravine of brown and ochre stone, with a small clear brook running over stones between a few green bushes",
  "GATEZ": "the plain, square gateway of a small walled Phoenician coast town of pale stone; no towers, no arches, no domes",
  "KITCHEN": "a small, poor, dim room with plastered mud-brick walls, a clay oven on the floor, one large clay flour jar and one small clay oil jug; no windows, no pictures",
@@ -26,7 +26,7 @@ B.update({
  "CARBG": "Behind there are only rocks, low bushes and the open sky, out of focus",
  "BAALP": "prophets of Baal, shaven-headed, clean-shaven men in long, fringed robes of dark red and black",
  "BALTAR": "a high, square altar of smooth, dark dressed stone with cut wood stacked on it and no fire",
- "ALTAR12": "a low, square, waist-high altar built of exactly twelve rough, unhewn field stones, no steps, no carving",
+ "ALTAR12": "a low, rough, waist-high altar built of only twelve very large, unhewn boulders in two layers, six below and six on top of them, so that from in front only three huge boulders are seen side by side in the lower layer and three in the upper layer; no small stones, no bricks, no steps",
  "TRENCH": "a shallow trench dug all round it in the bare earth",
  "SERVANT": "his servant, a wiry young man of about twenty with curly black hair and a thin black beard, in a knee-length tunic of plain ochre wool",
  "PROPHS": "bearded Israelite men of all ages in plain tunics and rough hair mantles",
@@ -63,7 +63,7 @@ V('B04a', "In the ravine {ELIJAH}, kneels at a small clear brook and drinks from
 V('B05a', "Seen from high above: {ELIJAH}, small, climbs down with a plain staff into {CHERITH}. {ONE}. Very wide view.", "He takes slow steps down the path.", 1)
 V('B06a', "On a rock beside the brook two big black ravens have just landed, one with a piece of flat bread and one with a piece of dark cooked meat in its beak, in front of {ELIJAH}, who sits and holds out his open hand. {ONE}. Dawn light. Medium view.", "The two ravens stand on the rock and lower their heads; the man holds out his hand and does not move. Exactly two birds from beginning to end.", 1)
 V('B06b', "Close view: a black raven holds a piece of flat bread in its beak; behind it, out of focus, brown rock and evening light. {NOPEOPLE}.", "The bird turns its head a little and stands still.")
-V('B07a', "{ELIJAH}, stands in the dry bed of a brook between hot stones and cracked mud and looks up at an empty white sky. {ONE}. Medium-wide view.", "He looks up at the sky and slowly lowers his head." + SHUT, 1)
+V('B07a', "{ELIJAH}, stands in the dry bed of a brook between hot stones and cracked mud and looks up at an empty, hot, pale-yellow sky, painted with visible brushstrokes. {ONE}. Medium-wide view.", "He looks up at the sky and slowly lowers his head." + SHUT, 1)
 # ===== the widow
 V('B08a', "Portrait of the face of {ELIJAH}, listening with closed eyes, his hair and beard dusty. {ONE}, only one head and one pair of shoulders. {DRYBG}. {NOHALO}.", "He opens his eyes slowly and looks ahead." + SHUT, 1)
 V('B09a', "Seen from behind, {ELIJAH}, walks with a plain staff along a dry coast road toward a small walled town by the sea. {ONE}. Very wide view.", "He walks slowly on, away from us, seen from behind the whole time." + AIR, 1)
@@ -119,7 +119,7 @@ V('D31b', "{ELIJAH}, sets a heavy rough stone on a low, half-built altar of fiel
 P('D32a', "{ALTAR12}, with {TRENCH}. {NOPEOPLE}. On a bare mountain top in evening light. Medium view.")
 V('D33a', "{ELIJAH}, lays split wood on {ALTAR12}. {ONE}. {CARBG}. Medium view.", "He lays one piece of wood on the others." + SHUT, 1)
 V('D34a', "Four Israelite men pour water from four big clay waterpots over {ALTAR12}, stacked with wood and covered pieces of an offering. {NOBLOOD}. Exactly four men. {CARBG}. Medium view.", "The water pours steadily from the four pots and runs down over the stones.", 4)
-P('D35a', "Low, near view: water runs down over rough stones and dripping wood and fills a trench in the earth to the brim, mirroring the evening sky. {NOPEOPLE}. {NOBLOOD}.")
+P('D35a', "Low, near view of the foot of {ALTAR12}: water streams down over the huge wet boulders into a narrow, shallow trench, only as wide as a man's forearm is long, that is dug close round the altar in bare earth and is now full of water to the brim. No pond, no river, no hillside. {NOPEOPLE}. {NOBLOOD}.")
 V('D36a', "In the low evening light {ELIJAH}, stands alone before {ALTAR12}, wet and stacked with dripping wood, and prays with lifted face and open hands; far behind, small, the silent crowd. {NOHALO}. No fire. Wide view.", "He prays, his hands still. No fire and no light appears." + SAY)
 V('D37a', "Portrait of the face of {ELIJAH}, looking up and praying with burning longing. {ONE}, only one head and one pair of shoulders. Only evening sky behind. {NOHALO}.", "He speaks upward; his eyes stay natural." + SAY + EYES, 1)
 V('D38a', "One immense, straight pillar of white-gold fire falls from the open sky onto the low stone altar, which vanishes in it; stones burst in the heat, steam rises from the trench. {FORMLESS}. The crowd far off falls back. {ELIJAH}, small, stands before it with lifted arms. Wide view.", "The pillar of fire stands and burns, streaming downward from the sky; steam rises. The small man stands still.")
@@ -128,7 +128,7 @@ V('D39a', "A great crowd of {ISR}, all fallen on their faces on a mountain top, 
 P('D40a', "At dusk a long line of {BAALP}, their hands bound, is led down a dark mountainside by many {ISR}, toward a narrow river valley in deep shadow; all seen from behind, small. {NOBLOOD}. No weapons drawn. Very wide view.")
 # ===== the rain
 V('E41a', "At nightfall {ELIJAH}, points up the mountain and speaks to {AHAB}, who stands pale and shaken before him. {TWO}. {CARBG}. {NOHALO}. Medium view.", "Elijah speaks and keeps his arm still; Ahab listens." + SAY, 2)
-V('E42a', "On the bare summit of a mountain high above the sea {ELIJAH}, crouches on the ground, bent forward, his face between his knees. {ONE}. {NOHALO}. Wide view.", "He crouches quite still; only his mantle stirs a very little.", 1)
+V('E42a', "On the bare summit of a mountain high above the sea {ELIJAH}, sits crouched on the ground with both knees drawn up high, his arms round his shins and his head sunk down deep between his two knees, so that his face is hidden and only his wild grey-black hair is seen between the knees. {ONE}. Calm sea far below. {NOHALO}. Wide view.", "He crouches quite still; only his mantle stirs a very little.", 1)
 V('E43a', "On a rocky edge high above a wide, calm, empty sea stands {SERVANT}, a hand over his eyes, and looks out. {ONE}. No cloud in the sky. Wide view.", "He looks out over the sea and slowly shakes his head.", 1, 'T')
 P('E44a', "{EMPTY}. Over a vast, dark-blue evening sea under a clear sky rises one single tiny white cloud, no bigger than a man's hand, far away on the horizon. Very wide view.")
 V('E44b', "{SERVANT}, out of breath, points back over his shoulder to the sea, and {ELIJAH}, has risen to his feet, his eyes alight. {TWO}. {NOHALO}. Medium view.", "The young man speaks and keeps his arm pointed; Elijah lifts his head." + SAY, 2)

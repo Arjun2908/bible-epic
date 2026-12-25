@@ -60,7 +60,7 @@
   "PALACE": "a hall in the palace of Samaria with plain walls of smooth, dressed cream-coloured stone, small panels of carved ivory, square wooden pillars and a low throne of dark wood inlaid with ivory; no arches, no windows, no round columns",
   "PALBG": "Behind there is only a plain wall of cream-coloured stone, out of focus",
   "DRY": "a parched land: cracked, grey-brown earth, dead bushes and leafless trees under a hard, white, cloudless sky",
-  "DRYBG": "Behind there are only bare, dry, brown hills under a hard, white sky, out of focus",
+  "DRYBG": "Behind there are only bare, dry, brown hills under a hazy, dusty, pale-ochre sky, painted with visible brushstrokes, out of focus",
   "CHERITH": "a narrow, deep, rocky ravine of brown and ochre stone, with a small clear brook running over stones between a few green bushes",
   "GATEZ": "the plain, square gateway of a small walled Phoenician coast town of pale stone; no towers, no arches, no domes",
   "KITCHEN": "a small, poor, dim room with plastered mud-brick walls, a clay oven on the floor, one large clay flour jar and one small clay oil jug; no windows, no pictures",
@@ -70,7 +70,7 @@
   "CARBG": "Behind there are only rocks, low bushes and the open sky, out of focus",
   "BAALP": "prophets of Baal, shaven-headed, clean-shaven men in long, fringed robes of dark red and black",
   "BALTAR": "a high, square altar of smooth, dark dressed stone with cut wood stacked on it and no fire",
-  "ALTAR12": "a low, square, waist-high altar built of exactly twelve rough, unhewn field stones, no steps, no carving",
+  "ALTAR12": "a low, rough, waist-high altar built of only twelve very large, unhewn boulders in two layers, six below and six on top of them, so that from in front only three huge boulders are seen side by side in the lower layer and three in the upper layer; no small stones, no bricks, no steps",
   "TRENCH": "a shallow trench dug all round it in the bare earth",
   "SERVANT": "his servant, a wiry young man of about twenty with curly black hair and a thin black beard, in a knee-length tunic of plain ochre wool",
   "PROPHS": "bearded Israelite men of all ages in plain tunics and rough hair mantles"
@@ -1668,7 +1668,7 @@
    "refs": [
     "ELIJAH"
    ],
-   "prompt": "{ELIJAH}, stands in the dry bed of a brook between hot stones and cracked mud and looks up at an empty white sky. {ONE}. Medium-wide view."
+   "prompt": "{ELIJAH}, stands in the dry bed of a brook between hot stones and cracked mud and looks up at an empty, hot, pale-yellow sky, painted with visible brushstrokes. {ONE}. Medium-wide view."
   },
   {
    "id": "B08a",
@@ -2070,7 +2070,7 @@
    "id": "D35a",
    "tag": "T",
    "refs": [],
-   "prompt": "Low, near view: water runs down over rough stones and dripping wood and fills a trench in the earth to the brim, mirroring the evening sky. {NOPEOPLE}. {NOBLOOD}."
+   "prompt": "Low, near view of the foot of {ALTAR12}: water streams down over the huge wet boulders into a narrow, shallow trench, only as wide as a man's forearm is long, that is dug close round the altar in bare earth and is now full of water to the brim. No pond, no river, no hillside. {NOPEOPLE}. {NOBLOOD}."
   },
   {
    "id": "D36a",
@@ -2129,7 +2129,7 @@
    "refs": [
     "ELIJAH"
    ],
-   "prompt": "On the bare summit of a mountain high above the sea {ELIJAH}, crouches on the ground, bent forward, his face between his knees. {ONE}. {NOHALO}. Wide view."
+   "prompt": "On the bare summit of a mountain high above the sea {ELIJAH}, sits crouched on the ground with both knees drawn up high, his arms round his shins and his head sunk down deep between his two knees, so that his face is hidden and only his wild grey-black hair is seen between the knees. {ONE}. Calm sea far below. {NOHALO}. Wide view."
   },
   {
    "id": "E43a",
@@ -2549,7 +2549,55 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-AHAB": 2,
+  "REF-JEZEBEL": 1,
+  "REF-OBADIAH-STEWARD": 2,
+  "REF-WIDOW-ZAREPHATH": 1,
+  "REF-SON-ZAREPHATH": 1,
+  "A30a": 1,
+  "A32a": 1,
+  "B01b": 1,
+  "B01c": 2,
+  "B02a": 2,
+  "B03a": 1,
+  "B04a": 1,
+  "B05a": 1,
+  "B06a": 1,
+  "B06b": 2,
+  "B09a": 1,
+  "B12b": 2,
+  "B16a": 2,
+  "B16b": 1,
+  "C02a": 1,
+  "C06a": 1,
+  "C13a": 2,
+  "D20a": 1,
+  "D21a": 1,
+  "D21b": 1,
+  "D22a": 1,
+  "D23a": 2,
+  "D24a": 1,
+  "D25a": 2,
+  "D26a": 1,
+  "D26b": 1,
+  "D27a": 1,
+  "D28a": 1,
+  "D29a": 1,
+  "D30a": 2,
+  "D31a": 1,
+  "D37a": 1,
+  "D38a": 1,
+  "D38b": 2,
+  "D39a": 1,
+  "D40a": 1,
+  "E43a": 1,
+  "E44a": 2,
+  "E44b": 1,
+  "E45a": 1,
+  "E46a": 1,
+  "E46b": 1
+ },
  "cues": {},
  "card_title": "The God Who Answers by Fire",
  "card_notes": [
