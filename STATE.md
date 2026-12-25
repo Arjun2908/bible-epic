@@ -730,3 +730,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026 16:50 UTC (s04e01f, Joshua 22-24, paintings, in work): takes JOSHUA_OLD from s04e01c and PHINEHAS from s03e05e, designs no sheet. Blocks for Judges 1-2: SHILOH, GOODLAND, BIGSTONE, OAK. Joshua 24:2-7 borrows 18 pictures of Genesis and Exodus.
 
 - 25 Dec 2026 17:05 UTC (s04e02a, Judges 1-3, in work): sheets made here: `refs/REF-OTHNIEL-OLD.jpg` (OTHNIEL_OLD, derived from REF-OTHNIEL), `refs/REF-EHUD.jpg`, `refs/REF-EGLON.jpg`. Blocks for the other units of Judges in `episodes/s04e02a/build_episode.py`: BAAL (the idol), MOABM, FORD (the Jordan fords, also 7:24 and 12:5), PALMS, ANGELG (the angel of the LORD with empty hands, 6:11 and 13:3).
+
+- 25 Dec 2026 17:05 UTC (s03e06c, Deuteronomy 18-28 selected, banked, a paintings unit): 74 paintings, 11 borrowed, no redo, real cost $9.23. Blocks to copy: FARMER, NEIGHBOR, PRIEST, TOWNH, EXILES, DARKW. Lesson for units that borrow pictures: write the `shots` into episode.json only after the LAST stills run. With borrowed pictures in the shots the gate in `generate.yml` fails (UNKNOWN ART), because only `assemble.yml` merges them (nothing was generated or charged).
