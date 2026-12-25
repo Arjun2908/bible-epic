@@ -3,7 +3,7 @@
 usage: reuse.py EPISODE.json [--units s01e01a,... | --no-fetch]   (needs gh; copies files, generates nothing, costs nothing; --no-fetch only writes the merged episode.json, enough for laying shots)
 Writes out/<id>/stills/<reuse id>_t1.jpg and out/<id>/clips/V-<reuse id>.mp4, and out/<id>/episode.json: the episode with an ordinary still and clip entry for every borrowed picture.
 Lay the shots in that copy (or copy the shots back) and give it to gate.py, mix.py and assemble.py. Never give it to generate.py."""
-import sys, os, json, shutil, subprocess, zipfile, tempfile
+import sys, os, glob, json, shutil, subprocess, zipfile, tempfile
 REPO = 'Arjun2908/bible-epic'
 def gh(*a): return subprocess.run(['gh', 'api', *a], check=True, capture_output=True).stdout
 def main():
