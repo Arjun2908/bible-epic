@@ -17,7 +17,7 @@ B.update({
  "TOMBIN": "inside a small, bare burial chamber cut into pale limestone, with one long, low stone bench along the wall, lit only by grey daylight that falls through the low doorway; no writing, no pictures, no lamps",
  "LINEN": "long strips and folds of plain white linen cloth",
  "OTHERM": "the other Mary, a Jewish woman of about fifty-five with olive-brown skin, a broad, lined, motherly face and grey hair under a dark-grey head shawl, in an ankle-length dress of dull plum-brown wool",
- "ANGEL": "an angel in the form of a tall, beardless young man, his calm, grave face bright as lightning with a white radiance, yet its eyes, nose and mouth can clearly be seen, in a plain, long-sleeved, ankle-length robe as white as snow; no wings, no halo, no crown, no weapon",
+ "ANGEL": "an angel in the form of a tall, beardless young man with short dark curly hair, his calm, grave face bright as lightning with a white radiance, yet its eyes, nose and mouth can clearly be seen, in a plain, long-sleeved, ankle-length robe as white as snow; no wings, no halo, no crown, no weapon",
  "ANGELSW": "two angels in the form of beardless young men with calm, grave faces, in plain, long-sleeved, ankle-length robes of pure white; no wings, no halos",
  "WATCH": "four guards, clean-shaven soldiers in knee-length rust-brown and off-white wool tunics, plain shirts of dull iron mail and simple round iron helmets without any crest or plume",
  "GARDENBG": "Behind there are only olive trees and bushes of a garden in early morning light, out of focus: no buildings",
@@ -46,8 +46,8 @@ S('A03a', "Close view, from the chest up, of {ANGEL}. {ONE}. The background is p
   "He looks calmly ahead. His face shines the whole time. His robe hangs still. No wings and no rays appear.")
 S('A04a', "On the grass before a face of pale limestone {DAWN}, lit hard by a strong white light from the right: {WATCH}, two of them fallen to the ground as if dead, two sinking to their knees with their arms before their eyes. {FOUR}: four men. No blood, no wounds. Medium-wide view.",
   "The two kneeling men tremble and hold their arms before their eyes; the two on the ground lie motionless. Exactly four men. The light stays the same." + KEEP)
-S('A05a', "Before the open tomb in the garden: {ANGEL}, stands on the right with one open hand held out in kindness; on the left {MAGD}, and {OTHERM}, cling to each other in fear and look at him. {THREE}. Medium view.",
-  "The two women hold each other and look at him; the bright figure stands still, his open hand staying where it is. Exactly three people. No wings and no rays appear." + KEEP)
+S('A05a', "Before the open tomb in the garden: {ANGEL}, stands on the right with one open hand held out in kindness; on the left {MAGD}, and {OTHERM}, cling to each other in fear and look at him. {THREE}. His brightness is even and soft like white cloth in strong light: no sparks, no flashes, no rays, no ring round his head. The tomb is a plain square opening in rough rock, no masonry, no arch. Medium view.",
+  "The two women hold each other and look at him; the bright figure stands still, his open hand staying where it is. Exactly three people. No wings, no rays and no sparks appear." + KEEP)
 S('A06a', "Seen from inside the tomb: {TOMBIN}. On the bench lie only {LINEN}, no body. In the low, bright doorway {MAGD}, and {OTHERM}, bend down and look in with great eyes. {TWO}: two women. Medium-wide view.",
   "The two women look in without moving; one slowly lays her hand on her breast. Nothing on the bench moves. Exactly two women." + KEEP)
 S('A07a', "Close view of the faces of {MAGD}, on the left and {OTHERM}, on the right, side by side, listening, fear turning into wonder, lit softly from the front. {TWO}: two women. {GARDENBG}.",
