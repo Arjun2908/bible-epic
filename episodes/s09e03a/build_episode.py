@@ -62,7 +62,7 @@ REF('REF-SERGIUS-PAULUS', "Character reference sheet of {SERGIUS}: full-body fro
 # ===== A: 13:1-12 sent out; Cyprus
 S('A01a', "In {ANTROOM}: exactly five men sit side by side on mats and face us, from left to right {BARNABAS}, then {SIMEON_N}, then {LUCIUS}, then {MANAEN}, and at the right end {PAUL}. {NOSMILE}. {EMPTYH}. Medium-wide view.",
   "The five men sit still and breathe; one turns his eyes to his neighbour. Exactly five men from beginning to end." + FR)
-S('A02a', "In {ANTROOM}: {CHURCHA}, about twenty of them, kneel close together in prayer with open hands and lifted faces; an empty table with an empty bowl stands at the wall. Dim early daylight. {FORMLESS}. {NOHALO}. Wide view.",
+S('A02a', "In {ANTROOM}: about twenty men and women of Antioch, bearded Jews, clean-shaven Greeks and dark-skinned North Africans, kneel close together in prayer with open hands and lifted faces; an empty table with an empty bowl stands at the wall. Dim early daylight. {FORMLESS}. {NOHALO}. Wide view.",
   "The people kneel still and pray, each in the posture he is painted in. The light stays exactly as it is painted." + FR)
 S('A02b', "Close view of {SIMEON_N}, his eyes lifted, listening inwardly, deeply stirred, his lips closed. {ONE}. {ANTBG}.",
   "He stands quite still like a portrait and listens. No light appears." + EYES + FR, 'I')
