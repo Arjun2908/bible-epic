@@ -51,7 +51,7 @@ for i, k in (('REF-ANANIAS-HIGH-PRIEST', 'ANANIAS_H'), ('REF-FELIX', 'FELIX'), (
 
 # ===== A: Acts 24 before Felix
 S('A01a', "On the paved road into {CAES}: {ANANIAS_H}, walks in front, behind him four {ELDERSJ}, and {TERT}, with a closed scroll case under his arm. Exactly six men. {GRAVE}. {DAYL}. Medium-wide view.",
-  "The six men walk one slow step in the direction they already face and stay the same size. Exactly six men." + AIR + SKY)
+  "The six men stand still in their places and look ahead with closed lips; only their chests rise and fall. Exactly six men." + AIR + SKY)
 S('A02a', "In {HALLC}: {FELIX}, sits on {SEAT}, on the right; {TERT}, stands before him and bows with one hand on his breast; on the left, some way off, stands {PAUL}, beside {SOLDP}. {CHAINP}. {FOUR}: four men. Medium-wide view.",
   "The lawyer bows a very little and speaks smoothly; the governor listens; Paul and the soldier stand still. Exactly four men." + LIPS + FR)
 S('A03a', "Close view of {TERT}, flattering, one hand laid on his breast, his smile thin and his lips just parted. {ONE}. {HBG}.",
@@ -66,7 +66,7 @@ S('A08a', "{FELIX}, seated on {SEAT}, turns his head from {TERT}, who stands on 
 S('A09a', "In {HALLC}: {ANANIAS_H}, and three {ELDERSJ}, stand close together, nod grimly and look to the right. {FOUR}: four men. Medium view.",
   "The four men look to the right; one nods a very little. Their lips stay closed. Exactly four men." + FR)
 S('A10a', "{FELIX}, seated on {SEAT}, on the left, holds out one hand and gives a sign to {PAUL}, who steps forward on the right, his open right hand lifted a little. {CHAINP}. {TWO}. {HBG}. Medium view.",
-  "The governor's hand sinks slowly to his knee; Paul begins to speak, his open hand still. Exactly two men." + LIPS + FR)
+  "The governor keeps his hand stretched out; Paul speaks, his open hand still, and does not take another step. Exactly two men." + LIPS + FR)
 P('A11a', "{EMPTY}. A dusty pilgrim road climbs through bare hills toward a small, walled city of pale limestone on a ridge, whose roofs are all low and flat, with one plain, square-fronted white temple building in its middle. The hills behind are empty. No towers, no spires, no domes, no minarets. Early summer light, pale blue sky. Wide view.")
 R(24, 11, 's09e04a', 'C15a')
 S('A12a', "In {COURTB}: {PAUL}, stands alone and quiet in prayer with open hands beside a square white pillar; other worshippers walk past far behind him. No chain. {DAYL}. Medium-wide view.",
@@ -116,7 +116,7 @@ S('B05a', "In a plain hall of pale limestone in Jerusalem: {FESTUS}, has risen f
 S('B06a', "In {HALLC}: {FESTUS}, sits upright on {SEAT}, both hands on its arms, and gives an order with a small movement of his head to {CENTC}, who stands before him on the left. {TWO}. Medium view.",
   "The governor nods once; the centurion stands upright and listens. Exactly two men." + LIPS + FR)
 S('B07a', "In {HALLC}: {FESTUS}, sits on {SEAT}, in the middle; before him stands {PAUL}, and in a half circle round Paul six {ELDERSJ}, all speaking at once and pointing at him. {CHAINP}. Exactly eight men. Wide view.",
-  "The elders speak all at once with small movements of their hands; Paul stands quite still in their midst. No one touches him. Exactly eight men." + LIPS + FR)
+  "The elders speak all at once with small movements of their hands; Paul stands quite still in their midst. No one touches him. No new man appears." + LIPS + FR)
 S('B08a', "{PAUL}, stands upright before the judgment seat and answers with one hand laid on his breast. {CHAINP}. {ONE}. {HBG}. Medium-close view.",
   "He speaks firmly and quietly, his hand on his breast." + LIPS + EYES + FR)
 S('B09a', "{FESTUS}, leans forward on {SEAT}, and asks {PAUL}, who stands below him on the left, a question, glancing sideways at the elders whose shoulders are seen at the right edge. {CHAINP}. Medium view.",
@@ -129,7 +129,7 @@ S('B12a', "{FESTUS}, on {SEAT}, bends to two advisers in plain white togas who s
   "One adviser whispers; the governor listens and nods once a very little. Exactly three men." + LIPS + FR)
 P('B12b', "{EMPTY}. Beyond a stone harbour mole the wide blue sea lies open under a high, pale morning sky, and far out one very small trading ship with one square cream sail stands toward the west. No sun disc. Wide view.", 'I')
 S('B13a', "At the harbour gate of Caesarea {FESTUS}, on the right, welcomes {AGRIPPA}, and {BERNICE}, who come toward him from the left, with two servants far behind them. {DAYL}. Medium-wide view.",
-  "The king and the queenly woman stand; the governor bows his head a very little. Everyone stays where he stands." + SKY + FR)
+  "The king and the woman stand still; the governor bows his head a very little. The sea and the ships far behind are a still painting. Everyone stays where he stands." + SKY + FR)
 S('B14a', "On a flat, shaded roof terrace above the sea: {FESTUS}, {AGRIPPA}, and {BERNICE}, sit on low couches round a small table with fruit; Festus explains something with spread hands. {THREE}: three people. {DAYL}. Medium view.",
   "The governor explains, his hands spread; the two others listen with closed lips. Exactly three people." + LIPS + SKY + FR)
 S('B16a', "Close view of {FESTUS}, explaining, one finger laid in his other palm as if naming a rule. {ONE}. A pale sky and a plain white wall behind.",
@@ -139,15 +139,15 @@ S('B18a', "{AGRIPPA}, and {BERNICE}, sit side by side on a low couch in front of
 S('B19a', "Close view of {AGRIPPA}, who has stopped with a grape between his fingers and looks up, suddenly interested. {ONE}. A plain white wall behind.",
   "He looks up attentively and stays quite still; his lips are closed." + EYES + FR)
 S('B20a', "{FESTUS}, shrugs with open, empty hands, at a loss, while {AGRIPPA}, opposite him, thinks with his hand at his chin. {TWO}. A plain white wall behind. Medium view.",
-  "The governor speaks and lets his hands sink a very little; the king listens. Exactly two men." + LIPS + FR)
+  "The governor speaks, his open hands still; the king listens, his hand at his chin. Exactly two men." + LIPS + FR)
 S('B21a', "In {ROOMC}: {PAUL}, sits on the edge of the low bed in evening light, his folded hands on his knees, and waits. {CHAINP}. {ONE}. Medium view.",
   "He sits quite still and breathes slowly; his lips are closed. The sea outside is a flat painted surface that does not move." + FR, 'I')
 S('B22a', "Close view of {AGRIPPA}, and {BERNICE}, side by side; the king says one sentence with quiet eagerness, the woman looks at him. {TWO}. A plain white wall behind.",
   "The king speaks; the woman listens with closed lips. Exactly two people." + LIPS + FR)
 S('B23a', "In {AUD}: {AGRIPPA}, and {BERNICE}, walk side by side in great splendour down the middle toward the two gilded chairs, seen from the front, while on both sides {GRANDEES}, stand and bow. Wide view.",
-  "The two walk one slow, stately step toward us and stop; the people on both sides hold their bow." + FR)
+  "The two stand side by side in the middle, stately and still, and look ahead; the people on both sides hold their bow." + FR)
 S('B23b', "In {AUD}: through a plain square doorway at the back {SOLDP}, leads in {PAUL}, small, plain and upright in his dark-grey tunic between the rows of {GRANDEES}. {CHAINP}. Wide view.",
-  "Paul and the soldier walk one slow step forward; the people on both sides turn only their eyes to him." + FR)
+  "Paul and the soldier behind him stand still; the people on both sides turn only their eyes to him." + FR)
 S('B24a', "In {AUD}: {FESTUS}, stands on the platform beside the seated {AGRIPPA}, and {BERNICE}, and points with his open hand to {PAUL}, who stands below on the left. {CHAINP}. {FOUR}: four people in front. Medium-wide view.",
   "The governor speaks, his open hand held toward Paul; the others are still. Exactly four people." + LIPS + FR)
 R(25, 24, 's09e04a', 'C34a')
@@ -159,7 +159,7 @@ S('B27a', "In {AUD}: {FESTUS}, stands beside the gilded chair of {AGRIPPA}, bend
 
 # ===== C: Acts 26 Paul before Agrippa
 S('C01a', "In {AUD}: {AGRIPPA}, seated, gives leave with a small movement of his open hand; {PAUL}, before him on the left, stretches out his right arm to speak, the chain hanging from his other wrist. {TWO}. Medium view.",
-  "Paul's arm stays stretched out and he begins to speak; the king's hand sinks to the arm of his chair. Exactly two men." + LIPS + FR)
+  "Paul's arm stays stretched out and he begins to speak; the king sits still and listens, his lips closed. The short chain hangs still. Exactly two men." + LIPS + FR)
 S('C02a', "Close view of {PAUL}, speaking with warmth and respect, his eyes on the king outside the picture on the right. {ONE}. {HBG}.",
   "He speaks warmly and keeps his eyes on the same place." + LIPS + EYES + FR)
 S('C03a', "Close view of {AGRIPPA}, listening attentively, his chin on his hand, his clever eyes on the speaker outside the picture on the left, his lips closed. {ONE}. {HBG}.",
@@ -201,11 +201,11 @@ S('C26a', "In {AUD}: {PAUL}, stands before the platform on the left and holds hi
 S('C27a', "{PAUL}, on the left, has stepped one pace nearer and looks {AGRIPPA}, who sits on the right, straight in the face; the king's hand has closed on the arm of his chair. {CHAINP}. {TWO}. Medium-close view. {HBG}.",
   "Paul asks a quiet question; the king does not move and holds his look, his lips closed. Exactly two men." + LIPS + EYES + FR)
 S('C28a', "Close view of {AGRIPPA}, half ironic, half struck, one eyebrow raised, answering. {ONE}. {HBG}.",
-  "He speaks one sentence with a very small smile, his lips almost closed." + LIPS + EYES + FR)
+  "He speaks one sentence; one eyebrow stays raised. He does not smile." + LIPS + EYES + FR)
 S('C29a', "{PAUL}, lifts both hands with the iron chain hanging between his wrists and looks at all the people with great warmth. {ONE}. {HBG}. Medium-close view.",
   "He speaks warmly and holds up his chained hands, quite still; the chain hangs without swinging." + LIPS + EYES + FR)
 S('C30a', "In {AUD}: {AGRIPPA}, {BERNICE}, and {FESTUS}, have risen and walk away to the right, talking quietly with one another, while far behind them {PAUL}, stands alone beside {SOLDP}. {CHAINP}. Exactly five people. Medium-wide view.",
-  "The three in front walk one slow step to the right and talk low; Paul and the soldier are a still painting. Exactly five people." + LIPS + FR)
+  "The three on the right stand close together and talk low; nobody takes a step; Paul and the soldier are a still painting. Exactly five people." + LIPS + FR)
 S('C31a', "In a plain corridor three of {GRANDEES}, stand with their heads close together and talk quietly, one shaking his head. {THREE}: three men. A plain cream wall behind. Medium view.",
   "One man speaks low; another shakes his head once, slowly; each keeps his place. Exactly three men." + LIPS + FR)
 S('C32a', "In a plain corridor {AGRIPPA}, says a last word to {FESTUS}, over his shoulder and looks back, thoughtful. {TWO}. A plain cream wall behind. Medium-close view.",
