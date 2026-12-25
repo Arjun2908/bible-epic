@@ -1,3 +1,10 @@
+# BLOCKED (25 Dec 2026, 19:03 UTC = 26 Dec 00:33 India time): xAI refuses all generation, credits or monthly limit used up
+
+- Since 19:03:11 UTC every image and video request, in every unit, ends with: `403 {"code":"permission-denied","error":"Your team ... has either used all available credits or reached its monthly spending limit. To continue making API requests, please purchase more credits or raise your spending limit."}` Seen in runs 51832134075 (s07e02d, 49 of 49 failed, $0.00) and 51831826990 (s07e02c, the last 8 of 42 failed). The last requests that worked were at about 19:03:10 UTC. Our own counter stood at about $23,848 of the $24,800 cap, so the cap in `next_unit.py` was not the cause.
+- FOR ARJUN: in the xAI console (Billing) either buy credits or raise the monthly spending limit; the message does not say which of the two it is. Nothing in the repo has to change.
+- WORKERS: trigger no `generate` run while this heading stands. NEVER run `redo=true` now: it deletes the old takes first and the refusal then leaves nothing. A refused run costs nothing. Free work can go on: `narrate.yml`, laying shots, `assemble.yml` and checking films of units whose pictures are all there, and writing the files of units that are already claimed.
+- HOW TO CHECK whether it still holds (one run, a few cents at most): dispatch `generate.yml` for a written unit with `mode=stills` and `only=` one single new picture, for example `episode=s07e02d only=A02a takes=1`. If it stores a picture, remove this heading and go on; set units with status blocked back as their `next_step` says. `next_unit.py` does not know about this block: read this heading before claiming.
+
 # CAP CONFIRMED BY ARJUN (25 Dec 2026, 13:30 UTC, in his own words to the worker of s08e08c: "I did approve the new cap")
 
 The $23,500 stop in `next_unit.py` is his. All notes below that say BUDGET HOLD, WAITS FOR BUDGET, or that the cap is unconfirmed are lifted: resume the written Acts and Revelation units in order. The worker of s08e08c makes the 28 missing clips of s08e07e now, then works on s09e01b.
