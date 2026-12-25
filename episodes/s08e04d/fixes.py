@@ -11,3 +11,5 @@ P('C23b', "On a path {JESUS}, stands on the left, silent and serious. On the rig
   "The man in slate-blue speaks urgently and keeps his arm pointing back; the man in the cream mantle listens." + LIPS + CAPE + KEEP)
 # landscapes and objects held as pictures, without a clip (budget)
 clips[:] = [c for c in clips if c['from'] not in ['B35b', 'B38a', 'B62a']]
+# after clip review: held as pictures (B39a the sheep walk out of the fold, B64a surf appears at their feet, C31b never came back from the video model)
+clips[:] = [c for c in clips if c['from'] not in ('B39a', 'B64a', 'C31b')]
