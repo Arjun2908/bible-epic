@@ -210,7 +210,7 @@ S('D46b', "A great, quiet crowd of {NATIONS}, all seen from behind, all with the
   "The people stand with their backs to us and look into the brightness; it stays exactly the same. Only the grass stirs a very little." + HOLD, 'T')
 P('D46c', "Night on the Mount of Olives: {JESUS}, sits among {PETER}, {ANDREW}, {JAMES_Z}, and {JOHN_Z}, small, silent dark figures under an old olive tree, all looking across the valley to {JERUS}, a few tiny lights in its houses, under a deep-blue sky with small stars. Exactly five men. {NOHALO}. Very wide view.")
 
-STILLONLY = {'V-' + i for i in 'A07a A08a B29a B29b B40b B41b C02a C05a D32a D43b D46a'.split()}      # budget: nothing in these pictures needs to move (their unused motion text is kept above)
+STILLONLY = {'V-' + i for i in 'A07a A08a B29a B29b B30a B40b B41b C02a C05a D32a D43b D46a'.split()}      # budget: nothing in these pictures needs to move (their unused motion text is kept above)
 author._clips[:] = [c for c in author._clips if c['id'] not in STILLONLY]
 
 NOTES = ["Text: Matthew 24:1-14, 24:29-42, 25:1-13 and 25:31-46 exactly as listed in the spine, every listed verse complete, one beat per verse, cut from the BSB by program (pipeline/author.py). Not spoken here: 24:15-28, 24:43-51 and 25:14-30. The order between the Gospels is a choice of the season 8 harmony, not a claim about chronology. Speakers: N narrator, JS Jesus (also everything he quotes), DI the disciples.",
@@ -222,5 +222,6 @@ NOTES = ["Text: Matthew 24:1-14, 24:29-42, 25:1-13 and 25:31-46 exactly as liste
  "The King's right hand is the left side of the picture, because the shepherd faces us (D32b, D33a).",
  "The ten virgins are grown women; the foolish wear bright colours and the wise plain ones (D), so that the eye can count five and five. The small clay lamps are I. Who the bridegroom is, is not said in the picture (he does not have the face of Jesus).",
  "'Naked' (25:36) is an old man wrapped in a torn blanket. 'Eternal fire' (25:41) is only a far red glow, and 25:46 is people seen from behind: no torment is shown.",
+ "At assembly: cut V-A10a, V-B30b, V-C04a and V-D40b at about 4 s and V-C11a at about 2 s. Use only the clips listed here: V-B29b (the moon began to shine), V-B30a (a white line across the sky) and V-C01a (the women lifted their arms together) were rejected and stay in the release zips; B29b and B30a are held as pictures.",
  "Narration is not generated in this unit; shots are laid at assembly."]
 finish(ID, "Keep Watch", "Matthew 24:1-14, 29-42; 25:1-13, 31-46", C, B, VO, NOTES, ["Every spoken word is Scripture: Matthew 24:1–14, 29–42; 25:1–13, 31–46.", "The imagery is artistic interpretation."], g['style'])
