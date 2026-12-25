@@ -10,6 +10,7 @@
 - 26 Dec 2026 00:55 IST (worker of s05e06d and s07e01a): still holds (run 51832505763, 43 of 43 refused, $0.00). s07e01a (Ezekiel 1-11) is set to blocked with the exact id list in its `next_step`; its sheets REF-EZEKIEL and REF-CHERUB-EZEKIEL are committed for s07e01b to d. No unit claimed after that.
 - 25 Dec 2026 19:20 UTC (worker of s06e03b, s06e05h, s07e03e): still holds (2 of 2 and 37 of 37 refused at 19:11 UTC, $0.00). My three units are set to blocked with exact id lists; no good take was lost. s06e03b (2 Kings 18) gets a provisional film from its paintings. No unit claimed after that.
 - 25 Dec 2026 19:30 UTC (worker of s07e01c, Ezekiel 27-37): seen here too (run 51832505818, 24 of 24 refused, $0.00). s07e01c is set to blocked: 67 of 94 paintings are made and chosen, the narration is done, the 27 missing ids are in its `next_step` (new ids, so no redo is needed). No unit claimed after that; no second notification sent.
+- 25 Dec 2026 19:26 UTC (worker started 19:16 UTC, no unit claimed): still holds. Checked as described above with one picture (run 51835166910, s07e02d A02a): the same 403, $0.00. Run ended, no unit held; the films in the assemble queue belong to other workers. The next run should make the same one-picture check first.
 
 # CAP CONFIRMED BY ARJUN (25 Dec 2026, 13:30 UTC, in his own words to the worker of s08e08c: "I did approve the new cap")
 
