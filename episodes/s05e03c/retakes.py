@@ -16,7 +16,8 @@ STILL = {
  'C06c': "Close view: a man's open right hand coming from a pale blue-grey wool sleeve is pressed flat against the plain golden side of {ARK}, just below its lid. The golden chest stands tilted on the flat bed of a cart of pale fresh wood. Only the hand and the sleeve of one man, no face. Behind there is only an empty pale rock floor and a grey sky: no people, no houses, no trees, no jars.",
  'C20e': "Close view of a deep blue wool mantle with a dark-blue woven border laid aside, folded, on a cedar-wood stool, and lying on top of it one plain, narrow gold head circlet, as wide as a man's head, like a simple crown; it is far too large for a finger or an arm. No ring. {NOMAN}. Quiet evening light, plain stone wall behind.",
 }
-CLIP = []
+CLIP = [
+ ]
 def apply(st, cl, kit):
     for s in st:
         if s['id'] in STILL: s['prompt'] = STILL[s['id']]
