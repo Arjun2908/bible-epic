@@ -1,0 +1,2380 @@
+{
+ "id": "s08e06a",
+ "title": "Lazarus, Come Out",
+ "passage": "John 11:1-53",
+ "translation": "BSB",
+ "takes": 3,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. Judea and Galilee in the first century, two thousand years ago: where people are described they are Jewish people of that land, fully dressed in simple tunics and mantles of wool or linen; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "JESUS": {
+   "name": "Jesus",
+   "ref": "refs/REF-JESUS.jpg",
+   "voice": "am_adam 1",
+   "desc": "Jesus, a first-century Galilean Jewish man of about thirty, average height and lean from manual work, olive-brown skin, dark brown eyes, black hair cut fairly short and a short trimmed beard, an ordinary unremarkable face, wearing a knee-length undyed wool tunic, a plain cream mantle with tassels at its corners, a leather belt and simple sandals; no halo, no long flowing hair, no white or blue robes"
+  },
+  "PETER": {
+   "name": "Simon Peter",
+   "ref": "refs/REF-PETER.jpg",
+   "voice": "am_onyx 1",
+   "desc": "Simon Peter, a first-century Galilean Jewish fisherman of about thirty-five, broad, thickset and strong, with olive-brown, wind-burnt skin, a wide, open, impulsive face with a heavy brow, a short broad nose and lively dark brown eyes, thick, curly dark-brown hair and a full, curly dark-brown beard, wearing a knee-length tunic of rust-brown wool with a wide leather belt, a dark-grey wool mantle over one shoulder and leather sandals"
+  },
+  "ANDREW": {
+   "name": "Andrew",
+   "ref": "refs/REF-ANDREW.jpg",
+   "voice": "am_eric",
+   "desc": "Andrew, a first-century Galilean Jewish fisherman of about thirty, tall and lean, with olive-brown, wind-burnt skin, a long, friendly face with a wide mouth, a slightly crooked nose and warm, eager brown eyes, straight, reddish-brown hair to his ears and a short, thin reddish-brown beard, wearing a knee-length tunic of dull green wool with a rope belt, a light-brown wool mantle and leather sandals"
+  },
+  "JAMES_Z": {
+   "name": "James the son of Zebedee",
+   "ref": "refs/REF-JAMES-ZEBEDEE.jpg",
+   "voice": "am_michael 1",
+   "desc": "James the son of Zebedee, a first-century Galilean Jewish fisherman of about twenty-eight, square-shouldered and muscular, with olive-brown skin, a square, stern face with a strong jaw, thick straight black brows and fierce dark eyes, short, wavy black hair and a dense, short black beard, wearing a knee-length tunic of dark slate-blue wool with a leather belt, a brown wool mantle and leather sandals"
+  },
+  "JOHN_Z": {
+   "name": "John the son of Zebedee",
+   "ref": "refs/REF-JOHN-ZEBEDEE.jpg",
+   "voice": "am_liam",
+   "desc": "John the son of Zebedee, a first-century Galilean Jewish fisherman of about twenty-two, slender and wiry, with olive-brown skin, a narrow, keen, thoughtful face with a pointed chin, a fine straight nose and large, intent dark eyes, wavy black hair to his ears and a first thin black beard, wearing a knee-length tunic of dull wine-red wool with a leather belt, a plain oatmeal-coloured mantle and leather sandals"
+  },
+  "PHILIP": {
+   "name": "Philip",
+   "ref": "refs/REF-PHILIP.jpg",
+   "voice": "am_puck 1",
+   "desc": "Philip, a first-century Galilean Jewish man of about thirty, a grown man, as tall as the men beside him, with olive-brown skin, a round, frank face with a small nose and quick, bright hazel eyes, short, curly light-brown hair and a full, curly light-brown beard, wearing a knee-length tunic of ochre-yellow wool with a cloth belt, a dark-brown wool mantle and leather sandals"
+  },
+  "THOMAS": {
+   "name": "Thomas",
+   "ref": "refs/REF-THOMAS.jpg",
+   "voice": "",
+   "desc": "Thomas, a first-century Galilean Jewish man of about thirty-two, of middle height and solid build, with olive-brown skin, a square, careful face with a furrowed brow, a straight nose and searching grey-green eyes, short, wavy dark-brown hair and a short, full dark-brown beard, wearing a knee-length tunic of moss-green wool with a leather belt, a dark-brown wool mantle and leather sandals"
+  },
+  "MARTHA": {
+   "name": "Martha",
+   "ref": "refs/REF-MARTHA.jpg",
+   "voice": "bf_emma",
+   "desc": "Martha of the village, a mature, sturdy, capable Jewish woman of about forty with olive-brown skin, a broad, square face with strong cheekbones, a firm jaw, fine lines round her dark brown eyes and straight dark brows, black-brown hair pinned up under a knotted head shawl of russet-brown linen, in an ankle-length, long-sleeved dress of dull brick-red wool closed to the neck with a plain oatmeal-coloured linen apron cloth tied round her waist"
+  },
+  "MARY_B": {
+   "name": "Mary the sister of Martha",
+   "ref": "refs/REF-MARY-BETHANY.jpg",
+   "voice": "af_heart",
+   "desc": "Mary the sister of Martha, a mature adult Jewish woman of about thirty-three with olive-brown skin, a long, calm, oval face with strong cheekbones, a firm chin, fine lines beside her large, attentive hazel eyes and a straight nose, dark-brown hair pinned up under a long head shawl of soft grey-green linen, in an ankle-length, long-sleeved dress of dull teal-green wool closed to the neck with a cream woven belt"
+  },
+  "LAZARUS": {
+   "name": "Lazarus",
+   "ref": "refs/REF-LAZARUS.jpg",
+   "voice": "",
+   "desc": "Lazarus of Bethany, the brother of Martha and Mary, a Jewish man of about thirty-six with olive-brown skin, a long, gentle, oval face with strong cheekbones, a straight nose, large hazel eyes and a high forehead, thick, wavy, chestnut-brown hair to his ears and a full, short, chestnut-brown beard, slim, in an ankle-length tunic of soft wheat-yellow wool with a dark-brown woven belt and leather sandals"
+  },
+  "CAIAPHAS": {
+   "name": "Caiaphas",
+   "ref": "refs/REF-CAIAPHAS.jpg",
+   "voice": "bm_fable -2",
+   "desc": "Caiaphas the high priest, a Jewish man of about fifty-five with olive-brown skin, a heavy, square, commanding face with a broad forehead, cool, heavy-lidded grey-brown eyes, a strong hooked nose and a wide, well-combed iron-grey beard to the chest, stout and upright, in an ankle-length robe of fine cream-white linen with a wide sash of dark purple, a long mantle of dark-purple wool and a high, smoothly wound turban of plain white linen; no breastplate, no crown, no gold plate"
+  }
+ },
+ "blocks": {
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "NOPEOPLE": "No people anywhere in the picture",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "FORMLESS": "The light is only empty, formless light: no figure, no face, no hand, no wings, no bird and no shape in it",
+  "IMAGINED": "Painted as something spoken of that has not yet happened: in soft, pale golden light, with the edges of the picture fading into haze",
+  "MEMORY": "Painted as a memory of long ago: soft, dim and amber, the edges of the picture lost in darkness",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "PRIESTS": "Jewish priests with olive-brown skin and full beards, in ankle-length robes of plain white linen, woven sashes of white, blue, purple and scarlet and wound white linen turbans, barefoot",
+  "EMPTY": "A pure landscape with no human being in it: not one person, figure or silhouette anywhere, near or far",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "TASSEL": "Jesus is the only man in a cream mantle",
+  "DISC": "the disciples: bearded Galilean Jewish men between twenty and forty with olive-brown skin, in knee-length wool tunics of different earth colours, brown, green, ochre, wine-red, slate-blue and grey, with plain wool mantles and leather sandals",
+  "GRAVE": "Every mouth is closed; nobody smiles and nobody looks at the viewer",
+  "SOLDIERS": "soldiers in knee-length off-white and rust-coloured wool tunics, plain shirts of dull iron mail, simple round iron helmets without any crest or plume and wide leather belts",
+  "BETHANY": "Bethany, a small village of low, flat-roofed houses of pale limestone among olive and fig trees on a hillside; no domes, no towers, no arches",
+  "HROOM": "the plain main room of a village house with whitewashed, rough stone walls, a low beamed ceiling and woven mats on an earth floor, in dull grey daylight from an open doorway outside the picture; no windows, no table, no chairs, no pictures",
+  "HBG": "Behind there is only a plain, whitewashed, rough stone wall in shadow",
+  "JORDAN": "the quiet far bank of the Jordan: a narrow, slow, brown-green river between reeds, willows and tamarisks in a wide, pale valley, with bare hills on the other side, in clear daylight under a pale blue sky; no buildings",
+  "JBG": "Behind there are only reeds, willow leaves and pale hills in daylight, out of focus: no buildings",
+  "EDGE": "a bend of a stony country road outside the village, between a low field-stone wall and old olive trees, in overcast, silvery daylight under a pale grey sky; no houses",
+  "EDGEBG": "Behind there are only grey-green olive trees in overcast daylight, out of focus: no houses, no people",
+  "LANE": "a narrow village lane between low limestone houses in overcast daylight; no arches, no signs",
+  "SLAB": "a burial cave in a face of pale limestone rock among olive trees, whose low, square entrance is completely closed by one big, thick, rough slab of grey limestone laid across it, so that no dark opening is visible at all; it is natural rock, not a building, no door, no carving, no writing",
+  "OPENT": "a burial cave in a face of pale limestone rock among olive trees, with a low, square entrance that stands open and black, and a big, thick, rough slab of grey limestone leaning against the rock on its left side; it is natural rock, not a building, no carving, no writing",
+  "ROCKBG": "Behind there is only a face of pale limestone rock in overcast daylight, out of focus",
+  "MOURNERS": "mourning neighbours from Jerusalem, bearded Jewish men and grown women with olive-brown skin in ankle-length tunics, dresses and mantles of charcoal grey, dark brown and dull blue wool, the women with dark linen head shawls",
+  "COUNCIL": "members of the Sanhedrin, grave Jewish men between forty and seventy with full beards, some in plain cream linen robes and wound white turbans, some in dark brown, charcoal and dark-green tunics with long tasselled mantles and wound head cloths, all with empty hands",
+  "CHALL": "a council chamber with plain walls of large pale limestone blocks and one low stone bench running in a half circle along the wall, lit by a few small clay oil lamps on ledges; no windows, no statues, no pictures, no arches",
+  "CBG": "Behind there is only a plain wall of large pale limestone blocks in deep shadow",
+  "MESS": "a messenger, a young bearded man with short black hair in a dusty knee-length grey tunic with a rope belt and a small shoulder bag",
+  "SICK": "his face hollow, grey and wet with fever, his eyes half closed, in a plain cream linen undertunic, covered to the chest by a brown wool blanket",
+  "WRAPPED": "the body of a man wrapped from head to foot in clean, plain, cream-white linen, only a quiet, covered shape: no face, no hands and no skin to be seen",
+  "BOUND": "a living, upright man wrapped in burial linen: a long, plain, cream-white linen sheet covers his whole body, narrow strips of clean linen are wound round it, round his wrists and round his ankles, and a separate plain linen cloth is wrapped round his head and hides his whole face; the linen is clean and dry, not torn, not rotten, no blood, no skin to be seen"
+ },
+ "voices": {
+  "JS": "am_adam 1",
+  "MT": "bf_emma",
+  "MB": "af_heart",
+  "DI": "am_eric",
+  "TH": "am_echo",
+  "JW": "bm_daniel",
+  "JX": "am_michael -1",
+  "PR": "bm_lewis",
+  "CA": "bm_fable -2"
+ },
+ "beats": [
+  {
+   "id": "bjhn11_01",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At this time a man named Lazarus was sick. He lived in Bethany, the village of Mary and her sister Martha."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_02",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     2,
+     2
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "(Mary, whose brother Lazarus was sick, was to anoint the Lord with perfume and wipe His feet with her hair.)"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_03",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So the sisters sent word to Jesus,"
+    },
+    {
+     "sp": "MT",
+     "text": "Lord, the one You love is sick."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_04",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Jesus heard this, He said,"
+    },
+    {
+     "sp": "JS",
+     "text": "This sickness will not end in death. No, it is for the glory of God, so that the Son of God may be glorified through it."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_05",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Jesus loved Martha and her sister and Lazarus."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_06",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So on hearing that Lazarus was sick, He stayed where He was for two days,"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_07",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and then He said to the disciples,"
+    },
+    {
+     "sp": "JS",
+     "text": "Let us go back to Judea."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_08",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DI",
+     "text": "Rabbi,"
+    },
+    {
+     "sp": "N",
+     "text": "they replied,"
+    },
+    {
+     "sp": "DI",
+     "text": "the Jews just tried to stone You, and You are going back there?"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_09",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     9,
+     9
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jesus answered,"
+    },
+    {
+     "sp": "JS",
+     "text": "Are there not twelve hours of daylight? If anyone walks in the daytime, he will not stumble, because he sees by the light of this world."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_10",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "But if anyone walks at night, he will stumble, because he has no light."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_11",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After He had said this, He told them,"
+    },
+    {
+     "sp": "JS",
+     "text": "Our friend Lazarus has fallen asleep, but I am going there to wake him up."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_12",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "His disciples replied,"
+    },
+    {
+     "sp": "DI",
+     "text": "Lord, if he is sleeping, he will get better."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_13",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "They thought that Jesus was talking about actual sleep, but He was speaking about the death of Lazarus."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_14",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Jesus told them plainly,"
+    },
+    {
+     "sp": "JS",
+     "text": "Lazarus is dead,"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_15",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "and for your sake I am glad I was not there, so that you may believe. But let us go to him."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_16",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Thomas called Didymus said to his fellow disciples,"
+    },
+    {
+     "sp": "TH",
+     "text": "Let us also go, so that we may die with Him."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_17",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Jesus arrived, He found that Lazarus had already spent four days in the tomb."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_18",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Bethany was near Jerusalem, a little less than two miles away,"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_19",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and many of the Jews had come to Martha and Mary to console them in the loss of their brother."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_20",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So when Martha heard that Jesus was coming, she went out to meet Him; but Mary stayed at home."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_21",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     21,
+     21
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Martha said to Jesus,"
+    },
+    {
+     "sp": "MT",
+     "text": "Lord, if You had been here, my brother would not have died."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_22",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MT",
+     "text": "But even now I know that God will give You whatever You ask of Him."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_23",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Your brother will rise again,"
+    },
+    {
+     "sp": "N",
+     "text": "Jesus told her."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_24",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Martha replied,"
+    },
+    {
+     "sp": "MT",
+     "text": "I know that he will rise again in the resurrection at the last day."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_25",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jesus said to her,"
+    },
+    {
+     "sp": "JS",
+     "text": "I am the resurrection and the life. Whoever believes in Me will live, even though he dies."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_26",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "And everyone who lives and believes in Me will never die. Do you believe this?"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_27",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "MT",
+     "text": "Yes, Lord,"
+    },
+    {
+     "sp": "N",
+     "text": "she answered,"
+    },
+    {
+     "sp": "MT",
+     "text": "I believe that You are the Christ, the Son of God, who was to come into the world."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_28",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After Martha had said this, she went back and called her sister Mary aside to tell her,"
+    },
+    {
+     "sp": "MT",
+     "text": "The Teacher is here and is asking for you."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_29",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "And when Mary heard this, she got up quickly and went to Him."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_30",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Now Jesus had not yet entered the village, but was still at the place where Martha had met Him."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_31",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When the Jews who were in the house consoling Mary saw how quickly she got up and went out, they followed her, supposing she was going to the tomb to mourn there."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_32",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     32,
+     32
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Mary came to Jesus and saw Him, she fell at His feet and said,"
+    },
+    {
+     "sp": "MB",
+     "text": "Lord, if You had been here, my brother would not have died."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_33",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_34",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Where have you put him?"
+    },
+    {
+     "sp": "N",
+     "text": "He asked."
+    },
+    {
+     "sp": "JW",
+     "text": "Come and see, Lord,"
+    },
+    {
+     "sp": "N",
+     "text": "they answered."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_35",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     35,
+     35
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jesus wept."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_36",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the Jews said,"
+    },
+    {
+     "sp": "JW",
+     "text": "See how He loved him!"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_37",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But some of them asked,"
+    },
+    {
+     "sp": "JX",
+     "text": "Could not this man who opened the eyes of the blind also have kept Lazarus from dying?"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_38",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     38,
+     38
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jesus, once again deeply moved, came to the tomb. It was a cave with a stone laid across the entrance."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_39",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     39,
+     39
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "Take away the stone,"
+    },
+    {
+     "sp": "N",
+     "text": "Jesus said."
+    },
+    {
+     "sp": "MT",
+     "text": "Lord, by now he stinks,"
+    },
+    {
+     "sp": "N",
+     "text": "said Martha, the sister of the dead man."
+    },
+    {
+     "sp": "MT",
+     "text": "It has already been four days."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_40",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     40,
+     40
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Jesus replied,"
+    },
+    {
+     "sp": "JS",
+     "text": "Did I not tell you that if you believed, you would see the glory of God?"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_41",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     41,
+     41
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So they took away the stone. Then Jesus lifted His eyes upward and said,"
+    },
+    {
+     "sp": "JS",
+     "text": "Father, I thank You that You have heard Me."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_42",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     42,
+     42
+    ]
+   },
+   "segs": [
+    {
+     "sp": "JS",
+     "text": "I knew that You always hear Me, but I say this for the benefit of the people standing here, so they may believe that You sent Me."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_43",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     43,
+     43
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "After Jesus had said this, He called out in a loud voice,"
+    },
+    {
+     "sp": "JS",
+     "text": "Lazarus, come out!"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_44",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     44,
+     44
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The man who had been dead came out with his hands and feet bound in strips of linen, and his face wrapped in a cloth."
+    },
+    {
+     "sp": "JS",
+     "text": "Unwrap him and let him go,"
+    },
+    {
+     "sp": "N",
+     "text": "Jesus told them."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_45",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     45,
+     45
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Therefore many of the Jews who had come to Mary, and had seen what Jesus did, believed in Him."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_46",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     46,
+     46
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But some of them went to the Pharisees and told them what Jesus had done."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_47",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     47,
+     47
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then the chief priests and Pharisees convened the Sanhedrin and said,"
+    },
+    {
+     "sp": "PR",
+     "text": "What are we to do? This man is performing many signs."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_48",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     48,
+     48
+    ]
+   },
+   "segs": [
+    {
+     "sp": "PR",
+     "text": "If we let Him go on like this, everyone will believe in Him, and then the Romans will come and take away both our place and our nation."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_49",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     49,
+     49
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "But one of them, named Caiaphas, who was high priest that year, said to them,"
+    },
+    {
+     "sp": "CA",
+     "text": "You know nothing at all!"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_50",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     50,
+     50
+    ]
+   },
+   "segs": [
+    {
+     "sp": "CA",
+     "text": "You do not realize that it is better for you that one man die for the people than that the whole nation perish."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_51",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     51,
+     51
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation,"
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_52",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     52,
+     52
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and not only for the nation, but also for the scattered children of God, to gather them together into one."
+    }
+   ]
+  },
+  {
+   "id": "bjhn11_53",
+   "ref": {
+    "book": "JHN",
+    "ch": 11,
+    "v": [
+     53,
+     53
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So from that day on they plotted to kill Him."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-LAZARUS",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {LAZARUS}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His hands are empty. He looks healthy, calm and grave. {SHEETBG}."
+  },
+  {
+   "id": "REF-CAIAPHAS",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {CAIAPHAS}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His hands are empty. {SHEETBG}."
+  },
+  {
+   "id": "A01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{BETHANY}, in dull grey early morning light under a low, overcast sky; one house stands a little apart with an open, dark doorway. {EMPTY}. Wide view."
+  },
+  {
+   "id": "A01b",
+   "tag": "T",
+   "refs": [
+    "LAZARUS",
+    "MARTHA",
+    "MARY_B"
+   ],
+   "prompt": "In {HROOM}: {LAZARUS}, lies sick on a low bed of straw and blankets, {SICK}; {MARTHA}, kneels on the left and lays a folded wet linen cloth on his brow, and {MARY_B}, sits on the right and holds his hand in both of hers. {THREE}. Medium view."
+  },
+  {
+   "id": "A02a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a grown woman's two hands coming from long sleeves of dull teal-green wool lift a small, slim, sealed jar of smooth, milky-white alabaster out of a plain wooden chest lined with linen. {HANDS}. Exactly two hands, one jar. {NOWRITE}."
+  },
+  {
+   "id": "A02b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. Seen from behind: a grown woman in a dull teal-green wool dress kneels bent low on a woven mat at the bare feet of a seated man of whom only the feet and the hem of an undyed wool tunic are seen; her long, dark-brown hair is let down and falls forward over his feet. No face is seen. A small white alabaster jar stands on the mat beside her. Medium view."
+  },
+  {
+   "id": "A03a",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "MARY_B"
+   ],
+   "prompt": "At the open door of a limestone house at dawn: {MARTHA}, on the left and {MARY_B}, in the middle speak urgently to {MESS}, who stands on the right, ready to run; Martha's arm points down the road. {THREE}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A03b",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "PETER",
+    "ANDREW"
+   ],
+   "prompt": "On {JORDAN}: {MESS}, out of breath and dusty, stands on the left and gives his message with open hands to {JESUS}, who stands on the right; behind Jesus stand {PETER}, and {ANDREW}. {FOUR}: four men. {TASSEL}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "On {JORDAN}: {JESUS}, on the right, lays his hand on the shoulder of {MESS}, on the left, and answers him with calm certainty. {TWO}. {JBG}. Medium view. {NOHALO}."
+  },
+  {
+   "id": "A04c",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Before sunrise a dark range of bare hills lies under a wide sky, and along its whole edge rests one long, low, clear band of soft golden light. {FORMLESS}. No sun. Very wide view."
+  },
+  {
+   "id": "A05a",
+   "tag": "I",
+   "refs": [
+    "JESUS",
+    "LAZARUS",
+    "MARTHA",
+    "MARY_B"
+   ],
+   "prompt": "{MEMORY}. In a whitewashed village room by lamplight {JESUS}, sits on a mat at a low round tray with bread, together with {LAZARUS}, on the left, {MARTHA}, and {MARY_B}, on the right; they are friends, at ease and quietly glad, with closed lips. {FOUR}. {NOHALO}. The wall behind their heads is plain dark brown and unlit. Medium view."
+  },
+  {
+   "id": "A06a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "On {JORDAN}, at dusk under a dim violet-grey sky: {JESUS}, sits alone on a stone at the water's edge and looks across the river toward the dark hills, seen from the side. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "A06b",
+   "tag": "I",
+   "refs": [
+    "MARTHA"
+   ],
+   "prompt": "{MARTHA}, stands in the open doorway of a limestone house in the grey dusk, one hand on the door post, and looks down a long, empty road for someone who does not come. {ONE}. The road is empty. Medium-wide view."
+  },
+  {
+   "id": "A07a",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "PETER",
+    "JOHN_Z",
+    "THOMAS"
+   ],
+   "prompt": "On {JORDAN}, in early morning light: {JESUS}, has risen and points with his arm across the river toward the bare hills in the west; {PETER}, {JOHN_Z}, and {THOMAS}, sit on the ground round him and look up in surprise. {FOUR}: four men. {TASSEL}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "A08a",
+   "tag": "T",
+   "refs": [
+    "ANDREW",
+    "JAMES_Z",
+    "PHILIP"
+   ],
+   "prompt": "{ANDREW}, on the left, {JAMES_Z}, in the middle and {PHILIP}, on the right, stand close together and speak in alarm to someone in front of them, their brows drawn up, one hand raised in warning. {THREE}: three grown, bearded men. {JBG}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A08b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. Close view: four or five men's fists, coming from sleeves of dark brown and grey wool, each closed round a rough grey stone, in front of plain pillars of white limestone. {HANDS}. Nobody is struck."
+  },
+  {
+   "id": "A09a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, stands on the river bank in bright morning light and answers calmly, one open hand lifted a little toward the bright sky. {ONE}. {JBG}. {NOHALO}. Medium view, from the waist up."
+  },
+  {
+   "id": "A09b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A bearded traveller in a brown tunic and a grey mantle walks with a sure step along a stony hill path in full, clear daylight, every stone and every thorn bush distinct, his staff straight and plain in his hand. {ONE}. Seen from the side. {NOHALO}. Wide view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The same stony hill path in almost complete darkness without a moon: a bearded traveller in a brown tunic and a grey mantle has struck his foot against a stone and stumbles, one arm stretched out before him, feeling for something to hold. {ONE}. No lamp, no light. Wide view, deep blue-black tones."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of the face of {JESUS}, from the chest up, speaking with quiet tenderness, his eyes lowered in thought. {ONE}. {JBG}. {NOHALO}."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [
+    "PETER",
+    "ANDREW",
+    "JAMES_Z"
+   ],
+   "prompt": "{PETER}, on the left, relieved, spreads one hand and speaks; {ANDREW}, in the middle and {JAMES_Z}, on the right, nod, their faces eased, lips closed. {THREE}: three men. {JBG}. Medium view."
+  },
+  {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [
+    "LAZARUS"
+   ],
+   "prompt": "{IMAGINED}. {LAZARUS}, lies peacefully asleep on his side on a low bed under a brown wool blanket, one hand under his cheek, his face rested and healthy, in warm morning light. {ONE}. {HBG}. Medium-close view."
+  },
+  {
+   "id": "A13b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Inside a small, dark rock chamber cut into limestone lies {WRAPPED}, on a low stone bench, in the last faint grey light. {NOPEOPLE} but this one covered shape. No lamp, no writing. Medium-wide view."
+  },
+  {
+   "id": "A14a",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "PETER",
+    "JOHN_Z",
+    "ANDREW"
+   ],
+   "prompt": "On {JORDAN}: {JESUS}, stands on the right and says something plainly and gravely; {PETER}, {JOHN_Z}, and {ANDREW}, stand before him on the left, struck silent, their faces fallen. {FOUR}: four men. {TASSEL}. {GRAVE}. Medium view. {NOHALO}."
+  },
+  {
+   "id": "A15b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "On {JORDAN}: {JESUS}, seen from the side, has taken his plain straight staff and has turned to a path that leads away to the right; he looks back over his shoulder at someone behind him with an inviting, open hand. {ONE}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "A16a",
+   "tag": "T",
+   "refs": [
+    "THOMAS",
+    "PHILIP",
+    "JOHN_Z"
+   ],
+   "prompt": "{THOMAS}, on the left, resolute and grim, grips the arm of {PHILIP}, on the right, and speaks to him and to {JOHN_Z}, who stands behind them. {THREE}: three grown, bearded men. {JBG}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "A16b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Seen from behind: {JESUS}, walks ahead on a steep, stony desert road that climbs between bare, tawny hills, and behind him follow {DISC}. All are seen from behind, all backs to us. {TASSEL}. Clear daylight, a pale blue sky. Very wide view. {NOHALO}."
+  },
+  {
+   "id": "B17a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{SLAB}. {NOPEOPLE}. Overcast, silvery daylight; a few withered flowers lie on the ground before the stone. Medium-wide view."
+  },
+  {
+   "id": "B18a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{EMPTY}. In the foreground on the slope of a hill lies {BETHANY}; from it a pale road runs over the ridge of the hill, and far beyond the ridge, small in the haze, stand the walls of a great limestone city. Overcast daylight. Very wide view from above."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "On the road over the hill come {MOURNERS}, about ten of them, walking slowly toward {BETHANY}, seen from behind, all with their backs to us, going toward the village. Overcast daylight. Wide view."
+  },
+  {
+   "id": "B19b",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "MARY_B"
+   ],
+   "prompt": "In {HROOM}: {MARTHA}, and {MARY_B}, sit close together on a mat on the floor in the middle, pale and worn with weeping; around them sit and stand {MOURNERS}, and one old woman lays her hand on Mary's shoulder. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "B20a",
+   "tag": "T",
+   "refs": [
+    "MARTHA"
+   ],
+   "prompt": "{MARTHA}, hurries out of the last houses of {BETHANY}, onto the road, holding her shawl at her throat with one hand, her face strained with grief and hope. {ONE}. Overcast daylight. Seen from the side. Medium-wide view."
+  },
+  {
+   "id": "B20b",
+   "tag": "T",
+   "refs": [
+    "MARY_B"
+   ],
+   "prompt": "In {HROOM}: {MARY_B}, sits alone on a mat against the wall, her knees drawn up under her dress and her arms round them, staring at the floor. {ONE}. {HBG}. Medium view."
+  },
+  {
+   "id": "B21a",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "JESUS"
+   ],
+   "prompt": "At {EDGE}: {MARTHA}, on the left, has come up to {JESUS}, on the right, and stands before him with open, empty hands. {TWO}. {TASSEL}. {GRAVE}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "B21b",
+   "tag": "T",
+   "refs": [
+    "MARTHA"
+   ],
+   "prompt": "Close view of the face of {MARTHA}, turned to the right, speaking, her eyes red with weeping, reproach and trust in her look. {ONE}. {EDGEBG}. {NOHALO}."
+  },
+  {
+   "id": "B23a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of the face of {JESUS}, from the chest up, turned to the left, speaking with great calm and kindness to someone before him. {ONE}. {EDGEBG}. {NOHALO}."
+  },
+  {
+   "id": "B24a",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "JESUS"
+   ],
+   "prompt": "At {EDGE}: {MARTHA}, on the left, nods wearily and answers, one hand pressed to her breast; {JESUS}, seen half from behind on the right, listens. {TWO}. {EDGEBG}. {GRAVE}. Medium view. {NOHALO}."
+  },
+  {
+   "id": "B24b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}. {EMPTY}. A wide hillside of old rock-cut graves at daybreak: many low, square, dark openings in the pale rock, and before every one its stone lies rolled aside; the whole sky above is one even, soft, golden brightness. {FORMLESS}. No sun. Wide view."
+  },
+  {
+   "id": "B25a",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "MARTHA"
+   ],
+   "prompt": "At {EDGE}: {JESUS}, on the right, faces {MARTHA}, on the left, and speaks with quiet authority, one hand held open before his own breast; she looks at him with wide eyes. {TWO}. {TASSEL}. Medium view. {NOHALO}."
+  },
+  {
+   "id": "B25b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Very close view of the face of {JESUS}, looking straight ahead with a clear, steady, living look, speaking. {ONE}. The background is plain, soft, grey-green and darker than his face. {NOHALO}."
+  },
+  {
+   "id": "B26a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{IMAGINED}. Seen from behind: men, women and children of all ages in simple coloured wool clothes walk together through a green meadow toward a wide, clear, soft morning brightness at the end of the land. All backs to us. {FORMLESS}. No building. Wide view."
+  },
+  {
+   "id": "B26b",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "MARTHA"
+   ],
+   "prompt": "Over the shoulder of {JESUS}, who is seen from behind on the right, we see {MARTHA}, on the left, listening to his question with parted lips, a dawning thought in her wet eyes. {TWO}. {EDGEBG}. Medium-close view. {NOHALO}."
+  },
+  {
+   "id": "B27a",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "JESUS"
+   ],
+   "prompt": "At {EDGE}: {MARTHA}, on the left, stands upright before {JESUS}, on the right, both hands crossed on her breast, and speaks her belief aloud with a firm, open face. {TWO}. {TASSEL}. Medium view. {NOHALO}."
+  },
+  {
+   "id": "B27b",
+   "tag": "T",
+   "refs": [
+    "MARTHA"
+   ],
+   "prompt": "Close view of the face of {MARTHA}, lifted a little, speaking with certainty, her eyes wet and bright, her worn face calm. {ONE}. {EDGEBG}. {NOHALO}."
+  },
+  {
+   "id": "B28a",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "MARY_B"
+   ],
+   "prompt": "In {HROOM}: near the doorway {MARTHA}, on the left, bends to {MARY_B}, on the right, one hand on her arm, and whispers to her aside; far behind them two mourning women in dark shawls sit on the floor with their backs to us. Exactly four people. {GRAVE}. Medium view."
+  },
+  {
+   "id": "B29a",
+   "tag": "T",
+   "refs": [
+    "MARY_B"
+   ],
+   "prompt": "In {HROOM}: {MARY_B}, has sprung to her feet from the mat and turns to the bright doorway on the right, one hand stretched out before her, her face awake with longing. {ONE}. Medium-wide view."
+  },
+  {
+   "id": "B30a",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "PETER",
+    "THOMAS",
+    "JOHN_Z"
+   ],
+   "prompt": "At {EDGE}: {JESUS}, sits waiting on the low field-stone wall; {PETER}, {THOMAS}, and {JOHN_Z}, stand under the olive trees a few steps behind him and look down the road. {FOUR}: four men. {TASSEL}. Wide view. {NOHALO}."
+  },
+  {
+   "id": "B31a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {HROOM}: {MOURNERS}, six of them, sit on the floor and look up all together, surprised, toward the bright doorway on the right; an empty mat lies in the middle. No woman in teal. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "B31b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In {LANE}: far ahead a woman in a dull teal-green dress and a long grey-green shawl hurries away from us; behind her, nearer to us, follow {MOURNERS}, about eight of them. All are seen from behind, all backs to us. Wide view."
+  },
+  {
+   "id": "B32a",
+   "tag": "T",
+   "refs": [
+    "MARY_B",
+    "JESUS"
+   ],
+   "prompt": "At {EDGE}: {MARY_B}, has fallen on her knees at the feet of {JESUS}, her hands flat on the ground before his sandals, her head bowed low; he stands on the right and bends toward her. {TWO}. {TASSEL}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "B32b",
+   "tag": "T",
+   "refs": [
+    "MARY_B"
+   ],
+   "prompt": "Close view, from above, of the lifted face of {MARY_B}, wet with tears, speaking, broken with grief. {ONE}. Behind her there is only stony ground. {NOHALO}."
+  },
+  {
+   "id": "B33a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At {EDGE}: {MOURNERS}, about nine of them, stand close together and weep, some with a hand over the eyes, some with a shawl held before the mouth. All eyes are lowered. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "B33b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of the face of {JESUS}, from the chest up, deeply troubled: his brows drawn together in pain, his jaw tight, his eyes on someone who kneels below him outside the picture. {ONE}. {EDGEBG}. {NOHALO}."
+  },
+  {
+   "id": "B34a",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "MARTHA",
+    "MARY_B"
+   ],
+   "prompt": "At {EDGE}: {JESUS}, on the left, asks a question; a grey-bearded man in a charcoal-grey mantle, on the right, answers and points with his arm along a path between the olive trees; {MARTHA}, and {MARY_B}, stand between them, leaning on each other. {FOUR}. {GRAVE}. Medium view. {NOHALO}."
+  },
+  {
+   "id": "B35a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of the face of {JESUS}, in three-quarter profile, weeping silently: tears stand in his eyes and his cheeks are wet, his lips closed, his whole face open in grief. {ONE}. The background is plain, dull grey and darker than his face. {NOHALO}."
+  },
+  {
+   "id": "B35b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Seen from a little distance: {JESUS}, stands among the olive trees with bowed head, one hand over his eyes, his shoulders bent with weeping. {ONE}. Overcast, silvery daylight. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "B36a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two {MOURNERS}, a grey-bearded man in charcoal grey on the left and an old woman in dark brown on the right, stand side by side, deeply touched; he bends to her and says something quietly, his open hand pointing ahead. {TWO}. {EDGEBG}. Medium view."
+  },
+  {
+   "id": "B37a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Two bearded men in dark-brown and dull-blue mantles stand apart with folded arms and doubtful, critical faces; the one on the left speaks behind his hand to the one on the right. {TWO}. {EDGEBG}. {GRAVE}. Medium view."
+  },
+  {
+   "id": "B37b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MEMORY}. Close view: the strong brown hand of a working man, coming from a sleeve of undyed wool, spreads a little wet grey clay with two fingers over the closed eyelids of a bearded, sunburnt man with untidy black-brown hair. Only this one hand and this one face. {NOHALO}."
+  },
+  {
+   "id": "C38a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{SLAB}. {JESUS}, seen from behind, has come up to it and stands alone a few steps before the closed stone, his head bowed, his fists closed. {ONE}. Overcast daylight. Wide view. {NOHALO}."
+  },
+  {
+   "id": "C39a",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "PETER",
+    "JAMES_Z"
+   ],
+   "prompt": "Before {SLAB}: {JESUS}, stands on the left and points with his outstretched arm at the stone; {PETER}, {JAMES_Z}, and a bearded man in a charcoal-grey tunic stand on the right beside the stone and look at him, startled. {FOUR}: four men. {TASSEL}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "C39b",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "JESUS"
+   ],
+   "prompt": "{MARTHA}, on the left, has stepped before {JESUS}, on the right, and lifts one hand in alarm to hold him back, her other hand holding the edge of her shawl before her mouth and nose. {TWO}. {ROCKBG}. {GRAVE}. Medium view. {NOHALO}."
+  },
+  {
+   "id": "C40a",
+   "tag": "T",
+   "refs": [
+    "JESUS",
+    "MARTHA"
+   ],
+   "prompt": "{JESUS}, on the right, looks at {MARTHA}, on the left, with deep, steady kindness and asks her something; her hand has sunk and she looks up at him. {TWO}. {ROCKBG}. {TASSEL}. Medium-close view. {NOHALO}."
+  },
+  {
+   "id": "C41a",
+   "tag": "T",
+   "refs": [
+    "PETER",
+    "JAMES_Z"
+   ],
+   "prompt": "At the burial cave in the pale limestone rock: {PETER}, {JAMES_Z}, and a bearded man in a charcoal-grey tunic push with all their strength, shoulders and hands against the big, thick, rough slab of grey limestone; it has moved aside a little way to the left and a strip of black opening shows at its right edge. {THREE}: three men. No tools, no ropes, no levers. Medium view."
+  },
+  {
+   "id": "C41b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Before {OPENT}: {JESUS}, stands on the right in side view, his head tilted back and his eyes lifted to the pale grey sky, his hands open at his sides, praying. {ONE}. No light beam, no opening in the clouds. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "C42a",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "MARY_B"
+   ],
+   "prompt": "Among the olive trees {MARTHA}, and {MARY_B}, hold each other by the hand in the front, and behind them {MOURNERS}, about eight of them, stand close together; all look with wide eyes and held breath toward the left. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "C42b",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "Close view of the face of {JESUS}, his eyes lifted, speaking to his Father with trust, in even, grey daylight. {ONE}. {ROCKBG}. {NOHALO}."
+  },
+  {
+   "id": "C43a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{JESUS}, stands with his feet set firmly apart, in side view, and calls with a loud voice toward the left, his mouth open, one arm stretched out in command toward the black, low, square opening in the pale rock on the left. {ONE}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "C43b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close, straight view into the low, square, black opening of a rock tomb, with rough edges of pale limestone; far inside, deep in the darkness, something pale can only just be guessed at. {NOPEOPLE}. No writing."
+  },
+  {
+   "id": "C44a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In the low, square, black opening of {OPENT}, stands {BOUND}. {ONE}. He stands alone and upright just inside the opening in the grey daylight. Medium-wide view."
+  },
+  {
+   "id": "C44b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{MOURNERS}, about nine of them, start back in awe among the olive trees: hands before their mouths, eyes wide, one old man sunk on his knees; all look toward the left. No one smiles. Medium-wide view."
+  },
+  {
+   "id": "C44c",
+   "tag": "T",
+   "refs": [
+    "MARTHA",
+    "MARY_B",
+    "LAZARUS"
+   ],
+   "prompt": "Before the pale limestone rock {MARTHA}, on the left and {MARY_B}, on the right, unwind with careful hands the linen from the head and the arms of {LAZARUS}, who stands between them still wrapped in cream-white linen up to the neck: his face is free now, pale, alive, his eyes open and dazzled. {THREE}. Medium view."
+  },
+  {
+   "id": "C44d",
+   "tag": "D",
+   "refs": [
+    "MARY_B",
+    "MARTHA",
+    "LAZARUS"
+   ],
+   "prompt": "Close view: {MARY_B}, on the left and {MARTHA}, on the right, press their wet faces against the cheeks of {LAZARUS}, who stands between them, cream-white linen still round his shoulders, his eyes closed, alive and warm. {THREE}. {ROCKBG}. {NOHALO}. Heads and shoulders only, no hands."
+  },
+  {
+   "id": "C45a",
+   "tag": "T",
+   "refs": [
+    "JESUS"
+   ],
+   "prompt": "{MOURNERS}, seven of them, look with wonder and new faith toward {JESUS}, who stands quietly on the left, seen half from behind; an old woman has gone down on her knees with folded hands. {TASSEL}. {ROCKBG}. Medium-wide view. {NOHALO}."
+  },
+  {
+   "id": "C46a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from behind: two bearded men in dark-brown and dull-blue mantles walk quickly away along the pale road over the ridge toward a great limestone city in the distance, in the evening light. {TWO}. All backs to us. Wide view."
+  },
+  {
+   "id": "C46b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "In a plain stone court at dusk a bearded man in a dull-blue mantle on the left tells something eagerly with both hands to two {COUNCIL}, on the right, who listen with narrowed eyes. {THREE}: three men. {GRAVE}. Medium view."
+  },
+  {
+   "id": "C47a",
+   "tag": "T",
+   "refs": [
+    "CAIAPHAS"
+   ],
+   "prompt": "In {CHALL}, at night: about fifteen {COUNCIL}, sit side by side on the stone bench in a half circle and talk to one another in agitation; {CAIAPHAS}, sits in the middle of them, silent. Wide view."
+  },
+  {
+   "id": "C47b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "An old, thin member of the Sanhedrin with a long white beard, in a cream linen robe and a wound white turban, has risen from the stone bench and spreads both open hands helplessly as he speaks; two bearded men in dark mantles sit on either side of him and look up at him. {THREE}: three men. {CBG}. Medium view."
+  },
+  {
+   "id": "C48a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{IMAGINED}, but in dull grey and red-brown tones. Seen from behind, a long column of {SOLDIERS}, with plain spears held upright marches on a road toward a great walled city of pale limestone on a hill, with a tall, plain, square white sanctuary above its roofs. No banners, no eagles. All backs to us. Very wide view."
+  },
+  {
+   "id": "C48b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Four {COUNCIL}, seen close, side by side on a stone bench in lamplight, with fear and worry in their faces, looking at one another and at the floor. {FOUR}: four men. {CBG}. {GRAVE}. Medium-close view."
+  },
+  {
+   "id": "C49a",
+   "tag": "T",
+   "refs": [
+    "CAIAPHAS"
+   ],
+   "prompt": "In {CHALL}, at night: {CAIAPHAS}, has risen from the middle of the bench and stands over the others with cold impatience, one hand raised flat to silence them; three {COUNCIL}, on either side look up at him. Medium-wide view."
+  },
+  {
+   "id": "C50a",
+   "tag": "T",
+   "refs": [
+    "CAIAPHAS"
+   ],
+   "prompt": "Close view of the face of {CAIAPHAS}, speaking with cool, weighed calm, his heavy-lidded eyes moving from one to another. {ONE}. {CBG}. {NOHALO}."
+  },
+  {
+   "id": "C50b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{IMAGINED}. Seen from high above: one single man in a cream mantle stands alone in the middle of a wide, empty, paved square, and far behind him, at the edge of the square, stands a great dark multitude of people. No faces can be made out. No crosses, no soldiers. Very wide view."
+  },
+  {
+   "id": "C51a",
+   "tag": "D",
+   "refs": [
+    "CAIAPHAS"
+   ],
+   "prompt": "{CAIAPHAS}, stands in the dim council chamber, his own words still on his lips, and looks with a slight, puzzled frown past us into the darkness; lamplight on one half of his face, the other half in deep shadow. {ONE}. {CBG}. {NOHALO}. Medium view, from the waist up."
+  },
+  {
+   "id": "C52a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{IMAGINED}. {FORMLESS}. In a wide, open land at daybreak many small groups of people of all peoples, in simple clothes of many colours, come from every side along many paths that all lead toward one green hill in the middle. No building, no figure on the hill. Very wide view from high above."
+  },
+  {
+   "id": "C52b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{IMAGINED}. Close view: the hands of six people, old and young, men and women, with light-brown, olive, dark-brown and black skin, coming from wool sleeves of different colours, clasp one another in one close circle. {HANDS}. {NOWRITE}."
+  },
+  {
+   "id": "C53a",
+   "tag": "T",
+   "refs": [
+    "CAIAPHAS"
+   ],
+   "prompt": "In {CHALL}, late at night: {CAIAPHAS}, and four {COUNCIL}, stand close together with their heads bent toward each other round one small clay oil lamp on a ledge, whispering, their long shadows on the wall. Exactly five men. {GRAVE}. No weapons. Medium view."
+  },
+  {
+   "id": "C53b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "{EMPTY}. Night over the hill of {BETHANY}, a few small lamplit doorways, and far beyond the ridge the dark walls of the great city under a heavy, starless sky. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A01a",
+   "from": "A01a",
+   "duration": 6,
+   "prompt": "Animate this painting. A still painting: the houses and the sky do not change. Only the leaves of the olive tree in front stir a very little. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A01b",
+   "from": "A01b",
+   "duration": 6,
+   "prompt": "Animate this painting. The sick man breathes weakly; the woman on the left keeps the cloth on his brow; the woman on the right holds his hand. Nobody smiles. Exactly three people. The cloth does not drip. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02a",
+   "from": "A02a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hands hold the little jar and turn it a very little. It stays closed and nothing runs out. Exactly two hands. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A02b",
+   "from": "A02b",
+   "duration": 6,
+   "prompt": "Animate this painting. She stays bent low and still; only her shoulders rise and fall with her breath. The jar does not move. No face is ever seen. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03a",
+   "from": "A03a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman in brick-red speaks a few urgent words, her arm staying stretched out; the young man listens and nods once; the woman in teal stands still. Exactly three people. Her lips barely part: her mouth never opens wide and no teeth show. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A03b",
+   "from": "A03b",
+   "duration": 6,
+   "prompt": "Animate this painting. The young man speaks a few breathless words with open hands; the three others listen without moving, their lips closed. Exactly four men. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04a",
+   "from": "A04a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the cream mantle speaks a few calm words, his hand resting on the other's shoulder; the young man listens with closed lips. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A04c",
+   "from": "A04c",
+   "duration": 6,
+   "prompt": "Animate this painting. A still painting: the band of light stays exactly as it is painted, with no sun disc, no rays and no beams. Only the thin grass in front stirs a very little. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four sit together; the man in wheat-yellow says a few quiet words and the others listen. Exactly four people. The bread stays on the tray. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06a",
+   "from": "A06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits quite still and looks across the river. The river is a flat painted surface and does not change. Exactly one person. The cream mantle hangs still; it does not blow, lift or spread. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A06b",
+   "from": "A06b",
+   "duration": 6,
+   "prompt": "Animate this painting. She stands still and looks down the road; slowly her hand sinks from the door post. Nobody comes. Exactly one woman. Her shawl stays over her hair and hangs still. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A07a",
+   "from": "A07a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks a few clear words, his arm staying stretched out; the three seated men look up at him and do not move. Exactly four men. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the left speaks a few anxious words; the two others look at him and then ahead, their lips closed. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08b",
+   "from": "A08b",
+   "duration": 6,
+   "prompt": "Animate this painting. The fists tighten round the stones and stay where they are. No stone is thrown. The number of hands stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09a",
+   "from": "A09a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his hand staying where it is. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A09b",
+   "from": "A09b",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks steadily on in the direction he already faces, seen from the side the whole time, staying the same size. Exactly one man. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A10a",
+   "from": "A10a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sways and gropes with his outstretched hand and stays on his feet. It stays dark: no light and no star appears. Exactly one man. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A11a",
+   "from": "A11a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks a few quiet words. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12a",
+   "from": "A12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the left speaks a few easy words; the two others nod once. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13a",
+   "from": "A13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He sleeps; only the blanket over his chest rises and falls slowly. His eyes stay closed. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A13b",
+   "from": "A13b",
+   "duration": 6,
+   "prompt": "Animate this painting. A still life: nothing moves at all. The covered shape lies perfectly motionless from the first frame to the last and the dim light stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A14a",
+   "from": "A14a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the cream mantle speaks a few plain words; the three others stand frozen with closed lips; one lowers his eyes. Exactly four men. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A15b",
+   "from": "A15b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands and speaks a few words over his shoulder, his open hand held out. He does not walk on. Exactly one man. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in moss-green speaks a few firm words, his hand on the other's arm; the two others look at him with closed lips. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16b",
+   "from": "A16b",
+   "duration": 6,
+   "prompt": "Animate this painting. The small group walks slowly on up the road, seen from behind the whole time, all staying small. The number of people stays the same. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B17a",
+   "from": "B17a",
+   "duration": 6,
+   "prompt": "Animate this painting. A still life: the stone lies across the entrance and does not move; no gap appears. Only the olive leaves above stir a very little. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B18a",
+   "from": "B18a",
+   "duration": 6,
+   "prompt": "Animate this painting. A still painting: nothing moves but the olive leaves in the foreground. The road stays empty and the city stays far away. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly on toward the village, seen from behind the whole time. The number of people stays the same. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19b",
+   "from": "B19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two sisters sit still with lowered eyes; the old woman's hand rests on the one sister's shoulder; the others sit quietly. Lips stay closed. The number of people stays the same. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20a",
+   "from": "B20a",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks quickly on in the direction she already faces, seen from the side, staying the same size. Exactly one woman. She does not look at the viewer. Her shawl stays over her hair and hangs still. The air stays clear: no dust, no smoke, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B20b",
+   "from": "B20b",
+   "duration": 6,
+   "prompt": "Animate this painting. She sits quite still like a portrait and stares at the floor; only her breath moves. Her mouth does not move at all. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21a",
+   "from": "B21a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman speaks a few sorrowful words with open hands; the man stands still and looks at her with compassion, his lips closed. They do not touch. Exactly two people. Her lips barely part: her mouth never opens wide and no teeth show. Her shawl stays over her hair and hangs still. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B21b",
+   "from": "B21b",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks a few quiet words. She does not smile. Her lips barely part: her mouth never opens wide and no teeth show. The face stays exactly as wet as it is painted: nothing runs down it. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B23a",
+   "from": "B23a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks a few quiet words. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24a",
+   "from": "B24a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman speaks a few words and nods once; the man stands still and does not speak. They do not touch. Exactly two people. Her lips barely part: her mouth never opens wide and no teeth show. Her shawl stays over her hair and hangs still. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B24b",
+   "from": "B24b",
+   "duration": 6,
+   "prompt": "Animate this painting. A still painting: the open graves and the sky stay exactly as they are painted. Nothing comes out and no figure appears. Only the grass in front stirs a very little. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man speaks calmly, his hand staying at his breast; the woman listens with closed lips and does not move. They do not touch. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25b",
+   "from": "B25b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks a few quiet words, his eyes steady. No zoom, no pull-back. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B26a",
+   "from": "B26a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people walk slowly on, seen from behind the whole time, all keeping their places. The soft brightness stays exactly as it is painted: no sun disc, no rays. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B26b",
+   "from": "B26b",
+   "duration": 6,
+   "prompt": "Animate this painting. She listens and breathes in slowly; the man stands still, seen from behind the whole time. Exactly two people. The face stays exactly as wet as it is painted: nothing runs down it. Her shawl stays over her hair and hangs still. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27a",
+   "from": "B27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman speaks firmly, her hands staying on her breast; the man listens, his lips closed. They do not touch. Exactly two people. Her lips barely part: her mouth never opens wide and no teeth show. Her shawl stays over her hair and hangs still. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27b",
+   "from": "B27b",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks a few firm words, her eyes steady. Her lips barely part: her mouth never opens wide and no teeth show. The face stays exactly as wet as it is painted: nothing runs down it. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B28a",
+   "from": "B28a",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman in brick-red whispers a few words; the woman in teal only listens, her lips closed. A gap stays between their faces. Exactly four people. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B29a",
+   "from": "B29a",
+   "duration": 6,
+   "prompt": "Animate this painting. She stands and breathes quickly, her hand stretched toward the light; she takes only one small step. Exactly one woman. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B30a",
+   "from": "B30a",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men wait; the seated man lifts his eyes a little toward the road. Nobody walks. Exactly four men. The cream mantle hangs still; it does not blow, lift or spread. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31a",
+   "from": "B31a",
+   "duration": 6,
+   "prompt": "Animate this painting. The six people look toward the doorway; one old man begins to rise and stays bent. Exactly six people. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B31b",
+   "from": "B31b",
+   "duration": 6,
+   "prompt": "Animate this painting. They all walk on away from us, seen from behind the whole time; the woman in teal stays far ahead. The number of people stays the same. The air stays clear: no dust, no smoke, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B32a",
+   "from": "B32a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling woman's shoulders shake a little; she stays on her knees with bowed head; the man stands bent toward her and does not touch her. Exactly two people. Her shawl stays over her hair and hangs still. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B32b",
+   "from": "B32b",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks a few broken words. She does not smile, the corners of her mouth stay down. Her lips barely part: her mouth never opens wide and no teeth show. The face stays exactly as wet as it is painted: nothing runs down it. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B33a",
+   "from": "B33a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand and weep quietly, each keeping the posture he is painted in; only shoulders and breath move. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B33b",
+   "from": "B33b",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes in deeply through closed lips, his brows tight with sorrow; his lips stay closed. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B34a",
+   "from": "B34a",
+   "duration": 6,
+   "prompt": "Animate this painting. The grey-bearded man says a few words, his arm staying stretched out toward the path; the others look where he points. Exactly four people. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B35a",
+   "from": "B35a",
+   "duration": 6,
+   "prompt": "Animate this painting. He weeps in silence: his eyes close slowly and open again, and he breathes. His lips stay closed. He does not smile. The face stays exactly as wet as it is painted: nothing runs down it. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B35b",
+   "from": "B35b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands bowed with his hand over his eyes; only his shoulders move with his breath. Exactly one man. The cream mantle hangs still; it does not blow, lift or spread. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B36a",
+   "from": "B36a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man says a few quiet words; the old woman nods slowly with closed lips. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B37a",
+   "from": "B37a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the left mutters a few words; the other listens, frowning, and shakes his head once. Exactly two men. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B37b",
+   "from": "B37b",
+   "duration": 6,
+   "prompt": "Animate this painting. The two fingers rest quite still on the closed eyelid; the man breathes. The eyes stay closed and the clay stays where it is. Exactly one hand and one face. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C38a",
+   "from": "C38a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still before the stone, seen from behind the whole time; only his shoulders rise and fall. The stone does not move. Exactly one man. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C39a",
+   "from": "C39a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the cream mantle says a few firm words, his arm staying stretched out; the others do not move. The stone stays where it is. Exactly four men. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C39b",
+   "from": "C39b",
+   "duration": 6,
+   "prompt": "Animate this painting. The woman speaks a few alarmed words behind the edge of her shawl, her lifted hand staying where it is; the man looks at her calmly with closed lips. They do not touch. Exactly two people. Her shawl stays over her hair and hangs still. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C40a",
+   "from": "C40a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man speaks a few quiet words; the woman looks at him with closed lips and does not move. They do not touch. Exactly two people. His lips barely part: his mouth never opens wide and no teeth show. Her shawl stays over her hair and hangs still. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C41a",
+   "from": "C41a",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men strain with shoulders and hands against the stone; the stone stays exactly where it is. Exactly three men. The air stays clear: no dust, no smoke, no mist. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C41b",
+   "from": "C41b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly toward the sky, his hands staying open at his sides. The opening stays black and empty. Exactly one man. His lips barely part: his mouth never opens wide and no teeth show. The cream mantle hangs still; it does not blow, lift or spread. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C42a",
+   "from": "C42a",
+   "duration": 6,
+   "prompt": "Animate this painting. All stand quite still and look to the left; one woman draws her shawl closer. Lips stay closed, no one looks at the viewer. The number of people stays the same. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C42b",
+   "from": "C42b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks a few quiet words, his eyes lifted. The sky light stays the same: no ray and no beam. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C43a",
+   "from": "C43a",
+   "duration": 6,
+   "prompt": "Animate this painting. He calls out one short, loud call, his arm staying stretched out toward the opening, and then stands still. The opening stays black and empty. Exactly one man. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C43b",
+   "from": "C43b",
+   "duration": 6,
+   "prompt": "Animate this painting. Nothing moves; the darkness stays dark and the faint paleness stays deep inside, as it is painted. Nothing comes out. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C44a",
+   "from": "C44a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands swaying a very little, his bound hands before him; he does not walk. The linen stays wrapped round his whole body and his face. Exactly one person. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C44b",
+   "from": "C44b",
+   "duration": 6,
+   "prompt": "Animate this painting. The people stand frozen in awe, each keeping the posture he is painted in; only their breath moves. No one looks at the viewer. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C44c",
+   "from": "C44c",
+   "duration": 6,
+   "prompt": "Animate this painting. The two women hold the loose linen in their hands and look at his face; the man blinks slowly in the light and breathes. The linen stays wrapped round his body up to the neck. Exactly three people. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C44d",
+   "from": "C44d",
+   "duration": 6,
+   "prompt": "Animate this painting. The three hold their heads together and breathe; their eyes stay closed. Exactly three people. The face stays exactly as wet as it is painted: nothing runs down it. Her shawl stays over her hair and hangs still. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C45a",
+   "from": "C45a",
+   "duration": 6,
+   "prompt": "Animate this painting. The people look at him in silence; the old woman stays on her knees. The man in the cream mantle stands still. Lips stay closed. The number of people stays the same. The cream mantle hangs still; it does not blow, lift or spread. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C46a",
+   "from": "C46a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two men walk on quickly toward the city, seen from behind the whole time. Exactly two men. The air stays clear: no dust, no smoke, no mist. The sky is a still painting and does not change. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C46b",
+   "from": "C46b",
+   "duration": 6,
+   "prompt": "Animate this painting. The man on the left speaks eagerly with small movements of his hands; the two others listen without moving, their lips closed. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C47a",
+   "from": "C47a",
+   "duration": 6,
+   "prompt": "Animate this painting. The men on the bench turn their heads to one another and talk in low voices; no one stands up. The man in dark purple in the middle sits quite still. The number of people stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C47b",
+   "from": "C47b",
+   "duration": 6,
+   "prompt": "Animate this painting. The standing old man speaks, his open hands staying spread; the two seated men look up at him with closed lips. Exactly three men. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C48a",
+   "from": "C48a",
+   "duration": 6,
+   "prompt": "Animate this painting. The column stays small and seen from behind; the men only shift a little where they stand. The spears stay upright. No one new enters. The city and the sky stay exactly as they are painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C48b",
+   "from": "C48b",
+   "duration": 6,
+   "prompt": "Animate this painting. The four men sit in silence; one rubs his beard, one looks at the floor. Lips stay closed. Exactly four men. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C49a",
+   "from": "C49a",
+   "duration": 6,
+   "prompt": "Animate this painting. The standing man speaks a few cold words, his hand staying raised; the seated men look up at him and do not move. The number of people stays the same. His lips barely part: his mouth never opens wide and no teeth show. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C50a",
+   "from": "C50a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks slowly and coolly, his eyes moving a little to one side. His lips barely part: his mouth never opens wide and no teeth show. Eyes stay natural and do not glow. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C50b",
+   "from": "C50b",
+   "duration": 6,
+   "prompt": "Animate this painting. A still painting: the lone man stands quite still in the middle and the multitude stays at the edge. Nobody walks into the empty square. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C51a",
+   "from": "C51a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still, his lips closed; his eyes move slowly to one side. The lamplight stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C52a",
+   "from": "C52a",
+   "duration": 6,
+   "prompt": "Animate this painting. The small groups move a very little along their paths toward the hill, all staying small. The green hill stays empty. The light stays exactly as it is painted: no sun disc, no rays. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C52b",
+   "from": "C52b",
+   "duration": 6,
+   "prompt": "Animate this painting. The hands hold one another quietly in the circle; the grip tightens a very little. The number of hands stays the same. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C53a",
+   "from": "C53a",
+   "duration": 6,
+   "prompt": "Animate this painting. The five men stand with bent heads and whisper; nobody takes a step. The small flame and the shadows stay as they are painted. Exactly five men. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C53b",
+   "from": "C53b",
+   "duration": 6,
+   "prompt": "Animate this painting. A still painting: the small lights stay as small as they are painted, no new light appears and the clouds do not move. Only the olive leaves in front stir a very little. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "Lazarus, Come Out",
+ "card_notes": [
+  "Every spoken word is Scripture: John 11:1-53, complete.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "T: Everything the verses name: the sick man in Bethany and his sisters, the message, the two days, the talk of day and night, sleep and death, Thomas's word, the four days, the consolers, Martha on the road and Mary in the house, the falling at his feet, the weeping, the cave with a stone laid across it, the stone taken away, the raised eyes, the loud call, the man bound hand and foot with a cloth round his face, the unwrapping, the report, the council, Caiaphas.",
+  "I: Jesus's appearance (historical assumption, PIPELINE.md). The place where the message reaches him is the far side of the Jordan (John 10:40). The house, the tomb among olive trees and the council chamber are not described in the text. The disciples who speak in 11:8 and 11:12 are not named; the message of 11:3 is given in Martha's voice. The mourners are neighbours and friends in dark wool. Caiaphas wears fine everyday dress, not the vestments of the temple service. Things only spoken of (the anointing of 11:2, the last day, the coming of the Romans, the gathering of the scattered) are painted as imagined.",
+  "D: The three embracing after the unwrapping (C44d); Caiaphas looking puzzled after his own words (C51a).",
+  "choices: John 11:1-53 is spoken complete. When Lazarus died in relation to the message is not worked out in the picture. 11:2 looks forward to John 12:3 and is shown without a face; she is not identified with the woman of Luke 7. What moved Jesus in 11:33 and 11:38 (grief, anger or both) is not decided: his face shows pain. No decay and no dead face is shown; the body is a wrapped shape. No light, glow or effect accompanies the raising. The men who plot are painted as individuals under fear of Rome (11:48), without caricature; many of those present believe (11:45). 11:51-52 is John's own comment and is spoken by the narrator; no cross is shown."
+ ]
+}
