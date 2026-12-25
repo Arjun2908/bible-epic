@@ -1,44 +1,219 @@
 {
- "letters": {
-  "A": "bezk38_",
-  "B": "bezk39_",
-  "C": "bezk40_",
-  "E": "bezk43_",
-  "F": "bezk47_",
-  "G": "bezk48_"
- },
- "beat_of": {
-  "Ra": "bezk38_01",
-  "Rb": "bezk40_01",
-  "Rc": "bezk43_03",
-  "Rd": "bezk43_05",
-  "Re": "bezk47_01",
-  "Rf": "bezk47_03",
-  "Rg": "bezk47_04",
-  "Rh": "bezk47_05",
-  "Ri": "bezk47_06",
-  "D20a": "bezk40_03", "E02b": "bezk43_01"
- },
+ "max": 6,
+ "anchor": false,
+ "skip": [
+  "A02b",
+  "A03a",
+  "A15a",
+  "A15b",
+  "A16a",
+  "A16b",
+  "A18a",
+  "A19a",
+  "A20a",
+  "A20c",
+  "A23a",
+  "B07a",
+  "B07b",
+  "B28a",
+  "B28b",
+  "B29a",
+  "C01b",
+  "C02a",
+  "D20a",
+  "E02a",
+  "E02b",
+  "E03a",
+  "E04a",
+  "F01a",
+  "F07a",
+  "F08a",
+  "F09a",
+  "F09b",
+  "F12a",
+  "F12b",
+  "G35a",
+  "PANK",
+  "PBK2",
+  "PBRF",
+  "PBRO",
+  "PEZ1",
+  "PEZG",
+  "PGA2",
+  "PKNE",
+  "PWAI",
+  "REF-MAN-LIKE-BRONZE",
+  "REF-TEMPLE-EZEKIEL",
+  "X07e01aA02at1",
+  "X07e01aA04at2",
+  "XOA02bt1",
+  "XOA03at2",
+  "XOA15at2",
+  "XOA16at1",
+  "XOA18at2",
+  "XOA19at1",
+  "XOA20at2",
+  "XOA20bt1",
+  "XOA23at1",
+  "XOB07at2",
+  "XOB28at2",
+  "XOB29at2",
+  "XOC02at2",
+  "XOD20at2",
+  "XOD20bt2",
+  "XOE03at1",
+  "XOE04at1",
+  "XOE07bt2",
+  "XOF07at2",
+  "XOF12ct1",
+  "XOF12ct2",
+  "XOG35bt2"
+ ],
  "again": {
-  "bezk43_07": [
+  "bezk38_01": [
+   "PEZ1"
+  ],
+  "bezk38_02": [
+   "A02b",
+   "XOA02bt1"
+  ],
+  "bezk38_03": [
+   "A03a",
+   "XOA03at2"
+  ],
+  "bezk38_15": [
+   "A15a",
+   "A15b",
+   "XOA15at2"
+  ],
+  "bezk38_16": [
+   "A16a",
+   "A16b",
+   "XOA16at1"
+  ],
+  "bezk38_18": [
+   "A18a",
+   "XOA18at2"
+  ],
+  "bezk38_19": [
+   "A19a",
+   "XOA19at1"
+  ],
+  "bezk38_20": [
+   "A20a",
+   "XOA20bt1",
+   "A20c",
+   "XOA20at2"
+  ],
+  "bezk38_23": [
+   "A23a",
+   "XOA23at1"
+  ],
+  "bezk39_07": [
+   "B07a",
+   "B07b",
+   "XOB07at2"
+  ],
+  "bezk39_28": [
+   "B28a",
+   "B28b",
+   "XOB28at2"
+  ],
+  "bezk39_29": [
+   "B29a",
+   "XOB29at2"
+  ],
+  "bezk40_01": [
+   "X07e01aA02at1",
+   "C01b",
+   "PEZ1"
+  ],
+  "bezk40_02": [
    "C02a",
-   "Rd"
+   "XOC02at2"
+  ],
+  "bezk40_03": [
+   "PBRO",
+   "XOD20bt2",
+   "D20a"
+  ],
+  "bezk43_01": [
+   "PGA2"
+  ],
+  "bezk43_02": [
+   "E02b",
+   "E02a"
+  ],
+  "bezk43_03": [
+   "X07e01aA04at2",
+   "E03a",
+   "PEZG"
+  ],
+  "bezk43_04": [
+   "E04a"
+  ],
+  "bezk43_05": [
+   "XOE04at1",
+   "XOE03at1"
+  ],
+  "bezk43_07": [
+   "XOC02at2",
+   "PEZG",
+   "XOE07bt2"
+  ],
+  "bezk47_01": [
+   "PGA2",
+   "F01a",
+   "XOD20at2"
+  ],
+  "bezk47_03": [
+   "PBRF",
+   "PANK"
+  ],
+  "bezk47_04": [
+   "PKNE",
+   "PWAI"
+  ],
+  "bezk47_05": [
+   "PWAI",
+   "XOF07at2",
+   "XOF12ct1"
+  ],
+  "bezk47_06": [
+   "PBK2"
+  ],
+  "bezk47_07": [
+   "F07a"
+  ],
+  "bezk47_08": [
+   "PBRF",
+   "F08a"
+  ],
+  "bezk47_09": [
+   "F09a",
+   "F09b"
   ],
   "bezk47_12": [
-   "F07a"
+   "XOF07at2",
+   "F12a",
+   "F12b",
+   "XOF12ct2"
+  ],
+  "bezk48_35": [
+   "G35a",
+   "XOG35bt2"
   ]
  },
- "skip": [],
  "cues": {
   "tension": [
    "A15a",
    "A19a"
   ],
+  "strike": "A19a",
   "swell": [
    "E02a",
    "E04a"
   ],
-  "strike": "A19a",
   "resolve": "G35a"
  }
 }
