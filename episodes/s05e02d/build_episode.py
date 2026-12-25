@@ -9,10 +9,9 @@ old = json.load(open(P)) if os.path.exists(P) else {}
 C = {k: E2a['characters'][k] for k in ['SAUL', 'JESSE', 'ELIAB', 'ABINADAB', 'SHAMMAH']}
 C['JONATHAN'] = E1e['characters']['JONATHAN']
 C['DAVID_M'] = L('s05e02e')['characters']['DAVID_M']
-_c = L('s05e02c')['characters'] if os.path.exists('episodes/s05e02c/episode.json') else {}
-for k in ('AHIMELECH', 'DOEG'): C[k] = _c.get(k) or {"name": k.title(), "ref": f"refs/REF-{k}.jpg", "desc": f"{k.title()} (description follows from s05e02c)"}
+_c = L('s05e02c')['characters']; C['AHIMELECH'] = _c['AHIM']; C['DOEG'] = _c['DOEG']
 C['ABIATHAR'] = {"name": "Abiathar the priest", "ref": "refs/REF-ABIATHAR.jpg", "voice": "am_liam 1", "desc": "Abiathar the priest, a slight, fine-boned Israelite man of about twenty-six with light olive-brown skin, a narrow, sensitive face with large, dark, grieving eyes under thin arched brows, short curly black hair and a short, soft black beard, wearing an ankle-length long-sleeved robe of white linen with a white linen sash, and a plain brown wool cloak over his shoulders, bareheaded, and simple leather sandals"}
-C['GAD'] = {"name": "Gad the prophet", "ref": "refs/REF-GAD.jpg", "voice": "bm_daniel", "desc": "Gad the prophet, a gaunt, sinewy Israelite man of about fifty with dark sunburnt skin, a craggy face with a long hooked nose, deep furrows and piercing light-brown eyes under bushy black brows, a wild mane of black hair streaked with grey to his shoulders and a long, untrimmed, grey-streaked black beard, wearing an ankle-length tunic of rough dark-brown goat-hair cloth with a rope belt, and barefoot"}
+C['GAD'] = {"name": "Gad the prophet", "ref": "refs/REF-GAD.jpg", "voice": "am_adam", "desc": "Gad the prophet, a gaunt, sinewy Israelite man of about fifty with dark sunburnt skin, a craggy face with a long hooked nose, deep furrows and piercing light-brown eyes under bushy black brows, a wild mane of black hair streaked with grey to his shoulders and a long, untrimmed, grey-streaked black beard, wearing an ankle-length tunic of rough dark-brown goat-hair cloth with a rope belt, and barefoot"}
 
 B = {k: E2a['blocks'][k] for k in ['HANDS', 'EMPTY', 'SHEETBG', 'NOHALO', 'ONE', 'TWO', 'THREEP', 'OPENBG', 'NOBLOOD', 'IMAGINED', 'HILLBG', 'INDOORS', 'NOLIGHTFIG', 'LAMP', 'ISRAEL', 'GIBEAH', 'ISR', 'HILLSJ', 'SHALL', 'SHALLBG', 'SEAT', 'LYRE']}
 B['PHIL'] = L('s05e02a')['blocks']['PHIL']
@@ -397,7 +396,7 @@ NOTES = [
  "23:5 the battle is a charge and a flight, no one struck. 23:26 the two columns on the two sides of one ridge. 23:28 the name Sela-hammahlekoth is spoken as written, its meaning (BSB footnote) is not explained.",
  "W17b (David crowned with Jonathan beside him) is Jonathan's hope as he speaks it in 23:17, painted as something imagined; the story does not turn out so for Jonathan."]
 ep = {"id": "s05e02d", "title": "The Cave and the Rock", "passage": "1 Samuel 22-23", "translation": E2a['translation'], "takes": 3, "style": E2a['style'], "characters": C, "blocks": B,
-      "voices": {"G": "bm_george -2", "DA": "am_puck", "SL": "bm_lewis", "JO": E1e['voices']['JO'], "AH": C['AHIMELECH'].get('voice') or "am_adam", "DO": C['DOEG'].get('voice') or "am_onyx -2", "GA": "bm_daniel", "MS": "am_echo", "MN": "am_eric", "ZI": "bm_fable"},
+      "voices": {"G": "bm_george -2", "DA": "am_puck", "SL": "bm_lewis", "JO": E1e['voices']['JO'], "AH": C['AHIMELECH'].get('voice') or "am_adam", "DO": C['DOEG'].get('voice') or "am_onyx -2", "GA": "am_adam", "MS": "am_echo", "MN": "am_eric", "ZI": "bm_fable"},
       "beats": beats, "stills": stills, "clips": clips, "shots": [], "selects": old.get('selects', {}), "cues": {},
       "card_title": "The Cave and the Rock", "card_notes": ["Every spoken word is Scripture: 1 Samuel 22:1–23:29, complete, with verses from Psalms 142, 52, 63 and 54.", "The imagery is artistic interpretation."], "notes": NOTES}
 for s in stills:
