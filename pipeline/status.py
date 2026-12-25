@@ -35,10 +35,18 @@ for line in raw.strip().splitlines():
 commits = []
 for line in sh(['git', 'log', '-12', '--format=%cI%x09%s']).strip().splitlines():
     t, _, m = line.partition('\t'); commits.append(dict(t=t, m=m[:140]))
+# the compile phase: every part of the finished series, for the watch list on the page
+J = lambda p, d=None: json.load(open(os.path.join(ROOT, p), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, p)) else d
+rel = set(sh(['gh', 'api', 'repos/Arjun2908/bible-epic/releases?per_page=100', '--paginate', '--jq', '.[]|.tag_name as $t|.assets[]|select(.name==($t+".mp4"))|$t']).split())
+fin = {x['id'] for x in (J('compile/finish.json') or {'tasks': []})['tasks'] if (J(f"compile/state/{x['id']}.json") or {}).get('status') != 'done'}
+parts = []
+for q in J('compile/parts.json') or []:
+    d = J(f"compile/done/{q['id']}.json"); left = [u for u in q['units'] if u in fin or u not in rel]; l = J(f"compile/done/{q['id']}.listen.json")
+    parts.append(dict(id=q['id'], cut=q['cut'], n=q['n'], t=q['title'], p=q['passage'], ok=q['id'] in rel and bool(d), sec=round(d['seconds']) if d else 0, left=len(left), of=len(q['units']), heard=l['heard_share'] if l else None))
 blocked = open(os.path.join(ROOT, 'STATE.md')).read().lstrip().startswith('# BLOCKED')
 print(json.dumps(dict(
     updated=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
     total=len(units), queued=len(units) - len(out_units), core=sum(1 for u in units if u.get('tier', 1) == 1), counts=counts,
     images=sum(u.get('img', 0) for u in out_units), clip_seconds=sum(u.get('clip', 0) for u in out_units),
     spent_reported=round(spent_real), spent_est=round(spent_est), budget=24800, blocked=blocked,
-    units=out_units, runs=runs, commits=commits), ensure_ascii=False, separators=(',', ':')))
+    parts=parts, runs=runs, commits=commits), ensure_ascii=False, separators=(',', ':')))
