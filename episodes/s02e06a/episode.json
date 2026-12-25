@@ -1860,6 +1860,14 @@
    "prompt": "Close view of {JOB_A}, tired and steadfast, looking straight before him. {ONE}. {ASHBG}. {NOHALO}."
   },
   {
+   "id": "B11b",
+   "tag": "I",
+   "refs": [
+    "ELIPHAZ"
+   ],
+   "prompt": "In the doorway of a mud-brick house {ELIPHAZ}, hears bad news from a dusty young messenger in a grey tunic, who stands on the left; the old man has laid one hand on his heart, shaken. {TWO}. {GRAVE}. {WALLBG}. Medium view."
+  },
+  {
    "id": "B11a",
    "tag": "T",
    "refs": [
@@ -1868,6 +1876,16 @@
     "ZOPHAR"
    ],
    "prompt": "{ELIPHAZ}, {BILDAD}, and {ZOPHAR}, travellers with bundles, meet at a lonely well in a brown plain, each coming from a different side, and greet one another gravely. {THREE}: three men. {GRAVE}. Medium-wide view."
+  },
+  {
+   "id": "B11c",
+   "tag": "T",
+   "refs": [
+    "ELIPHAZ",
+    "BILDAD",
+    "ZOPHAR"
+   ],
+   "prompt": "{ELIPHAZ}, {BILDAD}, and {ZOPHAR}, with bundles on their shoulders, walk side by side toward us along a dusty road through {UZ}. {THREE}: three men. {GRAVE}. Medium-wide view."
   },
   {
    "id": "B12a",
@@ -1904,7 +1922,7 @@
    "id": "B13b",
    "tag": "T",
    "refs": [],
-   "prompt": "Night: the same four men, dark shapes in blue moonlight, sit silent on the ground round a pale ash heap under a wide sky of small stars. {FOUR}: four men. No fire, no lamp. Very wide view."
+   "prompt": "Night: on a low, wide, dirty-grey heap of ash sits one bald, thin, bent man in dark sackcloth; round him on the bare ground, silent, at a little distance, sit three bareheaded men in long robes, one white-haired. Blue moonlight, a wide sky of small stars. {FOUR}: four men. No fire, no lamp. Very wide view."
   },
   {
    "id": "C01a",
@@ -2248,7 +2266,7 @@
    "id": "V-A03a",
    "from": "A03a",
    "duration": 6,
-   "prompt": "Animate this painting. The sheep in front graze and lift their heads a little, each on its place. The air stays clear: no dust. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The nearest sheep walk slowly on in the direction they already face; the shepherds stand on their places. The air stays clear: no dust. Nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A03b",
@@ -2350,7 +2368,7 @@
    "id": "V-A14a",
    "from": "A14a",
    "duration": 6,
-   "prompt": "Animate this painting. The servant has stopped and breathes hard, one hand on his chest; Job stands and looks at him. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+   "prompt": "Animate this painting. The servant runs two last steps toward Job and stops before him, breathing hard; Job stands still and looks at him. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-A15a",
@@ -2479,10 +2497,22 @@
    "prompt": "Animate this painting. He sits still like a portrait; his chest rises and sinks with his breath. His skin stays exactly as it is painted. Exactly one person from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-B11b",
+   "from": "B11b",
+   "duration": 6,
+   "prompt": "Animate this painting. The messenger speaks quietly, his lips barely parted; the old man stands still, his hand on his heart. Nobody smiles and no teeth show. Exactly two people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-B11a",
    "from": "B11a",
    "duration": 6,
    "prompt": "Animate this painting. The three men stand on their places and look at one another; the old man nods once, slowly. Nobody smiles and no teeth show. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B11c",
+   "from": "B11c",
+   "duration": 6,
+   "prompt": "Animate this painting. The three men walk slowly on toward us, side by side, with closed lips. Nobody smiles and no teeth show. Exactly three people from beginning to end; nobody enters the picture. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-B12a",
@@ -2684,7 +2714,85 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "A01a": 1,
+  "A01b": 1,
+  "A02a": 1,
+  "A03a": 1,
+  "A03b": 2,
+  "A03c": 1,
+  "A05b": 2,
+  "A06b": 1,
+  "A07a": 1,
+  "A07b": 1,
+  "A07c": 1,
+  "A08a": 2,
+  "A08b": 2,
+  "A09a": 1,
+  "A10a": 1,
+  "A11a": 1,
+  "A12a": 1,
+  "A12b": 1,
+  "A14a": 2,
+  "A15a": 1,
+  "A15b": 1,
+  "A16a": 1,
+  "A16b": 1,
+  "A17a": 1,
+  "A18a": 1,
+  "A19a": 1,
+  "A19b": 1,
+  "A19c": 1,
+  "A20a": 2,
+  "A20b": 1,
+  "A21a": 2,
+  "A21b": 1,
+  "A22a": 1,
+  "B02a": 1,
+  "B02b": 2,
+  "B03a": 1,
+  "B03b": 1,
+  "B04a": 1,
+  "B05a": 1,
+  "B06a": 1,
+  "B07b": 2,
+  "B09b": 1,
+  "B11a": 1,
+  "B12a": 2,
+  "B12b": 2,
+  "C02a": 1,
+  "C03a": 1,
+  "C23a": 1,
+  "D07a": 2,
+  "D08a": 1,
+  "E17a": 1,
+  "E18a": 1,
+  "F02a": 1,
+  "F03a": 1,
+  "F15a": 1,
+  "F17a": 2,
+  "H03a": 1,
+  "H05a": 1,
+  "H06a": 1,
+  "I08a": 2,
+  "I09a": 2,
+  "I10a": 1,
+  "I33b": 1,
+  "K13a": 2,
+  "K14a": 1,
+  "M07a": 2,
+  "M07b": 2,
+  "M08a": 2,
+  "M08b": 1,
+  "M10a": 1,
+  "A06a": 1,
+  "B01a": 1,
+  "A04a": 1,
+  "A13a": 1,
+  "A05a": 2,
+  "A10b": 1,
+  "A17b": 1
+ },
  "cues": {},
  "card_title": "The Trial of Job",
  "card_notes": [
