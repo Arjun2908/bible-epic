@@ -1,0 +1,1719 @@
+{
+ "id": "s07e02b",
+ "title": "The Writing on the Wall",
+ "passage": "Daniel 4-5 (selected verses)",
+ "translation": "BSB",
+ "takes": 2,
+ "style": "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, rich earthy palette of ochre, umber, olive and cream. Babylon more than two thousand five hundred years ago: where people are described they are people of that time and place, fully dressed in simple garments of linen or wool; no person and no thing is added that the scene does not describe. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no crosses, no modern objects.",
+ "characters": {
+  "NEBUCH": {
+   "name": "Nebuchadnezzar king of Babylon",
+   "ref": "refs/REF-NEBUCHADNEZZAR.jpg",
+   "voice": "am_fenrir -2",
+   "desc": "Nebuchadnezzar, the king of Babylon, a tall, massive, broad-shouldered Mesopotamian man of about thirty-five with light-brown skin, a square, hard face with a strong hooked nose, heavy black brows and cold, clever black eyes, thick black hair set in tight rows of curls down to his neck and a long, square-cut black beard in tight, even rows of curls, wearing a tall, plain, pointed cap of cream felt with one gold band, an ankle-length robe of deep blue wool covered with rows of small gold rosettes and edged with long dark-red fringes, a broad gold belt and leather sandals"
+  },
+  "NEB_50": {
+   "name": "Nebuchadnezzar at fifty-five",
+   "ref": "refs/REF-NEBUCHADNEZZAR-FIFTY.jpg",
+   "voice": "am_fenrir -2",
+   "desc": "Nebuchadnezzar at about fifty-five, the king of Babylon, a tall, massive, broad-shouldered Mesopotamian man with light-brown, lined skin, a square, hard face with a strong hooked nose, heavy grey-black brows and cold, clever black eyes, thick iron-grey hair set in tight rows of curls down to his neck and a long, square-cut iron-grey beard in tight, even rows of curls, wearing a tall, plain, pointed cap of cream felt with one gold band, an ankle-length robe of deep blue wool covered with rows of small gold rosettes and edged with long dark-red fringes, a broad gold belt and leather sandals"
+  },
+  "NEB_F": {
+   "name": "Nebuchadnezzar in the fields",
+   "ref": "refs/REF-NEBUCHADNEZZAR-FIELD.jpg",
+   "voice": "",
+   "desc": "Nebuchadnezzar in his madness, a tall, massive, big-boned man of about sixty with sunburnt, dirty light-brown skin, a square face with a strong hooked nose and wide, empty black eyes under heavy grey brows, a huge, wild, matted grey mane that hangs in long, stiff, feather-like strands over his shoulders and back, an uncombed grey beard to his waist, very long, curved, claw-like fingernails, covered from his shoulders to his shins in the ragged, colourless remains of a long robe, barefoot"
+  },
+  "DANIEL_50": {
+   "name": "Daniel at fifty",
+   "ref": "refs/REF-DANIEL-FIFTY.jpg",
+   "voice": "bm_lewis",
+   "desc": "Daniel at about fifty, a slender, upright Judean man with olive-brown skin, a long oval face, a high forehead, a slightly aquiline nose, a small mole on the left cheek under the eye, large grey-brown eyes under straight brows, wavy black hair greying at the temples and a short, neat, black beard with grey in it, wearing an ankle-length long-sleeved robe of dark green wool with a cream sash, a plain cream mantle over one shoulder and leather sandals"
+  },
+  "DANIEL_80": {
+   "name": "Daniel at eighty",
+   "ref": "refs/REF-DANIEL-EIGHTY.jpg",
+   "voice": "bm_lewis -1",
+   "desc": "Daniel at about eighty, a slender, still upright old Judean man with olive-brown, deeply wrinkled skin, a long oval face, a high forehead, a slightly aquiline nose, a small mole on the left cheek under the eye, large, calm grey-brown eyes under straight white brows, wavy white hair to the neck and a white beard to the breast, wearing an ankle-length long-sleeved robe of dark green wool with a cream sash, a plain cream mantle over one shoulder and leather sandals"
+  },
+  "BELSH": {
+   "name": "Belshazzar",
+   "ref": "refs/REF-BELSHAZZAR.jpg",
+   "voice": "am_liam",
+   "desc": "Belshazzar, the king in Babylon, a handsome, soft, spoiled Mesopotamian man of about thirty-five with light-brown skin, a round, smooth face with a short straight nose, full lips and large, heavy-lidded dark eyes, long black hair in oiled ringlets to his shoulders and a short, square, curled black beard, wearing an ankle-length robe of bright crimson wool with golden stars and white fringes, a golden collar and a golden headband set with blue stones"
+  },
+  "QUEENB": {
+   "name": "the queen",
+   "ref": "refs/REF-QUEEN-BABYLON.jpg",
+   "voice": "bf_emma -1",
+   "desc": "the queen of Babylon, a tall, composed Mesopotamian woman of about sixty with light-brown skin, a long, proud face with a fine curved nose, arched grey brows and clear, wise dark eyes, silver-grey hair braided round her head under a thin veil of dark violet, wearing an ankle-length, long-sleeved, high-necked robe of dark violet wool with silver fringes and a narrow silver headband"
+  },
+  "DANIEL": {
+   "name": "Daniel",
+   "ref": "refs/REF-DANIEL.jpg",
+   "voice": "",
+   "desc": "Daniel"
+  }
+ },
+ "blocks": {
+  "ONE": "Exactly one person in the picture, no one else",
+  "TWO": "Exactly two people in the picture, no one else",
+  "THREE": "Exactly three people in the picture, no one else",
+  "FOUR": "Exactly four people in the picture, no one else",
+  "HANDS": "Only hands and forearms are in the frame, no faces",
+  "NOPEOPLE": "No people and no human figures anywhere, not even small or far away",
+  "NOHALO": "No halo, no rays and no glow around any person",
+  "SHEETBG": "The plain warm-grey painted background fills the whole picture from edge to edge: no landscape, no sky, no other people anywhere",
+  "NOGORE": "No blood, no wounds and no dead bodies anywhere",
+  "GRAVE": "Every face is serious, every mouth is closed, nobody smiles",
+  "FORMLESS": "The light is formless light with no figure, no face, no hand, no wings, no bird and no human shape in it",
+  "NOWRITE": "No writing, no letters and no signs anywhere",
+  "BABYLON": "Babylon, an immense city of tan mud brick with straight, high, crenellated walls, one great square stepped tower and a broad brown river with date palms; no domes, no arches, no round columns",
+  "BABSOL": "Babylonian soldiers, men with light-brown skin and square, curled black beards in knee-length fringed tunics of dull red wool, wide leather belts, pointed bronze helmets and tall, plain, round-topped wicker shields, with spears",
+  "PAL": "a high palace room in Babylon with plain, smooth, cream-plastered walls, a broad band of deep-blue glazed bricks along the foot of the wall, a ceiling of palm beams and woven red-brown hangings; no arches, no round columns, no statues, no writing",
+  "PALBG": "Behind there is only a plain, smooth, cream-plastered wall, out of focus",
+  "FEASTH": "the great banquet hall of the palace of Babylon: a very wide, high room with plain, smooth, cream-plastered walls and a band of deep-blue glazed bricks, tall bronze lampstands with many small open flames, long low tables; no arches, no round columns, no statues, no writing",
+  "WISEB": "wise men of Babylon, five grave men of different ages in ankle-length fringed robes of white, ochre and dark blue, some with long curled beards, some shaven-headed, with tall rounded felt caps",
+  "BNOB": "nobles of Babylon, men with curled black beards in long, fringed robes of blue, ochre and crimson, and women in long, fringed, long-sleeved dresses with shawls",
+  "TREE": "one gigantic, single tree with an immense, round, dark-green crown full of leaves and golden fruit, so tall that its top touches the clouds, standing alone in the middle of a wide plain",
+  "WATCHER": "a tall, solemn figure in a long, plain, shining white robe, seen from behind, the head covered with a white cloth so that no face is seen; no wings",
+  "MEADOW": "a wide, green river meadow with grazing oxen under a big sky; no buildings near",
+  "GVESS": "golden and silver cups and bowls, plain, wide and old",
+  "THEHAND": "a man's hand, only the hand to the wrist, grey-pale, ending at the wrist in soft shadow, no arm and no body",
+  "BABGUARD": "foreign soldiers, bearded men in long-sleeved tunics and soft felt caps with short spears"
+ },
+ "voices": {
+  "NE": "am_fenrir -2",
+  "DA": "bm_lewis",
+  "DO": "bm_lewis -1",
+  "BE": "am_liam",
+  "QU": "bf_emma -1",
+  "V": "bm_george -2"
+ },
+ "beats": [
+  {
+   "id": "bdan4_04",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "I, Nebuchadnezzar, was at ease in my house and flourishing in my palace."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_05",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "I had a dream, and it frightened me; while I was in my bed, the images and visions in my mind alarmed me."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_08",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "But at last, into my presence came Daniel (whose name is Belteshazzar after the name of my god, and in whom is the spirit of the holy gods). And I told him the dream:"
+    }
+   ]
+  },
+  {
+   "id": "bdan4_10",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "In these visions of my mind as I was lying in bed, I saw this come to pass: There was a tree in the midst of the land, and its height was great."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_11",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "The tree grew large and strong; its top reached the sky, and it was visible to the ends of the earth."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_12",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "Its leaves were beautiful, its fruit was abundant, and upon it was food for all. Under it the beasts of the field found shelter, in its branches the birds of the air nested, and from it every creature was fed."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_13",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "As I lay on my bed, I also saw in the visions of my mind a watcher, a holy one, coming down from heaven."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_14",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     14,
+     14
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "He called out in a loud voice: ‘Cut down the tree and chop off its branches; strip off its leaves and scatter its fruit. Let the beasts flee from under it, and the birds from its branches."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_15",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     15,
+     15
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "But leave the stump with its roots in the ground, with a band of iron and bronze around it, in the tender grass of the field. Let him be drenched with the dew of heaven and graze with the beasts on the grass of the earth."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_16",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "Let his mind be changed from that of a man, and let him be given the mind of a beast till seven times pass him by."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_19",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     19,
+     19
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "For a time, Daniel, who was also known as Belteshazzar, was perplexed, and his thoughts alarmed him. So the king said,"
+    },
+    {
+     "sp": "NE",
+     "text": "Belteshazzar, do not let the dream or its interpretation alarm you."
+    },
+    {
+     "sp": "DA",
+     "text": "My lord,"
+    },
+    {
+     "sp": "N",
+     "text": "replied Belteshazzar,"
+    },
+    {
+     "sp": "DA",
+     "text": "may the dream apply to those who hate you, and its interpretation to your enemies!"
+    }
+   ]
+  },
+  {
+   "id": "bdan4_22",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "you, O king, are that tree! For you have become great and strong; your greatness has grown to reach the sky, and your dominion extends to the ends of the earth."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_25",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "You will be driven away from mankind, and your dwelling will be with the beasts of the field. You will feed on grass like an ox and be drenched with the dew of heaven, and seven times shall pass you by, until you acknowledge that the Most High rules over the kingdom of mankind and gives it to whom He wishes."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_26",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "As for the command to leave the stump of the tree with its roots, your kingdom will be restored to you as soon as you acknowledge that Heaven rules."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_27",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DA",
+     "text": "Therefore, may my advice be pleasing to you, O king. Break away from your sins by doing what is right, and from your iniquities by showing mercy to the oppressed. Perhaps there will be an extension of your prosperity."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_29",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Twelve months later, as he was walking on the roof of the royal palace of Babylon,"
+    }
+   ]
+  },
+  {
+   "id": "bdan4_30",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "the king exclaimed,"
+    },
+    {
+     "sp": "NE",
+     "text": "Is this not Babylon the Great, which I myself have built as a royal residence by the might of my power and for the glory of my majesty?"
+    }
+   ]
+  },
+  {
+   "id": "bdan4_31",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "While the words were still in the king’s mouth, a voice came from heaven:"
+    },
+    {
+     "sp": "V",
+     "text": "It is decreed to you, King Nebuchadnezzar, that the kingdom has departed from you."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_33",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     33,
+     33
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At that moment the sentence against Nebuchadnezzar was fulfilled. He was driven away from mankind. He ate grass like an ox, and his body was drenched with the dew of heaven, until his hair grew like the feathers of an eagle and his nails like the claws of a bird."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_34",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     34,
+     34
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "But at the end of those days I, Nebuchadnezzar, looked up to heaven, and my sanity was restored to me. Then I praised the Most High, and I honored and glorified Him who lives forever:"
+    },
+    {
+     "sp": "NE",
+     "text": "For His dominion is an everlasting dominion, and His kingdom endures from generation to generation."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_36",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     36,
+     36
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "At the same time my sanity was restored, my honor and splendor returned to me for the glory of my kingdom. My advisers and nobles sought me out, and I was restored to my throne, and surpassing greatness was added to me."
+    }
+   ]
+  },
+  {
+   "id": "bdan4_37",
+   "ref": {
+    "book": "DAN",
+    "ch": 4,
+    "v": [
+     37,
+     37
+    ]
+   },
+   "segs": [
+    {
+     "sp": "NE",
+     "text": "Now I, Nebuchadnezzar, praise and exalt and glorify the King of heaven, for all His works are true and all His ways are just. And He is able to humble those who walk in pride."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_01",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     1,
+     1
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Later, King Belshazzar held a great feast for a thousand of his nobles, and he drank wine with them."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_03",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     3,
+     3
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Thus they brought in the gold vessels that had been taken from the temple, the house of God in Jerusalem, and the king drank from them, along with his nobles, his wives, and his concubines."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_04",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     4,
+     4
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "As they drank the wine, they praised their gods of gold and silver, bronze and iron, wood and stone."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_05",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     5,
+     5
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "At that moment the fingers of a human hand appeared and wrote on the plaster of the wall, near the lampstand in the royal palace. As the king watched the hand that was writing,"
+    }
+   ]
+  },
+  {
+   "id": "bdan5_06",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     6,
+     6
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "his face grew pale and his thoughts so alarmed him that his hips gave way and his knees knocked together."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_07",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     7,
+     7
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "The king called out for the enchanters, astrologers, and diviners to be brought in, and he said to these wise men of Babylon,"
+    },
+    {
+     "sp": "BE",
+     "text": "Whoever reads this inscription and tells me its interpretation will be clothed in purple and have a gold chain placed around his neck, and he will be made the third highest ruler in the kingdom."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_08",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     8,
+     8
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So all the king’s wise men came in, but they could not read the inscription or interpret it for him."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_10",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     10,
+     10
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Hearing the outcry of the king and his nobles, the queen entered the banquet hall."
+    },
+    {
+     "sp": "QU",
+     "text": "O king, may you live forever!"
+    },
+    {
+     "sp": "N",
+     "text": "she said."
+    },
+    {
+     "sp": "QU",
+     "text": "Do not let your thoughts terrify you, or your face grow pale."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_11",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     11,
+     11
+    ]
+   },
+   "segs": [
+    {
+     "sp": "QU",
+     "text": "There is a man in your kingdom who has the spirit of the holy gods in him."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_12",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     12,
+     12
+    ]
+   },
+   "segs": [
+    {
+     "sp": "QU",
+     "text": "Summon Daniel, therefore, and he will give you the interpretation."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_13",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     13,
+     13
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "So Daniel was brought before the king, who asked him,"
+    },
+    {
+     "sp": "BE",
+     "text": "Are you Daniel, one of the exiles my father the king brought from Judah?"
+    }
+   ]
+  },
+  {
+   "id": "bdan5_16",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     16,
+     16
+    ]
+   },
+   "segs": [
+    {
+     "sp": "BE",
+     "text": "But I have heard about you, that you are able to give interpretations and solve difficult problems. Therefore, if you can read this inscription and give me its interpretation, you will be clothed in purple and have a gold chain placed around your neck, and you will be made the third highest ruler in the kingdom."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_17",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     17,
+     17
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "In response, Daniel said to the king,"
+    },
+    {
+     "sp": "DO",
+     "text": "You may keep your gifts for yourself and give your rewards to someone else. Nevertheless, I will read the inscription for the king and interpret it for him."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_18",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     18,
+     18
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "As for you, O king, the Most High God gave your father Nebuchadnezzar sovereignty and greatness, glory and honor."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_20",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     20,
+     20
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "But when his heart became arrogant and his spirit was hardened with pride, he was deposed from his royal throne, and his glory was taken from him."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_22",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     22,
+     22
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "But you his son, O Belshazzar, have not humbled your heart, even though you knew all this."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_23",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     23,
+     23
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "Instead, you have exalted yourself against the Lord of heaven. The vessels from His house were brought to you, and as you drank wine from them with your nobles, wives, and concubines, you praised your gods of silver and gold, bronze and iron, wood and stone, which cannot see or hear or understand. But you have failed to glorify the God who holds in His hand your very breath and all your ways."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_24",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     24,
+     24
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "Therefore He sent the hand that wrote the inscription."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_25",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     25,
+     25
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "Now this is the inscription that was written: MENE, MENE, TEKEL, PARSIN."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_26",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     26,
+     26
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "And this is the interpretation of the message: MENE means that God has numbered the days of your reign and brought it to an end."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_27",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     27,
+     27
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "TEKEL means that you have been weighed on the scales and found deficient."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_28",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     28,
+     28
+    ]
+   },
+   "segs": [
+    {
+     "sp": "DO",
+     "text": "PERES means that your kingdom has been divided and given over to the Medes and Persians."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_29",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     29,
+     29
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "Then Belshazzar gave the command, and they clothed Daniel in purple, placed a gold chain around his neck, and proclaimed him the third highest ruler in the kingdom."
+    }
+   ]
+  },
+  {
+   "id": "bdan5_30",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     30,
+     30
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "That very night Belshazzar king of the Chaldeans was slain,"
+    }
+   ]
+  },
+  {
+   "id": "bdan5_31",
+   "ref": {
+    "book": "DAN",
+    "ch": 5,
+    "v": [
+     31,
+     31
+    ]
+   },
+   "segs": [
+    {
+     "sp": "N",
+     "text": "and Darius the Mede received the kingdom at the age of sixty-two."
+    }
+   ]
+  }
+ ],
+ "stills": [
+  {
+   "id": "REF-NEBUCHADNEZZAR-FIFTY",
+   "tag": "REF",
+   "refs": [
+    "NEBUCH"
+   ],
+   "prompt": "Character reference sheet of the same man twenty years older, {NEB_50}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The same face, bones, eyes and clothes as in the attached portrait, only aged: grey hair, grey beard, deep lines. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-NEBUCHADNEZZAR-FIELD",
+   "tag": "REF",
+   "refs": [
+    "NEBUCH"
+   ],
+   "prompt": "Character reference sheet of the same man years later, living wild in the open fields, {NEB_F}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The same bones, hooked nose and eyes as in the attached portrait, but no cap, no gold, no curls, no blue robe. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-DANIEL-FIFTY",
+   "tag": "REF",
+   "refs": [
+    "DANIEL"
+   ],
+   "prompt": "Character reference sheet of the same man thirty years older, {DANIEL_50}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. The same face, bones and eyes as in the attached portrait, only older. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-DANIEL-EIGHTY",
+   "tag": "REF",
+   "refs": [
+    "DANIEL"
+   ],
+   "prompt": "Character reference sheet of the same man sixty years older, {DANIEL_80}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Unmistakably a very old man: many deep wrinkles, white hair and white beard; the same bones and eyes as in the attached portrait. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-BELSHAZZAR",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {BELSH}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "REF-QUEEN-BABYLON",
+   "tag": "REF",
+   "refs": [],
+   "prompt": "Character reference sheet of {QUEENB}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice, in the same clothes both times. The hands are empty, the lips are closed. {SHEETBG}."
+  },
+  {
+   "id": "A04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{BABYLON}, in golden evening light, seen from a hill. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "A04b",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "In {PAL}: {NEB_50}, sits at ease on a wide, low seat with cushions and looks out through a square window over his city. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A05a",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "Night: {NEB_50}, without his cap, starts up in his bed of carved wood, both hands gripping the blanket, his eyes wide with fear, dim lamplight. {ONE}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "A08a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_50",
+    "NEB_50"
+   ],
+   "prompt": "In {PAL}: {DANIEL_50}, stands calmly on the left before {NEB_50}, who sits on a high-backed wooden throne on the right and leans forward, troubled. {TWO}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "A10a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dream, painted in soft, unreal light: {TREE}. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "A11a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dream: seen from its foot straight up, the huge trunk of a gigantic tree rises like a tower into the sky, its crown spreads out among the clouds. {NOPEOPLE}. Low angle."
+  },
+  {
+   "id": "A12a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dream: in the broad shade under one gigantic tree rest deer, oxen, a lion, sheep and hares side by side in the grass, many birds in the lowest branches, golden fruit among the leaves. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "A12b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two white doves sit by their nest between big green leaves and golden, round fruit on a thick branch in warm light. {NOPEOPLE}."
+  },
+  {
+   "id": "A13a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dream: {WATCHER}, comes down through a bright opening in dark clouds toward the top of one gigantic tree, small before the wide sky. {ONE}. Very wide view."
+  },
+  {
+   "id": "A14a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dream: one gigantic tree is falling, its trunk cut through, leaves, fruit and broken branches fly through the air; deer and oxen run away, birds rise in a cloud. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "A15a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A dream: the broad, low stump of a gigantic tree in fresh green grass, two plain bands, one of dark iron and one of bronze, lie tightly round it, dew glitters on the grass in the first light. {NOPEOPLE}. Medium view."
+  },
+  {
+   "id": "A16a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view of the face of an ox in the dusk beside the tall grass, a dark, quiet eye in which a far evening sky is mirrored. {NOPEOPLE}."
+  },
+  {
+   "id": "A16b",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "Close view of {NEB_50}, telling his dream, his face heavy with dread, his eyes looking past us. {ONE}. {PALBG}. {NOHALO}."
+  },
+  {
+   "id": "B19a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_50"
+   ],
+   "prompt": "{DANIEL_50}, stands with lowered head, one hand before his mouth, shaken, unable to speak. {ONE}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B19b",
+   "tag": "T",
+   "refs": [
+    "NEB_50",
+    "DANIEL_50"
+   ],
+   "prompt": "{NEB_50}, on the throne lifts one calming hand toward {DANIEL_50}, who stands before him. {TWO}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "B22a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_50"
+   ],
+   "prompt": "Close view of {DANIEL_50}, who has lifted his face and speaks with courage and sorrow. {ONE}. {PALBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "B22b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Painted as something imagined: the shadow of a tall king in a pointed cap falls, huge, over a whole land of cities, rivers and fields to the horizon. {NOPEOPLE}. No tree. Seen from high above. Very wide view."
+  },
+  {
+   "id": "B25a",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "Close view of {NEB_50}, listening, his jaw set, his black eyes narrowed. {ONE}. {PALBG}. {NOHALO}."
+  },
+  {
+   "id": "B26a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "A tender green shoot with two leaves grows out of the bark of an old, broad tree stump bound with one iron band, morning light. {NOPEOPLE}. Close view."
+  },
+  {
+   "id": "B27a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_50",
+    "NEB_50"
+   ],
+   "prompt": "{DANIEL_50}, has gone down on one knee before the throne and holds out both open hands pleadingly to {NEB_50}, who looks away. {TWO}. {PALBG}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "B27b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "A thin, poor family, a man, a woman and two children in patched grey wool clothes, sits in the dust outside a high palace wall of tan mud brick and looks up. {FOUR}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C29a",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "Seen from behind and from the side: {NEB_50}, walks alone on the flat roof of his palace at sunset, below him {BABYLON}. {ONE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "C30a",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "{NEB_50}, stands at the edge of the roof with both arms spread over the city, his chin high, proud, the red sun behind him. {ONE}. {NOHALO}. Medium view from below."
+  },
+  {
+   "id": "C31a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Over the great stepped tower and the roofs of a wide mud-brick city the evening clouds tear open and one cold, white light falls down. {FORMLESS}. {NOPEOPLE}. Very wide view."
+  },
+  {
+   "id": "C31b",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "Close view of {NEB_50}, his mouth still half open, staring upward in sudden terror, cold white light on his face. {ONE}. Only dark evening sky behind him. {NOHALO}."
+  },
+  {
+   "id": "C33a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Seen from the side: {BABSOL}, exactly two, hold their spears crosswise before a plain, square palace gate, while the king, without his cap, his iron-grey hair and blue robe in disorder, stumbles away from it into the open field. {THREE}. {NOGORE}. Wide view."
+  },
+  {
+   "id": "C33b",
+   "tag": "T",
+   "refs": [
+    "NEB_F"
+   ],
+   "prompt": "In {MEADOW}: {NEB_F}, on his hands and knees in the wet grass among the oxen, his head bent down to the grass. {ONE}. Grey dawn, dew. Medium-wide view."
+  },
+  {
+   "id": "C33c",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: two dirty old hands with very long, curved, claw-like nails lie in green grass wet with big drops of dew. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "C33d",
+   "tag": "T",
+   "refs": [
+    "NEB_F"
+   ],
+   "prompt": "Night rain over {MEADOW}: {NEB_F}, sits huddled alone under the open sky, his matted grey mane hanging over his face. {ONE}. Wide view."
+  },
+  {
+   "id": "C34a",
+   "tag": "T",
+   "refs": [
+    "NEB_F"
+   ],
+   "prompt": "Close view of {NEB_F}, lifting his face to the morning sky; his eyes are clear and awake again, full of tears. {ONE}. Only soft morning sky behind him. {NOHALO}."
+  },
+  {
+   "id": "C34b",
+   "tag": "T",
+   "refs": [
+    "NEB_F"
+   ],
+   "prompt": "Seen from behind: {NEB_F}, stands upright in the green meadow, small, both hands lifted toward an immense, golden sunrise. {ONE}. {NOHALO}. Very wide view."
+  },
+  {
+   "id": "C36a",
+   "tag": "T",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "In {PAL}: {NEB_50}, with a quiet, changed face sits on his throne again; before him {BNOB}, bow deeply. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "C37a",
+   "tag": "I",
+   "refs": [
+    "NEB_50"
+   ],
+   "prompt": "{NEB_50}, has laid his cap on the floor beside him and kneels alone on the palace roof under a wide morning sky, his head bowed, his hands open. {ONE}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "D01a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night in {FEASTH}: hundreds of {BNOB}, sit and lie along the tables, eat and drink; at the far end on a raised seat a king in crimson. {NOHALO}. Very wide view from above."
+  },
+  {
+   "id": "D01b",
+   "tag": "T",
+   "refs": [
+    "BELSH"
+   ],
+   "prompt": "{BELSH}, leans back on his raised seat with a full cup in his lifted hand, flushed and laughing, two nobles beside him. {THREE}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "D03a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Servants in short tunics carry in {GVESS}, on wide trays, seen from the side, lamplight glitters on the gold. {FOUR}. {PALBG}. Medium view."
+  },
+  {
+   "id": "D03b",
+   "tag": "T",
+   "refs": [
+    "BELSH"
+   ],
+   "prompt": "Close view of {BELSH}, drinking from a wide, old, golden bowl, red wine on his lips, his eyes half closed. {ONE}. {PALBG}. {NOHALO}."
+  },
+  {
+   "id": "D04a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Along a shelf in lamplight stand small idols of gold, silver, bronze, iron, wood and stone, stiff bearded figures and bulls with tall caps; before them many lifted hands with wine cups. None looks like a doll or a baby. No faces. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "D05a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{THEHAND}, floats before a plain, smooth, cream-plastered wall in the light of a tall bronze lampstand, its forefinger touching the plaster. Nobody else, no arm, no body. The wall is blank. {NOWRITE}. Medium view."
+  },
+  {
+   "id": "D05b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Very close view: the forefinger of a grey-pale man's hand presses into smooth, cream-coloured plaster, fine dust trickles down from under the fingertip, light and shadow of a flame beside it. {HANDS}: exactly one hand. {NOWRITE}."
+  },
+  {
+   "id": "D06a",
+   "tag": "T",
+   "refs": [
+    "BELSH"
+   ],
+   "prompt": "Close view of {BELSH}, his face white as chalk, his mouth open, his eyes wide with horror, staring at something beside us. {ONE}. {PALBG}. {NOHALO}."
+  },
+  {
+   "id": "D06b",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: a golden bowl has fallen on a stone floor, dark red wine runs out of it round the hem of a crimson robe. {NOPEOPLE}. No faces."
+  },
+  {
+   "id": "D07a",
+   "tag": "T",
+   "refs": [
+    "BELSH"
+   ],
+   "prompt": "{BELSH}, stands swaying, holds on to the table with one hand and points with the other to the wall outside the picture; before him {WISEB}, hurry in. Exactly six people. {PALBG}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "D08a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "{WISEB}, stand helplessly before a plain wall that lies outside the picture on the right, lamplight on their puzzled faces, one shakes his head, one holds his beard. Exactly five people. {NOWRITE}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E10a",
+   "tag": "T",
+   "refs": [
+    "QUEENB"
+   ],
+   "prompt": "Through a high, square doorway {QUEENB}, comes into the hall, calm and upright; frightened {BNOB}, make way for her. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E11a",
+   "tag": "T",
+   "refs": [
+    "QUEENB"
+   ],
+   "prompt": "Close view of {QUEENB}, speaking calmly and firmly. {ONE}. {PALBG}. {NOHALO}."
+  },
+  {
+   "id": "E12a",
+   "tag": "I",
+   "refs": [
+    "DANIEL_80"
+   ],
+   "prompt": "Night in a small, plain, whitewashed room: {DANIEL_80}, kneels by an open square window and prays; a messenger with a torch stands in the door behind him. {TWO}. {NOHALO}. Medium-wide view."
+  },
+  {
+   "id": "E13a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_80"
+   ],
+   "prompt": "In {FEASTH}: {DANIEL_80}, walks in slowly and alone down the middle between the silent tables; all faces are turned to him. {NOHALO}. Wide view."
+  },
+  {
+   "id": "E13b",
+   "tag": "T",
+   "refs": [
+    "BELSH",
+    "DANIEL_80"
+   ],
+   "prompt": "{BELSH}, on the left, pale, leans forward from his seat and speaks to {DANIEL_80}, who stands quite calmly before him on the right. {TWO}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "E16a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view: a folded purple robe and on it a heavy golden chain lie on the two open hands of a kneeling servant, held out toward us. {HANDS}: exactly two hands."
+  },
+  {
+   "id": "F17a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_80"
+   ],
+   "prompt": "{DANIEL_80}, turns the purple robe and the golden chain away with one quiet, flat hand; a kneeling servant holds them. {TWO}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "F18a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_80"
+   ],
+   "prompt": "Close view of {DANIEL_80}, speaking with calm, fearless dignity, lamplight on his white beard. {ONE}. {PALBG}. {NOHALO}. Head and shoulders."
+  },
+  {
+   "id": "F20a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Painted as something remembered, pale and hazy: a tall throne of dark wood stands empty in a great dark hall, a pointed cream felt cap with a gold band lies on the floor before it. {NOPEOPLE}. Wide view."
+  },
+  {
+   "id": "F22a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_80",
+    "BELSH"
+   ],
+   "prompt": "{DANIEL_80}, stands upright and points with one stretched arm at {BELSH}, who shrinks back in his seat. {TWO}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "F23a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view across a table: {GVESS}, half full of dark wine, among spilled fruit and bread, in dying lamplight. {NOPEOPLE}."
+  },
+  {
+   "id": "F23b",
+   "tag": "I",
+   "refs": [
+    "BELSH"
+   ],
+   "prompt": "Close view of {BELSH}, his hand pressed on his own chest, breathing hard, sweat on his forehead. {ONE}. {PALBG}. {NOHALO}."
+  },
+  {
+   "id": "F24a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_80"
+   ],
+   "prompt": "{DANIEL_80}, seen from behind, stands alone before a high, lamplit, cream-plastered wall and looks up at it; the wall lies in shadow above him and shows only a few faint, shapeless scratches. {ONE}. {NOWRITE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "F25a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Many faces of {BNOB}, in lamplight, all turned to the same side, silent, in dread, wine cups forgotten in their hands. {NOHALO}. Medium-close view."
+  },
+  {
+   "id": "F26a",
+   "tag": "I",
+   "refs": [],
+   "prompt": "Close view: the last grains of pale sand slip from an old, open hand onto a dark stone floor. {HANDS}: exactly one hand."
+  },
+  {
+   "id": "F27a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Close view of a simple pair of bronze balance scales against darkness: the left pan has sunk deep under a grey stone weight, the right pan hangs high in the air and is empty. {NOPEOPLE}. {NOWRITE}."
+  },
+  {
+   "id": "F28a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night: seen from the city wall of Babylon, a huge army with countless torches crosses the shallow bed of a broad river toward the city. {NOGORE}. Very wide view."
+  },
+  {
+   "id": "G29a",
+   "tag": "T",
+   "refs": [
+    "DANIEL_80"
+   ],
+   "prompt": "{DANIEL_80}, stands grave and unmoved in a purple robe that two servants have laid over his shoulders, a golden chain round his neck. {THREE}. {PALBG}. {NOHALO}. Medium view."
+  },
+  {
+   "id": "G30a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Night in a palace corridor: {BABGUARD}, seen from behind, run with torches toward an open door; long shadows on the wall. {NOGORE}. Medium-wide view."
+  },
+  {
+   "id": "G30b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "The banquet hall, empty and dark: overturned tables, a golden headband set with blue stones lies on the stone floor, the last lamp goes out with a thread of smoke. {NOPEOPLE}. {NOGORE}. Medium-wide view."
+  },
+  {
+   "id": "G31a",
+   "tag": "T",
+   "refs": [],
+   "prompt": "At daybreak an old king of sixty-two with a white, curled beard, in a tall, rounded felt cap and a long, wide-sleeved robe of ochre and brown wool, walks up a broad flight of steps to an empty throne, between rows of soldiers with tall spears. {NOGORE}. {NOHALO}. Wide view."
+  },
+  {
+   "id": "G31b",
+   "tag": "T",
+   "refs": [],
+   "prompt": "Sunrise over {BABYLON}, quiet, under an immense, golden sky. {NOPEOPLE}. Very wide view."
+  }
+ ],
+ "clips": [
+  {
+   "id": "V-A04b",
+   "from": "A04b",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits quietly and breathes calmly, looking out. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A05a",
+   "from": "A05a",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes heavily and stares before him; his hands grip the blanket. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A08a",
+   "from": "A08a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks quietly; the other man stands like a statue and listens. Nobody smiles and no teeth show. Exactly two people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A12b",
+   "from": "A12b",
+   "duration": 6,
+   "prompt": "Animate this painting. One dove turns its head slowly; the leaves stir a little. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16a",
+   "from": "A16a",
+   "duration": 6,
+   "prompt": "Animate this painting. The ox chews slowly and blinks once. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-A16b",
+   "from": "A16b",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his eyes fixed on something far away. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19a",
+   "from": "B19a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and slowly lowers his eyes. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B19b",
+   "from": "B19b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king holds his hand lifted and speaks quietly; the other man stands like a statue. Nobody smiles and no teeth show. Exactly two people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B22a",
+   "from": "B22a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly, his eyes fixed on someone before him. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B25a",
+   "from": "B25a",
+   "duration": 6,
+   "prompt": "Animate this painting. He listens without a word and breathes heavily. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27a",
+   "from": "B27a",
+   "duration": 6,
+   "prompt": "Animate this painting. The kneeling man speaks and holds out his hands; the king sits like a statue and looks away. Nobody smiles and no teeth show. Exactly two people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-B27b",
+   "from": "B27b",
+   "duration": 6,
+   "prompt": "Animate this painting. They sit still and look up; the woman draws one child closer. Exactly four people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C29a",
+   "from": "C29a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly two steps on along the roof. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C30a",
+   "from": "C30a",
+   "duration": 6,
+   "prompt": "Animate this painting. He holds his arms spread and speaks proudly; his robe hangs still. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C31b",
+   "from": "C31b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares upward without moving; his eyes widen. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33a",
+   "from": "C33a",
+   "duration": 6,
+   "prompt": "Animate this painting. The man in the blue robe stumbles slowly on, away from the gate; the two soldiers stand like statues. Exactly three people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33b",
+   "from": "C33b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stays on his hands and knees and lowers his head slowly to the grass; the oxen graze. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C33d",
+   "from": "C33d",
+   "duration": 6,
+   "prompt": "Animate this painting. He sits huddled and still; thin rain falls. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C34a",
+   "from": "C34a",
+   "duration": 6,
+   "prompt": "Animate this painting. He lifts his face a little and breathes deeply; a tear runs down. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C34b",
+   "from": "C34b",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still with lifted hands. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C36a",
+   "from": "C36a",
+   "duration": 6,
+   "prompt": "Animate this painting. The nobles slowly bow a little lower; the king sits like a statue. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-C37a",
+   "from": "C37a",
+   "duration": 6,
+   "prompt": "Animate this painting. He kneels still and bows his head a little lower. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D01b",
+   "from": "D01b",
+   "duration": 6,
+   "prompt": "Animate this painting. He slowly lifts the cup a little higher; the two others look at him. Exactly three people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D03a",
+   "from": "D03a",
+   "duration": 6,
+   "prompt": "Animate this painting. They walk slowly on with the trays. Exactly four people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D03b",
+   "from": "D03b",
+   "duration": 6,
+   "prompt": "Animate this painting. He slowly lowers the bowl from his lips. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D05a",
+   "from": "D05a",
+   "duration": 6,
+   "prompt": "Animate this painting. The hand moves slowly along the wall, its fingertip on the plaster; the wall stays blank. No arm appears. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D06a",
+   "from": "D06a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stares without moving; his lips tremble. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-D07a",
+   "from": "D07a",
+   "duration": 6,
+   "prompt": "Animate this painting. The king points and speaks; the five others stand still. Nobody smiles and no teeth show. Exactly six people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E10a",
+   "from": "E10a",
+   "duration": 6,
+   "prompt": "Animate this painting. She walks two slow steps forward; the others stand still. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E11a",
+   "from": "E11a",
+   "duration": 6,
+   "prompt": "Animate this painting. She speaks quietly. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E12a",
+   "from": "E12a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man slowly lifts his head; the messenger stands like a statue. Exactly two people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E13a",
+   "from": "E13a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly on; the others sit still. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-E13b",
+   "from": "E13b",
+   "duration": 6,
+   "prompt": "Animate this painting. The king speaks; the old man stands like a statue: he never speaks. Nobody smiles and no teeth show. Exactly two people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F17a",
+   "from": "F17a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man holds his hand up quietly; the servant stays on his knees. Exactly two people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F18a",
+   "from": "F18a",
+   "duration": 6,
+   "prompt": "Animate this painting. He speaks quietly. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F22a",
+   "from": "F22a",
+   "duration": 6,
+   "prompt": "Animate this painting. The old man keeps his arm stretched out and speaks; the king sits still and pale. Nobody smiles and no teeth show. Exactly two people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F23b",
+   "from": "F23b",
+   "duration": 6,
+   "prompt": "Animate this painting. He breathes heavily, his hand on his chest. Nobody smiles and no teeth show. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-F24a",
+   "from": "F24a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands still and looks up. Exactly one person from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G29a",
+   "from": "G29a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands like a statue; the two servants step back a little. Exactly three people from the first frame to the last; nobody enters the picture and nobody leaves it. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-G31a",
+   "from": "G31a",
+   "duration": 6,
+   "prompt": "Animate this painting. He walks slowly one step up; the soldiers stand like statues. Nobody enters the picture and nobody is added. Everything else in the picture is a still painting and stays exactly as it is painted. Camera holds perfectly steady: no zoom, no push-in, no pull-back. Keep the oil-painting look and the same faces. No new people or objects appear."
+  }
+ ],
+ "shots": [],
+ "selects": {},
+ "cues": {},
+ "card_title": "The Writing on the Wall",
+ "card_notes": [
+  "Every spoken word is Scripture: from Daniel 4 and 5.",
+  "Verses are selected.",
+  "The imagery is artistic interpretation."
+ ],
+ "notes": [
+  "Text: Daniel 4:4-5, 8, 10-16, 19, 22, 25-27, 29-31, 33-34, 36-37; 5:1, 3-8, 10, 11a, 12b, 13, 16-18, 20, 22-31; one beat per verse, cut from the BSB by program. Only 5:11 and 5:12 are partial. A condensed tier 2 unit (lite).",
+  "LEFT OUT: the greeting (4:1-3), the wise men who fail (4:6-7), 4:9, 17-18 and 20-21, 23-24 (repeat the dream), 28, 32 (repeats 25), 35; 5:2, 9, 14-15, 19, 21 (repeats chapter 4).",
+  "Speakers: N narrator, NE Nebuchadnezzar (tells 4:4-16 and 34-37 himself, as in the text), DA Daniel at about fifty, V the voice from heaven, BE Belshazzar, QU the queen, DO Daniel at about eighty.",
+  "Still ids: A = 4:4-16, B = 4:19-27, C = 4:29-37, D = 5:1-8, E = 5:10-16, F = 5:17-28, G = 5:29-31, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
+  "New sheets: NEB_50 and NEB_F (from REF-NEBUCHADNEZZAR of s06e05b), DANIEL_50 and DANIEL_80 (from REF-DANIEL of s07e02a), BELSH, QUEENB. Ages are I: Daniel 4 is not dated, Daniel 5 plays about sixty-six years after his exile.",
+  "5:5 the hand is shown without a body and the wall without readable writing: the words are only spoken (5:25). 4:13 the watcher is seen from behind, without wings. 4:33 he is covered by rags. 5:2 'his father' is spoken as written; how the two kings are related is not discussed, nor who the queen and Darius the Mede are. 5:30: no killing is shown. 5:28: how the city fell is not told here; the army at the river is I.",
+  "The seven times (4:16, 25) are not counted in the pictures."
+ ]
+}
