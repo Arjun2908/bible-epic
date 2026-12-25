@@ -7,7 +7,7 @@ S('A37a','4:37','T',[],"On {NIGHTSEA}, seen from some distance: {BOAT}, crowded 
  "The boat pitches slowly on the dark waves and spray blows over it. The boat stays whole and stays the same size; no wave covers it completely. No lightning.")
 S('A37b','4:37','T',[],"In the middle of {BOAT}, at night, close: water breaks in over the side and stands ankle deep in the bottom, and three {JFOLL}, soaked to the skin, bail it out with clay bowls and a wooden bucket, their faces full of fear. {THREE}. Dark waves behind. Medium view.",
  "The men bend and scoop water in haste while the boat rocks; spray blows across them. No new man appears. "+NC('three'))
-S('A37c','4:37','I',['JAMES_Z','ANDREW'],"In the storm at night, close: {JAMES_Z}, and {ANDREW}, side by side on one rowing bench, strain backward against one heavy oar, drenched, their hair plastered to their faces. {TWO}. Behind them only dark waves and driving rain. Medium close view.",
+S('A37c','4:37','I',['JAMES_Z','PETER'],"In the storm at night, close: {JAMES_Z}, and {PETER}, side by side on one rowing bench, strain backward against one heavy oar, drenched, their hair plastered to their faces, their teeth clenched with effort and fear in their eyes; nobody smiles. {TWO}. Behind them only dark waves and driving rain. Medium close view.",
  "Both men pull hard on the oar and brace their feet; rain drives past them. The oar stays whole. "+NC('two'))
 S('A38a','4:38','T',['JESUS'],"In the stern of {BOAT}, at night, in the storm: {JESUS}, lies asleep on his side on the wooden planks, his head on a plain leather cushion, his mantle drawn over his shoulder, his face completely at peace, while dark waves rise behind the side of the boat. {ONE}. {NOHALO}. Medium view.",
  "He sleeps on without moving, breathing calmly, his eyes closed; the boat rocks gently and spray blows past behind him.")
@@ -64,7 +64,7 @@ S('B13a','5:13','T',['JESUS'],"Medium view from the side, on the stony shore: {J
  "He lowers his hand slowly and keeps looking toward the hillside, grave and still. "+CALMJ)
 S('B13b','5:13','T',[],"On a steep hillside above a lake: {PIGS}, rush headlong downhill from left to right in one dense dark mass toward the water, while three {HERDSMEN}, leap aside with raised hands. Wide view.",
  "The dark mass of pigs rushes on downhill to the right, always the same size; the men at the side stand back. No animal runs toward us. "+AIR)
-S('B13c','5:13','T',[],"A steep bank above a wide lake, trampled bare by countless small hoof marks right down to the water's edge; the water beyond lies dark, grey and quiet with wide slow rings on it. {EMPTY}. No animals anywhere. Wide view.",
+S('B13c','5:13','T',[],"A steep bank above a wide lake, trampled bare by countless small hoof marks right down to the water's edge; the water beyond lies dark, grey, flat and quiet, completely empty, its surface smooth from shore to horizon. {EMPTY}. No animals anywhere. Wide view.",
  "Nothing moves on the bank. The grey water lies quiet; no animal and no shape appears in it. No waves, no foam.")
 S('B14a','5:14','T',[],"On a dusty road between dry hills: two {HERDSMEN}, run toward a small town of pale stone houses in the distance, seen from behind, waving their arms. {TWO}. Wide view.",
  "The two men run away from us along the road and grow a little smaller. They do not turn round. "+AIR+" "+NC('two'))
@@ -143,7 +143,7 @@ S('B40b','5:40','T',['JESUS'],"At the door of {JHOUSE}: {JESUS}, stands in the d
  "The last mourners walk out into the courtyard, their backs to us; Jesus keeps his arm stretched toward the light. No one comes in.")
 S('B40c','5:40','T',['JESUS','PETER','JAMES_Z','JOHN_Z'],"In {JROOM}: on the low bed lies {GIRL}, still and pale, her eyes closed, a wool blanket up to her shoulders. {JESUS}, stands at the right side of the bed, and behind him along the wall stand {PETER}, {JAMES_Z}, and {JOHN_Z}. On the left side of the bed the father, in a dark-blue mantle, holds the mother, in a cream head shawl, by the shoulders. {NOHALO}. Exactly seven people. Wide view.",
  "Nobody walks. The parents hold each other, Jesus looks down at the girl, and she lies completely still with closed eyes. The lamp flame wavers.")
-S('B41a','5:41','T',['JESUS'],"Close view in a dim lamplit room: {JESUS}, bends over the low bed on the left and holds the small hand of {GIRL}, who lies on the right with closed eyes, a wool blanket up to her shoulders, and speaks to her tenderly. {TWO}. {NOHALO}.",
+S('B41a','5:41','T',['JESUS'],"Close view in a dim, bare room with a plain whitewashed wall: {JESUS}, kneels on the floor on the left beside a low bed and holds the small hand of {GIRL}, who lies flat on her back on the right with her head on a cushion and her eyes closed, a brown wool blanket up to her shoulders, and speaks to her tenderly. {TWO}. {NOHALO}. The only light is one tiny flame in a small, flat, open clay bowl on a stone shelf: no glass, no lantern. Nothing hangs on the wall.",
  "Jesus holds the girl's hand and speaks a few gentle words; she lies still with closed eyes. "+LIPS+" No light appears. "+NC('two'))
 S('B41b','5:41','T',[],"Very close view in warm lamplight: the strong, work-worn hand of a man with a cream wool sleeve holds the small hand of a child with a cream sleeve, lying on a brown wool blanket. {HANDS}.",
  "The small fingers slowly close round the man's hand. Both hands keep their size and shape. No light appears.")
@@ -157,5 +157,5 @@ S('B43a','5:43','T',['JESUS','JAIRUS','JAIRUS_W'],"In {JROOM}: {JESUS}, on the l
  "Jesus speaks quietly and seriously; both parents listen and nod. "+LIPS+" "+NC('three'))
 S('B43b','5:43','T',['JAIRUS_W'],"In {JROOM}: {GIRL}, sits on the edge of the low bed and eats a piece of bread from a wooden bowl in her lap, and {JAIRUS_W}, kneels beside her with one arm round her and watches her with joy. {TWO}. Medium close view, warm lamplight.",
  "The girl chews slowly and holds the bread; her mother watches her with a quiet, closed-lipped smile. "+NC('two'))
-S('B43c','5:43','I',[],"Evening outside {JHOUSE}: the plain wooden door is closed, and warm lamplight shows in a thin line under it, while the lake town lies quiet and blue beyond. {EMPTY2}. Wide view.",
+S('B43c','5:43','I',[],"Deep blue evening outside {JHOUSE}: the plain wooden door is closed, and the only light in the whole picture is a thin warm line under the door. The bare black stone wall has no lamp and no lantern on it, the paved yard is empty, and beyond a low wall lie the dark flat roofs of the lake town and the dim water. {EMPTY2}. Wide view.",
  "Nothing moves. The thin line of light under the door stays exactly as it is.")
