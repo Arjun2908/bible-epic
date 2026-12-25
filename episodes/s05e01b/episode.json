@@ -44,7 +44,7 @@
    "name": "Samuel",
    "ref": "refs/REF-SAMUEL-MAN.jpg",
    "voice": "am_adam",
-   "desc": "Samuel as a grown man of about thirty, tall, spare and broad-shouldered, with warm olive-brown skin, a long, strong face with a small straight nose, a firm jaw and large, clear, deep dark-brown eyes, very long, wavy, uncut dark-brown hair that falls loose far down his back and a full dark-brown beard, wearing an ankle-length long-sleeved robe of cream wool with a blue woven belt, a plain blue-grey wool mantle and leather sandals"
+   "desc": "Samuel as a grown man of about thirty, tall, spare and broad-shouldered, with warm olive-brown skin, a long, strong face with a small straight nose, a firm jaw and large, clear, deep dark-brown eyes, very long, uncut dark-brown hair drawn back tightly from his forehead into one single thick braid that hangs down his back to his waist, and a long, full, untrimmed dark-brown beard to the middle of his chest, wearing an ankle-length long-sleeved tunic of undyed cream linen with a plain leather belt, a long dark-blue wool robe open at the front with a broad cream-and-brown woven hem, and simple leather sandals"
   },
   "ELI": {
    "name": "Eli",
@@ -75,6 +75,12 @@
    "ref": "refs/REF-PHINEHAS-ELI.jpg",
    "voice": "",
    "desc": "Phinehas, a tall, lean priest of about thirty-six with light olive-brown skin, a narrow, foxlike, mocking face with a thin hooked nose, half-closed brown eyes and one raised eyebrow, close-cropped black hair with a deep widow's peak and a short, sharply pointed black goatee, wearing an ankle-length robe of fine white linen, a wide sash woven in blue, purple and scarlet, and a gold armlet"
+  },
+  "SAMUEL": {
+   "name": "Samuel",
+   "ref": "refs/REF-SAMUEL.jpg",
+   "voice": "am_michael -1",
+   "desc": "Samuel, a lean, upright Israelite prophet of about fifty with warm brown skin, a long, grave, gentle face with high cheekbones and clear, deep-set dark brown eyes, very long, wavy, never-cut dark hair streaked with grey that falls loose over his shoulders and down to his waist, and a long, full, grey-streaked dark beard, wearing an ankle-length long-sleeved tunic of undyed cream linen with a plain leather belt, a long dark-blue wool robe open at the front with a broad cream-and-brown woven hem, and simple leather sandals"
   }
  },
  "blocks": {
@@ -1757,9 +1763,9 @@
    "verses": "ref",
    "tag": "REF",
    "refs": [
-    "SAMUEL_B"
+    "SAMUEL"
    ],
-   "prompt": "Character reference sheet of {SAMUEL_M}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, serious expression, plain warm-grey background. One person only, shown twice. He is the boy of the attached portrait twenty years later: a mature man of thirty, not a boy and not a teenager, with a full beard, a stronger jaw, a broader neck and shoulders, and the same eyes and nose. No linen ephod. Empty hands. {SHEETBG}. The skin is the same warm olive-brown in both views."
+   "prompt": "Character reference sheet of {SAMUEL_M}: a full-body front view standing and a head-and-shoulders portrait, side by side, calm, grave expression, plain warm-grey background. One person only, shown twice. He is the man of the attached portrait twenty years younger, a mature man of thirty with the same long, grave face and high cheekbones and no grey in his hair or beard. His hair is not loose: it is braided back in one thick braid, which lies forward over one shoulder in the portrait. Empty hands. {SHEETBG}. The skin is the same warm brown in both views."
   },
   {
    "id": "A01a",
@@ -2231,7 +2237,7 @@
     "HOPHNI",
     "PHINEHAS"
    ],
-   "prompt": "Outside {HOUSE}, in daylight: {ARK}, is carried out toward us on its two long poles, resting on the shoulders of four bearded men in plain white linen tunics, two in front and two behind; beside it on the left walks {HOPHNI}, and beside it on the right walks {PHINEHAS}. Exactly six men in the picture. {NOHALO}. Wide view."
+   "prompt": "Outside {HOUSE}, in daylight, seen from some distance so that every man is in the picture from head to feet: four tall bearded men in plain ankle-length white linen tunics walk upright, two in front and two behind, with two long golden poles resting on their shoulders, and between them, level with their shoulders, hangs {ARK}. On the left walks {HOPHNI}, and on the right walks {PHINEHAS}. All six men stand upright on their feet, none kneels or crouches. Exactly six men in the picture. {NOHALO}. Wide view."
   },
   {
    "id": "B04c",
@@ -4345,7 +4351,27 @@
   "D14a": 2,
   "D14b": 2,
   "D16a": 3,
-  "D19a": 2
+  "D19a": 2,
+  "REF-SAMUEL-YOUTH": 1,
+  "A02a": 1,
+  "A02b": 3,
+  "A03a": 1,
+  "A08c": 2,
+  "A12a": 1,
+  "A13a": 2,
+  "A13b": 2,
+  "A17b": 1,
+  "A18b": 1,
+  "B04d": 1,
+  "B13a": 2,
+  "B13b": 1,
+  "B14a": 1,
+  "B15a": 2,
+  "B16a": 3,
+  "B16b": 2,
+  "B17b": 1,
+  "B18a": 2,
+  "B18c": 1
  },
  "cues": {},
  "card_title": "The Ark Among the Philistines",
