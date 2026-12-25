@@ -115,7 +115,7 @@ NOTES = [
  "Still ids: A = chapter 17, B 18, C 20, D 22, E 24, F 26, then verse and letter. Tags: T from the text, I inferred, D dramatized.",
  "17: the riddle is painted as a riddle; its explanation (17:11-21, the kings of Babylon and Egypt) is not spoken. 17:22-24 is painted without naming whom the sprig means. God is only a formless brightness; no hand is shown.",
  "18: the acts of the wicked man are not shown. 18:4 'die' is a road into the night.",
- "24:15-18: the death of Ezekiel's wife is shown only as a covered figure. Her looks and age are I. EZEKIEL is the sheet of s07e01a.",
+ "24:15-18: the death of Ezekiel's wife is shown only as a covered figure. Her looks and age are I. EZEKIEL is the sheet of s07e01a, a few years older here than in chapter 1 (not shown).",
  "26: how and when Tyre fell is not discussed; the text's own picture (bare rock, nets) is painted.",
 ]
 finish(ID, "Repent and Live", "Ezekiel 17-26, selected verses", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Ezekiel 17-26.", "The imagery is artistic interpretation."],
