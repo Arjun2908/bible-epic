@@ -48,6 +48,7 @@ for ch, x, y in ((13, 10, 17), (14, 15, 24), (15, 1, 32)):
             if part == '“' and not nested: assert cur == 'N' and q, (ch, v); cur = q.pop(0)
             elif part == '”' and not nested: assert cur != 'N', (ch, v); cur = 'N'
             elif part in '“”' and part: continue
+            elif part.strip() and not re.search(r'\w', part): segs[-1]["text"] += part.strip()      # a lone closing quotation mark is not a spoken segment
             elif part.strip(): segs.append({"sp": cur, "text": part.strip()})
         assert not q, (ch, v)
         assert re.sub(r'\W', '', ''.join(s['text'] for s in segs)) == re.sub(r'\W', '', t), (ch, v); words += len(t.split())
@@ -218,5 +219,6 @@ notes = [
  "14:15-24: who is meant by the invited and by those brought in is not decided on screen. 14:23 'compel' is an urgent arm and a pointing hand, no force. 14:19 five yoke are painted as pairs; 15:4 a hundred sheep is a large flock, not counted; 15:8 nine coins lie on the table while the tenth is lost.",
  "15:7 and 15:10: joy in heaven is formless light and a row of grave figures in white without wings (I). God is not pictured. That the father watches from the roof (15:20) is I; the text says only that he saw him while he was still in the distance. 15:13 'wild living' is a drinking table with everyone dressed; 15:30 is spoken as written and not pictured. 15:23 the calf is only a dish on a table. 15:32 leaves the older son outside with the hand still held out, because Luke does not say what he did.",
  "Narration is not generated in this unit; shots are laid at assembly."]
+author._clips[:] = [c for c in author._clips if STILL not in c['prompt']]      # budget: a picture in which nothing moves needs no clip
 finish(ID, "Who Do You Say I Am, part 5 of 6: Lost and found", "Luke 13:10-17; 14:15-24; 15:1-32", C, B, VO, notes,
        ["Every spoken word is Scripture: Luke 13:10\u201317, 14:15\u201324 and 15:1\u201332.", "The imagery is artistic interpretation."], a['style'])
