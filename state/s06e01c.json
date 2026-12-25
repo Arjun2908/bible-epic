@@ -4,7 +4,7 @@
  "claimed_at": "2026-12-25T17:41:40+00:00",
  "images": 178,
  "clip_seconds": 0,
- "next_step": "BLOCKED: xAI 403, credits or monthly limit used up (since 25 Dec 19:03 UTC; run 51832990907, 9 of 9 refused, nothing spent). A provisional film is dispatched (paintings only, without Ahab: layout.json skips the nine ids below and repeats others). When fixed: status to stills; (1) mode=stills redo=false only=A29a,A31a,A33a,B01a,C03a,C05a,C17a,E41a,E45b (no takes exist; the new REF-AHAB.jpg is committed); choose them in selects.json; (2) mode=clips for all 61 (none exists), check five moments of each; (3) layout.json: empty 'skip', in 'again' keep only b1ki18_14, b1ki18_16 and b1ki17_14, add cuts; sh pipeline/layreuse.sh s06e01c; gate; bank; assemble.yml.",
+ "next_step": "BLOCKED: xAI 403, credits or monthly limit used up (since 25 Dec 19:03 UTC; run 51832990907, 9 of 9 refused, nothing spent). A provisional film is dispatched (paintings only, without Ahab: layout.json skips the nine ids below and repeats others). When fixed: status to stills; (1) mode=stills redo=false only=A29a,A31a,A33a,B01a,C03a,C05a,C17a,E41a,E45b (no takes exist; the new REF-AHAB.jpg is committed); choose them in selects.json; (2) mode=clips for all 61 (none exists), check five moments of each; (3) layout.json: empty 'skip', in 'again' keep only b1ki17_14, b1ki18_14, 16, 34, 36 and 40, add cuts; sh pipeline/layreuse.sh s06e01c; gate; bank; assemble.yml.",
  "notes": "",
  "updated_at": "2026-12-25T19:13:56+00:00",
  "art_mode": "lite",
