@@ -5,7 +5,7 @@ import author; from author import *
 ID = 's06e02c'; a = L('s06e02a'); f = L('s06e01f')
 C = {k: a['characters'][k] for k in ['ELISHA_P', 'JORAM']}; C['BENHADAD'] = f['characters']['BENHADAD']
 C['HAZAEL'] = {"name": "Hazael", "ref": "refs/REF-HAZAEL.jpg", "voice": "am_fenrir -2",
- "desc": "Hazael, a high officer of the king of Aram, a tall, sinewy, smooth-mannered man of about forty with olive-brown skin, a long, handsome, cold face with high cheekbones, a hooked nose, thin lips and unblinking light-grey eyes, sleek black hair to his shoulders and a short, square-cut black beard, wearing an ankle-length robe of dark plum-coloured wool with a cream fringe and a wide bronze-studded leather belt, bareheaded"}
+ "desc": "Hazael, a high officer of the king of Aram, a tall, sinewy, smooth-mannered man of about forty with olive-brown skin, a long, bony, cold face with a high, bald forehead, sharp cheekbones, a hooked nose, thin lips and unblinking light-grey eyes, very short, close-cropped, grey-flecked black hair and a narrow, black beard only at the chin, with shaven cheeks, wearing an ankle-length robe of dark plum-coloured wool with a cream fringe and a wide bronze-studded leather belt, bareheaded; no long hair"}
 C['OFFICER'] = {"name": "the officer of the king", "ref": "refs/REF-OFFICER-SAMARIA.jpg", "voice": "bm_daniel -1",
  "desc": "the officer on whose arm the king leans, a big, handsome, scornful Israelite man of about forty-five with olive-brown skin, a heavy jaw, a broad nose, arched, mocking black brows and a thick, short black beard with a white streak at the chin, wearing a knee-length tunic of dark-blue wool, a corselet of brown leather scales, a wide belt and a plain round bronze cap"}
 B = {k: a['blocks'][k] for k in ['HANDS', 'EMPTY', 'ONE', 'TWO', 'THREE', 'FOUR', 'NOHALO', 'NOPEOPLE', 'NOWRITE', 'NOBLOOD', 'FORMLESS', 'SHEETBG', 'ISR', 'GRAVE', 'PALACE', 'PALBG', 'HILLBG', 'SOLDI', 'SONSP', 'JORDR']}
@@ -161,7 +161,7 @@ notes = ["Text: 2 Kings 6:1-33; 7:1-7, 9, 12-16, 20; 8:1-16, 18-19, 25, 28-29; o
 g = L('s06e02b') if os.path.exists('episodes/s06e02b/episode.json') else None
 if g:
     for k in ('SHUNAM', 'GEHAZI'):
-        src = next(x for x in g['characters'] if x.startswith(k[:5])); C[k] = g['characters'][src]
+        src = {'SHUNAM': 'SHUNEM', 'GEHAZI': 'GEHAZI'}[k]; C[k] = g['characters'][src]
 else: B['SHUNAM'] = "the woman of Shunem (waits for s06e02b)"; B['GEHAZI'] = "Gehazi (waits for s06e02b)"
 finish(ID, "Chariots of Fire", "2 Kings 6-8 (selected verses)", C, B, VO, notes, ["Every spoken word is Scripture: verses from 2 Kings 6–8.", "The imagery is artistic interpretation."], a['style'], takes=2)
 have = {f"b2ki{ {'A': 6, 'B': 7, 'C': 8}[s['id'][0]] }_{s['id'][1:3]}" for s in author._stills if s['tag'] != 'REF'}; ids = {b['id'] for b in author._beats}; print('beats without picture', sorted(ids - have), 'pictures without beat', sorted(have - ids))
