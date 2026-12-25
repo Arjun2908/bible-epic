@@ -68,7 +68,8 @@
   "ONLYJ": "Jesus is the only man in a cream mantle and the only one with short black hair",
   "JDIS": "disciples of John the Baptist, bearded young Jewish men in plain knee-length tunics of brown and grey wool with rope belts, their hair long and rough",
   "JFOLL": "the disciples of Jesus, bearded Galilean men in plain knee-length wool tunics and mantles of rust, dull green, wine-red and ochre",
-  "WELL": "Jacob's well: a very old, low, round curb of worn grey stones, knee high, round a dark, narrow shaft, standing in the open at a crossing of paths; no wooden frame, no posts, no beam, no windlass, no roof, no steps",
+  "WELL": "Jacob's well: a very old, low, round curb of worn grey stones, knee high, round a dark, narrow shaft hardly wider than a man's shoulders, standing in the open at a crossing of paths; no wooden frame, no posts, no beam, no windlass, no roof, no steps",
+  "SITS": "He sits on the front of the low stone curb the way a man sits on a bench: his back to the dark opening, his knees toward us and both feet flat on the dusty ground OUTSIDE the well, never inside it",
   "VALLEY": "a wide, bright, green valley with fields of young grain between two high, bare, rounded mountains",
   "WELLBG": "Behind there are only pale fields and the foot of a bare mountain in hard noon light, out of focus: no buildings, no people, no trees",
   "SYCHAR": "Sychar, a small Samaritan village of low, flat-roofed houses of grey field stone and mud brick at the foot of a mountain; no domes, no arches, no towers",
@@ -1127,7 +1128,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "As a memory: a man who has just been healed of blindness opens his eyes and touches his own face in wonder; beside him, one hand on his shoulder, stands {JESUS}. {TWO}. {NOHALO}. {MEMORY}. Medium view."
+   "prompt": "As a memory: a man who has just been healed of blindness holds up his own hand before his wide-open, clear eyes and looks at it in quiet wonder, his lips closed; beside him, one hand on his shoulder, stands {JESUS}. {TWO}. {NOHALO}. {MEMORY}. Behind them there is only a plain stone wall: no tools, no jars, no wooden beams. Medium view"
   },
   {
    "id": "E03a",
@@ -1523,7 +1524,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "Tired from the long road, {JESUS}, lowers himself to sit on the stone curb of {WELL}. {NOONL}. {ONE}. {NOHALO}. Medium wide view."
+   "prompt": "Tired from the long road, {JESUS}, rests at {WELL}. {SITS}, his hands on his knees and his shoulders low. {NOONL}. {ONE}. {NOHALO}. Medium wide view from the front"
   },
   {
    "id": "F06b",
@@ -1549,7 +1550,7 @@
     "JESUS",
     "SAMW"
    ],
-   "prompt": "At {WELL}: on the curb sits {JESUS}, one empty hand held out, open, asking for a drink; on the far side of the well stands {SAMW}, who has just set down her jar and looks at him in surprise. {TWO}. {DISTANCE}. {NOHALO}. {WELLBG}. Medium wide view."
+   "prompt": "At {WELL}: {JESUS}, holds out one empty open hand, asking for a drink. {SITS}. Three paces to the right of him, standing on the path beside her clay water jar, which she has just set on the ground, {SAMW}, looks at him in surprise. {TWO}. {DISTANCE}. {NOHALO}. {WELLBG}. Medium wide view"
   },
   {
    "id": "F07c",
@@ -1591,7 +1592,7 @@
     "JESUS",
     "SAMW"
    ],
-   "prompt": "At {WELL}: {JESUS}, seated on the curb, speaks with one hand open toward himself; across the well {SAMW}, listens with her head a little to one side. {TWO}. {DISTANCE}. {NOHALO}. {WELLBG}. Medium view."
+   "prompt": "At {WELL}: {JESUS}, speaks with one hand open toward himself. {SITS}. Three paces to the right of him stands {SAMW}, listening with her head a little to one side. {TWO}. {DISTANCE}. {NOHALO}. {WELLBG}. Medium wide view"
   },
   {
    "id": "F10b",
@@ -1641,7 +1642,7 @@
    "refs": [
     "JESUS"
    ],
-   "prompt": "Medium view: {JESUS}, seated on the curb of the well, glances down at the dark shaft beside him and speaks. {ONE}. {NOHALO}. {WELLBG}."
+   "prompt": "Medium view: {JESUS}, turns his head and looks down over his shoulder at the dark opening of the well behind him as he speaks. {SITS}. {ONE}. {NOHALO}. {WELLBG}. {WELL}"
   },
   {
    "id": "F13b",
@@ -2416,7 +2417,62 @@
   }
  ],
  "shots": [],
- "selects": {},
+ "selects": {
+  "REF-NICODEMUS": 3,
+  "REF-SAMARITAN-WOMAN": 2,
+  "E01a": 3,
+  "E03a": 1,
+  "E04b": 1,
+  "E05a": 2,
+  "E05b": 1,
+  "E06a": 2,
+  "E08a": 3,
+  "E08c": 2,
+  "E11a": 2,
+  "E11b": 3,
+  "E12a": 1,
+  "E13a": 2,
+  "E14a": 2,
+  "E14b": 2,
+  "E15a": 2,
+  "E16a": 3,
+  "E16b": 3,
+  "E16c": 1,
+  "E17a": 3,
+  "E18a": 2,
+  "E19a": 1,
+  "E19b": 1,
+  "E20a": 3,
+  "E26b": 1,
+  "E26c": 2,
+  "E27b": 3,
+  "E29a": 3,
+  "F03a": 3,
+  "F04a": 2,
+  "F05a": 3,
+  "F05b": 1,
+  "F06b": 1,
+  "F07c": 1,
+  "F08a": 1,
+  "F09b": 2,
+  "F10b": 1,
+  "F11b": 2,
+  "F12a": 2,
+  "F13b": 1,
+  "F14a": 1,
+  "F14b": 1,
+  "F18a": 2,
+  "F18b": 1,
+  "F20b": 1,
+  "F20c": 1,
+  "F21b": 1,
+  "F22a": 1,
+  "F23a": 1,
+  "F23b": 1,
+  "F24a": 1,
+  "F25b": 2,
+  "F26b": 3
+ },
  "cues": {},
  "card_title": "Living Water",
  "card_notes": [
