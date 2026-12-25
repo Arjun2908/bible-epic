@@ -728,3 +728,5 @@ Updated: 11 Nov 2026 (UTC 19:45)
 - 25 Dec 2026 (s04e01e, Joshua 18-21, in work), ANNOUNCEMENT for s04e01d and s04e01f: this unit makes `refs/REF-ELEAZAR-OLD.jpg` (key ELEAZAR_OLD, the high priest at about seventy, derived from REF-ELEAZAR-HIGH-PRIEST; Joshua 14:1, 17:4, 22, 24:33). The text and the blocks SHILOHT (the Tent of Meeting at Shiloh) and LOTJAR (how the lots are drawn) are in `episodes/s04e01e/episode.json` in a few minutes. Joshua is JOSHUA_OLD of s04e01c.
 
 - 25 Dec 2026 16:50 UTC (s04e01f, Joshua 22-24, paintings, in work): takes JOSHUA_OLD from s04e01c and PHINEHAS from s03e05e, designs no sheet. Blocks for Judges 1-2: SHILOH, GOODLAND, BIGSTONE, OAK. Joshua 24:2-7 borrows 18 pictures of Genesis and Exodus.
+
+- 25 Dec 2026 17:05 UTC (s04e02a, Judges 1-3, in work): sheets made here: `refs/REF-OTHNIEL-OLD.jpg` (OTHNIEL_OLD, derived from REF-OTHNIEL), `refs/REF-EHUD.jpg`, `refs/REF-EGLON.jpg`. Blocks for the other units of Judges in `episodes/s04e02a/build_episode.py`: BAAL (the idol), MOABM, FORD (the Jordan fords, also 7:24 and 12:5), PALMS, ANGELG (the angel of the LORD with empty hands, 6:11 and 13:3).
