@@ -36,7 +36,7 @@ B.update({
  "LYSTRA": "Lystra, a small country town of plain mud-brick and rough stone houses with flat roofs on a wide, treeless, grassy plateau, with one lonely, dark mountain far behind; no towers",
  "LYSQ": "the open, unpaved market place of Lystra between plain, low houses of mud brick and rough stone, in clear daylight; no arches, no statues",
  "LYSBG": "Behind there is only a plain mud-brick house wall in daylight, out of focus",
- "LYCA": "Lycaonian country people, weather-browned men, women and children in rough wool tunics, shaggy brown and grey cloaks and felt caps",
+ "LYCA": "Lycaonian country people of the Anatolian highlands, men, women and children with light olive, sun-tanned skin and straight brown or black hair, in rough wool tunics, shaggy brown and grey cloaks and felt caps",
  "LAMEL": "a thin man of about thirty with short, straw-brown hair and a sparse beard in a patched, grey-green tunic that reaches to his shins",
  "PRIESTZ": "the priest of Zeus, a tall old man with long white hair and a white beard in a long white robe with a green wreath of leaves on his head",
  "BULLS": "exactly two big, white, living bulls with garlands of green leaves and white flowers round their necks",
@@ -53,7 +53,7 @@ def R(v, unit, still, tag='T'):       # a picture (and its clip) that is already
     e = L(unit); s = next(s for s in e['stills'] if s['id'] == still); clip = [c['id'] for c in e['clips'] if c['from'] == still][-1:] or [None]
     n = sum(1 for r in _reuse if r['v'] == v); _reuse.append({"id": f"R{v:02d}{'abcdef'[n]}", "v": v, "unit": unit, "still": still, "take": e['selects'].get(still, 1), "clip": clip[0], "tag": tag, "shows": re.sub(r'[{}]', '', s['prompt'])[:140]})
 def P(i, prompt, tag='T'): S(i, prompt, '', tag)     # a picture without a clip (budget)
-FR = FROZEN + " No one new enters from any side."
+FR = FROZEN + " No one new enters from any side. Nobody smiles and no teeth show."
 
 REF('REF-PAUL', "Character reference sheet of the same man seventeen years older, {PAUL}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. Clearly middle-aged: deep lines on his forehead and beside his mouth, grey in his hair and beard. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}.", ['SAUL_T'])
 REF('REF-ELYMAS', "Character reference sheet of {ELYMAS}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. His hands are empty, his lips are closed. {SHEETBG}.")
@@ -87,8 +87,8 @@ S('A09a', "Very close view of the face of {PAUL}, his piercing eyes fixed on som
   "He looks steadily at the same place and does not blink. His lips stay closed." + EYES + FR)
 S('A10a', "{PAUL}, on the left, speaks with a stern, stretched-out hand to {ELYMAS}, on the right, who draws back his head, his hands at his chest. {TWO}. {PHCBG}. Medium view.",
   "Paul speaks sternly, his hand still; the other man's lips stay closed. A clear gap stays between them. Exactly two men." + LIPS + EYES + FR)
-S('A11a', "In {PHALLC}: {ELYMAS}, alone in the middle of the floor, his eyes open but dull and sightless, a grey dimness like thin mist about his head and shoulders, gropes with both hands before him in the empty air. {ONE}. Medium view.",
-  "He stands on the same spot and feels the air before him with both hands, his eyes open and fixed on nothing. The dimness stays as it is painted. Exactly one man." + FR)
+S('A11a', "In {PHALLC}: {ELYMAS}, alone in the middle of the floor, his eyes open but clouded a dull milky grey and sightless, his face full of fear, gropes with both outstretched hands before him in the empty air. The room is dim. The air is clear: no smoke, no mist, no glasses. {ONE}. Medium view.",
+  "He stands on the same spot and feels the air before him with both hands, his eyes open and fixed on nothing. Exactly one man." + FR)
 S('A11b', "In {PHALLC}: a frightened young servant in a plain cream tunic takes {ELYMAS}, by the hand, whose eyes are dull and sightless, and leads him toward a plain doorway on the right. {TWO}. Medium-wide view.",
   "The servant holds his hand and both take one slow, unsure step to the right. Exactly two men." + FR)
 S('A12a', "In {PHALLC}: {SERGIUS}, has risen from his chair and stands, deeply astonished, one hand on his breast, looking at {PAUL}, and {BARNABAS}, who stand before him. {THREE}: three men. Medium view.",
@@ -202,12 +202,12 @@ S('E13a', "Before the plain gate of Lystra: {PRIESTZ}, comes along with {BULLS},
 P('E13b', "{EMPTY}. Just outside a small country town of mud-brick houses stands one small, plain, square stone temple with four smooth, simple pillars in front and an altar of stone blocks before it, on a wide grassy plain under a bright sky. {NOWRITE}. No statues. Wide view.", 'I')
 S('E14a', "Close view of {BARNABAS}, horrified, tearing the neck of his sea-green tunic with both hands. {ONE}. {LYSBG}. His chest stays covered by a cream undertunic.",
   "He holds the torn edge of his tunic in both fists and breathes hard. The cloth tears no further. Exactly one man." + LIPS + FR)
-S('E14b', "{PAUL}, and {BARNABAS}, the necks of their tunics torn over cream undertunics, stand in the thick of the crowd of {LYCA}, with arms spread wide and cry out to stop them. Medium view.",
+S('E14b', "{PAUL}, and {BARNABAS}, the necks of their tunics torn over cream undertunics, stand in the thick of the crowd of {LYCA}, with open palms held out against them and cry out, horrified and pleading, to stop them; their brows are drawn up in distress, not one of them is glad. Medium view.",
   "The two men call out with spread arms; the people round them stand still and stare. No one falls." + LIPS + FR)
 S('E15a', "Close view of {PAUL}, the neck of his tunic torn over a cream undertunic, striking his own breast with his open hand: only a man. {ONE}. {LYSBG}.",
   "He speaks passionately, his open hand resting on his breast." + LIPS + EYES + FR)
 R(65, 's01e01a', 'E8')
-S('E15b', "{BARNABAS}, his tunic torn at the neck over a cream undertunic, points with one arm up to the open sky and speaks to an old Lycaonian couple in shaggy cloaks. {THREE}. Medium view.",
+S('E15b', "{BARNABAS}, his tunic torn at the neck over a cream undertunic, points with one arm up to the open sky and speaks earnestly, without a smile, to an old Anatolian man with light olive skin and a grey beard and his old wife with light olive skin and a grey head shawl, both in shaggy cloaks. {THREE}. Medium view.",
   "He speaks and points upward, his arm still; the old couple look up. Exactly three people." + LIPS + SKY + FR)
 P('E16a', "{EMPTY}. Many roads and paths run apart in all directions over a wide, dim, rolling land under evening clouds. Very wide view from above.", 'I')
 P('E17a', "{EMPTY}. A soft grey curtain of rain moves over a broad plain of green young wheat; beyond it the sky is already bright. No rainbow-coloured light, only grey and pale gold. Very wide view.")
@@ -217,7 +217,7 @@ S('E18a', "Before the gate of Lystra: {PRIESTZ}, stands with hanging arms beside
   "The two men face each other and stand still, a clear gap between them; the bulls stand quietly. Exactly two bulls." + FR)
 S('E19a', "In {LYSQ}: three of {OPPA}, dusty from a journey, speak to a crowd of {LYCA}, whose faces have turned hostile, and point to the right, out of the picture. {EMPTYH}. Medium-wide view.",
   "One of the elders speaks loudly and points to the right; the people look to the right with hard faces and stay where they stand." + LIPS + FR)
-S('E19b', "In {LYSQ}: {PAUL}, stands alone in the open middle with one arm lifted before his face; all round him at a distance stand dark figures seen from behind with their arms raised. No stones in the air. Wide view.",
+S('E19b', "In {LYSQ}: {PAUL}, stands alone in the open middle with one arm lifted before his face; all round him at a distance stand angry men seen from behind, each with one arm drawn back behind his shoulder and a stone in his fist. No stone is in the air. Wide view.",
   "He stands with his arm before his face; the figures round him are a still painting. Nothing flies through the air and no one steps forward." + FR)
 S('E19c', "Outside the town wall on bare, stony ground {PAUL}, lies on his side, still, with closed eyes, dust on his clothes and hair, stones lying round him; far behind men walk away toward the gate. No blood, no wounds. Wide view.",
   "He lies quite still on the ground. The small men far behind stay small and far away. Nothing else moves." + SKY + FR)
@@ -231,7 +231,7 @@ S('E20c', "Early next morning {PAUL}, leaning on a plain, straight stick, and {B
 # ===== F: 14:21-28 the way home
 S('F21a', "In a courtyard in Derbe {PAUL}, on a low bench, teaches some twenty men, women and children, who sit on the ground before him. {EMPTYH}. Warm morning light. Medium-wide view.",
   "Paul speaks quietly; the people sit still and listen." + LIPS + FR)
-S('F22a', "In a plain house at night {PAUL}, a healed scar on his brow, sits between {LAMEL}, and a grey-haired woman in a brown shawl and holds both their hands, speaking earnestly. {THREE}. One small lamp. Medium view.",
+S('F22a', "In a plain house at night {PAUL}, a healed scar on his brow, sits between {LAMEL}, and a grey-haired woman in a brown shawl and holds both their hands, speaking earnestly. {THREE}. Soft warm light comes from outside the picture: no lamp, no candle and no glass is seen. Behind them only a plain, dark wall. Medium view.",
   "He speaks earnestly and holds their hands from the first frame to the last; the two others listen with closed lips. Exactly three people." + LIPS + EYES + FR)
 P('F22b', "{EMPTY}. A narrow, stony path climbs between thorn bushes, steep and hard, toward a wide, bright, open height in clear golden morning light. {FORMLESS}. No buildings. Wide view.", 'I')
 S('F23a', "In a plain house {PAUL}, and {BARNABAS}, stand and lay their hands on the shoulders of three kneeling, grey-bearded men in brown, green and grey mantles, the elders of a church; men and women kneel behind them. {NOHALO}. Medium-wide view.",
