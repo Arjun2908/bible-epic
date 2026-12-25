@@ -91,8 +91,8 @@ S('B26d', "In {ASTREET}: two {GREEKS}, a man and a woman, stand in the foregroun
   "The man in the foreground says one word behind his hand; the woman looks at the group. The people across the street stay small and stay where they are." + LIPS)
 
 # ===== 11:27-30 the famine
-S('C27a', "On a road between olive trees outside {ANTIOCH}: {AGABUS}, walks in front with a plain straight staff, and three bearded men in grey, brown and ochre tunics follow him, coming toward us in clear daylight. {FOUR}: four men. Medium-wide view.",
-  "The four men walk slowly a few steps toward us and stay almost the same size. Exactly four men." + AIR + SKY)
+S('C27a', "Seen from behind: {AGABUS}, with a plain straight staff, walks at the head, and three bearded men in grey, brown and ochre tunics walk beside and behind him, down a road between olive trees toward {ANTIOCH}, which lies ahead of them in the distance. All backs to us, all walking away from us toward the city. {FOUR}: four men. Clear daylight. Medium-wide view.",
+  "The four men walk slowly on toward the city, seen from behind the whole time. Exactly four men." + AIR + SKY)
 S('C28a', "In {AHOUSE}: {AGABUS}, stands upright among {CHURCHA}, who sit round him, and speaks with one open hand held out and burning eyes. {PLISTEN}. Medium view.",
   "The standing man speaks solemnly, his hand staying where it is; all the others listen with closed lips and do not move. The number of people stays the same." + LIPS + EYES)
 S('C28b', "{EMPTY}. {IMAGINED}, but in dull grey-brown tones. Wide, terraced fields to the horizon with thin, dead, yellow stalks and deep cracks in the dry earth under a hard, white sky. Very wide view.", "")
