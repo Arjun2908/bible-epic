@@ -85,7 +85,7 @@ P('C02b', "In a street of an ancient city by torchlight {EARTHLY}, about twelve 
 S('C03a', "{AG7}, and {JOHN_OLD}, float side by side, high over a bare, yellow-brown desert at dusk, the angel's hand under the old man's arm, seen from behind. {TWO}. No wings. Very wide view.",
   "The two hang gliding in the same place in the air, side by side, and look into the distance; they do not turn round. Exactly two people." + FR)
 S('C03b', "In a bare, dark desert {BABYLON}, sits sideways, upright and proud, on the back of {SBEAST}. Exactly one woman and one beast with seven heads. {NOWRITE}. Seen from the side. Wide view.",
-  "The woman sits quite still; the beast stands still and breathes heavily. All its mouths stay closed. Exactly one woman, exactly seven heads." + FR)
+  "The woman sits quite still like a portrait; the red back under her rises and sinks a very little as the beast breathes. No head appears. Exactly one woman." + FR)
 S('C04a', "Medium view of {BABYLON}, sitting upright, looking down at us with a cold, triumphant look. {ONE}. {NOWRITE}. {OBG}.",
   "She sits quite still like a portrait and looks down coldly. The goblet stays still in her hand. Her lips stay closed." + EYES + FROZEN)
 P('C04b', "Close view: a woman's hand with many heavy golden rings, coming from a wide purple sleeve hung with pearls, holds up a large, richly made golden goblet, over whose rim a foul, black, thick liquid creeps. {HANDS}: exactly one hand. {NOWRITE}. {OBG}.")
