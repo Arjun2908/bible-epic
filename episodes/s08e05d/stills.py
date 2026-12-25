@@ -14,8 +14,8 @@ S('J03c','JHN 10:3','T','',"{SHEP} bends down in the open gateway of {FOLD} and 
  "The shepherd strokes the ewe's head slowly and speaks softly, his lips barely part. The ewe stands still and looks at him.")
 S('J04a','JHN 10:4','T','',"Side view of a hill path in the morning: {SHEP} walks in front, going toward the left, and a long line of cream-white sheep follows close behind him, all going the same way. {ONE}. {HILLBG}. Wide view.",
  "The shepherd walks slowly on in the direction he already faces and the sheep walk after him, always behind him. They stay in side view the whole time. The air stays clear.")
-S('J05a','JHN 10:5','T','',"{STRANGER} stands on the right holding out an empty hand to a small flock of cream-white sheep; the sheep on the left have turned round and hurry away from him, all their backs to him. {ONE}. {HILLBG}. Medium wide view.",
- "The sheep trot a few steps further away to the left, away from the man. The man stands still on the right with his empty hand held out and touches no sheep.")
+S('J05a','JHN 10:5','T','',"Seen from the side: a small flock of cream-white sheep runs away toward the left edge of the picture, every sheep in full profile with its head to the left and its tail to the right, legs stretched in flight; far behind them on the right {STRANGER} stands with one empty hand held out after them. {ONE}. {HILLBG}. Medium wide view.",
+ "The sheep run a few paces further to the left, away from the man. The man on the right stands still with his empty hand held out and touches no sheep. The air stays clear.")
 S('J06a','JHN 10:6','T','',"Three {PHAR} stand side by side in a stone court, frowning, puzzled, one with his hand at his beard, looking at someone outside the picture on the right. {THREE}. {COURTBG}. Medium view.",
  "The three men stand and listen with closed lips; the man in the middle slowly shakes his head once.")
 S('J07a','JHN 10:7','T','JESUS',"Close view of {JESUS}, speaking earnestly, looking at his hearers a little to the left of us. {ONE}. {COURTBG}. {NOHALO}.",
@@ -55,11 +55,11 @@ S('J17a','JHN 10:17','T','JESUS',"{JESUS}, stands in a stone court and speaks wi
 S('J18a','JHN 10:18','I','',"Close view of a man's two sun-browned hands calmly laying a plain, straight shepherd's staff down on green grass. {HANDS}. No blood, no wounds. Soft evening light.",
  "The hands lay the staff down on the grass and slowly let go of it. The staff lies still and stays straight.")
 S('J18b','JHN 10:18','I','',"Close view of a man's sun-browned hand closing firmly round a plain, straight shepherd's staff that lies on green grass wet with dew, in clear morning light. {HANDS}. No wounds.",
- "The fingers close firmly round the staff and lift it a very little from the grass. The staff stays straight.")
+ "Both hands close firmly round the staff and lift it a very little from the grass. The staff stays straight. No drops fall.")
 S('J27a','JHN 10:27','I','JESUS',"In winter light {JESUS}, stands in {COLON} and speaks to a half circle of {PHAR} who stand before him. {ONLYJ}. {NOHALO}. Medium wide view.",
  "He speaks calmly and turns his head from one to another. The men stand still and listen, their robes hang still.")
 S('J27b','JHN 10:27','T','',"Close, low view of the sandalled feet of a shepherd walking on a grassy path away from us, the hem of his grey-brown tunic and the end of his staff, and right behind his heels the faces of three white sheep following. No human face.",
- "The feet walk slowly on, two or three steps, and the sheep follow close behind. The staff stays straight.")
+ "The feet walk slowly on, two small steps, and the three sheep follow close behind. The staff stays straight. No face of a man is ever seen.")
 S('J28a','JHN 10:28','T','JESUS',"Close view of the hands and arms of {JESUS}, folded safely round a small white lamb that sleeps against his cream mantle. Only his arms and chest are in the picture, not his face. No wounds.",
  "The arms hold the sleeping lamb still; the lamb's side rises and falls as it breathes. The hands never open.")
 S('J29a','JHN 10:29','I','',"Night over wide, dark hills under a vast sky full of small stars; far below, tiny, a flock of white sheep lies safe inside a ring of stones. {EMPTY}. Very wide view.",
@@ -68,7 +68,7 @@ S('J30a','JHN 10:30','T','JESUS',"Close view of {JESUS}, standing in {COLON}, ca
  "He speaks one short sentence, his lips barely part, and is silent again. His dark eyes stay steady.")
 # ---- Luke 11
 S('K01a','LUK 11:1','T','JESUS',"{JESUS}, kneels in prayer under an old olive tree in {GROVE}, his hands open on his knees, his head bowed; some way behind him three {DISC} wait in silence. {ONLYJ}. {NOHALO}. Wide view.",
- "He kneels still with bowed head and breathes slowly. The three men behind him stand still and wait, small and far away.")
+ "He kneels still with bowed head and breathes slowly. The four men behind him stand still and wait, small and far away.")
 S('K01b','LUK 11:1','T','JESUS',"{JESUS}, stands on the right in {GROVE} and listens to {ASKER}, who stands on the left and asks him with open, earnest hands. {TWO}. {NOHALO}. Medium view.",
  "Only the man in green speaks, his empty hands moving a little. The man in the cream mantle listens with closed lips and nods once.")
 S('K01c','LUK 11:1','T','JOHN_B',"{JOHN_B}, sits on a rock by a slow brown river among reeds and teaches four young men who sit on the ground before him, seen from behind. Exactly five men. {MEMORY}. Medium wide view.",
@@ -78,7 +78,7 @@ S('K02a','LUK 11:2','T','JESUS',"{JESUS}, sits on the ground under an olive tree
 S('K02b','LUK 11:2','I','',"The first golden light of day fills a wide sky over range behind range of quiet hills. {EMPTY}. {FORMLESS}. No sun disc. Very wide view.",
  "A still life: nothing moves; only the golden light grows very slightly softer. No sun disc and no rays appear.")
 S('K03a','LUK 11:3','T','',"Close view of two hands breaking a thin, flat, round loaf of bread over a low wooden table, and the open hands of two children reaching for it. {HANDS}. {ROOMBG}.",
- "The two hands break the loaf slowly in two and hold a half toward the children's open hands. Exactly one loaf. No steam.")
+ "The two hands hold the broken halves apart and slowly lower one half toward the children's open hands. Exactly two halves of one loaf. No steam and no crumbs fall.")
 S('K04a','LUK 11:4','T','',"Two bearded Jewish men, one in a brown tunic and one in a grey tunic, hold each other in a close embrace after a quarrel, their eyes closed, moved. {TWO}. {LANEBG}. Medium close view.",
  "The two men stand in their embrace and breathe deeply; one lowers his forehead onto the other's shoulder. Their hands stay where they are. Their faces stay dry.")
 S('K04b','LUK 11:4','I','',"A young bearded man in a plain grey tunic turns his face and shoulders away from an open leather purse full of silver coins that lies alone on a low stone wall beside him; his hands are empty and held close to his body. {ONE}. {LANEBG}. Medium view.",
@@ -86,7 +86,7 @@ S('K04b','LUK 11:4','I','',"A young bearded man in a plain grey tunic turns his 
 S('K05a','LUK 11:5','T','',"At midnight {NEEDY} stands before the shut wooden door of a dark stone house and knocks with his knuckles; the whole village lies asleep under a dark-blue sky, no lamp burns anywhere. {ONE}. {NIGHTV}. Medium wide view.",
  "He knocks twice softly with his knuckles and leans his head toward the door to listen. The door stays shut and no light appears.")
 S('K06a','LUK 11:6','T','',"Inside a poor stone room at night a tired, dusty traveller with a bundle sits on a mat, and {NEEDY} stands beside him and looks in dismay into an empty bread basket that he holds. {TWO}. {LAMP}. {ROOMBG}. Medium view.",
- "He tilts the empty basket a little and shakes his head once. The traveller sits still. Nothing is in the basket and nothing falls out.")
+ "He tilts the empty basket a little and shakes his head once. The traveller sits still. Nothing is in the basket and nothing falls out. The lamp flame stays small.")
 S('K07a','LUK 11:7','T','',"In a dark one-roomed house {SLEEPER} lies on a wide mat on the floor under wool blankets with three sleeping children beside him and has raised his head, annoyed, toward a shut and barred wooden door. Exactly one man and three children. Dim blue night light, no lamp. Medium wide view.",
  "The man holds up his head and speaks crossly toward the door, his lips barely part, then lets his head sink. The three children sleep on without moving. The door stays barred.")
 S('K08a','LUK 11:8','T','',"Close view of {NEEDY} at the shut wooden door in the dark, his fist raised to knock again, his face patient and stubborn. {ONE}. Night.",
@@ -96,9 +96,9 @@ S('K08b','LUK 11:8','T','',"The wooden door stands open at night: {SLEEPER} stan
 S('K09a','LUK 11:9','T','JESUS',"Close view of {JESUS}, speaking warmly, one hand held out palm up. {ONE}. {GROVEBG}. {NOHALO}.",
  "He speaks warmly, his lips barely part: his mouth never opens wide and no teeth show. His hand stays open and empty.")
 S('K09b','LUK 11:9','I','',"A thirsty man in a dusty brown tunic kneels among tall green reeds, parts them with both hands and finds a small, clear, dark spring between stones, his face full of joy. {ONE}. Dry hills behind. Medium view.",
- "He holds the reeds apart and breathes in, glad, looking at the water. The water is a flat dark surface.")
+ "He holds the reeds apart and breathes in, glad, looking at the water. The water is a flat dark surface without rings.")
 S('K10a','LUK 11:10','I','',"At dusk a plain wooden door opens inward from a dark lane into a bright, warm room, and the warm light falls on a poor old man in a patched grey cloak who has knocked and now looks up in wonder. {ONE}. Medium view.",
- "The door opens a little wider and the old man lifts his head slowly. The light stays warm and steady; no one is seen inside.")
+ "The old man kneels and lifts his head slowly toward the light, moved. The door stays open as it is painted. The light stays warm and steady; no one is seen inside.")
 S('K11a','LUK 11:11','T','',"{FATHER} sits by a small fire on a pebble shore and lays one small grilled fish on a piece of flat bread in the open hands of his little son of about six in a cream tunic. {TWO}. Calm lake behind. Medium view.",
  "The father lays the fish in the boy's hands and draws his own hand back empty; the boy holds it and looks up at him. Exactly one fish. The fire stays small.")
 S('K11b','LUK 11:11','T','',"One thin brown snake lies coiled on a flat, sunlit rock between dry grass. {NOPEOPLE}. Close view.",
@@ -111,8 +111,8 @@ S('K13b','LUK 11:13','I','',"Six {DISC} kneel together in {GROVE} at evening, th
  "The men kneel still and breathe slowly, each keeps the posture he is painted in. The brightness stays exactly as it is, empty light without any shape in it.")
 # ---- Luke 12
 S('L13a','LUK 12:13','T','',"In the middle of {CROWD}, {HEIR} pushes to the front, calls out toward someone outside the picture on the left and points with his thumb at his elder brother, a stout, bearded man in a dark-red mantle who stands behind him with folded arms. {FBG}. Medium view.",
- "The young man speaks urgently, his lips barely part. His brother behind him stands with folded arms and looks away. The crowd stands still.")
-S('L14a','LUK 12:14','T','JESUS',"{JESUS}, stands on the left and looks steadily and gravely at {HEIR}, who stands on the right before him; his hand is held up, palm outward, in refusal. {TWO}. {FBG}. {NOHALO}. Medium view.",
+ "The young man points ahead with one hand and speaks urgently, his lips barely part. His brother behind him stands with folded arms and looks away. The crowd stands still.")
+S('L14a','LUK 12:14','T','JESUS',"Two men face each other in profile. On the left stands {JESUS}; he has lifted his own right hand, the palm held flat toward the other man, to refuse, and he looks at him gravely. On the right stands {HEIR}, with both arms hanging straight down at his sides and his lips closed; he does not lift a hand. Only the man in the cream mantle has a raised hand. {TWO}. {FBG}. {NOHALO}. Medium view.",
  "The man in the cream mantle speaks quietly, his hand held up. The young man listens with closed lips and lowers his eyes. They do not touch.")
 S('L15a','LUK 12:15','T','JESUS',"{JESUS}, stands on a low rise and speaks earnestly to {CROWD}, that stands before him, seen from behind. {ONLYJ}. {FBG}. {NOHALO}. Wide view.",
  "He speaks earnestly and turns slowly from one side to the other. The crowd stands quite still, seen from behind; no one turns.")
@@ -123,7 +123,7 @@ S('L16a','LUK 12:16','T','',"A wide valley full of tall, ripe, golden wheat; rea
 S('L17a','LUK 12:17','T','',"{RICH} stands inside a stone barn that is filled to the roof with sacks and heaps of golden grain and strokes his beard, thinking; grain has spilled as far as the open door. {ONE}. Medium wide view.",
  "He strokes his beard slowly and looks up at the full sacks. The grain and the sacks lie still.")
 S('L18a','LUK 12:18','T','',"Four labourers in short brown tunics pull down the wall of an old, low stone barn, lifting off the stones by hand; {RICH} stands to one side and points where to go on. Exactly five men. Medium wide view.",
- "One labourer slowly lifts a stone from the wall; the others steady the wall with their hands. The rich man points with his arm. No stone falls and the air stays clear.")
+ "The labourers strain at the stones with their arms, each on his own spot; the stones stay in their hands and in the wall. The rich man points with his arm. No stone falls and the air stays clear.")
 S('L18b','LUK 12:18','T','',"Two new, very large, plain, flat-roofed barns of clean pale stone rise side by side at the edge of golden fields, and a line of donkeys loaded with sacks waits before their wide doors. No towers, no arches. {NOWRITE}. Wide view.",
  "The donkeys stand and wait; one shakes its ears. The barns and the fields stay as they are painted.")
 S('L19a','LUK 12:19','T','',"{RICH} reclines alone on a cushioned couch at a low table loaded with roast meat, bread, figs and grapes, and raises a clay cup to himself with a pleased, sleepy smile. {ONE}. {RROOM}. Medium view.",
@@ -139,7 +139,7 @@ S('L22a','LUK 12:22','T','JESUS PETER JOHN_Z',"On a green slope {JESUS}, sits on
 S('L22b','LUK 12:22','I','',"{MOTHER} kneels beside a tall clay jar and looks with worry at the last handful of flour in her palm. {ONE}. {ROOMBG}. Medium close view.",
  "She looks at the flour in her still palm and sighs, her lips closed, her brow drawn. Nothing falls from her hand.")
 S('L23a','LUK 12:23','I','',"{MOTHER} sits in a sunny doorway and holds her laughing baby of about one year up before her face, happy; the baby wears a small cream tunic. Exactly one woman and one baby. {LANEBG}. Medium close view.",
- "She holds the baby safely in both hands and it laughs and moves its small feet. She smiles with closed lips.")
+ "She holds the baby safely in both hands and it laughs and moves its small feet. Her face stays as it is painted.")
 S('L24a','LUK 12:24','T','',"Five black ravens walk and peck on a bare stony field after the harvest, a few more glide low over it in the morning light; no barn and no house anywhere. {EMPTY}. Wide view.",
  "The ravens on the ground peck slowly here and there, each near its place. The birds in the air stay small and far away.")
 S('L24b','LUK 12:24','T','',"Close view of a big black raven on the edge of a nest of sticks on a rock ledge, putting food into the open beaks of three young ravens. {NOPEOPLE}.",
@@ -157,10 +157,10 @@ S('L28a','LUK 12:28','T','',"Close view of a woman's hands pushing a bundle of d
 S('L28b','LUK 12:28','T','JESUS PETER',"{JESUS}, sits on the grass and lays his hand on the shoulder of {PETER}, who sits beside him and looks at him, a little ashamed; Jesus's face is kind. {TWO}. {GRASSBG}. {NOHALO}. Medium close view.",
  "He speaks kindly, his lips barely part, his hand stays on the other man's shoulder from beginning to end. The broad man lowers his eyes.")
 S('L29a','LUK 12:29','I','',"In a poor stone room a family sits at peace round a low table with only bread and a bowl of olives: {FATHER}, {MOTHER} and their little son of about six. {THREE}. {LAMP}. {ROOMBG}. Medium view.",
- "The father breaks a piece from his bread; the mother and the boy look at him calmly with closed lips. The lamp flame stays small.")
-S('L30a','LUK 12:30','I','',"A crowded foreign market street: clean-shaven men in bright yellow, green and red tunics haggle and push round tables heaped with cloth, meat and bronze pots, each reaching for more. {NOWRITE}. No statues. Medium wide view.",
- "Two men in front haggle with small movements of their hands; the others stand and look at the goods. No one looks into the camera and nothing falls.")
+ "The father lifts his eyes from the bread to his son; the mother and the boy sit still and breathe calmly with closed lips. The lamp flame stays small.")
+S('L30a','LUK 12:30','I','',"A narrow, crowded market street in a foreign Greek town: three clean-shaven men with short, bare, uncovered hair and smooth chins, in bright yellow, green and red knee-length tunics with cloaks pinned at one shoulder, lean over a wooden table heaped with folded coloured cloth, round loaves and bronze jugs, and each pulls something toward himself; other clean-shaven people crowd behind them. No beards, no turbans and no head cloths anywhere. {NOWRITE}. No statues. Medium view.",
+ "The three men in front haggle with small movements of their hands; the people behind stand still. No one looks into the camera and nothing falls.")
 S('L30b','LUK 12:30','I','',"A small sleeping village of low, flat-roofed stone houses lies in a green valley in the first soft light before sunrise, the wide sky above it calm and bright. {EMPTY}. {FORMLESS}. No sun disc. Very wide view.",
  "A still life: nothing moves; only the soft light grows very slightly brighter. No sun disc, no rays and no smoke appear.")
-S('L31a','LUK 12:31','T','JESUS',"{JESUS}, walks ahead along a hill path toward a bright morning horizon, and {DISC}, five of them, follow him, all seen from behind. {ONLYJ}. {NOHALO}. No sun disc. Wide view.",
- "They walk slowly on away from us, the man in the cream mantle in front, and no one turns round. The horizon stays exactly as bright as it is painted: no sun disc, no rays.")
+S('L31a','LUK 12:31','T','JESUS',"Seen from behind on a hill path that climbs away from us under a bright, plain morning sky: far up the path, first and alone in front, walks {JESUS}; well behind him, nearer to us and larger in the picture, five {DISC} follow him up the path. We see only the backs of all six men, no one looks round. {ONLYJ}. {NOHALO}. No sun disc. Wide view.",
+ "They walk slowly on up the path away from us, the man in the cream mantle in front the whole time, and no one turns round. The sky stays exactly as bright as it is painted: no sun disc, no rays.")
