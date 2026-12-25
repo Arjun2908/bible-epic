@@ -5,25 +5,331 @@
   "C": "b2ki8_"
  },
  "skip": [
-  "C05a",
-  "C29a",
+  "A01a",
   "A02a",
-  "A21a"
+  "A05a",
+  "A08a",
+  "A09a",
+  "A11a",
+  "A12a",
+  "A12b",
+  "A13a",
+  "A15a",
+  "A15b",
+  "A17a",
+  "A17b",
+  "A17c",
+  "A17d",
+  "A19a",
+  "A20a",
+  "A21a",
+  "A22a",
+  "A24a",
+  "A25a",
+  "A25b",
+  "A28a",
+  "A30a",
+  "A31a",
+  "A32a",
+  "A32b",
+  "A33a",
+  "B01a",
+  "B01b",
+  "B02a",
+  "B02b",
+  "B03a",
+  "B04a",
+  "B06a",
+  "B06b",
+  "B09a",
+  "B12a",
+  "B13a",
+  "B14a",
+  "B15a",
+  "C01a",
+  "C02a",
+  "C02b",
+  "C03a",
+  "C04a",
+  "C05a",
+  "C06a",
+  "C06b",
+  "C07a",
+  "C08a",
+  "C09a",
+  "C09b",
+  "C12a",
+  "C12b",
+  "C13a",
+  "C14a",
+  "C16a",
+  "C18a",
+  "C19a",
+  "C25a",
+  "C28a",
+  "C28b",
+  "C29a",
+  "XTA01a1",
+  "XTA03a2",
+  "XTA05a2",
+  "XTA08a1",
+  "XTA09a1",
+  "XTA11a1",
+  "XTA13a2",
+  "XTA15a1",
+  "XTA19a2",
+  "XTA20a1",
+  "XTA22a1",
+  "XTA23a1",
+  "XTA24a2",
+  "XTA25a1",
+  "XTA28a2",
+  "XTA30a2",
+  "XTA31a1",
+  "XTA32a1",
+  "XTA32b2",
+  "XTB01b2",
+  "XTB02a2",
+  "XTB03a1",
+  "XTB04a1",
+  "XTB06a1",
+  "XTB07b2",
+  "XTB09a1",
+  "XTB12a2",
+  "XTB13a2",
+  "XTB14a1",
+  "XTB15a2",
+  "XTC01a1",
+  "XTC03a2",
+  "XTC04a1",
+  "XTC05a1",
+  "XTC06a2",
+  "XTC07a1",
+  "XTC08a1",
+  "XTC09a1",
+  "XTC09b2",
+  "XTC11a2",
+  "XTC12a1",
+  "XTC13a2",
+  "XTC14a2",
+  "XTC16a1",
+  "XTC18a2",
+  "XTC19a1",
+  "XTC25a1",
+  "XTC28a2",
+  "XTC28b2",
+  "XTC29a2"
  ],
  "again": {
-  "b2ki8_05": [
-   "C04a",
-   "C05a"
-  ],
-  "b2ki8_29": [
-   "C28b",
-   "C29a"
-  ],
   "b2ki6_02": [
+   "XTA01a1",
+   "XTA03a2"
+  ],
+  "b2ki6_01": [
    "A01a"
   ],
+  "b2ki6_20": [
+   "A20a",
+   "XTA20a1"
+  ],
   "b2ki6_21": [
-   "A20a"
+   "XTA22a1"
+  ],
+  "b2ki6_22": [
+   "A22a",
+   "XTA23a1"
+  ],
+  "b2ki6_33": [
+   "A33a",
+   "XTA31a1"
+  ],
+  "b2ki6_32": [
+   "A32a",
+   "XTA32a1",
+   "A32b",
+   "XTA32b2"
+  ],
+  "b2ki6_31": [
+   "A31a"
+  ],
+  "b2ki6_15": [
+   "A15a",
+   "XTA15a1",
+   "A15b"
+  ],
+  "b2ki6_17": [
+   "A17a",
+   "A17b",
+   "A17c",
+   "A17d"
+  ],
+  "b2ki6_25": [
+   "A25a",
+   "XTA25a1",
+   "A25b"
+  ],
+  "b2ki6_12": [
+   "A12a",
+   "A12b"
+  ],
+  "b2ki7_01": [
+   "B01a",
+   "B01b",
+   "XTB01b2"
+  ],
+  "b2ki7_02": [
+   "B02a",
+   "XTB02a2",
+   "B02b"
+  ],
+  "b2ki7_06": [
+   "B06a",
+   "XTB06a1",
+   "B06b"
+  ],
+  "b2ki7_12": [
+   "B12a",
+   "XTB12a2",
+   "XTB07b2"
+  ],
+  "b2ki7_13": [
+   "B13a",
+   "XTB13a2"
+  ],
+  "b2ki8_02": [
+   "C02a",
+   "C02b"
+  ],
+  "b2ki8_04": [
+   "C04a"
+  ],
+  "b2ki8_05": [
+   "XTC04a1",
+   "C05a",
+   "XTC05a1"
+  ],
+  "b2ki8_06": [
+   "C06a",
+   "XTC06a2",
+   "C06b"
+  ],
+  "b2ki8_01": [
+   "C01a",
+   "XTC01a1"
+  ],
+  "b2ki8_09": [
+   "C09a",
+   "XTC09a1",
+   "C09b",
+   "XTC09b2"
+  ],
+  "b2ki8_12": [
+   "XTC11a2",
+   "C12a",
+   "C12b",
+   "XTC12a1"
+  ],
+  "b2ki8_28": [
+   "C28a",
+   "XTC28a2",
+   "C28b"
+  ],
+  "b2ki8_29": [
+   "XTC28b2",
+   "C29a",
+   "XTC29a2"
+  ],
+  "b2ki6_05": [
+   "A05a",
+   "XTA05a2"
+  ],
+  "b2ki6_08": [
+   "A08a",
+   "XTA08a1"
+  ],
+  "b2ki6_09": [
+   "A09a",
+   "XTA09a1"
+  ],
+  "b2ki6_11": [
+   "A11a",
+   "XTA11a1"
+  ],
+  "b2ki6_13": [
+   "A13a",
+   "XTA13a2"
+  ],
+  "b2ki6_19": [
+   "A19a",
+   "XTA19a2"
+  ],
+  "b2ki6_24": [
+   "A24a",
+   "XTA24a2"
+  ],
+  "b2ki6_28": [
+   "A28a",
+   "XTA28a2"
+  ],
+  "b2ki6_30": [
+   "A30a",
+   "XTA30a2"
+  ],
+  "b2ki7_03": [
+   "B03a",
+   "XTB03a1"
+  ],
+  "b2ki7_04": [
+   "B04a",
+   "XTB04a1"
+  ],
+  "b2ki7_09": [
+   "B09a",
+   "XTB09a1"
+  ],
+  "b2ki7_14": [
+   "B14a",
+   "XTB14a1"
+  ],
+  "b2ki7_15": [
+   "B15a",
+   "XTB15a2"
+  ],
+  "b2ki8_03": [
+   "C03a",
+   "XTC03a2"
+  ],
+  "b2ki8_07": [
+   "C07a",
+   "XTC07a1"
+  ],
+  "b2ki8_08": [
+   "C08a",
+   "XTC08a1"
+  ],
+  "b2ki8_13": [
+   "C13a",
+   "XTC13a2"
+  ],
+  "b2ki8_14": [
+   "C14a",
+   "XTC14a2"
+  ],
+  "b2ki8_16": [
+   "C16a",
+   "XTC16a1"
+  ],
+  "b2ki8_18": [
+   "C18a",
+   "XTC18a2"
+  ],
+  "b2ki8_19": [
+   "C19a",
+   "XTC19a1"
+  ],
+  "b2ki8_25": [
+   "C25a",
+   "XTC25a1"
   ]
  },
  "cues": {
@@ -38,5 +344,609 @@
   "strike": null,
   "resolve": "B16a"
  },
- "max": 8
+ "max": 6.3,
+ "motion": {
+  "REF-HAZAEL": [
+   "slow push-in",
+   "pan"
+  ],
+  "REF-OFFICER-SAMARIA": [
+   "pan left",
+   "pull back"
+  ],
+  "A01a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "A02a": [
+   "pan",
+   "slow push-in"
+  ],
+  "A03a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "A04a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "A05a": [
+   "pull back",
+   "pan"
+  ],
+  "A06a": [
+   "slow push-in",
+   "pan"
+  ],
+  "A06b": [
+   "pan left",
+   "pull back"
+  ],
+  "A07a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "A07b": [
+   "pan",
+   "slow push-in"
+  ],
+  "A08a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "A09a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "A10a": [
+   "pull back",
+   "pan"
+  ],
+  "A10b": [
+   "slow push-in",
+   "pan"
+  ],
+  "A11a": [
+   "pan left",
+   "pull back"
+  ],
+  "A12a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "A12b": [
+   "pan",
+   "slow push-in"
+  ],
+  "A13a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "A14a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "A14b": [
+   "pull back",
+   "pan"
+  ],
+  "A15a": [
+   "slow push-in",
+   "pan"
+  ],
+  "A15b": [
+   "pan left",
+   "pull back"
+  ],
+  "A16a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "A17a": [
+   "pan",
+   "slow push-in"
+  ],
+  "A17b": [
+   "slow push-in",
+   "pan left"
+  ],
+  "A17c": [
+   "pan left",
+   "slow push-in"
+  ],
+  "A17d": [
+   "pull back",
+   "pan"
+  ],
+  "A18a": [
+   "slow push-in",
+   "pan"
+  ],
+  "A18b": [
+   "pan left",
+   "pull back"
+  ],
+  "A19a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "A20a": [
+   "pan",
+   "slow push-in"
+  ],
+  "A21a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "A22a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "A23a": [
+   "pull back",
+   "pan"
+  ],
+  "A23b": [
+   "slow push-in",
+   "pan"
+  ],
+  "A24a": [
+   "pan left",
+   "pull back"
+  ],
+  "A25a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "A25b": [
+   "pan",
+   "slow push-in"
+  ],
+  "A26a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "A27a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "A28a": [
+   "pull back",
+   "pan"
+  ],
+  "A29a": [
+   "slow push-in",
+   "pan"
+  ],
+  "A29b": [
+   "pan left",
+   "pull back"
+  ],
+  "A30a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "A31a": [
+   "pan",
+   "slow push-in"
+  ],
+  "A32a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "A32b": [
+   "pan left",
+   "slow push-in"
+  ],
+  "A33a": [
+   "pull back",
+   "pan"
+  ],
+  "B01a": [
+   "slow push-in",
+   "pan"
+  ],
+  "B01b": [
+   "pan left",
+   "pull back"
+  ],
+  "B02a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "B02b": [
+   "pan",
+   "slow push-in"
+  ],
+  "B03a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "B04a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "B05a": [
+   "pull back",
+   "pan"
+  ],
+  "B05b": [
+   "slow push-in",
+   "pan"
+  ],
+  "B06a": [
+   "pan left",
+   "pull back"
+  ],
+  "B06b": [
+   "pull back",
+   "slow push-in"
+  ],
+  "B07a": [
+   "pan",
+   "slow push-in"
+  ],
+  "B07b": [
+   "slow push-in",
+   "pan left"
+  ],
+  "B09a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "B12a": [
+   "pull back",
+   "pan"
+  ],
+  "B13a": [
+   "slow push-in",
+   "pan"
+  ],
+  "B14a": [
+   "pan left",
+   "pull back"
+  ],
+  "B15a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "B16a": [
+   "pan",
+   "slow push-in"
+  ],
+  "B16b": [
+   "slow push-in",
+   "pan left"
+  ],
+  "B16c": [
+   "pan left",
+   "slow push-in"
+  ],
+  "B20a": [
+   "pull back",
+   "pan"
+  ],
+  "B20b": [
+   "slow push-in",
+   "pan"
+  ],
+  "C01a": [
+   "pan left",
+   "pull back"
+  ],
+  "C02a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "C02b": [
+   "pan",
+   "slow push-in"
+  ],
+  "C03a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "C04a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "C05a": [
+   "pull back",
+   "pan"
+  ],
+  "C06a": [
+   "slow push-in",
+   "pan"
+  ],
+  "C06b": [
+   "pan left",
+   "pull back"
+  ],
+  "C07a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "C08a": [
+   "pan",
+   "slow push-in"
+  ],
+  "C09a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "C09b": [
+   "pan left",
+   "slow push-in"
+  ],
+  "C10a": [
+   "pull back",
+   "pan"
+  ],
+  "C11a": [
+   "slow push-in",
+   "pan"
+  ],
+  "C11b": [
+   "pan left",
+   "pull back"
+  ],
+  "C12a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "C12b": [
+   "pan",
+   "slow push-in"
+  ],
+  "C13a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "C14a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "C15a": [
+   "pull back",
+   "pan"
+  ],
+  "C15b": [
+   "slow push-in",
+   "pan"
+  ],
+  "C15c": [
+   "pan left",
+   "pull back"
+  ],
+  "C16a": [
+   "pull back",
+   "slow push-in"
+  ],
+  "C18a": [
+   "pan",
+   "slow push-in"
+  ],
+  "C19a": [
+   "slow push-in",
+   "pan left"
+  ],
+  "C25a": [
+   "pan left",
+   "slow push-in"
+  ],
+  "C28a": [
+   "pull back",
+   "pan"
+  ],
+  "C28b": [
+   "slow push-in",
+   "pan"
+  ],
+  "C29a": [
+   "pan left",
+   "pull back"
+  ],
+  "XTA01a1": [
+   "pull back",
+   "slow push-in"
+  ],
+  "XTA03a2": [
+   "pan",
+   "slow push-in"
+  ],
+  "XTA20a1": [
+   "slow push-in",
+   "pan left"
+  ],
+  "XTA22a1": [
+   "pan left",
+   "slow push-in"
+  ],
+  "XTA23a1": [
+   "pull back",
+   "pan"
+  ],
+  "XTA31a1": [
+   "slow push-in",
+   "pan"
+  ],
+  "XTA32a1": [
+   "pan left",
+   "pull back"
+  ],
+  "XTA32b2": [
+   "pull back",
+   "slow push-in"
+  ],
+  "XTA15a1": [
+   "pan",
+   "slow push-in"
+  ],
+  "XTA25a1": [
+   "slow push-in",
+   "pan left"
+  ],
+  "XTB01b2": [
+   "pan left",
+   "slow push-in"
+  ],
+  "XTB02a2": [
+   "pull back",
+   "pan"
+  ],
+  "XTB06a1": [
+   "slow push-in",
+   "pan"
+  ],
+  "XTB12a2": [
+   "pan left",
+   "pull back"
+  ],
+  "XTB07b2": [
+   "pull back",
+   "slow push-in"
+  ],
+  "XTB13a2": [
+   "pan",
+   "slow push-in"
+  ],
+  "XTC04a1": [
+   "slow push-in",
+   "pan left"
+  ],
+  "XTC05a1": [
+   "pan left",
+   "slow push-in"
+  ],
+  "XTC06a2": [
+   "pull back",
+   "pan"
+  ],
+  "XTC01a1": [
+   "slow push-in",
+   "pan"
+  ],
+  "XTC09a1": [
+   "pan left",
+   "pull back"
+  ],
+  "XTC09b2": [
+   "pull back",
+   "slow push-in"
+  ],
+  "XTC11a2": [
+   "pan",
+   "slow push-in"
+  ],
+  "XTC12a1": [
+   "slow push-in",
+   "pan left"
+  ],
+  "XTC28a2": [
+   "pan left",
+   "slow push-in"
+  ],
+  "XTC28b2": [
+   "pull back",
+   "pan"
+  ],
+  "XTC29a2": [
+   "slow push-in",
+   "pan"
+  ],
+  "XTA05a2": [
+   "pan left",
+   "pull back"
+  ],
+  "XTA08a1": [
+   "pull back",
+   "slow push-in"
+  ],
+  "XTA09a1": [
+   "pan",
+   "slow push-in"
+  ],
+  "XTA11a1": [
+   "slow push-in",
+   "pan left"
+  ],
+  "XTA13a2": [
+   "pan left",
+   "slow push-in"
+  ],
+  "XTA19a2": [
+   "pull back",
+   "pan"
+  ],
+  "XTA24a2": [
+   "slow push-in",
+   "pan"
+  ],
+  "XTA28a2": [
+   "pan left",
+   "pull back"
+  ],
+  "XTA30a2": [
+   "pull back",
+   "slow push-in"
+  ],
+  "XTB03a1": [
+   "pan",
+   "slow push-in"
+  ],
+  "XTB04a1": [
+   "slow push-in",
+   "pan left"
+  ],
+  "XTB09a1": [
+   "pan left",
+   "slow push-in"
+  ],
+  "XTB14a1": [
+   "pull back",
+   "pan"
+  ],
+  "XTB15a2": [
+   "slow push-in",
+   "pan"
+  ],
+  "XTC03a2": [
+   "pan left",
+   "pull back"
+  ],
+  "XTC07a1": [
+   "pull back",
+   "slow push-in"
+  ],
+  "XTC08a1": [
+   "pan",
+   "slow push-in"
+  ],
+  "XTC13a2": [
+   "slow push-in",
+   "pan left"
+  ],
+  "XTC14a2": [
+   "pan left",
+   "slow push-in"
+  ],
+  "XTC16a1": [
+   "pull back",
+   "pan"
+  ],
+  "XTC18a2": [
+   "slow push-in",
+   "pan"
+  ],
+  "XTC19a1": [
+   "pan left",
+   "pull back"
+  ],
+  "XTC25a1": [
+   "pull back",
+   "slow push-in"
+  ]
+ },
+ "weight": {},
+ "auto": 1
 }
