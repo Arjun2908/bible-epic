@@ -32,6 +32,9 @@ SP = {('ACT', 5, 3): 'PE', ('ACT', 5, 4): 'PE', ('ACT', 5, 8): ['PE', 'PE', 'SA'
 SP.update({('ACT', 5, v): 'PE' for v in range(29, 33)}); SP.update({('ACT', 5, v): 'GA' for v in range(35, 40)})
 W = beats([('ACT', 5, 1, 42)], SP)
 OIL = " The small lamp flames stay small and steady."
+_S = S
+def S(i, prompt, motion, *a, **k): _S(i, prompt, motion + FROZEN if motion and i not in NOCLIP else '', *a, **k)      # every clip ends with the 'still painting' sentence (lesson of s08e03b)
+NOCLIP = {'E10b', 'H30a', 'H30b', 'H31a', 'H37b', 'H40b'}      # objects and empty places: pictures without a clip
 def sheet(i, k): REF(i, "Character reference sheet of {%s}: full-body front view and a head-and-shoulders portrait side by side, plain warm-grey background. One person only, shown twice. Hands empty, lips closed. {SHEETBG}." % k)
 sheet('REF-ANANIAS-ACTS5', 'ANANIAS'); sheet('REF-SAPPHIRA', 'SAPPHIRA'); sheet('REF-GAMALIEL', 'GAMALIEL')
 
@@ -59,7 +62,7 @@ S('E06a', "In {MEETING}: four {YOUNGM}, kneel and spread one long, plain linen c
 S('E06b', "Outside the city four {YOUNGM}, two in front and two behind, carry {SHROUDED}, on a plain wooden bier along a stony path toward a low, dark, square opening in a limestone slope. {FOUR}. Overcast grey light. Wide view.",
   "The four bearers take one slow step away from us, all with their backs to us; nobody turns round. The covered shape does not move." + SKY)
 S('E07a', "In {MEETING}: {SAPPHIRA}, comes in through the doorway alone with a calm, friendly face; the people nearest to her, seen from behind, make way and look at the floor. Medium view.",
-  "She takes one slow step into the room and stops; her face stays calm. The people stand still and look down, seen from behind.")
+  "She stands where she is and looks calmly round the room; only her head turns a little. The people stand still and look down, seen from behind.")
 S('E08a', "In {MEETING}: {PETER}, on the left, holds out his open palm with a few silver coins on it and asks a question of {SAPPHIRA}, who stands before him on the right. {TWO}. {GRAVE}. Medium view.",
   "The man speaks briefly and holds his palm still; no coin falls. The woman listens with closed lips. Exactly two people." + LIPS)
 S('E08b', "Close view of {SAPPHIRA}, answering with a composed face, her chin a little raised, her eyes sliding aside. {ONE}. {ROOMBG}.",
@@ -83,11 +86,11 @@ S('F12b', "In {COLON}: {PETER}, {JOHN_Z}, and {ANDREW}, stand among a large grou
 S('F13a', "In {COLON}: in the foreground three respectable townsmen in good mantles stand behind a pillar and look with awe and hesitation at a group of believers further off. {THREE} in the foreground. Medium view.",
   "The three men stand still behind the pillar and look on; one draws his mantle closer. They do not step forward.")
 S('F14a', "In {STREET}: men, women and children of all ages come together from both sides toward {PHILIP}, and {MATTHEW}, who hold out their hands in welcome. {EMPTYH}. Wide view.",
-  "The two men keep their hands held out; the nearest people take one slow step toward them and stand." + AIR)
+  "The two men keep their open hands held out and look round at the people; the people stand where they are and look at them." + AIR)
 S('F15a', "{STREET}. Along both sides of the street lie {SICK}, on low cots and mats in the sunlight, with their families kneeling beside them, all looking the same way up the street. Wide view.",
   "The people wait; two or three lift their heads a little and look up the street. Nobody stands up." + AIR)
 S('F15b', "In {STREET}: {PETER}, walks past from left to right, seen from the side, his long, plain shadow lying over a sick woman on a mat, who looks up with hope. {TWO}. Medium view.",
-  "The man stands in mid-step; the shadow on the paving and on the woman stays exactly where it is painted. The woman lifts her eyes to him. Exactly two people.")
+  "Only the woman moves: she breathes in and slowly lifts her face a little. The shadow and the feet stay exactly where they are painted. Exactly one woman.")
 S('F16a', "On a road below {JERUS}, crowds from the hill villages come toward the city gate: men carry a sick man on a stretcher, a boy leads a blind woman, a mother carries a child. Seen from behind. Clear daylight. Wide view.",
   "The people walk slowly on away from us, small steps, all with their backs to us; nobody turns round." + AIR + SKY)
 S('F16b', "A man of about thirty with tangled hair and a worn grey tunic kneels on the ground, exhausted and at peace, his eyes clear, and holds on to the hand of {PETER}, who bends over him. {TWO}. {STBG}. Medium view.",
@@ -103,7 +106,7 @@ S('G18b', "At dusk two {GUARDS}, push shut the heavy door of {JAIL}; through the
 S('G19a', "By night in {CELL}: {ANGELM}, stands before the heavy door, which stands wide open to the dark night outside; {PETER}, {JOHN_Z}, and {ANDREW}, look up at him from the straw in astonishment, faintly lit by the light of his robe. {FOUR}. {NOHALO}. Medium-wide view.",
   "The three men look up in astonishment and slowly rise a little from the straw. The figure in white stands still with his back to us and never turns; he has no wings and the light of his robe stays exactly as it is painted. Exactly four figures.")
 S('G19b', "By night in front of {JAIL}: {ANGELM}, leads {PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, past two guards who stand upright beside the wall and stare straight ahead without noticing anything. Exactly seven figures. {NOHALO}. Wide view.",
-  "The figure in white and the four men behind him take one or two slow steps to the left; the watchman beside the open door stands like a statue and does not turn his head. Exactly six figures.")
+  "The four men stand close together and look round in quiet wonder at the open night; the figure in white stands with his back to us and never turns round; the watchman beside the open door stands like a statue and does not turn his head. Exactly six figures.")
 S('G20a', "Close view of {PETER}, by night, lit softly from the left, listening with his whole face to a voice, his lips closed. {ONE}. {NOHALO}. Behind him only a dark limestone wall.",
   "He listens and slowly nods once, his lips closed. The light stays exactly as it is painted. Exactly one man." + EYES)
 S('G21a', "At daybreak {PETER}, {JOHN_Z}, {JAMES_Z}, {ANDREW}, and {THOMAS}, walk side by side, seen from behind, into {COURTT}, still nearly empty in the first grey-golden light. Exactly five men. No sun disc. Wide view.",
@@ -167,7 +170,7 @@ S('H40b', "A dim stone yard: seen from behind, a guard in a brown tunic holds a 
 S('H41a', "{PETER}, {JOHN_Z}, {JAMES_Z}, and {ANDREW}, come down the steps of the council building into bright morning light, weary, holding one another by the arms, their faces shining with quiet joy. {FOUR}. No wounds, no blood. {STBG}. Medium view.",
   "The four men stand close together on the steps, holding one another by the arms, and breathe deeply; one lifts his face. Their lips stay closed. Exactly four men." + EYES)
 S('H42a', "In {COURTT}: {PETER}, and {ANDREW}, teach {LISTEN}, that has grown so large that it fills the whole court. Exactly two men on a low step. Wide view.",
-  "The two men on the step speak with open hands; the crowd stands still and listens." + LIPS + AIR + SKY)
+  "The two men on the step stay where they stand, their arms hanging at their sides; the one with the thick dark beard speaks quietly, the other listens with closed lips. The crowd stands still." + LIPS + AIR + SKY)
 S('H42b', "At evening in the open doorway of a small house {JOHN_Z}, speaks to a family: a father, a mother, a grandmother and two children, who listen with glad faces; one small clay lamp. Exactly six people. Medium view.",
   "The man speaks quietly with one open hand; the five others listen with closed lips. Exactly six people." + LIPS + OIL)
 
