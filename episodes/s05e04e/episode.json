@@ -1833,11 +1833,8 @@
    "id": "S01b",
    "verses": "22:1",
    "tag": "T",
-   "refs": [
-    "DAVID_M",
-    "SAUL"
-   ],
-   "prompt": "{MEMORY}: {DAVID_M}, small in the foreground, presses himself flat behind a rock, while far below in a rocky valley {SAUL}, walks past at the head of a line of soldiers with upright spears. {NODEAD}. Wide view."
+   "refs": [],
+   "prompt": "Seen from behind on a high rocky ridge: a young man with curly dark-auburn hair, in a cream wool tunic with a faded blue mantle, crouches low behind a big grey boulder in the left foreground, his back to us, and peers past its edge down into a deep valley. Far below on the valley floor, very small, a line of soldiers with upright spears follows a king in a dark-red mantle; they walk past and none of them looks up. {NODEAD}. We see only the back of the hidden man, never his face. Wide view."
   },
   {
    "id": "S02a",
@@ -2039,10 +2036,8 @@
    "id": "S20a",
    "verses": "22:20",
    "tag": "T",
-   "refs": [
-    "DAVID_M"
-   ],
-   "prompt": "{DAVID_M}, walks out of a dark, narrow gorge into a vast, open, sunlit green plain, seen from behind. {ONE}. Very wide view."
+   "refs": [],
+   "prompt": "Seen from behind: a young man with curly dark-auburn hair, in a cream wool tunic with a faded blue mantle, has just come out of a dark, narrow gorge and stands in full sunlight on the first green grass of a vast, open plain that spreads out before him to the far horizon. The dark rock walls of the gorge stand only at the left and right edges of the picture, behind him; in front of him everything is wide, bright and open. {ONE}. No path into rock, no cave, no tunnel, no walls of stones, no buildings. Wide view."
   },
   {
    "id": "S21a",
@@ -2210,7 +2205,7 @@
    "verses": "22:40",
    "tag": "T",
    "refs": [],
-   "prompt": "Very close view: two strong, weathered hands in cream wool sleeves buckle a wide brown leather belt round a man's waist over a cream tunic. {HANDS}. Exactly two hands."
+   "prompt": "Very close view: two strong, weathered hands in cream wool sleeves tie a wide belt of soft brown leather round a man's waist over a cream tunic, pulling the two plain ends of the leather into one simple knot. The belt is only leather: no buckle, no ring, no holes and no metal anywhere. {HANDS}. Exactly two hands."
   },
   {
    "id": "S41a",
@@ -2568,6 +2563,12 @@
    "prompt": "Animate this painting. The warrior stands braced with his shield before the kneeling king; the huge shadow does not move. No one strikes and no giant comes into the picture. Exactly two people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-R17ar",
+   "from": "R17a",
+   "duration": 6,
+   "prompt": "Animate this painting. Only two things move: the warrior breathes, braced behind his shield, and the kneeling king slowly lifts his head to look at him. Everything else is a still painting and stays exactly as it is painted: the darkness on the right does not move or change its shape, and all cloth hangs still. Exactly two people. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-R17b",
    "from": "R17b",
    "duration": 6,
@@ -2646,6 +2647,12 @@
    "prompt": "Animate this painting. The hidden man keeps still behind the rock; the small line in the valley walks slowly on. The air stays clear: no dust, no smoke and no mist. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-S01br",
+   "from": "S01b",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the hidden man moves a little: he crouches lower behind the boulder, his back to us the whole time. The tiny line of soldiers far below takes a few slow steps and stays small and far away. The air stays clear. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-S02a",
    "from": "S02a",
    "duration": 6,
@@ -2676,10 +2683,22 @@
    "prompt": "Animate this painting. The great dark waves heave slowly up and down and stay dark. No ship, no figure and no light appears. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-S05ar",
+   "from": "S05a",
+   "duration": 6,
+   "prompt": "Animate this painting. A still life: nothing moves. The dark sea is a still painting and stands exactly as it is painted from the first frame to the last. Only the light in the clouds dims very slightly. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-S05b",
    "from": "S05b",
    "duration": 6,
    "prompt": "Animate this painting. He clings to the rock with both arms and does not let go; the brown water runs past him, heavy and dull. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-S05br",
+   "from": "S05b",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man moves: he breathes heavily and tightens his arms round the rock. The brown water is a still painting and stays exactly as it is painted from the first frame to the last. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-S06a",
@@ -2790,6 +2809,12 @@
    "prompt": "Animate this painting. He kneels on the dry ground and breathes deeply, his hands on the stones. The dark water behind him lies still. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
+   "id": "V-S17br",
+   "from": "S17b",
+   "duration": 6,
+   "prompt": "Animate this painting. Only the man moves: he breathes deeply and slowly bows his head. The water behind him is a still painting and stays exactly as it is painted from the first frame to the last. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
    "id": "V-S18a",
    "from": "S18a",
    "duration": 6,
@@ -2806,6 +2831,12 @@
    "from": "S20a",
    "duration": 6,
    "prompt": "Animate this painting. He walks slowly out into the open plain, away from us, and does not turn round. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-S20ar",
+   "from": "S20a",
+   "duration": 6,
+   "prompt": "Animate this painting. He stands in the sunlight with his back to us the whole time, breathes deeply and slowly opens his arms a little at his sides. The grass before him stirs faintly. The plain and the sky stay exactly as they are painted. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-S21a",
@@ -2932,6 +2963,12 @@
    "from": "S40a",
    "duration": 6,
    "prompt": "Animate this painting. The two hands pull the leather belt tight and hold it. Exactly two hands. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
+  },
+  {
+   "id": "V-S40ar",
+   "from": "S40a",
+   "duration": 6,
+   "prompt": "Animate this painting. The two hands slowly pull the leather knot tight and hold it. The belt stays plain leather. Exactly two hands. Camera holds perfectly steady. Keep the oil-painting look and the same faces. No new people or objects appear."
   },
   {
    "id": "V-S41a",
