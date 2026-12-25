@@ -11,7 +11,7 @@ Reads episodes/<id>/layout.json:
   "skip": ["A11b"]                            pictures left out, for example where a short verse has more pictures than time
   "anchor": false                              switches off the word timing below
   "cues": {"tension": ["E30a", "E33a"], "swell": ["E27a", "E28a"], "strike": "E33a", "resolve": "E33b"}   still ids (or "END", the end card), turned into the start times of their shots
-Rules: every still is used once (unless min_shot leaves it out), in the order of the file; a still that would stay longer than MAX seconds is followed by a second, closer view of the same picture.
+Rules: every still is used once (unless min_shot leaves it out), in the order of the file; a still that would stay longer than MAX seconds is followed by a second view of the same picture (the painting, pulling back).
 Word timing: a still whose prompt opens with words of its verse before a colon ("And pitched his tent: on a grassy hilltop ...") starts when those words are spoken, as long as every shot of the beat keeps at least 2.4 s; otherwise the beat is shared out evenly."""
 import json, os, re, sys, difflib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MAX = 8.0; END = 6.5
@@ -72,7 +72,7 @@ for t0, t1, ids in groups:
         parts = [d] if d <= MAX else [d * 0.55, d * 0.45] if d <= 2 * MAX else None
         assert parts, ('one picture for', round(d, 1), 'seconds', i)
         for n, p in enumerate(parts):
-            shots.append({"t0": round(t, 2), "t1": round(t + p, 2), "art": i, "action": re.sub(r'[{}]', '', prompt[i])[:90], "motion": 'slow push-in' if n == 0 else 'slow push-in, crop'}); t += p
+            shots.append({"t0": round(t, 2), "t1": round(t + p, 2), "art": i, "action": re.sub(r'[{}]', '', prompt[i])[:90], "motion": 'slow push-in' if n == 0 else 'pull back'}); t += p
 for a, b in zip(shots, shots[1:]): b['t0'] = a['t1']
 end = at['END'] = shots[-1]['t1']; shots.append({"t0": end, "t1": round(end + END, 2), "art": "END", "action": "End card", "motion": "fade"})
 for c in ep.get('clips', []):
