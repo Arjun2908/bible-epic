@@ -28,7 +28,7 @@ VO = {"TE": "bm_fable -1", "PH": "bm_lewis -2", "PE": "am_onyx 1", "JB": "bm_dan
 SP = {('ACT', 15, 1): 'TE', ('ACT', 15, 5): 'PH', ('ACT', 15, 36): 'PA'}
 SP.update({('ACT', 15, v): 'PE' for v in range(7, 12)}); SP.update({('ACT', 15, v): 'JB' for v in range(13, 22)})
 beats([('ACT', 15, 1, 41)], SP, skip={('ACT', 15, 34)})
-REST = " Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted."
+REST = " Nobody turns to look at the viewer. No one new enters and no new thing appears. Everything else in the picture, the sky too, is a still painting and stays exactly as it is painted."
 def K(i, prompt, motion, tag='T'): S(i, prompt, motion + REST, tag)
 def P(i, prompt, tag='I'): S(i, prompt, '', tag)        # a picture without a clip
 F = " His lips barely part: his mouth never opens wide and no teeth show."
