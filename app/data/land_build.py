@@ -7,7 +7,7 @@ The judgements are written by hand in data/land/*.txt, episode by episode:
 START and REF are "2SA 5:6", or "5:6" in the same book as the line before (an episode begins in the book of its first passage); START@2 is the second passage that holds that verse. Without "< REF" the proof is START.
 PLACE is the dataset's name with its number (Bethel 1), "-" where the text gives no place, "~" for a vision. Both have no place on the map.
 "why" is worked out, not typed: "named" when REF lies inside the scene and names the place, else "setting".
-"!" says a person has read REF and it does set the scene there, though in other words ("the City of Palms").
+"!" says a person has read REF and it does set the scene there, though in other words ("the mountain of God"). "?" is the same for a carried setting.
 places.txt holds the names shown and how sure we are; journeys.txt the journeys. Every rule that is broken stops the build."""
 import json,sys,os,re,glob,collections
 R,G,BS=sys.argv[1:4]; R=R.rstrip('/')+'/'; D=R+'app/data/land/'; bad=[]
@@ -46,6 +46,7 @@ for n,c in sh.items():
 def named(k,r):
     t=text(r) or ''; p=PL[k]; return p['id'] in names[say(r)] or any(re.search(r'(?i)\b'+re.escape(w)+r'\b',t) for w in [re.sub(r' \d$','',k)]+p['alias'])
 # --- the judgements
+TWINS={('Jericho 1','Jericho 2'),('Syria 1','Syria 2'),('Moab 2','Moab 1'),('Samaria 2','Samaria 1')} # one place under two records, or a part of the other: read and agreed
 SRC={}; unit=None; book=None
 for f in sorted(glob.glob(D+'[0-9]_*.txt')):
     for n,l in enumerate(open(f),1):
@@ -56,10 +57,10 @@ for f in sorted(glob.glob(D+'[0-9]_*.txt')):
             unit=l[1:].strip(); (unit in SRC) and no(f'{at}: {unit} twice'); SRC[unit]=[]
             if unit in UNITS: book=json.load(open(R+f'episodes/{unit}/episode.json'))['beats'][0]['ref']['book']
             continue
-        m=re.match(r'^(?:([1-3A-Z]{3}) )?(\d+):(\d+)(?:@(\d))? (.+?)(?: < (?:([1-3A-Z]{3}) )?(\d+):(\d+))?( !)?\s*$',l)
+        m=re.match(r'^(?:([1-3A-Z]{3}) )?(\d+):(\d+)(?:@(\d))? (.+?)(?: < (?:([1-3A-Z]{3}) )?(\d+):(\d+))?( [!?])?\s*$',l)
         if not m: no(f'{at}: cannot read {l!r}'); continue
         book=m[1] or book; r=(book,int(m[2]),int(m[3])); q=(m[6] or book,int(m[7]),int(m[8])) if m[7] else r
-        SRC[unit].append((at,r,int(m[4] or 1),m[5].strip(),q,bool(m[9])))
+        SRC[unit].append((at,r,int(m[4] or 1),m[5].strip(),q,(m[9] or '').strip()))
 for u in UNITS:
     if u not in SRC: no(f'{u}: no judgement')
 for u in SRC:
@@ -84,22 +85,39 @@ for u in UNITS:
         if k in '-~': w='vision' if k=='~' else 'none'; p=None
         else:
             if k not in PL: no(f'{at} {u}: {k} is not in places.txt'); continue
-            ok=named(k,q); used.add(k); p=PL[k]['id']; w='named' if force or (inside and ok) else 'setting'
+            ok=named(k,q); used.add(k); p=PL[k]['id']; w='named' if force=='!' or (inside and ok and not force) else 'setting'
+            twin=[A[i]['friendly_id'] for i in names[say(q)] if i!=p and re.sub(r' \d$','',A[i]['friendly_id'])==re.sub(r' \d$','',k)]
+            if twin and p not in names[say(q)] and (k,twin[0]) not in TWINS: no(f'{at} {u}: the dataset reads {say(q)} as {twin[0]}, not {k}')
             if not ok and not force: no(f'{at} {u}: {say(q)} does not name {k}: {text(q)[:150]}')
             # the proof may stand a little after the scene's start, never in another passage far ahead
             if q[0]==r[0] and q[1:]>(max(span) if span else r[1:]) and q[1]-r[1]>1: no(f'{at} {u}: the proof {say(q)} comes long after {say(r)}')
         why[w]+=1; S.append(dict(unit=u,t0=round(t0,2),t1=round(t1,2),place=p,why=w,ref=pretty(q))); S[-1]['_']=(at,r,(B[i]['ref'],B[z-1]['ref']),k,q)
-for k in PL:
-    if k not in used: no(f'places.txt: {k} is not used by a scene')
 # --- journeys: "@id | name | sure", then stops "unit START"
 J=[]; at0={(s['unit'],s['_'][1],s['_'][3]):s for s in S}
 for l in open(D+'journeys.txt') if os.path.exists(D+'journeys.txt') else ():
     l=l.split('#')[0].strip()
     if not l: continue
     if l[0]=='@': i,n,su=[x.strip() for x in l[1:].split('|')]; J.append(dict(id=i,name=n,sure=su,stops=[])); continue
-    u,b,cv=l.split(); r=(b,*map(int,cv.split(':'))); hit=[s for s in S if s['unit']==u and s['_'][1]==r and s['place']]
+    m=re.match(r'^(\S+) (\w{3}) (\d+):(\d+)(?: = (.+?))?(?: < (\d+):(\d+))?( !)?$',l)
+    if not m: no(f'journeys.txt: cannot read {l!r}'); continue
+    u,r=m[1],(m[2],int(m[3]),int(m[4])); q=(m[2],int(m[6]),int(m[7])) if m[6] else r
+    if m[5]:
+        k=m[5]; E=json.load(open(R+f'episodes/{u}/episode.json'))['beats']; T={b['id']:b['start'] for b in json.load(open(R+f'episodes/{u}/narr/timeline.json'))['beats']}
+        i=next((i for i,b in enumerate(E) if (b['ref']['book'],b['ref']['ch'])==r[:2] and b['ref']['v'][0]<=r[2]<=b['ref']['v'][1]),None)
+        if i is None or k not in PL: no(f'journeys.txt: {l}: no such passage or place'); continue
+        if not named(k,q): no(f'journeys.txt: {l}: {say(q)} does not name it')
+        used.add(k); J[-1]['stops'].append(dict(place=PL[k]['id'],unit=u,t0=round(T[E[i]['id']],2) if i else 0,ref=pretty(q))); continue
+    hit=[s for s in S if s['unit']==u and s['_'][1]==r and s['place']]
     if not hit: no(f'journeys.txt: {l}: no placed scene starts there'); continue
-    s=hit[0]; J[-1]['stops'].append(dict(place=s['place'],unit=u,t0=s['t0'],ref=s['ref']))
+    s=hit[0]
+    if m[6] and not m[8] and not named(s['_'][3],q): no(f'journeys.txt: {l}: {say(q)} does not name it')
+    J[-1]['stops'].append(dict(place=s['place'],unit=u,t0=s['t0'],ref=pretty(q) if m[6] else s['ref']))
+for j in J:
+    for x,y in zip(j['stops'],j['stops'][1:]):
+        if x['place']==y['place']: no(f"journeys.txt: {j['id']}: the same stop twice at {y['ref']}")
+        if (UNITS.index(x['unit']),x['t0'])>(UNITS.index(y['unit']),y['t0']): no(f"journeys.txt: {j['id']}: {y['ref']} is out of order")
+for k in PL:
+    if k not in used: no(f'places.txt: {k} is not used by a scene or a journey')
 if bad: print('\n'.join('BAD '+b for b in bad)); sys.exit(1)
 out=dict(source='OpenBible.info Bible Geocoding Data, CC BY 4.0 (openbible.info/geo); some positions from OpenStreetMap, ODbL. Scene judgements: Emmaus.',
     places={PL[k]['id']:{x:PL[k][x] for x in ('name','lon','lat','sure')}|({'area':True} if PL[k]['area'] else {}) for k in PL},scenes=[{k:v for k,v in s.items() if k!='_'} for s in S],journeys=J)
