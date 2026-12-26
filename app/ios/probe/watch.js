@@ -1,0 +1,29 @@
+/* Runs before the app in the feasibility test: reports errors, turns of the phone, sound and frames to the test server. */
+{
+  const tell_ = (ev, more, path = '/log') => fetch(path, { method: 'POST', body: JSON.stringify({ ev, ...more }), keepalive: true }).then(r => r.text()).catch(() => '');
+  const who = /Safari\//.test(navigator.userAgent) ? 'safari' : 'app', get = f => { try { return f(); } catch { return null; } };
+  addEventListener('error', e => tell_('js-error', { who, text: e.message || 'could not load ' + (e.target.src || e.target.href), where: `${e.filename || ''}:${e.lineno || ''}` }), true);
+  addEventListener('unhandledrejection', e => tell_('js-error', { who, text: 'unhandled: ' + e.reason }));
+  for (const k of ['error', 'warn']) { const f = console[k]; console[k] = (...a) => { tell_('console', { who, text: a.join(' ') }); f.apply(console, a); }; }
+  // hear what goes to the speaker
+  let ear = null; const join = AudioNode.prototype.connect;
+  AudioNode.prototype.connect = function (to, ...a) { if (to instanceof AudioDestinationNode && this !== ear) { if (!ear || ear.context !== to.context) { ear = to.context.createAnalyser(); join.call(ear, to); } join.call(this, ear); return to; } return join.call(this, to, ...a); };
+  const loud = () => { if (!ear) return 0; const b = new Float32Array(ear.fftSize); ear.getFloatTimeDomainData(b); return +Math.sqrt(b.reduce((s, x) => s + x * x, 0) / b.length).toFixed(4); };
+  let frames = 0; const count = () => { frames++; requestAnimationFrame(count); }; count();
+  const shape = () => ({ w: innerWidth, h: innerHeight, turn: screen.orientation && screen.orientation.type, angle: window.orientation });
+  addEventListener('orientationchange', () => tell_('turned', { who, by: 'orientationchange', ...shape() })); addEventListener('resize', () => tell_('turned', { who, by: 'resize', ...shape() }));
+  if (screen.orientation) screen.orientation.addEventListener('change', () => tell_('turned', { who, by: 'screen.orientation', ...shape() }));
+  document.addEventListener('visibilitychange', () => tell_('visible', { who, visible: document.visibilityState }));
+  setInterval(async () => {
+    const c = await tell_('beat', { who, clock: Date.now() / 1000, frames, mode: get(() => mode), playing: get(() => playing), pos: get(() => pos.t), sound: get(() => AC && { state: AC.state, t: AC.currentTime, rate: AC.sampleRate }), loud: get(loud), canvas: get(() => cv.width + 'x' + cv.height), kept: get(() => cache.size), visible: document.visibilityState, ...shape() }, '/beat'); frames = 0;
+    if (c) try { tell_('did', { who, code: c.slice(0, 80), gave: await (0, eval)(c) }); } catch (e) { tell_('js-error', { who, text: 'command: ' + e }); }
+  }, 1000);
+  /* Fill the app's picture cache to its own limits, with the largest pictures the fixture has. */
+  window.probeFill = async f => {
+    const P = X.parts[36].units, got = {}; let px = 0, n = 0; await Promise.all(P.map(data));
+    const put = async (kind, count, load) => { got[kind] = 0; for (let i = 0; i < count; i++) { const im = await load(P[i % P.length], i); cx.drawImage(im, 0, 0, 40, 20); cache.set(kind + 'probe' + i, { im, at: Infinity, kind, born: 0 }); got[kind] += im.width * im.height * 4 / 1e6; n++; } };
+    for (const k of ['m', 'f', 'h']) for (const [q, c] of cache) if (c.kind === k) { c.im.close(); cache.delete(q); }
+    await put('m', caps.m, u => bitmap('p/36.webp', ...u.mid)); await put('f', f, u => bitmap('p/36.webp', ...u.full)); await put('h', caps.h, (u, i) => bitmap('h/36.webp', u.d.h[2 * i], u.d.h[2 * i + 1])); dirty = true;
+    return { pictures: n, raw_mb: Math.round(got.m + got.f + got.h), m: Math.round(got.m), f: Math.round(got.f), h: Math.round(got.h) };
+  };
+}
