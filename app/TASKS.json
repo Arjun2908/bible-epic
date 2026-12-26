@@ -157,15 +157,15 @@
    "id": "land-join",
    "agent": "land-map",
    "wave": 2,
-   "title": "Land uses land.json, and opens films and walks",
+   "title": "Land and people joined: a person's page shows their places",
    "needs": [
     "land-map",
     "land-places",
     "movie-core"
    ],
    "done_when": [
-    "Tapping a scene walks or watches from the right second",
-    "Five journeys drawn"
+    "A person's page lights their places on the land",
+    "A place lists the people seen there"
    ],
    "state": "open"
   },
@@ -284,7 +284,7 @@
     "The four changes in ios/FEASIBILITY.md are built and tested",
     "Checked in the simulator"
    ],
-   "state": "doing"
+   "state": "review"
   }
  ]
 }

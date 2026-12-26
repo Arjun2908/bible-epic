@@ -11,17 +11,17 @@ The whole Bible is one painting, and you are inside it. Every agent reads this f
 - **No money.** No picture, clip or voice is generated. `GENERATION_OVER` stays. The xAI key is never asked for, printed or used.
 
 ## The release we are building
-| Part | What the user gets | State |
+| Part | What the user gets | State (26 Dec 2026) |
 |---|---|---|
-| Canvas | All 19,989 paintings, people, echoes, find, together | built, works |
-| Movie mode | From any moment, the finished film fills the screen; leave and you are at the same moment | next |
-| The land | The story on a painted map: tap a place, see everything that happened there | next |
-| Voice everywhere | All 30.5 hours of narration, not six parts | next |
-| iPhone app | The same app, native where it matters | after a feasibility test |
+| Canvas | All 19,989 paintings, people, echoes, find, together | built |
+| Movie mode | From any moment, the finished film fills the screen; leave and you are at the same moment | built, reviewed, merged; iPhone version waits for a simulator check |
+| The land | The story on a painted map: tap a place, see everything that happened there | built, reviewed twice, merged |
+| Voice everywhere | All 30.5 hours of narration, at one level | built; whole site 972 MB |
+| iPhone app | The same app, native where it matters | feasibility proven in the simulator (`ios/FEASIBILITY.md`); app not built |
 | Website | One public address | waits for Arjun's yes |
 
 ## Facts already checked (25 Dec 2026)
-- The 48 films are 63.4 GB, 1080p, about 5 Mbit/s, with captions in the picture. Chrome plays them straight from the GitHub releases: opened in 0.7 s, jumped to 15:00 in 1.1 s. **Safari is not tested**: the files are served as `application/octet-stream`.
+- The 48 films are 63.4 GB, 1080p, about 5 Mbit/s, with captions in the picture. Chrome plays them straight from the GitHub releases: opened in 0.7 s, jumped to 15:00 in 1.1 s. Safari plays them only through `<source type="video/mp4">`; signed addresses lapse after about an hour.
 - `web/films.json` gives the exact place of all 222 episodes in the films. Film second = `at` + episode second.
 - GitHub releases send no CORS header. `<video>` and `<audio>` can play them; `fetch()` cannot read them.
 - GitHub Pages allows about 1 GB per site. Pictures and data are about 630 MB; the voice (440 MB) does not fit beside them.
