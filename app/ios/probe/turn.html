@@ -1,0 +1,23 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Turn probe</title>
+<style>html,body{margin:0;height:100%;background:#274;color:#fff;font:14px/1.4 -apple-system}#edge{position:fixed;inset:0;border:4px solid #fd4;box-sizing:border-box;pointer-events:none}pre{margin:0;padding:60px 60px 0;white-space:pre-wrap;font:11px/1.4 ui-monospace,monospace}video{position:fixed;right:10px;bottom:10px;width:120px}</style>
+<div id="edge"></div><pre id="o">Tap to arm.</pre><video id="a" playsinline></video><video id="b" playsinline></video><video id="c" playsinline></video><video id="d" playsinline muted></video>
+<script>
+const $ = i => document.getElementById(i), o = $('o'), url = '/media/mp4/film.mp4', send = (ev, more) => { o.textContent = (ev + ' ' + JSON.stringify(more) + '\n' + o.textContent).slice(0, 1800); return fetch('/log', { method: 'POST', body: JSON.stringify({ ev, ...more }) }); };
+const shape = () => ({ w: innerWidth, h: innerHeight, screen: screen.width + 'x' + screen.height, turn: screen.orientation && screen.orientation.type, angle: window.orientation, land: matchMedia('(orientation: landscape)').matches });
+let taps = 0, tried = false; const AC = new (window.AudioContext || webkitAudioContext)();
+const play = (v, name) => v.play().then(() => (send('turn-play', { name, ok: true, muted: v.muted }), new Promise(r => setTimeout(() => { send('turn-play', { name, after: '1 s', t: v.currentTime, paused: v.paused }); v.pause(); r(); }, 1000))), e => send('turn-play', { name, ok: false, error: String(e) }));
+async function turned(by) {
+  send('turn-event', { by, ms: Math.round(performance.now()), ...shape(), active: navigator.userActivation && navigator.userActivation.isActive });
+  if (tried || innerWidth < innerHeight || !taps) return; tried = true;
+  await play($('a'), 'untouched video, with sound'); await play($('b'), 'load() during an earlier tap, with sound'); await play($('c'), 'played and paused during an earlier tap, with sound');
+  $('c').src = '/media/octet/film.mp4'; await play($('c'), 'the same video with a new film, with sound'); await play($('d'), 'untouched video, muted');
+  try { await document.documentElement.requestFullscreen(); send('turn-full', { ok: true }); } catch (e) { send('turn-full', { by: 'turn, no tap', ok: false, error: String(e) }); }
+}
+addEventListener('orientationchange', () => turned('orientationchange')); addEventListener('resize', () => turned('resize')); if (screen.orientation) screen.orientation.onchange = () => turned('screen.orientation'); matchMedia('(orientation: landscape)').addEventListener('change', () => turned('matchMedia'));
+document.onclick = async () => {
+  taps++;
+  if (taps === 1) { AC.resume(); $('a').src = $('b').src = $('c').src = $('d').src = url; $('b').load(); const c = $('c'); c.play().then(() => c.pause(), () => { }); const E = document.documentElement; send('turn-env', { ...shape(), requestFullscreen: typeof E.requestFullscreen, webkitRequestFullscreen: typeof E.webkitRequestFullscreen, fullscreenEnabled: document.fullscreenEnabled, webkitFullscreenEnabled: document.webkitFullscreenEnabled, video_requestFullscreen: typeof c.requestFullscreen, video_webkitEnterFullscreen: typeof c.webkitEnterFullscreen, orientation_lock: typeof (screen.orientation || {}).lock, motion_permission: typeof (window.DeviceOrientationEvent || {}).requestPermission }); }
+  if (taps === 2) { const E = document.documentElement, f = E.requestFullscreen || E.webkitRequestFullscreen; try { if (!f) throw new Error('no such function'); await f.call(E); send('turn-full', { by: 'tap, whole page', ok: true, ...shape() }); } catch (e) { send('turn-full', { by: 'tap, whole page', ok: false, error: String(e) }); } }
+  if (taps === 3) { const c = $('c'); if (document.fullscreenElement) document.exitFullscreen(); try { c.webkitEnterFullscreen(); c.play(); send('turn-full', { by: 'tap, video only', ok: true }); } catch (e) { send('turn-full', { by: 'tap, video only', ok: false, error: String(e) }); } }
+};
+</script>
