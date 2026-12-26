@@ -18,8 +18,10 @@ function feed() {
   }
 }
 function trim(kind) { const a = [...cache].filter(x => x[1].kind === kind); if (a.length <= caps[kind]) return; a.sort((x, y) => x[1].at - y[1].at); for (const [k, c] of a.slice(0, a.length - caps[kind])) if (frame - c.at > 2) { c.im.close && c.im.close(); cache.delete(k); } }
-const midOf = u => pic('m', u.i, () => bitmap(`p/${u.p}.webp`, u.mid[0], u.mid[1]));
-const fullOf = u => pic('f', u.i, () => bitmap(`p/${u.p}.webp`, u.full[0], u.full[1]));
+// the opening only flies past, so it uses what is in start.webp and nothing else: the first screen stays light
+const midAt = u => `${X.m ? 'm' : 'p'}/${u.p}.webp`, tooMuch = (url, o) => mode === 'intro' && X.start && !inStart(url, o);
+const midOf = u => tooMuch(midAt(u), u.mid[0]) ? null : pic('m', u.i, () => bitmap(midAt(u), u.mid[0], u.mid[1]));
+const fullOf = u => tooMuch(`p/${u.p}.webp`, u.full[0]) ? null : pic('f', u.i, () => bitmap(`p/${u.p}.webp`, u.full[0], u.full[1]));
 const hiOf = (u, k) => u.d && u.d.h && u.d.h[2 * k + 1] ? pic('h', u.i + '.' + k, () => bitmap(`h/${u.p}.webp`, u.d.h[2 * k], u.d.h[2 * k + 1])) : null;
 const peek = k => { const c = cache.get(k); return c && c.im; };
 function data(u) { return u.dp || (u.dp = bytes(`p/${u.p}.webp`, u.dat[0], u.dat[1]).then(b => { u.d = JSON.parse(new TextDecoder().decode(b)); if (u.blank) u.d = { verses: u.d }; return u.d; }).catch(e => { u.dp = null; throw e; })); }
