@@ -36,6 +36,7 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
     o.pic = e('canvas', '', o.f); o.pic.width = 1280; o.pic.height = 720; o.px = o.pic.getContext('2d');
     o.o = e('div', 'mv-o', o.root); const top = e('div', 'mv-t mv-c', o.o); o.back = e('button', 't', top); o.back.append(icon('M12.5 4 6.5 10l6 6', 20), 'Leave the film'); o.title = e('p', '', top);
     o.tag = e('div', 'mv-g', o.o); o.tag.setAttribute('role', 'status'); o.load = e('p', 'mv-l', o.o, 'Loading the film'); o.load.setAttribute('role', 'status'); o.load.hidden = true;
+    o.turn = e('p', 'mv-l mv-n', o.o, 'Turn your phone'); o.turn.hidden = true; o.turn.setAttribute('aria-hidden', 'true');
     const mid = e('div', 'mv-m mv-c', o.o), b = (d, t) => { const x = e('button', 'i', mid); x.append(icon(d)); x.setAttribute('aria-label', t); return x; }; o.prev = b('M15 5l-7 7 7 7', 'Previous painting'); o.go = b(PAUSE, 'Pause'); o.go.className = 'go'; o.next = b('M9 5l7 7-7 7', 'Next painting');
     o.bar = e('div', 'mv-s mv-c', o.o); o.bar.tabIndex = 0; o.bar.setAttribute('role', 'slider'); o.bar.setAttribute('aria-label', 'Place in the film'); o.strip = e('canvas', '', o.bar); o.sx = o.strip.getContext('2d'); o.mark = e('i', '', o.bar); o.ref = e('p', '', o.bar);
     o.back.onclick = close; o.go.onclick = () => { toggle(); wake(); }; o.prev.onclick = () => { step_(-1); wake(); }; o.next.onclick = () => { step_(1); wake(); };
@@ -43,7 +44,7 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
   }
   function fitRoom() { // on an upright phone the film lies along the phone, so it fills the screen; the bars are at its short ends
     const rot = phone() && innerHeight > innerWidth, w = rot ? innerHeight : innerWidth, h = rot ? innerWidth : innerHeight, fw = Math.min(w, h * 16 / 9); M.g = { rot, w, h, fw, base: `translate(-50%,-50%) rotate(${rot ? 90 : 0}deg)` };
-    R.f.style.width = fw + 'px'; R.f.style.height = fw * 9 / 16 + 'px'; R.f.style.transform = R.o.style.transform = M.g.base; R.o.style.width = w + 'px'; R.o.style.height = h + 'px'; R.o.classList.toggle('rot', rot); M.strip = 0; layStrip();
+    R.f.style.width = fw + 'px'; R.f.style.height = fw * 9 / 16 + 'px'; R.f.style.transform = R.o.style.transform = M.g.base; R.o.style.width = w + 'px'; R.o.style.height = h + 'px'; R.o.classList.toggle('rot', rot); R.root.classList.toggle('short', h <= 520 && fw * 9 / 16 > h - 60); if (!rot) R.turn.hidden = true; M.strip = 0; layStrip();
   }
   const hung = () => { const s = M.seat && M.u ? seat(M.u) : { x: innerWidth / 2, y: innerHeight / 2, w: innerWidth * .8 }; return `translate(calc(-50% + ${s.x - innerWidth / 2}px),calc(-50% + ${s.y - innerHeight / 2}px)) rotate(0deg) scale(${s.w / M.g.fw})`; };
   const glide = (n, a, ms) => n.animate(a, { duration: RM ? 1 : ms, easing: 'cubic-bezier(.45,0,.15,1)', fill: 'forwards' });
@@ -54,6 +55,8 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
   const byId = new Map(), unit = id => { if (!byId.size) for (const u of U) byId.set(u.id, u); return byId.get(id); };
   const shotAt = (u, t) => { const S = u.d.shots; let s = 0; while (s + 1 < S.length && S[s + 1][0] <= t) s++; return s; };
   const picAt = (u, t) => u.d ? u.d.shots[shotAt(u, t)][2] : clamp(Math.floor(t / u.s * u.N), 0, u.N - 1);
+  const after = (f, d) => { const n = films[f + d]; return n && n.id.split('-')[0] === films[f].id.split('-')[0] ? f + d : -1; }; // the Story and the Companion are two rows; neither runs into the other
+  const begin = f => films[f].units[0][1] + 1.5; // past the slow fade from the title
   const now_ = () => M.shown ? M.v.currentTime : M.want;
 
   /* ---------- the painting that covers every wait ---------- */
@@ -76,29 +79,33 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
     v.addEventListener('progress', () => { if (mine()) M.heard = performance.now(); });
     v.addEventListener('waiting', () => { if (mine() && !M.since) M.since = M.heard = performance.now(); }); v.addEventListener('playing', () => { if (mine() && M.shown) M.since = 0; });
     for (const n of ['play', 'pause']) v.addEventListener(n, () => { if (mine()) look(); });
-    v.addEventListener('ended', () => { if (mine()) M.f + 1 < films.length ? go(M.f + 1, 0) : (close(), toast('That is the end of the films.')); });
+    v.addEventListener('ended', () => { if (!mine()) return; const n = after(M.f, 1); n < 0 ? finale() : go(n, 0); });
     v.addEventListener('error', () => { if (v === M?.nextV) { M.nextV = null; empty(v); return; } if (!mine() || !v.getAttribute('src')) return; if (M.tries++ < 1) { const s = now_(); M.shown = false; load(v, M.f, s); cover(s); run(); } else fail(); }); // the address of a film expires after an hour, so ask once more before giving up
   }
   function load(v, f, s) { v.film = f; M.want = s; M.since = M.heard = performance.now(); v.src = films[f].url; v.currentTime = s; }
   function run() { const v = M.v, m = M; M.hold = false; v.play().then(() => { if (m === M) M.tap = false; }, e => { if (m !== M || e.name !== 'NotAllowedError' || v !== M.v) return; M.tap = M.hold = true; look(); wake(); }); }
   function go(f, s) { // to any second of any film, playing on if it was playing
     const play = !M.hold; if (f === M.f && M.v.film === f) { s = clamp(s, 0, films[f].s - .5); M.want = s; M.shown = false; M.since = M.heard = performance.now(); M.v.currentTime = s; if (play) run(); return; }
-    const jump = f !== M.f + 1 || s > 0; M.f = f; M.shown = false; M.first = false; const n = M.nextV; M.nextV = null; strip0(); fetchData();
-    if (n && n.film === f && !s) { M.v = n; M.want = 0; M.since = M.heard = performance.now(); n.play().then(() => { }, () => { if (!M || M.v !== n) return; const old = R.vids.find(v => v !== n); M.v = old; load(old, f, 0); run(); }); return; } // a phone may refuse sound from a player that was never tapped: then use the one that was
-    if (jump) cover(s); load(M.v, f, s); if (play) run();
+    const n = M.nextV, old = M.v, cut = s > 0 || !play; M.f = f; M.shown = false; M.first = false; M.nextV = null; strip0(); fetchData(); if (cut) cover(s);
+    if (n && n.film === f) { M.v = n; old.pause(); M.want = s; M.since = M.heard = performance.now(); if (cut) n.currentTime = M.want = Math.max(s, .05); if (play) n.play().catch(() => { if (!M || M.v !== n || M.closing) return; M.v = old; load(old, f, s); run(); }); return; } // a phone may refuse sound from a player that was never tapped: then use the one that was
+    if (n) empty(n); load(old, f, s); if (play) run();
   }
   function fail() { const never = !M.ever; ok = false; again = 0; close(); toast(never ? 'The film could not be played. You are back at the same painting.' : 'The film stopped loading. Your place is kept.'); probe(); }
+  async function alive() { // a player says nothing while the head of a film trickles in, so ask the server itself: if it answers, the line is slow, not broken
+    if (M.asking) return; const m = M, c = new AbortController(), t = setTimeout(() => c.abort(), 20000); m.asking = true; let yes = false;
+    try { await fetch(films[m.f].url, { method: 'HEAD', mode: 'no-cors', cache: 'no-store', signal: c.signal }); yes = true; } catch { } clearTimeout(t); m.asking = false; if (M !== m || m.closing || !m.since || m.hold) return; if (yes) m.heard = performance.now(); else fail();
+  }
   async function fetchData() { const f = M.f; for (const [id] of films[f].units) { if (!M || M.f !== f) return; try { await data(unit(id)); } catch { } } if (M && M.f === f) M.strip = 0; }
 
   /* ---------- in and out ---------- */
   function open(u = pos.u, t = pos.t) {
-    if (M || !films || !u || !spot.has(u.id)) return false; const [f, j] = spot.get(u.id), a = films[f].units[j], s = a[1] + clamp(t || 0, 0, a[2] - .05), o = room();
+    if (M || !can(u)) return false; const [f, j] = spot.get(u.id), a = films[f].units[j], s = a[1] + clamp(t || 0, 0, a[2] - .05), o = room();
     const walked = mode === 'walk' && !scene && pos.u === u; if (scene) leaveScene(); stop(); closeSheet(true); settle();
-    M = { f, u, v: o.vids[0], want: s, shown: false, first: true, tries: 0, seat: walked, keep: walked, stop: stopAt, turned: innerWidth > innerHeight, k: -1, heard: performance.now() }; mode = 'movie'; side = M.turned;
+    M = { f, u, v: o.vids[0], want: s, shown: false, first: true, tries: 0, seat: walked, keep: walked, stop: stopAt, turned: innerWidth > innerHeight, k: -1, born: performance.now(), heard: performance.now() }; mode = 'movie'; side = M.turned;
     btn.hidden = true; pos.u = u; pos.t = t; load(M.v, f, s); run(); // inside the tap, so the sound is allowed
     o.vids.forEach(v => v.classList.toggle('cur', v === M.v)); o.root.classList.remove('on', 'out'); o.root.hidden = false; o.f.getAnimations().concat(o.bg.getAnimations(), o.root.getAnimations()).forEach(x => x.cancel()); fitRoom(); cover(s); o.f.style.transform = hung(); o.bg.style.opacity = 0; strip0(); look(); const m = M;
-    data(u).catch(() => { }); let fs; if (document.fullscreenEnabled && !document.fullscreenElement) fs = document.documentElement.requestFullscreen({ navigationUI: 'hide' }).then(() => { m.fs = true; if (M !== m) document.exitFullscreen().catch(() => { }); }); else m.fs = !!document.fullscreenElement;
-    settled(fs).then(() => { if (M !== m || m.closing) return; fitRoom(); const from = hung(); o.bg.style.opacity = 1; glide(o.f, { transform: [from, M.g.base] }, 720).finished.then(x => { x.cancel(); if (M === m && !m.closing) { document.body.classList.add('mv'); o.root.focus({ preventScroll: true }); fetchData(); } }, () => { }); glide(o.bg, { opacity: [0, 1] }, 460).finished.then(x => x.cancel(), () => { }); });
+    data(u).catch(() => { }); let fs; if (document.fullscreenEnabled && !document.fullscreenElement) fs = document.documentElement.requestFullscreen({ navigationUI: 'hide' }).then(() => { m.fs = true; if (M !== m || m.closing) document.exitFullscreen().catch(() => { }); }); else m.fs = !!document.fullscreenElement;
+    settled(fs).then(() => { if (M !== m || m.closing) return; fitRoom(); const from = hung(); o.bg.style.opacity = 1; glide(o.f, { transform: [from, M.g.base] }, 720).finished.then(x => { x.cancel(); if (M === m && !m.closing) { document.body.classList.add('mv'); o.root.focus({ preventScroll: true }); fetchData(); hint(); } }, () => { }); glide(o.bg, { opacity: [0, 1] }, 460).finished.then(x => x.cancel(), () => { }); });
     requestAnimationFrame(tick); return true;
   }
   function close() {
@@ -109,17 +116,25 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
   }
   function still() { const f = pos.u && focus && frameFor(focus.u, focus.k); if (!f) return; fly = vel = null; Object.assign(cam, f); focus.f = 1; prev = null; document.documentElement.style.setProperty('--wt', Math.round(f.bottom - 26) + 'px'); dirty = true; } // the canvas waits behind the film with the painting already in its place
 
+  function hint() { if (!M.g.rot || store.get('turned', 0)) return; store.set('turned', 1); R.turn.hidden = false; setTimeout(() => R.turn.hidden = true, 3200); } // once on this device, along the film, so that it reads after the turn
+  function finale() { // the end of a row: the film dissolves and the camera draws back until the whole Bible is in sight
+    const m = M, o = R, { u, t } = locate(M.f, now_()), k = picAt(u, t); m.closing = true; m.v.pause(); if (m.nextV) empty(m.nextV); document.body.classList.remove('mv'); o.root.classList.remove('on'); o.root.classList.add('out'); o.load.hidden = true;
+    pos.u = u; pos.t = t; here = { i: u.i, k, t }; store.set('here', here); focus = { u, k, f: 1, drift: 1 }; stopAt = null; still();
+    settled(m.fs && document.fullscreenElement ? document.exitFullscreen() : null).then(() => { still(); glow(null); if (arcs) arcs.off = true; leave(); overview(7000); return glide(o.root, { opacity: [1, 0] }, 2400).finished; }).catch(() => { }).then(() => { o.root.hidden = true; for (const n of [o.root, o.bg, o.f]) n.getAnimations().forEach(x => x.cancel()); o.vids.forEach(empty); M = null; side = innerWidth > innerHeight; offer(); document.activeElement && document.activeElement.blur(); });
+  }
+
   /* ---------- while it plays ---------- */
   function tick(now) {
     if (!M || M.closing) return; requestAnimationFrame(tick); const v = M.v, s = M.drag ?? now_(), { u, t, in: inside } = locate(M.f, s); drawCover();
     if (M.shown) M.ever = true; else if (M.soft && M.cov == null) cover(M.want);
     if (u !== M.u || !M.titled) { M.u = u; M.titled = true; R.title.textContent = u.title; } pos.u = u; pos.t = t;
-    const k = u.d ? picAt(u, t) : -1; if (k >= 0 && M.shown && M.drag == null && M.k !== u.g + k) { M.k = u.g + k; here = { i: u.i, k, t }; store.set('here', here); if (M.stop && (u.i > M.stop.i || (u.i === M.stop.i && t >= M.stop.t))) { M.stop = null; close(); toast('That is your time. Your place is kept.'); return; } }
+    const k = u.d ? picAt(u, t) : -1; if (k >= 0 && M.shown && M.drag == null && M.k !== u.g + k) { M.k = u.g + k; here = { i: u.i, k, t }; store.set('here', here); }
+    if (M.shown && M.drag == null && M.stop && (u.i > M.stop.i || (u.i === M.stop.i && t >= M.stop.t))) { M.stop = null; close(); toast('That is your time. Your place is kept.'); return; }
     if (k >= 0 && !M.shown) for (const q of u.d.shots.slice(shotAt(u, t) + 1, shotAt(u, t) + 3)) hiOf(u, q[2]);
     const T = M.hold && !M.tap && inside && k >= 0 && M.drag == null ? u.g + k : -1; if (T !== M.tagged) { M.tagged = T; R.tag.textContent = ''; if (T >= 0) { const q = TAG[u.d.tiles[k][1]]; R.tag.append(el('b', '', q[0]), el('p', '', q[1])); } }
-    const wait = M.since && !M.hold && now - M.since > SLOW; R.load.hidden = !wait; if (M.since && !M.hold && now - Math.max(M.heard, M.since) > DEAD) return fail(); if (M.since && v.readyState > 2 && !v.seeking && M.shown && !v.paused) M.since = 0;
+    const wait = M.since && !M.hold && now - M.since > SLOW; R.load.hidden = !wait; if (wait) { const w = now - M.since > 10000 ? 'The connection is slow. The film is still loading.' : 'Loading the film'; if (R.load.textContent !== w) R.load.textContent = w; if (now - Math.max(M.heard, M.since) > DEAD) alive(); } if (M.since && v.readyState > 2 && !v.seeking && M.shown && !v.paused) M.since = 0;
     if (R.root.classList.contains('on')) { layStrip(); const x = s / films[M.f].s; R.mark.style.left = x * 100 + '%'; if (Math.floor(s) !== M.sec) { M.sec = Math.floor(s); const r = refAt(u, t); R.bar.setAttribute('aria-valuemax', Math.round(films[M.f].s)); R.bar.setAttribute('aria-valuenow', M.sec); R.bar.setAttribute('aria-valuetext', `${u.title}, ${r}`); } if (M.drag != null) { R.ref.textContent = refAt(u, t); const w = R.ref.offsetWidth / 2, full = R.bar.offsetWidth; R.ref.style.left = clamp(x * full, w, full - w) + 'px'; } }
-    if (M.shown && !M.nextV && films[M.f + 1] && films[M.f].s - s < 45 && v.film === M.f) { const n = M.nextV = R.vids.find(q => q !== v); n.film = M.f + 1; n.src = films[M.f + 1].url; }
+    if (M.shown && !M.nextV && after(M.f, 1) > 0 && films[M.f].s - s < 45 && v.film === M.f) { const n = M.nextV = R.vids.find(q => q !== v); n.film = M.f + 1; n.src = films[M.f + 1].url; }
   }
   const refAt = (u, t) => { if (!u.d) return u.ref; const B = u.d.beats; let b = 0; while (b + 1 < B.length && end(B[b]) + .35 < t) b++; return B[b][0]; };
   const toggle = () => { if (M.hold) run(); else { M.hold = true; M.v.pause(); } look(); };
@@ -128,8 +143,8 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
   function sleep() { clearTimeout(wake.t); R.root.classList.remove('on'); }
   function step_(d) {
     const s = now_(), { u, t } = locate(M.f, s), a = s - t; if (!u.d) return go(M.f, s + d * 8); const S = u.d.shots, i = shotAt(u, t) + d; M.soft = true;
-    const L = films[M.f].units, j = spot.get(u.id)[1]; if (S[i]) return jumpTo(L[j][1] + S[i][0] + .05); if (L[j + d]) return jumpTo(d > 0 ? L[j + 1][1] + .05 : L[j][1] - 1.5);
-    const F = films[M.f + d]; if (F) go(M.f + d, d > 0 ? 0 : F.units[F.units.length - 1][1] + F.units[F.units.length - 1][2] - 2);
+    const L = films[M.f].units, j = spot.get(u.id)[1]; if (S[i]) return jumpTo(Math.max(begin(M.f), L[j][1] + S[i][0] + .05)); if (L[j + d]) return jumpTo(d > 0 ? L[j + 1][1] + .05 : L[j][1] - 1.5);
+    const n = after(M.f, d); if (n < 0) return d > 0 ? finale() : jumpTo(begin(M.f)); const q = films[n].units[films[n].units.length - 1]; go(n, d > 0 ? begin(n) : q[1] + q[2] - 2);
   }
   const jumpTo = s => { go(M.f, s); cover(M.want); };
 
@@ -148,13 +163,13 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
     const drag = e => { const b = o.bar.getBoundingClientRect(), q = M.g.rot ? (e.clientY - b.top) / b.height : (e.clientX - b.left) / b.width; M.drag = clamp(q, 0, .9995) * films[M.f].s; const { u, t } = locate(M.f, M.drag), k = u.g + picAt(u, t); if (k !== M.dk) { M.dk = k; cover(M.drag); } };
     let onButton = false; o.root.addEventListener('click', e => { if (e.detail && !onButton) e.stopPropagation(); }, true); // the tap that wakes the controls must not also press one
     o.root.addEventListener('pointerdown', e => {
-      onButton = !!e.target.closest('button'); if (!M || M.closing || e.target.closest('button')) return; o.root.setPointerCapture(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) { const [a, b] = [...P.values()]; g = { pinch: Math.hypot(a[0] - b[0], a[1] - b[1]) }; return; }
-      if (e.target.closest('.mv-s')) { M.dk = -1; M.v.pause(); o.root.classList.add('drag'); wake(); g = { bar: true }; drag(e); return; } g = { x: e.clientX, y: e.clientY, t: performance.now(), d: 0, touch: e.pointerType !== 'mouse' };
+      onButton = !!e.target.closest('button'); if (!M || M.closing || (onButton && e.pointerType === 'mouse')) return; if (!onButton) o.root.setPointerCapture(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) { const [a, b] = [...P.values()]; g = { pinch: Math.hypot(a[0] - b[0], a[1] - b[1]) }; return; }
+      if (e.target.closest('.mv-s')) { M.dk = -1; M.v.pause(); o.root.classList.add('drag'); wake(); g = { bar: true }; drag(e); return; } g = { x: e.clientX, y: e.clientY, t: performance.now(), d: 0, touch: e.pointerType !== 'mouse', button: onButton };
     });
     o.root.addEventListener('pointermove', e => {
       if (!M || M.closing) return; if (e.pointerType === 'mouse' && (e.movementX || e.movementY)) wake(); if (!g || !P.has(e.pointerId)) return; P.set(e.pointerId, [e.clientX, e.clientY]);
       if (g.pinch) { if (P.size > 1) { const [a, b] = [...P.values()]; if (Math.hypot(a[0] - b[0], a[1] - b[1]) / g.pinch < .8) { g = null; close(); } } return; } if (g.bar) return drag(e);
-      const dx = e.clientX - g.x, dy = e.clientY - g.y; if (Math.hypot(dx, dy) > 10) g.moved = true; if (!g.touch || !g.moved) return; const a = film(g.x, g.y), b = film(e.clientX, e.clientY), fd = b[1] - a[1]; // down for the phone, or down for the film that lies along it
+      const dx = e.clientX - g.x, dy = e.clientY - g.y; if (Math.hypot(dx, dy) > 10) { g.moved = true; onButton = false; } if (!g.touch || !g.moved) return; const a = film(g.x, g.y), b = film(e.clientX, e.clientY), fd = b[1] - a[1]; // down for the phone, or down for the film that lies along it
       const way = Math.max(0, dy, fd); g.d = way; const [mx, my] = fd > dy ? [-way, 0] : [0, way]; o.f.style.transform = `translate(${mx}px,${my}px) ${M.g.base} scale(${1 - Math.min(.3, way / 1400)})`; o.bg.style.opacity = 1 - Math.min(.7, way / 420);
       if (way > 12) document.body.classList.remove('mv');
     });
@@ -162,13 +177,15 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
       if (!P.delete(e.pointerId) || !g || !M || M.closing) return; const q = g; if (P.size) return; g = null; if (q.pinch) return;
       if (q.bar) { o.root.classList.remove('drag'); const s = M.drag; M.drag = null; go(M.f, s); wake(); return; }
       if (q.touch && q.moved) { if (e.type === 'pointerup' && (q.d > 90 || q.d / (performance.now() - q.t) > .55 && q.d > 36)) return close(); const from = o.f.style.transform; o.f.style.transform = M.g.base; o.bg.style.opacity = 1; const m = M; glide(o.f, { transform: [from, M.g.base] }, 240).finished.then(x => { x.cancel(); if (M === m && !m.closing) document.body.classList.add('mv'); }, () => { }); return; }
-      if (e.type !== 'pointerup' || q.moved) return; if (!q.touch) { toggle(); wake(); } else o.root.classList.contains('on') && !M.tap ? sleep() : M.tap ? (run(), look(), sleep()) : wake();
+      if (e.type !== 'pointerup' || q.moved || q.button) return; if (!q.touch) { if (performance.now() - M.born < 700) return; // the second half of a double click on Watch
+        toggle(); wake(); } else o.root.classList.contains('on') && !M.tap ? sleep() : M.tap ? (run(), look(), sleep()) : wake();
     };
     o.root.addEventListener('pointerup', up); o.root.addEventListener('pointercancel', up); o.root.addEventListener('contextmenu', e => e.preventDefault()); o.root.addEventListener('focusin', e => { if (e.target !== o.root && e.target.matches(':focus-visible')) wake(); });
   }
   addEventListener('keydown', e => {
     if (!M) return; e.stopImmediatePropagation(); if (M.closing || e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key;
-    if (k === 'Escape') { e.preventDefault(); close(); } else if (k === ' ' && e.target.tagName !== 'BUTTON') { e.preventDefault(); toggle(); wake(); } else if (k === 'ArrowRight' || k === 'ArrowLeft') { e.preventDefault(); M.soft = false; go(M.f, now_() + (k === 'ArrowRight' ? 10 : -10)); wake(); } else if (k === 'Tab') wake();
+    if (k === 'Escape') { e.preventDefault(); close(); } else if (k === ' ' && e.target.tagName !== 'BUTTON') { e.preventDefault(); if (!e.repeat) toggle(); wake(); } else if (k === 'ArrowRight' || k === 'ArrowLeft') { e.preventDefault(); M.soft = false; go(M.f, now_() + (k === 'ArrowRight' ? 10 : -10)); wake(); }
+    else if (k === 'ArrowUp' || k === 'ArrowDown' || k === 'PageUp' || k === 'PageDown' || k === 'Home' || k === 'End') { e.preventDefault(); const L = films[M.f].units, z = L[L.length - 1], to = k === 'Home' ? begin(M.f) : k === 'End' ? z[1] + z[2] - 3 : now_() + { ArrowUp: 10, ArrowDown: -10, PageUp: 60, PageDown: -60 }[k]; go(M.f, to); cover(M.want); wake(); } else if (k === 'Tab') wake();
   }, true);
   document.addEventListener('fullscreenchange', () => { if (M && M.fs && !document.fullscreenElement) close(); });
   document.addEventListener('visibilitychange', () => { if (document.hidden && M && !M.closing && !M.hold) toggle(); });
