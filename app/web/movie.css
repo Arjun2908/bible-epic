@@ -2,9 +2,10 @@
 .mw{position:fixed;z-index:12;transform:translate(calc(-100% - 10px),calc(-100% - 10px));min-height:44px;padding:0 14px 0 11px;display:flex;align-items:center;gap:7px;border-radius:5px;background:#1a211de0;font-size:16px;font-weight:700}
 .mw svg{width:20px;height:20px}
 body:not(.w) .mw{display:none}
-body.mv{background:#000}
+html:has(body.mv),body.mv{background:#000}
 body.mv>:not(#mv):not(script){visibility:hidden}
-#mv{position:fixed;inset:0;z-index:40;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:none}
+#mv{--a:env(safe-area-inset-left,0px);--b:env(safe-area-inset-right,0px);--d:env(safe-area-inset-bottom,0px);overscroll-behavior:none;position:fixed;inset:0;z-index:40;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:none}
+#mv.rot{--a:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px);--d:env(safe-area-inset-left,0px)}
 #mv:focus-visible{outline:none}
 #mv.on{cursor:default}
 .mv-bg{position:absolute;inset:0;background:#000}
@@ -15,10 +16,9 @@ body.mv>:not(#mv):not(script){visibility:hidden}
 .mv-f video{transition:transform .35s}
 .mv-f canvas{transition:opacity .12s,transform .35s}
 .mv-f canvas.off{opacity:0;transition:opacity .5s,transform .35s}
-#mv.on.short .mv-f>*{transform:translateY(-46px)}
+#mv.on.short .mv-f>*{transform:translateY(calc(-46px - var(--d)))}
 #mv.on.short .mv-s{bottom:calc(var(--d) + 6px)}
-.mv-o{--a:env(safe-area-inset-left,0px);--b:env(safe-area-inset-right,0px);--d:env(safe-area-inset-bottom,0px);position:absolute;left:50%;top:50%;pointer-events:none;font-size:16px;text-shadow:0 1px 10px #000c}
-.mv-o.rot{--a:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px);--d:env(safe-area-inset-left,0px)}
+.mv-o{position:absolute;left:50%;top:50%;pointer-events:none;font-size:16px;text-shadow:0 1px 10px #000c}
 .mv-c{opacity:0;transition:opacity .35s}
 #mv.on .mv-c{opacity:1;pointer-events:auto}
 #mv.out .mv-o{display:none}
@@ -29,11 +29,15 @@ body.mv>:not(#mv):not(script){visibility:hidden}
 .mv-g{position:absolute;left:calc(var(--a) + 20px);top:52px;max-width:min(460px,68%);padding:7px 14px 9px;border-radius:5px;background:#1a211dcc;text-shadow:none}
 .mv-g b{display:block;font:400 24px/1.25 var(--sf)}
 .mv-g p{font-size:16px;line-height:1.35}
+.short .mv-g{top:48px;padding:6px 14px 8px}
+.short .mv-g b{display:inline;font-size:19px;margin-right:8px}
+.short .mv-g p{display:inline}
 .mv-g:empty{display:none}
 .mv-l{position:absolute;left:50%;top:26%;transform:translateX(-50%);padding:8px 14px;border-radius:5px;background:#1a211de0;text-shadow:none;white-space:nowrap}
 #mv button{touch-action:none}
 .mv-n{top:50%;transform:translate(-50%,-50%);animation:mvn 3.2s both}
 @keyframes mvn{0%,100%{opacity:0}14%,86%{opacity:1}}
+.mv-q{top:14%;font-size:18px;font-weight:700;padding:9px 18px}
 .mv-m{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:26px}
 .mv-m .i{width:56px;height:56px;border-radius:50%;background:#0006}
 .mv-m .go{width:68px;height:68px}
