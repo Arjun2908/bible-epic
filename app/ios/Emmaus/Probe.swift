@@ -87,14 +87,15 @@ struct FilmProbe: View {
 
 struct NarrationProbe: View {
     @State private var voice = Narrator()
-    let quiet = UserDefaults.standard.bool(forKey: "control") // the control: a category that iOS must silence
+    /// playback: as the real app. ambient: a category that a phone silences when locked. none: no sound, so iOS may put the app to sleep.
+    let kind = UserDefaults.standard.string(forKey: "voice") ?? "playback"
 
     var body: some View {
         Text("Narration probe").foregroundStyle(.white).frame(maxWidth: .infinity, maxHeight: .infinity).task {
             var q = URLRequest(url: Probe.host.appending(path: "a/36.webp")); q.setValue("bytes=100-249456", forHTTPHeaderField: "Range")
-            do { try voice.play(try await URLSession.shared.data(for: q).0, title: "Revelation 15", category: quiet ? .ambient : .playback) } catch { return Probe.log("narration", ["error": Probe.describe(error)]) }
+            if kind != "none" { do { try voice.play(try await URLSession.shared.data(for: q).0, title: "Revelation 15", category: kind == "ambient" ? .ambient : .playback) } catch { return Probe.log("narration", ["error": Probe.describe(error)]) } }
             while true {
-                Probe.log("narration", ["control": quiet, "t": voice.player?.currentTime ?? -1, "playing": voice.player?.isPlaying ?? false, "state": ["active", "inactive", "background"][UIApplication.shared.applicationState.rawValue], "unlocked": UIApplication.shared.isProtectedDataAvailable])
+                Probe.log("narration", ["voice": kind, "t": voice.player?.currentTime ?? -1, "playing": voice.player?.isPlaying ?? false, "state": ["active", "inactive", "background"][UIApplication.shared.applicationState.rawValue], "unlocked": UIApplication.shared.isProtectedDataAvailable])
                 try? await Task.sleep(for: .seconds(1))
             }
         }

@@ -16,6 +16,6 @@ import MediaPlayer
         let c = MPRemoteCommandCenter.shared()
         c.playCommand.addTarget { _ in p.play() ? .success : .commandFailed }
         c.pauseCommand.addTarget { _ in p.pause(); return .success }
-        MPNowPlayingInfoCenter.default().nowPlayingInfo = [MPMediaItemPropertyTitle: title, MPMediaItemPropertyPlaybackDuration: p.duration, MPNowPlayingInfoPropertyPlaybackRate: 1]
+        MPNowPlayingInfoCenter.default().nowPlayingInfo = [MPMediaItemPropertyTitle: title, MPMediaItemPropertyPlaybackDuration: p.duration, MPNowPlayingInfoPropertyElapsedPlaybackTime: 0, MPNowPlayingInfoPropertyPlaybackRate: 1]
     }
 }

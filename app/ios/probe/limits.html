@@ -6,6 +6,6 @@ const paint = (w, h) => { const c = document.createElement('canvas'); c.width = 
   for (const [w, h] of [[4096, 4096], [4097, 4096], [8192, 4096], [8192, 8192], [8193, 8192], [16384, 4096], [16384, 8192]]) { let ok = false; try { const c = paint(w, h); ok = !!c; if (c) c.width = c.height = 0; } catch (e) { ok = String(e); } await send('limit-one', { w, h, ok }); }
   const keep = []; let why = 'stopped by the test at 1600 MB';
   while (keep.length < 100) { let c = null; try { c = paint(2048, 2048); } catch (e) { why = String(e); } if (!c) { if (why[0] === 's') why = 'the next canvas stayed empty'; break; } keep.push(c); if (keep.length % 10 === 0) await send('limit-many', { mb: Math.round(keep.length * 16.78) }); await new Promise(r => setTimeout(r, 30)); }
-  await send('limit-total', { canvases: keep.length, mb: Math.round(keep.length * 16.78), why }); send('limits-done');
+  await send('limit-total', { canvases: keep.length, mb: Math.round(keep.length * 16.78), why }); window.keep = keep; send('limits-done');
 })();
 </script>

@@ -6,24 +6,25 @@ const v = document.getElementById('v'), o = document.getElementById('o'), set = 
 const send = (ev, more) => fetch('/log', { method: 'POST', body: JSON.stringify({ ev, ...more }) }), say = t => { o.textContent = (t + '\n' + o.textContent).slice(0, 2500); };
 const until = (f, ms) => new Promise(async r => { const t = performance.now(); while (performance.now() - t < ms) { if (f()) return r(true); await wait(20); } r(false); });
 const err = () => v.error && `MediaError ${v.error.code} ${v.error.message}`;
-async function measure(what, url, at = 900, run = 4) {
-  const r = { what }, t0 = performance.now(), ms = t => Math.round(performance.now() - t); v.src = url; v.load(); const f0 = () => v.getVideoPlaybackQuality ? v.getVideoPlaybackQuality().totalVideoFrames : null;
-  await until(() => v.readyState >= 1 || v.error, 20000); r.meta_ms = ms(t0); r.duration = v.duration; r.size = v.videoWidth + 'x' + v.videoHeight;
+/* hint '': plain src. Otherwise a <source> element that says what the file is. */
+async function measure(what, url, at = 900, run = 4, hint = '') {
+  const r = { what }, t0 = performance.now(), ms = t => Math.round(performance.now() - t); if (hint) { v.removeAttribute('src'); const s = document.createElement('source'); s.src = url; s.type = hint; v.replaceChildren(s); s.onerror = () => r.source = 'refused'; } else { v.replaceChildren(); v.src = url; } v.load(); const f0 = () => v.getVideoPlaybackQuality ? v.getVideoPlaybackQuality().totalVideoFrames : null;
+  await until(() => v.readyState >= 1 || v.error || r.source, 20000); r.meta_ms = ms(t0); r.duration = v.duration; r.size = v.videoWidth + 'x' + v.videoHeight;
   if (v.readyState >= 1) {
     let s = false; v.onseeked = () => s = true; const t1 = performance.now(); v.currentTime = at; r.seeked = await until(() => s || v.error, 20000); r.seek_ms = ms(t1); const n = f0(), t2 = performance.now();
     try { await Promise.race([v.play(), wait(20000)]); } catch (e) { r.play = String(e); }
     await until(() => v.currentTime >= at + run || v.error, 20000); r.play_ms = ms(t2); r.played_s = +(v.currentTime - at).toFixed(2); r.frames = f0() - n; r.muted = v.muted; if (run > 3) { await send('shot', { name: 'safari-' + what }); }
   }
-  r.error = err(); r.ok = !r.error && r.played_s >= run; v.pause(); say(`${r.ok ? 'OK ' : 'NO '} ${what}: open ${r.meta_ms} ms, seek ${r.seek_ms} ms, ${r.error || ''}`); await send('film', r);
+  r.error = err() || r.source; r.ok = !r.error && r.played_s >= run; v.pause(); say(`${r.ok ? 'OK ' : 'NO '} ${what}: open ${r.meta_ms} ms, seek ${r.seek_ms} ms, ${r.error || ''}`); await send('film', r);
 }
 async function go() {
   const films = await (await fetch('/films.json')).json(), pick = ['story-01-in-the-beginning', 'story-31-the-cross-and-the-empty-tomb', 'companion-11-letters'];
   await send('env', { agent: navigator.userAgent, says: Object.fromEntries(['video/mp4', 'application/octet-stream', 'video/mp4; codecs="avc1.640028,mp4a.40.2"'].map(t => [t, v.canPlayType(t)])) });
-  if (set === 'all') for (const f of films) await measure('all: ' + f.id, f.url, Math.min(900, f.s - 60), 1);
+  if (set === 'all') for (const f of films) await measure('all: ' + f.id, f.url, Math.min(900, f.s - 60), 1, 'video/mp4');
   else {
-    for (const f of films.filter(f => pick.includes(f.id))) await measure('github ' + f.id, f.url);
-    for (const p of ['mp4/film.mp4', 'octet/film.mp4', 'octet/film', 'redirect/film.mp4', 'redirect/film']) await measure('local ' + p, '/media/' + p);
-    v.src = '/media/lapsing/film.mp4'; try { await v.play(); } catch { } await wait(3000); v.pause(); await wait(25000); v.currentTime = 900; const t = performance.now(); v.play().catch(() => { }); const ok = await until(() => v.currentTime >= 904 || v.error, 25000); await send('film', { what: 'link lapses while paused', ok: ok && !v.error, at: v.currentTime, ms: Math.round(performance.now() - t), error: err() }); say('lapsed link: ' + (v.error ? err() : v.currentTime));
+    for (const f of films.filter(f => pick.includes(f.id))) { await measure('github, plain src: ' + f.id, f.url); await measure('github, source type: ' + f.id, f.url, 900, 4, 'video/mp4'); }
+    for (const p of ['mp4/film.mp4', 'octet/film.mp4', 'octet/film', 'redirect/film.mp4', 'redirect/film']) { await measure('local ' + p, '/media/' + p); if (p[0] !== 'm') await measure('local, source type: ' + p, '/media/' + p, 900, 4, 'video/mp4'); }
+    { const s = document.createElement('source'); s.src = '/media/lapsing/film.mp4'; s.type = 'video/mp4'; v.removeAttribute('src'); v.replaceChildren(s); v.load(); } try { await v.play(); } catch { } await wait(3000); v.pause(); await wait(25000); v.currentTime = 900; const t = performance.now(); v.play().catch(() => { }); const ok = await until(() => v.currentTime >= 904 || v.error, 25000); await send('film', { what: 'link lapses while paused', ok: ok && !v.error, at: v.currentTime, ms: Math.round(performance.now() - t), error: err() }); say('lapsed link: ' + (v.error ? err() : v.currentTime));
   }
   say('ALL DONE'); send(`safari-${set}-done`);
 }

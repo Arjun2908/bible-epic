@@ -15,7 +15,7 @@ cd "$IOS" && xcodegen --quiet || exit 1
 X=(-project Emmaus.xcodeproj -scheme Emmaus -destination "id=$UDID" -derivedDataPath /tmp/dd -parallel-testing-enabled NO)
 xcodebuild build-for-testing "${X[@]}" -quiet 2>&1 | tail -40; [ "${PIPESTATUS[0]}" = 0 ] || exit 1
 BAD=0
-for t in ${TESTS:-testNarrationLocked testCanvasInApp testCanvasLimits testSafariTurn testCanvasInSafari testNativeFilms testSafariFilms}; do
+for t in ${TESTS:-testLocked testCanvasInApp testCanvasLimits testSafariTurn testCanvasInSafari testNativeFilms testSafariFilms}; do
   xcodebuild test-without-building "${X[@]}" -only-testing "Probes/Probes/$t" > "$OUT/$t.txt" 2>&1 && echo "ok  $t" || { echo "BAD $t"; grep -E 'error:|failed' "$OUT/$t.txt" | head -5; BAD=1; }
 done | tee "$OUT/tests.txt"
 xcrun simctl spawn "$UDID" log show --last 40m --style compact --predicate 'process CONTAINS "WebContent" AND (eventMessage CONTAINS[c] "canvas" OR eventMessage CONTAINS[c] "jetsam" OR eventMessage CONTAINS[c] "memory")' 2>/dev/null | head -200 > "$OUT/webcontent-log.txt"

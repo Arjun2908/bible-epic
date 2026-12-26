@@ -30,33 +30,35 @@ final class Probes: XCTestCase {
         XCTAssert(seen("safari-all-done", within: 420)); shot("safari-film-all-done")
     }
 
-    // 5. Turning the phone, and filling the screen, in Safari
+    // 5. Turning the phone, and filling the screen, in Safari. Once with a video touched by the earlier tap, once with only the narration.
     func testSafariTurn() {
-        browse("/probe/turn.html"); tap(safari); sleep(9); shot("turn-upright")
-        XCUIDevice.shared.orientation = .landscapeLeft; sleep(10); shot("turn-sideways")
-        tap(safari); sleep(4); shot("turn-page-full"); tap(safari); sleep(4); shot("turn-video-full")
-        XCUIDevice.shared.orientation = .portrait; sleep(3); shot("turn-back")
+        for q in ["?quiet", ""] {
+            browse("/probe/turn.html" + q); tap(safari); sleep(9); shot("turn-upright" + q)
+            XCUIDevice.shared.orientation = .landscapeLeft; sleep(12); shot("turn-sideways" + q)
+            if q == "" { tap(safari); sleep(4); shot("turn-page-full"); tap(safari); sleep(4); shot("turn-video-full") }
+            XCUIDevice.shared.orientation = .portrait; sleep(3)
+        }
+        shot("turn-back")
     }
 
     // 3 and 5. The canvas, in the app and then in Safari
     func testCanvasInApp() { app.launchArguments = ["-log", "YES"]; app.launch(); sleep(7); canvas(app, "app") }
-    func testCanvasInSafari() { browse("/"); canvas(safari, "safari") }
+    func testCanvasInSafari() {
+        browse("/"); tap(safari); sleep(5); safari.webViews.firstMatch.pinch(withScale: 4, velocity: 3); sleep(3); shot("safari-pinch-as-is")
+        browse("/?fix"); canvas(safari, "safari")
+    }
 
     func canvas(_ a: XCUIApplication, _ n: String) {
         let page = a.webViews.firstMatch; note("canvas " + n)
         shot(n + "-canvas-intro"); tap(a); sleep(5); shot(n + "-canvas-home"); mem(n + " home")
-        page.pinch(withScale: 4, velocity: 3); sleep(2); page.pinch(withScale: 4, velocity: 3); sleep(3); shot(n + "-canvas-pinched"); mem(n + " pinched")
-        js("{ const u = X.parts[36].units[0], r = rect(u, 33); setHome(false); flyTo({ x: r.x + r.w / 2, y: r.y + r.h / 2, z: W / r.w / 3 }) }", 6); shot(n + "-canvas-part"); mem(n + " part 36")
-        page.pinch(withScale: 2.2, velocity: 2); sleep(3); shot(n + "-canvas-close"); tap(a); sleep(4); shot(n + "-canvas-walk")
-        if n == "app" || !page.buttons["Play"].waitForExistence(timeout: 3) { tap(a, 0.5, 0.25) } else { page.buttons["Play"].tap() }
-        sleep(12); shot(n + "-canvas-playing"); mem(n + " playing")
-        XCUIDevice.shared.orientation = .landscapeLeft; sleep(5); shot(n + "-canvas-sideways"); mem(n + " sideways")
-        XCUIDevice.shared.orientation = .portrait; sleep(4)
-        note("lock " + n); lockButton(); sleep(5); shot(n + "-canvas-locked"); sleep(40); note("unlock " + n); lockButton(); sleep(2); shot(n + "-lock-screen"); XCUIDevice.shared.press(.home); sleep(2); a.activate(); sleep(5); shot(n + "-canvas-back")
-        js("if (playing) stop(); probeFill(8)", 25); mem(n + " caches full, upright limits"); shot(n + "-canvas-full-caches")
-        js("probeFill(18)", 25); mem(n + " caches full, sideways limits")
-        sleep(5); note("canvas end " + n)
+        page.pinch(withScale: 4, velocity: 3); sleep(3); shot(n + "-canvas-pinched"); mem(n + " pinched")
+        js(Self.toRevelation, 6); shot(n + "-canvas-part"); tap(a); sleep(4); shot(n + "-canvas-walk")
+        tap(a, 0.5, 0.2); sleep(12); shot(n + "-canvas-playing"); mem(n + " playing")
+        XCUIDevice.shared.orientation = .landscapeLeft; sleep(5); shot(n + "-canvas-sideways"); XCUIDevice.shared.orientation = .portrait; sleep(3)
+        js("if (playing) stop(); 0", 3); mem(n + " before filling"); js("probeFill(8)", 20); mem(n + " caches full, upright limits"); shot(n + "-canvas-full-caches")
+        js("probeFill(18)", 20); mem(n + " caches full, sideways limits"); note("canvas end " + n)
     }
+    static let toRevelation = "{ const u = X.parts[36].units[0], r = rect(u, 33); setHome(false); flyTo({ x: r.x + r.w / 2, y: r.y + r.h / 2, z: W / r.w / 1.5 }) }"
 
     // 3. How much canvas the page may use at once
     func testCanvasLimits() {
@@ -70,13 +72,22 @@ final class Probes: XCTestCase {
         XCTAssert(seen("native-done", within: 600)); shot("native-films-done")
     }
 
-    // 4. Narration with the screen locked, and the same without the right to play in the background
-    func testNarrationLocked() {
-        for control in ["NO", "YES"] {
-            app.launchArguments = ["-log", "YES", "-probe", "narration", "-control", control]; app.launch(); sleep(8)
-            note("lock narration, control " + control); lockButton(); sleep(4); shot("narration-locked-control-" + control); sleep(56)
-            note("unlock narration, control " + control); lockButton(); sleep(2); shot("narration-lock-screen-control-" + control)
-            XCUIDevice.shared.press(.home); sleep(2); app.activate(); sleep(4); app.terminate()
+    // 4. The screen locked for a minute. Started with simctl, because an app that a test has started may be kept awake by the test.
+    func testLocked() {
+        let id = "app.emmaus.Emmaus", front = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        func simctl(_ a: [String]) { ask("/simctl", String(decoding: try! JSONEncoder().encode(a), as: UTF8.self)) }
+        func lock(_ n: String) {
+            note("lock " + n); lockButton(); sleep(4); shot("locked-" + n); sleep(56); note("wake " + n); lockButton(); sleep(5); shot("lock-screen-" + n)
+            XCUIDevice.shared.press(.home); sleep(4); note("unlocked " + n)
+        }
+        app.launch(); app.terminate() // puts the app on the simulator
+        for voice in ["none", "ambient", "playback"] {
+            simctl(["launch", id, "-log", "YES", "-probe", "narration", "-voice", voice]); sleep(8); lock("native-" + voice); simctl(["terminate", id])
+        }
+        for n in ["app", "safari"] {
+            if n == "app" { simctl(["launch", id, "-log", "YES"]) } else { simctl(["terminate", "com.apple.mobilesafari"]); simctl(["openurl", host + "/?fix"]) }
+            sleep(9); tap(front); sleep(5); js(Self.toRevelation, 6); tap(front); sleep(4); tap(front, 0.5, 0.2); sleep(8); lock("canvas-" + n)
+            simctl(["terminate", n == "app" ? id : "com.apple.mobilesafari"])
         }
     }
 }
