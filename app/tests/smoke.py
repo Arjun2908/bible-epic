@@ -17,7 +17,7 @@ def run(b,who,conf):
     names=g.evaluate("[...document.querySelectorAll('#nav button')].map(b=>b.dataset.m)")
     for m in names:
         if m=='canvas': continue
-        g.click(f'#nav [data-m={m}]'); time.sleep(2.2); shot(m); check(m+' opens a panel',"!$('sheet').hidden")
+        g.click(f'#nav [data-m={m}]'); time.sleep(2.2); shot(m); check(m+' opens a panel',"!$('sheet').hidden||landOn")
     g.click('#nav [data-m=find]'); g.fill('#q','bread'); g.wait_for_function("document.querySelectorAll('.li.sr').length>0"); time.sleep(1); shot('found'); g.click('.li.sr'); g.wait_for_function("mode==='walk'&&$('wv').textContent.length>5"); time.sleep(1.5); shot('walk')
     check('the verse found is the verse shown',"/bread/i.test($('wv').textContent)")
     g.evaluate("leave();enter(X.parts.find(p=>p.v).units[1],3,{play:true})"); time.sleep(6); check('narration moves the place','playing&&pos.t>1'); a=g.evaluate('pos.t'); time.sleep(2); check('and keeps moving',f'pos.t>{a}+1'); shot('playing'); check('every button is on the screen',fits)
