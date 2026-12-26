@@ -11,7 +11,7 @@ def check(what,ok,note=''):
     if not ok: bad.append(f'{what} {note}')
     print('ok ' if ok else 'BAD',what,note,flush=True)
 def look(png): # a small grey picture of the part above the captions
-    a=list(Image.open(io.BytesIO(png)).convert('L').resize((48,27)).crop((0,0,48,19)).getdata()); m=sum(a)/len(a); d=(sum((x-m)**2 for x in a)/len(a))**.5 or 1; return [(x-m)/d for x in a]
+    a=list(Image.open(io.BytesIO(png)).convert('L').resize((48,27)).crop((0,0,48,19)).tobytes()); m=sum(a)/len(a); d=(sum((x-m)**2 for x in a)/len(a))**.5 or 1; return [(x-m)/d for x in a]
 def page(b,who,csp=None):
     c=b.new_context(**SIZES[who]); g=c.new_page(); g.set_default_timeout(60000); g.on('pageerror',lambda e:bad.append(f'{who}: {e}'))
     if csp: g.route(URL,lambda r:(lambda x:r.fulfill(response=x,headers={**x.headers,'content-security-policy':csp}))(r.fetch()))
