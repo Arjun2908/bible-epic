@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emmaus</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:search" content="Emmaus: the whole Bible as one painting. An app prototype with 19,989 AI-made paintings, 30 hours of narration in the Berean Standard Bible, a zoomable canvas, people to walk with, Old and New Testament pairs, search, church viewing hours and passages still to be painted.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#232c27">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Every painting of the Bible story on one canvas. Drag to move, pinch or scroll to zoom, tap a painting to step in. The Find panel lists every book as text."></canvas>
+
+<div id="sc" hidden aria-hidden="true"><canvas id="sp"></canvas><video id="sv" muted playsinline preload="auto"></video><div id="sg"></div></div>
+<audio id="sa" preload="auto"></audio>
+
+<div id="load"><div><p id="lt">Unrolling the canvas</p><div class="bar"><i id="lb"></i></div></div></div>
+
+<div id="first" hidden><p>And God said, “Let there be light,” and there was light.</p><small>Genesis 1:3</small></div>
+
+<header id="top" hidden>
+  <button id="bk" class="t"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg><span id="bkt">Whole Bible</span></button>
+  <p id="wh"></p>
+</header>
+
+<section id="home" hidden>
+  <h1>The whole Bible, as one painting.</h1>
+  <p id="hs"></p>
+  <div class="row"><button id="hb" class="p">Begin at the beginning</button><button id="hc" class="q" hidden></button><button id="hi" class="q">Step inside a scene</button></div>
+</section>
+
+<section id="walk" hidden aria-label="Reading">
+  <div id="wt"><p id="wr"></p><div id="wv" tabindex="0"></div></div>
+  <div id="wl" hidden></div>
+  <div id="wm" hidden></div>
+  <div class="ctl">
+    <button id="wp" class="i" aria-label="Previous painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="wg" class="go" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="wgp" d="M8 5l11 7-11 7z"/></svg></button>
+    <button id="wn" class="i" aria-label="Next painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <span class="sp"></span>
+    <button id="wx" class="t">Lift the paint</button>
+    <button id="wc" class="t">Set a time</button>
+  </div>
+  <button id="wi" class="in" hidden></button>
+</section>
+
+<section id="sheet" hidden role="dialog" aria-labelledby="sh"><div class="hd"><h2 id="sh"></h2><button id="sx" class="t">Close</button></div><div id="sb"></div></section>
+
+<section id="pair" hidden role="dialog" aria-label="Old and New Testament side by side">
+  <button class="hf" id="pa"><canvas></canvas><span class="tx"><b></b><q></q></span></button>
+  <button class="hf" id="pb"><canvas></canvas><span class="tx"><b></b><q></q></span></button>
+  <div class="mid"><button id="pp" class="i" aria-label="Previous pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="pt"></h2><button id="pn" class="i" aria-label="Next pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  <button id="px" class="t">Close</button>
+</section>
+
+<claude-share id="shr" hidden></claude-share>
+
+<nav id="nav" hidden aria-label="Main">
+  <button data-m="canvas" aria-current="page">Canvas</button><button data-m="people">People</button><button data-m="echoes">Echoes</button><button data-m="find">Find</button><button data-m="together">Together</button>
+</nav>
+<p id="say" class="vh" aria-live="polite"></p>
+<p id="toast" hidden></p>
+<script src="app.js"></script>
+</body>
+</html>
