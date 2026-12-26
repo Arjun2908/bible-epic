@@ -18,7 +18,7 @@ function draw(now) {
     const [sx, sy] = S(u.x, u.y), sw = u.w * cam.z, sh = u.h * cam.z, px = sw / u.C * D, s = source(u, px); u.src = s;
     if (s) cx.drawImage(s[0], s[1], s[2], s[3], s[4], sx, sy, sw, sh); else blank(u, sx, sy, sw, sh);
   }
-  const walk = mode === 'walk', a = Math.max(hl ? hlA * .84 : 0, focus ? focus.f * (big ? .66 : .6) : 0, arcs ? arcs.a * .7 : 0);
+  const walk = mode === 'walk' || mode === 'movie', a = Math.max(hl ? hlA * .84 : 0, focus ? focus.f * (big ? .66 : .6) : 0, arcs ? arcs.a * .7 : 0);
   if (a > .01) { cx.globalAlpha = a; cx.fillStyle = G0; cx.fillRect(0, 0, W, H); cx.globalAlpha = 1; }
   tell('under', S, vis);
   if (hl) { cx.globalAlpha = walk ? 1 - focus.f * .6 : 1; for (const u of vis) { const L = hl.by.get(u.i); if (!L) continue; for (const k of L) tile(u, k, S, 5); } cx.globalAlpha = 1; }

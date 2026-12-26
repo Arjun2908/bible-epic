@@ -56,7 +56,7 @@ function follow() {
   if (u.s - pos.t < 40) { const n = U[u.i + 1]; if (n && !n.blank && !n.d) data(n).catch(() => { }); }
   sync();
 }
-function setLift(on) { lift = on; $('wl').hidden = !on; $('wt').hidden = on; $('wx').textContent = on ? 'Back to the words' : 'Lift the paint'; if (on) liftText(); }
+function setLift(on) { lift = on; $('wl').hidden = !on; $('wt').hidden = on; $('wx').textContent = on ? 'The words' : 'Lift the paint'; if (on) liftText(); }
 const TAG = [['From the text', 'The verse itself says what you see here. Faces, clothes and light are still the painter’s.'], ['Inferred', 'The verse does not describe this picture. It is a reasoned guess from the setting.'], ['Imagined', 'This moment is dramatized. The Bible does not describe it.']];
 function liftText() {
   const u = pos.u, b = $('wl'); if (!u || !u.d || u.blank) return; b.textContent = ''; const k = u.d.shots[pos.shot][2], t = u.d.tiles[k];
