@@ -11,7 +11,7 @@ struct CanvasScreen: UIViewRepresentable {
         let c = WKWebViewConfiguration()
         c.allowsInlineMediaPlayback = true                 // off by default on iPhone: a film would leave the page
         c.mediaTypesRequiringUserActionForPlayback = []    // lets a turn of the phone start the film with sound
-        c.preferences.isElementFullscreenEnabled = true
+        c.preferences.isElementFullscreenEnabled = false    // the page has the whole screen already; coming back from full screen left it 96 points too short
         let v = WKWebView(frame: .zero, configuration: c)
         v.scrollView.contentInsetAdjustmentBehavior = .never
         v.scrollView.bounces = false

@@ -74,7 +74,7 @@ final class Probes: XCTestCase {
 
     // Movie mode and the Land as they are on the page, touched like a hand would
     func testMovieInApp() { app.launchArguments = ["-log", "YES"]; app.launch(); movie(app, "app") }
-    func testMovieInSafari() { browse("/"); movie(safari, "safari") }
+    func testMovieInSafari() { browse("/?bless"); movie(safari, "safari") }
 
     func movie(_ a: XCUIApplication, _ n: String) {
         let page = a.webViews.firstMatch, watch = page.buttons["Watch the film from here"]
