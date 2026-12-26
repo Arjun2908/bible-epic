@@ -1,0 +1,52 @@
+# Contracts between the files
+
+Change this file first, then the code. Only the lead changes it.
+
+## The page
+Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` first, `main` last. They share one scope, so a top-level name exists once in the whole app (`check_data.py` enforces it). No framework, no build step. Text goes in with `textContent`, never `innerHTML`.
+
+**Shared state**
+| Name | Meaning |
+|---|---|
+| `X` | `index.json`: parts, people, echoes, scenes |
+| `U` | all 249 episodes in canvas order. `u.id` episode id, `u.i` index, `u.p` part, `u.g` first painting, `u.N` paintings, `u.s` seconds, `u.blank` still unpainted |
+| `u.d` | after `await data(u)`: `shots [[t0,t1,painting]]`, `beats [[ref,[[text,start,end]]]]`, `tiles [[description,tag 0 text 1 inferred 2 imagined,[people]]]` |
+| `mode` | `load`, `intro`, `canvas`, `walk`. Movie mode adds `movie`; the land uses `canvas` |
+| `pos` | where the user is: `pos.u`, `pos.t` in episode seconds |
+| `here` | the saved place |
+
+**Functions to call**
+`enter(u, k, {play, t, ref, keep})` go to a painting. `start()`, `stop()`, `leave()`. `openSheet(name, title, low)`, `closeSheet()`, `toast(text)`. `glow([painting numbers])` lights paintings, `glow(null)` ends it. `overview()`, `overview2()` whole canvas, full or above a panel. `flyTo({x,y,z})`. `tileOf(number)`, `rect(u,k)`.
+
+**Adding a panel:** `PANELS.name = function`, plus a button with `data-m="name"` in `#nav` (the lead adds it).
+
+**Hooks:** `on(name, f)`. `ready()`; `place(u, t)` when the episode changes; `playing(bool)`; `under(S, visible)` and `over(S, visible)` draw on the canvas, where `S(x,y)` turns canvas units into screen pixels.
+
+## Movie mode (movie.js)
+- `openMovie(u, t)` and `closeMovie()`. `films.json`: `[{id, url, s, units: [[episode id, at, length]]}]`. Film second = `at + t`.
+- Ways in: a **Watch** button while walking; turning a touch phone sideways while walking. Ways out: turn upright, swipe down, Escape, or the back control.
+- Nothing on screen but the film. Controls appear on touch and fade after 3 seconds.
+- Closing puts the user at the same moment: find the episode that holds the film second, then `enter(u, k, {t})`. Within half a second.
+- The film's own captions are in the picture: draw no second text over it.
+- On pause, show the picture's tag from the text, inferred or imagined.
+- At the end of a film the next one starts.
+- Where films cannot play, such as in a claude.ai artifact, there is no Watch button. Never show a dead button.
+
+## The land (land.js, land.json, map/)
+`land.json`:
+```
+{ "source": "OpenBible.info Bible Geocoding Data, CC BY 4.0 ...",
+  "places": { "a112427": {"name": "Bethlehem", "lon": 35.2076, "lat": 31.7043, "sure": "sure"} },
+  "scenes": [ {"unit": "s08e01c", "t0": 0, "t1": 52.5, "place": "a112427", "why": "named", "ref": "Luke 2:4"} ] }
+```
+- `sure`: `sure`, `likely`, `disputed` (serious scholars disagree, such as Mount Sinai), `unknown`.
+- `why`: `named` the text sets the scene there; `setting` carried on from an earlier verse; `vision` seen in a vision, not on the map; `none` no place is given, so `place` is null.
+- `ref` is the verse that proves it. A place that is only *mentioned* is not where the scene happens.
+- Every one of the 222 painted episodes has at least one scene, even if it says `none`.
+- The map uses ancient names and no modern borders. Time runs by the story's own order and eras, **not by years**, because many dates are disputed.
+- A disputed place is drawn differently and says so in words.
+- Tap a place: its scenes in story order, each with its painting and verse. Tap a scene: `enter()` there, or watch the film from there.
+- Credits for OpenBible.info, OpenStreetMap and Natural Earth are on the land's own panel.
+
+## Packed data (data/)
+`python3 data/index.py` packs everything; with part numbers it packs the small edition. Packs are valid WebP files with extra data after the picture, read by byte range (`files.js`). If the voice moves out of the packs, `voice.js` hides that from everyone else: `speak(u,t)`, `hush()`, `clock()` stay the same.

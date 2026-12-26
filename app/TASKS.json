@@ -1,0 +1,275 @@
+{
+ "owners": {
+  "lead": [
+   "web/index.html",
+   "web/src/core.js",
+   "web/src/main.js",
+   "PROJECT.md",
+   "CONTRACTS.md",
+   "TASKS.json",
+   "README.md",
+   "agents/"
+  ],
+  "movie": [
+   "web/src/movie.js",
+   "web/movie.css",
+   "web/films.json",
+   "data/films.py"
+  ],
+  "land-data": [
+   "web/land.json",
+   "data/places_draft.py",
+   "data/places.draft.json",
+   "data/land_*.py"
+  ],
+  "land-map": [
+   "web/src/land.js",
+   "web/land.css",
+   "web/map/",
+   "data/map.py"
+  ],
+  "data": [
+   "data/ (all else)",
+   "web/src/files.js",
+   "web/src/pictures.js",
+   "web/src/voice.js",
+   ".github/workflows/app-data.yml",
+   ".github/workflows/app-check.yml"
+  ],
+  "canvas": [
+   "web/style.css",
+   "web/src/ (all else)"
+  ],
+  "iphone": [
+   "ios/",
+   ".github/workflows/ios.yml"
+  ],
+  "reviewer": [
+   "reviews/",
+   "tests/"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "foundation",
+   "agent": "lead",
+   "wave": 0,
+   "title": "Split the app, agree the contracts, add checks",
+   "needs": [],
+   "done_when": [
+    "Each feature has its own files",
+    "Contract checks run on every push",
+    "Walk-through passes on four screen sizes"
+   ],
+   "state": "done"
+  },
+  {
+   "id": "movie-core",
+   "agent": "movie",
+   "wave": 1,
+   "title": "Full-screen film from any moment and back",
+   "needs": [
+    "foundation"
+   ],
+   "done_when": [
+    "Watch opens the film at the right second in 24 of 24 tested episodes",
+    "Leaving returns within half a second",
+    "One film runs into the next",
+    "No Watch button where films cannot play"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "land-places",
+   "agent": "land-data",
+   "wave": 1,
+   "title": "Where every scene happens",
+   "needs": [
+    "foundation"
+   ],
+   "done_when": [
+    "All 222 episodes covered in land.json",
+    "Every scene has a supporting verse",
+    "Reviewer finds at most 2 faults in 60"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "land-map",
+   "agent": "land-map",
+   "wave": 1,
+   "title": "The painted map, slider and place panel",
+   "needs": [
+    "foundation"
+   ],
+   "done_when": [
+    "Both zooms, slider and place panel work at 360 px, sideways and desktop",
+    "Disputed places are marked in words",
+    "A plain list of places exists",
+    "Credits are shown"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "voice-all",
+   "agent": "data",
+   "wave": 1,
+   "title": "All narration and sharp paintings, site under 1 GB",
+   "needs": [
+    "foundation"
+   ],
+   "done_when": [
+    "All 222 episodes speak",
+    "Whole site under 1 GB",
+    "First screen usable after 3 MB",
+    "20 of 20 random passages match the script by speech recognition"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "data-ci",
+   "agent": "data",
+   "wave": 1,
+   "title": "Data build and walk-through run by themselves",
+   "needs": [
+    "voice-all"
+   ],
+   "done_when": [
+    "One command from a clean checkout",
+    "app-check.yml runs the walk-through"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "ios-feasibility",
+   "agent": "iphone",
+   "wave": 1,
+   "title": "What an iPhone allows",
+   "needs": [
+    "foundation"
+   ],
+   "done_when": [
+    "Clear yes or no, with screenshots, for films, canvas memory and locked-screen sound"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "land-join",
+   "agent": "land-map",
+   "wave": 2,
+   "title": "Land uses land.json, and opens films and walks",
+   "needs": [
+    "land-map",
+    "land-places",
+    "movie-core"
+   ],
+   "done_when": [
+    "Tapping a scene walks or watches from the right second",
+    "Five journeys drawn"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "canvas-speed",
+   "agent": "canvas",
+   "wave": 2,
+   "title": "Smooth and light on an ordinary phone",
+   "needs": [
+    "voice-all"
+   ],
+   "done_when": [
+    "No frame over 33 ms at 4x slowdown in the zoom test",
+    "Memory figures reported"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "canvas-access",
+   "agent": "canvas",
+   "wave": 2,
+   "title": "Usable without seeing or touching",
+   "needs": [
+    "foundation"
+   ],
+   "done_when": [
+    "Every painting reachable and described by keyboard and screen reader",
+    "Larger text breaks nothing"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "films-light",
+   "agent": "movie",
+   "wave": 2,
+   "title": "Lighter films for phones",
+   "needs": [
+    "movie-core",
+    "ios-feasibility"
+   ],
+   "done_when": [
+    "Lead has agreed the size and place",
+    "Captions readable on a phone"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "ios-app",
+   "agent": "iphone",
+   "wave": 2,
+   "title": "The iPhone app in the simulator",
+   "needs": [
+    "ios-feasibility",
+    "movie-core"
+   ],
+   "done_when": [
+    "Canvas, native films and downloads work in the simulator",
+    "List of what only a real phone can prove"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "rehearsal",
+   "agent": "lead",
+   "wave": 3,
+   "title": "Launch rehearsal",
+   "needs": [
+    "land-join",
+    "canvas-speed",
+    "canvas-access",
+    "data-ci"
+   ],
+   "done_when": [
+    "Everything on one test address",
+    "Reviewer passes the whole app",
+    "Church-night run on a big screen"
+   ],
+   "state": "open"
+  },
+  {
+   "id": "public-site",
+   "agent": "lead",
+   "wave": 3,
+   "title": "Public website",
+   "needs": [
+    "rehearsal"
+   ],
+   "done_when": [
+    "Arjun has said yes to the address and to going public"
+   ],
+   "state": "waits for Arjun"
+  },
+  {
+   "id": "apple-account",
+   "agent": "lead",
+   "wave": 3,
+   "title": "App on real phones",
+   "needs": [
+    "ios-app"
+   ],
+   "done_when": [
+    "Arjun has a paid Apple developer account"
+   ],
+   "state": "waits for Arjun"
+  }
+ ]
+}
