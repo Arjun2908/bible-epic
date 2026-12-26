@@ -30,6 +30,7 @@ Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` fir
 - The film's own captions are in the picture: draw no second text over it.
 - On pause, show the picture's tag from the text, inferred or imagined.
 - At the end of a film the next one starts.
+- `canWatch(u)` says whether the film of an episode can be watched here and now. Hook `films` tells when that becomes known.
 - Where films cannot play, such as in a claude.ai artifact, there is no Watch button. Never show a dead button.
 
 ## The land (land.js, land.json, map/)
@@ -40,6 +41,8 @@ Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` fir
   "scenes": [ {"unit": "s08e01c", "t0": 0, "t1": 52.5, "place": "a112427", "why": "named", "ref": "Luke 2:4"} ] }
 ```
 - `sure`: `sure`, `likely`, `disputed` (serious scholars disagree, such as Mount Sinai), `unknown`.
+- `area: true` on a place means a region, river or sea: the point is only its middle, so draw no pin.
+- `journeys` (optional): `[{id, name, sure, stops: [{place, unit, t0, ref}]}]`. Some stops have no scenes. Lines join stops in order and are not exact routes.
 - `why`: `named` the text sets the scene there; `setting` carried on from an earlier verse; `vision` seen in a vision, not on the map; `none` no place is given, so `place` is null.
 - `ref` is the verse that proves it. A place that is only *mentioned* is not where the scene happens.
 - Every one of the 222 painted episodes has at least one scene, even if it says `none`.
