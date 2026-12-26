@@ -5,7 +5,9 @@ const pos = { u: null, t: 0, shot: -1, beat: -1 };
 const PLAY = 'M8 5l11 7-11 7z', PAUSE = 'M7 5h3.6v14H7zM13.4 5H17v14h-3.6z';
 function frameFor(u, k) { const r = rect(u, k), aw = big ? W - 410 : W, w = big ? Math.min(aw * .8, (H - 190) * 16 / 9) : aw * .92, z = w / r.w, top = big ? (H - w * 9 / 16) / 2 : Math.max(64, Math.min(118, H * .135)) + safeTop(), fullH = r.w * 9 / 16, yTop = r.y - (fullH - r.h) * .22; return { x: r.x + r.w / 2 - (aw / 2 - W / 2) / z, y: yTop - (top - H / 2) / z, z, bottom: top + w * 9 / 16 }; }
 const safeTop = () => Math.max(0, (parseFloat(getComputedStyle($('top')).paddingTop) || 6) - 6);
+let backTo = null; // {label, go}: where the back button leads when a walk was opened from another feature
 async function enter(u, k, opt = {}) {
+  backTo = opt.back || null;
   settle(); setHome(false); closeSheet(true); mode = 'walk'; document.body.classList.add('w'); if (!opt.keep) { walkWith = null; glow(null); } arcs = null; stopAt = null; setLift(false); $('wm').hidden = true; $('nav').hidden = true; $('walk').hidden = false; $('top').hidden = false; stop();
   $('wr').textContent = ''; $('wv').textContent = ''; pos.u = u; pos.shot = pos.beat = -1; show(u, k, true); say();
   try { await data(u); } catch { toast('This part could not be loaded. Check the connection and try again.'); return; }
@@ -20,7 +22,7 @@ function show(u, k, first) {
   const far = Math.hypot(f.x - cam.x, f.y - cam.y) * f.z; flyTo(f, first ? 0 : clamp(far * .55, 480, 1100)); if (first && !RM) { flyTo(f); }
   if (!u.blank) { here = { i: u.i, k, t: pos.t }; store.set('here', { i: u.i, k, t: pos.t }); }
 }
-function say() { tell('place', pos.u, pos.t); const u = pos.u; $('wh').textContent = u ? u.title : ''; $('bkt').textContent = scene ? 'Step out' : 'Whole Bible'; }
+function say() { tell('place', pos.u, pos.t); const u = pos.u; $('wh').textContent = u ? u.title : ''; $('bkt').textContent = scene ? 'Step out' : backTo ? backTo.label : 'Whole Bible'; }
 function start() { if (!pos.u || pos.u.blank) return; if (scene) { playScene(); return; } wakeAudio(); playing = true; speak(pos.u, pos.t); quiet(); face(); }
 let hinted = -1; const quiet = () => { const u = pos.u; if (hinted !== u.p && !X.parts[u.p].v) { hinted = u.p; toast('No voice for this part in the prototype. The words move at reading pace.'); } };
 function stop() { playing = false; hush(); if (scene) pauseScene(); face(); }
@@ -56,7 +58,7 @@ function follow() {
   if (u.s - pos.t < 40) { const n = U[u.i + 1]; if (n && !n.blank && !n.d) data(n).catch(() => { }); }
   sync();
 }
-function setLift(on) { lift = on; $('wl').hidden = !on; $('wt').hidden = on; $('wx').textContent = on ? 'Back to the words' : 'Lift the paint'; if (on) liftText(); }
+function setLift(on) { lift = on; $('wl').hidden = !on; $('wt').hidden = on; $('wx').textContent = on ? 'The words' : 'Lift the paint'; if (on) liftText(); }
 const TAG = [['From the text', 'The verse itself says what you see here. Faces, clothes and light are still the painter’s.'], ['Inferred', 'The verse does not describe this picture. It is a reasoned guess from the setting.'], ['Imagined', 'This moment is dramatized. The Bible does not describe it.']];
 function liftText() {
   const u = pos.u, b = $('wl'); if (!u || !u.d || u.blank) return; b.textContent = ''; const k = u.d.shots[pos.shot][2], t = u.d.tiles[k];

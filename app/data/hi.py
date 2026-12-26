@@ -1,9 +1,11 @@
+"""Every painting at 640x360 from the original pictures on the GitHub releases. usage, in the work folder: hi.py [OUT QUALITY], as standard h 56. The edition for the web uses hq 45."""
 import json,os,sys,pickle,struct,subprocess,time,cv2,numpy as np,zipfile
 from concurrent.futures import ThreadPoolExecutor
 import rz
 cv2.setNumThreads(1)
 R='/home/claude/bible-epic/'; TI=pickle.load(open('tiles.pkl','rb')); MZ=json.load(open('media.json'))
 P=json.load(open(R+'compile/parts.json')); P=[p for p in P if p['cut']=='story']+[p for p in P if p['cut']!='story']
+H,Q=(sys.argv[1],int(sys.argv[2])) if len(sys.argv)>2 else ('h',56)
 Z={}
 def names(u):
     if u not in MZ: return {}
@@ -28,7 +30,7 @@ def ep(u):
     if u not in E: E[u]=json.load(open(R+f'episodes/{u}/episode.json'))
     return E[u]
 def one(j):
-    u,a,k=j; o=f'h/{u}/{k}.webp'
+    u,a,k=j; o=f'{H}/{u}/{k}.webp'
     if os.path.exists(o): return 0
     try:
         e=ep(u); s=next((x for x in e['stills'] if x['id']==a),None); d=None
@@ -45,16 +47,16 @@ def one(j):
             if not i and m: d=open(sorted(m)[-1],'rb').read()
             elif not i: return f'{a} missing {su}/{fn}'
             else: d=grab(su,i)
-        im=cv2.imdecode(np.frombuffer(d,np.uint8),cv2.IMREAD_REDUCED_COLOR_2); H,W=im.shape[:2]
-        if W<700: im=cv2.imdecode(np.frombuffer(d,np.uint8),cv2.IMREAD_COLOR); H,W=im.shape[:2]
+        im=cv2.imdecode(np.frombuffer(d,np.uint8),cv2.IMREAD_REDUCED_COLOR_2); hh,W=im.shape[:2]
+        if W<700: im=cv2.imdecode(np.frombuffer(d,np.uint8),cv2.IMREAD_COLOR); hh,W=im.shape[:2]
         h=round(W*9/16)
-        if h<H: im=im[(H-h)//2:(H-h)//2+h]
-        elif h>H: w=round(H*16/9); im=im[:,(W-w)//2:(W-w)//2+w]
-        im=cv2.resize(im,(640,360),interpolation=cv2.INTER_AREA); cv2.imwrite(o+'.tmp.webp',im,[cv2.IMWRITE_WEBP_QUALITY,56]); os.rename(o+'.tmp.webp',o); return 0
+        if h<hh: im=im[(hh-h)//2:(hh-h)//2+h]
+        elif h>hh: w=round(hh*16/9); im=im[:,(W-w)//2:(W-w)//2+w]
+        im=cv2.resize(im,(640,360),interpolation=cv2.INTER_AREA); cv2.imwrite(o+'.tmp.webp',im,[cv2.IMWRITE_WEBP_QUALITY,Q]); os.rename(o+'.tmp.webp',o); return 0
     except Exception as x: return f'{a} {x!r}'
 t0=time.time(); n=0
 with ThreadPoolExecutor(20) as ex:
     for p in P:
         for u in p['units']:
-            os.makedirs(f'h/{u}',exist_ok=True); names(u); r=list(ex.map(one,[(u,a,k) for a,k in TI[u][1].items()])); n+=len(r); bad=[x for x in r if x]
+            os.makedirs(f'{H}/{u}',exist_ok=True); names(u); r=list(ex.map(one,[(u,a,k) for a,k in TI[u][1].items()])); n+=len(r); bad=[x for x in r if x]
             print(u,len(r),'bad',len(bad),bad[:3],n,round(time.time()-t0),flush=True); Z.clear() if len(Z)>40 else 0
