@@ -34,10 +34,13 @@ const Land = (() => {
   const side = () => sheetOn && big ? 466 : 0, free = () => { const t = $('landt').getBoundingClientRect(), s = $('sheet'), top = $('landh').getBoundingClientRect().bottom - 4; return { x0: 6, y0: top, x1: VW - side() - 6, y1: (sheetOn && !big ? s.getBoundingClientRect().top : t.height ? t.top + 10 : $('nav').getBoundingClientRect().top) - 4 }; };
 
   /* ---------- data ---------- */
-  let wordsOn = false, picsOn = false, tries = 0, againT = 0;
+  const packed = {}; let wordsOn = false, picsOn = false, tries = 0, againT = 0;
+  function empty() { // a phone allows about 200 MB of unpacked pictures: keep only the packed files while the Land is closed
+    for (const k in art) { const a = art[k]; if (a.close) a.close(); else a.width = a.height = 0; delete art[k]; } for (const t of thumbs.values()) if (t.im) t.im.width = t.im.height = 0; thumbs.clear(); if (mask) mask.width = mask.height = 0; mask = grain = null; lx.canvas.width = lx.canvas.height = 1;
+  }
   function load() { // whatever is missing is asked for again: when the Land opens, when the network returns, and after 4, 12 and 36 seconds
-    const im = n => fetch(`map/${n}.webp`).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => createImageBitmap(b)), later = () => { clearTimeout(againT); if (tries < 3) againT = setTimeout(() => { if (landOn) load(); }, 4000 * 3 ** tries++); };
-    if (!picsOn && SHEETS.some(([n]) => !art[n])) { picsOn = true; Promise.all(SHEETS.map(([n]) => art[n] || im(n).then(b => { art[n] = b; art[n + 0] = under(b); need = true; caption(); }))).then(() => { if (!grain) makeGrain(); }, later).finally(() => { picsOn = false; caption(); }); }
+    const im = n => (packed[n] ? Promise.resolve(packed[n]) : fetch(`map/${n}.webp`).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => packed[n] = b)).then(b => createImageBitmap(b)), later = () => { clearTimeout(againT); if (tries < 3) againT = setTimeout(() => { if (landOn) load(); }, 4000 * 3 ** tries++); };
+    if (!picsOn && SHEETS.some(([n]) => !art[n])) { picsOn = true; Promise.all(SHEETS.map(([n]) => art[n] || im(n).then(b => { if (!landOn) { b.close(); return; } art[n] = b; art[n + 0] = under(b); need = true; caption(); }))).then(() => { if (!grain && landOn) makeGrain(); }, later).finally(() => { picsOn = false; caption(); if (landOn && !art.near && tries === 0) load(); }); }
     if (!wordsOn && !L) { wordsOn = true; failed = false; caption(); fetch('land.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { read(j); $('landj').hidden = !roads.length; light(); if (landOn) sheetOn === 'landlist' ? list() : !sheetOn && !opened && begin(); }).catch(() => { L = null; failed = true; later(); }).finally(() => { wordsOn = false; need = true; caption(); }); }
   }
   function read(j) {
@@ -134,7 +137,7 @@ const Land = (() => {
   }
   function pull() {
     while (pulling < 4) { let b = null; for (const t of thumbs.values()) if (!t.on && frame - t.at < 20 && (!b || t.at > b.at)) b = t; if (!b) break; b.on = true; pulling++;
-      artOf(b.s).then(im => { const c = document.createElement('canvas'), w = 200, h = Math.round(w / AR), ih = im.width / AR; c.width = w; c.height = h; const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(im, 0, (im.height - ih) * .3, im.width, ih, 0, 0, w, h); im.close(); b.im = c; b.f = 0; }, () => { b.miss = true; }).finally(() => { pulling--; need = true; }); }
+      artOf(b.s).then(im => { if (!landOn) { im.close(); return; } const c = document.createElement('canvas'), w = 200, h = Math.round(w / AR), ih = im.width / AR; c.width = w; c.height = h; const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(im, 0, (im.height - ih) * .3, im.width, ih, 0, 0, w, h); im.close(); b.im = c; b.f = 0; }, () => { b.miss = true; }).finally(() => { pulling--; need = true; }); }
     if (thumbs.size > 260) for (const [k, t] of thumbs) if (frame - t.at > 600 && (!t.on || t.im || t.miss)) thumbs.delete(k);
   }
   function putThumb(s, x, y, w, h, a) {
@@ -220,7 +223,7 @@ const Land = (() => {
     lx.canvas.focus({ preventScroll: true });
   }
   function begin() { opened = true; light(); if (RM) { view_(false); return; } sweep = 0; sweep_.t0 = performance.now() + 250; box.classList.add('sw'); go(fit(WORLD), 0); setTimeout(() => { if (landOn && !trip && sweep != null) view_(false, 2600); }, 1500); }
-  function close() { if (!landOn) return; hurry(); landOn = false; cancelAnimationFrame(raf); if (String(sheetOn).startsWith('land')) closeSheet(true); sel = null; box.hidden = true; document.body.classList.remove('land'); dirty = true; }
+  function close() { if (!landOn) return; hurry(); landOn = false; cancelAnimationFrame(raf); if (String(sheetOn).startsWith('land')) closeSheet(true); sel = null; box.hidden = true; document.body.classList.remove('land'); empty(); dirty = true; }
   function shut() { const was = sel || road; sel = null; road = null; closeSheet(true); tab('land'); light(); caption(); requestAnimationFrame(strip); need = true; if (was) lx.canvas.focus({ preventScroll: true }); }
 
   /* ---------- panels ---------- */
@@ -279,5 +282,5 @@ const Land = (() => {
   on('films', () => { for (const d of $('sb').querySelectorAll('.ls')) d.watch && d.watch(); });
   on('place', () => { if (!filming) return; const m = typeof movieState === 'function' && movieState(), g = filming; filming = null; if (m && m.closing) setTimeout(() => { leave(); g(); }, 0); }); // a film that was opened from the Land ends in the Land; the moment itself is kept in `here`
   PANELS.land = () => { if (landOn) { if (own()) shut(); return; } open(); };
-  return { open, close, setNow, view: view_, list, journeys, journey: (n, leg) => journey(roads.find(r => r.id === n), leg), moment: momentOf, get roads() { return roads; }, get road() { return road; }, get all() { return all; }, get now() { return now; }, place: n => place_(all.find(p => p.name === n || p.id === n)), get cam() { return lc; }, get spots() { return spots; }, get placed() { return placed; }, get still() { return sweep == null && !trip && !pulling && roadT >= 1 && spots.every(p => p.a === p.to); }, get labels() { return spots.filter(p => p.lab && p.dot && placed.some(b => b.p === p && !b.dot)).map(p => [p.face.name, ...p.lab.slice(0, 4)]); } };
+  return { open, close, setNow, view: view_, list, journeys, journey: (n, leg) => journey(roads.find(r => r.id === n), leg), moment: momentOf, get roads() { return roads; }, get road() { return road; }, get all() { return all; }, get now() { return now; }, get held() { return Object.keys(art).length; }, place: n => place_(all.find(p => p.name === n || p.id === n)), get cam() { return lc; }, get spots() { return spots; }, get placed() { return placed; }, get still() { return sweep == null && !trip && !pulling && roadT >= 1 && spots.every(p => p.a === p.to); }, get labels() { return spots.filter(p => p.lab && p.dot && placed.some(b => b.p === p && !b.dot)).map(p => [p.face.name, ...p.lab.slice(0, 4)]); } };
 })();
