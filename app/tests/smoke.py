@@ -1,7 +1,7 @@
 """Walk through every screen on a phone, a sideways phone and a desktop. Fails on any page error. Screens go to OUT. usage: smoke.py STAGED_DIR OUT_DIR"""
 import sys,os,subprocess,time,shutil
 from playwright.sync_api import sync_playwright
-D,OUT=sys.argv[1:3]; os.makedirs(OUT,exist_ok=True); H=os.path.dirname(os.path.abspath(__file__)); PORT=8790
+D,OUT=sys.argv[1:3]; os.makedirs(OUT,exist_ok=True); H=os.path.dirname(os.path.abspath(__file__)); PORT=int(os.environ.get('PORT','8790'))
 srv=subprocess.Popen([sys.executable,H+'/serve.py',D,str(PORT)]); time.sleep(1); bad=[]
 SIZES={'phone':dict(viewport=dict(width=390,height=844),device_scale_factor=2,has_touch=True,is_mobile=True),'small':dict(viewport=dict(width=360,height=640),device_scale_factor=2,has_touch=True,is_mobile=True),'sideways':dict(viewport=dict(width=844,height=390),device_scale_factor=2,has_touch=True,is_mobile=True),'desktop':dict(viewport=dict(width=1440,height=860))}
 def run(b,who,conf):
