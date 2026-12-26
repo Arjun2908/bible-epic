@@ -9,7 +9,7 @@ function loop(now) {
   if (focus && focus.f < 1) { focus.f = Math.min(1, focus.f + (RM ? 1 : .045)); dirty = true; } if (prev) { prev.f -= RM ? 1 : .06; dirty = true; if (prev.f <= 0) prev = null; }
   if (hl) { const to = hl.off ? 0 : 1; if (hlA !== to) { hlA = clamp(hlA + (to ? .06 : -.09), 0, 1); dirty = true; } if (hl.off && hlA <= 0) hl = null; }
   if (arcs) { if (arcs.off) { arcs.a -= .1; if (arcs.a <= 0) arcs = null; } else { arcs.a = Math.min(1, arcs.a + .06); arcs.t = Math.min(1.4, arcs.t + (RM ? 2 : .008)); } dirty = true; }
-  if (dirty) { dirty = false; draw(now); if (wish.size) feed(); } else if (wish.size && frame % 6 === 0) { feed(); }
+  if (dirty && !landOn) { dirty = false; draw(now); if (wish.size) feed(); } else if (wish.size && frame % 6 === 0) { feed(); }
 }
 async function boot() {
   size(); makeWeave(); const bar = $('lb'), prog = f => bar.style.width = f * 100 + '%';
