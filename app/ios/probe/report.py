@@ -22,6 +22,7 @@ for e in L:
     if v in ('missing','screenshot','shot'): continue
     if v=='memory': MEM.append(e); continue
     if v=='media' and not e['path'].startswith(('lapsing','redirect','signed')): continue
+    if v=='refused' and seen[v]>3: continue
     if v=='js-error' and seen['js-error']>40: continue
     flush(); show(e)
 flush()

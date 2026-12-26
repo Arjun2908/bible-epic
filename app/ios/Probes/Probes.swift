@@ -86,7 +86,7 @@ final class Probes: XCTestCase {
         }
         for n in ["app", "safari"] {
             if n == "app" { simctl(["launch", id, "-log", "YES"]) } else { simctl(["terminate", "com.apple.mobilesafari"]); simctl(["openurl", host + "/?fix"]) }
-            sleep(9); tap(front); sleep(5); js(Self.toRevelation, 6); tap(front); sleep(4); tap(front, 0.5, 0.2); sleep(8); lock("canvas-" + n)
+            sleep(18); tap(front); sleep(6); js(Self.toRevelation, 7); tap(front); sleep(5); tap(front, 0.5, 0.2); sleep(8); lock("canvas-" + n)
             simctl(["terminate", n == "app" ? id : "com.apple.mobilesafari"])
         }
     }

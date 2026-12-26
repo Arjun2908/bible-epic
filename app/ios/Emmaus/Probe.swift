@@ -7,12 +7,14 @@ enum Probe {
     static var name: String? { UserDefaults.standard.string(forKey: "probe") }
     static var page: URL { UserDefaults.standard.string(forKey: "page").flatMap(URL.init) ?? host }
 
-    static func log(_ event: String, _ more: [String: Any] = [:]) {
+    static func log(_ event: String, _ more: [String: Any] = [:]) { Task { await send(event, more) } }
+
+    static func send(_ event: String, _ more: [String: Any] = [:]) async {
         guard UserDefaults.standard.bool(forKey: "log") else { return }
         var r = URLRequest(url: host.appending(path: "log"))
         r.httpMethod = "POST"
         r.httpBody = try? JSONSerialization.data(withJSONObject: more.merging(["ev": event, "from": "native"]) { a, _ in a })
-        URLSession.shared.dataTask(with: r).resume()
+        _ = try? await URLSession.shared.data(for: r)
     }
 
     static func describe(_ e: Error) -> String {
@@ -62,11 +64,28 @@ struct FilmProbe: View {
             let t2 = Date(); film.player.play()
             while film.player.currentTime().seconds < seek + run, Date().timeIntervalSince(t2) < 30 { try await Task.sleep(for: .milliseconds(50)) }
             r["played_s"] = film.player.currentTime().seconds - seek; r["play_ms"] = ms(t2); r["ok"] = film.player.currentTime().seconds >= seek + run
-            if run > 3 { Probe.log("shot", ["name": "native-" + what]); try await Task.sleep(for: .seconds(2)) }
+            r["picture"] = await brightness()
+            if run > 3 { text = what; await Probe.send("shot", ["name": "native-" + what]) }
         } catch { r["ok"] = false; r["error"] = Probe.describe(error); r["ready_ms"] = ms(t0) }
         film.player.pause()
         text = "\(what)\nready \(r["ready_ms"] ?? "-") ms, seek \(r["seek_ms"] ?? "-") ms\n\(r["error"] ?? "playing from \(seek) s")"
         Probe.log("film", r)
+    }
+
+    /// Mean brightness (0 to 255) of the film's own picture at this moment: proof that it was decoded, not only that time went by.
+    func brightness() async -> Int {
+        let out = AVPlayerItemVideoOutput(pixelBufferAttributes: [kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_32BGRA])
+        film.player.currentItem?.add(out)
+        for _ in 0..<40 {
+            try? await Task.sleep(for: .milliseconds(50))
+            guard let b = out.copyPixelBuffer(forItemTime: film.player.currentTime(), itemTimeForDisplay: nil) else { continue }
+            CVPixelBufferLockBaseAddress(b, .readOnly); defer { CVPixelBufferUnlockBaseAddress(b, .readOnly) }
+            let p = CVPixelBufferGetBaseAddress(b)!.assumingMemoryBound(to: UInt8.self), row = CVPixelBufferGetBytesPerRow(b), w = CVPixelBufferGetWidth(b), h = CVPixelBufferGetHeight(b)
+            var sum = 0, n = 0
+            for y in stride(from: 0, to: h, by: 20) { for x in stride(from: 0, to: w, by: 20) { let q = p + y * row + x * 4; sum += (Int(q[0]) + Int(q[1]) + Int(q[2])) / 3; n += 1 } }
+            return sum / n
+        }
+        return -1
     }
 
     /// GitHub's real address is a signed link that lapses after about an hour. This one lapses after 20 seconds.

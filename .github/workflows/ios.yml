@@ -4,7 +4,7 @@ name: iphone
 on:
   push:
     branches: ['app/ios-**']
-    paths: ['app/ios/**', '.github/workflows/ios.yml']
+    paths: ['app/ios/**', '!app/ios/*.md', '.github/workflows/ios.yml']
 permissions:
   contents: read
 concurrency:
@@ -32,6 +32,8 @@ jobs:
       - run: app/ios/probe/run.sh fixture /tmp/film.mp4 out
         env:
           IOS_MAJOR: ${{ matrix.ios }}
+          # Everything at once is too slow for 45 minutes. When the canvas changes, run: testCanvasInApp testCanvasLimits testCanvasInSafari
+          TESTS: testLocked testSafariTurn testNativeFilms testSafariFilms
       - uses: actions/upload-artifact@v4
         if: always()
         with:
