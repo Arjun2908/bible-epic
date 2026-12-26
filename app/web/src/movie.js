@@ -217,6 +217,9 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
     const s = innerWidth > innerHeight; if (s === side) return; side = s; if (!phone()) return;
     if (!s) { if (M && M.turned) close(); } else if (M) M.turned = true; else if (mode === 'walk' && !scene && !lift && !sheetOn && $('pair').hidden && pos.u && !pos.u.blank && can(pos.u)) open(pos.u, pos.t);
   }
+  // An iPhone lets a player sound without a tap (when the phone is turned) only if it was loaded during an earlier tap: do that with the empty players once
+  const bless = () => { if (M) return; const V = document.querySelectorAll('.mv-f video'); if (!V.length) return; removeEventListener('pointerup', bless, true); V.forEach(v => { if (!v.currentSrc && !v.firstElementChild) v.load(); }); };
+  addEventListener('pointerup', bless, true);
   on('ready', () => { room(); list().catch(() => { }); addEventListener('resize', () => { if (M) { if (!M.closing) fitRoom(); still(); } offer(); clearTimeout(turned.t); turned.t = setTimeout(turned, 90); }); });
   on('place', offer); on('playing', offer); addEventListener('online', () => { tries = 0; again = 0; offer(); });
   return [open, close, can, () => M && { film: M.f, second: now_(), frame: M.v.shownAt, shown: M.shown, want: M.want, closing: !!M.closing, u: M.u, v: M.v, next: M.nextV, hold: M.hold, quiet: M.quiet, stalls: M.stalls }];
