@@ -4,7 +4,11 @@
 html,body{height:100%;overflow:hidden;background:var(--g);color:var(--w);font:500 17px/1.4 var(--ui);overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 [hidden]{display:none!important}
 button,input{font:inherit;color:inherit}
-button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+button{background:none;border:0;padding:0;cursor:pointer}
+/* two fingers belong to the canvas, never to the browser's page zoom; lists scroll. A list elsewhere gets class scr. */
+*{touch-action:none}
+#sb,#sb *,#wv,#wv *,#wl,#wl *,.scr,.scr *{touch-action:pan-y}
+#sb .sn,#sb .sn *,#sb .st,#sb .st *{touch-action:pan-x pan-y}
 :focus{outline:none}
 :focus-visible{outline:2px solid var(--w);outline-offset:3px;border-radius:4px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

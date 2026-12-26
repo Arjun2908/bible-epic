@@ -11,6 +11,7 @@ function loop(now) {
   if (arcs) { if (arcs.off) { arcs.a -= .1; if (arcs.a <= 0) arcs = null; } else { arcs.a = Math.min(1, arcs.a + .06); arcs.t = Math.min(1.4, arcs.t + (RM ? 2 : .008)); } dirty = true; }
   if (dirty) { dirty = false; draw(now); if (wish.size) feed(); } else if (wish.size && frame % 6 === 0) { feed(); }
 }
+setInterval(() => { if (document.hidden && mode === 'walk' && !scene && playing && pos.u && pos.u.d) follow(); }, 1000); // with the screen locked nothing is drawn, but the voice goes on to the next episode
 async function boot() {
   size(); makeWeave(); const bar = $('lb'), prog = f => bar.style.width = f * 100 + '%';
   try {
