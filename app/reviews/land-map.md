@@ -90,3 +90,42 @@ No name clash (`check_data.py`).
 
 ## Not tested
 A real phone, Safari, a screen reader, larger system text, a real `openMovie` and the narration's sound. I did not check God the Father in the small paintings.
+
+---
+
+# Second round
+
+**Result: PASS.** All three blocks are gone, nothing new blocks. Two new faults should be fixed when the file is next open.
+Reviewer, 26 Dec 2026. Work reviewed: 1917fc8e, merged at 22bef42d. 360x640, 390x844, 844x390, one look on desktop; Chrome with touch emulation, the full data. `check_data.py` and `smoke.py`: all good. No page error.
+
+## The first round's faults
+| | Now |
+|---|---|
+| 1. One touch does two things | **Gone.** 176 touches on names, same five times of the story: no walk opened, no panel closed (sideways 45, 360 px 56, 390 px 75). |
+| 2. "Nobody knows where" | **Gone.** It is said only of Etham, Taberah and Mizpeh of Moab. All 13 known stops are on the line. |
+| 3. Watch and `canWatch` | **Gone.** Bethlehem and Jerusalem: a button exactly where `canWatch(u)` is true, none before it is known, and an open panel follows the change. A real film opened from Jerusalem's first row, and closing it came back to Jerusalem's panel. |
+| 4. First view | Good upright: Bethlehem, Jerusalem, Nazareth, Capernaum, Jericho, the Sea of Galilee, Hebron, Samaria and Joppa are all named at 360 and 390 px. Babylon and Rome too. Sideways: new fault B. |
+| 5. Paintings cover the land | Good. They hang at sea or on a short line; the lake and the Jordan stay open. |
+| 6. The place of the moment | Good at the times I looked at. "David and Goliath" names Bethlehem and the Valley of Elah upright; Paul's first journey fills the screen. Not counted again over all episodes. |
+| 7, 8. Row, verse, painting | **Gone.** 12 of 12 rows: verse, painting and second on the row are those that open, inside the scene. |
+| 9. Way back | **Gone.** 12 of 12 came back to the same panel, scrolled to the same place. |
+| 10, 11. Missing or slow | Gone. After a failed land.json the places came by themselves within 14 seconds. It says "The map is still loading." |
+| 12. Journeys on a phone | Good: stages, numbers on the map, "It is not the exact road." |
+| 13. Burning bush | Now under Moses. |
+| Small | Better: Antipatris, turning with a panel open, the name of the view button. The six ground pictures are let go when the Land closes (0 held after 8 times). Antioch in Syria's ground is still blurred. |
+
+## Asked for this round
+- **Lists scroll with a finger:** Places, Jerusalem, the ministry of Jesus and the list of journeys, up and down, at all three sizes; no row opened by accident.
+- **Stages:** Jesus 33 stops in 4 stages; Paul 15 (no stages), 22, 21 and 16 stops in 3 stages each. At all three sizes every stop is there, in order, with the place and verse of land.json. Each stage begins at the last stop of the one before, and nothing is lost. The same holds for Abraham, the exodus and David.
+
+## New, should fix
+**A. Touching a name can open another place.** Names that share a point open the main one. Time of Jesus: "Phoenicia" opens Tyre (all three sizes), "Samaria" the region opens the city. Time of David: "Ramah", Samuel's home, opens the other Ramah, which has the same short name, so nobody would notice. The right one is one touch further, under "At the same point". `tap()` should open the place whose name is shown (`p.face`).
+
+**B. Sideways, "Rome to Babylon" does not name Rome**, and the first view does not name Capernaum or Hebron.
+
+## New, small
+- In "The road" and "The cross", Bethany, the Mount of Olives, Gethsemane and Golgotha are only numbers in front of "Jerusalem" ("19, 20, 22, 24–26 Jerusalem"). Stop 21, Bethany beyond the Jordan, has a ring but no number at 360 px and sideways.
+- With "All" on a phone a few stops in crowded parts have a number but no name, or neither. The stages show them.
+
+## Not counted
+As agreed: "David and Goliath" sideways without Bethlehem, and Escape while walking. Not tested, as before: a real phone, Safari, a screen reader, larger text.
