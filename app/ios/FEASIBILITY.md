@@ -2,12 +2,31 @@
 
 Task `ios-feasibility`, 26 December 2026. Tested on free GitHub Macs with the iPhone simulator: iPhone 16 with iOS 18.6 and iPhone 17 with iOS 26.2. No real phone was used.
 
-**Short answer: yes.** The films play in Safari and in a native player, the canvas runs, and narration goes on while the screen is locked. Movie mode needs four changes before it works on an iPhone. Whether a real phone has enough memory is still open.
+**Short answer: yes.** The films play in Safari and in a native player, the canvas runs, and narration goes on while the screen is locked. The real movie mode and the Land work in the simulator too (next section). Whether a real phone has enough memory is still open.
 
 Each answer is marked **measured** (a run shows it), **inferred** (follows from the code or the numbers, not run), or **phone** (only a real phone can show it).
 
-Runs: [A, iOS 18.6](https://github.com/Arjun2908/bible-epic/actions/runs/51881775408), [B, iOS 26.2](https://github.com/Arjun2908/bible-epic/actions/runs/51885770648), [C, iOS 18.6](https://github.com/Arjun2908/bible-epic/actions/runs/51891603525), [D, iOS 26.2](https://github.com/Arjun2908/bible-epic/actions/runs/51895794705) (its iOS 26 half; the iOS 18 half repeats C and had not finished when this was written).
+Runs: [A, iOS 18.6](https://github.com/Arjun2908/bible-epic/actions/runs/51881775408), [B, iOS 26.2](https://github.com/Arjun2908/bible-epic/actions/runs/51885770648), [C, iOS 18.6](https://github.com/Arjun2908/bible-epic/actions/runs/51891603525), [D, iOS 26.2](https://github.com/Arjun2908/bible-epic/actions/runs/51895794705) (its iOS 26 half was used), [E, iOS 26.2](https://github.com/Arjun2908/bible-epic/actions/runs/51916148031), [F, iOS 26.2](https://github.com/Arjun2908/bible-epic/actions/runs/51918112641).
 The numbers are in the job log of each run (lines starting `LOG`, `MEM` and `SCREEN`). The screenshots are in the run's artifact.
+
+## The real movie mode and the Land
+Run on the page as merged at ba257c76, on iOS 26.2 with real touches. Runs E and F, the only two attempts. **Measured**, unless marked.
+
+| Step | In the app (E) | In Safari (E and F) |
+|---|---|---|
+| Watch button while walking | There, and can be touched | The same |
+| Tap Watch | Opens at the right second (284.47 = 278.97 in the episode + 5.5) and is not muted. Picture after 3.3 s | Right second, not muted. Picture after 1.5 and 3.1 s |
+| Black gap | None: the middle of the recorded screen never fell below 37 of 255 | None: never below 30 |
+| Leave by swiping down | Same moment (film 298.75, episode 293.25) | Same moment |
+| Turn sideways while walking | Starts with sound after 2.6 s | Starts **silent, with "Tap for sound"** (E); one tap brought the sound |
+| Turn back | Closes 0.1 s from the last film second | Closes 0.7 s from it in E, on a machine drawing 2 frames a second; 0.0 in F |
+| Touch Bethlehem in the Land | Its panel opens (14 scenes) and scrolls | The same |
+
+"With sound" means the player was playing, not muted, and had its sound track. A simulator run cannot hear it.
+
+**Two things to do**
+1. **Sound on a turn in Safari.** Call `load()` on both empty players in the first ordinary tap. In F the test page did this from outside, and the turn then started the film unmuted, without "Tap for sound". One run only. This corrects my earlier advice: building the players on `ready` is not enough.
+2. **The page came back 96 points too short in the app** (778 instead of 874) after Watch and leaving. Those 96 points are the space for the clock and the home bar. The likely cause is the page's own full-screen call, which my shell allowed; it did not happen after a turn, where that call is refused. The shell now forbids it, since the page fills the screen anyway. **Not confirmed:** in F the app opened slowly, the test's first tap came too early, and it never reached an episode. That is a fault of the test, not of the app.
 
 ## Answers
 | Question | Answer | Evidence | What it means |
@@ -22,20 +41,14 @@ The numbers are in the job log of each run (lines starting `LOG`, `MEM` and `SCR
 | Canvas limits? | One canvas may hold 8192 x 8192 = 67.1 million pixels; 8193 x 8192 fails. 100 canvases with 1,678 MB together met no limit. **Measured.** | A, B. | Our canvas is 3.2 million pixels and the widest sheet 9.9 million. The total on a phone may be lower: **phone**. |
 | 4. Does narration go on with the screen locked? | **Yes in a native app with the audio background mode. The page's narration went on too, in the app and in Safari.** **Measured** for one minute each. | The control app, with no sound, was put to sleep and said nothing for over a minute. With narration it reported every second and the sound had moved on by the full time (B, C, D). Canvas narration: C and D. | While locked, the page draws nothing, and the step to the next episode hangs on drawing. So narration will stop at the end of the episode (**inferred** from `main.js` and `walk.js`). |
 | 5. Does a turn reach the page? | **Yes.** `orientationchange`, `resize`, `screen.orientation` and `matchMedia` all fire. At `orientationchange` the page still has its old size; `resize` comes about 0.1 to 0.3 s later. **Measured.** | A, B, C, D. | Read the size at `resize`, as movie mode does. With the phone's rotation lock on, no event is expected: **phone**. |
-| May the film start with sound on a turn? | In Safari, **only in a video element that was already on the page at an earlier tap.** One made after the turn is refused: `NotAllowedError`. **Measured.** | B, C, D. The earlier tap only started the narration and did not touch the video. | Build the video elements before the first tap. In the app the limit is switched off in `CanvasScreen.swift` (**inferred**, not run). |
+| May the film start with sound on a turn? | In Safari, **only in a video element that was loaded during an earlier tap.** Being on the page is not enough. **Measured.** In the app, yes. | B, C, D: a video made after the turn is refused (`NotAllowedError`); one given its film during an earlier tap plays. E: the players of movie mode were on the page but empty, and were refused. F: after `load()` on them in an earlier tap, they played with sound. | Call `load()` on both empty players in the first tap. The app's web view has the limit switched off in `CanvasScreen.swift`. |
 | Can the page fill the screen? | **Not in Safari.** `requestFullscreen` does not exist on iPhone. Sideways, the page gets 852 x 343 of 393 points at best, and 874 x 296 of 402 on iOS 26 with several tabs open. A tapped video can fill the screen with Apple's own controls. **In the app, the page gets the whole screen.** **Measured.** | A, B, C, D. | True full-screen movie mode with our own controls needs the app. Opening the site from a Home Screen icon may also do it: not tested. |
 
 ## The three native films that stood still
 All in run D: `companion-11` (it played later in the same run), `story-06` and `story-10`. The jump to 900 s was reported done after 36 to 84 ms, where it normally takes 160 to 1,500 ms, and then time did not move. The same films played in A, B and C, and in Safari in D. It could be the simulator, the busy machine, or a real race between jumping and playing. The probe passes even when a film fails, so read the log and not only the green tick.
 
-## What `movie.js` needs for iPhone
-Read from `main` at 0a052e44. Not run in Safari in this form.
-1. **Say the type.** `probe()`, `load()` and the preparing of the next film set `v.src = url`. On an iPhone `probe()` therefore fails and the Watch button never appears. Put a `<source>` with `type = 'video/mp4'` in the video instead.
-2. **Follow the consequences.** Errors then come from the `<source>` element, do not bubble, and leave `video.error` empty. `empty()`, `reveal()` and the error listener look at `src`, so they need the same change.
-3. **Build the player early.** `room()` makes the video elements only when the film opens. Call it once on `ready`. Otherwise a turn of the phone in Safari shows the film without starting it.
-4. **Open again after a stall.** Safari gives no error when a link has lapsed. `alive()` only asks if the address answers. It should, because GitHub then makes a new link, so the wait would never end. Load the film again at the same second.
-
-It already copes with a missing `requestFullscreen`.
+## What `movie.js` needed for iPhone
+Built and merged: a typed `<source>`, errors read from it, the players made on `ready`, and a film that stands still is opened again. Still open: `load()` in the first tap, above. Opening again after a stall was not run in the simulator with the real page.
 
 ## Does narration join without a gap in WebKit?
 **Not tested.** These runs show that pieces follow each other and that sound goes on across a join. They do not show whether `decodeAudioData` removes the encoder's silence, and they used the older `voice.js`. To settle it, compare the decoded length of a piece with its true sample count, which the new `voice.js` already works out in `lead()`.
@@ -54,9 +67,9 @@ It already copes with a missing `requestFullscreen`.
 - Downloads for offline use, and the canvas served from inside the app.
 
 ## Recommended
-1. Movie: the four changes above, then a run of the real movie mode in the simulator, which has not been done.
-2. Canvas: the `touch-action` fix, and a cache limit counted in megabytes for phones. A start would be 200 MB, to be settled on a real phone.
-3. iPhone app: SwiftUI around the canvas, with the native film player (and its watchdog) and native narration, which also moves on at the end of an episode.
+1. Movie: `load()` on both players in the first tap.
+2. Canvas: the `touch-action` fix if it is not in yet, and a cache limit counted in megabytes for phones. A start would be 200 MB, to be settled on a real phone.
+3. iPhone app: first check that the page keeps its height after leaving a film. Then SwiftUI around the canvas, with the native film player (and its watchdog) and native narration, which also moves on at the end of an episode.
 
 ## Running it again
 Push a change in `app/ios/` to a branch named `app/ios-...`. `.github/workflows/ios.yml` runs `probe/run.sh`, which builds the app (`project.yml`, no signing), starts a simulator and runs `Probes/Probes.swift`. Test data comes from the branch `app/ios-fixture`, which is never merged and can be deleted when no more runs are needed.
