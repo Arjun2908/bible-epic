@@ -44,3 +44,4 @@
   body.land:has(#sheet:not([hidden])) #landt{display:none}
 }
 @media (max-width:400px){.lsb{gap:11px}.lsb canvas{width:92px;height:52px}.lsb b{font-size:18px}.ls .t{padding:0 6px}}
+.lg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}.lg .ch{padding:0 2px;font-size:15px}
