@@ -76,12 +76,12 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
 
   /* ---------- the two video players: one plays, the other gets the next film ready ---------- */
   const empty = v => { v.film = -1; v.pause(); clear(v); v.load(); }, stale = v => Date.now() - v.got > LAPSE; // a film's address works for about an hour
-  const fill = (v, f) => { v.film = f; v.got = Date.now(); put(v, films[f].url, () => v.broke()); };
+  const fill = (v, f) => { v.film = f; v.shownAt = -9; v.got = Date.now(); put(v, films[f].url, () => v.broke()); };
   function listen(v) {
     v.film = -1; const mine = () => M && M.v === v && !M.closing;
     const seen = t => { if (mine() && !M.shown && !v.seeking && M.drag == null && Math.abs(t - M.want) < 1.5) reveal(); };
     if (v.requestVideoFrameCallback) { const f = (n, m) => { v.shownAt = m.mediaTime; seen(m.mediaTime); v.requestVideoFrameCallback(f); }; v.requestVideoFrameCallback(f); }
-    v.addEventListener('timeupdate', () => { if (v.readyState > 2 && (!v.requestVideoFrameCallback || v.currentTime > M?.want + .4)) seen(v.currentTime); }); v.addEventListener('seeked', () => requestAnimationFrame(() => { if (v.readyState > 1) seen(v.currentTime); })); // a paused film shows its one new frame before it says that it has arrived
+    v.addEventListener('timeupdate', () => { if (v.readyState > 2 && (!v.requestVideoFrameCallback || v.currentTime > M?.want + .4)) seen(v.currentTime); }); v.addEventListener('seeked', () => { const at = M && M.want, f = v.film; if (!v.requestVideoFrameCallback) { requestAnimationFrame(() => { if (v.readyState > 1) seen(v.currentTime); }); return; } seen(v.shownAt); setTimeout(() => { if (v.paused && M && M.want === at && v.film === f && v.readyState > 1) seen(v.currentTime); }, 1200); }); // 'seeked' alone does not mean that a picture is on the screen: in WebKit it was still black. A paused film shows its one new frame before it says that it has arrived
     v.addEventListener('loadedmetadata', () => { if (mine() && Math.abs(v.currentTime - M.want) > .5) v.currentTime = M.want; });
     v.addEventListener('progress', () => { if (mine()) M.heard = performance.now(); });
     v.addEventListener('waiting', () => { if (mine() && !M.since) M.since = M.heard = performance.now(); }); v.addEventListener('playing', () => { if (mine() && M.shown) M.since = 0; });
