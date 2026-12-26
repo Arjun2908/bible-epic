@@ -20,5 +20,5 @@ for t in ${TESTS:-testLocked testCanvasInApp testCanvasLimits testSafariTurn tes
 done | tee "$OUT/tests.txt"
 xcrun simctl spawn "$UDID" log show --last 40m --style compact --predicate 'process CONTAINS "WebContent" AND (eventMessage CONTAINS[c] "canvas" OR eventMessage CONTAINS[c] "jetsam" OR eventMessage CONTAINS[c] "memory")' 2>/dev/null | head -200 > "$OUT/webcontent-log.txt"
 find ~/Library/Logs/DiagnosticReports -name '*.ips' -newer "$OUT/machine.txt" -exec cp {} "$OUT/" \; 2>/dev/null
-kill $SERVER; python3 "$IOS/probe/report.py" "$OUT" | tee "$OUT/report.txt"; swift "$IOS/probe/read.swift" "$OUT"/*.png | tee "$OUT/screens.txt"
+kill $SERVER; python3 "$IOS/probe/report.py" "$OUT" | tee "$OUT/report.txt"; swift "$IOS/probe/read.swift" "$OUT"/*.png | tee "$OUT/screens.txt"; ls "$OUT"/*.mov > /dev/null 2>&1 && swift "$IOS/probe/black.swift" "$OUT"/*.mov 2> /dev/null
 head -c 6000 "$OUT/webcontent-log.txt"; ! grep -q BAD "$OUT/tests.txt"

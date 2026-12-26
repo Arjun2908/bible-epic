@@ -14,9 +14,9 @@ jobs:
   probe:
     strategy:
       fail-fast: false
-      max-parallel: 1 # a second Mac asked for at the same time was refused for lack of capacity every time
+      max-parallel: 1 # a second Mac at the same time was refused every time
       matrix:
-        include: [{ os: macos-15, ios: 26 }, { os: macos-15, ios: 18 }]
+        include: [{ os: macos-15, ios: 26 }] # { os: macos-15, ios: 18 } works too
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
@@ -32,8 +32,8 @@ jobs:
       - run: app/ios/probe/run.sh fixture /tmp/film.mp4 out
         env:
           IOS_MAJOR: ${{ matrix.ios }}
-          # Everything at once is too slow for 45 minutes. When the canvas changes, run: testCanvasInApp testCanvasLimits testCanvasInSafari
-          TESTS: testLocked testSafariTurn testNativeFilms testSafariFilms
+          # Everything at once is too slow for 45 minutes. The others: testLocked testSafariTurn testNativeFilms testSafariFilms testCanvasInApp testCanvasLimits testCanvasInSafari
+          TESTS: testMovieInApp testMovieInSafari
       - uses: actions/upload-artifact@v4
         if: always()
         with:

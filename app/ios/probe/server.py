@@ -1,11 +1,18 @@
 """Serves the app, the fixture and a film to the simulator, and writes down what the pages, the app and the tests report.
 usage: server.py SITE_DIR FILM.mp4 OUT_DIR UDID   (port 8805)"""
-import http.server,json,os,re,subprocess,sys,threading,time,urllib.parse
+import http.server,json,os,re,signal,subprocess,sys,threading,time,urllib.parse
 SITE,FILM,OUT,UDID=sys.argv[1:5]; HERE=os.path.dirname(os.path.abspath(__file__)); os.makedirs(OUT,exist_ok=True)
 T0=time.time(); LOCK=threading.Lock(); EVENTS=set(); CMDS=[]; SHOTS=[0]; LOG=open(OUT+'/log.jsonl','a',buffering=1)
 def log(**k):
     with LOCK: EVENTS.add(k.get('ev')); LOG.write(json.dumps({'at':round(time.time()-T0,2),**k})+'\n')
 def sh(*a): return subprocess.run(a,capture_output=True,text=True,timeout=50).stdout
+FILMING=[None]; GAVE=[]
+def film(name):
+    """Record the screen until the next call. An empty name only stops."""
+    if FILMING[0]: FILMING[0].send_signal(signal.SIGINT); FILMING[0].wait(30); FILMING[0]=None; log(ev='recording stopped')
+    if name:
+        FILMING[0]=p=subprocess.Popen(['xcrun','simctl','io',UDID,'recordVideo','--codec=h264','--force',f'{OUT}/{name}.mov'],stderr=subprocess.PIPE,text=True)
+        said=p.stderr.readline(); log(ev='recording',name=name,said=said.strip()[:80])
 def shot(name):
     with LOCK: SHOTS[0]+=1; f=f"{SHOTS[0]:02d}-{re.sub('[^A-Za-z0-9]+','-',name)}.png"
     sh('xcrun','simctl','io',UDID,'screenshot',f'{OUT}/{f}'); log(ev='screenshot',file=f)
@@ -33,8 +40,14 @@ class H(http.server.BaseHTTPRequestHandler):
         if p=='/shot': shot(q); return s.text('ok')
         if p=='/mem': memory(q); return s.text('ok')
         if p=='/simctl': a=json.loads(b); log(ev='simctl',did=a,said=sh('xcrun','simctl',a[0],UDID,*a[1:])[:200]); return s.text('ok')
+        if p=='/film': film(q); return s.text('ok')
         if p=='/cmd': CMDS.append(b); return s.text('ok')
+        if p=='/ask': # run it in the page and bring back what it gives
+            n=len(GAVE); CMDS.append(b); t=time.time()
+            while len(GAVE)==n and time.time()-t<15: time.sleep(.1)
+            return s.text(json.dumps(GAVE[-1]) if len(GAVE)>n else 'null')
         e=json.loads(b); e.setdefault('from','page'); log(**e)
+        if e['ev']=='did': GAVE.append(e.get('gave'))
         if e['ev']=='shot': shot(e['name'])
         s.text(CMDS.pop(0) if p=='/beat' and e['visible']=='visible' and CMDS else '')
     def do_GET(s):

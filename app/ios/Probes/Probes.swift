@@ -16,7 +16,7 @@ final class Probes: XCTestCase {
     func mem(_ n: String) { ask("/mem?" + n, "", 60) }
     func js(_ code: String, _ wait: Double = 3) { ask("/cmd", code); sleep(wait) }
     func sleep(_ s: Double) { Thread.sleep(forTimeInterval: s) }
-    func note(_ s: String) { ask("/log", "{\"ev\":\"step\",\"from\":\"test\",\"step\":\"\(s)\"}") }
+    func note(_ s: String) { ask("/log", "{\"ev\":\"step\",\"from\":\"test\",\"step\":\"\(s.replacingOccurrences(of: "\"", with: "'"))\"}") }
     func seen(_ ev: String, within s: Double) -> Bool { let end = Date() + s; while Date() < end { if ask("/seen?" + ev) == "yes" { return true }; sleep(1) }; return false }
     func tap(_ a: XCUIApplication, _ x: Double = 0.5, _ y: Double = 0.45) { a.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)).tap() }
     func browse(_ path: String) { note("safari " + path); safari.launch(); XCUIDevice.shared.system.open(URL(string: host + path)!); sleep(6) }
@@ -70,6 +70,30 @@ final class Probes: XCTestCase {
     func testNativeFilms() {
         app.launchArguments = ["-log", "YES", "-probe", "film"]; app.launch()
         XCTAssert(seen("native-done", within: 600)); shot("native-films-done")
+    }
+
+    // Movie mode and the Land as they are on the page, touched like a hand would
+    func testMovieInApp() { app.launchArguments = ["-log", "YES"]; app.launch(); movie(app, "app") }
+    func testMovieInSafari() { browse("/"); movie(safari, "safari") }
+
+    func movie(_ a: XCUIApplication, _ n: String) {
+        let page = a.webViews.firstMatch, watch = page.buttons["Watch the film from here"]
+        func drag(_ x: Double, _ y0: Double, _ y1: Double) { a.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y0)).press(forDuration: 0.05, thenDragTo: a.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y1))) }
+        func ask_(_ code: String) -> Any? { let t = ask("/ask", code); return try? JSONSerialization.jsonObject(with: Data(t.utf8), options: .fragmentsAllowed) }
+        sleep(12); tap(a); sleep(7); js(Self.toRevelation, 7); tap(a); sleep(5)
+        note("1 \(n): Watch button there: \(watch.waitForExistence(timeout: 25)), can be touched: \(watch.exists && watch.isHittable), at \(watch.exists ? "\(watch.frame)" : "-")"); shot(n + "-1-walk")
+        tap(a, 0.5, 0.2); sleep(6) // narration, so that the turn is not the first thing the page does
+        ask("/film?" + n + "-turn", ""); note("4 \(n): turned sideways"); XCUIDevice.shared.orientation = .landscapeLeft; sleep(14); shot(n + "-4-turned"); ask("/film", "")
+        note("4 \(n): tapped"); tap(a, 0.5, 0.5); sleep(5); note("4 \(n): turned back"); XCUIDevice.shared.orientation = .portrait; sleep(6); shot(n + "-4-back")
+        _ = watch.waitForExistence(timeout: 20); ask("/film?" + n + "-watch", ""); note("2 \(n): Watch tapped"); if watch.exists { watch.tap() }; sleep(12); shot(n + "-2-film"); ask("/film", "")
+        note("3 \(n): swiped down"); ask("/film?" + n + "-leave", ""); drag(0.5, 0.35, 0.75); sleep(5); shot(n + "-3-left"); ask("/film", "")
+        page.buttons["Whole Bible"].firstMatch.tap(); sleep(3); let land = page.buttons["Land"].firstMatch; land.tap(); sleep(14); shot(n + "-5-land")
+        let q = ask_("(() => { const r = document.querySelector('#nav [data-m=land]').getBoundingClientRect(), b = Land.placed.find(b => !b.dot && b.who.name === 'Bethlehem') || Land.placed.find(b => b.who.name === 'Bethlehem'); return { nav: r.top + r.height / 2, x: b && b.x + b.w / 2, y: b && b.y + b.h / 2, w: b && b.w, h: b && b.h, still: Land.still, held: Land.held } })()") as? [String: Any]
+        note("5 \(n): Bethlehem on the page at \(q.map { "\($0)".replacingOccurrences(of: "\n", with: " ") } ?? "not found")")
+        guard let b = q, let x = b["x"] as? Double, let y = b["y"] as? Double, let nav = b["nav"] as? Double else { return XCTFail("no Bethlehem") }
+        a.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: x, dy: y + land.frame.midY - nav)).tap(); sleep(4); shot(n + "-5-bethlehem")
+        let panel = "({ open: !$('sheet').hidden, title: $('sh').textContent, text: $('sb').textContent.slice(0, 90), rows: $('sb').querySelectorAll('.li, button').length, tall: $('sb').scrollHeight, seen: $('sb').clientHeight, at: $('sb').scrollTop, page: [scrollY, innerWidth, visualViewport.scale] })"
+        _ = ask_(panel); drag(0.5, 0.8, 0.55); sleep(3); _ = ask_(panel); shot(n + "-5-scrolled"); note("end " + n)
     }
 
     // 4. The screen locked for a minute. Started with simctl, because an app that a test has started may be kept awake by the test.
