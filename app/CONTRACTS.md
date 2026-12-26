@@ -52,4 +52,14 @@ Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` fir
 - Credits for OpenBible.info, OpenStreetMap and Natural Earth are on the land's own panel.
 
 ## Packed data (data/)
-`python3 data/index.py` packs everything; with part numbers it packs the small edition. Packs are valid WebP files with extra data after the picture, read by byte range (`files.js`). If the voice moves out of the packs, `voice.js` hides that from everyone else: `speak(u,t)`, `hush()`, `clock()` stay the same.
+`python3 app/data/index.py` packs everything into about 970 MB; with part numbers it packs the small edition. Packs are valid WebP files with extra data after the picture, read by byte range (`files.js`).
+| Folder | Holds |
+|---|---|
+| `p/` | per part: words, shots and descriptions, and the canvas blocks at two sizes |
+| `h/` | per part: every painting at 640x360 |
+| `m/` | small canvas pictures that load first |
+| `a/` | per part: the voice in pieces of about a minute, `u.d.a = [[start second, offset, length, samples, encoder delay]]` |
+| `s/` | the eight scenes |
+| root | `index.json`, `find.json`, `micro.webp`, `faces.webp`, `echo.webp`, `start.webp` |
+
+The whole site stays under 1,000,000,000 bytes: page, map and everything else beside the packs may use 30 MB. The voice is only reached through `speak(u,t)`, `hush()` and `clock()`.
