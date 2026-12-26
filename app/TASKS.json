@@ -151,7 +151,7 @@
    "done_when": [
     "Clear yes or no, with screenshots, for films, canvas memory and locked-screen sound"
    ],
-   "state": "doing"
+   "state": "done"
   },
   {
    "id": "land-join",
@@ -270,6 +270,21 @@
     "Arjun has a paid Apple developer account"
    ],
    "state": "waits for Arjun"
+  },
+  {
+   "id": "movie-iphone",
+   "agent": "movie",
+   "wave": 1,
+   "title": "Movie mode works in iPhone Safari",
+   "needs": [
+    "movie-core",
+    "ios-feasibility"
+   ],
+   "done_when": [
+    "The four changes in ios/FEASIBILITY.md are built and tested",
+    "Checked in the simulator"
+   ],
+   "state": "doing"
   }
  ]
 }

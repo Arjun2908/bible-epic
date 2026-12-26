@@ -1,0 +1,11 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Limits probe</title><body style="background:#111;color:#eee;font:12px ui-monospace,monospace;padding:70px 12px"><pre id="o"></pre>
+<script>
+const o = document.getElementById('o'), send = (ev, more) => { o.textContent += JSON.stringify(more || ev) + '\n'; return fetch('/log', { method: 'POST', body: JSON.stringify({ ev, ...more }) }); };
+const paint = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); if (!x) return null; x.fillStyle = '#f00'; x.fillRect(0, 0, w, h); return x.getImageData(w - 1, h - 1, 1, 1).data[0] === 255 ? c : null; };
+(async () => {
+  for (const [w, h] of [[4096, 4096], [4097, 4096], [8192, 4096], [8192, 8192], [8193, 8192], [16384, 4096], [16384, 8192]]) { let ok = false; try { const c = paint(w, h); ok = !!c; if (c) c.width = c.height = 0; } catch (e) { ok = String(e); } await send('limit-one', { w, h, ok }); }
+  const keep = []; let why = 'stopped by the test at 1600 MB';
+  while (keep.length < 100) { let c = null; try { c = paint(2048, 2048); } catch (e) { why = String(e); } if (!c) { if (why[0] === 's') why = 'the next canvas stayed empty'; break; } keep.push(c); if (keep.length % 10 === 0) await send('limit-many', { mb: Math.round(keep.length * 16.78) }); await new Promise(r => setTimeout(r, 30)); }
+  await send('limit-total', { canvases: keep.length, mb: Math.round(keep.length * 16.78), why }); window.keep = keep; send('limits-done');
+})();
+</script>

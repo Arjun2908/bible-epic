@@ -3,7 +3,7 @@
 Change this file first, then the code. Only the lead changes it.
 
 ## The page
-Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` first, `main` last. They share one scope, so a top-level name exists once in the whole app (`check_data.py` enforces it). No framework, no build step. Text goes in with `textContent`, never `innerHTML`.
+Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` first, `main` last. They share one scope, so a top-level name exists once in the whole app (`check_data.py` enforces it). No framework, no build step. Text goes in with `textContent`, never `innerHTML`. A list that scrolls outside the shared panels gets the class `scr`; everything else ignores the browser's own touch gestures.
 
 **Shared state**
 | Name | Meaning |
