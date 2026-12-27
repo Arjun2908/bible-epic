@@ -8,3 +8,7 @@ Automated pipeline for "Bible But Interactive": a painterly, narrated video tell
 - `pipeline/`: BSB text builder, accuracy gate, xAI client, art generator, contact sheets.
 - `.github/workflows/generate.yml`: runs generation with the `XAI_API_KEY` repository secret.
 - `review/<id>/`: small contact sheets of every generated take. Full-size media lives in the release named after the episode.
+
+## Copyright
+
+© 2026 Arjun. All rights reserved, with the exceptions named in [COPYRIGHT.md](COPYRIGHT.md). The Bible text is in the public domain.

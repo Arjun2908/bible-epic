@@ -114,7 +114,7 @@ def keys(b):
     def said(): return said_(g)
     seen=[]
     for _ in range(12): tab(); seen.append(g.evaluate(foc)); g.evaluate("document.activeElement===document.body||document.activeElement.matches(':focus-visible')&&parseFloat(getComputedStyle(document.activeElement).outlineWidth)>=2") or bad.append('keys: no visible focus on '+seen[-1])
-    print('keys tab order at home',seen); p.ok('Tab reaches the canvas, the three buttons and the menu',"s=>['c','hb','hi','Canvas','Land','People','Echoes','Find','Together'].every(x=>s.includes(x))",seen)
+    print('keys tab order at home',seen); p.ok('Tab reaches the canvas, the buttons and the menu',"s=>['c','hb','hi','ha','Canvas','Land','People','Echoes','Find','Together'].every(x=>s.includes(x))",seen)
     # the arrow keys
     g.evaluate('cv.focus()'); K.press('ArrowRight'); s=said(); print('keys said',s); p.ok('whole canvas: an arrow key names an episode','s=>s.length===1&&/paintings/.test(s[0])',s); a=g.evaluate('chosen.u.i'); K.press('ArrowRight'); p.ok('and moves to the next one',f'chosen.u.i==={a}+1'); K.press('ArrowDown'); p.ok('down goes to another line',f'chosen.u.y>U[{a}].y'); said(); p.look('ring-episode',False)
     for _ in range(9): K.press('+')

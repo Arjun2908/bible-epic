@@ -1,0 +1,56 @@
+name: website
+# Puts the app online at https://arjun2908.github.io/bible-epic/ : the page from this commit and the full data of the latest good data build (app-data.yml).
+# Started by hand only. Arjun said yes to the public address on 27 Dec 2026. Needs, once: Settings > Pages > Source: GitHub Actions.
+on:
+  workflow_dispatch:
+    inputs:
+      listed: {description: "let search engines list the site", type: boolean, default: false}
+permissions:
+  contents: read
+concurrency:
+  group: website
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - id: data
+        name: Find the latest data build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=app-data-full&per_page=30" --jq '.artifacts[]|select(.expired|not)|select(.workflow_run.head_repository_id==.workflow_run.repository_id)|.workflow_run.id' > /tmp/runs
+          for id in $(cat /tmp/runs); do
+            if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.path+" "+(.conclusion//"")')" = ".github/workflows/app-data.yml success" ]; then echo "run=$id" >> "$GITHUB_OUTPUT"; echo "Data of run $id" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          done
+          echo "::error::No data build found. Start the workflow 'app data' first."; exit 1
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /app/
+            /compile/
+            /episodes/*/episode.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with: {name: app-data-full, path: /tmp/data, run-id: "${{ steps.data.outputs.run }}", github-token: "${{ github.token }}"}
+      - run: python3 app/tests/check_data.py . && python3 app/data/compare.py /tmp/data app/data/tables/full.json
+      - run: python3 app/tests/site.py /tmp/data /tmp/site https://arjun2908.github.io/bible-epic/ ${{ inputs.listed && 'listed' || '' }}
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: /tmp/site}
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

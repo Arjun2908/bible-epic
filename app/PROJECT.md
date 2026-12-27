@@ -20,7 +20,7 @@ The whole Bible is one painting, and you are inside it. Every agent reads this f
 | Voice everywhere | All 30.5 hours of narration, at one level | built; whole site under 1 GB |
 | Data | Rebuilt from a clean checkout by one command, in GitHub Actions | built |
 | iPhone app | Canvas, native films, lock screen, downloads | runs in the simulator; never on a real phone |
-| Website | One public address | waits for Arjun's yes |
+| Website | https://arjun2908.github.io/bible-epic/ | Arjun said yes on 27 Dec 2026. `site.yml` puts it online, started by hand. Not listed by search engines and not announced yet |
 
 ## Facts already checked (25 Dec 2026)
 - The 48 films are 63.4 GB, 1080p, about 5 Mbit/s, with captions in the picture. Chrome plays them straight from the GitHub releases: opened in 0.7 s, jumped to 15:00 in 1.1 s. Safari plays them only through `<source type="video/mp4">`; signed addresses lapse after about an hour.
@@ -48,7 +48,7 @@ The whole Bible is one painting, and you are inside it. Every agent reads this f
 1. **Side by side:** movie, land-data, land-map (starts on the draft places), data, iphone feasibility. The reviewer checks each as it lands.
 2. **Then:** canvas polish, iphone app, land joined to movie and people.
 3. **Then:** launch rehearsal: the full site on a private address, real phones, church-night test.
-4. **Gate:** public launch only after Arjun says yes.
+4. **Gate:** the address is public (yes on 27 Dec 2026). Telling people about it, and letting search engines list it, wait for Arjun.
 
 `TASKS.json` is the list. It says what each task needs and when it is done.
 
