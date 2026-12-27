@@ -11,13 +11,15 @@ The whole Bible is one painting, and you are inside it. Every agent reads this f
 - **No money.** No picture, clip or voice is generated. `GENERATION_OVER` stays. The xAI key is never asked for, printed or used.
 
 ## The release we are building
-| Part | What the user gets | State (26 Dec 2026) |
+| Part | What the user gets | State (27 Dec 2026) |
 |---|---|---|
-| Canvas | All 19,989 paintings, people, echoes, find, together | built |
-| Movie mode | From any moment, the finished film fills the screen; leave and you are at the same moment | built, reviewed, merged; iPhone version waits for a simulator check |
-| The land | The story on a painted map: tap a place, see everything that happened there | built, reviewed twice, merged |
-| Voice everywhere | All 30.5 hours of narration, at one level | built; whole site 972 MB |
-| iPhone app | The same app, native where it matters | feasibility proven in the simulator (`ios/FEASIBILITY.md`); app not built |
+| Canvas | All 19,989 paintings, people, echoes, find, together | built; faster, lighter, usable without sight or touch |
+| Movie mode | From any moment, the finished film fills the screen; leave and you are at the same moment | built; checked in the iPhone simulator |
+| The land | The story on a painted map, and where each person's life happened | built and reviewed |
+| Words | The printed Berean Standard Bible, letter for letter, on every screen | built. In 14 passages the voice and the films leave words out (`films-words`) |
+| Voice everywhere | All 30.5 hours of narration, at one level | built; whole site under 1 GB |
+| Data | Rebuilt from a clean checkout by one command, in GitHub Actions | built |
+| iPhone app | Canvas, native films, lock screen, downloads | runs in the simulator; never on a real phone |
 | Website | One public address | waits for Arjun's yes |
 
 ## Facts already checked (25 Dec 2026)

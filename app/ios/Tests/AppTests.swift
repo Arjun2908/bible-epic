@@ -24,7 +24,7 @@ final class AppTests: XCTestCase {
 
     func home() { app.launch(); atHome() }
     func atHome() {
-        XCTAssert(page.waitForExistence(timeout: 30)); wait(6); tap(0.5, 0.3)
+        XCTAssert(page.waitForExistence(timeout: 30)); wait(6); if !page.buttons["Begin at the beginning"].exists { tap(0.5, 0.3) } // a touch cuts the opening short; once the opening is over, it would go into the canvas
         XCTAssert(page.buttons["Begin at the beginning"].waitForExistence(timeout: 90), "the canvas did not open"); wait(2)
     }
     /// Goes to a verse through Find.
