@@ -120,7 +120,7 @@ const [openMovie, closeMovie, canWatch, movieState] = (() => {
   /* ---------- in and out ---------- */
   const theme = document.querySelector('meta[name=theme-color]'), own = theme && theme.content, bars = c => { if (theme) theme.content = c || own; }; // an iPhone page cannot hide the browser's bars, so they turn black with the film
   function open(u = pos.u, t = pos.t) {
-    if (M || !can(u)) return false; const [f, j] = spot.get(u.id), a = films[f].units[j], s = a[1] + clamp(t || 0, 0, a[2] - .05), o = room();
+    if (M || !can(u)) return false; const [f, j] = spot.get(u.id), a = films[f].units[j], s = a[1] + clamp(t || 0, 0, a[2] - .05); if (handFilm(f, s, u, { films, locate, picAt, seat, still })) return true; const o = room();
     const walked = mode === 'walk' && !scene && pos.u === u; if (scene) leaveScene(); stop(); closeSheet(true); settle();
     M = { f, u, v: o.vids[0], want: s, shown: false, first: true, tries: 0, seat: walked, keep: walked, stop: stopAt, turned: innerWidth > innerHeight, k: -1, stalls: 0, fresh: 0, quiet: false, back: walked ? backTo : null, born: performance.now(), heard: performance.now() }; mode = 'movie'; side = M.turned;
     btn.hidden = true; pos.u = u; pos.t = t; for (const v of o.vids) v.muted = false; load(M.v, f, s); run(); // inside the tap, so the sound is allowed
