@@ -15,7 +15,7 @@ grep -E "warning:" "$OUT/build.txt" | grep "$IOS/Emmaus" | sed "s|$IOS/||" | sor
 xcrun simctl bootstatus "$UDID" -b > /dev/null
 python3 "$IOS/check/server.py" "$DATA" "$FILM" "$OUT" "$UDID" & SERVER=$!
 BAD=0
-for t in ${TESTS:-testFilm testStall testDownloads testScene testLocked}; do
+for t in ${TESTS:-testFilm testStall testDownloads testScene testPageEnds testLocked}; do
   S=$(date '+%Y-%m-%d %H:%M:%S'); echo "=== $t"; xcodebuild test-without-building "${X[@]}" -only-testing "Tests/AppTests/$t" > "$OUT/$t.txt" 2>&1 && echo "PASSED $t" || { echo "FAILED $t"; grep -E 'error:' "$OUT/$t.txt" | sed 's/.*error: //' | head -8; BAD=1; }
   xcrun simctl spawn "$UDID" log show --start "$S" --style compact --predicate 'subsystem == "app.emmaus"' 2> /dev/null | grep app.emmaus: | sed -E 's/^[0-9-]+ ([0-9:.]+) .*\[app\.emmaus:app\] /\1 APP /' | tee -a "$OUT/app.txt"
   [ $t = testLocked ] && xcrun simctl spawn "$UDID" log show --start "$S" --info --style compact --predicate '(process == "mediaremoted" OR process == "SpringBoard") AND (eventMessage CONTAINS[c] "emmaus") AND (eventMessage CONTAINS[c] "playing" OR eventMessage CONTAINS[c] "remote")' 2> /dev/null | cut -c1-420 | awk '!s[substr($0,60,120)]++' | head -70

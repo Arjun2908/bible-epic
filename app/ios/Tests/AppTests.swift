@@ -56,6 +56,12 @@ final class AppTests: XCTestCase {
         mac("/record?stall"); mac("/stall"); wait(90); mac("/record"); shot("after the stall"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
     }
 
+    /// iOS ends the page when memory runs out. The voice goes on, and the page comes back to where the voice is.
+    func testPageEnds() {
+        home(); go("Revelation 20:1"); page.buttons["Play"].tap(); wait(6); mac("/kill"); wait(25); shot("page came back"); say("the page came back at \(verse)")
+        XCTAssert(page.buttons["Pause"].exists, "the page does not follow the voice"); XCTAssert(verse.hasPrefix("Revelation 20"))
+    }
+
     // MARK: 3, a locked phone
 
     /// Started from outside, because an app that a test has started may be kept awake by the test.

@@ -24,6 +24,8 @@ class H(http.server.BaseHTTPRequestHandler):
         elif p=='/away': S['away']=q=='1'; say('no connection' if S['away'] else 'connected',f"after {S['asked']} requests, {S['sent']/1e6:.1f} MB")
         elif p=='/stall': S['stall']=time.time(); say('every open film connection falls silent')
         elif p=='/say': say(b)
+        elif p=='/kill': # what iOS does when memory runs out. A simulator's processes are processes of the Mac
+            L=[l.split(None,1) for l in subprocess.run(['ps','-axo','pid=,command='],capture_output=True,text=True).stdout.splitlines()]; L=[int(a) for a,c in L if 'com.apple.WebKit.WebContent' in c and ('Simulator' in c or 'simruntime' in c)]; [os.kill(i,9) for i in L]; say('ended',len(L),'page processes')
         s.text(r)
     def do_GET(s):
         p=urllib.parse.unquote(s.path.partition('?')[0])
