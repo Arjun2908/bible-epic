@@ -9,7 +9,7 @@ struct FilmScreen: View {
     @State private var open = false                 // spread over the whole screen
     @State private var away: CGRect?
     @State private var gone = false
-    @State private var pull = 0.0                   // dragged down so far
+    @State private var pull: CGFloat = 0                   // dragged down so far
     @State private var controls = false
     @State private var touched = 0
     @State private var turned = false
@@ -19,17 +19,19 @@ struct FilmScreen: View {
         GeometryReader { g in
             let W = g.size.width, H = g.size.height, along = H > W // on an upright phone the film lies along the phone, so that it fills the screen
             let w = along ? H : W, h = along ? W : H, wide = min(w, h * 16 / 9), home = away ?? seat
+            let dark: Double = open ? 1 - min(0.7, Double(pull) / 420) : 0, size: CGFloat = open ? 1 - min(0.3, pull / 1400) : home.width / wide
+            let right: CGFloat = open ? 0 : home.midX - W / 2, down: CGFloat = open ? pull : home.midY - H / 2
             ZStack {
-                Color.black.opacity(open ? 1 - min(0.7, pull / 420) : 0)
+                Color.black.opacity(dark)
                 ZStack {
                     ScreenView(screen: cinema.screen)
                     if let c = cinema.cover { Image(uiImage: c).resizable().transition(.opacity) }
                 }
                 .animation(.easeOut(duration: 0.35), value: cinema.cover == nil)
                 .frame(width: wide, height: wide * 9 / 16)
-                .scaleEffect(open ? 1 - min(0.3, pull / 1400) : home.width / wide)
+                .scaleEffect(size)
                 .rotationEffect(.degrees(open && along ? 90 : 0))
-                .offset(x: open ? 0 : home.midX - W / 2, y: open ? pull : home.midY - H / 2)
+                .offset(x: right, y: down)
                 over(along).frame(width: w, height: h).rotationEffect(.degrees(along ? 90 : 0)).opacity(open && pull < 12 ? 1 : 0)
             }
             .frame(width: W, height: H).contentShape(Rectangle())

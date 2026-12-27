@@ -17,7 +17,7 @@ targets:
       - Emmaus
       - { path: ../web, type: folder, buildPhase: resources }    # the page, the same files as the website
       - { path: fonts, type: folder, buildPhase: resources }
-      - { path: data, type: folder, buildPhase: resources, optional: true }    # a packed edition put here goes into the app itself
+      - { path: data, type: folder, buildPhase: resources }     # a packed edition put here goes into the app itself (data/README.txt)
     info:
       path: Emmaus/Info.plist
       properties:
