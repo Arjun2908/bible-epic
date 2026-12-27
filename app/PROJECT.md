@@ -20,7 +20,7 @@ The whole Bible is one painting, and you are inside it. Every agent reads this f
 | Voice everywhere | All 30.5 hours of narration, at one level | built; whole site under 1 GB |
 | Data | Rebuilt from a clean checkout by one command, in GitHub Actions | built |
 | iPhone app | Canvas, native films, lock screen, downloads | runs in the simulator; never on a real phone |
-| Website | https://arjun2908.github.io/bible-epic/ | Arjun said yes on 27 Dec 2026. `site.yml` puts it online, started by hand. Not listed by search engines and not announced yet |
+| Website | https://arjun2908.github.io/bible-epic/ | Arjun said yes on 27 Dec 2026. online; `site.yml` updates it, started by hand, and `live.yml` checks it. Not listed by search engines and not announced yet |
 
 ## Facts already checked (25 Dec 2026)
 - The 48 films are 63.4 GB, 1080p, about 5 Mbit/s, with captions in the picture. Chrome plays them straight from the GitHub releases: opened in 0.7 s, jumped to 15:00 in 1.1 s. Safari plays them only through `<source type="video/mp4">`; signed addresses lapse after about an hour.
