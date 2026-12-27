@@ -53,7 +53,7 @@ Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` fir
 - Credits for OpenBible.info, OpenStreetMap and Natural Earth are on the land's own panel.
 
 ### Lives (lives.json)
-`data/lives.py` works out from `land.json` and the paintings where each person's life happened. A place counts only when the scene is set there (`named` or `setting`), at least two paintings from the text or inferred show the person, and the verses name them. Hand corrections carry their reason. Run it again whenever `land.json` or the people in the paintings change.
+`data/lives.py` works out from `land.json` and the paintings where each person's life happened. A place counts only when the scene is set there (`named` or `setting`), at least two paintings from the text or inferred show the person, and the verses name them. A row about a person opens on the first painting in that scene that shows them, with the verse spoken there: never on a painting without them. Hand corrections carry their reason. Run it again whenever `land.json` or the people in the paintings change.
 
 ## Packed data (data/)
 `python3 app/data/build.py all` makes everything from the repository and its releases: the full edition (about 970 MB) and the small one (six parts with voice). Packs are valid WebP files with extra data after the picture, read by byte range (`files.js`).
