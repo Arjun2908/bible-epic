@@ -38,7 +38,8 @@
   ],
   "canvas": [
    "web/style.css",
-   "web/src/ (all else)"
+   "web/src/ (all else)",
+   "web/src/access.js"
   ],
   "iphone": [
    "ios/",
@@ -138,7 +139,7 @@
     "One command from a clean checkout",
     "app-check.yml runs the walk-through"
    ],
-   "state": "open"
+   "state": "doing"
   },
   {
    "id": "ios-feasibility",
@@ -164,10 +165,11 @@
     "movie-core"
    ],
    "done_when": [
-    "A person's page lights their places on the land",
-    "A place lists the people seen there"
+    "A person's page shows their places, and lights them on the land",
+    "A place lists the people seen there",
+    "An echo can be watched as film"
    ],
-   "state": "open"
+   "state": "doing"
   },
   {
    "id": "canvas-speed",
@@ -181,7 +183,7 @@
     "No frame over 33 ms at 4x slowdown in the zoom test",
     "Memory figures reported"
    ],
-   "state": "open"
+   "state": "doing"
   },
   {
    "id": "canvas-access",
@@ -195,7 +197,7 @@
     "Every painting reachable and described by keyboard and screen reader",
     "Larger text breaks nothing"
    ],
-   "state": "open"
+   "state": "doing"
   },
   {
    "id": "films-light",
@@ -225,7 +227,7 @@
     "Canvas, native films and downloads work in the simulator",
     "List of what only a real phone can prove"
    ],
-   "state": "open"
+   "state": "doing"
   },
   {
    "id": "rehearsal",

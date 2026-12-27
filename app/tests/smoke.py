@@ -1,4 +1,4 @@
-"""Walk through every screen on a phone, a sideways phone and a desktop. Fails on any page error. Screens go to OUT. usage: smoke.py STAGED_DIR OUT_DIR"""
+"""Walk through every screen on a phone, a sideways phone and a desktop. Fails on any page error. Screens go to OUT. usage: smoke.py STAGED_DIR OUT_DIR. ONLY=phone,small picks sizes while you work; run all four before you report."""
 import sys,os,subprocess,time,shutil
 from playwright.sync_api import sync_playwright
 D,OUT=sys.argv[1:3]; os.makedirs(OUT,exist_ok=True); H=os.path.dirname(os.path.abspath(__file__)); PORT=int(os.environ.get('PORT','8790'))
@@ -26,6 +26,7 @@ def run(b,who,conf):
 with sync_playwright() as p:
     x=shutil.which('google-chrome') or shutil.which('chromium'); b=p.chromium.launch(executable_path=x,args=['--autoplay-policy=no-user-gesture-required'])
     for who,conf in SIZES.items():
+        if os.environ.get('ONLY') and who not in os.environ['ONLY'].split(','): continue
         try: run(b,who,conf)
         except Exception as e: bad.append(f'{who}: {str(e)[:300]}')
     b.close()
