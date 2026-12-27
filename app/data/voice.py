@@ -12,7 +12,7 @@ def episode(u,W,R):
     V=f'{W}/v/{u}'
     if os.path.exists(V+'.json'): return
     for k in range(5):
-        r=subprocess.run(['curl','-sL','--fail',f'https://github.com/Arjun2908/bible-epic/releases/download/{u}/voice.flac','-o',V+'.flac'])
+        r=subprocess.run(['curl','-sL','--fail','--max-time','900',f'https://github.com/Arjun2908/bible-epic/releases/download/{u}/voice.flac','-o',V+'.flac'])
         if r.returncode==0: break
         time.sleep(2+2*k)
     raw=np.frombuffer(subprocess.run(FF+['-i',V+'.flac','-ac','1','-ar',str(SR),'-f','s16le','pipe:1'],capture_output=True,check=True).stdout,np.int16); os.remove(V+'.flac'); T=len(raw)/SR
