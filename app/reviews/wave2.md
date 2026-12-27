@@ -86,3 +86,55 @@ Reviewed 27 December 2026 at commit 1572dcf2, on the full data, at 390x844, 360x
 - People other than the ten above.
 
 Eight screens are in /tmp/review-wave2, numbered as above. They are not in the repository.
+
+# Second round
+
+27 December 2026, at 67b572ee with the data in app/full3. My first-round faults, the new words and the new descriptions.
+
+| What | Verdict | In one line |
+|---|---|---|
+| 1. Entries added by hand | **pass** | 50 of 50 checked: the person was there and the verse is right |
+| 2. Rows about a person | **pass** | 25 of 25 show the person, with the verse of that moment |
+| 3. The words | **pass** | 40 of 40 on the screen are as printed, marks included. Seven passages of the earlier edition read wrongly |
+| 4. The descriptions | **pass** | 40 looked at: none wrong or misleading, three clumsy. Some others are broken sentences |
+| 5. My first-round faults | **pass** | 1 to 4 are gone; one new fault on Elijah's map |
+| The whole | **pass** | Nothing blocks. Mend A to D when you can |
+
+## New or left over
+
+**Should fix**
+- **A. Elijah's map leaves out Mount Sinai (Horeb).** People, Elijah, his map, on a phone: the line runs off the bottom through his name, and Horeb is nowhere to be seen. In the first round it was in view. With 12 places he now falls under the rule that lets one place in twelve lie outside (`core` in `land.js`). By the same rule Egypt falls outside for Abraham and Jesus on a phone. Screen 1.
+- **B. Seven passages of the earlier edition read as mistakes,** on the screen and in the voice:
+  - 1 Samuel 10:11: "When all those who had formerly known Saul and saw him"
+  - 1 Samuel 14:21: "to join Philistines"
+  - 1 Samuel 25:26: "with your own hand. May your enemies" leaves the sentence before it unfinished
+  - 2 Samuel 24:22: "May my lord the king may take"
+  - 2 Kings 8:1: "famine will already come"
+  - Acts 11:18: "they had not further objections"
+  - Revelation 1:19: "the things that are, the things that will happen", with "and" missing
+
+  The other passages on that list read well; they only choose other words. A reader who knows today's edition will notice a few, such as "splatter" for "sprinkle" in Leviticus. I count 69 passages, not 68; the last one, Joshua 17:17, differs by one space.
+- **C. Some descriptions are broken sentences.** A search for a comma between a name and its verb gave 99 lines, many of them good. Plainly broken (episode, painting counted from 0): s01e03b 5 ("crouching, holds up a squared lump"), s01e02d 17 ("Black pitch-coated plank roof, Noah, is narrowing his eyes"), s08e05a 25, s08e04d 60, s02e02f 79, s01e02c 14 (the ark "is looking down"), and "King Saul, walks" with its like in s05e01e 2, s05e02e 49, s04e02a 58 and 59, s08e01d 6, s06e02a 59, s06e04a 62, s05e06c 36, s06e01a 53. They are read aloud to people who cannot see.
+- **D. app-check on GitHub is red for this very version** (run 52078088569). `access.py` fails there on the small edition only. It seems to be the test: it hides the message "No voice for this part" and then measures its letters. The full data passes here.
+
+**Small**
+- Jeremiah in the Valley of Ben-hinnom opens on him in the potter's workshop. The place and verse are right, the picture is not of that place.
+- Clumsy among my 40: a hand "resting" with no verb, "Two satraps and administrators", and Moses who "points" with a staff he holds upright.
+- With large letters "Find a place" stays small.
+
+## What I did
+1. Drew 50 of the 172 entries by hand at random and read each against `bsb.json.gz`. A few rest on "they" or "the disciples" (Miriam at Elim, John at Capernaum), which is fair.
+2. Looked at 25 random rows, painting and verse side by side. By program, all 839 open inside their scene, on the painting and verse they name. Six open on a person the painting's own list leaves out: the child Jesus four times and John twice, each explained in `lives.py`.
+3. Read 40 random passages from the running app, both the visible words and those for screen readers. By program, 16,160 of 16,229 passages are as printed; the other 69 are those in B. The 14 passages with missing words are whole again. Two of my 40 show only part of their verse (Jeremiah 20:11, and Psalm 54:3 without "Selah").
+4. Looked at 40 random paintings beside their descriptions. No description of the 19,989 is empty or cut off.
+5. First-round faults, tried again in the app:
+   - 1 to 4: gone. Golgotha now lists Mary, Jesus, John, Mary Magdalene and Peter; Cana, Moab, Bethel and the Red Sea crossing are right too. Places on a person's land opens a list that works by keyboard.
+   - 5 to 10, 15 and 17: gone, but for the one field above. 13 did not come back in my runs.
+   - 11, 12 and 14: changed in the code and covered by the tests, which pass. I did not repeat them by hand.
+   - 16: not changed. 18: mended, and it found D at once.
+
+| Check | Result |
+|---|---|
+| check_data.py, smoke.py, land_join.py, access.py, touch.py, movie.py | all pass here, on the full data |
+
+Not tested: a real phone, Safari, a real screen reader or device voice. Four screens are in /tmp/review-lives.
