@@ -13,6 +13,6 @@ const People = (() => {
     for (const [u_, t0, k, t, ref] of L) { if (seen.has(u_)) continue; seen.add(u_); const u = byId.get(u_); if (!u) continue; const b = el('button'), i = el('i'); b.append(i, el('b', '', u.title), el('small', '', ref.replace(/:.*$/, ''))); i.wear = () => wear(i, u, k); b.onclick = () => openMoment(u, Math.max(0, t)); $('pl').append(b); eye.observe(i); }
   }
   const scroll_ = () => { const y = $('psc').scrollTop; $('pimg').style.transform = RM ? '' : `translateY(${-y * .28}px) scale(${1 + Math.max(0, -y) / 600})`; }; $('psc').addEventListener('scroll', scroll_, { passive: true });
-  $('pw').onclick = () => go('land', { life: cur }); $('pback').onclick = () => history.state && history.state.v === 'person' ? history.back() : go('people');
+  $('pw').onclick = () => go('land', { life: cur }); $('pc').onclick = () => go('canvas', { p: cur }); $('pback').onclick = () => history.state && history.state.v === 'person' ? history.back() : go('people');
   return { wall, show, load, get cur() { return cur; } };
 })();

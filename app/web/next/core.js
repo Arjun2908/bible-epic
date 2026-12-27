@@ -6,11 +6,13 @@ const icon = n => { const N = 'http://www.w3.org/2000/svg', s = document.createE
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x)), lerp = (a, b, t) => a + (b - a) * t, smooth = t => t * t * (3 - 2 * t);
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, SPARE = !!(navigator.connection && navigator.connection.saveData);
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('emmaus.next.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('emmaus.next.' + k, JSON.stringify(v)); } catch { } } };
-let X, U = [], LOOK = {}, UI = null; // the index, the episodes, where to look in each painting, covers and portraits
+let X, ALL = [], U = [], LOOK = {}, UI = null; // the index, the episodes, where to look in each painting, covers and portraits
 const later = [], on = (k, f) => later.push(f), pos = { t: 0 }; // what src/voice.js asks for
 const byId = new Map(), num = n => n.toLocaleString('en-US');
 const json = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); };
-const data = u => u.dp || (u.dp = bytes(`p/${u.p}.webp`, u.dat[0], u.dat[1]).then(b => u.d = JSON.parse(new TextDecoder().decode(b))).catch(e => { u.dp = null; throw e; }));
+// three descriptions came out of the data with a word in the wrong place
+const REPAIR = [['s01e01a', 57, 'An empty sunlit clearing in a garden of fruit trees and flowers, a single great shaft of golden-white light falling from above onto the grass at its centre.'], ['s01e01b', 23, 'Saplings push up through dark garden soil and rise into young trees, their leaves unfurling, golden light from above.'], ['s08e07c', 8, 'Simon Peter by dim moonlight, half awake, his eyes heavy, struggling to stay awake.']];
+const data = u => u.dp || (u.dp = bytes(`p/${u.p}.webp`, u.dat[0], u.dat[1]).then(b => { const d = JSON.parse(new TextDecoder().decode(b)); for (const [id, k, s] of REPAIR) if (id === u.id) d.tiles[k][0] = s; return u.d = d; }).catch(e => { u.dp = null; throw e; }));
 const look = (u, k) => { const a = LOOK[u.id]; if (!a) return [.5, -1]; const x = a[2 * k], y = a[2 * k + 1]; return [x === 255 || x == null ? .5 : x / 250, y === 255 || y == null ? -1 : y / 250]; };
 // the painting itself, 640 pixels wide; the last 40 are kept
 const pics = new Map();
@@ -20,15 +22,27 @@ function address(u, k) { const key = u.id + '.' + k; if (!urls.has(key)) urls.se
 const broad = () => innerWidth / innerHeight > .72; // a wide window takes the whole painting, not the tall cover
 const dress = (im, src, u, k) => { const w = broad(); if (im.dataset.for === src + w) return; im.dataset.for = src + w; if (w) address(u, k).then(a => { if (im.dataset.for === src + w) im.src = a.slice(4, -1).replace(/"/g, ''); }, () => { im.src = src; }); else im.src = src; };
 const wear = (e, u, k) => { address(u, k).then(a => { e.style.backgroundImage = a; const [x] = look(u, k); e.style.backgroundPosition = `${clamp((x - .5) * 2.2 + .5, 0, 1) * 100}% 30%`; }, () => { }); };
+// the holy names are written in gold, as in the purple Gospel books of the sixth century
+const NAME = /^[“”‘’"'(\[]*(God|GOD|LORD|Lord|Jesus|Christ)(’s)?[.,;:!?“”‘’"')\]—]*$/, names = (n, t) => { for (const w of t.split(/\s+/)) n.append(NAME.test(w) ? el('span', 'g', w) : w, ' '); };
 const tint = c => { const s = `rgb(${c.join()})`; document.documentElement.style.setProperty('--t', s); document.querySelector('meta[name=theme-color]').content = s; };
 let noteT = 0; function note(t) { $('note').textContent = t; $('note').hidden = false; clearTimeout(noteT); noteT = setTimeout(() => $('note').hidden = true, 3600); }
 /* one finger, followed until it is clear which way it goes: f.start(), f.move(dx, dy, speed), f.end(dx, dy, vx, vy), f.tap(x, y) */
+// after a tap the browser sends a click of its own: it must not land on the page the tap has just opened
+function swallow() { const no = e => { if (e.isTrusted) { e.stopPropagation(); e.preventDefault(); off(); } }, off = () => { removeEventListener('click', no, true); clearTimeout(w); }, w = setTimeout(off, 400); addEventListener('click', no, true); }
 function finger(n, f) {
   let p = null; const V = () => { const a = p.h[0], b = p.h[p.h.length - 1], t = Math.max(16, b[2] - a[2]); return [(b[0] - a[0]) / t, (b[1] - a[1]) / t]; };
   n.addEventListener('pointerdown', e => { if (p || e.button > 0) return; p = { id: e.pointerId, x: e.clientX, y: e.clientY, way: null, h: [[e.clientX, e.clientY, e.timeStamp]], t: e.timeStamp }; f.down && f.down(e); });
   n.addEventListener('pointermove', e => { if (!p || e.pointerId !== p.id) return; const dx = e.clientX - p.x, dy = e.clientY - p.y; p.h.push([e.clientX, e.clientY, e.timeStamp]); while (p.h.length > 2 && e.timeStamp - p.h[0][2] > 90) p.h.shift(); if (!p.way) { if (Math.hypot(dx, dy) < 8) return; p.way = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y'; try { n.setPointerCapture(p.id); } catch { } f.start && f.start(p.way); } f.move && f.move(dx, dy, p.way, e); });
-  const up = e => { if (!p || e.pointerId !== p.id) return; const q = p, dx = e.clientX - q.x, dy = e.clientY - q.y, v = V(); p = null; if (!q.way) { if (e.type === 'pointerup' && f.tap && e.timeStamp - q.t < 500) f.tap(e.clientX, e.clientY, e); f.end && f.end(0, 0, null, 0, 0); } else f.end && f.end(dx, dy, q.way, ...(e.type === 'pointerup' ? v : [0, 0])); };
+  const up = e => { if (!p || e.pointerId !== p.id) return; const q = p, dx = e.clientX - q.x, dy = e.clientY - q.y, v = V(); p = null; if (!q.way) { if (e.type === 'pointerup' && f.tap && e.timeStamp - q.t < 500) { f.tap(e.clientX, e.clientY, e); if (!e.target.closest('button,input,a')) swallow(); } f.end && f.end(0, 0, null, 0, 0); } else f.end && f.end(dx, dy, q.way, ...(e.type === 'pointerup' ? v : [0, 0])); };
   n.addEventListener('pointerup', up); n.addEventListener('pointercancel', up);
+}
+/* a row of cards at the foot of a map: one is there, a swipe brings the next. o.n(), o.make(i) gives a card, o.pick(i) */
+function Deck(box, o) {
+  const made = new Map(); let n = 0, drag = 0; const D = { start(i) { for (const c of made.values()) c.remove(); made.clear(); n = i; drag = 0; deal(); }, to, get at() { return n; } };
+  function deal() { for (const [i, c] of made) if (Math.abs(i - n) > 2) { c.remove(); made.delete(i); } for (let i = Math.max(0, n - 1); i <= Math.min(o.n() - 1, n + 1); i++) { let c = made.get(i); if (!c) { c = o.make(i); box.append(c); made.set(i, c); } const d = i - n; c.style.transform = `translate3d(calc(${d * 100}% + ${d * 10}px + ${drag}px),0,0)`; c.toggleAttribute('inert', d !== 0); } }
+  const soft = s => { for (const c of made.values()) c.style.transition = s; };
+  function to(i) { i = clamp(i, 0, o.n() - 1); if (Math.abs(i - n) > 1) { for (const c of made.values()) c.remove(); made.clear(); } n = i; drag = 0; soft('transform .42s cubic-bezier(.2,.8,.2,1)'); deal(); setTimeout(soft, 440, ''); o.pick(n); }
+  finger(box, { start: () => soft(''), move: (dx, dy, w) => { if (w === 'x') { drag = (n === 0 && dx > 0) || (n === o.n() - 1 && dx < 0) ? dx * .3 : dx; deal(); } }, end: (dx, dy, w, vx) => { if (w === 'x') to(n + (dx < -70 || vx < -.4 ? 1 : dx > 70 || vx > .4 ? -1 : 0)); }, tap: (x, y, e) => { if (!e.target.closest('button')) made.get(n).querySelector('button').click(); } }); return D;
 }
 /* the ribbon: slivers of paintings under a lens. n slivers, at(i) gives [image, sx, sy, sw, sh] or null; now() a place from 0 to 1 */
 function ribbon(cv, o) {

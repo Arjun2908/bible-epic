@@ -1,0 +1,17 @@
+'use strict';
+/* Together: what a church has watched. The list lives on this device, in the same place as before. Nothing is promised for the hours: that is Arjun's to decide. */
+const Together = (() => {
+  const key = 'emmaus.log', read = () => { try { return JSON.parse(localStorage.getItem(key)) || []; } catch { return []; } }, write = L => { try { localStorage.setItem(key, JSON.stringify(L)); } catch { } };
+  const from = (i, m) => { const L = []; let left = m * 60; for (const u of ALL.slice(i)) { if (u.blank) continue; if (left <= 0) break; const n = Math.min(u.N, Math.ceil(u.N * left / u.s)); for (let k = 0; k < n; k++) L.push(u.g + k); left -= u.s; } return L; };
+  const lit = () => { const s = new Set(); for (const x of read()) for (const g of from(x.i, x.m)) s.add(g); return s; };
+  function open() { sheet('Together', c => { fill(c); }); }
+  function fill(c) {
+    c.textContent = ''; const log = read(), h = log.reduce((a, x) => a + x.n * x.m / 60, 0), L = lit(), all = U.reduce((a, u) => a + u.N, 0); c.append(el('p', 'soft', 'What your church watches lights up on the canvas. Hours count for everyone in the room, so twenty people for one hour is twenty hours.'));
+    const b = el('div', 'nums'), one = (n, t) => { const d = el('div'); d.append(el('span', '', n), el('small', '', t)); b.append(d); }; one(h ? (h < 10 ? h.toFixed(1).replace('.0', '') : num(Math.round(h))) : '0', 'hours together'); one(num(L.size), L.size === 1 ? 'painting lit' : 'paintings lit'); c.append(b); const m = el('div', 'meter'), i = el('i'); i.style.width = Math.min(100, L.size / all * 100) + '%'; m.append(i); c.append(m);
+    if (L.size) { const x = el('button', 'glass wide', 'See it on the canvas'); x.onclick = () => { shutSheet(); go('canvas', { lit: 1 }); }; c.append(x); }
+    c.append(el('h3', '', 'Add an evening')); let n = 20, mi = 60; const step = (t, get, set) => { const d = el('div', 'step'), o = el('output', '', get()), mk = (s, k) => { const x = el('button', 'round', s); x.setAttribute('aria-label', `${t}: ${k > 0 ? 'more' : 'fewer'}`); x.onclick = () => { set(k); o.textContent = get(); }; return x; }; d.append(el('span', '', t), mk('−', -1), o, mk('+', 1)); c.append(d); }; step('People in the room', () => n, d => n = clamp(n + d, 1, 400)); step('Minutes watched', () => mi, d => mi = clamp(mi + d * 15, 15, 600));
+    const last = log[log.length - 1]; let at = 0; if (last) { const T = from(last.i, last.m), G = T[T.length - 1]; let j = 0; ALL.forEach((u, q) => { if (u.g <= G) j = q; }); at = j + 1; while (ALL[at] && ALL[at].blank) at++; if (!ALL[at]) at = 0; } const d = el('div', 'step'), l = el('label', '', 'Starting from'), s = el('select'); l.htmlFor = s.id = 'tfrom'; ALL.forEach((u, j) => { if (u.blank || (u.j && j !== at)) return; const o = el('option', '', u.j ? 'Where we stopped: ' + u.title : X.parts[u.p].t); o.value = j; if (j === at) o.selected = true; s.append(o); }); d.append(l, s); c.append(d);
+    const r = el('div', 'acts'), a = el('button', 'solid plain', 'Light it up'); a.onclick = () => { const L = read(); L.push({ i: +s.value, n, m: mi }); write(L); shutSheet(); go('canvas', { lit: 1 }); }; r.append(a); if (log.length) { const z = el('button', 'glass', 'Undo last'); z.onclick = () => { const L = read(); L.pop(); write(L); fill(c); }; r.append(z); } c.append(r, el('p', 'soft', 'The count stays on this device. Nobody else can see it.'));
+  }
+  return { open, lit };
+})();

@@ -45,5 +45,13 @@ with sync_playwright() as p:
     step('new: the whole film, and back',cinema)
     def road(): g.click('#tabs [data-v=people]'); time.sleep(1); g.locator('#pgrid button',has_text='David').click(); W("!document.getElementById('pw').hidden&&document.querySelectorAll('#pl button').length>5"); time.sleep(1); pic('new-person'); g.click('#pw'); W('Land.state.shown>3'); time.sleep(2); pic('new-land'); return True,g.evaluate('Land.state.place')
     step('new: David and his road',road)
+    def canvas(): g.click('#tabs [data-v=canvas]'); W("!Canvas.state.fly&&Canvas.state.have>8"); time.sleep(1); pic('new-canvas'); g.evaluate("go('canvas',{p:'david'})"); W("Canvas.state.lit"); time.sleep(1); pic('new-lit'); return True,g.inner_text('#cchipt')
+    step('new: the canvas',canvas)
+    def echoes(): g.evaluate("go('canvas',{e:1})"); W("document.querySelectorAll('#ecards .card').length>1"); time.sleep(2); pic('new-arcs'); g.evaluate('Echo.open(2)'); W("[1,2].every(s=>document.querySelector('#e'+s+' i').style.backgroundImage)"); time.sleep(1); pic('new-echo'); g.click('#e1'); W("Moment.state.shown&&Moment.state.t>0"); r=g.inner_text('#vrt'); return r=='Genesis 22:8' and g.is_visible('#mecho'),r
+    step('new: an echo leads into the film',echoes)
+    def more(): g.click('#mmore'); g.wait_for_selector('#shc .sw'); r=g.inner_text('#shc .big'); pic('new-more'); g.click('#shx'); time.sleep(.6); g.click('#mx'); time.sleep(.8); return len(r)>20,r[:60]
+    step('new: what the painting shows',more)
+    def finds(): g.evaluate("go('home')"); g.click('#hfind'); g.wait_for_selector('#shc .r'); g.fill('#shc input','do not be afraid'); W("document.querySelector('#shc mark')"); pic('new-find'); r=g.locator('#shc h3').first.inner_text(); g.click('#shx'); return True,r
+    step('new: Find looks through every verse',finds)
     check('no error on the page',not err,str(err[:3])); check('nothing is missing',not got,str(got[:4])); b.close()
 print('all good' if not bad else f'{len(bad)} faults'); sys.exit(bool(bad))

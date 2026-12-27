@@ -1,0 +1,16 @@
+'use strict';
+/* An echo: two paintings, the older words above and the newer below. */
+const Echo = (() => {
+  const box = $('echo'), urls = new Map(); let i = 0, on_ = false, then = null;
+  const art = (n, s) => { const k = n + '.' + s; if (!urls.has(k)) urls.set(k, asBlob('echo.webp', X.echoes[n][s][3], X.echoes[n][s][4]).then(b => `url(${URL.createObjectURL(b)})`)); return urls.get(k); };
+  const at = (n, s) => { const G = X.echoes[n][s][2]; let u = U[0]; for (const q of U) if (q.g <= G) u = q; else break; return [u, G - u.g]; };
+  // the echoes of a verse, for the moment
+  const of = ref => { const m = ref.match(/^(.*:)(\d+)(?:-(\d+))?$/); if (!m) return -1; const a = +m[2], b = +(m[3] || a); return X.echoes.findIndex(e => [1, 2].some(s => { const q = e[s][0].match(/^(.*:)(\d+)(?:-(\d+))?$/); return q && q[1] === m[1] && +q[2] <= b && +(q[3] || q[2]) >= a; })); };
+  function fill(anim) { const e = X.echoes[i]; $('et').textContent = e[0]; for (const s of [1, 2]) { const b = $('e' + s), p = b.querySelector('i'), [u, k] = at(i, s), x = look(u, k)[0]; p.style.backgroundImage = ''; art(i, s).then(a => { if (X.echoes[i] === e) { p.style.backgroundImage = a; p.style.backgroundPosition = `${clamp((x - .5) * 1.7 + .5, 0, 1) * 100}% 28%`; } }, () => { }); const q = b.querySelector('q'); q.textContent = ''; names(q, e[s][1]); q.style.setProperty('--q', e[s][1].length > 190 ? .78 : e[s][1].length > 120 ? .88 : 1); b.querySelector('b').textContent = e[s][0]; } if (anim && !RM) { box.classList.remove('sw'); void box.offsetWidth; box.classList.add('sw'); } }
+  function open(n) { i = n; on_ = true; fill(); box.hidden = false; box.classList.add('out'); void box.offsetWidth; box.classList.remove('out'); if (Moment.on) Moment.hush(true); $('tabs').classList.add('away'); history.pushState({ ...(history.state || {}), e: 1 }, ''); $('et').focus({ preventScroll: true }); }
+  function close() { on_ = false; box.classList.add('out'); setTimeout(() => { if (!on_) box.hidden = true; }, 380); if (!Moment.on) $('tabs').classList.remove('away'); else if (!then) Moment.hush(false); const f = then; then = null; if (f) f(); }
+  function enter(s) { const [u, k] = at(i, s), ref = X.echoes[i][s][0]; data(u).then(d => { const b = d.beats.find(b => b[0] === ref || b[0].startsWith(ref + '-')) || null, q = d.shots.find(q => q[2] === k), t = b ? Math.max(0, b[1][0][1] - .1) : q ? q[0] : 0; then = () => Moment.on ? Moment.travel(u, t) : openMoment(u, t); history.back(); }, () => note('This part could not be loaded. Check the connection.')); }
+  const step = d => { i = (i + d + X.echoes.length) % X.echoes.length; fill(true); }; $('ex').onclick = () => history.back(); $('eb').onclick = () => step(-1); $('en').onclick = () => step(1); $('e1').onclick = () => enter(1); $('e2').onclick = () => enter(2);
+  finger(box, { end: (dx, dy, w, vx, vy) => { if (w === 'x' && Math.abs(dx) > 60) step(dx < 0 ? 1 : -1); else if (w === 'y' && dy > 120) history.back(); } }); addEventListener('keydown', e => { if (!on_) return; if (e.key === 'Escape') history.back(); if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  return { open, close, art, of, get on() { return on_; }, get at() { return i; } };
+})();
