@@ -51,7 +51,7 @@ class H(http.server.BaseHTTPRequestHandler):
                             t1=S['stall']
                             while S['stall']==t1: time.sleep(.3)
                             time.sleep(60); s.close_connection=True; return
-                        time.sleep(.1) # about 1 MB a second, so that the player cannot get far ahead
-                    c=h.read(min(left,1<<18 if not slow else 100000)); s.wfile.write(c); left-=len(c); S['sent']+=len(c)
+                        time.sleep(.1) # about 2 MB a second, so that the player cannot get far ahead
+                    c=h.read(min(left,1<<18 if not slow else 200000)); s.wfile.write(c); left-=len(c); S['sent']+=len(c)
         except (BrokenPipeError,ConnectionResetError): s.close_connection=True
 http.server.ThreadingHTTPServer(('127.0.0.1',8805),H).serve_forever()

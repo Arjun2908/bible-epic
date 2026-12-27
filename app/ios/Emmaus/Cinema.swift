@@ -121,13 +121,14 @@ import UIKit
     }
 
     /// Now and then a film stands still and says nothing. So its clock is watched, and if no data comes either, it is opened again.
+    /// While data comes the line is only slow, and opening again would throw away what is already here.
     private func watch(_ now: Date) {
         guard playing, scrub == nil, let p = coming ?? front else { moved = now; heard = now; if slow { slow = false }; return }
         let t = p.currentTime().seconds, b = p.currentItem?.loadedTimeRanges.map(\.timeRangeValue.end.seconds).max() ?? 0
         if t != spot { spot = t; moved = now; if now.timeIntervalSince(fresh) > 20 { stalls = 0 } }
         if b != loaded { loaded = b; heard = now }
         if slow != (now.timeIntervalSince(moved) > 2) { slow.toggle() }
-        let quiet = now.timeIntervalSince(b - t > 5 ? moved : max(moved, heard)); if quiet > (ready ? 8 : 20) { Log.note("film: stood still at \(t.short) for \(quiet.short) s, buffered to \(b.short)"); moved = now; again(coming == nil ? t : time) }
+        let quiet = now.timeIntervalSince(b - t > 30 ? moved : max(moved, heard)); if quiet > (ready ? 8 : 20) { Log.note("film: stood still at \(t.short) for \(quiet.short) s, buffered to \(b.short)"); moved = now; again(coming == nil ? t : time) }
     }
 
     // MARK: where this is in the story
@@ -145,7 +146,7 @@ import UIKit
         if title != u.title { title = u.title }; if verse != v.ref { verse = v.ref }
         let tag = !playing && scrub == nil && s >= q.at && s <= q.at + q.length && e.tags.indices.contains(k) ? e.tags[k] : nil; if tag != self.tag { self.tag = tag }
         if painted, let i = await Painting.image(u, k), scrub == nil || scrub == s { cover = i.asFilmed(k, (t - e.shots[n].from) / max(4, e.shots[n].to - e.shots[n].from)) }
-        let key = "\(film) \(k) \(v.ref) \(playing)"; if key != shown, end == nil { shown = key; words = v.words; post(); Log.note("film: \(s.short) \(u.id) \(v.ref) painting \(k)\(playing ? "" : " paused")\(UIApplication.shared.applicationState == .background ? " alone" : "")"); if await LockScreen.shared.paint(u, k) { post() } }
+        let key = "\(film) \(k) \(v.ref) \(playing)"; if key != shown, end == nil, scrub == nil { shown = key; words = v.words; post(); Log.note("film: \(s.short) \(u.id) \(v.ref) painting \(k)\(playing ? "" : " paused")\(UIApplication.shared.applicationState == .background ? " alone" : "")"); if await LockScreen.shared.paint(u, k) { post() } }
     }
     private func post() { LockScreen.shared.show(self, title: title, verse: "\(verse)  \(words)", at: time, of: Self.films[film].s, playing: playing, film: true) }
 }

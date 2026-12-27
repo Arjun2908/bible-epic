@@ -43,7 +43,7 @@ final class AppTests: XCTestCase {
         page.buttons["Play"].tap(); wait(8); say("narration, now at \(verse)"); page.buttons["Pause"].tap()
         XCTAssert(watch.waitForExistence(timeout: 60), "no Watch button"); let before = verse
         mac("/record?film"); watch.tap(); wait(10); shot("film upright"); mac("/record")
-        tap(0.5, 0.2); XCTAssert(leave.waitForExistence(timeout: 3), "no controls"); shot("film controls")
+        tap(0.5, 0.2); XCTAssert(leave.waitForExistence(timeout: 3), "no controls"); say("controls: " + ["Leave the film", "Previous painting", "Pause", "Next painting"].map { "\($0) \(app.buttons[$0].firstMatch.frame)" }.joined(separator: ", ") + ", bar \(app.otherElements["Place in the film"].firstMatch.frame), screen \(app.frame)")
         app.buttons["Next painting"].tap(); wait(4); tap(0.5, 0.2); if app.buttons["Pause"].exists { app.buttons["Pause"].tap() }; wait(1); shot("film paused"); app.buttons["Play"].firstMatch.tap(); wait(2)
         mac("/record?leave"); drag(0.5, 0.3, 0.5, 0.75); wait(4); mac("/record"); shot("left"); say("watched from \(before), back at \(verse)"); XCTAssert(verse.hasPrefix("Revelation 19"))
         XCTAssert(watch.waitForExistence(timeout: 10)); mac("/record?turn"); XCUIDevice.shared.orientation = .landscapeLeft; wait(10); shot("film sideways")
@@ -53,7 +53,7 @@ final class AppTests: XCTestCase {
 
     func testStall() {
         app.launchArguments += ["-films", host + "/film.mp4"]; home(); go("Revelation 15:1"); XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(12)
-        mac("/record?stall"); mac("/stall"); wait(75); mac("/record"); shot("after the stall"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
+        mac("/record?stall"); mac("/stall"); wait(90); mac("/record"); shot("after the stall"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
     }
 
     // MARK: 3, a locked phone
@@ -61,20 +61,19 @@ final class AppTests: XCTestCase {
     /// Started from outside, because an app that a test has started may be kept awake by the test.
     func testLocked() {
         app.launch(); app.terminate(); mac("/simctl", #"["launch","app.emmaus.Emmaus","-data","\#(host)"]"#); atHome(); go("Revelation 19:19"); page.buttons["Play"].tap(); wait(4)
-        lock(70); lockScreen("narration")
-        for b in ["Pause", "Play", "Next Track"] { let x = front.buttons[b].firstMatch; if x.waitForExistence(timeout: 3) { x.tap(); wait(3); say("pressed \(b)") } else { say("no button \(b)") } }
-        shot("lock screen after the buttons"); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation 2"), "the page did not follow the voice")
+        lock(70); lockScreen("narration", ["Pause", "Play", "Next Track"]); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation 2"), "the page did not follow the voice")
         if page.buttons["Pause"].exists { page.buttons["Pause"].tap() }
-        XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(8); lock(30); lockScreen("film")
-        for b in ["Pause", "Play"] { let x = front.buttons[b].firstMatch; if x.waitForExistence(timeout: 3) { x.tap(); wait(3); say("pressed \(b)") } else { say("no button \(b)") } }
-        open(); shot("film after the lock"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
+        XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(8); lock(30); lockScreen("film", ["Pause", "Play"]); open(); shot("film after the lock"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
     }
     func press() { XCUIDevice.shared.perform(Selector(("pressLockButton"))) }
     func lock(_ s: Double) { say("locked"); press(); wait(s); say("woken"); press(); wait(3) }
     func open() { XCUIDevice.shared.press(.home); wait(2); mac("/simctl", #"["launch","app.emmaus.Emmaus"]"#); wait(5) }
-    func lockScreen(_ n: String) {
+    func lockScreen(_ n: String, _ buttons: [String]) {
+        if !front.buttons["Pause"].waitForExistence(timeout: 4) { say("nothing yet; locked once more"); press(); wait(4); press(); wait(4) }
         shot("lock screen " + n); let T = front.staticTexts.allElementsBoundByIndex.prefix(40).map(\.label).filter { !$0.isEmpty }, B = front.buttons.allElementsBoundByIndex.prefix(40).map(\.label).filter { !$0.isEmpty }
-        say("lock screen, texts: \(T.joined(separator: " | "))"); say("lock screen, buttons: \(B.joined(separator: " | "))"); say("pictures: \(front.images.count), sliders: \(front.sliders.allElementsBoundByIndex.map { "\($0.label) \($0.value ?? "")" })")
+        say("lock screen, texts: \(T.joined(separator: " | "))"); say("lock screen, buttons: \(B.joined(separator: " | ")), pictures \(front.images.count), sliders \(front.sliders.count)")
+        for b in buttons { let x = front.buttons[b].firstMatch; if x.waitForExistence(timeout: 3) { x.tap(); wait(4); say("pressed \(b)") } else { XCTFail("\(n): no button \(b) on the lock screen") } }
+        shot("lock screen after the buttons " + n)
     }
 
     // MARK: 4, a part kept on the phone

@@ -58,11 +58,14 @@ import UIKit
             let b = try await sound(u, p, from - p.from ..< to - p.from); try Task.checkCancellation()
             if queue.isEmpty { try LockScreen.shared.take(self, film: false); if !engine.isRunning { engine.prepare(); try engine.start() } }
             else if let r = node.lastRenderTime, let x = node.playerTime(forNodeTime: r) { when = max(when, Double(x.sampleTime) / x.sampleRate + 0.05) } // only if the network was too slow
-            node.scheduleBuffer(b, at: AVAudioTime(sampleTime: AVAudioFramePosition(when * format.sampleRate), atRate: format.sampleRate), options: [], completionHandler: nil)
-            queue.append((when, from, to)); when += to - from; from = to
+            add(b, when, from, to); when += to - from; from = to
             if queue.count == 1 { node.play(); state = .on; Log.note("voice: \(u.id) from \(t.short)"); look(); tell() }
             while queue.last!.to - now > 12 { try await Task.sleep(for: .milliseconds(400)) }
         }
+    }
+
+    private func add(_ b: AVAudioPCMBuffer, _ when: Double, _ from: Double, _ to: Double) {
+        node.scheduleBuffer(b, at: AVAudioTime(sampleTime: AVAudioFramePosition(when * format.sampleRate), atRate: format.sampleRate), options: [], completionHandler: nil); queue.append((when, from, to))
     }
 
     private func sound(_ u: Story.Unit, _ p: Episode.Piece, _ r: Range<Double>) async throws -> AVAudioPCMBuffer {
@@ -79,8 +82,9 @@ import UIKit
         let over = Int(all.frameLength) - p.samples, lead = p.samples == 0 || over < 850 ? 0 : over < p.extra + 288 ? 1105 : 1681
         let first = min(lead + Int(r.lowerBound * rate), Int(all.frameLength)), count = min(Int((r.upperBound - r.lowerBound) * rate), Int(all.frameLength) - first)
         guard count > 0, let out = AVAudioPCMBuffer(pcmFormat: a.processingFormat, frameCapacity: AVAudioFrameCount(count)), let x = all.floatChannelData?[0], let y = out.floatChannelData?[0] else { throw CocoaError(.fileReadCorruptFile) }
-        for i in 0..<count { let v = x[first + i] * gain, m = abs(v); y[i] = m < 0.7 ? v : (0.7 + 0.29 * tanh((m - 0.7) / 0.29)) * (v < 0 ? -1 : 1) } // the few loud peaks are rounded, not cut
-        out.frameLength = AVAudioFrameCount(count); Log.note("voice: piece decoded \(all.frameLength), true \(p.samples), skipped \(lead), rate \(Int(rate))"); return out
+        var sum: Float = 0
+        for i in 0..<count { let v = x[first + i] * gain, m = abs(v); sum += v * v; y[i] = m < 0.7 ? v : (0.7 + 0.29 * tanh((m - 0.7) / 0.29)) * (v < 0 ? -1 : 1) } // the few loud peaks are rounded, not cut
+        out.frameLength = AVAudioFrameCount(count); Log.note("voice: piece decoded \(all.frameLength), true \(p.samples), skipped \(lead), loudness \((20 * log10(sum / Float(count)) / 2).rounded()) dB"); return out
     }
 
     // MARK: four times a second

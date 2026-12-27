@@ -24,6 +24,7 @@ import UIKit
         on(c.playCommand, "play") { $0.play() }; on(c.pauseCommand, "pause") { $0.pause() }
         on(c.nextTrackCommand, "next") { $0.skip(1) }; on(c.previousTrackCommand, "previous") { $0.skip(-1) }
 
+        UIApplication.shared.beginReceivingRemoteControlEvents()
         let n = NotificationCenter.default
         watching.append(n.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { m in // a phone call
             let i = m.userInfo ?? [:], began = i[AVAudioSessionInterruptionTypeKey] as? UInt == AVAudioSession.InterruptionType.began.rawValue
