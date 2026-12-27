@@ -1,7 +1,9 @@
-"""Can the app be used without seeing, without pointing, and with large letters? usage: access.py STAGED_DIR OUT_DIR. ONLY=phone,keys picks parts.
+"""Can the app be used without seeing, without pointing, and with large letters? usage: access.py STAGED_DIR OUT_DIR. The full data or the small edition.
+It runs in parts of at most about two minutes: phone-walk, phone-panels, the same for small, sideways, desktop and for the three with large letters (big, big-sideways, big-desktop), then keys, ways, voice, touch.
+ONLY=phone,keys picks parts by the start of their names. On a machine with others, LOCK=/tmp/browser.lock takes that lock for each part and gives it back in between: do not put flock around the whole test.
 Writes to OUT: a picture of every screen, and heard-*.txt, every screen in the order in which a screen reader says it. Read those files: a machine cannot judge them.
 axe-core comes from AXE=path/to/axe.min.js, or from npm. Without a network that one check is left out, and the test says so."""
-import sys,os,subprocess,time,shutil,tempfile,glob,io
+import sys,os,subprocess,time,shutil,tempfile,glob,io,fcntl
 from playwright.sync_api import sync_playwright
 from PIL import Image
 import numpy as np
@@ -80,28 +82,36 @@ class Page:
 # the brightest paintings, where letters are hardest to read
 BRIGHT="""()=>{const c=document.createElement('canvas');c.width=micro.width;c.height=micro.height;const x=c.getContext('2d');x.drawImage(micro,0,0);const d=x.getImageData(0,0,c.width,c.height).data,B=[];for(const u of U){if(u.blank)continue;for(let k=0;k<u.N;k++){const r=rect(u,k),w=u.C*12/r.n;let s=0,n=0;for(let a=Math.floor(u.mx+r.c*w);a<u.mx+(r.c+1)*w-.5;a++)for(let b=Math.floor(u.my+r.r*5);b<u.my+r.r*5+5;b++){const i=4*(b*c.width+a);s+=d[i]+d[i+1]+d[i+2];n++}B.push([s/n/3,u.i,k])}}B.sort((a,b)=>b[0]-a[0]);const seen=new Set();return B.filter(b=>!seen.has(b[1])&&seen.add(b[1])).slice(0,3)}"""
 
-def screens(b,who,conf,big=0):
-    p=Page(b,who,conf,big); g=p.g; wait="$('ww').textContent.length>5"
+def screens(b,who,conf,big,half):
+    p=Page(b,who,conf,big); g=p.g; p.n=0 if half=='walk' else 20; wait="$('ww').textContent.length>5"
+    if half=='walk': walks(p,g,wait,big)
+    else: panels(p,g)
+    print(p.who,'lowest contrast',p.worst); p.c.close()
+def walks(p,g,wait,big):
     if big: p.ok('the page takes the shape for large letters',"document.documentElement.classList.contains('xl')")
     p.look('home'); bright=g.evaluate(BRIGHT)
-    for i,(v,u,k) in enumerate(bright): g.evaluate(f'enter(U[{u}],{k})'); g.wait_for_function(wait); time.sleep(1.2); p.look(f'bright{i}')
+    for i,(v,u,k) in enumerate(bright): g.evaluate(f'enter(U[{u}],{k})'); g.wait_for_function(wait); time.sleep(.6); p.look(f'bright{i}',i==0)
     # the longest verse and the longest title
     g.evaluate("enter(U.reduce((a,u)=>u.title.length>a.title.length&&!u.blank?u:a),0)"); g.wait_for_function(wait); g.evaluate("(()=>{const d=pos.u.d,b=d.beats.reduce((a,x)=>x[1].map(y=>y[0]).join().length>a[1].map(y=>y[0]).join().length?x:a);pos.t=b[1][0][1]+.1;sync(true)})()"); p.look('longest')
     g.click('#wz'); p.look('letters'); g.click('#wa .sz button:nth-child(3)'); g.keyboard.press('Escape'); p.look('largest-verse'); g.evaluate("setLetters(0)")
     g.click('#wc'); g.click('#wm button:nth-child(1)'); time.sleep(.6); p.look('time'); g.evaluate("stop();fold()")
     g.evaluate("enter(X.parts[8].units[1],20,{play:true})"); g.wait_for_function('playing&&pos.t>0'); time.sleep(1.5); p.look('playing'); g.evaluate("stop();setLift(true)"); p.look('lifted')
-    g.evaluate("leave();enter(U.find(u=>u.blank),2)"); g.wait_for_function(wait); p.look('unpainted'); g.evaluate('leave();overview()')
+    g.evaluate("leave();enter(U.find(u=>u.blank),2)"); g.wait_for_function(wait); p.look('unpainted')
+    g.evaluate("leave();enterScene(X.scenes[0])"); time.sleep(2.5); p.look('scene')
+def panels(p,g):
     for m in ('people','echoes','find','together'): g.evaluate("setHome(false)"); g.click(f'#nav [data-m={m}]'); time.sleep(1.5); p.look(m); g.keyboard.press('Escape')
     g.evaluate('person(18)'); time.sleep(1.2); p.look('person'); g.evaluate("closeSheet();find({q:'bread',open:[],key:'',top:0})"); g.wait_for_function("document.querySelectorAll('.li.sr').length>0"); time.sleep(1.2); p.look('found'); g.evaluate("closeSheet();scenes()"); time.sleep(1.5); p.look('scenes')
-    g.evaluate("closeSheet();openPair(7)"); time.sleep(1.2); p.look('pair'); g.evaluate("$('pair').hidden=true;enterScene(X.scenes[0])"); time.sleep(3); p.look('scene'); g.evaluate('leaveScene();stop();leave();overview()'); g.click('#nav [data-m=land]'); time.sleep(3); p.look('land'); g.click('#landp'); time.sleep(1.5); p.look('places')
-    print(p.who,'lowest contrast',p.worst); p.c.close()
+    g.evaluate("closeSheet();openPair(7)"); time.sleep(1.2); p.look('pair'); g.evaluate("$('pair').hidden=true;closeSheet()"); g.click('#nav [data-m=land]'); time.sleep(3); p.look('land'); g.click('#landp'); time.sleep(1.5); p.look('places')
+
+def listen(g): g.evaluate("window.LOG=[];new MutationObserver(()=>{const t=$('say').textContent;if(t)LOG.push(t)}).observe($('say'),{childList:true,characterData:true,subtree:true})")
+def said_(g): time.sleep(.6); return g.evaluate("LOG.splice(0)")
 
 def keys(b):
     """The whole app with nothing but a keyboard, and what is announced on the way."""
     p=Page(b,'keys',SIZES['desktop']); g=p.g; K=g.keyboard; foc="(document.activeElement.id||document.activeElement.textContent.slice(0,40))"
-    g.evaluate("window.LOG=[];new MutationObserver(()=>{const t=$('say').textContent;if(t)LOG.push(t)}).observe($('say'),{childList:true,characterData:true,subtree:true})")
+    listen(g)
     def tab(n=1,k='Tab'): [K.press(k) for _ in range(n)]
-    def said(): time.sleep(.6); return g.evaluate("LOG.splice(0)")
+    def said(): return said_(g)
     seen=[]
     for _ in range(12): tab(); seen.append(g.evaluate(foc)); g.evaluate("document.activeElement===document.body||document.activeElement.matches(':focus-visible')&&parseFloat(getComputedStyle(document.activeElement).outlineWidth)>=2") or bad.append('keys: no visible focus on '+seen[-1])
     print('keys tab order at home',seen); p.ok('Tab reaches the canvas, the three buttons and the menu',"s=>['c','hb','hi','Canvas','Land','People','Echoes','Find','Together'].every(x=>s.includes(x))",seen)
@@ -114,15 +124,30 @@ def keys(b):
     order=[]
     for _ in range(9): tab(); order.append(g.evaluate("document.activeElement.getAttribute('aria-label')||document.activeElement.textContent.slice(0,30)||document.activeElement.id"))
     print('keys tab order while walking',order)
+    p.c.close()
+
+def voice(b):
+    """What is announced, and the paintings described aloud."""
+    p=Page(b,'voice',SIZES['desktop']); g=p.g; K=g.keyboard; listen(g); said=lambda:said_(g)
     # steps: said once each, with the words, and never while the narration plays
-    g.evaluate("leave();enter(U[0],0)"); g.wait_for_function("$('ww').textContent.length>5"); said(); g.focus('#wn'); steps=[]
+    g.evaluate("enter(U[0],0)"); g.wait_for_function("$('ww').textContent.length>5"); said(); g.focus('#wn'); steps=[]
     for _ in range(4): K.press('Enter'); x=said(); steps.append(x)
     print('keys steps',steps); p.ok('each step is announced exactly once','s=>s.every(x=>x.length===1)',steps); p.ok('the focus stays on Next painting',"document.activeElement===$('wn')")
     g.evaluate("describe=true"); K.press('Enter'); s=said(); print('keys described',s); p.ok('with descriptions on, the painting is described too',"s=>s.length===1&&s[0].includes(pos.u.d.tiles[focus.k][0])",s); g.evaluate("describe=false")
     g.focus('#wg'); K.press('Enter'); g.wait_for_function('playing&&pos.t>0'); time.sleep(2); K.press('ArrowRight'); time.sleep(1); g.evaluate("toast('A message')"); s=said(); p.ok('nothing is announced over the narration','s=>s.length===0',s); g.focus('#wg'); K.press('Enter'); s=said(); p.ok('what was held back is said at the pause',"s=>s.length===1&&s[0]==='A message'",s)
     # descriptions aloud: the narration waits at the end of the verse and then goes on
-    g.evaluate("enter(U[0],0).then(()=>{describe=true;const b=pos.u.d.beats[1];pos.t=end(b)-1;sync(true);start()})"); g.wait_for_function('!!telling',timeout=20000); t=g.evaluate('pos.t'); p.ok('the narration is silent while the paintings are described',"!vo&&SPOKEN.length===1&&SPOKEN[0].includes(pos.u.d.tiles[pos.u.d.shots[pos.shot][2]][0])"); time.sleep(1); p.ok('and the place stands still',f'pos.t==={t}'); g.wait_for_function(f'!telling&&pos.t>{t}+.5',timeout=60000); p.ok('and goes on by itself','playing&&!!vo'); g.evaluate("describe=false;stop()"); said()
-    # drawers and panels
+    g.evaluate("enter(U[0],0).then(()=>{describe=true;const b=pos.u.d.beats[1];pos.t=end(b)-1;sync(true);start()})"); g.wait_for_function('!!telling',timeout=20000); t=g.evaluate('pos.t'); p.ok('the narration is silent while the paintings are described',"!vo&&SPOKEN.length===1&&pos.u.d.tiles.filter(t=>t[0]&&SPOKEN[0].includes(t[0])).length===1"); time.sleep(1); p.ok('and the place stands still',f'pos.t==={t}'); g.wait_for_function(f'!telling&&pos.t>{t}+.5',timeout=60000); p.ok('and goes on by itself','playing&&!!vo'); g.evaluate("describe=false;stop()"); said()
+    # one description for a verse, and each painting once, also where a painting spans two verses
+    for unit in ('s01e01a','s02e01a'):
+        g.evaluate("""id=>{SPOKEN.length=0;describe=true;speechSynthesis.speak=u=>{if(u.text.trim()){SPOKEN.push([pos.beat,u.text]);setTimeout(()=>u.onend(),10)}};const u=U.find(x=>x.id===id);enter(u,0).then(()=>{start();window.JUMP=setInterval(()=>{if(telling||pos.u!==u)return;const b=u.d.beats,e=end(b[pos.beat]);if(pos.t<e-.6){pos.t=e-.4;describing.t=pos.t;sync();speak(u,pos.t)}},60)})}""",unit)
+        g.wait_for_function("SPOKEN.length>9||pos.beat>24",timeout=90000); L=g.evaluate("clearInterval(JUMP),describe=false,stop(),SPOKEN.slice()"); print('voice told',unit,[a for a,_ in L]); p.ok('at most one description for a verse','L=>L.length>5&&new Set(L.map(x=>x[0])).size===L.length',L); p.ok('and no painting told twice','L=>new Set(L.map(x=>x[1])).size===L.length',L)
+    g.evaluate("leave();find()"); time.sleep(.3); p.ok('nothing that was said lies about on a later page',"$('say').textContent===''"); p.c.close()
+
+def ways(b):
+    """In and out of every panel with the keys. Escape does what the visible way back does."""
+    p=Page(b,'ways',SIZES['desktop']); g=p.g; K=g.keyboard; listen(g); said=lambda:said_(g)
+    def tab(n=1,k='Tab'): [K.press(k) for _ in range(n)]
+    g.evaluate("enter(U[0],0)"); g.wait_for_function("$('ww').textContent.length>5")
     g.focus('#wz'); K.press('Enter'); p.ok('the drawer takes the focus',"$('wa').contains(document.activeElement)"); K.press('Escape'); p.ok('Escape closes it and gives the focus back',"$('wa').hidden&&document.activeElement===$('wz')&&mode==='walk'")
     K.press('Escape'); p.ok('Escape leaves the painting',"mode==='canvas'&&document.activeElement===cv")
     for m in ('people','echoes','find','together'):
@@ -132,6 +157,10 @@ def keys(b):
     K.press('Escape'); p.ok('Escape closes the list',"$('sheet').hidden"); g.focus('#nav [data-m=find]'); K.press('Enter'); g.focus('#q'); K.type('bread'); g.wait_for_function("document.querySelectorAll('.li.sr').length>0"); s=said(); print('keys found',s); p.ok('the number of finds is announced',"s=>s.length>0&&/passages/.test(s[s.length-1])",s); K.press('Escape'); p.ok('Escape works from the search field',"$('sheet').hidden")
     g.evaluate('echoes()'); time.sleep(.3); g.evaluate("$('sb').querySelector('.sn button').focus()"); K.press('Enter'); p.ok('a pair takes the focus',"document.activeElement===$('pt')"); tab(9); p.ok('and keeps it',"$('pair').contains(document.activeElement)"); said(); K.press('ArrowRight'); s=said(); p.ok('the next pair is read out','s=>s.length===1&&s[0].length>60',s); K.press('Escape'); time.sleep(.2); p.ok('Escape goes back to the list of pairs',"$('pair').hidden&&$('sheet').contains(document.activeElement)"); K.press('Escape')
     g.focus('#nav [data-m=land]'); K.press('Enter'); time.sleep(1); g.focus('#landp'); K.press('Enter'); time.sleep(.6); p.ok('places: the focus goes in',"$('sheet').contains(document.activeElement)"); K.press('Escape'); time.sleep(.3); p.ok('places: and comes back',"$('sheet').hidden&&$('land').contains(document.activeElement)"); K.press('Escape'); p.ok('Escape leaves the Land','!landOn')
+    marked="document.querySelector('#nav [aria-current]').dataset.m"
+    g.evaluate("find({q:'',open:[0],key:'',top:0})"); p.ok('the menu marks Find, whoever opened it',marked+"==='find'"); g.evaluate("[...$('sb').querySelectorAll('.inn button')][1].click()"); g.wait_for_function("mode==='walk'"); g.evaluate("$('bk').click()"); p.ok('and after the way back',marked+"==='find'"); g.evaluate("closeSheet();openPair(3);$('pa').click()"); g.wait_for_function("mode==='walk'"); time.sleep(.5); K.press('Escape'); time.sleep(.3); p.ok('back to an echo: the echo is open and the menu marks Echoes',"!$('pair').hidden&&"+marked+"==='echoes'"); K.press('Escape'); K.press('Escape')
+    g.evaluate("Land.open()"); g.wait_for_function("landOn&&Land.all.length"); g.evaluate("Land.place('Bethlehem')"); g.wait_for_function("document.querySelector('.lwho button')"); g.evaluate("document.querySelector('.lwho button').click()"); g.wait_for_function("sheetOn==='person'"); K.press('Escape'); time.sleep(.5); p.ok('a person opened from a place: Escape leads back to the place',"landOn&&sheetOn==='landplace'&&$('sh').textContent==='Bethlehem'"); g.evaluate("Land.close();closeSheet(true)")
+    g.evaluate("enterScene(X.scenes.find(s=>s.id==='giant'))"); g.wait_for_function("pos.u.d&&pos.shot>=0&&pos.t>scene.a+1.5"); g.evaluate("stop();(()=>{const S=pos.u.d.shots,i=S.findIndex(s=>s[0]>scene.a&&s[1]<scene.b&&pos.u.d.tiles[s[2]][2].length);pos.t=S[i][0]+.3;sync(true)})();setLift(true)"); a=g.evaluate("pos.t"); g.evaluate("document.querySelector('#wl .fs button').click()"); g.wait_for_function("sheetOn==='person'"); K.press('Escape'); time.sleep(1); p.ok('a person opened inside a scene: back into the scene, at the same moment',f"!!scene&&scene.id==='giant'&&Math.abs(pos.t-{a})<.2&&!playing&&!$('sc').hidden"); g.evaluate("start()"); time.sleep(2); p.ok('and it plays on from there',f"playing&&pos.t>{a}+.5&&pos.t<{a}+6"); g.evaluate("leaveScene();stop()")
     p.c.close()
 
 def touch(b):
@@ -145,12 +174,15 @@ def touch(b):
 srv=subprocess.Popen([sys.executable,H+'/serve.py',D,str(PORT)]); time.sleep(1)
 try:
     with sync_playwright() as pw:
-        b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),args=['--autoplay-policy=no-user-gesture-required'])
-        for name,f in [(w,lambda w=w:screens(b,w,SIZES[w])) for w in SIZES]+[('big',lambda:screens(b,'small',SIZES['small'],2)),('big-sideways',lambda:screens(b,'sideways',SIZES['sideways'],2)),('big-desktop',lambda:screens(b,'desktop',SIZES['desktop'],2)),('keys',lambda:keys(b)),('touch',lambda:touch(b))]:
-            if ONLY and name not in ONLY: continue
-            try: f()
+        LOCK=os.environ.get('LOCK'); lock=open(LOCK,'w') if LOCK else None; P=[(w+'-'+h,(lambda b,w=w,h=h:screens(b,w,SIZES[w],0,h))) for w in SIZES for h in ('walk','panels')]+[(n+'-'+h,(lambda b,w=w,h=h:screens(b,w,SIZES[w],2,h))) for n,w in (('big','small'),('big-sideways','sideways'),('big-desktop','desktop')) for h in ('walk','panels')]+[('keys',keys),('voice',voice),('ways',ways),('touch',touch)]
+        for name,f in P:
+            if ONLY and not any(name==o or name in (o+'-walk',o+'-panels') for o in ONLY): continue
+            if lock: fcntl.flock(lock,fcntl.LOCK_EX)
+            t0=time.time(); b=pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),args=['--autoplay-policy=no-user-gesture-required'])
+            try: f(b)
             except Exception as e: bad.append(f'{name}: {str(e)[:400]}')
-        b.close()
+            b.close(); print(f'part {name}: {time.time()-t0:.0f} s',flush=True)
+            if lock: fcntl.flock(lock,fcntl.LOCK_UN)
 finally: srv.kill()
 for x in left_out: print('LEFT OUT',x)
 print('\n'.join(['']+['BAD '+x for x in dict.fromkeys(bad)]) if bad else 'all good'); sys.exit(bool(bad))

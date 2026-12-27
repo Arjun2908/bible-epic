@@ -64,7 +64,7 @@ const TAG = [['From the text', 'The verse itself says what you see here. Faces, 
 function liftText() {
   const u = pos.u, b = $('wl'); if (!u || !u.d || u.blank) return; b.textContent = ''; const k = u.d.shots[pos.shot][2], t = u.d.tiles[k];
   b.append(el('h2', '', TAG[t[1]][0]), el('p', '', TAG[t[1]][1])); b.append(el('p', 'd', t[0] || 'There is no description of this painting yet.'));
-  if (t[2].length) { const f = el('div', 'fs'); for (const i of t[2]) { const p = X.people[i], x = el('button'); if (p.faces.length) x.append(facePic(p.faces[0], 44)); x.append(p.name); x.onclick = () => person(i); f.append(x); } b.append(f); }
+  if (t[2].length) { const f = el('div', 'fs'); for (const i of t[2]) { const p = X.people[i], x = el('button'); if (p.faces.length) x.append(facePic(p.faces[0], 44)); x.append(p.name); x.onclick = () => { const sc = scene, at = pos.t; person(i, sc ? { label: sc.t, go: () => enterScene(sc, at) } : undefined); }; f.append(x); } b.append(f); }
   const g = u.g + k; X.echoes.forEach((e, i) => { const s = e[1][2] === g ? 2 : e[2][2] === g ? 1 : 0; if (s) { const x = el('button', 'ch', `Echo in ${e[s][0]}`); x.onclick = () => { stop(); openPair(i); }; b.append(x); } }); b.scrollTop = 0;
 }
 const facePic = (n, s) => { const e = el('span', 'fc'); e.style.cssText = `width:${s}px;height:${s}px;background-size:${12 * s}px auto;background-position:${-(n % 12) * s}px ${-Math.floor(n / 12) * s}px`; return e; };
