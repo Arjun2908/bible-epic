@@ -52,6 +52,9 @@ Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` fir
 - Tap a place: its scenes in story order, each with its painting and verse. Tap a scene: `enter()` there, or watch the film from there.
 - Credits for OpenBible.info, OpenStreetMap and Natural Earth are on the land's own panel.
 
+### Lives (lives.json)
+`data/lives.py` works out from `land.json` and the paintings where each person's life happened. A place counts only when the scene is set there (`named` or `setting`), at least two paintings from the text or inferred show the person, and the verses name them. Hand corrections carry their reason. Run it again whenever `land.json` or the people in the paintings change.
+
 ## Packed data (data/)
 `python3 app/data/index.py` packs everything into about 970 MB; with part numbers it packs the small edition. Packs are valid WebP files with extra data after the picture, read by byte range (`files.js`).
 | Folder | Holds |
