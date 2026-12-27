@@ -2,13 +2,13 @@
 
   build.py all             everything, one part after the other, then the final step: hours on a small machine
   build.py part 7 [8 ...]  only these parts (0 to 47): OUT/parts/part-7. Parts don't need each other, so they can run side by side
-  build.py final           the shared files from all 48 parts: OUT/full (222 episodes with voice, under 970,000,000 bytes) and OUT/small (six parts with voice, under 256 MB)
+  build.py final           the shared files from all 48 parts: OUT/full (222 episodes with voice, under 970,000,000 bytes) and OUT/small (six parts with voice, under 256 MB with the page)
   build.py list            what is downloaded for each part and for the final step
   build.py files           the pictures from refs/ that the final step reads, for `git sparse-checkout add --stdin`
 
 --work DIR  downloads and half-finished pieces, about 3 GB for all parts; a second run goes on where the first stopped (standard: $WORK or REPO/out/app-work)
 --out DIR   the result (standard: $OUT or REPO/out/app)
---repo DIR  the repository (standard: $EPIC or the one this file is in). Needed from it: app/data, pipeline, episodes, compile, story-spine.json; for the final step also refs (build.py files)."""
+--repo DIR  the repository (standard: $EPIC or the one this file is in). Needed from it: app/data, pipeline, assets/fonts, episodes, compile, story-spine.json; for the final step also refs (build.py files)."""
 import argparse,json,os,sys,shutil
 A=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('step',choices=['all','part','final','list','files']); A.add_argument('n',nargs='*',type=int)
 for x in ('work','out','repo'): A.add_argument('--'+x)
@@ -21,7 +21,7 @@ from epic import R,W,P,Pack,ep,tiles,table,rd,dump
 OUT=os.path.abspath(A.out or os.environ.get('OUT') or R+'out/app')+'/'
 SMALL={0,7,15,26,30,36} # the parts that have voice and sharp paintings in the small edition
 QUALITY=dict(full=45,small=40) # of the canvas blocks
-LIMIT=dict(full=970_000_000,small=256*2**20) # GitHub Pages takes 1,000,000,000 bytes and the page itself may use 30 MB; a claude.ai artifact takes 256 MB
+LIMIT=dict(full=970_000_000,small=256*2**20-4_000_000) # GitHub Pages takes 1,000,000,000 bytes and the page itself may use 30 MB; a claude.ai artifact takes 256 MB with the page
 FLY={0,1,2,3,4,5,9,10,11,12,20,21,22,25,26,27,31,32,33,34,38,39} # episodes, counted over the whole canvas, that the opening flies past closely enough to need more than micro.webp
 def part(pi,T):
     import hi,voice,bake
@@ -65,7 +65,7 @@ def final(T):
         i,j=place[x['episode']]; a,b=x['start'],x['end']; D=T['days'][i][[u[0] for u in parts[i]['units'] if u[4]>=0].index(x['episode'])]; r=[y[0] for y in D['beats'] if y[1][-1][2]>a+.5 and y[1][0][1]<b-.5]
         scenes.append(dict(id=x['id'],t=x['title'],r=[r[0],r[-1]],p=i,j=j,a=a,b=b,arts=extras.scene(x,S+'s'))); print('scene',x['id'],flush=True)
     for e in QUALITY:
-        O=OUT+e+'/'; shutil.rmtree(O,ignore_errors=True); shutil.copytree(S,O); [os.makedirs(O+d) for d in 'pmha']; PJ=[]; near=[]; n=0
+        O=OUT+e+'/'; shutil.rmtree(O,ignore_errors=True); shutil.copytree(S,O); [(os.replace if e=='small' else lambda a,b:os.remove(a))(O+f's/{x["id"]}.small.mp4',O+f's/{x["id"]}.mp4') for x in scenes]; [os.makedirs(O+d) for d in 'pmha']; PJ=[]; near=[]; n=0
         for pi,p in enumerate(parts):
             Q=OUT+f'parts/part-{pi}/'; v=e=='full' or pi in SMALL; rows=json.load(open(Q+'rows.json'))[e]
             assert [x[:5] for x in rows]==[list(u) for u in p['units']],f'part {pi} was built from other files: build it again'

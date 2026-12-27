@@ -21,7 +21,7 @@ def echo(u,k):
         cv2.imwrite(f+'.tmp.webp',cv2.resize(im,(1080,608),interpolation=cv2.INTER_AREA),[cv2.IMWRITE_WEBP_QUALITY,68]); os.rename(f+'.tmp.webp',f)
     return rd(f)
 def scene(x,out):
-    """out/<id>.webp the paintings, .mp4 the silent moving version in step with the sound, .mp3 the sound of the film. Returns {number of the painting: [offset, bytes, look from, look to, 1 if it moves]}."""
+    """out/<id>.webp the paintings, .mp4 the silent moving version in step with the sound (.small.mp4 for the small edition), .mp3 the sound of the film. Returns {number of the painting: [offset, bytes, look from, look to, 1 if it moves]}."""
     k,u,a,b=x['id'],x['episode'],x['start'],x['end']; S=W+f'scenes/{k}/'; os.makedirs(S,exist_ok=True); os.makedirs(out,exist_ok=True)
     e=ep(u); fi=tiles(u); sh=[y for y in e['shots'] if y['t1']>a+.3 and y['t0']<b-.3 and y['art']!='END']; arts=list(dict.fromkeys(y['art'] for y in sh)); pk=Pack(); ar={}; segs=[]
     want={c['id']+'.mp4':c['from'] for c in e['clips'] if c['from'] in arts}; clip=lambda t:S+t+'.clip.mp4'; todo={n for n,t in want.items() if not os.path.exists(clip(t))}
@@ -39,10 +39,13 @@ def scene(x,out):
     if not os.path.exists(S+'sound.mp3'):
         fetch(f'{u}/{u}.mp4',S+'film.mp4'); d=b-a
         subprocess.run(FF+['-ss',str(a),'-t',str(d),'-i',S+'film.mp4','-vn','-af',f'afade=t=in:d=0.4,afade=t=out:st={d-1.2}:d=1.2','-ac','2','-b:a','96k',S+'part.mp3'],check=True); os.rename(S+'part.mp3',S+'sound.mp3'); os.remove(S+'film.mp4')
-    if not os.path.exists(S+'moving.mp4'):
-        for i,y in enumerate(sh): # one piece per shot, a second between two key frames, so that a jump is quick
+    if not (os.path.exists(S+'moving.mp4') and os.path.exists(S+'moving-small.mp4')):
+        for i,y in enumerate(sh): # one piece per shot, nearly without loss
             t=y['art']; t0,t1=max(a,y['t0']),min(b,sh[i+1]['t0'] if i+1<len(sh) else b); d=t1-t0; o=S+f'{i}.seg.mp4'; segs.append(o); src=['-i',clip(t)] if os.path.exists(clip(t)) else ['-loop','1','-t',str(d+1),'-i',S+t+'.webp']
-            subprocess.run(FF+src+['-an','-vf','scale=896:504:force_original_aspect_ratio=increase,crop=896:504,fps=24,tpad=stop_mode=clone:stop_duration=20','-t',f'{d:.3f}','-c:v','libx264','-preset','slow','-crf','28','-g','24','-pix_fmt','yuv420p',o],check=True)
-        open(S+'list.txt','w').write(''.join(f"file '{o}'\n" for o in segs)); subprocess.run(FF+['-f','concat','-safe','0','-i',S+'list.txt','-c','copy','-movflags','+faststart',S+'part.mp4'],check=True); os.rename(S+'part.mp4',S+'moving.mp4')
-    for f,g in (('sound.mp3','mp3'),('moving.mp4','mp4')): open(f'{out}/{k}.{g}','wb').write(rd(S+f))
+            subprocess.run(FF+src+['-an','-vf','scale=896:504:force_original_aspect_ratio=increase,crop=896:504,fps=24,tpad=stop_mode=clone:stop_duration=20','-t',f'{d:.3f}','-c:v','libx264','-preset','veryfast','-crf','12','-pix_fmt','yuv420p',o],check=True)
+        open(S+'list.txt','w').write(''.join(f"file '{o}'\n" for o in segs)); enc=lambda n,rate,*o:subprocess.run(FF+['-f','concat','-safe','0','-i',S+'list.txt','-c:v','libx264','-preset','slow','-b:v',f'{rate}k','-pass',n,'-passlogfile',S+'pass','-g','24','-pix_fmt','yuv420p','-movflags','+faststart',*o],check=True)
+        enc('1',x['kbit'],'-f','null','-') # in two passes, so the size is known beforehand (kbit in tables/scenes.json); a second between two key frames, so that a jump is quick
+        for n,q in (('moving',1),('moving-small',.85)): enc('2',int(x['kbit']*q),S+'part.mp4'); os.rename(S+'part.mp4',S+n+'.mp4')
+        for o in segs: os.remove(o)
+    for f,g in (('sound.mp3','mp3'),('moving.mp4','mp4'),('moving-small.mp4','small.mp4')): open(f'{out}/{k}.{g}','wb').write(rd(S+f))
     return ar
