@@ -18,8 +18,8 @@ function room(mb) { // may this many megabytes come in? Forget the oldest and la
 function drop(k, c) { held -= c.mb; c.im.close && c.im.close(); cache.delete(k); }
 function store_(k, kind, im, r) { const old = cache.get(k); if (old) drop(k, old); held += heavy(im); cache.set(k, { im, kind, r, mb: heavy(im), at: seen, t: performance.now(), born: performance.now() }); }
 const rushing = () => vel && Math.hypot(vel.x, vel.y) > 1.4; // flung past: the sharp sheets would come too late
-function feed() { // two at a time, so that starting many never costs a frame
-  for (let go = 0; busy < 6 && go < 2; go++) {
+function feed() { // one in a frame while the canvas moves, otherwise two, so that starting many never costs a frame
+  for (let go = fly || vel || pts.size ? 1 : 0; busy < 6 && go < 2; go++) {
     const now = performance.now(); let bk = null, b = null, best = -1e9;
     for (const [k, w] of wish) { if (w.on) continue; if (w.at < seen - 1 && now - w.t > (w.kind === 'h' || w.keep ? 5000 : 700)) { wish.delete(k); continue; } if (w.full === seen || (w.kind === 'f' && (feed.sheet || rushing()))) continue; const s = RANK[w.kind] - w.far + (w.at >= seen - 1 ? 1e6 : 0); if (s > best) { best = s; b = w; bk = k; } }
     if (!b) return; if (!room(b.mb)) { b.full = seen; go--; continue; } // everything in memory is on the screen: this one stays soft
