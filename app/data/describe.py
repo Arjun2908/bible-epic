@@ -305,7 +305,7 @@ def mend(a):
     if n and not re.search(r"\b(his|her)\b|;",a[m.end():n.start()]): a=a[:n.start()]+('; she is ' if SHE.search(m[1]) else '; he is ')+a[n.end():]
     x=full(a.replace(' aangry ',' an angry ')); a=x if len(x)<=MAX else a
     a=re.sub(r"^The face of (?=[A-Z]|the |(?:a|an|one) [^,;.]*(?:, [^;.]*, )? ?(?:is|has) (?:\w+ing|his|her)\b)",'',a) # "the face of Joseph is speaking" -> "Joseph is speaking"
-    a=re.sub(r"^([A-Z][^,;.]{2,40}?|[A-Z][^;.]{2,60},) is lifted\b",lambda m:m[1]+' lifts '+('her' if SHE.search(m[1]) else 'his')+' face',a)
+    a=re.sub(r"^([A-Z][^,;.]{2,60}?|[A-Z][^;.]{2,60},)(?:['’]s? (?:face|head))? is lifted\\b( and (?=(?:quite |very )?(?!lit\\b)[a-z]+\\b[,;.]))?",lambda m:m[1]+' lifts '+('her' if SHE.search(m[1]) else 'his')+' face'+(', ' if m[2] else ''),a)
     a=re.sub(r"\b([a-z]{4,}), (?:a|an|the|two|three|four) ((?:[\w-]+,? ){0,4})\1\b(,?)",lambda m:m[1]+m[3] if all(w.strip(',').lower() in ADJ or w[0].isupper() or '-' in w for w in m[2].split()) else m[0],a) # "a camel, a tall tan camel,"
     return cap(re.sub(r"\b(\w+(?:ite|ine|door|soldier|servant|priest)s)'s\b",r"\1'",a))
 def describe(p,C,B,text=''):
