@@ -51,7 +51,7 @@ def micro(T,out):
     im=im[:y+50]; g=cv2.cvtColor(im,cv2.COLOR_BGR2HSV).astype(np.float32); hu=g[...,0]; warm=(hu<34)|(hu>170); g[...,1]=np.minimum(255,g[...,1]*np.where(warm,1.18,2.0)+3); v=g[...,2]/255; g[...,2]=255*np.clip(1.3*v+.01,0,1)
     cv2.imwrite(out,cv2.cvtColor(g.astype(np.uint8),cv2.COLOR_HSV2BGR),[cv2.IMWRITE_WEBP_QUALITY,74]); return at
 def final(T):
-    import re,bsb,words,extras
+    import exact,words,extras
     gone=[i for i in range(len(P)) if not os.path.exists(OUT+f'parts/part-{i}/rows.json')]
     if gone: sys.exit(f'parts missing: {gone}')
     S=OUT+'shared/'; shutil.rmtree(S,ignore_errors=True); os.makedirs(S+'s'); parts=T['parts']; at=micro(T,S+'micro.webp'); f,no=extras.faces(); open(S+'faces.webp','wb').write(f); open(S+'find.json','w').write(dump(words.find(T)))
@@ -59,7 +59,7 @@ def final(T):
     for i,p in enumerate(parts):
         for j,u in enumerate(p['units']): G[u[0]]=g; g+=u[3]; place[u[0]]=(i,j)
     ek=Pack(); echoes=[]
-    for x in table('echoes'): echoes.append([x['title']]+[[f'{words.BK[b]} {c}:{v}',re.sub(r'\s+',' ',bsb.verses(b,c,v,v)).strip(),G[y['episode']]+y['painting']]+ek.add(extras.echo(y['episode'],y['painting'])) for y in (x['old'],x['new']) for b,c,v in [y['verse']]])
+    for x in table('echoes'): echoes.append([x['title']]+[[f'{words.BK[b]} {c}:{v}',exact.verse(b,c,v),G[y['episode']]+y['painting']]+ek.add(extras.echo(y['episode'],y['painting'])) for y in (x['old'],x['new']) for b,c,v in [y['verse']]])
     ek.save(S+'echo.webp'); scenes=[]
     for x in table('scenes'):
         i,j=place[x['episode']]; a,b=x['start'],x['end']; D=T['days'][i][[u[0] for u in parts[i]['units'] if u[4]>=0].index(x['episode'])]; r=[y[0] for y in D['beats'] if y[1][-1][2]>a+.5 and y[1][0][1]<b-.5]

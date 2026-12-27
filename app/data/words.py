@@ -3,7 +3,7 @@ Read from episodes/, compile/, story-spine.json and the packed Bible text in pip
 import json,re,os,collections
 import epic,describe
 from epic import R,P,tiles,table
-import bsb,assemble
+import bsb,assemble,exact
 BK=dict(assemble.BOOKS); BK['SNG']='Song of Songs'; BK['PSA']='Psalm'
 def pas(l): return ', '.join(f"{BK.get(x[:3],x[:3]).replace('Psalm','Psalms')} {x[4:]}" for x in l)
 PE=[(x['id'],x['name'],x['keys']) for x in table('people')]
@@ -47,7 +47,7 @@ def make():
                 for x in w: thr[x].append(gt+k)
             sh=[[round(x['t0'],2),round(x['t1'],2),fi[x['art']]] for x in e['shots'] if x['art']!='END']; bs=[]
             for b,x in zip(e['beats'],t['beats']):
-                r=b['ref']; v=r['v']; txt=[[s['text'],round(y['start'],2),round(y['end'],2)] for s,y in zip(b['segs'],x['segs'])]
+                r=b['ref']; v=r['v']; say=exact.segs(r['book'],r['ch'],tuple(v),[s['text'] for s in b['segs']],re.sub(r'\s+',' ',bsb.verses(r['book'],r['ch'],*v))); txt=[[q,round(y['start'],2),round(y['end'],2)] for q,y in zip(say,x['segs'])]
                 rf=f"{BK[r['book']]} {r['ch']}:{v[0]}"+(f'-{v[1]}' if v[1]!=v[0] else ''); bs.append([rf,txt]); words+=sum(len(s['text'].split()) for s in b['segs'])
             D.append(dict(shots=sh,beats=bs,tiles=tl)); U.append([u,name,ref,N,round(sh[-1][1])]); gt+=N; secs+=sh[-1][1]
             for bu in bl.get(u,[]):
@@ -55,12 +55,8 @@ def make():
                 for q in s['passages']:
                     m=re.match(r'^(\w{3}) (\d+)(?:-(\d+))?$',q)
                     for ch in range(int(m[2]),int(m[3] or m[2])+1):
-                        v=1
-                        while True:
-                            try: tx=bsb.verses(m[1],ch,v,v)
-                            except Exception: tx=None
-                            if not tx: break
-                            vs.append([f'{BK[m[1]]} {ch}:{v}',re.sub(r'\s+',' ',tx).strip()]); v+=1
+                        for v in sorted(int(k.split(':')[1]) for k in exact.REF[m[1]] if k.startswith(f'{ch}:')):
+                            if exact.verse(m[1],ch,v): vs.append([f'{BK[m[1]]} {ch}:{v}',exact.verse(m[1],ch,v)])
                 assert len(vs)>=s['verses']-3,(bu,len(vs),s['verses']); blank[bu]=vs; n=max(24,min(110,s['verses']//3)); U.append([bu,pas(s['passages']),'',n,-1]); gt+=n
         days.append(D); parts.append(dict(id=p['id'],cut=p['cut'],n=p['n'],title=p['title'],passage=p['passage'],secs=round(dn['seconds']),units=U))
     return dict(parts=parts,days=days,blank=blank,threads=[enc(x) for x in thr],tags=dict(tags),words=words,secs=secs)
