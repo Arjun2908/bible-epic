@@ -1,7 +1,7 @@
 """Is this data the same as that data, in everything that matters?
 usage: compare.py NEW OLD [small]   two data folders, or a folder and a summary. With `small` NEW may have voice and sharp paintings for some parts only
        compare.py summary DATA > tables/full.json
-tables/full.json is the summary of the full edition as it was first built (26 Dec 2026), so a rebuilt one can be judged anywhere:
+tables/full.json is the summary of the full edition with the printed words and the new descriptions (27 Dec 2026), so a rebuilt one can be judged anywhere:
   compare.py OUT/full tables/full.json
 Must be equal: every word with its time, every shot, every description, the number and order of the paintings, the voice pieces with start and length, people, echoes, scenes, the text for find.
 Must look equal: every painting, as nine shades of grey (a painting in another place, or another picture, shows), the canvas blocks, faces, echoes.
