@@ -45,3 +45,29 @@
 }
 @media (max-width:400px){.lsb{gap:11px}.lsb canvas{width:92px;height:52px}.lsb b{font-size:18px}.ls .t{padding:0 6px}}
 .lg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}.lg .ch{padding:0 2px;font-size:15px}
+
+/* the people of a place, and a person's places */
+#landh .t{padding:0 10px}
+#landf{min-width:0;padding-left:4px!important}#landf span{overflow:hidden;text-overflow:ellipsis}#landf svg{flex:none}
+#sb .lwho{gap:8px;margin:0 -20px;padding:0 20px 4px 16px}
+.lwho button{flex:0 0 68px;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:15px;line-height:1.15;text-align:center}
+.lwho .fc{width:60px;height:60px;border-radius:50%}
+.lall{margin-top:14px}
+.lgo{margin-bottom:12px}
+.lcard{position:relative;display:block;width:calc(100% + 40px);height:clamp(156px,24vh,250px);margin:0 -20px 14px;background:var(--g2);overflow:hidden;text-align:left}
+.lcard canvas{position:absolute;inset:0;width:100%;height:100%}
+.lcard:focus-visible{outline-offset:-3px}
+.lct{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:26px 20px 8px;background:linear-gradient(#1a211d00,#1a211dd9 46%,#1a211df2)}
+.lct .fc{width:48px;height:48px}
+.lct>span:last-child{min-width:0}
+.lct b{display:block;font:400 21px/1.15 var(--sf);text-wrap:balance}
+.lct small{display:block;font-size:15px;color:var(--w2);margin-top:1px}
+.pbk{position:absolute;left:6px;top:7px;width:44px;height:44px;display:grid;place-items:center}
+.pbk svg{width:24px;height:24px}
+#sheet:has(.pbk) .hd{padding-left:50px}
+#sb>.pin{margin-top:12px}
+/* what an echo leads to */
+.ea{position:absolute;left:0;top:0;grid-row:1;grid-column:1;display:flex;gap:6px;padding:calc(var(--st) + 4px) 6px 0}
+.ea.b{grid-row:3;padding-top:4px}
+.ea button{background:#1a211dcc;border-radius:5px;font-weight:700}
+@media (min-width:860px),(orientation:landscape) and (max-height:520px){.ea{grid-row:2;padding-top:6px}.ea.b{grid-row:2;grid-column:2}}
