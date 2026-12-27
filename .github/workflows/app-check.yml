@@ -1,5 +1,5 @@
 name: app check
-# On every push that touches app/. Free. `check` reads the files only and takes seconds. `walk` goes through every screen in Chrome (app/tests/smoke.py)
+# On every push that touches app/. Free. `check` reads the files only and takes seconds. `walk` goes through every screen in Chrome (app/tests: smoke, access, touch, land_join)
 # with the small edition of the latest successful data build (app-data.yml) and keeps the screens as the artifact `screens`. Without a data build it says so and skips.
 on:
   push:
@@ -21,7 +21,7 @@ jobs:
       - run: python3 app/tests/check_data.py .
   walk:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
       contents: read
       actions: read
@@ -48,9 +48,19 @@ jobs:
         if: steps.data.outputs.run
         with: {name: app-data-small, path: /tmp/data, run-id: "${{ steps.data.outputs.run }}", github-token: "${{ github.token }}"}
       - if: steps.data.outputs.run
-        run: pip install -q --break-system-packages playwright==1.63.0 && google-chrome --version
+        run: pip install -q --break-system-packages playwright==1.63.0 pillow numpy && google-chrome --version
       - if: steps.data.outputs.run
         run: sh app/tests/stage.sh /tmp/data /tmp/stage && python3 app/tests/smoke.py /tmp/stage /tmp/screens
+      # each of these runs even if one before it failed, so one push shows every fault
+      - name: Without seeing, without pointing, with large letters
+        if: ${{ !cancelled() && steps.data.outputs.run }}
+        run: python3 app/tests/access.py /tmp/stage /tmp/screens/access
+      - name: Fingers
+        if: ${{ !cancelled() && steps.data.outputs.run }}
+        run: python3 app/tests/touch.py /tmp/stage /tmp/screens/touch
+      - name: The land, people, echoes and films joined
+        if: ${{ !cancelled() && steps.data.outputs.run }}
+        run: python3 app/tests/land_join.py /tmp/stage /tmp/screens/join
       - uses: actions/upload-artifact@v4
         if: always() && steps.data.outputs.run
         with: {name: screens, path: /tmp/screens, retention-days: 14, if-no-files-found: warn, overwrite: true}

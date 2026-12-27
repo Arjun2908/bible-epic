@@ -41,6 +41,7 @@ try:
         while time.time()-e<1.4: T.append(g.evaluate("[swipe?1:0,swipe?Math.abs(swipe.x)/swipe.far:-1,focus.f]")); time.sleep(.02)
         f=g.evaluate("frameFor(focus.u,focus.k)"); c=cam(); xs=[q[1] for q in T if q[0]]; check('let go late, the next one comes, without a step back',k()[2]!=k0[2] and abs(c['x']-f['x'])*f['z']<1 and all(b>=a-.01 for a,b in zip(xs,xs[1:])),f'{k0} {k()}'); shot(f'swipe-{name}-3')
         drag(t,120,250,200,250,3,.008); time.sleep(1.2); check('a quick flick back returns to it',k()==k0,k())
+    k0=k(); drag(t,300,250,200,250,25,.04); time.sleep(1.4); check('a slow drag of 100 px, a quarter of the width, turns the page',k()[1]>k0[1],f'{k0} {k()}'); k0=k(); drag(t,300,250,240,250,15,.04); time.sleep(1.2); check('a slow drag of 60 px springs back',k()==k0,k())
     for gap in (.03,.08,.16,.3): k0=k(); drag(t,300,250,200,250,4,.008); time.sleep(gap); drag(t,300,250,200,250,4,.008); time.sleep(1.5); a=k(); check(f'two quick swipes {gap} s apart go two paintings on',a[1]>=k0[1]+2,f'{k0} {a}')
     g.evaluate("(()=>{const u=pos.u;enter(u,0,{t:u.s-.2})})()"); time.sleep(2); u0=k()[0]; drag(t,320,250,120,250,6); time.sleep(1.6); check('a swipe over the end of an episode opens the next one',k()[0]==u0+1 and g.evaluate("!swipe&&focus.f===1"),k())
     drag(t,120,250,320,250,6); time.sleep(1.6); check('and back',k()[0]==u0,k()); g.evaluate("enter(U[0],0)"); time.sleep(2); drag(t,120,250,330,250,6); time.sleep(1.2); check('before the first painting it only gives a little',k()[0]==0 and g.evaluate("!swipe&&!$('toast').hidden"))

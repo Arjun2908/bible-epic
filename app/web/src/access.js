@@ -11,6 +11,7 @@ function announce(t) {
   const o = $('say'); o.textContent = ''; clearTimeout(announce.a); clearTimeout(announce.b); unsaid = null;
   announce.a = setTimeout(() => { o.textContent = t; }, 90); announce.b = setTimeout(() => { o.textContent = ''; }, 9000 + t.length * 90); // the same words twice are said twice, and old words do not lie about for a finger to find
 }
+const past = () => { clearTimeout(announce.a); unsaid = null; $('say').textContent = ''; }; for (const h of ['sheet', 'pairopen', 'place', 'lift']) on(h, past); // on a new page nothing is left to find of what was said on the last one
 on('playing', p => { if (!p && unsaid) { const [t, at] = unsaid; unsaid = null; if (performance.now() - at < 20000) announce(t); } });
 
 /* ---------- a painting in words ---------- */
@@ -25,7 +26,7 @@ let lastRef = '', lastU = null, asked = -1e9; // when somebody last asked for a 
 const stepAsked = () => { asked = performance.now(); if (pos.u) { lastU = pos.u; lastRef = pos.u.id + $('wr').textContent; } };
 on('painting', (u, k) => {
   $('wd').textContent = `${place_no(u, k)} ${inWords(u, k)}`; $('wd').hidden = lift;
-  const soon = performance.now() - asked < 6000; asked = -1e9; if (playing || !soon) return; // only a step that somebody asked for is announced
+  const soon = performance.now() - asked < 6000; asked = -1e9; if (soon && playing) wanted = k; if (!soon) past(); if (playing || !soon) return; // only a step that somebody asked for is announced
   setTimeout(() => { if (pos.u !== u || playing) return; const r = $('wr').textContent, now = u.id + r, P = []; if (u !== lastU) P.push(u.title + '.'); P.push(place_no(u, k)); if (now !== lastRef) P.push(r + '.', $('ws').textContent); else P.push('The same verse.'); if (lift || describe || u.blank) P.push(inWords(u, k)); lastU = u; lastRef = now; announce(P.join(' ')); }, 0); // after the verse has changed as well
 });
 for (const b of ['wp', 'wn']) $(b).addEventListener('click', stepAsked, true);
@@ -39,14 +40,21 @@ for (const t of ['pointerdown', 'wheel']) $('wd').addEventListener(t, e => {
 }, { passive: false });
 $('wd').addEventListener('contextmenu', e => e.preventDefault());
 
-/* ---------- describing the paintings aloud: the narration waits at the end of a verse, and the device's own voice says what the paintings of that verse show ---------- */
-let describe = store.get('describe', false), telling = null, toldAt = '';
+/* ---------- describing the paintings aloud: the narration waits at the end of a verse, and the device's own voice says what they show. A painting is told once, and of each verse only the most telling one. Whoever asks for the next painting hears that one ---------- */
+let describe = store.get('describe', false), telling = null, toldAt = '', wanted = null; const told = new Set(); on('place', () => { told.clear(); wanted = null; toldAt = ''; });
+const stems = s => new Set((s.toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.slice(0, 5)));
+function mostTelling(d, b) { // of the paintings seen during verse b: a long look, what the verse itself says, people that are known, and no guesses
+  const a = b ? end(d.beats[b - 1]) : 0, e = end(d.beats[b]), says = stems(d.beats[b][1].map(x => x[0]).join(' ')), score = new Map();
+  for (const [t0, t1, k] of d.shots) { const T = d.tiles[k], seen = Math.min(t1, e) - Math.max(t0, a); if (seen < Math.min(1.5, (t1 - t0) * .6) || !T[0] || told.has(k)) continue; let n = 0; for (const w of stems(T[0])) if (says.has(w)) n++; score.set(k, Math.max(score.get(k) || -9, 2 * seen / Math.max(1, e - a) + .6 * Math.min(4, n) + Math.min(2, T[2].length) + [1.5, 0, .5][T[1]])); }
+  let best = null; for (const [k, s] of score) if (best == null || s > score.get(best)) best = k; return best;
+}
 const TTS = window.speechSynthesis;
 function describing() { // asked for every frame while the narration plays. True: hold everything still
   if (telling) { if (telling.u === pos.u && telling.t === pos.t) return true; quietly(); }
-  const u = pos.u, d = u.d; if (!describe || !d || !d.beats) return false; let b = pos.beat; const t = pos.t; if (b > 0 && t < end(d.beats[b])) b--; const e = b >= 0 && end(d.beats[b]); if (b < 0 || t < e || t > e + 1.4 || toldAt === u.i + '.' + b) return false;
-  const a = b ? end(d.beats[b - 1]) : 0, seen = [...new Set(d.shots.filter(s => s[1] > a + .4 && s[0] < e - .2).map(s => s[2]))]; toldAt = u.i + '.' + b; const T = seen.filter(k => d.tiles[k][0]).map(k => inWords(u, k)).join(' '); if (!T) return false;
-  hush(); const me = telling = { u, t: pos.t }, on = () => { if (telling !== me) return; clearTimeout(me.w); telling = null; if (playing && pos.u === u) speak(u, me.t); }, guess = 1500 + T.length * 72;
+  const u = pos.u, d = u.d, D_ = describing; if (D_.u !== u || Math.abs(pos.t - D_.t) > 1.5) D_.from = pos.t; D_.u = u; D_.t = pos.t; // from: where this listening began. A verse that ended before it was not heard
+  if (!describe || !d || !d.beats) return false; let b = pos.beat; const t = pos.t; if (b > 0 && t < end(d.beats[b])) b--; const e = b >= 0 && end(d.beats[b]); if (b < 0 || t < e || t > e + 1.4 || toldAt === u.i + '.' + b && wanted == null || e < D_.from && wanted == null) return false;
+  const own = wanted, k = own ?? mostTelling(d, b); toldAt = u.i + '.' + b; if (k == null || !d.tiles[k]) return false; const T = inWords(u, k);
+  hush(); const me = telling = { u, t: pos.t }, on = () => { if (telling !== me) return; clearTimeout(me.w); telling = null; told.add(k); if (wanted === own) wanted = null; if (playing && pos.u === u) speak(u, me.t); }, guess = 1500 + T.length * 72;
   if (!TTS) { telling = null; speak(u, me.t); return false; } const s = me.s = new SpeechSynthesisUtterance(T); s.lang = 'en-US'; s.rate = 1.05; s.onend = s.onerror = on; s.onstart = () => { clearTimeout(me.w); me.w = setTimeout(on, guess * 2.2); }; TTS.cancel(); TTS.speak(s); me.w = setTimeout(on, 2500); return true; // a device without a voice does not stop the story
 }
 function quietly() { if (!telling) return; clearTimeout(telling.w); telling = null; toldAt = ''; TTS && TTS.cancel(); }
@@ -114,7 +122,7 @@ const KB = document.documentElement.classList; addEventListener('pointerdown', (
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return; if (e.key !== 'Shift') KB.add('kb'); const k = e.key, box = !$('pair').hidden ? $('pair') : sheetOn ? $('sheet') : null, mine = () => { e.preventDefault(); e.stopImmediatePropagation(); stir(); };
   if (mode === 'intro') { if (k !== 'Shift') { mine(); skipIntro(); } return; }
-  if (k === 'Escape') { if (mode === 'walk' && !box && !($('wa').hidden && $('wm').hidden)) { mine(); const b = $('wa').hidden ? 'wc' : 'wz'; fold(); focusOn($(b)); } else if (box === $('sheet') && /^(INPUT|SELECT)$/.test(e.target.tagName)) { mine(); closeSheet(); } return; }
+  if (k === 'Escape') { if (mode === 'walk' && !box && !($('wa').hidden && $('wm').hidden)) { mine(); const b = $('wa').hidden ? 'wc' : 'wz'; fold(); focusOn($(b)); } else if (box === $('sheet')) { mine(); (sheetOn && $('sb').querySelector('.pbk') || $('sx')).click(); } return; }
   if (k === 'Tab' && box) { const L = stops(box), i = L.indexOf(document.activeElement), first = !box.contains(document.activeElement) || document.activeElement.tabIndex < 0; if (!L.length) return mine(); if (first && box.contains(document.activeElement) && !e.shiftKey) return; if (first || (e.shiftKey ? i <= 0 : i === L.length - 1)) { mine(); focusOn(e.shiftKey ? L[L.length - 1] : L[0]); } return; }
   if (scene && !box && e.shiftKey && (k === 'ArrowRight' || k === 'ArrowLeft')) { mine(); drag = clamp(drag + (k === 'ArrowRight' ? -90 : 90), -W * 2, W * 2); return; } // look round without dragging
   if (mode === 'walk' && !box && (k === 'ArrowRight' || k === 'ArrowLeft')) stepAsked();

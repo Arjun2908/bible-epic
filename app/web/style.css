@@ -164,9 +164,14 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 .xl #home{max-height:calc(100% - var(--nv));overflow-y:auto;padding-top:60px;pointer-events:auto;background:linear-gradient(#1a211d00,#1a211de6 56px,#1a211df5)}
 .xl #home,.xl #home *{touch-action:pan-y}
 .xl .t{white-space:normal;text-align:left;line-height:1.15}
-.xl .ctl .t{font-size:min(calc(16*var(--u)),23px)}
-.xl .ctl .sp{display:none}.xl .ctl{justify-content:space-between}
-.xl #walk{padding-left:16px;padding-right:16px}.xl #wt{min-height:128px}.xl #wa .ch,.xl #wa .sz .ch:nth-child(n),.xl #wm .ch{font-size:min(calc(16*var(--u)),20px)}.xl #wm .ch{padding:4px 10px}
+.xl .ctl .t{font-size:min(calc(16*var(--u)),6.6vw,26px);padding:0 4px}
+.xl .ctl .sp{flex-basis:100%;height:0}.xl .ctl{justify-content:space-around}/* the three keys, and the two words below them */
+.xl #walk{padding-left:16px;padding-right:16px}.xl #wt{min-height:128px}.xl #wa .ch,.xl #wa .sz .ch:nth-child(n),.xl #wm .ch{font-size:min(calc(16*var(--u)),7vw,30px)}.xl #wm .ch{padding:4px 8px;flex:1 0 40%}.xl #wa .ch{padding:4px 2px}
+.xl #walk:has(#wa:not([hidden]),#wm:not([hidden])){top:max(56px,calc(var(--wt) - 170px));background:var(--gl);border-radius:12px 12px 0 0}.xl #walk:has(#wa:not([hidden]),#wm:not([hidden])) .mw{display:none}/* an open drawer may cover the painting, not the words */
+.xl #wz{font-size:23px}.xl #wz b{font-size:35px}.xl #wr{padding-right:72px}.xl #wl h2{padding-right:66px}
+.xl #q,.xl .lq{height:auto;min-height:56px;font-size:min(calc(18*var(--u)),9.4vw,36px)}.xl #q::placeholder,.xl .lq::placeholder{font-size:min(1em,5.7vw)}
+.xl .lg{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(min(44%,200px),1fr))}.xl .lg .ch{font-size:min(calc(15*var(--u)),7vw,30px)}
+.xl .lcard{height:clamp(270px,38vh,340px)}.xl .lct{padding-top:56px;background:linear-gradient(#1a211d00,#1a211de6 50px,#1a211df5)}.xl .lct b{font-size:min(calc(21*var(--u)),9vw)}.xl .lct small{font-size:min(calc(15*var(--u)),7vw)}
 .xl #sheet,.xl #sheet.low{max-height:calc(100% - var(--nv) - 56px)}.xl #sheet.low{max-height:56%}
 .xl .hd .t{flex:none;font-size:min(calc(16*var(--u)),24px)}
 .xl #sb h3{font-size:calc(17*var(--u))}
@@ -177,10 +182,11 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 .xl .mw{font-size:min(calc(16*var(--u)),20px)}.xl .mv-o,.xl .mv-g p{font-size:min(calc(16*var(--u)),24px)}
 @media (min-width:860px),(orientation:landscape) and (max-height:520px){
   .xl{--nv:calc(54px + var(--sb))}.xl #nav{flex-wrap:nowrap;width:min(780px,calc(100vw - 24px));height:58px;padding-bottom:0}.xl #nav button{flex:1;height:58px;font-size:min(calc(15*var(--u)),27px)}
+  .xl #walk:has(#wa:not([hidden]),#wm:not([hidden])){top:0;background:var(--g)}.xl .ctl .t{font-size:min(calc(16*var(--u)),26px)}.xl #wz{top:62px}
   .xl #home{bottom:84px;max-height:calc(100% - 84px);padding-bottom:14px}.xl #hs{font-size:min(calc(17*var(--u)),26px)}
   .xl #sheet,.xl #sheet.low{max-height:none;width:min(560px,60vw)}
   .xl #pair{grid-template:auto max-content/1fr 1fr}.xl .hf{min-height:calc(100vh - 78px);padding-top:0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
-@media (orientation:landscape) and (max-height:520px){#wv{--vm:38px}#wz{top:42px;right:14px}#walk{padding:52px 22px 8px}#home{padding:34px 24px 78px;background:linear-gradient(#1a211d00,#1a211de6 32px,#1a211df5)}#home h1{font-size:calc(28*var(--u))}#sheet,#sheet.low{bottom:80px;top:8px}.xl #home{padding-top:36px;background:linear-gradient(#1a211d00,#1a211de6 30px,#1a211df5)}.xl #home h1{font-size:34px}.xl .ctl .t{font-size:17px}}
+@media (orientation:landscape) and (max-height:520px){#wv{--vm:38px}#wz{top:42px;right:14px}#walk{padding:52px 22px 8px}#home{padding:34px 24px 78px;background:linear-gradient(#1a211d00,#1a211de6 32px,#1a211df5)}#home h1{font-size:calc(28*var(--u))}#sheet,#sheet.low{bottom:80px;top:8px}.xl #home{padding-top:36px;background:linear-gradient(#1a211d00,#1a211de6 30px,#1a211df5)}.xl #home h1{font-size:34px}.xl #walk:has(#wa:not([hidden]),#wm:not([hidden])){top:0;padding-top:20px;background:var(--g)}.xl #walk:has(#wa:not([hidden]),#wm:not([hidden])) #wz{top:10px}.xl #walk #wt{min-height:112px}}

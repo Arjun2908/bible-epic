@@ -1,10 +1,10 @@
 'use strict';
 /* ---------- inside a scene ---------- */
 const sv = $('sv'), sa = $('sa'), sp = $('sp'), sx = sp.getContext('2d'); sp.width = 1280; sp.height = 720; let drag = 0, holding = false, scImg = {}, scFade = null;
-function enterScene(sc) {
+function enterScene(sc, back) { // back: the second in the episode at which somebody comes back into the scene. Then it stands still, as it was left
   stop(); const u = X.parts[sc.p].units[sc.j]; closeSheet(true); setHome(false); mode = 'walk'; document.body.classList.add('w'); walkWith = null; hl = null; arcs = null; stopAt = null; $('nav').hidden = true; $('walk').hidden = false; $('top').hidden = false; fold(); setLift(false);
-  $('wr').textContent = ''; words_(''); scene = sc; scImg = {}; drag = 0; pos.u = u; pos.t = sc.a; pos.shot = pos.beat = -1; $('sc').hidden = false; $('wi').hidden = true; sx.fillStyle = G0; sx.fillRect(0, 0, 1280, 720);
-  sa.src = `s/${sc.id}.mp3`; sv.src = `s/${sc.id}.mp4`; sa.play().then(() => { playing = true; face(); }, () => { }); sv.play().catch(() => { }); playing = true; say(); face(); place(); $('wh').focus({ preventScroll: true });
+  $('wr').textContent = ''; words_(''); scene = sc; scImg = {}; drag = 0; pos.u = u; pos.t = back ?? sc.a; pos.shot = pos.beat = -1; $('sc').hidden = false; $('wi').hidden = true; sx.fillStyle = G0; sx.fillRect(0, 0, 1280, 720);
+  sa.src = `s/${sc.id}.mp3`; sv.src = `s/${sc.id}.mp4`; if (back != null) seekScene(); else { sa.play().then(() => { playing = true; face(); }, () => { }); sv.play().catch(() => { }); playing = true; } say(); face(); place(); $('wh').focus({ preventScroll: true });
   data(u).then(() => { if (scene === sc) { sync(true); paintScene(); } }, () => toast('This scene could not be loaded.'));
   for (const k in sc.arts) bitmap(`s/${sc.id}.webp`, sc.arts[k][0], sc.arts[k][1]).then(b => { if (scene === sc) { scImg[k] = b; if (+k === scCur()) paintScene(); } else b.close(); }, () => { });
 }

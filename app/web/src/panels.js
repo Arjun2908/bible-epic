@@ -1,7 +1,7 @@
 'use strict';
 /* ---------- panels ---------- */
 let sheetOn = null;
-function openSheet(name, title, low) { tell('sheet', name); sheetOn = name; const s = $('sheet'); s.hidden = false; s.classList.toggle('low', !!low); $('sh').textContent = title; const b = $('sb'); b.textContent = ''; b.scrollTop = 0; setHome(false); return b; }
+function openSheet(name, title, low) { tell('sheet', name); sheetOn = name; const s = $('sheet'); s.hidden = false; s.classList.toggle('low', !!low); $('sh').textContent = title; const b = $('sb'); b.textContent = ''; b.scrollTop = 0; setHome(false); tab(name === 'person' ? 'people' : name.startsWith('land') ? 'land' : PANELS[name] ? name : 'canvas'); return b; } // the menu marks the panel that is open, whichever way led to it
 function closeSheet(quiet) { if (!sheetOn) return; tell('sheet', null); sheetOn = null; $('sheet').hidden = true; if (!quiet) { glow(null); if (arcs) arcs.off = true; mode = 'canvas'; tab('canvas'); } }
 function tab(m) { for (const b of $('nav').children) b.dataset.m === m ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'); }
 function setHome(on) { homeOn = on; $('home').hidden = !on; $('shr').hidden = !on; dirty = true; }
