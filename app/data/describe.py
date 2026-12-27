@@ -309,6 +309,9 @@ def mend(a):
     a=re.sub(r"\bfirst-century ",'',a); a=re.sub(r"\b(Jesus), a (?:[\w-]+ )*?man of about thirty[^;.]*?(?=, (?:in the|with|both|his|and) |[;.]|$)",r'\1',a); a=re.sub(r" Behind [^.]{3,40}'s only [^.]*\.",'',a); a=re.sub(r"^((?:Two|Three|Four|Five|Six|Seven|Several|Many)\b[^,;.]*? )is (?=\w+ing\b|on |in |at )",r'\1are ',a)
     a=re.sub(r"\b([Aa])(?=(?:ewe|empty|angry)\b)",lambda m:m[1]+' ',a); a=re.sub(r"\b([Aa]) (?=(?:empty|angry)\b)",r'\1n ',a); a=re.sub(r"(\w), (?=(?:brightness|radiance|blaze)\b)",r'\1 ',a); a=a.replace(' in the lower part','')
     a=re.sub(r"\b(stands?|lies?|sits?|hangs?|up|and) one an? (?=[A-Za-z])",r'\1 one ',a); a=re.sub(r"\b([A-Z]\w+) and \1['’]s (?=(?:wife|servant|armor-bearer|mother|father|daughters?|sons?|brothers?|household)\b)",lambda m:m[1]+(' and her ' if SHE.search(m[1]) else ' and his '),a)
+    m=re.search(r"(?<=[.!?]) [A-Z][^.]*\.$",a) # a second sentence without a verb: "Late afternoon light, long shadows."
+    if m and m.start()>39 and len(m[0].split())<9 and not finite(m[0]): a=a[:m.start()]
+    a=re.sub(r"\bfamilies of a crowd of\b",'families of',a); a=re.sub(r"\b(his|her|their) (\w+) of King [A-Z]\w+\b",r'\1 \2',a)
     a=re.sub(r"^(?:Very|Far) (?:high|far) above: (\w)",lambda m:m[1].upper(),a)
     a=re.sub(r"^((?:The|One) \w+ [^,;.:]*\b(?:stands?|lies?|sits?|walks?|speaks?)\b[^,;.:]*), ((?:a|the|one|two) [^,;.:]*\b(?:lies|stands?|sits|hangs?|has)\b)",r'\1, and \2',a)
     if a.startswith('The face of '): a=re.sub(r"\bside of it\b",'side of the face',a)
