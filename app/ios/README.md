@@ -53,4 +53,10 @@ It costs [99 US dollars a year](https://developer.apple.com/support/enrollment/)
 - Every push to a branch `app/ios-...` runs `check/run.sh` on GitHub's free Mac: it builds without signing, uses the app like a hand would (`Tests/AppTests.swift`) and prints what the app says, the text and brightness of every screen, and the brightness of recordings. To run fewer tests, name them in `TESTS` in `.github/workflows/ios.yml`. Test data is on the branch `app/ios-fixture`.
 - Never use a runner whose name ends in `-large` or `-xlarge`: they cost money.
 
+## What is not proven
+- **The buttons on the lock screen.** The simulator shows title, verse and buttons there, and the system has the painting and lists all four commands as ready. No press has reached the app yet: the tests pressed the wrong spot. The test now measures the spot first, but that version has not run, because GitHub had no free Mac. Run it before trusting the buttons.
+- **The look.** Nobody has seen the app. The tests read the text and brightness of the screens; the pictures are in the artifact `iphone` of each run.
+- **Only a real phone can show:** memory on an older phone, smoothness, heat and battery, sound under the silent switch, after a phone call and with headphones, hours on a locked phone, films over a mobile network, the tap that is felt, and installing at all.
+- **Not tried in the simulator:** walking with one person or "Set a time" on a locked phone, the end of a row of films, a part that is stopped half way, a new edition of the data with kept parts, the full data set.
+
 `FEASIBILITY.md` holds what was measured before the app was built.
