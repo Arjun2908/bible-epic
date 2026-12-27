@@ -244,11 +244,11 @@ def full(a):
     if m:
         c=m[2][:1].isupper(); x=full(cap(m[2])); return m[1]+(x if c else x[:1].lower()+x[1:])
     adj=lambda w:w.lower() in ADJ or bool(re.search(r"-(?:\w+(?:ed|en)|red|blue|green|brown|grey|white|black|gold|old|high|shaven|off)$",w))
-    many=lambda n:plural(re.sub(r"([\w-]+) and (?=([\w-]+) )",lambda m:'' if adj(m[1]) and adj(m[2]) else m[0],n)) or bool(re.match(r"(?:Seas|Strips|Terraces)\b|[A-Z][\w ]+, [A-Z]\w+ and [A-Z]\w+,|An? [^,]*, an? [^,]* and an? [^,]*,",q)) or bool(re.match(r"(?!Moses|Jesus|James|\w+(?:us|as|is|ss)\b)[A-Z]\w+s$|Deer$|.* and (?:beside|behind) (?:him|her) ",n))
+    many=lambda n:not re.match(r'(The|An?) \w+ who ',n) and (plural(re.sub(r"([\w-]+) and (?=([\w-]+) )",lambda m:'' if adj(m[1]) and adj(m[2]) else m[0],n)) or bool(re.match(r"(?:Seas|Strips|Terraces)\b|[A-Z][\w ]+, [A-Z]\w+ and [A-Z]\w+,|An? [^,]*, an? [^,]* and an? [^,]*,",q)) or bool(re.match(r"(?!Moses|Jesus|James|\w+(?:us|as|is|ss)\b)[A-Z]\w+s$|Deer$|.* and (?:beside|behind) (?:him|her) ",n)))
     B=lambda n:('are' if many(n) else 'is'); S=lambda v,n:v if many(n) else v+'s'
     prep=r"(?:on|at|under|among|beside|before|between|behind|beyond|near|high (?:above|over|on|up|in)|far (?:off|away|out|below|above)|inside|above|over|along|across|beneath|amid|side by side|out of doors|outdoors|face to face|half (?:in|hidden|asleep|turned|buried|open)|against|around|deep in|alone|outside)"
-    adv=r"(?:"+P2+r"|with|his|her|their|its|a|an|the|to|up|down|out|back|away|and|together|\w+ly|straight|hard|aside|round|as|two|one|for|both|toward|like|someone|something|about|alone|still|side|close|quite|at)"
-    part=r"(?:\w+ing(?= "+adv+r"\b|[,.])|(?:\w{3,}ed|sunk|bent|torn|held|spread|worn|hung|laid|bound|lit|bowed|frozen|fallen|drawn|carved|hidden|broken)(?= (?:"+P2+r"|together|with|by|to|tight|and|as|open|down|low|wide|round|half|out|up|side|high)\b)|(?<=, )\w+ing(?= \w))"
+    adv=r"(?:"+P2+r"|with|his|her|their|its|a|an|the|to|up|down|out|back|away|and|together|\w+ly|straight|hard|aside|round|as|two|one|for|both|toward|like|someone|something|about|alone|still|side|close|quite|at|fast)"
+    part=r"(?:\w+ing(?= "+adv+r"\b|[,.])|(?:(?!shed|need|seed|reed|weed|feed|speed|crossbred|hundred|bleed|breed)\w{2,}ed|laden|overgrown|woven|blown|strewn|sunk|bent|torn|held|spread|worn|hung|laid|bound|lit|bowed|frozen|fallen|drawn|carved|hidden|broken)(?= (?:"+P2+r"|together|with|by|to|tight|and|as|open|down|low|wide|round|half|out|up|side|high|alone|shut)\b)|(?<=, )\w+ing(?= \w))"
     m=re.match(r"^((?:On|In|At|To|High|Far|Below|Above|Behind|Before|Beside)\b(?: the (?:far )?(?:left|right|middle|centre|distance|background)| front| it| him| them)(?: (?:of|on|in) [^,;]{3,40}?)?,?) (?=(an?|the|one|two|three|four|five|six|many|some|[A-Z]\w+)\b)(.*)$",q)
     if m:
         n=re.split(r",| and (?:on|beside|behind|before|round|over|above|in) | (?:with|in|on|of|at|beside) ",m[3])[0]; return m[1].rstrip(',')+' '+B(n[:1].upper()+n[1:])+' '+m[3]+rest
@@ -294,7 +294,7 @@ def full(a):
     return a
 def mend(a):
     """a face doesn't speak, and hands don't "come from sleeves": the person or the hands do the thing"""
-    a=comma(re.sub(r'\b(Israelite|Egyptian|Philistine|Assyrian|Babylonian|Midianite|Roman|Moabite|Ammonite)s (?=(men|women|captives|soldiers|people|children|slaves|warriors|elders|families|leaders|prisoners|workmen|fathers|mothers)\b)',r'\1 ',a)); a=re.sub(r'\bin inside\b','inside',a); a=re.sub(r'(?<!\.)\.\.(?!\.)','.',a)
+    a=comma(re.sub(r'\b(Israelite|Egyptian|Philistine|Assyrian|Babylonian|Midianite|Roman|Moabite|Ammonite)s (?=(men|women|captives|soldiers|people|children|slaves|warriors|elders|families|leaders|prisoners|workmen|fathers|mothers)\b)',r'\1 ',a)); a=re.sub(r'\b(?:in the middle of|in) inside\b','inside',a); a=re.sub(r'^In inside\b','Inside',a); a=re.sub(r'(?<!\.)\.\.(?!\.)','.',a)
     a=re.sub(r'\b(?:from )?the (?:chest|waist) up (?:of )?','',a); a=re.sub(r"\b(soft|long|far|very|small|deep), \1\b",r'\1',a)
     m=re.search(r": ([^:;,.]{3,30})\.$",a) # "...toward a city close ahead: a walled city."
     if m and (len(m[1].split())<2 or m[1].split()[-1].lower() in a[:m.start()].lower() or re.search(r"'s? (men|camp)$",m[1])): a=a[:m.start()]+'.'
@@ -304,10 +304,18 @@ def mend(a):
     m=re.match(r"^([^,;.]{2,60}?)['’]s (?:\w+ )?(?:head|eyes|face|lips|brow|cheeks) (?:is|are) ",a); n=m and re.compile(r", (?=(?!shining|burning|running|kneeling|trembling|according|during|evening|morning)[a-z]+ing\b)").search(a,m.end())
     if n and not re.search(r"\b(his|her)\b|;",a[m.end():n.start()]): a=a[:n.start()]+('; she is ' if SHE.search(m[1]) else '; he is ')+a[n.end():]
     x=full(a.replace(' aangry ',' an angry ')); a=x if len(x)<=MAX else a
+    a=re.sub(r"\b(one|two|three|four|five|six|some|several|many|oldest|youngest|[OTFS]\w+) of (?=(?:elders|rulers|scribes|leaders|priests|princes|disciples)\b)",r'\1 of the ',a); a=re.sub(r"\bof the a group\b",'of a group',a)
+    a=re.sub(r"\b(to|by|with|before|from|round|in|toward|and|over|of) crowd of\b",r'\1 a crowd of',a).replace('throng of a crowd of','throng of'); a=re.sub(r"\bsome of his [A-Z]\w+'s men\b",'some of his men',a); a=re.sub(r"\b(an?|the), (?=[a-z])",r'\1 ',a)
+    a=re.sub(r"\bfirst-century ",'',a); a=re.sub(r"\b(Jesus), a (?:[\w-]+ )*?man of about thirty[^;.]*?(?=, (?:in the|with|both|his|and) |[;.]|$)",r'\1',a); a=re.sub(r" Behind [^.]{3,40}'s only [^.]*\.",'',a); a=re.sub(r"^((?:Two|Three|Four|Five|Six|Seven|Several|Many)\b[^,;.]*? )is (?=\w+ing\b|on |in |at )",r'\1are ',a)
+    a=re.sub(r"\b([Aa])(?=(?:ewe|empty|angry)\b)",lambda m:m[1]+' ',a); a=re.sub(r"\b([Aa]) (?=(?:empty|angry)\b)",r'\1n ',a); a=re.sub(r"(\w), (?=(?:brightness|radiance|blaze)\b)",r'\1 ',a); a=a.replace(' in the lower part','')
+    a=re.sub(r"\b(stands?|lies?|sits?|hangs?|up|and) one an? (?=[A-Za-z])",r'\1 one ',a); a=re.sub(r"\b([A-Z]\w+) and \1['’]s (?=(?:wife|servant|armor-bearer|mother|father|daughters?|sons?|brothers?|household)\b)",lambda m:m[1]+(' and her ' if SHE.search(m[1]) else ' and his '),a)
+    a=re.sub(r"^(?:Very|Far) (?:high|far) above: (\w)",lambda m:m[1].upper(),a)
+    a=re.sub(r"^((?:The|One) \w+ [^,;.:]*\b(?:stands?|lies?|sits?|walks?|speaks?)\b[^,;.:]*), ((?:a|the|one|two) [^,;.:]*\b(?:lies|stands?|sits|hangs?|has)\b)",r'\1, and \2',a)
+    if a.startswith('The face of '): a=re.sub(r"\bside of it\b",'side of the face',a)
     a=re.sub(r"^The face of (?=[A-Z]|the |(?:a|an|one) [^,;.]*(?:, [^;.]*, )? ?(?:is|has) (?:\w+ing|his|her)\b)",'',a) # "the face of Joseph is speaking" -> "Joseph is speaking"
-    a=re.sub(r"^([A-Z][^,;.]{2,60}?|[A-Z][^;.]{2,60},)(?:['’]s? (?:face|head))? is lifted\\b( and (?=(?:quite |very )?(?!lit\\b)[a-z]+\\b[,;.]))?",lambda m:m[1]+' lifts '+('her' if SHE.search(m[1]) else 'his')+' face'+(', ' if m[2] else ''),a)
+    a=re.sub(r"^([A-Z][^,;.]{2,60}?|[A-Z][^;.]{2,60},)(?:['’]s? (?:face|head))? is lifted\b( and (?=(?:quite |very )?(?!lit\b)[a-z]+\b[,;.]))?",lambda m:m[1]+' lifts '+('her' if SHE.search(m[1]) else 'his')+' face'+(', ' if m[2] else ''),a)
     a=re.sub(r"\b([a-z]{4,}), (?:a|an|the|two|three|four) ((?:[\w-]+,? ){0,4})\1\b(,?)",lambda m:m[1]+m[3] if all(w.strip(',').lower() in ADJ or w[0].isupper() or '-' in w for w in m[2].split()) else m[0],a) # "a camel, a tall tan camel,"
-    return cap(re.sub(r"\b(\w+(?:ite|ine|door|soldier|servant|priest)s)'s\b",r"\1'",a))
+    return cap(re.sub(r"\b(\w*(?:ite|ine|door|soldier|servant|priest)s)'s\b",r"\1'",a))
 def describe(p,C,B,text=''):
     """p the text a picture was painted from, C people, B blocks, text the words of Scripture spoken in the episode"""
     full={}
