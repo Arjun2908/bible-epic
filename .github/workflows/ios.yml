@@ -1,23 +1,18 @@
 name: iphone
-# Runs the app on an iPhone simulator. Free: the repository is public and these are standard runners (never use -large or -xlarge).
-# Test data comes from the throwaway branch app/ios-fixture. See app/ios/FEASIBILITY.md.
+# Builds the iPhone app and tries it in a simulator. Free: the repository is public and this is a standard runner (never use -large or -xlarge).
+# Test data comes from the throwaway branch app/ios-fixture. See app/ios/README.md.
 on:
   push:
-    branches: ['app/ios-**']
-    paths: ['app/ios/**', '!app/ios/*.md', '.github/workflows/ios.yml']
+    branches: ['app/ios-**', '!app/ios-fixture']
+    paths: ['app/ios/**', '!app/ios/*.md', 'app/web/src/native.js', '.github/workflows/ios.yml']
 permissions:
   contents: read
 concurrency:
   group: iphone
   cancel-in-progress: true
 jobs:
-  probe:
-    strategy:
-      fail-fast: false
-      max-parallel: 1 # a second Mac at the same time was refused every time
-      matrix:
-        include: [{ os: macos-15, ios: 26 }] # { os: macos-15, ios: 18 } works too
-    runs-on: ${{ matrix.os }}
+  simulator:
+    runs-on: macos-15
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -29,14 +24,12 @@ jobs:
           path: fixture
       - run: brew install --quiet xcodegen
       - run: curl -sSfL -o /tmp/film.mp4 https://github.com/Arjun2908/bible-epic/releases/download/companion-11-letters/companion-11-letters.mp4
-      - run: app/ios/probe/run.sh fixture /tmp/film.mp4 out
+      - run: app/ios/check/run.sh fixture /tmp/film.mp4 out
         env:
-          IOS_MAJOR: ${{ matrix.ios }}
-          # Everything at once is too slow for 45 minutes. The others: testLocked testSafariTurn testNativeFilms testSafariFilms testCanvasInApp testCanvasLimits testCanvasInSafari
-          TESTS: testMovieInApp testMovieInSafari
+          TESTS: ""
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ios-${{ matrix.ios }}
+          name: iphone
           path: out
           retention-days: 90

@@ -72,4 +72,4 @@ Built and merged: a typed `<source>`, errors read from it, the players made on `
 3. iPhone app: first check that the page keeps its height after leaving a film. Then SwiftUI around the canvas, with the native film player (and its watchdog) and native narration, which also moves on at the end of an episode.
 
 ## Running it again
-Push a change in `app/ios/` to a branch named `app/ios-...`. `.github/workflows/ios.yml` runs `probe/run.sh`, which builds the app (`project.yml`, no signing), starts a simulator and runs `Probes/Probes.swift`. Test data comes from the branch `app/ios-fixture`, which is never merged and can be deleted when no more runs are needed.
+The probes were taken out when the app was built. They are in git at `febc2756`, in `app/ios/probe` and `app/ios/Probes`. The app and its own tests are described in `README.md`.
