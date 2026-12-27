@@ -3,7 +3,7 @@
 // kinds: q small copy of a canvas block, m the block (80 pixels a painting), f pieces of the sharp sheet (320), h one painting, e an echo
 const cache = new Map(), wish = new Map(); let busy = 0, seen = 0, inWork = 0, held = 0; // seen counts drawings; megabytes: inWork being unpacked now, held in memory
 const PHONE = matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600;
-const LIMIT = PHONE ? 140 : matchMedia('(pointer: coarse)').matches ? 260 : 420; // megabytes of unpacked pictures, with those in work
+const LIMIT = PHONE ? 120 : matchMedia('(pointer: coarse)').matches ? 260 : 420; // megabytes of unpacked pictures, with those in work
 const FADE = 220, SIZE = { h: .93, e: 2.63 }, RANK = { h: 4e5, e: 4e5, q: 3e5, m: 3e5, f: 1e5 }, heavy = im => (im.width || 0) * (im.height || 0) * 4 / 1e6;
 function used(c) { c.at = seen; c.t = performance.now(); return c; }
 function ask(k, kind, load, mb, far = 0) { const w = wish.get(k); if (w) { w.at = seen; w.t = performance.now(); w.far = far; return w; } const n = { kind, load, mb, far, at: seen, t: performance.now(), on: false }; wish.set(k, n); if (!n.poke) { n.poke = 1; soon(); } return n; }

@@ -35,6 +35,6 @@ async function boot() {
   layout(); Object.assign(cam, whole_()); prog(.9); homeText(); try { await Promise.race([Promise.all([data(U[0]), document.fonts.ready]), new Promise(r => setTimeout(r, 6000))]); } catch { } prog(1);
   const land = () => { mode = 'canvas'; $('first').hidden = true; $('nav').hidden = false; setHome(true); };
   if (RM || !U[0].d) { land(); } else { const sl = X.scenes[0], sa5 = sl.arts[5]; const im = await Promise.race([bitmap('s/light.webp', sa5[0], sa5[1]).catch(() => null), new Promise(r => setTimeout(r, 7000))]); mode = 'intro'; focus = { u: U[0], k: 5, f: 1, drift: 0, im }; const r = rect(U[0], 5), fh = r.w * 9 / 16, z = Math.max(W / r.w, H / fh) * 1.01; Object.assign(cam, { x: r.x + r.w / 2, y: r.y - (fh - r.h) * .22 + fh / 2, z }); if (!im) hiOf(U[0], 5); for (let i = 0; i < 6; i++) midOf(U[i]); fullOf(U[0], 0, 0, 1, 1, 0); feed(); dirty = true; $('first').hidden = false; setTimeout(() => { if (mode !== 'intro' || fly) return; prev = focus; focus = null; $('first').classList.add('go'); flyTo(whole_(), 6400, land); }, 3600); }
-  tell('ready'); $('load').style.opacity = 0; setTimeout(() => $('load').hidden = true, 600); wake();
+  tell('ready'); $('load').style.opacity = 0; $('load').style.pointerEvents = 'none'; setTimeout(() => $('load').hidden = true, 600); wake();
 }
 boot();

@@ -6,14 +6,16 @@ function skipIntro() { if (mode === 'intro') { if (!fly) { $('first').classList.
 let tapped = null; 
 function down(e) {
   if (skipIntro()) return; wake(); try { e.currentTarget.setPointerCapture(e.pointerId); } catch { } const first = !pts.size, x = e.clientX, y = e.clientY; pts.set(e.pointerId, { x, y });
-  if (first) { g0 = { x, y, t: performance.now(), moved: false, caught: !!vel, d: 0, S: [] }; if (mode !== 'walk') fly = null; vel = null; swipeEnd(); } else { g0 = { ...g0, moved: true, two: true, d: 0, S: [] }; clearTimeout(down.h); if (swipe && !swipe.on) swipeBack(0); }
+  if (first) { g0 = { x, y, t: performance.now(), moved: false, caught: !!vel, d: 0, S: [[e.timeStamp, x, y]] }; if (mode !== 'walk') fly = null; vel = null; swipeEnd(); } else { g0 = fresh(); clearTimeout(down.h); if (swipe && !swipe.on) swipeBack(0); }
   if (scene) { g0.drag = drag; if (first) { clearTimeout(down.h); down.h = setTimeout(() => { if (g0 && !g0.moved) { g0.held = true; hold(true); } }, 220); } }
 }
+const two = () => { const [a, b] = pts.values(); return { d: Math.max(24, Math.hypot(a.x - b.x, a.y - b.y)), m: [(a.x + b.x) / 2, (a.y + b.y) / 2] }; }, fresh = () => { const q = pts.size > 1 ? two() : { d: 0 }; return { ...g0, moved: true, two: true, S: [], ...q, d0: q.d }; }; // the two fingers that came first; measuring from here
 function move(e) {
   const p = pts.get(e.pointerId); if (!p || !g0) return; const ox = p.x, oy = p.y; p.x = e.clientX; p.y = e.clientY; if (!g0.moved && Math.hypot(p.x - g0.x, p.y - g0.y) > 8) { g0.moved = true; g0.side = Math.abs(p.x - g0.x) > Math.abs(p.y - g0.y); }
-  if (pts.size > 1) { // the two fingers that came first
-    const [a, b] = pts.values(), d = Math.max(24, Math.hypot(a.x - b.x, a.y - b.y)), m = [(a.x + b.x) / 2, (a.y + b.y) / 2];
-    if (g0.d) { if (mode === 'walk') { if (d / g0.d0 < .94 && !scene) { swipe = null; leave(); fly = null; dirty = true; } else if (scene && d / g0.d0 < .85) leaveScene(); } else if (mode === 'canvas') { if (homeOn && Math.abs(d / g0.d0 - 1) > .04) setHome(false); cam.x -= (m[0] - g0.m[0]) / cam.z; cam.y -= (m[1] - g0.m[1]) / cam.z; zoomAt(m[0], m[1], d / g0.d); } } else g0.d0 = d; g0.d = d; g0.m = m; return;
+  if (pts.size > 1) {
+    const { d, m } = two();
+    if (mode === 'walk') { if (d / g0.d0 < .94 && !scene) { swipe = null; leave(); fly = null; dirty = true; } else if (scene && d / g0.d0 < .85) leaveScene(); } else if (mode === 'canvas') { if (homeOn && Math.abs(d / g0.d0 - 1) > .04) setHome(false); cam.x -= (m[0] - g0.m[0]) / cam.z; cam.y -= (m[1] - g0.m[1]) / cam.z; zoomAt(m[0], m[1], d / g0.d); }
+    g0.d = d; g0.m = m; return;
   }
   if (scene) { if (g0.moved) drag = clamp(g0.drag + (p.x - g0.x) * 1.4, -W * 2, W * 2); return; } if (!g0.moved) return;
   const t = e.timeStamp, S = g0.S; S.push([t, p.x, p.y]); while (S.length > 2 && t - S[0][0] > 90) S.shift();
@@ -22,9 +24,9 @@ function move(e) {
 }
 function speed(g, t) { const S = g.S, a = S[0], b = S[S.length - 1]; return S.length < 2 || t - b[0] > 60 || b[0] - a[0] < 4 ? { x: 0, y: 0 } : { x: (b[1] - a[1]) / (b[0] - a[0]), y: (b[2] - a[2]) / (b[0] - a[0]) }; } // pixels in a millisecond, over the last tenth of a second
 function up(e) {
-  if (!pts.delete(e.pointerId) || !g0) return; wake(); clearTimeout(down.h); if (pts.size) { g0 = { ...g0, moved: true, two: true, d: 0, S: [] }; return; } const g = g0, now = performance.now(), v = speed(g, e.timeStamp); g0 = null; if (holding) { hold(false); return; } const dx = e.clientX - g.x;
+  if (!pts.delete(e.pointerId) || !g0) return; wake(); clearTimeout(down.h); if (pts.size) { g0 = fresh(); return; } const g = g0, now = performance.now(), v = speed(g, e.timeStamp); g0 = null; if (holding) { hold(false); return; } const dx = e.clientX - g.x;
   if (scene) { if (!g.moved && !g.held && !again(e)) playing ? stop() : start(); return; }
-  if (mode === 'walk') { if (swipe && !swipe.on) swipeDone(v.x); else if (g.moved) { if (!g.two && g.side && Math.abs(dx) > 45) step(dx < 0 ? 1 : -1); } else if (!again(e) && !pos.u.blank) playing ? stop() : start(); return; }
+  if (mode === 'walk') { if (swipe && !swipe.on) swipeDone(v.x, dx); else if (g.moved) { if (!g.two && g.side && Math.abs(dx) > 45) step(dx < 0 ? 1 : -1); } else if (!again(e) && !pos.u.blank) playing ? stop() : start(); return; }
   if (g.moved) { const s = Math.hypot(v.x, v.y), o = whole_(); if (cam.z < o.z * .98) flyTo(o, 380); else if (s > .12 && !RM) { const f = Math.min(1, 6 / s); vel = { x: v.x * f, y: v.y * f, t: now }; } return; }
   if (g.caught) return; // a touch that only stops the canvas
   const twice = again(e); if (twice && twice.r) { const z = (big ? Math.min(640, W * .5) : W * .86) / twice.r.w; tapped = null; flyTo(near(twice.r, z)); return; }
@@ -36,7 +38,7 @@ function up(e) {
 // a second tap soon after the first, in the same place: closer to the same painting. After a tap that opened a painting it does nothing, so a quick hand does not start the voice.
 function again(e) { const a = tapped; return a && performance.now() - a.t < 380 && Math.hypot(e.clientX - a.x, e.clientY - a.y) < 40 ? a : null; }
 function near(r, z) { const ey = sheetOn && !big ? H * .25 : 0, ex = sheetOn && big ? 220 : 0; return { x: r.x + r.w / 2 + ex / z, y: r.y + r.h / 2 + ey / z, z }; }
-function cancel(e) { if (!pts.delete(e.pointerId)) return; clearTimeout(down.h); if (holding) hold(false); if (swipe && !swipe.on) swipeBack(0); g0 = pts.size && g0 ? { ...g0, moved: true, two: true, d: 0, S: [] } : null; }
+function cancel(e) { if (!pts.delete(e.pointerId)) return; clearTimeout(down.h); if (holding) hold(false); if (swipe && !swipe.on) swipeBack(0); g0 = pts.size && g0 ? fresh() : null; }
 
 /* ---------- from painting to painting: the finger takes this one away and brings the next. Let go early and it springs back ---------- */
 let swipe = null; // {x: how far, a: this painting, b: the next, dir, ca, cb: the camera each hangs in, near: they are neighbours on the canvas, run: moving by itself, on: the step is made, land: the camera at the end}
@@ -57,9 +59,10 @@ function swipeSet() {
 }
 const spring = (s, to, v) => { s.run = { t: performance.now(), x: s.x, to, v }; wake(); };
 function swipeBack(v) { if (swipe) spring(swipe, 0, v); }
-function swipeDone(v) { // v: pixels in a millisecond
-  const s = swipe, d = -s.dir, far = Math.abs(s.x) > s.far * .28 && v * d > -.15, quick = v * d > .3 && Math.abs(s.x) > 12; if (!s.b) { if (Math.abs(s.x) > 60 || quick) step(s.dir); swipeBack(v); return; } if (!far && !quick) return swipeBack(v);
-  const n = ahead(s.dir); if (!n || n.u !== s.b.u || n.k !== s.b.k) { swipeBack(v); return; } s.on = true; s.since = performance.now(); spring(s, d * s.far, v); step(s.dir);
+const swipeGo = v => { const s = swipe, n = ahead(s.dir); if (!n || !s.b || n.u !== s.b.u || n.k !== s.b.k) return swipeBack(v); s.on = true; s.since = performance.now(); spring(s, -s.dir * s.far, v); step(s.dir); };
+function swipeDone(v, dx) { // v: pixels in a millisecond; dx: how far the finger went
+  const s = swipe; if (dx * s.x < 0 && (Math.abs(dx) > 45 || v * dx > 0 && Math.abs(v) > .3)) { spring(s, Math.sign(dx) * s.far, v); s.run.then = dx < 0 ? 1 : -1; return; } // the last swipe was still on its way: finish it and go one further
+  const d = -s.dir, far = Math.abs(s.x) > s.far * .28 && v * d > -.15, quick = v * d > .3 && Math.abs(s.x) > 12; if (!s.b) { if (Math.abs(s.x) > 60 || quick) step(s.dir); swipeBack(v); return; } if (far || quick) swipeGo(v); else swipeBack(v);
 }
 function swiped(to) { // flyTo asks here: the painting that a swipe brought needs no flight
   const s = swipe; if (!s) return false; if (s.on && focus && focus.u === s.b.u && focus.k === s.b.k) { s.land = to; focus.f = 1; prev = null; return true; } swipe = null; if (s.a !== focus) s.a.f = 1; return false;
@@ -68,7 +71,7 @@ function swipeLand() { const s = swipe; swipe = null; if (s.land) { Object.assig
 function swipeEnd() { const s = swipe; if (!s) return; if (!s.on) s.run = null; else if (s.land) { const rest = s.x - s.run.to; swipeLand(); if (Math.abs(rest) > 1) swipeMove(rest); } } // a new finger takes over what still moves
 function stepSwipe(now) {
   const s = swipe; if (!s) return; if (mode !== 'walk' || scene) { swipe = null; return; } const r = s.run; if (!r) return;
-  const t = Math.max(0, now - r.t), w = .019, A = r.x - r.to, B = r.v + w * A, x = (A + B * t) * Math.exp(-w * t); s.x = r.to + (s.on && x * r.to > 0 ? 0 : x); swipeSet(); // a spring that does not swing past its end
+  const t = Math.max(0, now - r.t), w = .019, A = r.x - r.to, B = r.v + w * A, x = (A + B * t) * Math.exp(-w * t); s.x = r.to + (s.on && x * r.to > 0 ? 0 : x); swipeSet(); if (r.then && s.dir === r.then) return swipeGo((B - w * (A + B * t)) * Math.exp(-w * t)); // a spring that does not swing past its end
   if (Math.abs(x) > .6 && t < 900) return; if (!s.on) { swipe = null; s.a.f = 1; cam.x = s.home.x; cam.y = s.home.y; dirty = true; } else if (s.land) swipeLand(); else if (now - s.since > 2500) { s.on = false; spring(s, 0, 0); }
 }
 for (const t of [cv, $('sc')]) { t.addEventListener('pointerdown', down); t.addEventListener('pointermove', move); t.addEventListener('pointerup', up); t.addEventListener('pointercancel', cancel); t.addEventListener('contextmenu', e => e.preventDefault()); }
