@@ -45,7 +45,8 @@
   ],
   "iphone": [
    "ios/",
-   ".github/workflows/ios.yml"
+   ".github/workflows/ios.yml",
+   "web/src/native.js"
   ],
   "reviewer": [
    "reviews/",
@@ -141,7 +142,7 @@
     "One command from a clean checkout",
     "app-check.yml runs the walk-through"
    ],
-   "state": "doing"
+   "state": "done"
   },
   {
    "id": "ios-feasibility",
@@ -185,7 +186,7 @@
     "No frame over 33 ms at 4x slowdown in the zoom test",
     "Memory figures reported"
    ],
-   "state": "doing"
+   "state": "done"
   },
   {
    "id": "canvas-access",
@@ -199,7 +200,7 @@
     "Every painting reachable and described by keyboard and screen reader",
     "Larger text breaks nothing"
    ],
-   "state": "doing"
+   "state": "done"
   },
   {
    "id": "films-light",
@@ -229,7 +230,7 @@
     "Canvas, native films and downloads work in the simulator",
     "List of what only a real phone can prove"
    ],
-   "state": "doing"
+   "state": "review"
   },
   {
    "id": "rehearsal",
@@ -290,6 +291,45 @@
     "Sound on a turn: cured in one simulator run by loading the players in an earlier tap; confirm on a real phone"
    ],
    "state": "done"
+  },
+  {
+   "id": "exact-words",
+   "agent": "data",
+   "wave": 2,
+   "title": "The printed words of the BSB on the screen, letter for letter",
+   "needs": [
+    "data-ci"
+   ],
+   "done_when": [
+    "Every passage shows the printed text with its marks, checked against two copies"
+   ],
+   "state": "done"
+  },
+  {
+   "id": "descriptions",
+   "agent": "data",
+   "wave": 2,
+   "title": "A whole, plain description for every painting",
+   "needs": [
+    "data-ci"
+   ],
+   "done_when": [
+    "No painting without one, none cut off, at most 2 wrong in 80"
+   ],
+   "state": "done"
+  },
+  {
+   "id": "films-words",
+   "agent": "lead",
+   "wave": 3,
+   "title": "Record again the 14 passages where the films leave words out",
+   "needs": [],
+   "done_when": [
+    "The voice says every printed word in those 14 passages",
+    "The affected films are made and uploaded again",
+    "films.json and the voice follow"
+   ],
+   "state": "waits for Arjun"
   }
  ]
 }
