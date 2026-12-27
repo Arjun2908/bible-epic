@@ -1,0 +1,99 @@
+import XCTest
+
+/// Uses the app like a hand would, in a simulator, with check/server.py beside it. What the app itself says is printed by check/run.sh.
+final class AppTests: XCTestCase {
+    let app = XCUIApplication(), front = XCUIApplication(bundleIdentifier: "com.apple.springboard"), host = "http://localhost:8805"
+    var page: XCUIElement { app.webViews.firstMatch }
+
+    override func setUp() { continueAfterFailure = true; XCUIDevice.shared.orientation = .portrait; app.launchArguments = ["-data", host] }
+
+    // MARK: hands
+
+    @discardableResult func mac(_ path: String, _ body: String = "") -> String {
+        var r = URLRequest(url: URL(string: host + path)!, timeoutInterval: 60); r.httpMethod = "POST"; r.httpBody = Data(body.utf8)
+        let s = DispatchSemaphore(value: 0); var out = ""
+        URLSession.shared.dataTask(with: r) { d, _, _ in out = d.map { String(decoding: $0, as: UTF8.self) } ?? ""; s.signal() }.resume(); s.wait(); return out
+    }
+    func shot(_ n: String) { mac("/shot?" + n) }
+    func say(_ s: String) { mac("/say", "TEST " + s) }
+    func wait(_ s: Double) { Thread.sleep(forTimeInterval: s) }
+    func tap(_ x: Double = 0.5, _ y: Double = 0.45) { app.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)).tap() }
+    func drag(_ x0: Double, _ y0: Double, _ x1: Double, _ y1: Double) { app.coordinate(withNormalizedOffset: CGVector(dx: x0, dy: y0)).press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: x1, dy: y1))) }
+    /// The verse that the page shows, such as "Revelation 19:11".
+    var verse: String { page.staticTexts.matching(NSPredicate(format: "label MATCHES %@", "[1-3A-Z][A-Za-z ]+ [0-9]+:[0-9–]+ ?")).allElementsBoundByIndex.map(\.label).first ?? "none" }
+
+    func home() { app.launch(); atHome() }
+    func atHome() {
+        XCTAssert(page.waitForExistence(timeout: 30)); wait(6); tap(0.5, 0.3)
+        XCTAssert(page.buttons["Begin at the beginning"].waitForExistence(timeout: 25), "the canvas did not open"); wait(2)
+    }
+    /// Goes to a verse through Find.
+    func go(_ ref: String) {
+        page.buttons["Find"].tap(); let f = page.searchFields.firstMatch; XCTAssert(f.waitForExistence(timeout: 10)); f.tap(); f.typeText(ref + "\n"); wait(4)
+        let hit = page.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", ref)).firstMatch; XCTAssert(hit.waitForExistence(timeout: 20), "\(ref) was not found"); hit.tap(); wait(4)
+        XCTAssert(page.buttons["Play"].waitForExistence(timeout: 10)); say("at \(verse)")
+    }
+    var watch: XCUIElement { page.buttons["Watch the film from here"] }
+    var leave: XCUIElement { app.buttons["Leave the film"] }
+
+    // MARK: 1 and 2, the canvas and a film
+
+    func testFilm() {
+        home(); shot("canvas"); go("Revelation 19:11"); shot("walking")
+        page.buttons["Play"].tap(); wait(8); say("narration, now at \(verse)"); page.buttons["Pause"].tap()
+        XCTAssert(watch.waitForExistence(timeout: 60), "no Watch button"); let before = verse
+        mac("/record?film"); watch.tap(); wait(10); shot("film upright"); mac("/record")
+        tap(0.5, 0.2); XCTAssert(leave.waitForExistence(timeout: 3), "no controls"); shot("film controls")
+        app.buttons["Next painting"].tap(); wait(4); tap(0.5, 0.2); if app.buttons["Pause"].exists { app.buttons["Pause"].tap() }; wait(1); shot("film paused"); app.buttons["Play"].firstMatch.tap(); wait(2)
+        mac("/record?leave"); drag(0.5, 0.3, 0.5, 0.75); wait(4); mac("/record"); shot("left"); say("watched from \(before), back at \(verse)"); XCTAssert(verse.hasPrefix("Revelation 19"))
+        XCTAssert(watch.waitForExistence(timeout: 10)); mac("/record?turn"); XCUIDevice.shared.orientation = .landscapeLeft; wait(10); shot("film sideways")
+        tap(0.5, 0.2); XCTAssert(leave.waitForExistence(timeout: 3), "the turn did not open the film"); let bar = app.otherElements["Place in the film"].firstMatch; if bar.exists { let a = bar.coordinate(withNormalizedOffset: CGVector(dx: 0.7, dy: 0.5)); a.press(forDuration: 0.1, thenDragTo: bar.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5))); wait(6); shot("film after a jump") } else { XCTFail("no bar") }
+        XCUIDevice.shared.orientation = .portrait; wait(5); mac("/record"); shot("turned back"); say("turned back at \(verse)"); XCTAssertFalse(leave.exists); XCTAssert(page.buttons["Play"].exists)
+    }
+
+    func testStall() {
+        app.launchArguments += ["-films", host + "/film.mp4"]; home(); go("Revelation 15:1"); XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(12)
+        mac("/record?stall"); mac("/stall"); wait(75); mac("/record"); shot("after the stall"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
+    }
+
+    // MARK: 3, a locked phone
+
+    /// Started from outside, because an app that a test has started may be kept awake by the test.
+    func testLocked() {
+        app.launch(); app.terminate(); mac("/simctl", #"["launch","app.emmaus.Emmaus","-data","\#(host)"]"#); atHome(); go("Revelation 19:19"); page.buttons["Play"].tap(); wait(4)
+        lock(70); lockScreen("narration")
+        for b in ["Pause", "Play", "Next Track"] { let x = front.buttons[b].firstMatch; if x.waitForExistence(timeout: 3) { x.tap(); wait(3); say("pressed \(b)") } else { say("no button \(b)") } }
+        shot("lock screen after the buttons"); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation 2"), "the page did not follow the voice")
+        if page.buttons["Pause"].exists { page.buttons["Pause"].tap() }
+        XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(8); lock(30); lockScreen("film")
+        for b in ["Pause", "Play"] { let x = front.buttons[b].firstMatch; if x.waitForExistence(timeout: 3) { x.tap(); wait(3); say("pressed \(b)") } else { say("no button \(b)") } }
+        open(); shot("film after the lock"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
+    }
+    func press() { XCUIDevice.shared.perform(Selector(("pressLockButton"))) }
+    func lock(_ s: Double) { say("locked"); press(); wait(s); say("woken"); press(); wait(3) }
+    func open() { XCUIDevice.shared.press(.home); wait(2); mac("/simctl", #"["launch","app.emmaus.Emmaus"]"#); wait(5) }
+    func lockScreen(_ n: String) {
+        shot("lock screen " + n); let T = front.staticTexts.allElementsBoundByIndex.prefix(40).map(\.label).filter { !$0.isEmpty }, B = front.buttons.allElementsBoundByIndex.prefix(40).map(\.label).filter { !$0.isEmpty }
+        say("lock screen, texts: \(T.joined(separator: " | "))"); say("lock screen, buttons: \(B.joined(separator: " | "))"); say("pictures: \(front.images.count), sliders: \(front.sliders.allElementsBoundByIndex.map { "\($0.label) \($0.value ?? "")" })")
+    }
+
+    // MARK: 4, a part kept on the phone
+
+    func testDownloads() {
+        home(); page.buttons["Keep on this phone"].tap(); let keep = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Keep All Things New'")).firstMatch, gone = app.buttons["Remove All Things New"]
+        XCTAssert(app.navigationBars["Keep on this phone"].waitForExistence(timeout: 10)); wait(2); shot("parts")
+        for _ in 0..<14 where !(keep.exists && keep.isHittable) { app.swipeUp(velocity: .fast); wait(1) }
+        guard keep.exists else { shot("no part"); return XCTFail("the part is not offered") }; say("offered: \(keep.label)"); shot("part offered"); keep.tap()
+        XCTAssert(gone.waitForExistence(timeout: 60), "the part was not fetched"); shot("part kept"); app.buttons["Done"].tap(); app.terminate()
+        mac("/away?1"); home(); shot("canvas offline"); go("Revelation 21:1"); shot("walking offline"); let a = verse; page.buttons["Play"].tap(); wait(22); shot("speaking offline"); say("offline: from \(a) to \(verse)"); XCTAssertNotEqual(a, verse)
+        app.terminate(); mac("/away?0"); home(); page.buttons["Keep on this phone"].tap(); for _ in 0..<14 where !(gone.exists && gone.isHittable) { app.swipeUp(velocity: .fast); wait(1) }
+        gone.tap(); XCTAssert(keep.waitForExistence(timeout: 20)); say("removed, offered again: \(keep.exists ? keep.label : "-")"); shot("part removed")
+    }
+
+    // MARK: sound and pictures of a scene, through the app's own server
+
+    func testScene() {
+        home(); page.buttons["Step inside a scene"].tap(); wait(5); shot("scenes"); let s = page.buttons.matching(NSPredicate(format: "label CONTAINS 'Genesis 1'")).firstMatch
+        guard s.waitForExistence(timeout: 10) else { return XCTFail("no scenes: \(page.buttons.allElementsBoundByIndex.map(\.label))") }; s.tap(); wait(6); let a = verse; shot("inside"); wait(12); say("scene: from \(a) to \(verse)"); shot("inside later"); XCTAssertNotEqual(a, verse)
+    }
+}

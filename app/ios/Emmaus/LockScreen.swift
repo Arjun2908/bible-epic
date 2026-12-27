@@ -1,0 +1,68 @@
+import AVFoundation
+import MediaPlayer
+import UIKit
+
+/// Something with sound that the buttons on the lock screen can reach: the narration or a film.
+@MainActor protocol Sounding: AnyObject {
+    func play()
+    func pause()
+    func skip(_ way: Int) // an episode on or back
+}
+
+/// Title, verse and painting on the lock screen, with buttons that work.
+@MainActor final class LockScreen {
+    static let shared = LockScreen()
+    private weak var owner: (any Sounding)?
+    private var picture: (key: String, art: MPMediaItemArtwork)?, watching: [NSObjectProtocol] = []
+
+    private init() {
+        let c = MPRemoteCommandCenter.shared()
+        func on(_ k: MPRemoteCommand, _ what: String, _ f: @escaping (any Sounding) -> Void) {
+            k.isEnabled = true
+            k.addTarget { [weak self] _ in guard let o = self?.owner else { return .noActionableNowPlayingItem }; Log.note("lock screen: \(what)"); f(o); return .success }
+        }
+        on(c.playCommand, "play") { $0.play() }; on(c.pauseCommand, "pause") { $0.pause() }
+        on(c.nextTrackCommand, "next") { $0.skip(1) }; on(c.previousTrackCommand, "previous") { $0.skip(-1) }
+
+        let n = NotificationCenter.default
+        watching.append(n.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { m in // a phone call
+            let i = m.userInfo ?? [:], began = i[AVAudioSessionInterruptionTypeKey] as? UInt == AVAudioSession.InterruptionType.began.rawValue
+            let resume = AVAudioSession.InterruptionOptions(rawValue: i[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0).contains(.shouldResume)
+            MainActor.assumeIsolated { let o = LockScreen.shared.owner; if began { o?.pause() } else if resume { o?.play() } }
+        })
+        watching.append(n.addObserver(forName: AVAudioSession.routeChangeNotification, object: nil, queue: .main) { m in // headphones pulled out
+            guard m.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt == AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue else { return }
+            MainActor.assumeIsolated { LockScreen.shared.owner?.pause() }
+        })
+    }
+
+    /// Sound that goes on with the screen locked and with the silent switch on.
+    func take(_ o: any Sounding, film: Bool) throws {
+        owner = o; let s = AVAudioSession.sharedInstance()
+        try s.setCategory(.playback, mode: film ? .moviePlayback : .spokenAudio); try s.setActive(true)
+    }
+
+    func leave(_ o: any Sounding) { guard owner === o else { return }; owner = nil; MPNowPlayingInfoCenter.default().nowPlayingInfo = nil }
+
+    func show(_ o: any Sounding, title: String, verse: String, at t: Double, of s: Double, playing: Bool, film: Bool = false) {
+        guard owner === o else { return }
+        var i: [String: Any] = [MPMediaItemPropertyTitle: title, MPMediaItemPropertyArtist: verse, MPMediaItemPropertyAlbumTitle: "Emmaus", MPMediaItemPropertyPlaybackDuration: s,
+            MPNowPlayingInfoPropertyElapsedPlaybackTime: t, MPNowPlayingInfoPropertyPlaybackRate: playing ? 1.0 : 0.0, MPNowPlayingInfoPropertyMediaType: (film ? MPNowPlayingInfoMediaType.video : .audio).rawValue]
+        if let picture { i[MPMediaItemPropertyArtwork] = picture.art }
+        MPNowPlayingInfoCenter.default().nowPlayingInfo = i
+    }
+
+    /// Fetches the painting; `true` when it is a new one, so that the caller shows itself again.
+    func paint(_ u: Story.Unit, _ k: Int) async -> Bool {
+        let key = "\(u.i).\(k)"; guard picture?.key != key, let i = await Painting.image(u, k) else { return false }
+        picture = (key, Self.art(i)); return true
+    }
+    private nonisolated static func art(_ i: UIImage) -> MPMediaItemArtwork { MPMediaItemArtwork(boundsSize: i.size) { _ in i } } // the system asks for it on a thread of its own
+}
+
+enum Painting {
+    @MainActor static func image(_ u: Story.Unit, _ k: Int) async -> UIImage? {
+        guard let e = try? await Story.episode(u), e.pictures.indices.contains(k), let d = try? await Packs.shared.read("h/\(u.part).webp", e.pictures[k]).data else { return nil }
+        return UIImage(data: d)
+    }
+}
