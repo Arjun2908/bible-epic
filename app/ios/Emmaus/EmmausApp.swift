@@ -24,7 +24,7 @@ struct Root: View {
 @MainActor final class Emmaus: ObservableObject {
     static let shared = Emmaus()
     let page = Page(), voice = Voice(), downloads = Downloads()
-    @Published var cinema: Cinema? { didSet { page.view.accessibilityElementsHidden = cinema != nil } } // VoiceOver must not reach the page behind a film
+    @Published var cinema: Cinema? { didSet { page.view.evaluateJavaScript("document.body.inert = \(cinema != nil)") } } // VoiceOver must not reach the page behind a film
     @Published var shelf = false
     private(set) var seat = CGRect.zero
     private let touch = UIImpactFeedbackGenerator(style: .light)

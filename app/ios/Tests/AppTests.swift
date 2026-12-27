@@ -46,7 +46,7 @@ final class AppTests: XCTestCase {
         page.buttons["Play"].tap(); wait(8); say("narration, now at \(verse)"); page.buttons["Pause"].tap()
         XCTAssert(watch.waitForExistence(timeout: 60), "no Watch button"); let before = verse
         mac("/record?film"); watch.tap(); wait(10); shot("film upright"); mac("/record")
-        hold(); XCTAssert(leave.waitForExistence(timeout: 10), "no controls"); shot("film paused"); say("controls: " + ["Previous painting", "Play", "Next painting"].map { "\($0) \(film($0).frame)" }.joined(separator: ", ") + ", bar \(app.otherElements["Place in the film"].firstMatch.frame), screen \(app.frame); buttons of the page within reach: \(page.buttons.count)")
+        hold(); XCTAssert(leave.waitForExistence(timeout: 10), "no controls"); shot("film paused"); say("controls: " + ["Previous painting", "Play", "Next painting"].map { "\($0) \(film($0).frame)" }.joined(separator: ", ") + ", bar \(app.otherElements["Place in the film"].firstMatch.frame), screen \(app.frame); buttons of the page within reach: \(page.buttons.count)"); XCTAssertEqual(page.buttons.count, 0)
         film("Next painting").tap(); wait(4); shot("next painting"); film("Play").tap(); wait(4)
         mac("/record?leave"); drag(0.5, 0.3, 0.5, 0.75); wait(4); mac("/record"); shot("left"); say("watched from \(before), back at \(verse)"); XCTAssert(verse.hasPrefix("Revelation 19"))
         XCTAssert(watch.waitForExistence(timeout: 10)); mac("/record?turn"); XCUIDevice.shared.orientation = .landscapeLeft; wait(10); shot("film sideways")
@@ -69,27 +69,29 @@ final class AppTests: XCTestCase {
 
     /// Started from outside, because an app that a test has started may be kept awake by the test.
     func testLocked() {
-        app.launch(); app.terminate(); mac("/simctl", #"["launch","app.emmaus.Emmaus","-data","\#(host)"]"#); atHome(); go("Revelation 19:11"); page.buttons["Play"].tap(); wait(4)
-        lock(12); lockScreen("narration", ["Pause", "Play", "Next"]); lock(40); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation 2"), "the page did not follow the voice")
+        app.launch(); app.terminate(); mac("/simctl", #"["launch","app.emmaus.Emmaus","-data","\#(host)"]"#); atHome(); go("Revelation 19:1"); page.buttons["Play"].tap(); wait(4)
+        lock(12); lockScreen("narration"); push("Next Track"); XCTAssert(front.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'The New Jerusalem'")).firstMatch.waitForExistence(timeout: 20), "Next did not go to the next episode"); shot("lock screen after Next"); lock(30); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation 2"), "the page did not follow the voice")
         if page.buttons["Pause"].exists { page.buttons["Pause"].tap() }
-        XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(8); lock(30); lockScreen("film", ["Pause", "Play"]); open(); shot("film after the lock"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
+        XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(8); lock(30); lockScreen("film"); open(); shot("film after the lock"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
     }
     func press() { XCUIDevice.shared.perform(Selector(("pressLockButton"))) }
     func lock(_ s: Double) { say("locked"); press(); wait(s); say("woken"); press(); wait(3) }
     func open() { XCUIDevice.shared.press(.home); wait(2); mac("/simctl", #"["launch","app.emmaus.Emmaus"]"#); wait(5) }
-    func lockScreen(_ n: String, _ buttons: [String]) {
-        shot("lock screen " + n); say("lock screen, buttons: \(seen(.button).map(\.label)), everything: \(seen(.any).map { "\($0.elementType.rawValue) \($0.label)" })")
-        for b in buttons {
-            if let x = seen(.button).first(where: { $0.label.lowercased().hasPrefix(b.lowercased()) }) { front.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: x.frame.midX, dy: x.frame.midY)).tap(); wait(4); say("pressed \(x.label)") }
-            else { XCTFail("\(n): no button \(b) on the lock screen, only \(seen(.button).map(\.label))") }
-        }
-        shot("lock screen after the buttons " + n)
+    /// Pause and Play must each turn into the other; otherwise the press did not reach the app.
+    func lockScreen(_ n: String) {
+        shot("lock screen " + n); let all = (try? front.snapshot()).map(everything) ?? []
+        for x in all where x.elementType == .button { places[x.label] = CGVector(dx: x.frame.midX, dy: x.frame.midY) }; places["Play"] = places["Pause"]
+        say("lock screen \(n): " + all.filter { $0.elementType == .button || $0.label.contains("Revelation") }.map { "[\($0.label.prefix(150))] \($0.frame)" }.joined(separator: " "))
+        push("Pause"); XCTAssert(front.buttons["Play"].waitForExistence(timeout: 15), "\(n): Pause did not work"); shot("paused on the lock screen, " + n)
+        push("Play"); XCTAssert(front.buttons["Pause"].waitForExistence(timeout: 15), "\(n): Play did not work")
     }
-    /// One look at everything of a kind on the lock screen, which changes every second.
-    func seen(_ k: XCUIElement.ElementType) -> [any XCUIElementSnapshot] {
-        func all(_ e: any XCUIElementSnapshot) -> [any XCUIElementSnapshot] { ((k == .any || e.elementType == k) && !e.label.isEmpty ? [e] : []) + e.children.flatMap(all) }
-        return (try? front.snapshot()).map(all) ?? []
+    var places: [String: CGVector] = [:]
+    /// The lock screen goes dark after some seconds, and the first touch only wakes it. So: a touch beside everything, and at once the button.
+    func push(_ b: String) {
+        guard let p = places[b] else { return XCTFail("no button \(b) on the lock screen, only \(places.keys)") }
+        front.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap(); wait(1); front.coordinate(withNormalizedOffset: .zero).withOffset(p).tap(); say("pressed \(b)"); wait(2)
     }
+    func everything(_ e: any XCUIElementSnapshot) -> [any XCUIElementSnapshot] { (e.label.isEmpty ? [] : [e]) + e.children.flatMap(everything) }
 
     // MARK: 4, a part kept on the phone
 

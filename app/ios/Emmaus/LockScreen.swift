@@ -19,7 +19,7 @@ import UIKit
         let c = MPRemoteCommandCenter.shared()
         func on(_ k: MPRemoteCommand, _ what: String, _ f: @escaping (any Sounding) -> Void) {
             k.isEnabled = true
-            k.addTarget { [weak self] _ in guard let o = self?.owner else { return .noActionableNowPlayingItem }; Log.note("lock screen: \(what)"); f(o); return .success }
+            k.addTarget { [weak self] _ in let o = self?.owner; Log.note("lock screen: \(what)\(o == nil ? ", but nothing is on" : "")"); guard let o else { return .noActionableNowPlayingItem }; f(o); return .success }
         }
         on(c.playCommand, "play") { $0.play() }; on(c.pauseCommand, "pause") { $0.pause() }
         on(c.nextTrackCommand, "next") { $0.skip(1) }; on(c.previousTrackCommand, "previous") { $0.skip(-1) }

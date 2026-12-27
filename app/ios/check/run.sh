@@ -18,7 +18,7 @@ BAD=0
 for t in ${TESTS:-testLocked testFilm testStall testDownloads testScene testPageEnds}; do
   S=$(date '+%Y-%m-%d %H:%M:%S'); echo "=== $t"; xcodebuild test-without-building "${X[@]}" -only-testing "Tests/AppTests/$t" > "$OUT/$t.txt" 2>&1 && echo "PASSED $t" || { echo "FAILED $t"; grep -E 'error:' "$OUT/$t.txt" | sed 's/.*error: //' | head -8; BAD=1; }
   xcrun simctl spawn "$UDID" log show --start "$S" --style compact --predicate 'subsystem == "app.emmaus"' 2> /dev/null | grep app.emmaus: | sed -E 's/^[0-9-]+ ([0-9:.]+) .*\[app\.emmaus:app\] /\1 APP /' | tee -a "$OUT/app.txt"
-  [ $t = testLocked ] && xcrun simctl spawn "$UDID" log show --start "$S" --info --style compact --predicate '(process == "mediaremoted" OR process == "SpringBoard") AND (eventMessage CONTAINS[c] "emmaus") AND (eventMessage CONTAINS "PlaybackState changed" OR eventMessage CONTAINS "Sending command" OR eventMessage CONTAINS "sendCommand")' 2> /dev/null | cut -c1-300 | head -30
+  [ $t = testLocked ] && xcrun simctl spawn "$UDID" log show --start "$S" --info --style compact --predicate '(process == "mediaremoted" OR process == "SpringBoard") AND (eventMessage CONTAINS[c] "emmaus") AND (eventMessage CONTAINS "PlaybackState changed" OR eventMessage CONTAINS[c] "command")' 2> /dev/null | cut -c1-300 | head -40
 done
 kill $SERVER; find ~/Library/Logs/DiagnosticReports -name 'Emmaus*.ips' -exec sh -c 'cp "$1" "$2"; head -c 3000 "$1"' _ {} "$OUT" \; 2> /dev/null
 swift "$IOS/check/read.swift" "$OUT"/*.png; ls "$OUT"/*.mov > /dev/null 2>&1 && swift "$IOS/check/black.swift" "$OUT"/*.mov 2> /dev/null
