@@ -1,7 +1,9 @@
 #!/bin/bash
-# Build the app without signing, start a simulator, run the tests and print what was measured. usage: run.sh DATA_DIR FILM.mp4 OUT   (TESTS="testFilm ..." picks some)
+# Build the app without signing, start a simulator, run the tests and print what was measured. usage: run.sh SITE OUT   (TESTS="testFilm ..." picks some)
 set -uo pipefail
-IOS=$(cd "$(dirname "$0")/.." && pwd); DATA=$(cd "$1" && pwd); FILM=$2; mkdir -p "$3"; OUT=$(cd "$3" && pwd)
+IOS=$(cd "$(dirname "$0")/.." && pwd); SITE=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd)
+# the newest Xcode whose own iOS is installed as a simulator: Liquid Glass needs the iOS 26 SDK
+RT=$(xcrun simctl list runtimes); for x in $(ls -d /Applications/Xcode_*.app | sort -rV); do v=$(DEVELOPER_DIR=$x/Contents/Developer xcrun --sdk iphonesimulator --show-sdk-version 2> /dev/null); case $v in 2[6-9]*) if echo "$RT" | grep -q "iOS $v "; then export DEVELOPER_DIR=$x/Contents/Developer; break; fi;; esac; done
 sw_vers -productVersion; xcodebuild -version | sed -n 1p
 read -r UDID NAME < <(xcrun simctl list devices available -j | python3 -c "
 import json,sys,re
@@ -14,9 +16,9 @@ xcodebuild build-for-testing "${X[@]}" > "$OUT/build.txt" 2>&1 || { grep -E "err
 grep -E "warning:" "$OUT/build.txt" | grep "$IOS/Emmaus" | sed "s|$IOS/||" | sort -u | head -30; echo "built. App: $(du -sh /tmp/dd/Build/Products/Debug-iphonesimulator/Emmaus.app | cut -f1)"
 swiftc -O "$IOS/check/find.swift" -o /tmp/find || echo "no find"
 xcrun simctl bootstatus "$UDID" -b > /dev/null
-python3 "$IOS/check/server.py" "$DATA" "$FILM" "$OUT" "$UDID" & SERVER=$!
+python3 "$IOS/check/server.py" "$SITE" "$OUT" "$UDID" & SERVER=$!
 BAD=0
-for t in ${TESTS:-testLocked testFilm testStall testDownloads testScene testPageEnds}; do
+for t in ${TESTS:-testLook testMoment testLocked testDownloads testPageEnds}; do
   S=$(date '+%Y-%m-%d %H:%M:%S'); echo "=== $t"; xcodebuild test-without-building "${X[@]}" -only-testing "Tests/AppTests/$t" > "$OUT/$t.txt" 2>&1 && echo "PASSED $t" || { echo "FAILED $t"; grep -E 'error:' "$OUT/$t.txt" | sed 's/.*error: //' | head -8; BAD=1; }
   xcrun simctl spawn "$UDID" log show --start "$S" --style compact --predicate 'subsystem == "app.emmaus"' 2> /dev/null | grep app.emmaus: | sed -E 's/^[0-9-]+ ([0-9:.]+) .*\[app\.emmaus:app\] /\1 APP /' | tee -a "$OUT/app.txt"
   [ $t = testLocked ] && xcrun simctl spawn "$UDID" log show --start "$S" --info --style compact --predicate '(process == "mediaremoted" OR process == "SpringBoard") AND (eventMessage CONTAINS[c] "emmaus") AND (eventMessage CONTAINS "PlaybackState changed" OR eventMessage CONTAINS "setting supportedCommands" OR eventMessage CONTAINS[c] "sendcommand")' 2> /dev/null | cut -c1-300 | head -40

@@ -1,7 +1,7 @@
 import WebKit
 
 /// Serves the page and its data from inside the app, at emmaus://app/. Page files come from the app, everything else from the packs.
-/// Byte ranges are answered as a web server would, for the page's own reading and for the sound and pictures of a scene.
+/// Byte ranges are answered as a web server would, for the page's own reading and for the sound and pictures.
 @MainActor final class PageServer: NSObject, WKURLSchemeHandler {
     static let home = URL(string: "emmaus://app/index.html")!
     private var live: [ObjectIdentifier: Task<Void, Never>] = [:]
@@ -22,9 +22,10 @@ import WebKit
 
     private static func answer(_ q: URLRequest) async throws -> (Data, HTTPURLResponse) {
         let path = String((q.url?.path() ?? "/").dropFirst()), asked = q.value(forHTTPHeaderField: "Range").flatMap(range)
-        let mine = path.hasPrefix("fonts/") ? Bundle.main.resourceURL!.appending(path: path) : Place.page.appending(path: path)
+        let mine = path.hasPrefix("page/") ? Bundle.main.resourceURL!.appending(path: path) : Place.page.appending(path: path)
         if !path.contains(".."), FileManager.default.fileExists(atPath: mine.path()) {
-            let d = path == "index.html" ? try index(mine) : try Data(contentsOf: mine)
+            var d = path == "index.html" ? try index(mine) : try Data(contentsOf: mine)
+            if path == "films.json", Place.noFilms { d = Data(String(decoding: d, as: UTF8.self).replacingOccurrences(of: "https://github.com", with: "emmaus://app/none").utf8) }
             guard let r = asked?.clamped(to: 0..<d.count) else { return (d, head(q, 200, d.count)) }
             return (d.subdata(in: r), head(q, 206, r.count, r, of: d.count))
         }
@@ -32,10 +33,10 @@ import WebKit
         return (d, asked == nil ? head(q, 200, d.count) : head(q, 206, d.count, asked!.lowerBound..<asked!.lowerBound + d.count, of: total))
     }
 
-    /// The page as on the website, but with its letters from the phone and not from Google.
+    /// The page as on the website, and what makes it part of the app (page/).
     private static func index(_ f: URL) throws -> Data {
-        let s = try String(contentsOf: f, encoding: .utf8).replacingOccurrences(of: #"<link[^>]*fonts\.g[^>]*>"#, with: "", options: .regularExpression)
-        return Data(s.replacingOccurrences(of: "</title>", with: "</title>\n<link rel=\"stylesheet\" href=\"fonts/fonts.css\">").utf8)
+        let s = try String(contentsOf: f, encoding: .utf8)
+        return Data(s.replacingOccurrences(of: "</head>", with: "<link rel=\"stylesheet\" href=\"page/native.css\">\n</head>").replacingOccurrences(of: "</body>", with: "<script src=\"page/native.js\"></script>\n</body>").utf8)
     }
 
     /// "bytes=100-199" or "bytes=100-"

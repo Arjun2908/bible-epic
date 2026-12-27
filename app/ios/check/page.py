@@ -1,0 +1,29 @@
+"""The page's side of the iPhone app, in Chrome, against a stand-in for the app. usage: page.py STAGED_DIR"""
+import json,os,shutil,subprocess,sys,time
+from playwright.sync_api import sync_playwright
+H=os.path.dirname(os.path.abspath(__file__)); PORT=8839; bad=[]
+srv=subprocess.Popen([sys.executable,H+'/../../tests/serve.py',sys.argv[1],str(PORT)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL); time.sleep(1)
+def ck(what,ok,x=''): print('ok ' if ok else 'BAD',what,x,flush=True); ok or bad.append(what)
+try:
+  with sync_playwright() as p:
+    b=p.chromium.launch(executable_path=shutil.which('google-chrome'),args=['--autoplay-policy=no-user-gesture-required','--mute-audio']); g=b.new_context(viewport=dict(width=402,height=874),has_touch=True,is_mobile=True).new_page(); g.on('pageerror',lambda e:ck(f'page error: {e}',False)); g.set_default_timeout(30000)
+    g.add_init_script("window.sent=[]; window.webkit={messageHandlers:{emmaus:{postMessage:m=>sent.push(JSON.parse(JSON.stringify(m)))}}}")
+    def index(r): t=open(sys.argv[1]+'/index.html').read(); r.fulfill(body=t.replace('</head>','<link rel="stylesheet" href="page/native.css"></head>').replace('</body>','<script src="page/native.js"></script></body>'),content_type='text/html')
+    g.route(f'http://localhost:{PORT}/',index); g.route('**/page/native.*',lambda r:r.fulfill(path=H+'/../page/'+r.request.url.split('/')[-1]))
+    E=g.evaluate; last=lambda k:E("k=>sent.filter(m=>m.do===k).pop()||null",k); wait=lambda s:g.wait_for_function(s)
+    face=lambda:json.loads(last('face')['face']); sheet=lambda:json.loads(last('sheet')['sheet'] or 'null')
+    ids=lambda:[i['id'] for i in face()['items']]
+    g.goto(f'http://localhost:{PORT}/'); wait("sent.some(m=>m.do==='ready')"); time.sleep(1); f=face(); ck('home controls',ids()==['htog','hkeep','hgo','hfilm'] and f['bar'],f['items'][2]); E("iphone.tab(83)")
+    ck('nothing is drawn twice',E("['htog','hgo','hfilm'].every(i=>getComputedStyle($(i)).visibility==='hidden')&&getComputedStyle($('tabs')).display==='none'"))
+    E("iphone.click('hkeep')"); ck('keep on this phone',bool(last('shelf'))); E("iphone.go('canvas')"); time.sleep(3.5); ck('canvas',face()['tab']=='canvas' and ids()==['cecho'],ids()); E("iphone.click('cecho')"); time.sleep(1.5); ck('echoes have a chip',ids()==['cecho','cchip'] or ids()==['cchip'],ids())
+    E("Echo.open(2)"); time.sleep(1); f=face(); ck('an echo',ids()==['ex','eb','et','en'] and not f['bar'],f['items'][2]['text']); E("iphone.click('ex')"); time.sleep(.8)
+    E("iphone.go('land')"); time.sleep(2); ck('land',ids()==['lname'],face()['items'][0]); E("iphone.click('lname')"); time.sleep(.5); s=sheet(); ck('roads',s['title']=='Roads' and len(s['rows'])>=8 and s['rows'][0]['on'] and s['rows'][1]['pic'],s['rows'][1]); E(f"iphone.tap({s['rows'][2]['n']})"); time.sleep(1.5); ck('a road is chosen and the sheet goes',last('sheet')['sheet']=='' and E("Land.state.n")>=0,face()['items'][0]['text'])
+    E("iphone.go('people')"); time.sleep(.8); ck('people have nothing that floats',ids()==[] and face()['tab']=='people'); E("go('person',{p:'david'})"); time.sleep(.8); ck('a person',ids()==['pback'] and face()['tab']=='people')
+    E("iphone.go('home')"); time.sleep(.6); E("iphone.go('find')"); time.sleep(1.5); s=sheet(); ck('find',s['rows'][0]['kind']=='search' and sum(r['kind']=='row' for r in s['rows'])>50,len(s['rows'])); E("iphone.type('do not be afraid')"); time.sleep(3); s=sheet(); r=[r for r in s['rows'] if r['kind']=='row']; ck('and searches',len(r)>30 and any(b['on'] for b in r[0]['bits']) and r[0]['pic'],r[0]); E(f"iphone.tap({r[0]['n']})"); wait("Moment.on&&Moment.state.shown"); time.sleep(1); f=face(); ck('a verse opens',not f['bar'] and {'mx','mf','mb','mp','mn','mmore'}<=set(ids()) and f['awake'],ids())
+    ck('tells the app where the story is',last('at')['on'] and last('at')['i']>0,last('at')); E("iphone.click('mmore')"); time.sleep(.6); s=sheet(); ck('this painting',{'text','seg','switch'}<={r['kind'] for r in s['rows']},[r['kind'] for r in s['rows']]); seg=[r for r in s['rows'] if r['kind']=='seg']; E(f"iphone.tap({seg[1]['some'][0]['n']})"); time.sleep(1); s=sheet(); ck('a time to stop',[r for r in s['rows'] if r['kind']=='seg'][1]['some'][0]['on']); E("iphone.shut()"); time.sleep(1); ck('and the film goes on',face()['awake'])
+    i=last('at')['i']; E(f"iphone.wake({i+1},40,true)"); time.sleep(3); ck('goes to where the voice was',abs(E('Moment.state.t')-43)<4 and last('at')['i']==i+1,E('Moment.state.t')); E(f"iphone.wake({i+1},80,false)"); time.sleep(1); ck('or stays there, paused',abs(E('Moment.state.t')-80)<1 and not face()['awake'],E('Moment.state.t'))
+    E("iphone.click('mf')"); time.sleep(1.2); ck('the whole film',face()['cine'] and ids()==['cx','cp'],ids()); time.sleep(3); ck('its buttons go',ids()==[]); E("$('cx').click()"); time.sleep(1); E("iphone.click('mx')"); time.sleep(1); ck('home again',face()['bar'] and last('at')=={'do':'at','on':False},last('at'))
+    E("iphone.click('htog')"); time.sleep(.5); s=sheet(); K=[r['kind'] for r in s['rows']]; ck('together',{'nums','meter','step','select','acts'}<=set(K),K); q=[r for r in s['rows'] if r['kind']=='step'][0]; E(f"iphone.tap({q['some'][1]['n']})"); time.sleep(.3); ck('one more in the room',[r for r in sheet()['rows'] if r['kind']=='step'][0]['value']=='21'); q=[r for r in s['rows'] if r['kind']=='select'][0]; E("([n,v])=>iphone.choose(n,v)",[q['n'],q['some'][3]['value']]); time.sleep(.3); ck('another start',[r for r in sheet()['rows'] if r['kind']=='select'][0]['value']==q['some'][3]['value']); E("iphone.shut()"); time.sleep(.3)
+    n=E("sent.length"); time.sleep(2); ck('silent at rest',E("sent.length")-n<=1,E("sent.length")-n); b.close()
+finally: srv.kill()
+print('all good' if not bad else f'{len(bad)} faults'); sys.exit(bool(bad))

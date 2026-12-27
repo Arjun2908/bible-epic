@@ -2,7 +2,7 @@ import AVFoundation
 import MediaPlayer
 import UIKit
 
-/// Something with sound that the buttons on the lock screen can reach: the narration or a film.
+/// Something with sound that the buttons on the lock screen can reach: the narration.
 @MainActor protocol Sounding: AnyObject {
     func play()
     func pause()
@@ -38,17 +38,17 @@ import UIKit
     }
 
     /// Sound that goes on with the screen locked and with the silent switch on.
-    func take(_ o: any Sounding, film: Bool) throws {
+    func take(_ o: any Sounding) throws {
         owner = o; let s = AVAudioSession.sharedInstance()
-        try s.setCategory(.playback, mode: film ? .moviePlayback : .spokenAudio); try s.setActive(true)
+        try s.setCategory(.playback, mode: .spokenAudio); try s.setActive(true)
     }
 
     func leave(_ o: any Sounding) { guard owner === o else { return }; owner = nil; MPNowPlayingInfoCenter.default().nowPlayingInfo = nil }
 
-    func show(_ o: any Sounding, title: String, verse: String, at t: Double, of s: Double, playing: Bool, film: Bool = false) {
+    func show(_ o: any Sounding, title: String, verse: String, at t: Double, of s: Double, playing: Bool) {
         guard owner === o else { return }
         var i: [String: Any] = [MPMediaItemPropertyTitle: title, MPMediaItemPropertyArtist: verse, MPMediaItemPropertyAlbumTitle: "Emmaus", MPMediaItemPropertyPlaybackDuration: s,
-            MPNowPlayingInfoPropertyElapsedPlaybackTime: t, MPNowPlayingInfoPropertyPlaybackRate: playing ? 1.0 : 0.0, MPNowPlayingInfoPropertyMediaType: (film ? MPNowPlayingInfoMediaType.video : .audio).rawValue]
+            MPNowPlayingInfoPropertyElapsedPlaybackTime: t, MPNowPlayingInfoPropertyPlaybackRate: playing ? 1.0 : 0.0, MPNowPlayingInfoPropertyMediaType: MPNowPlayingInfoMediaType.audio.rawValue]
         if let picture { i[MPMediaItemPropertyArtwork] = picture.art }
         let c = MPNowPlayingInfoCenter.default(); c.nowPlayingInfo = i
         c.playbackState = playing ? .playing : .paused // a phone works this out from the sound; a simulator does not, and then shows nothing

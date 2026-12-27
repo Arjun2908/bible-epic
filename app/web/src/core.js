@@ -21,7 +21,7 @@ const urls = new Map(); // the same as an address, for a card
 function address(u, k) { const key = u.id + '.' + k; if (!urls.has(key)) urls.set(key, data(u).then(d => asBlob(`h/${u.p}.webp`, d.h[2 * k], d.h[2 * k + 1])).then(b => `url(${URL.createObjectURL(b)})`)); return urls.get(key); }
 const broad = () => innerWidth / innerHeight > .72; // a wide window takes the whole painting, not the tall cover
 const dress = (im, src, u, k) => { const w = broad(); if (im.dataset.for === src + w) return; im.dataset.for = src + w; if (w) address(u, k).then(a => { if (im.dataset.for === src + w) im.src = a.slice(4, -1).replace(/"/g, ''); }, () => { im.src = src; }); else im.src = src; };
-const wear = (e, u, k) => { address(u, k).then(a => { e.style.backgroundImage = a; const [x] = look(u, k); e.style.backgroundPosition = `${clamp((x - .5) * 2.2 + .5, 0, 1) * 100}% 30%`; }, () => { }); };
+const wear = (e, u, k) => { e.dataset.pic = u.id + '.' + k; address(u, k).then(a => { e.style.backgroundImage = a; const [x] = look(u, k); e.style.backgroundPosition = `${clamp((x - .5) * 2.2 + .5, 0, 1) * 100}% 30%`; }, () => { }); };
 // the holy names are written in gold, as in the purple Gospel books of the sixth century
 const NAME = /^[“”‘’"'(\[]*(God|GOD|LORD|Lord|Jesus|Christ)(’s)?[.,;:!?“”‘’"')\]—]*$/, names = (n, t) => { for (const w of t.split(/\s+/)) n.append(NAME.test(w) ? el('span', 'g', w) : w, ' '); };
 const tint = c => { const s = `rgb(${c.join()})`; document.documentElement.style.setProperty('--t', s); document.querySelector('meta[name=theme-color]').content = s; };

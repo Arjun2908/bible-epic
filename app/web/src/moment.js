@@ -3,7 +3,7 @@
    Until the film is there, and wherever it cannot play, the painting itself stands in its place and the narration speaks. */
 const Moment = (() => {
   const v = $('film'), box = $('moment'), stage = $('stage'), sg = $('still').getContext('2d'); let FILMS = null; const spot = new Map();
-  let echoAt = -1, letters = store.get('letters', 0), describe = store.get('describe', false), telling = null, toldAt = '', stopAt = null, listened = 0; const told = new Set(), SIZES = [1, 1.2, 1.45];
+  let stood = -1, moved = 0, halts = 0, echoAt = -1, letters = store.get('letters', 0), describe = store.get('describe', false), telling = null, toldAt = '', stopAt = null, listened = 0; const told = new Set(), SIZES = [1, 1.2, 1.45];
   let u = null, t = 0, shot = -1, beat = -1, want = false, how = null, f = -1, W = 0, H = 0, SW = 0, SH = 0, words = [], cine = false, camera = .5, pull = 0, pullAt = 0, gone = true, raf = 0, block = null, seek = null, tries = 0, born = 0, saved = 0, still = '';
   const films = () => FILMS ? Promise.resolve(FILMS) : json('films.json').then(F => { F.forEach((q, i) => q.units.forEach(a => spot.set(a[0], [i, a[1], a[2]]))); return FILMS = F; });
   const at = () => spot.get(u.id)[1];
@@ -71,9 +71,10 @@ const Moment = (() => {
   async function budget(n) { let w = u, left = n * 60, x = t; while (w && w.s - x < left && U[w.i + 1]) { left -= w.s - x; w = U[w.i + 1]; x = 0; } try { await data(w); } catch { return; } let B = w.d.beats[0]; for (const q of w.d.beats) if (last_(q) <= x + left && last_(q) > x) B = q; stopAt = { i: w.i, t: last_(B) + .4, n, say: `Ends after ${B[0]}.` }; }
   let hushed = false; const hush_ = on => { if (on) { hushed = want; rest(); } else if (hushed) { hushed = false; run(); } };
   function travel(w, x) { change(w, x).then(() => { }); run(); }
+  const stay = (w, x) => { rest(); if (w === u) jump(x); else change(w, x); };
   v.addEventListener('loadedmetadata', () => { if (seek != null && Math.abs(v.currentTime - seek) > .6) v.currentTime = seek; });
   v.addEventListener('pause', () => { if (!gone && want && !telling && how === 'film' && !v.seeking && !document.hidden && v.readyState > 2 && !v.ended) { want = false; face(); } });
-  v.addEventListener('playing', () => { tries = 0; });
+  v.addEventListener('playing', () => { tries = 0; }); setInterval(() => { if (!gone && want && performance.now() - born > 60000) halts = 0; }, 30000);
   function face() { for (const i of ['mpu', 'cpu']) $(i).setAttribute('href', want ? '#i-pause' : '#i-play'); for (const i of ['mp', 'cp']) $(i).setAttribute('aria-label', want ? 'Pause' : 'Play'); }
 
   /* ---------- every frame ---------- */
@@ -82,6 +83,8 @@ const Moment = (() => {
     if (how === 'film' && f >= 0 && !Rib.hold()) {
       const ready = v.readyState >= 2 && !v.seeking && (seek == null || Math.abs(v.currentTime - seek) < 1.2); if (ready) { seek = null; const s = v.currentTime, L = FILMS[f].units; let j = 0; while (j + 1 < L.length && L[j + 1][1] <= s) j++; if (L[j][0] !== u.id && s > L[j][1]) { change(byId.get(L[j][0]), Math.max(0, s - L[j][1])); return; } t = clamp(s - at(), 0, u.s); if (!v.classList.contains('on')) v.classList.add('on'); if (v.ended || (s > L[L.length - 1][1] + L[L.length - 1][2] + .5 && L[j][0] === u.id)) return next(); }
       box.classList.toggle('wait', want && !ready && performance.now() - born > 500);
+      // now and then a film stands still and says nothing, or its address has lapsed after an hour: then it is opened again at the same second
+      const n = performance.now(); if (!want || v.currentTime !== stood) { stood = v.currentTime; moved = n; } else if (n - moved > 12000 && n - born > 12000) { moved = n; if (halts++ < 4) { source(f, stood || at() + t); v.play().catch(() => { }); } else voice(); }
       if (want && !ready && performance.now() - born > 25000 && v.readyState < 1) { born = performance.now(); lost(); }
     } else if (how === 'voice' && want) { pos.t = t; t = Math.min(clock(), u.s); box.classList.toggle('wait', !!(vo && vo.wait)); if (t >= u.s - .05) return next(); }
     draw();
@@ -127,5 +130,5 @@ const Moment = (() => {
   }
   function close() { if (gone) return; rest(); stopAt = null; gone = true; cancelAnimationFrame(raf); if (u) store.set('here', { u: u.id, t: Math.round(t * 10) / 10 }); box.classList.add('out'); setTimeout(() => { if (gone) { box.hidden = true; box.classList.remove('out'); box.style.transform = ''; v.classList.remove('on'); } }, 380); closed && closed(u); const f = after; after = null; if (f) setTimeout(f, 0); }
   let closed = null;
-  return { open, close, travel, hush: hush_, films, spot, get on() { return !gone; }, get state() { return { u: u && u.id, t, shot, beat, how, want, ready: v.readyState, film: v.currentTime, shown: v.classList.contains('on'), camera, cine, telling: !!telling, stopAt, size: [v.videoWidth, v.videoHeight] }; }, set closed(fn) { closed = fn; } };
+  return { open, close, travel, stay, hush: hush_, films, spot, get on() { return !gone; }, get state() { return { u: u && u.id, t, shot, beat, how, want, ready: v.readyState, film: v.currentTime, shown: v.classList.contains('on'), camera, cine, telling: !!telling, stopAt, size: [v.videoWidth, v.videoHeight] }; }, set closed(fn) { closed = fn; } };
 })();

@@ -3,14 +3,14 @@ import SwiftUI
 /// Parts kept on the phone, for a place without a connection.
 @MainActor final class Downloads: ObservableObject {
     enum State: Equatable { case unknown, away, size(all: Int, left: Int), busy(done: Int, of: Int), kept(Int) }
-    struct Part: Identifiable { let id: Int, title: String, ref: String, companion: Bool }
+    struct Part: Identifiable { let id: Int, title: String, ref: String, companion: Bool, cover: String }
     @Published private(set) var parts: [Part] = []
     @Published private(set) var states: [Int: State] = [:]
     private var work: [Int: Task<Void, Never>] = [:]
 
     func load() async {
         guard parts.isEmpty, let s = try? await Story.shared() else { return }
-        parts = s.parts.enumerated().map { Part(id: $0, title: $1.title, ref: $1.ref, companion: $1.companion) }
+        parts = s.parts.enumerated().map { i, p in Part(id: i, title: p.title, ref: p.ref, companion: p.companion, cover: s.units.first { $0.part == i && !$0.blank }?.id ?? "") }
     }
 
     func look(_ p: Int) async {
@@ -43,34 +43,35 @@ struct DownloadsScreen: View {
     var body: some View {
         NavigationStack {
             List {
-                Section { Text("A part you keep can be seen, read and heard without a connection. The films and the scenes to step inside still need one.").foregroundStyle(Paint.dim) }
+                Section { Text("A part you keep can be seen, read and heard without a connection. Its film still needs one.").foregroundStyle(.secondary) }.listRowBackground(Color.clear)
                 section("The story, in order", false); section("The companion", true)
             }
-            .scrollContentBackground(.hidden).background(Paint.ground).foregroundStyle(Paint.gesso)
-            .navigationTitle("Keep on this phone").navigationBarTitleDisplayMode(.inline)
-            .toolbar { Button("Done") { dismiss() } }
+            .scrollContentBackground(.hidden).navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) { Text("Keep on this phone").font(.title(23)).accessibilityAddTraits(.isHeader) }
+                ToolbarItem(placement: .topBarTrailing) { Button(role: .close) { dismiss() } }
+            }
         }
-        .tint(Paint.gesso).preferredColorScheme(.dark).task { await downloads.load() }
+        .presentationDetents([.medium, .large]).presentationDragIndicator(.visible).preferredColorScheme(.dark).tint(.white).task { await downloads.load() }
     }
 
     private func section(_ title: String, _ companion: Bool) -> some View {
-        Section(title) { ForEach(downloads.parts.filter { $0.companion == companion }) { row($0) } }.listRowBackground(Paint.raised)
+        Section(title) { ForEach(downloads.parts.filter { $0.companion == companion }) { row($0) } }
     }
 
     private func row(_ p: Downloads.Part) -> some View {
-        HStack {
-            VStack(alignment: .leading) { Text(p.title).font(.headline); Text(p.ref).font(.subheadline).foregroundStyle(Paint.dim) }
+        HStack(spacing: 14) {
+            Thumb(pic: "art/c/\(p.cover).webp", top: true).frame(width: 46, height: 60).clipShape(.rect(cornerRadius: 10))
+            VStack(alignment: .leading) { Text(p.title).font(.body.weight(.semibold)); Text(p.ref).font(.subheadline).foregroundStyle(.secondary) }
             Spacer()
             switch downloads.states[p.id] ?? .unknown {
             case .unknown: ProgressView().accessibilityLabel("Asking for the size")
-            case .away: Text("Not reachable").foregroundStyle(Paint.dim)
-            case let .size(_, left): Button(left.megabytes) { downloads.keep(p.id) }.buttonStyle(.bordered).accessibilityLabel("Keep \(p.title), \(left.megabytes)")
+            case .away: Text("Not reachable").font(.subheadline).foregroundStyle(.secondary)
+            case let .size(_, left): Button(left.megabytes) { downloads.keep(p.id) }.buttonStyle(.bordered).buttonBorderShape(.capsule).accessibilityLabel("Keep \(p.title), \(left.megabytes)")
             case let .busy(done, all):
-                ProgressView(value: Double(done), total: Double(max(all, 1))).frame(width: 70).accessibilityLabel("Fetching \(p.title)")
-                Button("Stop") { downloads.remove(p.id) }.buttonStyle(.borderless).accessibilityLabel("Stop fetching \(p.title)")
+                Button { downloads.remove(p.id) } label: { ZStack { ProgressView(value: Double(done), total: Double(max(all, 1))).progressViewStyle(.circular); Image(systemName: "stop.fill").font(.system(size: 9)) } }.buttonStyle(.borderless).accessibilityLabel("Stop fetching \(p.title)")
             case let .kept(all):
-                Text(all.megabytes).foregroundStyle(Paint.dim)
-                Button("Remove") { downloads.remove(p.id) }.buttonStyle(.borderless).accessibilityLabel("Remove \(p.title)")
+                Menu { Button("Remove from this phone", systemImage: "trash", role: .destructive) { downloads.remove(p.id) } } label: { Label(all.megabytes, systemImage: "checkmark.circle.fill").font(.subheadline) }.accessibilityLabel("\(p.title) is on this phone")
             }
         }
         .task { if downloads.states[p.id] == nil || downloads.states[p.id] == .away { await downloads.look(p.id) } }
@@ -78,9 +79,3 @@ struct DownloadsScreen: View {
 }
 
 private extension Int { var megabytes: String { Int64(self).formatted(.byteCount(style: .file, allowedUnits: .mb)) } }
-
-/// The colours of web/style.css.
-enum Paint {
-    static let ground = Color(red: 0x23 / 255, green: 0x2C / 255, blue: 0x27 / 255), raised = Color(red: 0x2D / 255, green: 0x38 / 255, blue: 0x31 / 255)
-    static let gesso = Color(red: 0xF1 / 255, green: 0xEF / 255, blue: 0xE6 / 255), dim = Color(red: 0xB9 / 255, green: 0xC0 / 255, blue: 0xB4 / 255)
-}

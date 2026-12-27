@@ -4,7 +4,7 @@ import OSLog
 /// The one place that says where things are.
 enum Place {
     /// The painted Bible's data (CONTRACTS.md, "Packed data"). In this order: the launch argument `-data ADDRESS`, a folder named `data`
-    /// inside the app, and then the address `EmmausData` in project.yml. Put the public website there once it exists.
+    /// inside the app, and then the address `EmmausData` in project.yml, which is the public website.
     static let data: URL = {
         if let u = setting("data") { return u }
         if let u = Bundle.main.url(forResource: "index", withExtension: "json", subdirectory: "data") { return u.deletingLastPathComponent() }
@@ -14,8 +14,8 @@ enum Place {
     /// The page, the same files as the website.
     static let page = Bundle.main.resourceURL!.appending(path: "web")
 
-    /// Where a film is. `-films ADDRESS` plays one from somewhere else, for tests.
-    static func film(_ url: URL) -> URL { setting("films") ?? url }
+    /// `-films off` takes the films away, to test what is left without a connection.
+    static let noFilms = UserDefaults.standard.string(forKey: "films") == "off"
 
     private static func setting(_ name: String) -> URL? { UserDefaults.standard.string(forKey: name).flatMap { URL(string: $0) } }
 

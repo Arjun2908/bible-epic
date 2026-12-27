@@ -1,12 +1,12 @@
 name: iphone
 # Builds the iPhone app and tries it in a simulator. Free: the repository is public and this is a standard runner (never use -large or -xlarge).
-# Test data comes from the throwaway branch app/ios-fixture. See app/ios/README.md.
+# Its data is the public website's. The screens go to the branch pictures/ios, so that they can be looked at. See app/ios/README.md.
 on:
   push:
     branches: ['app/ios-**', '!app/ios-fixture']
-    paths: ['app/ios/**', '!app/ios/*.md', 'app/web/src/native.js', '.github/workflows/ios.yml']
+    paths: ['app/ios/**', '!app/ios/*.md', '.github/workflows/ios.yml']
 permissions:
-  contents: read
+  contents: write # only for the branch pictures/ios
 concurrency:
   group: iphone
   cancel-in-progress: true
@@ -18,13 +18,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: app
-      - uses: actions/checkout@v4
-        with:
-          ref: app/ios-fixture
-          path: fixture
       - run: brew install --quiet xcodegen
-      - run: curl -sSfL -o /tmp/film.mp4 https://github.com/Arjun2908/bible-epic/releases/download/companion-11-letters/companion-11-letters.mp4
-      - run: app/ios/check/run.sh fixture /tmp/film.mp4 out
+      - run: app/ios/check/run.sh https://arjun2908.github.io/bible-epic out
         env:
           TESTS: ""
       - uses: actions/upload-artifact@v4
@@ -33,3 +28,11 @@ jobs:
           name: iphone
           path: out
           retention-days: 90
+      - name: The screens, on a branch of their own that holds only the newest
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls out/*.png > /dev/null 2>&1 || exit 0
+          mkdir shots && for f in out/*.png; do sips -s format jpeg -s formatOptions 80 -Z 1100 "$f" --out "shots/$(basename "$f" .png).jpg" > /dev/null; done
+          cd shots && git init -q -b pictures && git add . && git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "iPhone screens of $GITHUB_SHA" && git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" pictures:refs/heads/pictures/ios

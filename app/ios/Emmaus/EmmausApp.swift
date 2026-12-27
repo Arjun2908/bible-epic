@@ -4,64 +4,86 @@ import SwiftUI
     var body: some Scene { WindowGroup { Root() } }
 }
 
-/// The canvas is the app. A film lies over it, and the parts kept on the phone have a sheet of their own.
+/// The paintings, the verse and the map are the page. What floats over them is the system's own: the tab bar, the buttons and the sheets, in Liquid Glass.
 struct Root: View {
     @ObservedObject private var app = Emmaus.shared
-    @Environment(\.scenePhase) private var phase
 
     var body: some View {
-        ZStack {
-            PageView(page: app.page)
-            if let c = app.cinema { FilmScreen(cinema: c, seat: app.seat) { await app.closed(c, $0) } }
-        }
-        .ignoresSafeArea().background(.black).preferredColorScheme(.dark)
-        .sheet(isPresented: $app.shelf) { DownloadsScreen(downloads: app.downloads) }
-        .onChange(of: phase) { _, p in if p == .active { app.tellVoice(awake: true); Task { await app.downloads.resume() } } }
+        ZStack { ShellView(app: app); Controls(app: app) }
+            .ignoresSafeArea().background(.black).preferredColorScheme(.dark)
+            .statusBarHidden(app.face.cine).persistentSystemOverlays(app.face.cine ? .hidden : .automatic)
+            .sheet(isPresented: $app.open, onDismiss: { app.sheetGone() }) { PageSheet(app: app) }
+            .sheet(isPresented: $app.shelf) { DownloadsScreen(downloads: app.downloads) }
     }
 }
 
-/// Between the page and what the phone does better: films, narration on a locked phone, keeping parts, a tap that is felt.
+/// Between the page and what the phone does itself.
 @MainActor final class Emmaus: ObservableObject {
     static let shared = Emmaus()
     let page = Page(), voice = Voice(), downloads = Downloads()
-    @Published var cinema: Cinema? { didSet { page.view.evaluateJavaScript("document.body.inert = \(cinema != nil)") } } // VoiceOver must not reach the page behind a film
+    @Published private(set) var face = Face()
+    @Published private(set) var sheet = Sheet()
+    @Published var open = false
     @Published var shelf = false
-    private(set) var seat = CGRect.zero
-    private let touch = UIImpactFeedbackGenerator(style: .light)
+    private var at: (i: Int, t: Double, on: Bool, until: (Int, Double)?)?
+    private var resume: (i: Int, t: Double, on: Bool)? // where the page has to go as soon as it can
+    private let wheel = UISelectionFeedbackGenerator()
+    private var watching: [NSObjectProtocol] = []
 
-    private init() { page.heard = { [weak self] in self?.heard($0) }; voice.tell = { [weak self] in self?.tellVoice() } }
+    private init() {
+        page.heard = { [weak self] in self?.heard($0) }
+        func on(_ n: Notification.Name, _ f: @escaping @MainActor (Emmaus) -> Void) { watching.append(NotificationCenter.default.addObserver(forName: n, object: nil, queue: .main) { _ in MainActor.assumeIsolated { f(Emmaus.shared) } }) }
+        on(UIApplication.didEnterBackgroundNotification) { $0.asleep() }
+        on(UIApplication.didBecomeActiveNotification) { $0.awake() }
+    }
 
     private func heard(_ m: [String: Any]) {
-        func n(_ k: String) -> Double { (m[k] as? NSNumber)?.doubleValue ?? 0 }
-        func pair(_ k: String) -> (Int, Double)? { (m[k] as? [NSNumber]).flatMap { $0.count == 2 ? ($0[0].intValue, $0[1].doubleValue) : nil } }
+        func json<T: Decodable>(_ k: String, _: T.Type) -> T? { (m[k] as? String).flatMap { try? JSONDecoder().decode(T.self, from: Data($0.utf8)) } }
         switch m["do"] as? String {
-        case "ready": voice.turn = 0; Log.note("page: ready"); if voice.state != .off { tellVoice() }; Task { await downloads.resume() }
-        case "speak":
-            voice.turn = Int(n("turn")); voice.until = pair("until"); voice.only = (m["only"] as? [NSNumber]).map { Set($0.map(\.intValue)) }; voice.speak(Int(n("i")), at: n("t"))
-        case "hush": voice.turn = Int(n("turn")); voice.pause()
-        case "until": voice.until = pair("until")
-        case "landed": touch.impactOccurred(); Log.note("page: a painting landed, tap")
+        case "ready": Log.note("page: ready"); Task { await downloads.resume(); if let r = resume { await wake(r) } }
+        case "face":
+            guard let f = json("face", Face.self) else { return Log.note("page: a face that cannot be read") }
+            UIApplication.shared.isIdleTimerDisabled = f.awake
+            if f.items.map(\.id) != face.items.map(\.id) { Log.note("controls: \(f.items.map(\.id).joined(separator: " ")) bar \(f.bar)") }
+            withAnimation(.smooth(duration: 0.38)) { face = f }
+        case "sheet":
+            if let s = json("sheet", Sheet.self) { sheet = s; if !open { open = true; Log.note("sheet: \(s.title), \(s.rows.count) rows") } } else { open = false }
+        case "at":
+            guard let i = (m["i"] as? NSNumber)?.intValue, let t = (m["t"] as? NSNumber)?.doubleValue else { at = nil; return }
+            at = (i, t, (m["on"] as? NSNumber)?.boolValue ?? false, (m["until"] as? [NSNumber]).flatMap { $0.count == 2 ? ($0[0].intValue, $0[1].doubleValue) : nil })
+        case "tick": wheel.selectionChanged(); wheel.prepare()
         case "shelf": shelf = true
-        case "film": watch(Int(n("film")), n("s"), until: pair("until"), (m["seat"] as? [NSNumber] ?? []).map(\.doubleValue))
         case let other: Log.note("page: \(other ?? "-") \(m["what"] ?? "")")
         }
     }
 
-    private func watch(_ f: Int, _ s: Double, until: (Int, Double)?, _ q: [Double]) {
-        guard cinema == nil, Cinema.films.indices.contains(f), q.count == 4 else { return }
-        voice.pause(); seat = CGRect(x: q[0], y: q[1], width: q[2], height: q[3]); let c = Cinema(film: f, at: s, until: until)
-        Task { await c.start(); cinema = c } // the page stands still until the painting is there to cover it
-    }
+    // MARK: to the page
 
-    /// The page goes to the moment where the film was left, behind the film.
-    func closed(_ c: Cinema, _ why: Cinema.End) async -> CGRect? {
-        let r = await page.ask("return await iphone.back(f, s, why)", ["f": c.film, "s": c.time, "why": why.rawValue]) as? [String: Any]; Log.note("page: back at \(r?["at"] ?? "nowhere"), page height \(r?["tall"] ?? 0)")
-        return (r?["seat"] as? [NSNumber]).flatMap { $0.count == 4 ? CGRect(x: $0[0].doubleValue, y: $0[1].doubleValue, width: $0[2].doubleValue, height: $0[3].doubleValue) : nil }
-    }
+    func click(_ id: String) { page.run("iphone.click('\(id)')") }
+    func go(_ tab: String) { page.run("iphone.go('\(tab)')") }
+    func tap(_ n: Int) { page.run("iphone.tap(\(n))") }
+    func type(_ s: String) { Task { await page.ask("iphone.type(t)", ["t": s]) } }
+    func choose(_ n: Int, _ v: String) { Task { await page.ask("iphone.choose(n, v)", ["n": n, "v": v]) } }
+    func room(_ h: CGFloat) { page.run("iphone.tab(\(Int(h)))") }
+    func sheetGone() { page.run("iphone.shut()") }
 
-    /// The page follows the voice: the words light up with it, also after it went on alone.
-    func tellVoice(awake: Bool = false) {
-        guard let i = voice.i, UIApplication.shared.applicationState != .background, awake || cinema == nil else { return }
-        page.view.evaluateJavaScript("iphone.voice(\(voice.turn), \(i), \(voice.now), '\(voice.state.rawValue)', \(awake))")
+    // MARK: a locked phone. The page sleeps and its film stops, so the narration goes on by itself from the same second
+
+    private func asleep() { if let a = at, a.on { Log.note("asleep: the voice goes on from \(a.i) \(a.t.short)"); voice.until = a.until; voice.speak(a.i, at: a.t) } }
+    private func awake() {
+        Task { await downloads.resume() }
+        guard let i = voice.i else { return }; let t = voice.now, on = voice.state != .off; voice.leave()
+        Log.note("awake: the page takes over at \(i) \(t.short)\(on ? "" : ", paused")"); Task { await wake((i, t, on)) }
     }
+    private func wake(_ r: (i: Int, t: Double, on: Bool)) async {
+        resume = r; if await page.ask("iphone.wake(i, t, on); return true", ["i": r.i, "t": r.t, "on": r.on]) as? Bool == true { resume = nil }
+    }
+    /// iOS has ended the page. It is loaded again and goes back to the same second.
+    func pageEnded() { if let a = at { resume = (a.i, a.t, a.on && UIApplication.shared.applicationState != .background) }; at = nil; open = false; face = Face() }
+}
+
+/// What the page says about its floating controls.
+struct Face: Decodable, Equatable {
+    struct Item: Decodable, Equatable, Identifiable { let id, kind, icon, text, label: String, x, y, w, h: CGFloat }
+    var tab = "home", bar = false, cine = false, awake = false, items: [Item] = [], note = ""
 }

@@ -1,18 +1,14 @@
 import AVFoundation
 import UIKit
 
-/// The narration. While the page is awake it leads: it says where to speak and asks for the time. On a locked phone the page sleeps, and
-/// the voice finds its own way: on to the next episode, past what a chosen person does not take part in, and to the end of a set time.
+/// The narration while the page sleeps, as on a locked phone. It finds its own way: on to the next episode, and to the end of a set time.
 @MainActor final class Voice: Sounding {
     enum State: String { case off, wait, on }
     private(set) var state = State.off, i: Int? // the episode
-    var turn = 0                       // the page's last order; what is told to the page carries it, so that late news can be ignored
     var until: (i: Int, t: Double)?    // "Set a time"
-    var only: Set<Int>?                // walking with one person: the paintings with that person
-    var tell: () -> Void = {}
 
     private let engine = AVAudioEngine(), node = AVAudioPlayerNode(), format = AVAudioFormat(standardFormatWithSampleRate: 24_000, channels: 1)!
-    private var unit: Story.Unit?, episode: Episode?, held = 0.0, shown = "", ended: Date?, queue: [(at: Double, from: Double, to: Double)] = [] // seconds of the player, seconds of the episode
+    private var unit: Story.Unit?, episode: Episode?, held = 0.0, shown = "", queue: [(at: Double, from: Double, to: Double)] = [] // seconds of the player, seconds of the episode
     private var work: Task<Void, Never>?, beat: Task<Void, Never>?, watching: NSObjectProtocol?
     private static let loud = Place.json("loudness.json", [String: Double].self) ?? [:]
 
@@ -31,21 +27,25 @@ import UIKit
     }
 
     func speak(_ i: Int, at t: Double) {
-        work?.cancel(); node.stop(); queue = []; self.i = i; unit = nil; episode = nil; held = t; ended = nil; state = .wait
-        work = Task { do { try await run(i, t) } catch { if !Task.isCancelled { Log.note("voice: stopped, \(error)"); state = .off; LockScreen.shared.stopped(self); tell() } } }
+        work?.cancel(); node.stop(); queue = []; self.i = i; unit = nil; episode = nil; held = t; state = .wait
+        do { try LockScreen.shared.take(self) } catch { Log.note("voice: no sound yet, \(error)") } // at once: a sleeping app may not ask later
+        let night = UIApplication.shared.beginBackgroundTask(); Task { try? await Task.sleep(for: .seconds(20)); UIApplication.shared.endBackgroundTask(night) } // until there is sound, nothing else keeps the app awake
+        work = Task { do { try await run(i, t) } catch { if !Task.isCancelled { Log.note("voice: stopped, \(error)"); state = .off; LockScreen.shared.stopped(self) } } }
         if beat == nil { beat = Task { while !Task.isCancelled { try? await Task.sleep(for: .milliseconds(250)); look() } } }
     }
 
-    func play() { if state == .off, let i { speak(i, at: held); tell() } }
-    func pause() { guard state != .off else { return }; held = now; work?.cancel(); state = .off; node.stop(); beat?.cancel(); beat = nil; show(); tell() }
+    /// The page is awake again and speaks for itself.
+    func leave() { held = now; work?.cancel(); state = .off; node.stop(); engine.stop(); beat?.cancel(); beat = nil; i = nil; until = nil; LockScreen.shared.leave(self) }
+    func play() { if state == .off, let i { speak(i, at: held) } }
+    func pause() { guard state != .off else { return }; held = now; work?.cancel(); state = .off; node.stop(); beat?.cancel(); beat = nil; show() }
     func skip(_ way: Int) {
         guard let was = i else { return }
-        if way < 0, now > 5 { speak(was, at: 0); return tell() }
+        if way < 0, now > 5 { speak(was, at: 0); return }
         Task { guard let story = try? await Story.shared(), i == was else { return }
             var i = was + way; while story.units.indices.contains(i), !good(story.units[i]) { i += way }
-            if story.units.indices.contains(i) { speak(i, at: 0); tell() } else { pause() } }
+            if story.units.indices.contains(i) { speak(i, at: 0) } else { pause() } }
     }
-    private func good(_ u: Story.Unit) -> Bool { !u.blank && only.map { o in (u.first..<u.first + u.count).contains { o.contains($0) } } ?? true }
+    private func good(_ u: Story.Unit) -> Bool { !u.blank }
 
     // MARK: pieces of about a minute, joined without a gap
 
@@ -56,10 +56,10 @@ import UIKit
         while n < e.pieces.count {
             let p = e.pieces[n], to = n + 1 < e.pieces.count ? e.pieces[n + 1].from : u.seconds; n += 1; guard to > from else { continue }
             let b = try await sound(u, p, from - p.from ..< to - p.from); try Task.checkCancellation()
-            if queue.isEmpty { try LockScreen.shared.take(self, film: false); if !engine.isRunning { engine.prepare(); try engine.start() } }
+            if queue.isEmpty { try LockScreen.shared.take(self); if !engine.isRunning { engine.prepare(); try engine.start() } }
             else if let r = node.lastRenderTime, let x = node.playerTime(forNodeTime: r) { when = max(when, Double(x.sampleTime) / x.sampleRate + 0.05) } // only if the network was too slow
             add(b, when, from, to); when += to - from; from = to
-            if queue.count == 1 { node.play(); state = .on; Log.note("voice: \(u.id) from \(t.short)"); look(); tell() }
+            if queue.count == 1 { node.play(); state = .on; Log.note("voice: \(u.id) from \(t.short)"); look() }
             while queue.last!.to - now > 12 { try await Task.sleep(for: .milliseconds(400)) }
         }
     }
@@ -90,22 +90,13 @@ import UIKit
     // MARK: four times a second
 
     private var alone: Bool { UIApplication.shared.applicationState == .background }
-    private var beats = 0
 
     private func look() {
         guard state != .off, let u = unit, let e = episode else { return }
-        let t = now; held = t; beats += 1
-        if alone {
-            if let end = until, u.i > end.i || u.i == end.i && t >= end.t { until = nil; Log.note("voice: the set time is over"); return pause() }
-            if let o = only, t > e.verses[e.verse(t)].to + 0.2 { // the same rule as follow() in walk.js
-                let v = e.verse(t), has = { (b: Episode.Verse) in e.shots.contains { $0.to > b.from + 0.3 && $0.from < b.to - 0.3 && o.contains(u.first + $0.k) } }
-                if v + 1 < e.verses.count, !has(e.verses[v + 1]) { if let w = e.verses[(v + 1)...].first(where: has) { return speak(u.i, at: w.from - 0.15) } else { return skip(1) } }
-            }
-        }
-        if state == .on, t >= u.seconds - 0.05 { // the page says what comes next. If it does not, go on without it
-            ended = ended ?? Date(); if alone || Date().timeIntervalSince(ended!) > 1.5 { return skip(1) }
-        }
-        show(); if beats % 4 == 0, !alone { tell() }
+        let t = now; held = t
+        if let end = until, u.i > end.i || u.i == end.i && t >= end.t { until = nil; Log.note("voice: the set time is over"); return pause() }
+        if state == .on, t >= u.seconds - 0.05 { return skip(1) }
+        show()
     }
 
     private func show() {

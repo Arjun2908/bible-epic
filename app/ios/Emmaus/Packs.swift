@@ -10,7 +10,7 @@ actor Packs {
     static let limit = 400_000_000 // for what was only passed by. Parts that the user keeps do not count
 
     /// What every part needs besides its own packs.
-    static let common = ["index.json", "micro.webp", "start.webp", "faces.webp", "echo.webp", "find.json"]
+    static let common = ["index.json", "micro.webp", "start.webp", "echo.webp", "find.json"]
     static func names(_ part: Int) -> [String] { ["p", "h", "m", "a"].map { "\($0)/\(part).webp" } }
 
     struct Missing: Error { let path: String, code: Int }
