@@ -12,17 +12,19 @@ function lay(target, put) {
   }
   flush(true); return y;
 }
-function layout() {
+const layouts = new Map();
+function layout() { // each screen size and area is worked out once
+  const key = W + 'x' + H + area + safe(); const L = layouts.get(key); if (L) { [WW, WH, lay.split] = L.size; U.forEach((u, i) => { [u.x, u.y, u.w, u.h] = L.at[i]; }); return; }
   const pad = view(), a = pad.h / pad.w; let lo = 30, hi = 1500;
   for (let i = 0; i < 26; i++) { const m = (lo + hi) / 2; if (lay(m) / m > a) lo = m; else hi = m; }
-  WW = hi; WH = lay(hi, true);
+  WW = hi; WH = lay(hi, true); layouts.set(key, { size: [WW, WH, lay.split], at: U.map(u => [u.x, u.y, u.w, u.h]) });
 }
 let area = 'full', morph = null; // the canvas re-wraps itself, like text, when a panel takes part of the screen
 const view = () => big ? { x: 26, y: 26, w: W - (area === 'top' ? 500 : 52), h: H - 122 } : area === 'top' ? { x: 8, y: 10, w: W - 16, h: H * .54 - 54 - safe() - 22 } : { x: 8, y: 10, w: W - 16, h: H - 10 - 62 - safe() };
-function setArea(a) { if (area === a) return; area = a; const old = U.map(u => [u.x, u.y, u.w, u.h]); layout(); if (RM || mode === 'walk') { dirty = true; return; } morph = { t0: performance.now(), a: old, b: U.map(u => [u.x, u.y, u.w, u.h]) }; stepMorph(morph.t0); }
+function setArea(a) { if (area === a) return; area = a; const old = U.map(u => [u.x, u.y, u.w, u.h]); morph = null; layout(); wake(); if (RM || mode === 'walk') { dirty = true; return; } morph = { t0: performance.now(), a: old, b: U.map(u => [u.x, u.y, u.w, u.h]) }; stepMorph(morph.t0); }
 function stepMorph(now) { if (!morph) return; const q = clamp((now - morph.t0) / 900, 0, 1); U.forEach((u, i) => { const a = morph.a[i], b = morph.b[i], e = ease(clamp(q * 1.5 - .5 * i / U.length, 0, 1)); u.x = lerp(a[0], b[0], e); u.y = lerp(a[1], b[1], e); u.w = lerp(a[2], b[2], e); u.h = lerp(a[3], b[3], e); }); if (q >= 1) morph = null; dirty = true; }
 const settle = () => { if (morph) stepMorph(morph.t0 + 1e4); };
-const safe = () => parseFloat(getComputedStyle($('nav')).paddingBottom) || 0;
+let safe_ = null; const safe = () => safe_ == null ? safe_ = parseFloat(getComputedStyle($('nav')).paddingBottom) || 0 : safe_; // asked in every touch, read once for each screen size
 const rowStart = (u, r) => Math.floor(r * u.N / ROWS);
 function rowOf(u, k) { let r = Math.floor(k * ROWS / u.N); while (r < ROWS - 1 && rowStart(u, r + 1) <= k) r++; while (r > 0 && rowStart(u, r) > k) r--; return r; }
 function rect(u, k) { const r = rowOf(u, k), a = rowStart(u, r), n = rowStart(u, r + 1) - a, w = u.w / n; return { x: u.x + (k - a) * w, y: u.y + r * u.h / ROWS, w, h: u.h / ROWS, r, c: k - a, n }; }
