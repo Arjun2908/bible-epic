@@ -62,13 +62,13 @@ function swipeBack(v) { if (swipe) spring(swipe, 0, v); }
 const swipeGo = v => { const s = swipe, n = ahead(s.dir); if (!n || !s.b || n.u !== s.b.u || n.k !== s.b.k) return swipeBack(v); s.on = true; s.since = performance.now(); spring(s, -s.dir * s.far, v); step(s.dir); };
 function swipeDone(v, dx) { // v: pixels in a millisecond; dx: how far the finger went
   const s = swipe; if (dx * s.x < 0 && (Math.abs(dx) > 45 || v * dx > 0 && Math.abs(v) > .3)) { spring(s, Math.sign(dx) * s.far, v); s.run.then = dx < 0 ? 1 : -1; return; } // the last swipe was still on its way: finish it and go one further
-  const d = -s.dir, far = Math.abs(s.x) > s.far * .28 && v * d > -.15, quick = v * d > .3 && Math.abs(s.x) > 12; if (!s.b) { if (Math.abs(s.x) > 60 || quick) step(s.dir); swipeBack(v); return; } if (far || quick) swipeGo(v); else swipeBack(v);
+  const d = -s.dir, far = (Math.abs(s.x) > s.far * .28 || s.rest && dx * d > 45) && v * d > -.15, quick = v * d > .3 && Math.abs(s.x) > 12; if (!s.b) { if (Math.abs(s.x) > 60 || quick) step(s.dir); swipeBack(v); return; } if (far || quick) swipeGo(v); else swipeBack(v);
 }
 function swiped(to) { // flyTo asks here: the painting that a swipe brought needs no flight
   const s = swipe; if (!s) return false; if (s.on && focus && focus.u === s.b.u && focus.k === s.b.k) { s.land = to; focus.f = 1; prev = null; return true; } swipe = null; if (s.a !== focus) s.a.f = 1; return false;
 }
 function swipeLand() { const s = swipe; swipe = null; if (s.land) { Object.assign(cam, s.land); focus.f = 1; } prev = null; dirty = true; }
-function swipeEnd() { const s = swipe; if (!s) return; if (!s.on) s.run = null; else if (s.land) { const rest = s.x - s.run.to; swipeLand(); if (Math.abs(rest) > 1) swipeMove(rest); } } // a new finger takes over what still moves
+function swipeEnd() { const s = swipe; if (!s) return; if (!s.on) s.run = null; else if (s.land) { const rest = s.x - s.run.to; swipeLand(); if (Math.abs(rest) > 1) { swipeMove(rest); if (swipe) swipe.rest = true; } } } // a new finger takes over what still moves
 function stepSwipe(now) {
   const s = swipe; if (!s) return; if (mode !== 'walk' || scene) { swipe = null; return; } const r = s.run; if (!r) return;
   const t = Math.max(0, now - r.t), w = .019, A = r.x - r.to, B = r.v + w * A, x = (A + B * t) * Math.exp(-w * t); s.x = r.to + (s.on && x * r.to > 0 ? 0 : x); swipeSet(); if (r.then && s.dir === r.then) return swipeGo((B - w * (A + B * t)) * Math.exp(-w * t)); // a spring that does not swing past its end

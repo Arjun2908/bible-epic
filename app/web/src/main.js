@@ -20,9 +20,9 @@ function loop(now) {
   if (veil && !swipe) { veil = Math.max(0, veil - .05 * n); dirty = busy_ = true; }
   if (hl) { const to = hl.off ? 0 : 1; if (hlA !== to) { hlA = RM ? to : toward(hlA, to, (to ? .06 : .09) * n); dirty = busy_ = true; } if (hl.off && hlA <= 0) hl = null; }
   if (arcs) { const a = arcs.a, t = arcs.t; if (arcs.off) { arcs.a -= RM ? 1 : .1 * n; if (arcs.a <= 0) arcs = null; } else { arcs.a = RM ? 1 : Math.min(1, a + .06 * n); arcs.t = Math.min(1.4, t + (RM ? 2 : .008 * n)); } if (!arcs || arcs.a !== a || arcs.t !== t) dirty = busy_ = true; }
-  if (landOn && !loop.land) forget('f'); loop.land = landOn; // the land needs the memory more
-  if (dirty && !landOn) { dirty = false; draw(now); } if (wish.size) feed();
-  if (busy_ || dirty || playing || pts.size || landOn || mode === 'movie' || mode === 'intro') calm = 0; if (++calm < 30) requestAnimationFrame(loop); else awake = false;
+  if (landOn && !loop.land) { forget('f'); dropPage(); } loop.land = landOn; // the land needs the memory more
+  if (dirty && !landOn) { dirty = false; draw(now); } if (mode === 'walk') around(); else roundFor = -1; if (wish.size) feed();
+  if (busy_ || dirty || playing || pts.size || landOn || mode === 'movie' || mode === 'intro') calm = 0; if (++calm === 12 && mode === 'canvas') pageMap(true); if (calm < 30) requestAnimationFrame(loop); else awake = false;
 }
 setInterval(() => { if (document.hidden && mode === 'walk' && !scene && playing && pos.u && pos.u.d) follow(); else if (dirty && !document.hidden) wake(); }, 1000); // with the screen locked nothing is drawn, but the voice goes on to the next episode
 async function boot() {

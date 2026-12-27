@@ -21,7 +21,7 @@ const rushing = () => vel && Math.hypot(vel.x, vel.y) > 1.4; // flung past: the 
 function feed() { // two at a time, so that starting many never costs a frame
   for (let go = 0; busy < 6 && go < 2; go++) {
     const now = performance.now(); let bk = null, b = null, best = -1e9;
-    for (const [k, w] of wish) { if (w.on) continue; if (w.at < seen - 1 && now - w.t > (w.kind === 'h' ? 5000 : 700)) { wish.delete(k); continue; } if (w.full === seen || (w.kind === 'f' && (feed.sheet || rushing()))) continue; const s = RANK[w.kind] - w.far + (w.at >= seen - 1 ? 1e6 : 0); if (s > best) { best = s; b = w; bk = k; } }
+    for (const [k, w] of wish) { if (w.on) continue; if (w.at < seen - 1 && now - w.t > (w.kind === 'h' || w.keep ? 5000 : 700)) { wish.delete(k); continue; } if (w.full === seen || (w.kind === 'f' && (feed.sheet || rushing()))) continue; const s = RANK[w.kind] - w.far + (w.at >= seen - 1 ? 1e6 : 0); if (s > best) { best = s; b = w; bk = k; } }
     if (!b) return; if (!room(b.mb)) { b.full = seen; go--; continue; } // everything in memory is on the screen: this one stays soft
     const w = b, key = bk, mb = b.mb, sheet = b.kind === 'f'; w.on = true; busy++; inWork += mb; if (sheet) feed.sheet = true;
     w.load(w).then(im => { if (!sheet) store_(key, w.kind, im); wish.delete(key); }, () => { setTimeout(() => { wish.delete(key); dirty = true; wake(); }, 2500); }).finally(() => { busy--; inWork -= mb; if (sheet) feed.sheet = false; dirty = true; wake(); soon(); });

@@ -23,10 +23,10 @@ function paint(u, a0, b0, a1, b1, x, y, w, h, al, page) { // a part of an episod
   for (const c of u.F) { const r = c.r, p0 = Math.max(a0, r[0]), p1 = Math.min(a1, r[2]), q0 = Math.max(b0, r[1]), q1 = Math.min(b1, r[3]); if (p1 <= p0 || q1 <= q0) continue; const iw = c.im.width / (r[2] - r[0]), ih = c.im.height / (r[3] - r[1]); cx.globalAlpha = al * u.a3 * fadeOf(c); cx.drawImage(c.im, (p0 - r[0]) * iw, (q0 - r[1]) * ih, (p1 - p0) * iw, (q1 - q0) * ih, x + (p0 - a0) / da * w, y + (q0 - b0) / db * h, (p1 - p0) / da * w, (q1 - q0) / db * h); }
   cx.globalAlpha = 1;
 }
-/* The whole canvas from far away is one ready picture, so a frame draws one image and not 249. Its pixels are the screen's pixels when the whole Bible is in sight. */
+/* The whole canvas from far away is one ready picture, so a frame draws one image and not 249. Its pixels are the screen's pixels when the whole Bible is in sight. It is made while the hand rests, never in a flight. */
 let sheetMap = null, sheetKey = '', sheetAt = null;
-function pageMap() {
-  const key = laid + '.' + D + W + 'x' + H; if (key === sheetKey) return sheetMap; const o = whole_(), s = o.z * D, fx = (W / 2 - o.x * o.z) * D, fy = (H / 2 - o.y * o.z) * D, x = fx - Math.floor(fx) + 1, y = fy - Math.floor(fy) + 1, w = Math.ceil(WW * s) + 3, h = Math.ceil(WH * s) + 3; if (w * h > 9e6) return null;
+function pageMap(make) {
+  const key = area + D + ',' + W + 'x' + H; if (key === sheetKey) return sheetMap; if (!make) return null; const o = whole_(), s = o.z * D, fx = (W / 2 - o.x * o.z) * D, fy = (H / 2 - o.y * o.z) * D, x = fx - Math.floor(fx) + 1, y = fy - Math.floor(fy) + 1, w = Math.ceil(WW * s) + 3, h = Math.ceil(WH * s) + 3; if (w * h > 9e6) return null;
   const c = sheetMap || (sheetMap = document.createElement('canvas')); c.width = w; c.height = h; const g = c.getContext('2d', { alpha: false }); g.fillStyle = G0; g.fillRect(0, 0, w, h); g.setTransform(s, 0, 0, s, x, y); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'low'; g.fillStyle = G2;
   for (const u of U) if (u.blank) g.fillRect(u.x, u.y, u.w, u.h); else g.drawImage(micro, u.mx, u.my, u.C * 12, 50, u.x, u.y, u.w, u.h); sheetKey = key; sheetAt = { s, x, y }; return c;
 }
@@ -35,11 +35,15 @@ function want(c) { // ask now for what the end of a flight will show
   const hw = W / 2 / c.z, hh = H / 2 / c.z; for (const u of U) { if (u.blank || u.x > c.x + hw || u.x + u.w < c.x - hw || u.y > c.y + hh || u.y + u.h < c.y - hh) continue; const px = u.w * c.z / u.C * D; if (px <= NEAR) continue;
     const far = Math.hypot(u.x + u.w / 2 - c.x, u.y + u.h / 2 - c.y) * c.z * .1; if (px > MID) midOf(u, far); else smallOf(u, far); if (px > SHARP) fullOf(u, (c.x - hw - u.x) / u.w, (c.y - hh - u.y) / u.h, (c.x + hw - u.x) / u.w, (c.y + hh - u.y) / u.h, far); }
 }
+let roundFor = -1;
+function around() { // standing before a painting, fetch the blocks round about, so that stepping back does not start in a blur
+  if (!focus || fly || focus.f < 1 || roundFor === focus.u.i || landOn) return; roundFor = focus.u.i; const hw = W * 2.5 / cam.z, hh = H * 2.5 / cam.z; for (const u of U) if (!u.blank && u.x < cam.x + hw && u.x + u.w > cam.x - hw && u.y < cam.y + hh && u.y + u.h > cam.y - hh && !midOf(u, 5e4)) { const w = wish.get('m' + u.i); if (w) w.keep = true; }
+}
 let veil = 0, drawn = 0, drawnDrift = 0; // veil: how far the canvas behind a swipe is dark
 function draw(now) {
   seen++; drawn++; cx.setTransform(D, 0, 0, D, 0, 0); cx.globalAlpha = 1; cx.fillStyle = G0; cx.fillRect(0, 0, W, H); cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'low';
   const z = cam.z, S = (x, y) => [(x - cam.x) * z + W / 2, (y - cam.y) * z + H / 2], vis = [], ox = W / 2 - cam.x * z, oy = H / 2 - cam.y * z, tw = AR * z * D, far = whole_().z, page = !morph && tw < 32 && (z < far * 1.15 || AR * far * D >= 12) ? pageMap() : null; // on a screen with few pixels the ready picture is coarser than the micro pictures, so it serves only from afar
-  if (page) { const k = z * D / sheetAt.s, one = Math.abs(k - 1) < 1e-6, X = ox * D - sheetAt.x * k, Y = oy * D - sheetAt.y * k; cx.setTransform(1, 0, 0, 1, 0, 0); cx.drawImage(page, one ? Math.round(X) : X, one ? Math.round(Y) : Y, page.width * k, page.height * k); cx.setTransform(D, 0, 0, D, 0, 0); } else if (tw > 120) dropPage();
+  if (page) { const k = z * D / sheetAt.s, one = Math.abs(k - 1) < 1e-6, X = ox * D - sheetAt.x * k, Y = oy * D - sheetAt.y * k; cx.setTransform(1, 0, 0, 1, 0, 0); cx.drawImage(page, one ? Math.round(X) : X, one ? Math.round(Y) : Y, page.width * k, page.height * k); cx.setTransform(D, 0, 0, D, 0, 0); }
   for (const u of U) {
     const sx = u.x * z + ox, sy = u.y * z + oy, sw = u.w * z, sh = u.h * z; if (sx > W || sx + sw < 0 || sy > H || sy + sh < 0) continue; vis.push(u);
     if (u.blank) { if (!page || sw / u.C > 26) blank(u, sx, sy, sw, sh); continue; }
