@@ -10,7 +10,7 @@ function source(u, px) { // best picture of this episode that is in memory: [ima
 const NEAR = 20, MID = 44, SOFT = 120, SHARP = 200; // device pixels a painting is wide
 function layers(u, px, far, x0, y0, x1, y1) { // x0 to y1: the part of the episode that is on the screen, 0 to 1
   u.l0 = true; u.l1 = u.l2 = null; u.a1 = u.a2 = 0; u.F.length = 0; u.whole = false; if (px <= NEAR) return;
-  const A = px > MID, w = A ? (midOf(u, far), 'm') : (cache.has('m' + u.i) && !cache.has('q' + u.i) ? 0 : smallOf(u, far), 'q'), top = have(w + u.i) || have((A ? 'q' : 'm') + u.i), low = top && fadeOf(top) < 1 ? have((A ? 'q' : 'm') + u.i) : null, near = clamp((px - NEAR) / 10, 0, 1);
+  const A = px > MID, w = A ? (midOf(u, far), 'm') : (cache.has('m' + u.i) && !cache.has('q' + u.i) ? 0 : smallOf(u, far), 'q'), top = have(w + u.i) || have((A ? 'q' : 'm') + u.i), low = top && fadeOf(top) < 1 ? have((A ? 'q' : 'm') + u.i) : null, near = clamp((px - NEAR) / 4, 0, 1);
   if (top) { u.l2 = top.im; u.a2 = near * fadeOf(top); if (fadeOf(top) < 1) dirty = true; if (low && low !== top) { u.l1 = low.im; u.a1 = near; } } if (u.a2 >= 1 || u.a1 >= 1) u.l0 = false; if (u.a2 >= 1) u.l1 = null;
   if (px > SOFT) { const m = px > 320 ? .2 : 0, ew = (x1 - x0) * m, eh = (y1 - y0) * m, all = fullOf(u, x0 - ew, y0 - eh, x1 + ew, y1 + eh, fly || px <= SHARP ? null : far, u.F); let f = 1; for (const c of u.F) f = Math.min(f, fadeOf(c)); u.a3 = clamp((px - SOFT) / 60, 0, 1); if (f < 1) dirty = true; else if (all && u.a3 >= 1) u.whole = true; }
 }
@@ -38,7 +38,7 @@ function want(c) { // ask now for what the end of a flight will show
 let veil = 0, drawn = 0, drawnDrift = 0; // veil: how far the canvas behind a swipe is dark
 function draw(now) {
   seen++; drawn++; cx.setTransform(D, 0, 0, D, 0, 0); cx.globalAlpha = 1; cx.fillStyle = G0; cx.fillRect(0, 0, W, H); cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'low';
-  const z = cam.z, S = (x, y) => [(x - cam.x) * z + W / 2, (y - cam.y) * z + H / 2], vis = [], ox = W / 2 - cam.x * z, oy = H / 2 - cam.y * z, tw = AR * z * D, page = !morph && tw < 32 ? pageMap() : null;
+  const z = cam.z, S = (x, y) => [(x - cam.x) * z + W / 2, (y - cam.y) * z + H / 2], vis = [], ox = W / 2 - cam.x * z, oy = H / 2 - cam.y * z, tw = AR * z * D, far = whole_().z, page = !morph && tw < 32 && (z < far * 1.15 || AR * far * D >= 12) ? pageMap() : null; // on a screen with few pixels the ready picture is coarser than the micro pictures, so it serves only from afar
   if (page) { const k = z * D / sheetAt.s, one = Math.abs(k - 1) < 1e-6, X = ox * D - sheetAt.x * k, Y = oy * D - sheetAt.y * k; cx.setTransform(1, 0, 0, 1, 0, 0); cx.drawImage(page, one ? Math.round(X) : X, one ? Math.round(Y) : Y, page.width * k, page.height * k); cx.setTransform(D, 0, 0, D, 0, 0); } else if (tw > 120) dropPage();
   for (const u of U) {
     const sx = u.x * z + ox, sy = u.y * z + oy, sw = u.w * z, sh = u.h * z; if (sx > W || sx + sw < 0 || sy > H || sy + sh < 0) continue; vis.push(u);
