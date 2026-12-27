@@ -9,6 +9,6 @@ x=f'''\n<link rel="canonical" href="{URL}">\n<link rel="icon" href="share.jpg">\
 if 'listed' not in sys.argv[4:]: x+='\n<meta name="robots" content="noindex">'
 open(p,'w',encoding='utf-8').write(h.replace('</title>','</title>'+x)); open(O+'/.nojekyll','w').close()
 X=json.load(open(O+'/index.json')); n=len(X['parts']); miss=[f'{k}/{i}.webp' for i in range(n) for k in 'pmha' if not os.path.exists(f'{O}/{k}/{i}.webp')]
-miss+=[f for f in ('find.json','films.json','land.json','lives.json','loudness.json','micro.webp','start.webp','faces.webp','echo.webp','share.jpg') if not os.path.exists(f'{O}/{f}')]
+miss+=[f for f in ('find.json','films.json','land.json','lives.json','loudness.json','micro.webp','start.webp','faces.webp','echo.webp','share.jpg','next/index.html','next/ui.json','next/look.json','next/ribbon.webp') if not os.path.exists(f'{O}/{f}')]
 z=sum(os.path.getsize(os.path.join(a,f)) for a,_,F in os.walk(O) for f in F); print(f'{n} parts, {z/1e6:.1f} MB, missing: {miss or "nothing"}')
 sys.exit(bool(miss) or z>=1e9)

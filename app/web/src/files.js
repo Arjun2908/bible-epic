@@ -45,7 +45,7 @@ function beside(what, job) {
 }
 const full_ = {}; // pack -> its full address, which a worker needs
 async function unpack(url, o, n, job = {}) { // a list of bitmaps. A page that may not start a worker, or a host without byte ranges, does it here
-  if (ranged && hand !== false && !inStart(url, o)) try { return await beside({ at: [full_[url] || (full_[url] = new URL(url, location.href).href), o, n] }, job); } catch { }
+  if (ranged && hand !== false && !inStart(url, o)) try { return await beside({ at: [full_[url] || (full_[url] = new URL(url, document.baseURI).href), o, n] }, job); } catch { }
   const b = await asBlob(url, o, n); if (hand !== false) try { return await beside({ b }, job); } catch { } return unpackHere(b, job);
 }
 const bitmap = async (url, o, n) => (await unpack(url, o, n))[0];

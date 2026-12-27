@@ -33,5 +33,17 @@ with sync_playwright() as p:
     step('the land opens',land)
     def find(): g.click('#nav [data-m=find]'); g.fill('#q','David in Bethlehem'); g.wait_for_selector('#sb .way'); pic('find'); return True,g.inner_text('#sb .way').replace('\n',', ')
     step('Find answers',find)
+    # the new design, beside it
+    W=lambda s,ms=60000:g.wait_for_function(s,timeout=ms)
+    def fresh(): g.goto(URL+'next/'); W('document.documentElement.dataset.ready'); time.sleep(1.5); pic('new-home'); return g.evaluate('U.length')==222,g.inner_text('#ht').replace('\n',' ')
+    step('new: the cover opens',fresh)
+    def alive(): W('Home.alive',30000); pic('new-alive'); return True,
+    step('new: the cover comes alive',alive)
+    def moment(): g.evaluate("Home.to(byId.get('s05e02d'))"); g.click('#hgo'); t=time.time(); W('Moment.state.shown'); d=time.time()-t; W('Moment.state.t>3'); s=g.evaluate('Moment.state'); pic('new-moment'); g.click('#mn'); W(f"Moment.state.t>{s['t']}+1&&Moment.state.shown"); return s['size'][0]==1920 and abs(s['film']-s['t']-g.evaluate("Moment.spot.get('s05e02d')[1]"))<.5,f"after {d:.1f} s, {s['how']}"
+    step('new: the film is the painting behind the verse',moment)
+    def cinema(): g.click('#mf'); time.sleep(1.5); pic('new-film'); y=g.evaluate('Moment.state.cine'); g.evaluate("$('cx').click()"); time.sleep(1); g.click('#mx'); time.sleep(.8); return y and not g.evaluate('Moment.on'),
+    step('new: the whole film, and back',cinema)
+    def road(): g.click('#tabs [data-v=people]'); time.sleep(1); g.locator('#pgrid button',has_text='David').click(); W("!document.getElementById('pw').hidden&&document.querySelectorAll('#pl button').length>5"); time.sleep(1); pic('new-person'); g.click('#pw'); W('Land.state.shown>3'); time.sleep(2); pic('new-land'); return True,g.evaluate('Land.state.place')
+    step('new: David and his road',road)
     check('no error on the page',not err,str(err[:3])); check('nothing is missing',not got,str(got[:4])); b.close()
 print('all good' if not bad else f'{len(bad)} faults'); sys.exit(bool(bad))
