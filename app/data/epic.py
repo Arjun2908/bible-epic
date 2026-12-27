@@ -21,7 +21,7 @@ def tiles(u):
     """{picture id: number}: the pictures of an episode in the order in which the film first shows them"""
     a=dict.fromkeys(x['art'] for x in ep(u)['shots'] if x['art']!='END'); return {x:k for k,x in enumerate(a)}
 # ---------- single files out of a zip on a release, by byte range
-def curl(*a): return subprocess.run(['curl','-s','--fail','--connect-timeout','20','--max-time','600',*a],capture_output=True)
+def curl(*a): return subprocess.run(['curl','-s','--fail','--connect-timeout','20','--speed-limit','20000','--speed-time','20','--max-time','600',*a],capture_output=True)
 class Remote(io.RawIOBase):
     def __init__(s,path): s.path=path; s.at=0; s.p=0; s.c={}; s.link(); s.n=int(curl('-r','0-0','-D','-','-o','/dev/null',s.u).stdout.decode().lower().split('content-range: bytes 0-0/')[1].split()[0])
     def link(s): # the signed address behind a release file lapses after a while
