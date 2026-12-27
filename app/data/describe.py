@@ -224,7 +224,7 @@ def finite(q):
     q=re.split(r"[;:] ",q)[0]; isv=lambda x:x.lower() in VERB or x.lower() in MORE or x.endswith('ed')
     def sub(m): # drops the subordinate clause up to its own verb
         w=m[0].split(' '); i=next((i for i,x in enumerate(w) if i and isv(x)),len(w)); return ' '.join(w[i+1:])
-    q=q.replace(' in the days of the kings','')
+    q=q.replace(' in the days of the kings','').replace(' called up as soldiers','').replace(' fighting as soldiers','')
     if re.search(r" (face each|walks away|tumble down|strolls along|share bread|faces [A-Z])\b",q): return True
     q=re.sub(r"\b(?:who|whom|whose|which|that|where|while|as if|as though|as|than|so that|when)\b[^,.]*",sub,q)
     if re.search(r"\b(lies|stands|sits|walks|hangs|sticks|kneels|holds|lie|sit|stand|open|opens) (on|in|at|under|beside|out|before|up|side|one|two|a|the|\w+ly)\b",q): return True
@@ -238,7 +238,7 @@ def full(a):
     """a line without a verb gets one: "Moses, singing" -> "Moses is singing", "a city on a hill" -> "a city lies on a hill" """
     m=re.match(r"(.*?[.!?])( [A-Z].*)?$",a,re.S); q,rest=(m[1],m[2] or '') if m else (a,'')
     if finite(q) or len(q.split())<4: return a
-    m=re.match(r"([^,;:]{3,110}) who (\w+)\b(.*)$",q,re.S) # "a man in a white tunic who blows a horn"
+    m=re.match(r"([^,;:]{3,110}) (?:who|that) (\w+)\b(.*)$",q,re.S) # "a man in a white tunic who blows a horn"
     if m and (m[2] in VERB or m[2] in MORE) and not re.search(r"\b(who|as|that|which)\b",m[1]): return m[1]+' '+m[2]+m[3]+rest
     m=re.match(r"((?:(?:At|In|On|Inside|By|Before|Behind|Outside|Under|Beside|From|Out|Near|High|Far|Below|Above|Between|Through|Along|Across|Over|Round|Around|Beyond|Late|Early|Deep)\b[^,;:]{3,90}), |(?:At|By|Before) (?:night|day|dusk|dawn|noon|sunrise|sunset|midday|daybreak|evening|lamplight|moonlight|torchlight) |In (?:the )?(?:\w+ )?(?:morning|evening|night|daylight|moonlight|lamplight|light) )(?=(?:an?|the|one|two|three|four|five|six|seven|many|some|several|his|her|[A-Z]\w+)\b)(.*)$",a,re.S)
     if m:
@@ -247,12 +247,14 @@ def full(a):
     many=lambda n:plural(re.sub(r"([\w-]+) and (?=([\w-]+) )",lambda m:'' if adj(m[1]) and adj(m[2]) else m[0],n)) or bool(re.match(r"(?:Seas|Strips|Terraces)\b|[A-Z][\w ]+, [A-Z]\w+ and [A-Z]\w+,|An? [^,]*, an? [^,]* and an? [^,]*,",q)) or bool(re.match(r"(?!Moses|Jesus|James|\w+(?:us|as|is|ss)\b)[A-Z]\w+s$|Deer$|.* and (?:beside|behind) (?:him|her) ",n))
     B=lambda n:('are' if many(n) else 'is'); S=lambda v,n:v if many(n) else v+'s'
     prep=r"(?:on|at|under|among|beside|before|between|behind|beyond|near|high (?:above|over|on|up|in)|far (?:off|away|out|below|above)|inside|above|over|along|across|beneath|amid|side by side|out of doors|outdoors|face to face|half (?:in|hidden|asleep|turned|buried|open)|against|around|deep in|alone|outside)"
-    adv=r"(?:"+P2+r"|with|his|her|their|its|a|an|the|to|up|down|out|back|away|and|together|\w+ly|straight|hard|aside|round|as|two|one|for|both|toward|like|someone|something|about|alone|still)"
-    part=r"(?:\w+ing(?= "+adv+r"\b|[,.])|(?:\w{3,}ed|sunk|bent|torn|held|spread|worn|hung|laid|bound|lit|bowed|frozen|fallen|drawn|carved|hidden|broken)(?= (?:"+P2+r"|together|with|by|to|tight|and|as|open|down|low|wide|round|half)\b))"
+    adv=r"(?:"+P2+r"|with|his|her|their|its|a|an|the|to|up|down|out|back|away|and|together|\w+ly|straight|hard|aside|round|as|two|one|for|both|toward|like|someone|something|about|alone|still|side|close|quite|at)"
+    part=r"(?:\w+ing(?= "+adv+r"\b|[,.])|(?:\w{3,}ed|sunk|bent|torn|held|spread|worn|hung|laid|bound|lit|bowed|frozen|fallen|drawn|carved|hidden|broken)(?= (?:"+P2+r"|together|with|by|to|tight|and|as|open|down|low|wide|round|half|out|up|side|high)\b)|(?<=, )\w+ing(?= \w))"
     m=re.match(r"^((?:On|In|At|To|High|Far|Below|Above|Behind|Before|Beside)\b(?: the (?:far )?(?:left|right|middle|centre|distance|background)| front| it| him| them)(?: (?:of|on|in) [^,;]{3,40}?)?,?) (?=(an?|the|one|two|three|four|five|six|many|some|[A-Z]\w+)\b)(.*)$",q)
     if m:
         n=re.split(r",| and (?:on|beside|behind|before|round|over|above|in) | (?:with|in|on|of|at|beside) ",m[3])[0]; return m[1].rstrip(',')+' '+B(n[:1].upper()+n[1:])+' '+m[3]+rest
-    if PLACE.match(q) or re.search(r"\blight (?:runs|falls|rests|streams)\b",q) or re.match(r"(Very|First|Then|Now|Only|Again|Late|Early) ",q): return a
+    m=re.match(r"([^:;,]{5,80}): ([A-Z][^:;]*)$",q) # "the hall of Saul's house: David, speaking"
+    if m and re.match(r"(The|An?) [^:]*\b(hall|room|court|courtyard|street|camp|tent|house|gate|square|palace|cave)\b",m[1]) and not re.match(r"(An?|The|One) \w+ (?!man|woman)",m[2]): return 'In '+m[1][:1].lower()+m[1][1:]+', '+full(m[2])+rest
+    if PLACE.match(q) or re.search(r"\blight (?:runs|falls|rests|streams)\b",q) or re.match(r"(Very|First (?!light over|light on)|Then|Now|Only|Again|Late|Early) ",q): return a
     hold=lambda m:m[0].replace(' ','\x02').replace(',','\x01'); un=lambda x:x.replace('\x01',',').replace('\x02',' ')
     t=re.sub(r"\b([\w-]+), (?=([\w-]+) )",lambda m:m[1]+'\x01 ' if adj(m[1]) and adj(m[2]) else m[0],q)
     t=re.sub(r"^((?:An?|The|One|Two|Three|Many) \w+), (?=(?!an?\b|the\b|his\b|her\b|its\b|their\b|one\b|two\b|both\b|in\b|on\b|at\b|with\b|now\b|very\b|half\b|still\b|all\b|each\b|\w+ing\b)\w+ \w+)",'\\1\x01 ',t)
@@ -267,8 +269,9 @@ def full(a):
     if re.match(r",? "+prep+r"\b",x) and not re.match(r", (?:above|below|behind|beside|over|under|before|high|far|round|inside|outside) (?:the|a|an|one)\b",x) and not re.match(r",? \w+ (?:it|him|her|them)\b",x):
         c=x.lstrip(', ').split()[0]; v=B(n) if c in('side','half','out','outdoors','face','alone','deep') or re.match(r"on (?:his|her|their) ",x.lstrip(', ')) else S('fall',n) if core.lower().endswith('rain') else S('lie',n) if LIE.search(core) else S('stand',n) if STAND.search(core) else B(n)
         return put(h.end(),v)
-    for m in re.finditer(r"(?:(?<=, )|(?<=\w ))"+part,t[h.end():]):
-        i=h.end()+m.start(); w=m[0].lower(); pre=t[:i].rstrip(); last=re.split(r"[ ,]+",pre)[-1].lower() if pre else ''; seg=re.split(r"[,;:] ",pre+(' ' if pre.endswith(',') else ''))[-1]
+    for m in re.compile(r"(?:(?<=, )|(?<=\w ))"+part).finditer(t,h.end()):
+        i=m.start(); w=m[0].lower(); pre=t[:i].rstrip(); last=re.split(r"[ ,]+",pre.rstrip(' ,'))[-1].lower() if pre else ''; seg=re.split(r"[,;:] ",pre+(' ' if pre.endswith(',') else ''))[-1]
+        if w.endswith('ing') and not re.match(r' '+adv+r"\b|[,.]",t[m.end():]) and (adj(last.strip(',')) or last.strip(',').endswith('ed') or not re.search(r"\b(man|woman|men|women|boy|girl|hands?|family|people|children|priests?|servants?|soldiers?|king|queen|crowd)\b|^[A-Z]\w+$",core)): continue
         if w in NOTING or re.search(r"[;:]",pre): continue
         if not pre.endswith(','):
             if re.match(r"(sitting|resting|standing|laying|lying|leaning|drinking|eating|clinging)$",w) and not re.match(r"\S+ \w+ (it|him|her|them)\b",t[i:]) and re.search(r"^[^,]* with ",pre+' '): return put(i,B(n))
@@ -281,20 +284,26 @@ def full(a):
     if m and re.match(r" with (?:its|their) ",x) and (LIE.search(core) or STAND.search(core)): return put(h.end(),S('lie',n) if LIE.search(core) else S('stand',n))
     if m and m[1]=='with' and not re.search(r"\b(old|young|about)\b",n): return un(t[:h.end()]+' '+('have' if many(n) else 'has')+t[h.end()+5:])+rest
     if m and m[1]=='in': return put(h.end(),B(n) if re.match(r" in (?:[\w-]+,? ){0,6}"+CLOTH+r"\b",x) else S('lie',n) if LIE.search(core) else S('stand',n) if STAND.search(core) else B(n))
-    m=re.match(r", (?:very |quite |now |still |almost |half )?(\w+)(?=[,.]| and | with | in )",x)
+    m=re.match(r", (?:very |quite |now |still |almost |half )?(\w+)(?=[,.]| and | with | in | at | on | far | under | like )",x)
     if m and (m[1].lower() in ADJ or m[1] in('full','ready','moved','stricken','ashamed','alone','silent','empty','awake','asleep')) : return put(h.end(),B(n))
+    if re.match(r", like ",x): return put(h.end(),B(n))
+    if '\x02' in h[1] and re.match(r"[,:;]",x): # "a mountain valley at evening: a spring"
+        i=h[1].index('\x02'); c=h[1][:i]; return un(c+' '+(S('lie',c) if LIE.search(c) else S('stand',c) if STAND.search(c) else B(c))+t[i:])+rest
+    m=re.match(r"([^;:]{3,130}), who (\w+)\b(.*)$",q,re.S)
+    if m and m[2] in VERB and not re.search(r"\b(who|as|that|which|while)\b",m[1]): return m[1]+(', ' if ',' in m[1] else ' ')+m[2]+m[3]+rest
     return a
 def mend(a):
     """a face doesn't speak, and hands don't "come from sleeves": the person or the hands do the thing"""
     a=comma(re.sub(r'\b(Israelite|Egyptian|Philistine|Assyrian|Babylonian|Midianite|Roman|Moabite|Ammonite)s (?=(men|women|captives|soldiers|people|children|slaves|warriors|elders|families|leaders|prisoners|workmen|fathers|mothers)\b)',r'\1 ',a)); a=re.sub(r'\bin inside\b','inside',a); a=re.sub(r'(?<!\.)\.\.(?!\.)','.',a)
-    a=re.sub(r"\b(soft|long|far|very|small|deep), \1\b",r'\1',a)
+    a=re.sub(r'\b(?:from )?the (?:chest|waist) up (?:of )?','',a); a=re.sub(r"\b(soft|long|far|very|small|deep), \1\b",r'\1',a)
     m=re.search(r": ([^:;,.]{3,30})\.$",a) # "...toward a city close ahead: a walled city."
     if m and (len(m[1].split())<2 or m[1].split()[-1].lower() in a[:m.start()].lower() or re.search(r"'s? (men|camp)$",m[1])): a=a[:m.start()]+'.'
     a=re.sub(r"^The (?:face|head) of (?=[^,;.]{2,50}'s (?:weary |lifted )?(?:eyes|face|head) )",'',a)
     a=re.sub(r"^([^,;.]{2,50} (?:hands|hand)) (?:is|are) coming from ((?:(?!, \w+ing )[^;.])*), (\w+ing)\b",lambda m:f"{m[1]}, in {m[2]}, {'are' if m[1].endswith('s') else 'is'} {m[3]}",a)
+    a=re.sub(r"^([^,;.]{2,50} hands?) (?:is|are) coming from ([^,;]*?) (hold|holds|draw|draws|lie|lies|let|lets|knot|knots|tie|ties|lay|lays|press|presses|pull|pulls|open|opens|take|takes|cut|cuts|pour|pours|break|breaks|rest|rests|lift|lifts|set|sets|work|fold|folds|give|gives)\b",r'\1, in \2, \3',a)
     m=re.match(r"^([^,;.]{2,60}?)['’]s (?:\w+ )?(?:head|eyes|face|lips|brow|cheeks) (?:is|are) ",a); n=m and re.compile(r", (?=(?!shining|burning|running|kneeling|trembling|according|during|evening|morning)[a-z]+ing\b)").search(a,m.end())
     if n and not re.search(r"\b(his|her)\b|;",a[m.end():n.start()]): a=a[:n.start()]+('; she is ' if SHE.search(m[1]) else '; he is ')+a[n.end():]
-    a=full(a)
+    x=full(a.replace(' aangry ',' an angry ')); a=x if len(x)<=MAX else a
     return cap(re.sub(r"\b(\w+(?:ite|ine|door|soldier|servant|priest)s)'s\b",r"\1'",a))
 def describe(p,C,B,text=''):
     """p the text a picture was painted from, C people, B blocks, text the words of Scripture spoken in the episode"""
@@ -303,6 +312,7 @@ def describe(p,C,B,text=''):
         k=m[1]; full.update({short(B[k]):B[k]} if k in B else {})
         if k in C: return '⟦'+name(C[k]['name'])+'⟧'
         return '⟦'+short(B.get(k,''))+'⟧'
+    who=['⟦'+name(C[k]['name'])+'⟧' for k in re.findall(r'\{([A-Z0-9_]+)\}',p) if k in C]; extra=[]; done=False
     people=[name(C[k]['name']) for k in re.findall(r'\{([A-Z0-9_]+)\}',p) if k in C]; people=people[0] if len(set(people))==1 else ''
     p=re.sub(r'\s+',' ',re.sub(r'\{([A-Z0-9_]+)\}',tok,p)); norm=lambda s:re.sub(r'[^a-z ]','',s.lower()); text=norm(text); out=[]; said=lambda b:norm(b).strip() in text or len(norm(b).split())>5 and any(' '.join(norm(b).split()[i:i+5]) in text for i in range(len(norm(b).split())-4)); place=''; lone=[]; late=''; head=''
     def of(q): return re.sub(r"^"+VIEW+r"(?:(?! of )[^:;.⟦]){0,70}?,? of (?=\S)",'',q,flags=re.I)
@@ -350,8 +360,17 @@ def describe(p,C,B,text=''):
         if not out and re.match(r'(he|she|it|its|they|his|her|their|him|both|behind (him|her|them|it)|beside (him|her|them))\b',q.replace('⟦',''),re.I) and not q.startswith('⟦'): late=late or q; continue
         q=whole(q)
         if not verbs(q) and len(q)<90 and not head and not out and not re.search(r"\b(is|are|has|have) ",q): head=q; continue
+        if done: extra.append(q); continue
         out.append(q)
-        if len(''.join(out))>95: break
+        done=len(''.join(out))>95; place0=place if done else ''
+    if done: place=place0
+    if out and who and not any(w in x for w in who for x in out[:2]) and not any(re.search(re.escape(w[1:-1]),x) for w in who for x in out[:2]): # the place came first: the person belongs in the text
+        x=next((x for x in extra+out[2:] if any(w in x for w in who) and finite(clean(x)) and not re.match(r'(he|she|it|they|his|her|their|its|behind (him|her|them)|both|each)\b',x.replace('⟦',''),re.I)),'')
+        a,b=clean(out[0]),clean(x)
+        if x and finite(a):
+            if len(a)+len(b)>205: a=fit(a,204-len(b)) if len(b)<150 else ''
+            if len(a)>40 and finite(a): out=[a,x]; place=place if len(a)+len(b)<150 else ''
+        elif x and not re.search(r"\b(it|its|these|them|him|the (?:bed|tent|ark|gate|altar|tree))\b",b[:45]): out=[x]
     if head and out and verbs(out[0]):
         h=head.replace('⟦','').replace('⟧','').strip(' .'); place=place or when(h) or (h if PLACE.match(h) else '')
     elif head: out.insert(0,head)
@@ -370,5 +389,5 @@ def describe(p,C,B,text=''):
             a=a.rstrip('.')+', '+pl[:1].lower()+pl[1:]+'.' if len(a)<125 and not re.search(r'[;:]',a) else pl+', '+(a if proper else a[:1].lower()+a[1:])
     if len(out)>1 and a:
         b=clean(out[1])
-        if len(a)+len(b)+1<=195 and len(b.split())>3: a+=' '+b
+        if len(a)+len(b)+1<=(215 if extra else 195) and len(b.split())>3: a+=' '+b
     return mend(a)
