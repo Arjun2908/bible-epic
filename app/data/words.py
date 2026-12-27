@@ -1,7 +1,7 @@
 """Everything that is text or numbers: verses with their times, what each painting shows, who is in it, the unpainted passages, and the text for `find`.
 Read from episodes/, compile/, story-spine.json and the packed Bible text in pipeline/. Nothing is downloaded. Seconds of work, so every job does it for all parts."""
 import json,re,os,collections
-import epic
+import epic,describe
 from epic import R,P,tiles,table
 import bsb,assemble
 BK=dict(assemble.BOOKS); BK['SNG']='Song of Songs'; BK['PSA']='Psalm'
@@ -13,35 +13,11 @@ for i,(pid,_,ks) in enumerate(PE):
 JN=[i for i,x in enumerate(PE) if x[0]=='josephn'][0]
 def who(k,u): return JN if k=='JOSEPH' and u.startswith('s08') else K2.get(k)
 FN={'daniel':['DAN'],'jeremiah':['JEREM','JPO','JCO','PJ','PHJ'],'ezekiel':['EZEK'],'elijah':['ELIJAH'],'elisha':['ELISHA']}
-SKIP=re.compile(r'^(exactly|no |only |everything|medium|wide|very wide|close view\.?$|painted as|landscape|the other hand|both hands)',re.I)
-ADJ=set('bare stately round wide broad long short great high low tall small big plain simple strong thick thin old young dark light pale deep heavy narrow steep dense rough smooth white black brown grey red blue green golden dry wet rich poor open empty quiet calm soft clear bright whitewashed wise huge vast large curly curled slim lean sturdy square stone wooden dusty rocky stony bald bearded stout solemn gentle tawny full close'.split())
+X=table('phrases'); describe.NAMES.update(X['names']); describe.PHRASES.update(X['phrases'])
+SEEN={(x['unit'],x['tile']):x['text'] for x in table('descriptions')} # written by looking at the painting; they go before the rules
 def desc(s,e):
-    p=s['prompt']; C=e['characters']; B=e.get('blocks',{})
-    def tok(m):
-        k=m[1]
-        if k in C: return C[k]['name']
-        b=B.get(k,'')
-        if not b or SKIP.match(b) or re.match(r'(exactly|no|only|not|nobody|nothing|every|all|the (picture|light|background))\b',b,re.I): return ''
-        h=re.split(r'[;.:(]',b)[0].strip()
-        if len(h.split())<=16: return h
-        c=h.split(', '); o=c[0]; i=1
-        while i<len(c) and (o.split()[-1].lower() in ADJ or len(o.split())<2): o+=', '+c[i]; i+=1
-        o=re.sub(r' with (a|an|the)?\s*[\w-]*$','',o)
-        return o if len(o.split())<=20 else ''
-    p=re.sub(r'\},\s+(?!(?:as|his|is|its|less|perhaps|always|besides)\b)([a-z]+(?:s|es)\b)',r'} \1',p)
-    p=re.sub(r'\{([A-Z0-9_]+)\}',tok,p)
-    m=re.match(r'^(.{8,240}?):\s+(.*)$',p,re.S)
-    if m and s.get('verses') and not re.match(r'(close|wide|medium|very|seen|night|morning|evening|painted|on|at|in|under|inside)\b',m[1],re.I): p=m[2]
-    p=re.sub(r'^\s*(Painted as [^:]*:)\s*','',p); out=''
-    for q in re.split(r'(?<=[.!?])\s+',p):
-        q=q.strip(' ,;:')
-        if len(q.split())<4 or SKIP.match(q) or q.rstrip('.').split()[-1].lower() in ADJ-{'white','old','bright','calm','clear','open','empty','full','bare','close','wide','low','high'}: continue
-        out=(out+' '+q).strip()
-        if len(out)>110: break
-    out=re.sub(r'\s+',' ',out).replace(' ,',',').replace(' .','.').replace(',.','.').replace(',,',',').replace(': .','.')
-    if len(out)>230: out=out[:226].rsplit(' ',1)[0]+'…'
-    out=re.sub(r',? from (the|his|her) (character )?sheets?','',out); out=re.sub(r'\s*\([^)]*\.py\)','',out); out=re.sub(r',? (with|and)?\s*(no|without( a| any)?) halo\w*','',out)
-    return out[:1].upper()+out[1:] if out else ''
+    if 'spoken' not in e: e['spoken']=' '.join(x['text'] for b in e['beats'] for x in b['segs'])
+    return describe.describe(s['prompt'],e['characters'],e.get('blocks',{}),e['spoken'])
 def enc(a): a=sorted(set(a)); return [a[0]]+[y-x for x,y in zip(a,a[1:])] if a else []
 def make():
     """parts: what index.json says of each part and episode. days: per part, per painted episode, the words, shots and paintings. blank: the words of the unpainted passages."""
@@ -67,7 +43,7 @@ def make():
                         if s2: q=set(re.findall(r'\{([A-Z0-9_]+)\}',s2['prompt']))|set(s2.get('refs',[])); w=sorted({who(x,su) for x in q}-{None}); d=desc(s2,e2)
                     elif r.get('file'):
                         f=(r['file'].split('/')[-1]+' '+r.get('note','')).upper(); w=sorted({i for i,x in enumerate(PE) if x[0] in FN and any(z in f for z in FN[x[0]])}); d='A portrait of '+' and '.join(PE[i][1] for i in w)+', set before another painting.' if w else ''
-                tl[k]=[d,'TID'.find(tg) if tg in 'TID' else 1,w]; tags[tl[k][1]]+=1
+                d=SEEN.get((u,k)) or d; tl[k]=[d,'TID'.find(tg) if tg in 'TID' else 1,w]; tags[tl[k][1]]+=1
                 for x in w: thr[x].append(gt+k)
             sh=[[round(x['t0'],2),round(x['t1'],2),fi[x['art']]] for x in e['shots'] if x['art']!='END']; bs=[]
             for b,x in zip(e['beats'],t['beats']):
