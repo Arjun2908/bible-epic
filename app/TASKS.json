@@ -172,7 +172,7 @@
     "A place lists the people seen there",
     "An echo can be watched as film"
    ],
-   "state": "review"
+   "state": "done"
   },
   {
    "id": "canvas-speed",
@@ -322,10 +322,10 @@
    "id": "films-words",
    "agent": "lead",
    "wave": 3,
-   "title": "Record again the 14 passages where the films leave words out",
+   "title": "Record again the 21 passages where the films leave words out or say them wrongly",
    "needs": [],
    "done_when": [
-    "The voice says every printed word in those 14 passages",
+    "The voice says the printed words in those 21 passages (14 with words missing, 7 with a wrong word; see app/reviews/wave2.md)",
     "The affected films are made and uploaded again",
     "films.json and the voice follow"
    ],

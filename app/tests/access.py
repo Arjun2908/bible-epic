@@ -42,7 +42,7 @@ const W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;whil
 for(const v of document.querySelectorAll('svg')){const r=v.getBoundingClientRect();if(r.width&&v.checkVisibility({visibilityProperty:true})&&seen(v.parentElement,r))out.push(['icon',v.closest('button')?.getAttribute('aria-label')||v.closest('button')?.textContent||'',getComputedStyle(v).color,0,0,r.left,r.top,r.right,r.bottom])}return out}"""
 def lum(c): c=np.asarray(c,float)/255; c=np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4); return c@np.array([.2126,.7152,.0722])
 def contrast(g,where,worst):
-    M=g.evaluate(MARKS); st=g.add_style_tag(content="*,*::placeholder{color:transparent!important;transition:none!important;caret-color:transparent!important}#toast{opacity:0}"); time.sleep(.15); im=Image.open(io.BytesIO(g.screenshot(type='png'))).convert('RGB'); st.evaluate('e=>e.remove()'); k=im.width/g.viewport_size['width']; A=np.asarray(im)
+    g.evaluate("$('toast').hidden=true"); M=g.evaluate(MARKS); st=g.add_style_tag(content="*,*::placeholder{color:transparent!important;transition:none!important;caret-color:transparent!important}#toast{opacity:0}"); time.sleep(.15); im=Image.open(io.BytesIO(g.screenshot(type='png'))).convert('RGB'); st.evaluate('e=>e.remove()'); k=im.width/g.viewport_size['width']; A=np.asarray(im)
     for kind,t,c,fs,w,x0,y0,x1,y1 in M:
         P=A[max(0,int(y0*k)):int(y1*k)+1,max(0,int(x0*k)):int(x1*k)+1].reshape(-1,3)
         if not len(P): continue

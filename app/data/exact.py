@@ -13,7 +13,10 @@ def cut(t,ws,i): # where word i begins, with the marks that open before it
     k=ws[i][0]
     while k>0 and t[k-1] in '“‘([': k-=1
     return k
+# seven passages where the damaged first copy, and so the voice, says something the BSB never said: the screen shows the printed words
+MEND={('1SA',10,11),('1SA',14,21),('1SA',25,26),('2SA',24,22),('2KI',8,1),('ACT',11,18),('REV',1,19)}
 def segs(b,c,v,spoken,older=None):
+    if any((b,c,x) in MEND for x in range(v[0],v[1]+1)): older=None
     S=[[w for *_,w in words(s)] for s in spoken]; flat=[w for s in S for w in s]
     for name,t in (('printed',verses(b,c,*v)),('older',older or '')):
         ws=words(t); W=[w for *_,w in ws]; n=len(flat)
@@ -22,7 +25,7 @@ def segs(b,c,v,spoken,older=None):
                 stats[name]+=1; out=[]; k=a
                 for s in S: out.append(t[cut(t,ws,k):cut(t,ws,k+len(s))].strip()); k+=len(s)
                 return out
-    # words left out by the voice: show the whole verse; what is not spoken stays with the words before it
+    # the voice leaves words out or says them wrongly: show the whole verse; what is not spoken stays with the words before it
     t=verses(b,c,*v); ws=words(t); W=[w for *_,w in ws]; stats['restored']+=1; at=[None]*len(flat)
     for op,i,j,k,l in difflib.SequenceMatcher(None,flat,W,autojunk=False).get_opcodes():
         if op=='equal': at[i:j]=range(k,l)
