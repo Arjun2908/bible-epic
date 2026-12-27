@@ -80,7 +80,7 @@ Reviewed 27 December 2026 at commit 1572dcf2, on the full data, at 390x844, 360x
 | access.py | keyboard part failed once on timing, then passed; touch part passes; all seven screen parts fail on 4 |
 
 ## Not tested
-- **Frames under 33 ms at 4x slowdown.** With no graphics chip and other work running, the middle frame took 83 to 217 ms, much the same as before. Our own script stayed under 8 ms in most frames, with peaks up to 37. This needs a real phone.
+- **Frames under 33 ms at 4x slowdown.** With no graphics chip and other work running, the middle frame took 83 to 267 ms, much the same as before. Our own script took 1 to 11 ms in the middle frame, with peaks up to 37. This needs a real phone.
 - A real iPhone, Safari, a real screen reader, a real device voice, real fingers.
 - The whole data build by hand (one part of 48), and the small edition on screen.
 - People other than the ten above.
