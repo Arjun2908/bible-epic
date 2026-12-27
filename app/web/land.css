@@ -57,7 +57,7 @@
 .lcard{position:relative;display:block;width:calc(100% + 40px);height:max(clamp(156px,24vh,250px),calc(150*var(--u)));margin:0 -20px 14px;background:var(--g2);overflow:hidden;text-align:left}
 .lcard canvas{position:absolute;inset:0;width:100%;height:100%}
 .lcard:focus-visible{outline-offset:-3px}
-.lct{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:26px 20px 8px;background:linear-gradient(#1a211d00,#1a211dd9 46%,#1a211df2)}
+.lct{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:26px 20px 8px;background:linear-gradient(#1a211d00,#1a211dd0 26px,#1a211df2 58px)}
 .lct .fc{width:48px;height:48px}
 .lct>span:last-child{min-width:0}
 .lct b{display:block;font:400 min(calc(21*var(--u)),9vw)/1.15 var(--sf);text-wrap:balance}
