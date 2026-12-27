@@ -1,0 +1,26 @@
+name: website check
+# Opens the public website in Chrome and in WebKit (the engine of Safari) at the size of a phone. Free. Runs by hand and after each time the website goes online.
+on:
+  workflow_dispatch:
+  workflow_run: {workflows: [website], types: [completed]}
+permissions:
+  contents: read
+jobs:
+  open:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    strategy:
+      fail-fast: false
+      matrix:
+        include: [{on: ubuntu-24.04, kind: chrome}, {on: macos-15, kind: webkit}]
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: app/tests}
+      - run: pip3 install -q --break-system-packages playwright==1.63.0
+      - if: matrix.kind == 'webkit'
+        run: python3 -m playwright install webkit
+      - run: python3 app/tests/live.py https://arjun2908.github.io/bible-epic/ ${{ matrix.kind }} out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "live-${{ matrix.kind }}", path: out, retention-days: 7}

@@ -1,0 +1,37 @@
+"""Opens the public website as a visitor would and checks that it works there. usage: live.py ADDRESS chrome|webkit [OUT_DIR]"""
+import sys,os,time
+from playwright.sync_api import sync_playwright
+URL,KIND=sys.argv[1:3]; OUT=sys.argv[3] if len(sys.argv)>3 else None; bad=[]
+if OUT: os.makedirs(OUT,exist_ok=True)
+def check(what,ok,note=''):
+    if not ok: bad.append(what)
+    print('ok ' if ok else 'BAD',what,note,flush=True)
+def step(what,f):
+    try: check(what,*f())
+    except Exception as e: check(what,False,str(e).split('\n')[0][:260])
+with sync_playwright() as p:
+    b=p.chromium.launch(channel='chrome',args=['--autoplay-policy=no-user-gesture-required','--mute-audio']) if KIND=='chrome' else p.webkit.launch()
+    c=b.new_context(viewport=dict(width=390,height=844),device_scale_factor=2,has_touch=True,is_mobile=True); g=c.new_page(); g.set_default_timeout(60000); err=[]; g.on('pageerror',lambda e:err.append(str(e)[:200])); got=[]; g.on('response',lambda r:got.append((r.status,r.url)) if r.status>=400 else None)
+    pic=lambda n:g.screenshot(path=f'{OUT}/{KIND}-{n}.jpg',type='jpeg',quality=80) if OUT else None
+    def opens():
+        t=time.time(); g.goto(URL); g.wait_for_function("mode==='intro'||mode==='canvas'"); d=time.time()-t; g.mouse.click(200,200); g.wait_for_function("homeOn"); time.sleep(3); pic('home'); return True,f'{d:.1f} s'
+    step('the page opens',opens)
+    step('files are read piece by piece',lambda:(g.evaluate("fetch('p/0.webp',{headers:{Range:'bytes=100-199'}}).then(async r=>r.status+' '+(await r.arrayBuffer()).byteLength)")=='206 100',))
+    def about(): g.click('#ha'); t=g.inner_text('#sb'); pic('about'); g.click('#sx'); return '© 2026 Arjun' in t,
+    step('About has the copyright notice',about)
+    def voice():
+        g.click('#hb'); g.wait_for_function("pos.t>4"); w=g.inner_text('#wv'); pic('walk'); g.click('#wg'); return len(w)>10,repr(w[:60])
+    step('the narration plays',voice)
+    def far(): # the last part, from another pack
+        g.evaluate("leave()"); g.evaluate("enter(U.find(u=>u.id==='s10e01a'),3)"); g.wait_for_function("$('wv').textContent.length>0"); time.sleep(2); pic('far'); return True,g.inner_text('#wr')
+    step('a painting far away opens',far)
+    for unit in ('s01e01b','s05e01c','s08e07b'):
+        def film():
+            g.evaluate("id=>{if(mode==='walk')leave();enter(U.find(u=>u.id===id),0,{t:60})}",unit); g.wait_for_function("$('wv').textContent.length>0&&Math.abs(pos.t-60)<1"); g.wait_for_selector('.mw:visible'); t=time.time(); g.click('.mw'); g.wait_for_function("(()=>{const m=movieState();return m&&m.shown&&!m.v.paused&&m.v.videoWidth>0})()"); d=time.time()-t; s=g.evaluate('movieState().second'); g.wait_for_function(f"movieState().second>{s+3}"); size=g.evaluate("movieState().v.videoWidth+' x '+movieState().v.videoHeight"); pic('film-'+unit); g.keyboard.press('Escape'); g.wait_for_function("!movieState()&&mode==='walk'"); return True,f'{size}, after {d:.1f} s'
+        step(f'the film plays ({unit})',film)
+    def land(): g.evaluate("leave()"); g.evaluate("setHome(false)"); g.click('#nav [data-m=land]'); g.wait_for_function("Land.labels.length>5"); time.sleep(2); pic('land'); return True,g.evaluate("Land.labels.slice(0,4).map(l=>l[0]).join(', ')")
+    step('the land opens',land)
+    def find(): g.click('#nav [data-m=find]'); g.fill('#q','David in Bethlehem'); g.wait_for_selector('#sb .way'); pic('find'); return True,g.inner_text('#sb .way').replace('\n',', ')
+    step('Find answers',find)
+    check('no error on the page',not err,str(err[:3])); check('nothing is missing',not got,str(got[:4])); b.close()
+print('all good' if not bad else f'{len(bad)} faults'); sys.exit(bool(bad))
