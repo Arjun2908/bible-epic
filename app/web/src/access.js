@@ -4,14 +4,14 @@
    the painting chosen with the arrow keys, and the way the focus moves in and out of every panel. */
 
 /* one voice at a time: nothing is announced while Scripture is being read. What was held back is said at the next pause, if it is still fresh. */
-let held = null;
+let unsaid = null;
 const stir = () => { dirty = true; if (typeof wake === 'function') wake(); }; // draw again, also when the drawing sleeps
 function announce(t) {
-  if (playing || telling) { held = [t, performance.now()]; return; }
-  const o = $('say'); o.textContent = ''; clearTimeout(announce.a); clearTimeout(announce.b); held = null;
+  if (playing || telling) { unsaid = [t, performance.now()]; return; }
+  const o = $('say'); o.textContent = ''; clearTimeout(announce.a); clearTimeout(announce.b); unsaid = null;
   announce.a = setTimeout(() => { o.textContent = t; }, 90); announce.b = setTimeout(() => { o.textContent = ''; }, 9000 + t.length * 90); // the same words twice are said twice, and old words do not lie about for a finger to find
 }
-on('playing', p => { if (!p && held) { const [t, at] = held; held = null; if (performance.now() - at < 20000) announce(t); } });
+on('playing', p => { if (!p && unsaid) { const [t, at] = unsaid; unsaid = null; if (performance.now() - at < 20000) announce(t); } });
 
 /* ---------- a painting in words ---------- */
 const GUESS = ['', 'This picture is inferred: the verse does not describe it.', 'This moment is imagined: the Bible does not describe it.'];
@@ -87,7 +87,7 @@ on('ready', () => { const w = document.querySelector('.mw'); if (w) $('wd').afte
 let chosen = null, ringOn = false;
 const isClose = () => chosen && rect(chosen.u, chosen.k).w * cam.z >= 30, NAME = 'Every painting of the Bible story on one canvas. ', HOW = matchMedia('(pointer:coarse)').matches ? 'Find lists every episode in words.' : 'The arrow keys move, plus and minus come closer or go back, Enter steps in. Find lists every episode in words.';
 const inside_ = (x, y) => U.find(u => x >= u.x && x <= u.x + u.w && y >= u.y && y <= u.y + u.h);
-function beside(dx, dy) {
+function nextTo(dx, dy) {
   const { u, k } = chosen, close = isClose(), r = close ? rect(u, k) : { x: u.x, y: u.y, w: u.w, h: u.h }, mx = r.x + r.w / 2, my_ = r.y + r.h / 2;
   for (const d of [.05, .4, 1.1, 5.4]) { const x = dx ? (dx > 0 ? r.x + r.w + d : r.x - d) : mx, y = dy ? (dy > 0 ? r.y + r.h + d : r.y - d) : my_, v = inside_(x, y); if (v) { if (!close) return { u: v, k: 0 }; const h = clamp(Math.floor((y - v.y) / v.h * ROWS), 0, ROWS - 1), a = rowStart(v, h), n = rowStart(v, h + 1) - a; return { u: v, k: a + clamp(Math.floor((x - v.x) / v.w * n), 0, n - 1) }; } }
   const v = U[u.i + (dx || dy)]; return v ? { u: v, k: dx + dy > 0 ? 0 : close ? v.N - 1 : 0 } : chosen; // at the end of a line, on to the next
@@ -101,7 +101,7 @@ function canvasKey(e) {
   const k = e.key, dx = k === 'ArrowRight' ? 1 : k === 'ArrowLeft' ? -1 : 0, dy = k === 'ArrowDown' ? 1 : k === 'ArrowUp' ? -1 : 0, zoom = k === '+' || k === '=' ? 1.8 : k === '-' ? 1 / 1.8 : 0; if (!dx && !dy && !zoom && k !== 'Enter') return false;
   if (fly) { Object.assign(cam, fly.to); fly = null; } setHome(false);
   if (!chosen || !ringOn) { const h = hit(cam.x, cam.y); if (!chosen) chosen = here && cam.z < whole_().z * 1.1 ? { u: U[here.i], k: here.k } : h || { u: U[0], k: 0 }; else if (isClose() && h && Math.abs((rect(chosen.u, chosen.k).x - cam.x) * cam.z) > W / 2) chosen = h; ringOn = true; if (dx || dy) { toView(); tellAt(); return true; } }
-  if (k === 'Enter') { const { u, k: n } = chosen; enter(u, n); } else if (zoom) { toView(cam.z * zoom); setTimeout(() => chosen && mode === 'canvas' && tellAt(), RM ? 0 : 440); } else { chosen = beside(dx, dy); toView(); tellAt(); }
+  if (k === 'Enter') { const { u, k: n } = chosen; enter(u, n); } else if (zoom) { toView(cam.z * zoom); setTimeout(() => chosen && mode === 'canvas' && tellAt(), RM ? 0 : 440); } else { chosen = nextTo(dx, dy); toView(); tellAt(); }
   return true;
 }
 on('over', S => { if (!ringOn || !chosen || mode !== 'canvas' || document.activeElement !== cv) return; const r = isClose() ? rect(chosen.u, chosen.k) : chosen.u, [x, y] = S(r.x, r.y), w = r.w * cam.z, h = r.h * cam.z; for (const [c, l, o] of [[G0, 7, 3], [INK, 3, 3]]) { cx.strokeStyle = c; cx.lineWidth = l; cx.strokeRect(x - o, y - o, w + 2 * o, h + 2 * o); } });

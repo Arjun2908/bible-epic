@@ -18,6 +18,8 @@ for x in have:
 seen={}
 for x in have:
     for n in re.findall(r'^(?:async )?(?:function|const|let) ([A-Za-z_$][\w$]*)',open(A+f'web/src/{x}.js').read(),re.M): ok(n not in seen,f'{n} is declared in both {seen.get(n)}.js and {x}.js'); seen[n]=x
+# all files as one: finds a name declared twice even when several share a line
+one='\n'.join(open(A+f'web/src/{x}.js').read() for x in src); r=subprocess.run(['node','--check','-'],input=one,capture_output=True,text=True); ok(r.returncode==0,'the files together: '+' '.join(r.stderr.split('\n')[3:6])[:300])
 T=json.load(open(A+'TASKS.json')); I={t['id'] for t in T['tasks']}; own={}
 for t in T['tasks']:
     ok(set(t['needs'])<=I,f"task {t['id']}: unknown need"); ok(t['state'] in ('open','doing','review','done','waits for Arjun'),f"task {t['id']}: state"); ok(os.path.exists(A+f"agents/{t['agent']}.md"),f"task {t['id']}: no brief for {t['agent']}")
