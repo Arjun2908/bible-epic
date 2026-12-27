@@ -292,7 +292,7 @@ def full(a):
     m=re.match(r"([^;:]{3,130}), who (\w+)\b(.*)$",q,re.S)
     if m and m[2] in VERB and not re.search(r"\b(who|as|that|which|while)\b",m[1]): return m[1]+(', ' if ',' in m[1] else ' ')+m[2]+m[3]+rest
     return a
-def mend(a):
+def mend0(a):
     """a face doesn't speak, and hands don't "come from sleeves": the person or the hands do the thing"""
     a=comma(re.sub(r'\b(Israelite|Egyptian|Philistine|Assyrian|Babylonian|Midianite|Roman|Moabite|Ammonite)s (?=(men|women|captives|soldiers|people|children|slaves|warriors|elders|families|leaders|prisoners|workmen|fathers|mothers)\b)',r'\1 ',a)); a=re.sub(r'\b(?:in the middle of|in) inside\b','inside',a); a=re.sub(r'^In inside\b','Inside',a); a=re.sub(r'(?<!\.)\.\.(?!\.)','.',a)
     a=re.sub(r'\b(?:from )?the (?:chest|waist) up (?:of )?','',a); a=re.sub(r"\b(soft|long|far|very|small|deep), \1\b",r'\1',a)
@@ -319,6 +319,12 @@ def mend(a):
     a=re.sub(r"^([A-Z][^,;.]{2,60}?|[A-Z][^;.]{2,60},)(?:['’]s? (?:face|head))? is lifted\b( and (?=(?:quite |very )?(?!lit\b)[a-z]+\b[,;.]))?",lambda m:m[1]+' lifts '+('her' if SHE.search(m[1]) else 'his')+' face'+(', ' if m[2] else ''),a)
     a=re.sub(r"\b([a-z]{4,}), (?:a|an|the|two|three|four) ((?:[\w-]+,? ){0,4})\1\b(,?)",lambda m:m[1]+m[3] if all(w.strip(',').lower() in ADJ or w[0].isupper() or '-' in w for w in m[2].split()) else m[0],a) # "a camel, a tall tan camel,"
     return cap(re.sub(r"\b(\w*(?:ite|ine|door|soldier|servant|priest)s)'s\b",r"\1'",a))
+def mend(a):
+    """commas between a person and the verb: "King Saul, beats his breast", "Isaiah, on the left points" """
+    a=mend0(a); go=lambda w:w in VERB and w.endswith('s') or w in('stand','kneel','look','sit','lie','walk','is','are','has','have')
+    a=re.sub(r"^([A-Z][^,;:.]*?) (?:is|are) ((?:\w+ and )?\w+), (\w+)\b",lambda m:f'{m[1]}, {m[2]}, {m[3]}' if go(m[3]) and m[3] not in('is','are') and not finite(m[1]+'.') else m[0],a)
+    a=re.sub(r"(^|[.;:] |\bwhile )([A-Za-z][^,;:.]{2,90}), ((?:\w+ly )?)(\w+) (?!of\b)",lambda m:f'{m[1]}{m[2]} {m[3]}{m[4]} ' if go(m[4]) and m[4]!='streams' and not finite(m[2]+'.') and not PLACE.match(m[2][:1].upper()+m[2][1:]) and not re.match(r"(?:At|In|On|By|Under|Before|Behind|From|Inside|Beside|Near|Out|Over|Between|Above|While|As|Through|When|Along|Round|Beyond|Below|Across|Far|Late|Down|Against|With|To|Beneath|Deep|High|Low|Then|And|Here)\b",m[2],re.I) else m[0],a)
+    return re.sub(r"^([^,]{2,60}, (?:on the (?:left|right)|in front)) (\w+)\b",lambda m:f'{m[1]}, {m[2]}' if go(m[2]) and not re.search(r"^(?:At|In|On)\b[^,]*$",m[1].split(',')[0]) else m[0],a)
 def describe(p,C,B,text=''):
     """p the text a picture was painted from, C people, B blocks, text the words of Scripture spoken in the episode"""
     full={}
