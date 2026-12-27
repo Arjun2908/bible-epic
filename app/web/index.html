@@ -12,47 +12,53 @@
 <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="land.css"><link rel="stylesheet" href="movie.css">
 </head>
 <body>
-<canvas id="c" tabindex="0" aria-label="Every painting of the Bible story on one canvas. Drag to move, pinch or scroll to zoom, tap a painting to step in. The Find panel lists every book as text."></canvas>
+<main>
+<canvas id="c" tabindex="0" role="img" aria-label="Every painting of the Bible story on one canvas."></canvas>
 
 <div id="sc" hidden aria-hidden="true"><canvas id="sp"></canvas><video id="sv" muted playsinline preload="auto"></video><div id="sg"></div></div>
 <audio id="sa" preload="auto"></audio>
 
-<div id="load"><div><p id="lt">Unrolling the canvas</p><div class="bar"><i id="lb"></i></div></div></div>
+<div id="load"><div><p id="lt" role="status">Unrolling the canvas</p><div class="bar"><i id="lb"></i></div></div></div>
 
 <div id="first" hidden><p>And God said, “Let there be light,” and there was light.</p><small>Genesis 1:3</small></div>
 
 <header id="top" hidden>
   <button id="bk" class="t"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg><span id="bkt">Whole Bible</span></button>
-  <p id="wh"></p>
+  <h1 id="wh" tabindex="-1"></h1>
 </header>
 
-<section id="home" hidden>
-  <h1>The whole Bible, as one painting.</h1>
+<section id="home" hidden aria-labelledby="hh">
+  <h1 id="hh">The whole Bible, as one painting.</h1>
   <p id="hs"></p>
+  <p class="vh">Every painting has its description in words. Begin, then use the button Next painting. To choose a book or an episode from a list, open Find.</p>
   <div class="row"><button id="hb" class="p">Begin at the beginning</button><button id="hc" class="q" hidden></button><button id="hi" class="q">Step inside a scene</button></div>
 </section>
 
 <section id="walk" hidden aria-label="Reading">
-  <div id="wt"><p id="wr"></p><div id="wv" tabindex="0"></div></div>
+  <div id="wt"><h2 id="wr"></h2><div id="wv"><div id="ws"></div><div id="ww" aria-hidden="true"></div></div></div>
   <div id="wl" hidden></div>
-  <div id="wm" hidden></div>
-  <div class="ctl">
+  <p id="wd"></p>
+  <button id="wz" class="t" aria-label="Text size and descriptions" aria-expanded="false" aria-controls="wa"><span aria-hidden="true">A</span><b aria-hidden="true">A</b></button>
+  <div id="wa" hidden role="group" aria-label="Text size and descriptions"></div>
+  <div id="wm" hidden role="group" aria-label="Stop after"></div>
+  <div class="ctl" role="group" aria-label="Controls">
     <button id="wp" class="i" aria-label="Previous painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button id="wg" class="go" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="wgp" d="M8 5l11 7-11 7z"/></svg></button>
     <button id="wn" class="i" aria-label="Next painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     <span class="sp"></span>
     <button id="wx" class="t">Lift the paint</button>
-    <button id="wc" class="t">Set a time</button>
+    <button id="wc" class="t" aria-expanded="false" aria-controls="wm">Set a time</button>
   </div>
   <button id="wi" class="in" hidden></button>
 </section>
+</main>
 
-<section id="sheet" hidden role="dialog" aria-labelledby="sh"><div class="hd"><h2 id="sh"></h2><button id="sx" class="t">Close</button></div><div id="sb"></div></section>
+<section id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sh"><div class="hd"><h2 id="sh" tabindex="-1"></h2><button id="sx" class="t">Close</button></div><div id="sb"></div></section>
 
-<section id="pair" hidden role="dialog" aria-label="Old and New Testament side by side">
-  <button class="hf" id="pa"><canvas></canvas><span class="tx"><b></b><q></q></span></button>
-  <button class="hf" id="pb"><canvas></canvas><span class="tx"><b></b><q></q></span></button>
-  <div class="mid"><button id="pp" class="i" aria-label="Previous pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="pt"></h2><button id="pn" class="i" aria-label="Next pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<section id="pair" hidden role="dialog" aria-modal="true" aria-labelledby="pt">
+  <div class="mid"><button id="pp" class="i" aria-label="Previous pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="pt" tabindex="-1"></h2><button id="pn" class="i" aria-label="Next pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  <button class="hf" id="pa"><canvas aria-hidden="true"></canvas><span class="tx"><b></b><q></q></span></button>
+  <button class="hf" id="pb"><canvas aria-hidden="true"></canvas><span class="tx"><b></b><q></q></span></button>
   <button id="px" class="t">Close</button>
 </section>
 
@@ -62,7 +68,7 @@
   <button data-m="canvas" aria-current="page">Canvas</button><button data-m="land">Land</button><button data-m="people">People</button><button data-m="echoes">Echoes</button><button data-m="find">Find</button><button data-m="together">Together</button>
 </nav>
 <p id="say" class="vh" aria-live="polite"></p>
-<p id="toast" hidden></p>
+<p id="toast" hidden aria-hidden="true"></p>
 <script src="src/core.js"></script>
 <script src="src/files.js"></script>
 <script src="src/pictures.js"></script>
@@ -82,6 +88,7 @@
 <script src="src/land.js"></script>
 <script src="src/movie.js"></script>
 <script src="src/input.js"></script>
+<script src="src/access.js"></script>
 <script src="src/main.js"></script>
 </body>
 </html>
