@@ -11,7 +11,7 @@ struct Root: View {
 
     var body: some View {
         ZStack {
-            PageView(page: app.page).accessibilityHidden(app.cinema != nil) // VoiceOver must not reach the page behind a film
+            PageView(page: app.page)
             if let c = app.cinema { FilmScreen(cinema: c, seat: app.seat) { await app.closed(c, $0) } }
         }
         .ignoresSafeArea().background(.black).preferredColorScheme(.dark)
@@ -24,7 +24,7 @@ struct Root: View {
 @MainActor final class Emmaus: ObservableObject {
     static let shared = Emmaus()
     let page = Page(), voice = Voice(), downloads = Downloads()
-    @Published var cinema: Cinema?
+    @Published var cinema: Cinema? { didSet { page.view.accessibilityElementsHidden = cinema != nil } } // VoiceOver must not reach the page behind a film
     @Published var shelf = false
     private(set) var seat = CGRect.zero
     private let touch = UIImpactFeedbackGenerator(style: .light)

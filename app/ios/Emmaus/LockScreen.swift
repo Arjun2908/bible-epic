@@ -54,6 +54,12 @@ import UIKit
         c.playbackState = playing ? .playing : .paused // a phone works this out from the sound; a simulator does not, and then shows nothing
     }
 
+    /// The sound ended without being asked to, as when the next episode cannot be fetched. Play tries again.
+    func stopped(_ o: any Sounding) {
+        guard owner === o else { return }; let c = MPNowPlayingInfoCenter.default()
+        c.nowPlayingInfo?[MPNowPlayingInfoPropertyPlaybackRate] = 0.0; c.playbackState = .paused
+    }
+
     /// Fetches the painting; `true` when it is a new one, so that the caller shows itself again.
     func paint(_ u: Story.Unit, _ k: Int) async -> Bool {
         let key = "\(u.i).\(k)"; guard picture?.key != key, let i = await Painting.image(u, k) else { return false }

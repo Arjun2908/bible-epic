@@ -89,7 +89,7 @@ struct FilmScreen: View {
     }
 
     private func key(_ icon: String, _ name: String, _ f: @escaping () -> Void) -> some View {
-        Button { f(); wake() } label: { Image(systemName: icon).font(.system(size: 30)).frame(width: 64, height: 64).contentShape(Rectangle()) }.accessibilityLabel(name)
+        Button { f(); wake() } label: { Image(systemName: icon).font(.system(size: 30)).frame(width: 64, height: 64).contentShape(Rectangle()) }.accessibilityLabel(name).accessibilityIdentifier("film " + name)
     }
 
     private var bar: some View {

@@ -32,7 +32,7 @@ import UIKit
 
     func speak(_ i: Int, at t: Double) {
         work?.cancel(); node.stop(); queue = []; self.i = i; unit = nil; episode = nil; held = t; ended = nil; state = .wait
-        work = Task { do { try await run(i, t) } catch { if !Task.isCancelled { Log.note("voice: stopped, \(error)"); state = .off; tell() } } }
+        work = Task { do { try await run(i, t) } catch { if !Task.isCancelled { Log.note("voice: stopped, \(error)"); state = .off; LockScreen.shared.stopped(self); tell() } } }
         if beat == nil { beat = Task { while !Task.isCancelled { try? await Task.sleep(for: .milliseconds(250)); look() } } }
     }
 
