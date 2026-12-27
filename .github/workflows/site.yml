@@ -37,7 +37,7 @@ jobs:
           sparse-checkout-cone-mode: false
       - uses: actions/download-artifact@v4
         with: {name: app-data-full, path: /tmp/data, run-id: "${{ steps.data.outputs.run }}", github-token: "${{ github.token }}"}
-      - run: python3 app/tests/check_data.py . && python3 app/data/compare.py /tmp/data app/data/tables/full.json
+      - run: pip install -q --break-system-packages numpy pillow && python3 app/tests/check_data.py . && python3 app/data/compare.py /tmp/data app/data/tables/full.json
       - run: python3 app/tests/site.py /tmp/data /tmp/site https://arjun2908.github.io/bible-epic/ ${{ inputs.listed && 'listed' || '' }}
       - uses: actions/upload-pages-artifact@v3
         with: {path: /tmp/site}
