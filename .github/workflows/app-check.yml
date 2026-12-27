@@ -1,6 +1,6 @@
 name: app check
 # On every push that touches app/. Free. `check` reads the files only and takes seconds. `walk` goes through every screen in Chrome (app/tests/smoke.py)
-# with the small edition of the latest good data build (app-data.yml) and keeps the screens as the artifact `screens`. Without a data build it says so and skips.
+# with the small edition of the latest successful data build (app-data.yml) and keeps the screens as the artifact `screens`. Without a data build it says so and skips.
 on:
   push:
     paths: ['app/**', '.github/workflows/app-check.yml']
