@@ -35,7 +35,9 @@ with sync_playwright() as p:
     step('Find answers',find)
     # the new design, beside it
     W=lambda s,ms=60000:g.wait_for_function(s,timeout=ms)
-    def fresh(): g.goto(URL+'next/'); W('document.documentElement.dataset.ready'); time.sleep(1.5); pic('new-home'); return g.evaluate('U.length')==222,g.inner_text('#ht').replace('\n',' ')
+    def fresh():
+        n=len(err); g.goto(URL+'next/'); W('document.documentElement.dataset.ready'); err[n:]=[e for e in err[n:] if 'access control checks' not in e]  # WebKit reports the pictures it stops loading when the page changes
+        time.sleep(1.5); pic('new-home'); return g.evaluate('U.length')==222,g.inner_text('#ht').replace('\n',' ')
     step('new: the cover opens',fresh)
     def alive(): W('Home.alive',30000); pic('new-alive'); return True,
     step('new: the cover comes alive',alive)
