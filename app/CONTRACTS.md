@@ -53,7 +53,7 @@ Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` fir
 - Credits for OpenBible.info, OpenStreetMap and Natural Earth are on the land's own panel.
 
 ## Packed data (data/)
-`python3 app/data/index.py` packs everything into about 970 MB; with part numbers it packs the small edition. Packs are valid WebP files with extra data after the picture, read by byte range (`files.js`).
+`python3 app/data/build.py all` makes everything from the repository and its releases: the full edition (about 970 MB) and the small one (six parts with voice). Packs are valid WebP files with extra data after the picture, read by byte range (`files.js`).
 | Folder | Holds |
 |---|---|
 | `p/` | per part: words, shots and descriptions, and the canvas blocks at two sizes |

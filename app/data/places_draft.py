@@ -1,6 +1,6 @@
 """Draft place data: which Bible places does each spoken passage name, by verse (OpenBible.info geocoding data, CC BY 4.0). No guess is made here. usage: draft.py GEO_DIR OUT_DIR"""
 import json,sys,collections,re,os
-G,OUT=sys.argv[1:3]; R=os.environ.get('EPIC','/home/claude/bible-epic/').rstrip('/')+'/'
+G,OUT=sys.argv[1:3]; R=(os.environ.get('EPIC') or os.path.dirname(os.path.abspath(__file__))+'/../..').rstrip('/')+'/'
 M={json.loads(l)['id']:json.loads(l) for l in open(G+'/data/modern.jsonl')}; PL={}; V=collections.defaultdict(set); nogeo=[]
 for l in open(G+'/data/ancient.jsonl'):
     a=json.loads(l); s=a.get('modern_associations') or {}; best=sorted(s.items(),key=lambda x:-x[1]['score']); c=[]

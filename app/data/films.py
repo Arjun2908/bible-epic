@@ -1,6 +1,6 @@
 """Where each episode sits inside its finished film. Film second = at + second in the episode. usage: films.py [REPO] > web/films.json"""
 import json,sys,os
-R=(sys.argv[1] if len(sys.argv)>1 else os.environ.get('EPIC','/home/claude/bible-epic')).rstrip('/')+'/'
+R=(sys.argv[1] if len(sys.argv)>1 else os.environ.get('EPIC') or os.path.dirname(os.path.abspath(__file__))+'/../..').rstrip('/')+'/'
 P=json.load(open(R+'compile/parts.json')); P=[p for p in P if p['cut']=='story']+[p for p in P if p['cut']!='story']; out=[]
 for p in P:
     d=json.load(open(R+f"compile/done/{p['id']}.json")); assert d['units']==p['units'],p['id']; U=[]
