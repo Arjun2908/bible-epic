@@ -70,26 +70,31 @@ final class AppTests: XCTestCase {
     /// Started from outside, because an app that a test has started may be kept awake by the test.
     func testLocked() {
         app.launch(); app.terminate(); mac("/simctl", #"["launch","app.emmaus.Emmaus","-data","\#(host)"]"#); atHome(); go("Revelation 19:1"); page.buttons["Play"].tap(); wait(4)
-        lock(12); lockScreen("narration"); push("Next Track"); XCTAssert(front.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'The New Jerusalem'")).firstMatch.waitForExistence(timeout: 20), "Next did not go to the next episode"); shot("lock screen after Next"); lock(30); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation 2"), "the page did not follow the voice")
+        lock(12); shot("lock screen narration"); push("Next Track", title: "Babylon") { self.front.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'The New Jerusalem'")).firstMatch }
+        shot("lock screen after Next"); pauseAndPlay("narration"); lock(30); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation 2"), "the page did not follow the voice")
         if page.buttons["Pause"].exists { page.buttons["Pause"].tap() }
-        XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(8); lock(30); lockScreen("film"); open(); shot("film after the lock"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
+        XCTAssert(watch.waitForExistence(timeout: 60)); watch.tap(); wait(8); lock(30); shot("lock screen film"); pauseAndPlay("film"); open(); shot("film after the lock"); drag(0.5, 0.3, 0.5, 0.75); wait(4); say("left at \(verse)")
     }
     func press() { XCUIDevice.shared.perform(Selector(("pressLockButton"))) }
     func lock(_ s: Double) { say("locked"); press(); wait(s); say("woken"); press(); wait(3) }
     func open() { XCUIDevice.shared.press(.home); wait(2); mac("/simctl", #"["launch","app.emmaus.Emmaus"]"#); wait(5) }
     /// Pause and Play must each turn into the other; otherwise the press did not reach the app.
-    func lockScreen(_ n: String) {
-        shot("lock screen " + n); let all = (try? front.snapshot()).map(everything) ?? []
-        for x in all where x.elementType == .button { places[x.label] = CGVector(dx: x.frame.midX, dy: x.frame.midY) }; places["Play"] = places["Pause"]
-        say("lock screen \(n): " + all.filter { $0.elementType == .button || $0.label.contains("Revelation") }.map { "[\($0.label.prefix(150))] \($0.frame)" }.joined(separator: " "))
-        push("Pause"); XCTAssert(front.buttons["Play"].waitForExistence(timeout: 15), "\(n): Pause did not work"); shot("paused on the lock screen, " + n)
-        push("Play"); XCTAssert(front.buttons["Pause"].waitForExistence(timeout: 15), "\(n): Play did not work")
+    func pauseAndPlay(_ n: String) {
+        push("Pause", title: "The New") { self.front.buttons["Play"] }; shot("paused on the lock screen, " + n)
+        push("Play", title: "The New") { self.front.buttons["Pause"] }
     }
-    var places: [String: CGVector] = [:]
-    /// The lock screen goes dark after some seconds, and the first touch only wakes it. So: a touch beside everything, and at once the button.
-    func push(_ b: String) {
-        guard let p = places[b] else { return XCTFail("no button \(b) on the lock screen, only \(places.keys)") }
-        front.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap(); wait(1); front.coordinate(withNormalizedOffset: .zero).withOffset(p).tap(); say("pressed \(b)"); wait(2)
+    /// The system gives the places on the player's card and not on the screen, so the title is looked for on a picture of the screen. The first touch,
+    /// beside everything, wakes the screen if it has gone dark.
+    func push(_ b: String, title: String, until done: () -> XCUIElement) {
+        for n in 1...3 {
+            let all = (try? front.snapshot()).map(everything) ?? []
+            guard let x = all.first(where: { $0.elementType == .button && $0.label == b }), let card = all.first(where: { $0.label.contains("Revelation") }) else { say("no button \(b), only \(all.filter { $0.elementType == .button }.map(\.label))"); wait(3); continue }
+            front.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap(); let at = mac("/find", title).split(separator: " ").compactMap { Double($0) }; guard at.count == 2 else { continue }
+            let H = front.frame.height, y = CGFloat(at[1]) * H - (card.frame.minY + 11) + x.frame.midY, X = x.frame.midX + 14 // the card is 14 points from the edge
+            front.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: X, dy: y)).tap(); let ok = done().waitForExistence(timeout: 12)
+            say("pressed \(b) at \(Int(X)), \(Int(y)), try \(n): \(ok ? "it worked" : "nothing happened")"); if ok { return }
+        }
+        XCTFail("\(b) on the lock screen did not work")
     }
     func everything(_ e: any XCUIElementSnapshot) -> [any XCUIElementSnapshot] { (e.label.isEmpty ? [] : [e]) + e.children.flatMap(everything) }
 
