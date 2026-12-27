@@ -7,11 +7,11 @@ const Home = (() => {
   function node(j) {
     let n = kept.get(j); if (n) return n; const u = U[j], c = cover(u); n = el('div', 'cov'); const inn = el('div', 'in'); n.append(inn); n.inn = inn; n.style.background = `rgb(${c.c.join()})`;
     if (sprite) { const q = cell(j), cv = el('canvas'); cv.width = q[3]; cv.height = q[4]; cv.getContext('2d').drawImage(q[0], q[1], q[2], q[3], q[4], 0, 0, q[3], q[4]); inn.append(cv); }
-    const im = new Image(); im.alt = ''; im.decoding = 'async'; im.onload = () => im.classList.add('on'); dress(im, `next/c/${u.id}.webp`, u, c.k); inn.append(im); n.im = im; box.append(n); kept.set(j, n); return n;
+    const im = new Image(); im.alt = ''; im.decoding = 'async'; im.onload = () => im.classList.add('on'); dress(im, `art/c/${u.id}.webp`, u, c.k); inn.append(im); n.im = im; box.append(n); kept.set(j, n); return n;
   }
   function draw() {
     W = innerWidth; const a = Math.floor(at), need = new Set([a, a + 1].filter(j => j >= 0 && j < U.length && Math.abs(j - at) < 1));
-    for (const j of need) { const o = j - at, n = node(j); dress(n.im, `next/c/${U[j].id}.webp`, U[j], cover(U[j]).k); n.hidden = false; n.style.zIndex = o > 0 ? 2 : 1; n.style.transform = `translate3d(${o * 100}%,0,0)`; n.inn.style.transform = `translate3d(${-o * 58}%,0,0)`; }
+    for (const j of need) { const o = j - at, n = node(j); dress(n.im, `art/c/${U[j].id}.webp`, U[j], cover(U[j]).k); n.hidden = false; n.style.zIndex = o > 0 ? 2 : 1; n.style.transform = `translate3d(${o * 100}%,0,0)`; n.inn.style.transform = `translate3d(${-o * 58}%,0,0)`; }
     for (const [j, n] of kept) if (!need.has(j)) { n.hidden = true; if (Math.abs(j - at) > 3) { n.remove(); kept.delete(j); } }
   }
   function name(anim) {
@@ -38,7 +38,7 @@ const Home = (() => {
   $('hgo').onclick = () => begin(); $('hfilm').onclick = () => begin(true); addEventListener('resize', () => { if (U.length) { draw(); if (open_) wake_(); } });
   addEventListener('keydown', e => { if (!open_ || Moment.on || e.target.closest('input,[role=slider],#sheet')) return; if (e.key === 'ArrowRight') settle(i + 1); if (e.key === 'ArrowLeft') settle(i - 1); });
   return {
-    async start() { const h = store.get('here', null); i = at = h && byId.has(h.u) ? byId.get(h.u).i : 0; draw(); name(); try { sprite = await createImageBitmap(await (await fetch('next/ribbon.webp')).blob()); Rib.draw(); } catch { } },
+    async start() { const h = store.get('here', null); i = at = h && byId.has(h.u) ? byId.get(h.u).i : 0; draw(); name(); try { sprite = await createImageBitmap(await (await fetch('art/ribbon.webp')).blob()); Rib.draw(); } catch { } },
     show() { open_ = true; name(); Rib.draw(); wake_(); }, hide() { open_ = false; still_(); }, quiet: still_, to(u) { i = at = u.i; draw(); name(); if (open_) wake_(); }, settle, get at() { return i; }, get alive() { return alive && alive.classList.contains('on'); },
   };
 })();

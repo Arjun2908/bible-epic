@@ -1,99 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Emmaus</title>
-<link rel="artifact-thumbnail" href="thumb.jpg">
-<meta name="claude:search" content="Emmaus: the whole Bible as one painting. An app prototype with 19,989 AI-made paintings, 30 hours of narration in the Berean Standard Bible, a zoomable canvas, people to walk with, Old and New Testament pairs, search, church viewing hours and passages still to be painted.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="The story of the whole Bible as one painting: 19,989 AI-made paintings, a map of the land, and the Berean Standard Bible read aloud.">
+<title>Emmaus</title>
 <meta name="author" content="Arjun">
 <meta name="copyright" content="© 2026 Arjun. All rights reserved in the films, the app, its design, and the choice and order of the paintings and texts.">
-<meta name="theme-color" content="#232c27">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="land.css"><link rel="stylesheet" href="movie.css">
+<meta name="theme-color" content="#14171b">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Emmaus">
+<link rel="apple-touch-icon" href="art/icon.jpg"><link rel="icon" href="art/icon.jpg"><link rel="manifest" href="app.webmanifest">
+<link rel="preload" href="art/marcellus.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="art/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<canvas id="c" tabindex="0" role="img" aria-label="Every painting of the Bible story on one canvas."></canvas>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="i-story" viewBox="0 0 24 24"><path d="M4 5.5c3-1 5.5-.6 8 1.2 2.5-1.8 5-2.2 8-1.2V19c-3-1-5.5-.6-8 1.2-2.5-1.8-5-2.2-8-1.2zM12 6.7V20"/></symbol>
+<symbol id="i-canvas" viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM4 9.5h16M4 14.5h16M9 4v5.5M15 9.5v5M8 14.5V20"/></symbol>
+<symbol id="i-land" viewBox="0 0 24 24"><path d="M12 21s6.5-6 6.5-11a6.5 6.5 0 0 0-13 0c0 5 6.5 11 6.5 11z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></symbol>
+<symbol id="i-find" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M5.5 9l6.5 6.5L18.5 9"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+<symbol id="i-together" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.500c.6-3.6 2.9-5.3 6-5.300s5.4 1.7 6 5.3"/><path d="M15.5 5.600a3.2 3.2 0 0 1 0 5.900M17.5 14.700c1.9.7 3.1 2.3 3.5 4.8"/></symbol>
+<symbol id="i-more" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+<symbol id="i-echo" viewBox="0 0 24 24"><path d="M4 18C4 10 9 6 12 6s8 4 8 12"/><circle cx="4" cy="18" r="1.6"/><circle cx="20" cy="18" r="1.6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path class="f" d="M7 4.5v15l12-7.5z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path class="f" d="M6.5 5h3.8v14H6.5zM13.7 5h3.8v14h-3.8z"/></symbol>
+</defs></svg>
 
-<div id="sc" hidden aria-hidden="true"><canvas id="sp"></canvas><video id="sv" muted playsinline preload="auto"></video><div id="sg"></div></div>
-<audio id="sa" preload="auto"></audio>
-
-<div id="load"><div><p id="lt" role="status">Unrolling the canvas</p><div class="bar"><i id="lb"></i></div></div></div>
-
-<div id="first" hidden><p>And God said, “Let there be light,” and there was light.</p><small>Genesis 1:3</small></div>
-
-<header id="top" hidden>
-  <button id="bk" class="t"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg><span id="bkt">Whole Bible</span></button>
-  <h1 id="wh" tabindex="-1"></h1>
-</header>
-
-<section id="home" hidden aria-labelledby="hh">
-  <h1 id="hh">The whole Bible, as one painting.</h1>
-  <p id="hs"></p>
-  <p class="vh">Every painting has its description in words. Begin, then use the button Next painting. To choose a book or an episode from a list, open Find.</p>
-  <div class="row"><button id="hb" class="p">Begin at the beginning</button><button id="hc" class="q" hidden></button><button id="hi" class="q">Step inside a scene</button><button id="ha" class="t">About</button></div>
-</section>
-
-<section id="walk" hidden aria-label="Reading">
-  <div id="wt"><h2 id="wr"></h2><div id="wv"><div id="ws"></div><div id="ww" aria-hidden="true"></div></div></div>
-  <div id="wl" hidden></div>
-  <p id="wd"></p>
-  <button id="wz" class="t" aria-label="Text size and descriptions" aria-expanded="false" aria-controls="wa"><span aria-hidden="true">A</span><b aria-hidden="true">A</b></button>
-  <div id="wa" hidden role="group" aria-label="Text size and descriptions"></div>
-  <div id="wm" hidden role="group" aria-label="Stop after"></div>
-  <div class="ctl" role="group" aria-label="Controls">
-    <button id="wp" class="i" aria-label="Previous painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button id="wg" class="go" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="wgp" d="M8 5l11 7-11 7z"/></svg></button>
-    <button id="wn" class="i" aria-label="Next painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-    <span class="sp"></span>
-    <button id="wx" class="t">Lift the paint</button>
-    <button id="wc" class="t" aria-expanded="false" aria-controls="wm">Set a time</button>
+<main id="home" class="view" aria-label="Story">
+  <div id="covers" aria-hidden="true"></div>
+  <div class="shade" id="hshade"></div>
+  <header class="top"><button class="brand" id="habout" aria-label="Emmaus. About this app">Emmaus</button><span class="gap"></span><button class="round" id="htog" aria-label="Together"><svg><use href="#i-together"/></svg></button><button class="round" id="hfind" aria-label="Find"><svg><use href="#i-find"/></svg></button></header>
+  <div id="hbox">
+    <h1 id="ht" tabindex="-1"></h1><p id="hr"></p>
+    <div class="acts"><button class="solid" id="hgo"><svg><use href="#i-play"/></svg><span id="hgot">Begin</span></button><button class="glass" id="hfilm">Watch the film</button></div>
   </div>
-  <button id="wi" class="in" hidden></button>
-</section>
+  <canvas id="hrib" class="rib" tabindex="0" role="slider" aria-label="Place in the Bible" aria-valuemin="1"></canvas>
 </main>
 
-<section id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sh"><div class="hd"><h2 id="sh" tabindex="-1"></h2><button id="sx" class="t">Close</button></div><div id="sb"></div></section>
-
-<section id="pair" hidden role="dialog" aria-modal="true" aria-labelledby="pt">
-  <div class="mid"><button id="pp" class="i" aria-label="Previous pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="pt" tabindex="-1"></h2><button id="pn" class="i" aria-label="Next pair"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
-  <button class="hf" id="pa"><canvas aria-hidden="true"></canvas><span class="tx"><b></b><q></q></span></button>
-  <button class="hf" id="pb"><canvas aria-hidden="true"></canvas><span class="tx"><b></b><q></q></span></button>
-  <button id="px" class="t">Close</button>
+<section id="canvas" class="view" hidden aria-label="Canvas">
+  <canvas id="page" tabindex="0" role="img" aria-label="Every painting of the Bible in story order. Arrow keys move, plus and minus zoom, Enter opens the painting in the middle. Find lists them all in words."></canvas><div class="tshade"></div>
+  <header class="top"><div class="ctitle"><h1>Canvas</h1><p id="ccount"></p></div><button class="pill" id="cecho"><svg><use href="#i-echo"/></svg>Echoes</button></header>
+  <button class="pill" id="cchip" hidden><span id="cchipt"></span><svg><use href="#i-close"/></svg></button><div id="ecards" class="cards" hidden></div>
 </section>
 
-<claude-share id="shr" hidden></claude-share>
+<section id="land" class="view" hidden aria-label="Land">
+  <canvas id="map" tabindex="-1" aria-hidden="true"></canvas><div class="tshade"></div>
+  <header class="top"><button class="round" id="lback" aria-label="Back" hidden><svg><use href="#i-back"/></svg></button><button id="lname"><span id="lt"></span><svg id="lch"><use href="#i-down"/></svg></button></header>
+  <div id="cards" class="cards"></div>
+</section>
 
-<nav id="nav" hidden aria-label="Main">
-  <button data-m="canvas" aria-current="page">Canvas</button><button data-m="land">Land</button><button data-m="people">People</button><button data-m="echoes">Echoes</button><button data-m="find">Find</button><button data-m="together">Together</button>
-</nav>
-<p id="say" class="vh" aria-live="polite"></p>
-<p id="toast" hidden aria-hidden="true"></p>
+<section id="people" class="view" hidden aria-label="People">
+  <div class="scroll" id="pscroll"><h1>People</h1><div id="pgrid"></div></div>
+</section>
+
+<section id="person" class="view" hidden aria-label="Person">
+  <div id="phero"><img id="pimg" alt=""></div><div class="shade" id="pshade"></div>
+  <div class="scroll" id="psc"><div id="pgap"></div><div id="pbody"><h1 id="pn" tabindex="-1"></h1><p id="ps"></p><button class="solid" id="pw"><svg><use href="#i-land"/></svg><span id="pwt"></span></button><button class="glass" id="pc"><svg><use href="#i-canvas"/></svg>On the canvas</button><div id="pl"></div></div></div>
+  <header class="top"><button class="round" id="pback" aria-label="Back"><svg><use href="#i-back"/></svg></button></header>
+</section>
+
+<section id="moment" class="view" hidden aria-label="A moment">
+  <div id="stage"><canvas id="still" width="640" height="360"></canvas><video id="film" playsinline preload="auto" tabindex="-1"></video></div>
+  <div class="shade" id="mshade"></div>
+  <div id="mui">
+    <header class="top"><button class="round" id="mx" aria-label="Close"><svg><use href="#i-down"/></svg></button><p id="mt" tabindex="-1"></p><button class="pill" id="mf"><svg><use href="#i-film"/></svg>Film</button></header>
+    <div id="verse"><p class="vh" id="vs"></p><div id="vw" aria-hidden="true"></div></div><p id="vr"><span id="vrt"></span><button id="vim" hidden>Imagined</button></p>
+    <div id="ctl"><button class="round side" id="mecho" hidden aria-label="Echo"><svg><use href="#i-echo"/></svg></button><button class="bare" id="mb" aria-label="Previous verse"><svg><use href="#i-back"/></svg></button><button id="mp" aria-label="Play"><svg><use id="mpu" href="#i-play"/></svg></button><button class="bare" id="mn" aria-label="Next verse"><svg><use href="#i-next"/></svg></button><button class="round side" id="mmore" aria-label="What this painting shows, and settings"><svg><use href="#i-more"/></svg></button></div>
+    <canvas id="mrib" class="rib" tabindex="0" role="slider" aria-label="Place in this part"></canvas>
+  </div>
+  <div id="cine"><button class="round" id="cx" aria-label="Back to the words"><svg><use href="#i-close"/></svg></button><button id="cp" aria-label="Pause"><svg><use id="cpu" href="#i-pause"/></svg></button></div>
+</section>
+
+<section id="echo" class="view" hidden aria-label="Echo">
+  <button class="half" id="e1"><i></i><span><q></q><b></b></span></button><button class="half" id="e2"><i></i><span><q></q><b></b></span></button>
+  <div id="ebar"><button class="bare" id="eb" aria-label="Previous echo"><svg><use href="#i-back"/></svg></button><h1 id="et" tabindex="-1"></h1><button class="bare" id="en" aria-label="Next echo"><svg><use href="#i-next"/></svg></button></div>
+  <header class="top"><button class="round" id="ex" aria-label="Close"><svg><use href="#i-close"/></svg></button></header>
+</section>
+
+<nav id="tabs" aria-label="Main"><button data-v="home"><svg><use href="#i-story"/></svg>Story</button><button data-v="canvas"><svg><use href="#i-canvas"/></svg>Canvas</button><button data-v="land"><svg><use href="#i-land"/></svg>Land</button><button data-v="people"><svg><use href="#i-people"/></svg>People</button></nav>
+
+<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sht"><div id="shb"><header><h2 id="sht" tabindex="-1"></h2><button class="round" id="shx" aria-label="Close"><svg><use href="#i-close"/></svg></button></header><div id="shc"></div></div></div>
+<p id="note" role="status" hidden></p>
 <script src="src/core.js"></script>
 <script src="src/files.js"></script>
-<script src="src/pictures.js"></script>
-<script src="src/layout.js"></script>
-<script src="src/camera.js"></script>
-<script src="src/draw.js"></script>
-<script src="src/glow.js"></script>
 <script src="src/voice.js"></script>
-<script src="src/walk.js"></script>
-<script src="src/scene.js"></script>
-<script src="src/panels.js"></script>
-<script src="src/people.js"></script>
-<script src="src/echoes.js"></script>
-<script src="src/find.js"></script>
+<script src="src/moment.js"></script>
+<script src="src/echo.js"></script>
 <script src="src/together.js"></script>
-<script src="src/scenes.js"></script>
+<script src="src/home.js"></script>
+<script src="src/people.js"></script>
 <script src="src/land.js"></script>
-<script src="src/movie.js"></script>
-<script src="src/native.js"></script>
-<script src="src/input.js"></script>
-<script src="src/about.js"></script>
-<script src="src/access.js"></script>
+<script src="src/canvas.js"></script>
 <script src="src/main.js"></script>
 </body>
 </html>
