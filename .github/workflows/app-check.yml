@@ -1,5 +1,6 @@
 name: app check
-# Contract checks for app/ on every push that touches it. Free. The full walk-through (app/tests/smoke.py) needs the packed data; task data-ci adds it here.
+# On every push that touches app/. Free. `check` reads the files only and takes seconds. `walk` goes through every screen in Chrome (app/tests/smoke.py)
+# with the small edition of the latest successful data build (app-data.yml) and keeps the screens as the artifact `screens`. Without a data build it says so and skips.
 on:
   push:
     paths: ['app/**', '.github/workflows/app-check.yml']
@@ -18,3 +19,38 @@ jobs:
             /episodes/*/episode.json
           sparse-checkout-cone-mode: false
       - run: python3 app/tests/check_data.py .
+  walk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - id: data
+        name: Find the latest data build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # newest first; only from this repository's own data build, and only if that run went through
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=app-data-small&per_page=30" --jq '.artifacts[]|select(.expired|not)|select(.workflow_run.head_repository_id==.workflow_run.repository_id)|.workflow_run.id' > /tmp/runs
+          for id in $(cat /tmp/runs); do
+            if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.path+" "+(.conclusion//"")')" = ".github/workflows/app-data.yml success" ]; then
+              echo "run=$id" >> "$GITHUB_OUTPUT"; echo "Data of run $id" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+            fi
+          done
+          echo "::notice::No data build to walk through yet: the walk-through is skipped. Start the workflow 'app data' to make one."
+          echo "No data build yet: the walk-through was skipped." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/checkout@v4
+        if: steps.data.outputs.run
+        with:
+          sparse-checkout: app
+      - uses: actions/download-artifact@v4
+        if: steps.data.outputs.run
+        with: {name: app-data-small, path: /tmp/data, run-id: "${{ steps.data.outputs.run }}", github-token: "${{ github.token }}"}
+      - if: steps.data.outputs.run
+        run: pip install -q --break-system-packages playwright==1.63.0 && google-chrome --version
+      - if: steps.data.outputs.run
+        run: sh app/tests/stage.sh /tmp/data /tmp/stage && python3 app/tests/smoke.py /tmp/stage /tmp/screens
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.data.outputs.run
+        with: {name: screens, path: /tmp/screens, retention-days: 14, if-no-files-found: warn, overwrite: true}

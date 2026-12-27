@@ -1,0 +1,122 @@
+name: app data
+run-name: "app data ${{ inputs.parts || '' }}"
+# Rebuilds the data of the app (app/data/build.py) from the repository and its public releases, checks it against app/data/tables/full.json and keeps it as two build artifacts:
+# app-data-full (222 episodes with voice, about 970 MB) and app-data-small (six parts with voice, about 260 MB). No release, no Pages, no secrets, no credits.
+# A full build reads about 32 GB of paintings the first time. To push without one, or with a few parts only, put a line in the commit message:  data: none   or   data: 0,36
+on:
+  workflow_dispatch:
+    inputs:
+      parts: {description: "all, or part numbers like 0,36 (then without the final step)", default: "all"}
+      fresh: {description: "download everything again instead of using the cache", type: boolean, default: false}
+  push:
+    branches: ['app/data-**']
+    paths: ['app/data/**', '.github/workflows/app-data.yml']
+permissions:
+  contents: read
+concurrency:
+  group: app-data-${{ github.ref }}
+  cancel-in-progress: false # a push that builds nothing must not stop a build
+env:
+  WORK: ${{ github.workspace }}/out/app-work
+  OUT: ${{ github.workspace }}/out/app
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+      all: ${{ steps.p.outputs.all }}
+    steps:
+      - id: p
+        env:
+          ASKED: ${{ inputs.parts }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import os, re, json
+          m = re.search(r'^data: *(none|all|[\d, ]+)\s*$', os.environ['MESSAGE'], re.M)
+          s = (os.environ['ASKED'] or (m[1] if m else 'all')).strip()
+          n = list(range(48)) if s == 'all' else [] if s == 'none' else sorted({int(x) for x in s.replace(',', ' ').split()})
+          assert all(0 <= x < 48 for x in n), n
+          print('parts=' + json.dumps(n)); print('all=' + str(len(n) == 48).lower())
+          PY
+  part:
+    needs: plan
+    if: needs.plan.outputs.parts != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /app/data/
+            /pipeline/
+            /assets/fonts/
+            /episodes/
+            /compile/parts.json
+            /compile/done/*.json
+            /story-spine.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: app/data/requirements.txt}
+      - run: pip install -q -r app/data/requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -q --no-install-recommends ffmpeg >/dev/null && ffmpeg -version | head -1
+      # the small paintings and the voice, about 30 MB for a part, save about 700 MB of downloads
+      - uses: actions/cache@v4
+        if: ${{ !inputs.fresh }}
+        with:
+          path: |
+            out/app-work/h
+            out/app-work/hq
+            out/app-work/v
+          key: app-data-${{ matrix.part }}-${{ hashFiles('app/data/epic.py', 'app/data/hi.py', 'app/data/voice.py', 'app/data/requirements.txt', 'episodes/**/episode.json', 'episodes/**/timeline.json') }}
+      - run: python app/data/build.py part ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "part-${{ matrix.part }}", path: "out/app/parts/part-${{ matrix.part }}", compression-level: 0, retention-days: 1, if-no-files-found: error, overwrite: true}
+  final:
+    needs: [plan, part]
+    if: needs.plan.outputs.all == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /app/data/
+            /pipeline/
+            /assets/fonts/
+            /episodes/
+            /compile/parts.json
+            /compile/done/*.json
+            /story-spine.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: app/data/requirements.txt}
+      - run: pip install -q -r app/data/requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -q --no-install-recommends ffmpeg >/dev/null && ffmpeg -version | head -1
+      - run: python app/data/build.py files | git sparse-checkout add --stdin && ls refs | wc -l
+      - uses: actions/cache@v4
+        if: ${{ !inputs.fresh }}
+        with:
+          path: |
+            out/app-work/ec
+            out/app-work/scenes
+          key: app-data-final-${{ hashFiles('app/data/epic.py', 'app/data/hi.py', 'app/data/extras.py', 'app/data/requirements.txt', 'app/data/tables/scenes.json', 'app/data/tables/echoes.json') }}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "part-*", path: out/app/parts}
+      - run: python app/data/build.py final
+      - name: Compare with the first build
+        run: |
+          set -o pipefail
+          { echo '### The full edition against the first build'; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          python app/data/compare.py out/app/full app/data/tables/full.json | tee -a "$GITHUB_STEP_SUMMARY"
+          { echo '```'; echo '### The small edition'; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          python app/data/compare.py out/app/small app/data/tables/full.json small | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: {name: app-data-small, path: out/app/small, compression-level: 0, retention-days: 90, if-no-files-found: error, overwrite: true}
+      - uses: actions/upload-artifact@v4
+        with: {name: app-data-full, path: out/app/full, compression-level: 0, retention-days: 90, if-no-files-found: error, overwrite: true}
