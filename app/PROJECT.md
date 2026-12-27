@@ -16,7 +16,7 @@ The whole Bible is one painting, and you are inside it. Every agent reads this f
 | Canvas | All 19,989 paintings, people, echoes, find, together | built; faster, lighter, usable without sight or touch |
 | Movie mode | From any moment, the finished film fills the screen; leave and you are at the same moment | built; checked in the iPhone simulator |
 | The land | The story on a painted map, and where each person's life happened | built and reviewed |
-| Words | The printed Berean Standard Bible, letter for letter, on every screen | built. In 21 passages the voice and the films leave words out or say a wrong word (`films-words`) |
+| Words | The printed Berean Standard Bible, letter for letter, on every screen | built. In 21 passages the voice and the films leave words out or say a wrong word; Arjun decided on 27 Dec 2026 to leave the films as they are |
 | Voice everywhere | All 30.5 hours of narration, at one level | built; whole site under 1 GB |
 | Data | Rebuilt from a clean checkout by one command, in GitHub Actions | built |
 | iPhone app | Canvas, native films, lock screen, downloads | runs in the simulator; never on a real phone |
