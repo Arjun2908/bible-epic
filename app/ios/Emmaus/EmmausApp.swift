@@ -11,7 +11,7 @@ struct Root: View {
 
     var body: some View {
         ZStack {
-            PageView(page: app.page)
+            PageView(page: app.page).accessibilityHidden(app.cinema != nil) // VoiceOver must not reach the page behind a film
             if let c = app.cinema { FilmScreen(cinema: c, seat: app.seat) { await app.closed(c, $0) } }
         }
         .ignoresSafeArea().background(.black).preferredColorScheme(.dark)

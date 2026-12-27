@@ -50,7 +50,8 @@ import UIKit
         var i: [String: Any] = [MPMediaItemPropertyTitle: title, MPMediaItemPropertyArtist: verse, MPMediaItemPropertyAlbumTitle: "Emmaus", MPMediaItemPropertyPlaybackDuration: s,
             MPNowPlayingInfoPropertyElapsedPlaybackTime: t, MPNowPlayingInfoPropertyPlaybackRate: playing ? 1.0 : 0.0, MPNowPlayingInfoPropertyMediaType: (film ? MPNowPlayingInfoMediaType.video : .audio).rawValue]
         if let picture { i[MPMediaItemPropertyArtwork] = picture.art }
-        MPNowPlayingInfoCenter.default().nowPlayingInfo = i
+        let c = MPNowPlayingInfoCenter.default(); c.nowPlayingInfo = i
+        c.playbackState = playing ? .playing : .paused // a phone works this out from the sound; a simulator does not, and then shows nothing
     }
 
     /// Fetches the painting; `true` when it is a new one, so that the caller shows itself again.

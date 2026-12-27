@@ -46,7 +46,7 @@ struct FilmScreen: View {
             }
         }
         .ignoresSafeArea().opacity(gone ? 0 : 1).statusBarHidden(open).persistentSystemOverlays(open ? .hidden : .automatic).foregroundStyle(Paint.gesso)
-        .task(id: touched) { try? await Task.sleep(for: .seconds(3)); if !Task.isCancelled { controls = false } }
+        .task(id: touched) { try? await Task.sleep(for: .seconds(3)); if !Task.isCancelled, cinema.playing, !UIAccessibility.isVoiceOverRunning { controls = false } } // they stay while the film is paused
         .task { try? await Task.sleep(for: .seconds(4)); hint = false }
         .onChange(of: cinema.end) { _, end in if let end { Task { await go(end) } } }
         .accessibilityAction(.escape) { cinema.close(.left) }

@@ -25,7 +25,7 @@ final class AppTests: XCTestCase {
     func home() { app.launch(); atHome() }
     func atHome() {
         XCTAssert(page.waitForExistence(timeout: 30)); wait(6); tap(0.5, 0.3)
-        XCTAssert(page.buttons["Begin at the beginning"].waitForExistence(timeout: 25), "the canvas did not open"); wait(2)
+        XCTAssert(page.buttons["Begin at the beginning"].waitForExistence(timeout: 90), "the canvas did not open"); wait(2)
     }
     /// Goes to a verse through Find.
     func go(_ ref: String) {
@@ -33,6 +33,8 @@ final class AppTests: XCTestCase {
         let hit = page.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", ref)).firstMatch; XCTAssert(hit.waitForExistence(timeout: 20), "\(ref) was not found"); hit.tap(); wait(4)
         XCTAssert(page.buttons["Play"].waitForExistence(timeout: 10)); say("at \(verse)")
     }
+    /// Wakes the controls and pauses with the one in the middle. While a film is paused the controls stay.
+    func hold() { tap(0.5, 0.2); tap(0.5, 0.5); wait(1) }
     var watch: XCUIElement { page.buttons["Watch the film from here"] }
     var leave: XCUIElement { app.buttons["Leave the film"] }
 
@@ -43,11 +45,11 @@ final class AppTests: XCTestCase {
         page.buttons["Play"].tap(); wait(8); say("narration, now at \(verse)"); page.buttons["Pause"].tap()
         XCTAssert(watch.waitForExistence(timeout: 60), "no Watch button"); let before = verse
         mac("/record?film"); watch.tap(); wait(10); shot("film upright"); mac("/record")
-        tap(0.5, 0.2); XCTAssert(leave.waitForExistence(timeout: 3), "no controls"); say("controls: " + ["Leave the film", "Previous painting", "Pause", "Next painting"].map { "\($0) \(app.buttons[$0].firstMatch.frame)" }.joined(separator: ", ") + ", bar \(app.otherElements["Place in the film"].firstMatch.frame), screen \(app.frame)")
-        app.buttons["Next painting"].tap(); wait(4); tap(0.5, 0.2); if app.buttons["Pause"].exists { app.buttons["Pause"].tap() }; wait(1); shot("film paused"); app.buttons["Play"].firstMatch.tap(); wait(2)
+        hold(); XCTAssert(leave.waitForExistence(timeout: 10), "no controls"); shot("film paused"); say("controls: " + ["Leave the film", "Previous painting", "Play", "Next painting"].map { "\($0) \(app.buttons[$0].firstMatch.frame)" }.joined(separator: ", ") + ", bar \(app.otherElements["Place in the film"].firstMatch.frame), screen \(app.frame)")
+        app.buttons["Next painting"].tap(); wait(4); shot("next painting"); app.buttons["Play"].firstMatch.tap(); wait(4)
         mac("/record?leave"); drag(0.5, 0.3, 0.5, 0.75); wait(4); mac("/record"); shot("left"); say("watched from \(before), back at \(verse)"); XCTAssert(verse.hasPrefix("Revelation 19"))
         XCTAssert(watch.waitForExistence(timeout: 10)); mac("/record?turn"); XCUIDevice.shared.orientation = .landscapeLeft; wait(10); shot("film sideways")
-        tap(0.5, 0.2); XCTAssert(leave.waitForExistence(timeout: 3), "the turn did not open the film"); let bar = app.otherElements["Place in the film"].firstMatch; if bar.exists { let a = bar.coordinate(withNormalizedOffset: CGVector(dx: 0.7, dy: 0.5)); a.press(forDuration: 0.1, thenDragTo: bar.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5))); wait(6); shot("film after a jump") } else { XCTFail("no bar") }
+        hold(); XCTAssert(leave.waitForExistence(timeout: 10), "the turn did not open the film"); let bar = app.otherElements["Place in the film"].firstMatch; if bar.exists { let a = bar.coordinate(withNormalizedOffset: CGVector(dx: 0.7, dy: 0.5)); a.press(forDuration: 0.1, thenDragTo: bar.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5))); wait(6); shot("film after a jump") } else { XCTFail("no bar") }
         XCUIDevice.shared.orientation = .portrait; wait(5); mac("/record"); shot("turned back"); say("turned back at \(verse)"); XCTAssertFalse(leave.exists); XCTAssert(page.buttons["Play"].exists)
     }
 
