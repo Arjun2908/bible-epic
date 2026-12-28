@@ -17,7 +17,7 @@ def swap(tag, path, name):      # the old file keeps living under another name, 
         if a['name'] == tmp: run('gh', 'api', '-X', 'DELETE', f"repos/{REPO}/releases/assets/{a['id']}")
     os.link(path, os.path.dirname(path) + '/' + tmp); run('gh', 'release', 'upload', tag, os.path.dirname(path) + '/' + tmp, '-R', REPO); os.remove(os.path.dirname(path) + '/' + tmp)
     new = asset(tag, tmp); assert new and new['size'] == os.path.getsize(path), (tag, name)
-    if old and had: run('gh', 'api', '-X', 'DELETE', f"repos/{REPO}/releases/assets/{old['id']}", stdout=subprocess.DEVNULL)      # a second try: the first voices are already kept
+    if old and (had or name.endswith('-light.mp4')): run('gh', 'api', '-X', 'DELETE', f"repos/{REPO}/releases/assets/{old['id']}", stdout=subprocess.DEVNULL)      # a second try: the first voices are already kept
     elif old: run('gh', 'api', '-X', 'PATCH', f"repos/{REPO}/releases/assets/{old['id']}", '-f', 'name=first-voices-' + name, stdout=subprocess.DEVNULL)
     run('gh', 'api', '-X', 'PATCH', f"repos/{REPO}/releases/assets/{new['id']}", '-f', 'name=' + name, stdout=subprocess.DEVNULL)
 def shape(x):      # how loud the speech is, 50 times a second
@@ -46,7 +46,10 @@ def main():
     h = lambda p: out('ffmpeg', '-v', 'error', '-i', p, '-map', '0:v', '-c', 'copy', '-f', 'md5', '-'); assert h(film) == h(new), 'the picture has changed'
     os.remove(film); print(pid, 'the picture is the same, frame for frame;', round(dur / 60, 1), 'min,', os.path.getsize(new), 'bytes', flush=True)
     run('ffmpeg', '-y', '-loglevel', 'error', '-ss', str(done['joins'][0] + 20), '-i', new, '-t', '90', '-vn', '-b:a', '96k', d + '/sample.mp3')
+    small = f'{d}/{pid}-light.mp4'      # for keeping on a phone: a quarter of the size, nearly the same to the eye on a small screen
+    run('ffmpeg', '-y', '-loglevel', 'error', '-i', new, '-map', '0:v', '-map', '0:a', '-map_metadata', '0', '-map_chapters', '-1', '-vf', 'scale=1280:720:flags=lanczos', '-c:v', 'libx265', '-crf', '32', '-preset', 'medium', '-tag:v', 'hvc1', '-pix_fmt', 'yuv420p', '-x265-params', 'log-level=none:keyint=60:min-keyint=30', '-c:a', 'aac', '-b:a', '96k', '-ac', '2', '-movflags', '+faststart', small)
+    assert frames(small) == total; print('light copy', os.path.getsize(small), 'bytes,', round(os.path.getsize(small) / dur * 3600 / 1e6), 'MB an hour', flush=True)
     if publish:
         for u in part['units']: swap(u, f'{ROOT}/out/{u}/voice.flac', 'voice.flac')
-        swap(pid, new, name); print('published', flush=True)
+        swap(pid, new, name); swap(pid, small, pid + '-light.mp4'); print('published', flush=True)
 if __name__ == '__main__': main()
