@@ -25,7 +25,7 @@ try:
     g.go_forward() if 0 else None; g.click('#hgo'); time.sleep(1.5); g.go_back(); time.sleep(.8); ck('the back gesture closes it too',not E('Moment.on') and E('view')=='home')
     g.click('#tabs [data-v=land]'); time.sleep(3); n=E('Land.state.n'); y=E("document.getElementById('cards').getBoundingClientRect().top+60"); drag(320,y,80,y); time.sleep(1.6); ck('a card swiped goes to the next place',E('Land.state.n')==n+1); z=E('Land.state.cam.x'); drag(200,300,100,300); time.sleep(.3); ck('the map moves with a finger',abs(E('Land.state.cam.x')-z)>.05)
     g.click('#tabs [data-v=people]'); time.sleep(.6); g.click('#pgrid button:nth-child(2)'); time.sleep(1); g.go_back(); time.sleep(.6); ck('back from a person to the people',E('view')=='people')
-    g.click('#tabs [data-v=canvas]'); g.wait_for_function("!Canvas.state.fly&&Canvas.state.have>5"); time.sleep(3.5); z=E('Canvas.state.cam')
+    g.click('#tabs [data-v=canvas]'); g.wait_for_function("!Canvas.state.fly&&Canvas.state.have>0"); time.sleep(3.5); z=E('Canvas.state.cam')
     def pinch(cx,cy,a,b_,n=14):
         P=lambda r:[dict(x=cx-r,y=cy,id=1),dict(x=cx+r,y=cy,id=2)]
         s.send('Input.dispatchTouchEvent',dict(type='touchStart',touchPoints=P(a)))

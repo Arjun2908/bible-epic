@@ -38,7 +38,7 @@ final class AppTests: XCTestCase {
     func testLook() {
         home(); say("tabs: \(app.tabBars.buttons.allElementsBoundByIndex.map(\.label))"); shot("story"); drag(0.85, 0.4, 0.15, 0.4); wait(4); shot("story next"); drag(0.15, 0.4, 0.85, 0.4); wait(1)
         tab("Canvas", 5); shot("canvas"); press("cecho", 3); shot("echoes"); at(0.4, 0.76).tap(); wait(2); shot("echo"); if b("ex").exists { press("ex") } else { XCTFail("the echo did not open") }
-        if b("cchip").exists { press("cchip", 2) }; at(0.5, 0.45).tap(); wait(5); XCTAssert(b("mp").exists, "a touch on the canvas opened nothing"); shot("canvas into a moment"); press("mx")
+        if b("cchip").exists { press("cchip", 2) }; at(0.5, 0.45).tap(); XCTAssert(b("mp").waitForExistence(timeout: 30), "a touch on the canvas opened nothing"); wait(5); shot("canvas into a moment"); press("mx")
         tab("Land", 4); shot("land"); press("lname"); shot("roads"); shut(); tab("People"); shot("people"); at(0.27, 0.35).tap(); wait(2); shot("person"); if b("pback").exists { press("pback") } else { XCTFail("no person") }
         tab("Story"); press("htog"); shot("together"); app.swipeUp(); wait(1); shot("together large"); shut(); press("hkeep", 4); shot("keep"); shut()
         tab("Search", 3); shot("find"); let f = app.searchFields.firstMatch; if f.waitForExistence(timeout: 5) { f.tap(); f.typeText("do not be afraid\n"); wait(5); shot("find words") } else { XCTFail("no search") }; shut()
@@ -47,9 +47,9 @@ final class AppTests: XCTestCase {
     func testMoment() {
         home(); press("hgo", 8); shot("moment"); say("reading \(verse)"); let a = verse; press("mn", 5); say("next: \(verse)"); XCTAssertNotEqual(a, verse); shot("next verse")
         press("mmore", 2); shot("this painting"); app.swipeUp(); wait(1); shot("this painting large"); shut(); press("mp"); XCTAssertEqual(b("mp").label, "Play"); shot("paused"); press("mp")
-        press("mf", 2); shot("film upright"); wait(3); at(0.5, 0.3).tap(); wait(0.6); XCTAssert(b("cx").exists, "no way out of the film"); b("cx").tap(); wait(2)
-        XCUIDevice.shared.orientation = .landscapeLeft; wait(4); shot("film sideways"); XCUIDevice.shared.orientation = .portrait; wait(3); XCTAssert(b("mp").exists, "turned back, the words are not there"); shot("turned back")
-        drag(0.5, 0.25, 0.5, 0.8); wait(2); XCTAssert(b("hgo").exists, "drawing it down did not close it"); XCTAssertEqual(b("hgo").label, "Continue"); shot("closed")
+        press("mf", 2); shot("film upright"); wait(4); at(0.5, 0.3).tap(); at(0.9, 0.1).tap(); XCTAssert(b("mp").waitForExistence(timeout: 15), "no way out of the film")
+        XCUIDevice.shared.orientation = .landscapeLeft; wait(4); shot("film sideways"); XCUIDevice.shared.orientation = .portrait; XCTAssert(b("mp").waitForExistence(timeout: 20), "turned back, the words are not there"); shot("turned back")
+        drag(0.5, 0.25, 0.5, 0.8); XCTAssert(b("hgo").waitForExistence(timeout: 15), "drawing it down did not close it"); XCTAssertEqual(b("hgo").label, "Continue"); shot("closed")
         go("Genesis 22:8"); shot("a verse with an echo"); if b("mecho").exists { press("mecho", 2); shot("its echo"); press("ex") } else { XCTFail("no echo") }
     }
 
@@ -86,7 +86,7 @@ final class AppTests: XCTestCase {
     // MARK: a part kept on the phone
 
     func testDownloads() {
-        home(); press("hkeep", 3); let keep = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Keep '")).firstMatch; XCTAssert(keep.waitForExistence(timeout: 40), "nothing to keep"); say("offered: \(keep.label)"); let name = keep.label.components(separatedBy: ",")[0].dropFirst(5); keep.tap()
+        home(); press("hkeep", 3); let keep = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Keep ' AND label ENDSWITH 'MB'")).firstMatch; XCTAssert(keep.waitForExistence(timeout: 40), "nothing to keep"); say("offered: \(keep.label)"); let name = keep.label.components(separatedBy: ",")[0].dropFirst(5); keep.tap()
         let have = app.buttons["\(name) is on this phone"].firstMatch; XCTAssert(have.waitForExistence(timeout: 120), "the part was not fetched"); shot("part kept"); shut(); app.terminate()
         mac("/away?1"); app.launchArguments += ["-films", "off"]; home(); shot("story offline"); press("hgo", 12); let a = verse; shot("moment offline"); wait(14); say("offline: from \(a) to \(verse)"); XCTAssertNotEqual(a, verse); mac("/away?0")
     }

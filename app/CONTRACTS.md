@@ -1,37 +1,33 @@
 # Contracts between the files
 
-Change this file first, then the code. Only the lead changes it.
+Change this file first, then the code. The first design (one zoomable canvas as the whole app) was taken out on 27 December 2026; it is in git before 5e8f8488.
 
 ## The page
-Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` first, `main` last. They share one scope, so a top-level name exists once in the whole app (`check_data.py` enforces it). No framework, no build step. Text goes in with `textContent`, never `innerHTML`. A list that scrolls outside the shared panels gets the class `scr`; everything else ignores the browser's own touch gestures.
+Plain scripts in `web/src/`, loaded in the order in `web/index.html`: `core` first, `main` last. They share one scope, so a top-level name exists once in the whole app (`check_data.py` enforces it). No framework, no build step. Text goes in with `textContent`, never `innerHTML`.
 
-**Shared state**
+| File | What it holds |
+|---|---|
+| `core.js` | shared state and pieces: `finger()`, `ribbon()`, `Deck()`, `picture()`, `wear()`, `names()` |
+| `files.js`, `voice.js` | reading the packs by byte range; the narration |
+| `moment.js` | `Moment`: the film as the painting behind the verse, the whole film, "This painting" |
+| `home.js`, `canvas.js`, `land.js`, `people.js` | the four pages |
+| `echo.js`, `together.js` | echoes; what a church has watched |
+| `main.js` | the views, the way back, sheets, Find, About, the start |
+
 | Name | Meaning |
 |---|---|
 | `X` | `index.json`: parts, people, echoes, scenes |
-| `U` | all 249 episodes in canvas order. `u.id` episode id, `u.i` index, `u.p` part, `u.g` first painting, `u.N` paintings, `u.s` seconds, `u.blank` still unpainted |
+| `ALL` | all 249 episodes in canvas order. `u.id`, `u.p` part, `u.g` first painting, `u.N` paintings, `u.s` seconds, `u.blank` without paintings |
+| `U` | the 222 painted ones. `u.i` is the place in `U` |
 | `u.d` | after `await data(u)`: `shots [[t0,t1,painting]]`, `beats [[ref,[[text,start,end]]]]`, `tiles [[description,tag 0 text 1 inferred 2 imagined,[people]]]` |
-| `mode` | `load`, `intro`, `canvas`, `walk`. Movie mode adds `movie`; the land uses `canvas` |
-| `pos` | where the user is: `pos.u`, `pos.t` in episode seconds |
-| `here` | the saved place |
+| `UI`, `LOOK` | `art/ui.json`: covers, portraits, colours. `art/look.json`: where to look in each painting |
 
-**Functions to call**
-`enter(u, k, {play, t, ref, keep, back: {label, go}})` go to a painting; `back` names where the back button leads. `start()`, `stop()`, `leave()`. `openSheet(name, title, low)`, `closeSheet()`, `toast(text)`. `glow([painting numbers])` lights paintings, `glow(null)` ends it. `overview()`, `overview2()` whole canvas, full or above a panel. `flyTo({x,y,z})`. `tileOf(number)`, `rect(u,k)`.
+**To go somewhere:** `go(view, options)`, `openMoment(u, t, {film})`, `Echo.open(n)`, `sheet(title, fill, done)`, `note(text)`.
 
-**Adding a panel:** `PANELS.name = function`, plus a button with `data-m="name"` in `#nav` (the lead adds it).
+**Films:** `films.json` is `[{id, url, s, units: [[episode id, at, length]]}]`. Film second = `at + t`. The film's own captions lie under the shade; draw no second text over the whole film. A painting that the verse does not describe is marked in "This painting", and the word "Imagined" stands beside the verse.
 
-**Hooks:** `on(name, f)`. `ready()`; `place(u, t)` when the episode changes; `playing(bool)`; `under(S, visible)` and `over(S, visible)` draw on the canvas, where `S(x,y)` turns canvas units into screen pixels.
-
-## Movie mode (movie.js)
-- `openMovie(u, t)` and `closeMovie()`. `films.json`: `[{id, url, s, units: [[episode id, at, length]]}]`. Film second = `at + t`.
-- Ways in: a **Watch** button while walking; turning a touch phone sideways while walking. Ways out: turn upright, swipe down, Escape, or the back control.
-- Nothing on screen but the film. Controls appear on touch and fade after 3 seconds.
-- Closing puts the user at the same moment: find the episode that holds the film second, then `enter(u, k, {t})`. Within half a second.
-- The film's own captions are in the picture: draw no second text over it.
-- On pause, show the picture's tag from the text, inferred or imagined.
-- At the end of a film the next one starts. The Story (37 films) and the Companion (11) are two rows: the last film of each dissolves into the whole canvas.
-- `canWatch(u)` says whether the film of an episode can be watched here and now. Hook `films` tells when that becomes known.
-- Where films cannot play, such as in a claude.ai artifact, there is no Watch button. Never show a dead button.
+## The iPhone app
+See `ios/README.md`. A new floating button needs a line in `ios/page/native.js`.
 
 ## The land (land.js, land.json, map/)
 `land.json`:

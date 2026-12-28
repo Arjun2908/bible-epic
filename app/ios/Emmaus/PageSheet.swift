@@ -8,10 +8,17 @@ struct Sheet: Decodable, Equatable {
         let kind: String, n: Int; var text: String?, style: String?, hint: String?, on: Bool?, off: Bool?, pic: String?, value: String?, part: Double?, bits: [Bit]?, some: [Some]?
         var id: Int { n }
     }
-    var title = "", rows: [Row] = []
+    var title = "", ground: [Double] = [27, 21, 14], rows: [Row] = []
+    var color: Color { ground.count == 3 ? Color(red: ground[0] / 255, green: ground[1] / 255, blue: ground[2] / 255) : .black }
 }
 
 /// Find, "This painting", Together, Roads, About and the words of an unpainted part, as the system's own sheet.
+/// Find covers the page, so it takes the dark colour of the painting under it. The other sheets are the system's glass.
+private struct Ground: ViewModifier {
+    let color: Color?
+    func body(content: Content) -> some View { if let color { content.presentationBackground { Rectangle().fill(.ultraThinMaterial).overlay(color.opacity(0.8)) } } else { content } }
+}
+
 struct PageSheet: View {
     @ObservedObject var app: Emmaus
     @State private var words = ""
@@ -27,7 +34,7 @@ struct PageSheet: View {
                     ToolbarItem(placement: .topBarTrailing) { Button(role: .close) { app.open = false } }
                 }
         }
-        .presentationDetents(find == nil ? [.medium, .large] : [.large], selection: $size).presentationDragIndicator(.visible).preferredColorScheme(.dark).tint(.white)
+        .presentationDetents(find == nil ? [.medium, .large] : [.large], selection: $size).presentationDragIndicator(.visible).preferredColorScheme(.dark).tint(.white).modifier(Ground(color: find == nil ? nil : app.sheet.color))
     }
 
     private var list: some View {
@@ -48,7 +55,7 @@ private struct RowView: View {
             Button { app.tap(row.n) } label: {
                 HStack(spacing: 14) {
                     Thumb(pic: row.pic ?? "").frame(width: 84, height: 56).clipShape(.rect(cornerRadius: 12))
-                    VStack(alignment: .leading, spacing: 2) { Text(row.text ?? "").font(.body.weight(.semibold)); (row.bits ?? []).reduce(Text("")) { $0 + Text($1.text).foregroundStyle($1.on ? AnyShapeStyle(Color.gold) : AnyShapeStyle(.secondary)) }.font(.subheadline).multilineTextAlignment(.leading) }
+                    VStack(alignment: .leading, spacing: 2) { Text(row.text ?? "").font(.body.weight(.semibold)); (row.bits ?? []).reduce(Text("")) { Text("\($0)\(Text($1.text).foregroundStyle($1.on ? AnyShapeStyle(Color.gold) : AnyShapeStyle(.secondary)))") }.font(.subheadline).multilineTextAlignment(.leading) }
                     Spacer(minLength: 0); if row.on == true { Image(systemName: "checkmark").fontWeight(.semibold) }
                 }.contentShape(Rectangle())
             }.buttonStyle(.plain).padding(.vertical, 3)
@@ -68,7 +75,7 @@ private struct RowView: View {
         case "acts": HStack(spacing: 12) { ForEach(some) { s in
             if s.on == true { Button { app.tap(s.n) } label: { Text(s.text).fontWeight(.semibold).foregroundStyle(.black).padding(.horizontal, 6) }.buttonStyle(.borderedProminent).tint(.white) } else { Button { app.tap(s.n) } label: { Text(s.text).fontWeight(.medium).padding(.horizontal, 6) }.buttonStyle(.bordered) }
         } }.controlSize(.large).buttonBorderShape(.capsule).padding(.vertical, 8)
-        case "verses": ForEach(some) { s in (Text(s.hint ?? "").font(.caption.weight(.semibold)).foregroundStyle(Color.gold).baselineOffset(7) + Text(" " + s.text).font(.title(21))).lineSpacing(5).textSelection(.enabled) }
+        case "verses": ForEach(some) { s in Text("\(Text(s.hint ?? "").font(.caption.weight(.semibold)).foregroundStyle(Color.gold).baselineOffset(7)) \(Text(s.text).font(.title(21)))").lineSpacing(5).textSelection(.enabled) }
         default: EmptyView()
         }
     }

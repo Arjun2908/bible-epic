@@ -35,12 +35,13 @@ struct Root: View {
         func on(_ n: Notification.Name, _ f: @escaping @MainActor (Emmaus) -> Void) { watching.append(NotificationCenter.default.addObserver(forName: n, object: nil, queue: .main) { _ in MainActor.assumeIsolated { f(Emmaus.shared) } }) }
         on(UIApplication.didEnterBackgroundNotification) { $0.asleep() }
         on(UIApplication.didBecomeActiveNotification) { $0.awake() }
+        on(UIAccessibility.voiceOverStatusDidChangeNotification) { $0.reader() }
     }
 
     private func heard(_ m: [String: Any]) {
         func json<T: Decodable>(_ k: String, _: T.Type) -> T? { (m[k] as? String).flatMap { try? JSONDecoder().decode(T.self, from: Data($0.utf8)) } }
         switch m["do"] as? String {
-        case "ready": Log.note("page: ready"); Task { await downloads.resume(); if let r = resume { await wake(r) } }
+        case "ready": Log.note("page: ready"); reader(); Task { await downloads.resume(); if let r = resume { await wake(r) } }
         case "face":
             guard let f = json("face", Face.self) else { return Log.note("page: a face that cannot be read") }
             UIApplication.shared.isIdleTimerDisabled = f.awake
@@ -65,6 +66,7 @@ struct Root: View {
     func type(_ s: String) { Task { await page.ask("iphone.type(t)", ["t": s]) } }
     func choose(_ n: Int, _ v: String) { Task { await page.ask("iphone.choose(n, v)", ["n": n, "v": v]) } }
     func room(_ h: CGFloat) { page.run("iphone.tab(\(Int(h)))") }
+    private func reader() { page.run("iphone.reader(\(UIAccessibility.isVoiceOverRunning))") }
     func sheetGone() { page.run("iphone.shut()") }
 
     // MARK: a locked phone. The page sleeps and its film stops, so the narration goes on by itself from the same second
@@ -85,5 +87,5 @@ struct Root: View {
 /// What the page says about its floating controls.
 struct Face: Decodable, Equatable {
     struct Item: Decodable, Equatable, Identifiable { let id, kind, icon, text, label: String, x, y, w, h: CGFloat }
-    var tab = "home", bar = false, cine = false, awake = false, items: [Item] = [], note = ""
+    var tab = "home", bar = true, cine = false, awake = false, items: [Item] = [], note = ""
 }

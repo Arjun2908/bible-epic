@@ -33,7 +33,7 @@ struct Controls: View {
 
     private func look(_ i: Face.Item) -> Glass {
         switch i.kind {
-        case "play", "solid": .regular.tint(.white.opacity(0.88)).interactive()     // the one thing to press on a page
+        case "play", "solid": .regular.tint(.white.opacity(0.96)).interactive()     // the one thing to press on a page
         case "title": .regular
         default: .regular.interactive()
         }

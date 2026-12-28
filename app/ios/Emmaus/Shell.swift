@@ -27,10 +27,11 @@ final class Shell: UIViewController, UITabBarControllerDelegate {
         super.viewDidLoad(); let web = app.page.view
         web.frame = view.bounds; web.autoresizingMask = [.flexibleWidth, .flexibleHeight]; view.addSubview(web)
         func tab(_ id: String, _ title: String, _ icon: String) -> UITab { UITab(title: title, image: UIImage(systemName: icon), identifier: id) { _ in Clear() } }
+        UITabBarItem.appearance().setTitleTextAttributes([.foregroundColor: UIColor.white], for: .normal); overrideUserInterfaceStyle = .dark
         tabs.tabs = [tab("home", "Story", "book"), tab("canvas", "Canvas", "square.grid.3x3"), tab("land", "Land", "map"), tab("people", "People", "person.crop.square"),
                      UISearchTab { _ in Clear() }]
         tabs.delegate = self; tabs.tabBar.tintColor = .white; addChild(tabs); tabs.view.frame = view.bounds; tabs.view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
-        tabs.view.backgroundColor = .clear; view.addSubview(tabs.view); tabs.didMove(toParent: self); tabs.setTabBarHidden(true, animated: false)
+        tabs.view.backgroundColor = .clear; view.addSubview(tabs.view); tabs.didMove(toParent: self)
     }
 
     override func viewDidLayoutSubviews() { super.viewDidLayoutSubviews(); measure() }

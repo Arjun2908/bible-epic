@@ -70,7 +70,8 @@ const Moment = (() => {
   let keep_ = true; const leaveTo = f => { after = f; shut(); }; let after = null;
   async function budget(n) { let w = u, left = n * 60, x = t; while (w && w.s - x < left && U[w.i + 1]) { left -= w.s - x; w = U[w.i + 1]; x = 0; } try { await data(w); } catch { return; } let B = w.d.beats[0]; for (const q of w.d.beats) if (last_(q) <= x + left && last_(q) > x) B = q; stopAt = { i: w.i, t: last_(B) + .4, n, say: `Ends after ${B[0]}.` }; }
   let hushed = false; const hush_ = on => { if (on) { hushed = want; rest(); } else if (hushed) { hushed = false; run(); } };
-  function travel(w, x) { change(w, x).then(() => { }); run(); }
+  function travel(w, x) { change(w, x).then(() => { }); run(); title(); }
+  const sleep = () => { if (gone || !want || how !== 'film') return; f = -1; v.classList.remove('on'); v.textContent = ''; v.load(); if (navigator.mediaSession) try { navigator.mediaSession.metadata = null; navigator.mediaSession.playbackState = 'none'; } catch { } }; // the iPhone app speaks by itself then, and the lock screen is for its voice
   const stay = (w, x) => { rest(); if (w === u) jump(x); else change(w, x); };
   v.addEventListener('loadedmetadata', () => { if (seek != null && Math.abs(v.currentTime - seek) > .6) v.currentTime = seek; });
   v.addEventListener('pause', () => { if (!gone && want && !telling && how === 'film' && !v.seeking && !document.hidden && v.readyState > 2 && !v.ended) { want = false; face(); } });
@@ -130,5 +131,5 @@ const Moment = (() => {
   }
   function close() { if (gone) return; rest(); stopAt = null; gone = true; cancelAnimationFrame(raf); if (u) store.set('here', { u: u.id, t: Math.round(t * 10) / 10 }); box.classList.add('out'); setTimeout(() => { if (gone) { box.hidden = true; box.classList.remove('out'); box.style.transform = ''; v.classList.remove('on'); } }, 380); closed && closed(u); const f = after; after = null; if (f) setTimeout(f, 0); }
   let closed = null;
-  return { open, close, travel, stay, hush: hush_, films, spot, get on() { return !gone; }, get state() { return { u: u && u.id, t, shot, beat, how, want, ready: v.readyState, film: v.currentTime, shown: v.classList.contains('on'), camera, cine, telling: !!telling, stopAt, size: [v.videoWidth, v.videoHeight] }; }, set closed(fn) { closed = fn; } };
+  return { open, close, travel, stay, sleep, hush: hush_, films, spot, get on() { return !gone; }, get state() { return { u: u && u.id, t, shot, beat, how, want, ready: v.readyState, film: v.currentTime, shown: v.classList.contains('on'), camera, cine, telling: !!telling, stopAt, size: [v.videoWidth, v.videoHeight] }; }, set closed(fn) { closed = fn; } };
 })();

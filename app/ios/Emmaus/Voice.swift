@@ -92,7 +92,7 @@ import UIKit
     private var alone: Bool { UIApplication.shared.applicationState == .background }
 
     private func look() {
-        guard state != .off, let u = unit, let e = episode else { return }
+        guard state != .off, let u = unit, episode != nil else { return }
         let t = now; held = t
         if let end = until, u.i > end.i || u.i == end.i && t >= end.t { until = nil; Log.note("voice: the set time is over"); return pause() }
         if state == .on, t >= u.seconds - 0.05 { return skip(1) }

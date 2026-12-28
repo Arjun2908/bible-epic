@@ -17,10 +17,10 @@ const iphone = (() => {
     cine: [['cx', 'round', 'xmark'], ['cp', 'play', 'play.fill']], echo: [['ex', 'round', 'xmark'], ['eb', 'side', 'chevron.left'], ['et', 'title', ''], ['en', 'side', 'chevron.right']],
   };
   const M = $('moment'), seen = e => !e.closest('[hidden]') && getComputedStyle(e).display !== 'none';
-  let last = '', busy = false;
+  let last = '', busy = false, reader = false;
   function face() {
     busy = false; if (!view) return; const s = Moment.on ? Moment.state : null, cine = !!s && s.cine && !Echo.on; let set = Echo.on ? 'echo' : cine ? 'cine' : s ? 'moment' : view;
-    if ((set === 'moment' && M.style.transform) || (cine && !M.classList.contains('ctl')) || (set === 'home' && $('home').classList.contains('drag'))) set = null; // a page that is being drawn down takes its buttons along by letting them go
+    if ((set === 'moment' && M.style.transform) || (cine && !reader && !M.classList.contains('ctl')) || (set === 'home' && $('home').classList.contains('drag'))) set = null; // a page that is being drawn down takes its buttons along by letting them go
     const items = []; if (set) for (const [id, kind, icon] of SETS[set]) {
       const e = $(id); if (!e || !seen(e)) continue; const r = e.getBoundingClientRect(); if (r.width < 2) continue; let sym = icon, text = e.tagName === 'H1' || kind === 'pill' || kind === 'solid' || kind === 'chip' || kind === 'name' ? e.textContent.trim() : '';
       if (id === 'mp' || id === 'cp') sym = s.want ? 'pause.fill' : 'play.fill'; if (id === 'lname' && $('lch').style.display === 'none') sym = '';
@@ -30,7 +30,7 @@ const iphone = (() => {
   }
   const soon = () => { if (!busy) { busy = true; setTimeout(face, 40); } }; let late = 0;
   new MutationObserver(L => { for (const m of L) if (!(m.target.closest && m.target.closest('#vw,#covers,#shc'))) { soon(); clearTimeout(late); late = setTimeout(soon, 450); return; } }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden', 'class', 'aria-label', 'href'] });
-  new MutationObserver(soon).observe(M, { attributes: true, attributeFilter: ['style'] }); addEventListener('resize', () => { soon(); setTimeout(soon, 500); });
+  new MutationObserver(soon).observe(M, { attributes: true, attributeFilter: ['style'] }); document.addEventListener('visibilitychange', () => { if (document.hidden) Moment.sleep(); }); addEventListener('resize', () => { soon(); setTimeout(soon, 500); });
 
   /* ---------- a sheet, told as a list ---------- */
   const no = new Map(), of = new WeakMap(); let count = 0; const reg = e => { if (!of.has(e)) { of.set(e, ++count); no.set(count, new WeakRef(e)); } return of.get(e); }, find = n => { const r = no.get(n); return r && r.deref(); };
@@ -52,7 +52,7 @@ const iphone = (() => {
       else if (t === 'BUTTON') add('acts', { some: [{ text: tx(e), n: reg(e), on: false }] }); else out.push(...list(e));
     } return out;
   }
-  let told = '', due = 0; const sheets = () => { due = 0; const h = $('sheet').hidden, s = h ? '' : JSON.stringify({ title: tx($('sht')), rows: list($('shc')) }); if (s !== told) { told = s; send('sheet', { sheet: s }); } };
+  let told = '', due = 0; const sheets = () => { due = 0; const h = $('sheet').hidden, s = h ? '' : JSON.stringify({ title: tx($('sht')), ground: (document.documentElement.style.getPropertyValue('--t').match(/\d+/g) || [27, 21, 14]).map(Number), rows: list($('shc')) }); if (s !== told) { told = s; send('sheet', { sheet: s }); } };
   new MutationObserver(() => { if (!due) due = setTimeout(sheets, 30); }).observe($('sheet'), { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['hidden', 'aria-pressed', 'aria-checked', 'style', 'data-pic'] });
 
   /* ---------- where the story is, so that the voice can go on when the phone is locked ---------- */
@@ -65,6 +65,7 @@ const iphone = (() => {
     tap: n => { const e = find(n); if (e) e.click(); }, type: t => { const q = $('shc').querySelector('input'); if (q) { q.value = t; q.dispatchEvent(new Event('input')); } }, choose: (n, v) => { const s = find(n); if (s) { s.value = v; told = ''; sheets(); } }, shut: () => shutSheet(),
     tab: h => { document.documentElement.style.setProperty('--tab', h + 'px'); dispatchEvent(new Event('resize')); },
     wake: (i, t, on) => { const u = ALL[i]; if (!u || u.blank) return; if (!Moment.on) openMoment(u, t, { play: on }); else if (on) Moment.travel(u, t); else Moment.stay(u, t); },
+    reader: on => { reader = on; soon(); }, // VoiceOver: buttons that go away by themselves would be lost
     get state() { return { view, moment: Moment.on ? Moment.state : null, verse: $('vrt').textContent }; },
   };
 })();
