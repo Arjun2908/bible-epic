@@ -4,6 +4,7 @@ import UIKit
 
 /// Something with sound that the buttons on the lock screen can reach: the narration.
 @MainActor protocol Sounding: AnyObject {
+    var going: Bool { get }
     func play()
     func pause()
     func skip(_ way: Int) // an episode on or back
@@ -13,6 +14,8 @@ import UIKit
 @MainActor final class LockScreen {
     static let shared = LockScreen()
     private weak var owner: (any Sounding)?
+    var deaf = false               // while the film takes over, which can look like an interruption
+    private(set) var cut = false   // a call has stopped what was on. What was paused before stays paused after it
     private var picture: (key: String, art: MPMediaItemArtwork)?, watching: [NSObjectProtocol] = []
 
     private init() {
@@ -21,7 +24,7 @@ import UIKit
             k.isEnabled = true
             k.addTarget { [weak self] _ in let o = self?.owner; Log.note("lock screen: \(what)\(o == nil ? ", but nothing is on" : "")"); guard let o else { return .noActionableNowPlayingItem }; f(o); return .success }
         }
-        on(c.playCommand, "play") { $0.play() }; on(c.pauseCommand, "pause") { $0.pause() }
+        on(c.playCommand, "play") { LockScreen.shared.cut = false; $0.play() }; on(c.pauseCommand, "pause") { LockScreen.shared.cut = false; $0.pause() }
         on(c.nextTrackCommand, "next") { $0.skip(1) }; on(c.previousTrackCommand, "previous") { $0.skip(-1) }
 
         UIApplication.shared.beginReceivingRemoteControlEvents()
@@ -29,7 +32,8 @@ import UIKit
         watching.append(n.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { m in // a phone call
             let i = m.userInfo ?? [:], began = i[AVAudioSessionInterruptionTypeKey] as? UInt == AVAudioSession.InterruptionType.began.rawValue
             let resume = AVAudioSession.InterruptionOptions(rawValue: i[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0).contains(.shouldResume)
-            MainActor.assumeIsolated { let o = LockScreen.shared.owner; if began { o?.pause() } else if resume { o?.play() } }
+            MainActor.assumeIsolated { let me = LockScreen.shared; Log.note("lock screen: an interruption \(began ? "began" : "ended")\(resume ? ", go on" : "")"); if me.deaf { return }
+                if began { me.cut = me.cut || me.owner?.going == true; me.owner?.pause() } else { let go = me.cut && resume; me.cut = false; if go { me.owner?.play() } } }
         })
         watching.append(n.addObserver(forName: AVAudioSession.routeChangeNotification, object: nil, queue: .main) { m in // headphones pulled out
             guard m.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt == AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue else { return }

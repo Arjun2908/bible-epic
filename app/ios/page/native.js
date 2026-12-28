@@ -2,7 +2,7 @@
 /* The page inside the iPhone app. PageServer.swift adds this file after the page's own; the website does not have it.
    The page stays the one that knows. It tells the app where its floating controls are and what is in its sheet; the app draws them in glass,
    and a touch there comes back as a click on the page's own button.
-   To the app: ready, face, sheet, at, tick, shelf. From the app: iphone.click(), tap(), type(), choose(), shut(), tab(), wake(). */
+   To the app: ready, face, sheet, at, tick, shelf. From the app: iphone.click(), tap(), type(), choose(), shut(), tab(), wake(), meet(), join(). */
 const iphone = (() => {
   const door = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.emmaus; if (!door) return null;
   const send = (what, more) => door.postMessage({ do: what, ...more });
@@ -14,15 +14,17 @@ const iphone = (() => {
     canvas: [['cecho', 'pill', 'point.topleft.down.to.point.bottomright.curvepath'], ['cchip', 'chip', 'xmark']],
     land: [['lback', 'round', 'chevron.left'], ['lname', 'name', 'chevron.down']], people: [], person: [['pback', 'round', 'chevron.left']],
     moment: [['mx', 'round', 'chevron.down'], ['mf', 'pill', 'arrow.up.left.and.arrow.down.right'], ['mecho', 'gold', 'point.topleft.down.to.point.bottomright.curvepath'], ['mb', 'side', 'chevron.left'], ['mp', 'play', 'play.fill'], ['mn', 'side', 'chevron.right'], ['mmore', 'round', 'eye']],
-    cine: [['cx', 'round', 'xmark'], ['cp', 'play', 'play.fill']], echo: [['ex', 'round', 'xmark'], ['eb', 'side', 'chevron.left'], ['et', 'title', ''], ['en', 'side', 'chevron.right']],
+    cine: [['cx', 'round', 'xmark'], ['cb', 'round', 'chevron.left'], ['cp', 'play', 'play.fill'], ['cn', 'round', 'chevron.right']], echo: [['ex', 'round', 'xmark'], ['eb', 'side', 'chevron.left'], ['et', 'title', ''], ['en', 'side', 'chevron.right']],
   };
+  const MID = new Set(['mb', 'mp', 'mn', 'mmore', 'mecho', 'cb', 'cp', 'cn']); // these step aside while someone looks around in the filmstrip
+  window.turnPhone = on => send('turn', { on }); window.ribbonTick = () => { if (Moment.on) send('tick'); };
   const M = $('moment'), seen = e => !e.closest('[hidden]') && getComputedStyle(e).display !== 'none';
   let last = '', busy = false, reader = false;
   function face() {
     busy = false; if (!view) return; const s = Moment.on ? Moment.state : null, cine = !!s && s.cine && !Echo.on; let set = Echo.on ? 'echo' : cine ? 'cine' : s ? 'moment' : view;
     if ((set === 'moment' && M.style.transform) || (cine && !reader && !M.classList.contains('ctl')) || (set === 'home' && $('home').classList.contains('drag'))) set = null; // a page that is being drawn down takes its buttons along by letting them go
     const items = []; if (set) for (const [id, kind, icon] of SETS[set]) {
-      const e = $(id); if (!e || !seen(e)) continue; const r = e.getBoundingClientRect(); if (r.width < 2) continue; let sym = icon, text = e.tagName === 'H1' || kind === 'pill' || kind === 'solid' || kind === 'chip' || kind === 'name' ? e.textContent.trim() : '';
+      const e = $(id); if (!e || !seen(e) || (MID.has(id) && M.classList.contains('peek'))) continue; const r = e.getBoundingClientRect(); if (r.width < 2) continue; let sym = icon, text = e.tagName === 'H1' || kind === 'pill' || kind === 'solid' || kind === 'chip' || kind === 'name' ? e.textContent.trim() : '';
       if (id === 'mp' || id === 'cp') sym = s.want ? 'pause.fill' : 'play.fill'; if (id === 'lname' && $('lch').style.display === 'none') sym = '';
       items.push({ id, kind, icon: sym, text, label: e.getAttribute('aria-label') || text, x: Math.round(r.x * 2) / 2, y: Math.round(r.y * 2) / 2, w: Math.round(r.width * 2) / 2, h: Math.round(r.height * 2) / 2 });
     }
@@ -56,7 +58,7 @@ const iphone = (() => {
   new MutationObserver(() => { if (!due) due = setTimeout(sheets, 30); }).observe($('sheet'), { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['hidden', 'aria-pressed', 'aria-checked', 'style', 'data-pic'] });
 
   /* ---------- where the story is, so that the voice can go on when the phone is locked ---------- */
-  const nr = new Map(); let place = ''; const where = () => { const s = Moment.on && Moment.state; if (!s || !s.u) { if (place) { place = ''; send('at', { on: false }); } return; } if (document.hidden) return; if (!nr.size) ALL.forEach((u, i) => nr.set(u.id, i)); const p = [nr.get(s.u), Math.round(s.t * 5) / 5, s.want, s.stopAt && [nr.get(U[s.stopAt.i].id), s.stopAt.t]], j = JSON.stringify(p); if (j !== place) { place = j; send('at', { i: p[0], t: s.t, on: p[2], until: p[3] }); } }; setInterval(where, 300);
+  const nr = new Map(); let place = ''; const where = () => { const s = Moment.on && Moment.state; if (!s || !s.u) { if (place) { place = ''; send('at', { on: false }); } return; } if (document.hidden) return; if (!nr.size) ALL.forEach((u, i) => nr.set(u.id, i)); const p = [nr.get(s.u), Math.round(s.t * 5) / 5, s.want, s.stopAt && [nr.get(U[s.stopAt.i].id), s.stopAt.t]], j = JSON.stringify(p); if (j !== place) { place = j; send('at', { i: p[0], t: s.t, on: p[2], until: p[3] }); } }; setInterval(where, 300); new MutationObserver(where).observe($('mp'), { attributes: true, attributeFilter: ['aria-label'] }); // Play and Pause are told at once: the phone may be locked in the next moment
   let cover = ''; new MutationObserver(() => { const c = $('hrib').getAttribute('aria-valuenow'); if (cover && c !== cover) send('tick'); cover = c; }).observe($('hrib'), { attributes: true, attributeFilter: ['aria-valuenow'] });
 
   const up = setInterval(() => { if (document.documentElement.dataset.ready) { clearInterval(up); send('ready'); soon(); } }, 50);
@@ -65,6 +67,9 @@ const iphone = (() => {
     tap: n => { const e = find(n); if (e) e.click(); }, type: t => { const q = $('shc').querySelector('input'); if (q) { q.value = t; q.dispatchEvent(new Event('input')); } }, choose: (n, v) => { const s = find(n); if (s) { s.value = v; told = ''; sheets(); } }, shut: () => shutSheet(),
     tab: h => { document.documentElement.style.setProperty('--tab', h + 'px'); dispatchEvent(new Event('resize')); },
     wake: (i, t, on) => { const u = ALL[i]; if (!u || u.blank) return; if (!Moment.on) openMoment(u, t, { play: on }); else if (on) Moment.travel(u, t); else Moment.stay(u, t); },
+    // the app's voice is speaking. Answers with the second at which the film stands ready, or null if it cannot; join() lets it run
+    meet: (i, t) => { const u = ALL[i]; if (!u || u.blank) return null; if (!Moment.on) openMoment(u, t, { play: false }); return new Promise(r => { setTimeout(() => r(null), 15000); Moment.meet(u, t, x => { if (x === 'part') { send('part'); r(null); } else r(x); }); }); },
+    join: () => Moment.join(),
     reader: on => { reader = on; soon(); }, // VoiceOver: buttons that go away by themselves would be lost
     get state() { return { view, moment: Moment.on ? Moment.state : null, verse: $('vrt').textContent }; },
   };

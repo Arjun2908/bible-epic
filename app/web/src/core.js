@@ -44,21 +44,30 @@ function Deck(box, o) {
   function to(i) { i = clamp(i, 0, o.n() - 1); if (Math.abs(i - n) > 1) { for (const c of made.values()) c.remove(); made.clear(); } n = i; drag = 0; soft('transform .42s cubic-bezier(.2,.8,.2,1)'); deal(); setTimeout(soft, 440, ''); o.pick(n); }
   finger(box, { start: () => soft(''), move: (dx, dy, w) => { if (w === 'x') { drag = (n === 0 && dx > 0) || (n === o.n() - 1 && dx < 0) ? dx * .3 : dx; deal(); } }, end: (dx, dy, w, vx) => { if (w === 'x') to(n + (dx < -70 || vx < -.4 ? 1 : dx > 70 || vx > .4 ? -1 : 0)); }, tap: (x, y, e) => { if (!e.target.closest('button')) made.get(n).querySelector('button').click(); } }); return D;
 }
-/* the ribbon: slivers of paintings under a lens. n slivers, at(i) gives [image, sx, sy, sw, sh] or null; now() a place from 0 to 1 */
+/* a filmstrip: what is on now stands under the mark in the middle. A drag or a flick scrolls it and takes nobody anywhere; a tap on a picture goes there.
+   o: n(), at(i) gives a picture, now() the place in pictures; look(c) while it is scrolled; go(i) after a tap; rest(c) when a scroll has come to rest, and then the strip
+   stays (true) or waits a little and glides back to now; key(d); turned() when the page lies on its side */
 function ribbon(cv, o) {
-  const g = cv.getContext('2d'); let W = 0, H = 0, w8 = 0, hold = false; const R = { draw, hold: () => hold };
-  function draw() {
-    const D = Math.min(3, devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight; if (!w) return; if (w !== W || h !== H || cv.width !== Math.round(w * D)) { W = w; H = h; cv.width = Math.round(w * D); cv.height = Math.round(h * D); } g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H);
-    const n = o.n(); if (!n) return; const p = clamp(o.now(), 0, .99999), c = p * n, x = 3 + p * (W - 6), i0 = Math.floor(c), part = c - i0, big = Math.min(W * (hold ? .15 : .115), 74), thin = 6.5, top = 9, hh = H - 18;
-    // the painting at the mark is wide, its neighbours less so; far away only some are shown, so that each is still a picture
-    const put = (i, a, b) => { const im = o.at(i), sw = b - a; if (!im) { g.fillStyle = '#ffffff1f'; g.fillRect(a, top, sw + .4, hh); return; } const cw = Math.min(im[3], im[4] * sw / hh); g.drawImage(im[0], im[1] + clamp((im[5] == null ? .5 : im[5]) * im[3] - cw / 2, 0, im[3] - cw), im[2], Math.max(1, cw), im[4], a, top, sw + .4, hh); };
-    const side = (from, room, left, s) => { if (room <= 0 || !left) return room; const w = []; let q = 0; for (let j = 1; q < room && w.length < left; j++) { const v = Math.max(thin, big * Math.pow(.8, j)); w.push(v); q += v; } const k = room / q, J = w.length; let a = from; for (let j = 0; j < J; j++) { const d = Math.min(left, Math.round(j + 1 + (left - J) * Math.pow((j + 1) / J, 2.4))), v = w[j] * k; s > 0 ? put(i0 + d, a, a + v) : put(i0 - d, a - v, a); a += s * v; } return 0; };
-    let l = x - big * part, r = x + big * (1 - part); if (i0 === 0) l = 0; if (i0 === n - 1) r = W; put(i0, l, r); side(r, W - r, n - 1 - i0, 1); side(l, l, i0, -1);
-    g.fillStyle = '#0007'; g.beginPath(); g.roundRect ? g.roundRect(x - 4, 0, 8, H, 4) : g.rect(x - 4, 0, 8, H); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.roundRect ? g.roundRect(x - 2, 1, 4, H - 2, 2) : g.rect(x - 2, 1, 4, H - 2); g.fill();
+  const g = cv.getContext('2d'), THIN = 24; let W = 0, H = 0, w8 = 0, c = null, down = null, vel = 0, raf = 0, idle = 0; const R = { draw, hold: () => !!down, get away() { return c != null; }, home() { clearTimeout(idle); cancelAnimationFrame(raf); c = null; vel = 0; draw(); } };
+  const big = () => Math.min(W * .19, 78), width = d => THIN + (big() - THIN) * Math.pow(Math.max(0, 1 - Math.abs(d) / 2.4), 1.4), place = () => clamp(c == null ? o.now() : c, 0, o.n() - .001);
+  function lay(f) { // calls f(i, left, right) for every picture that can be seen
+    const n = o.n(), p = place(), i0 = Math.floor(p), w = q => width(q + .5 - p); let l = W / 2 - w(i0) * (p - i0), r = l + w(i0); f(i0, l, r); for (let q = i0 + 1; q < n && r < W; q++) { const z = r + w(q); f(q, r, z); r = z; } for (let q = i0 - 1; q >= 0 && l > 0; q--) { const z = l - w(q); f(q, z, l); l = z; }
   }
-  const to = e => clamp((e.clientX - cv.getBoundingClientRect().left - 3) / (W - 6), 0, .99999);
-  cv.addEventListener('pointerdown', e => { if (e.button > 0) return; hold = true; try { cv.setPointerCapture(e.pointerId); } catch { } o.down && o.down(); o.set(to(e), false); draw(); e.stopPropagation(); });
-  cv.addEventListener('pointermove', e => { if (hold) { o.set(to(e), false); draw(); } }); const up = e => { if (!hold) return; hold = false; o.set(e.type === 'pointerup' ? to(e) : o.now(), true); draw(); }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
-  cv.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 10, PageDown: -10 }[e.key]; if (d) { e.preventDefault(); o.key(d); draw(); } });
+  function draw() {
+    const D = Math.min(3, devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight; if (!w) return; if (w !== W || h !== H || cv.width !== Math.round(w * D)) { W = w; H = h; cv.width = Math.round(w * D); cv.height = Math.round(h * D); } g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H); const n = o.n(); if (!n) return;
+    const top = 5, hh = H - 18; lay((i, a, b) => { const im = o.at(i), sw = b - a - 1.5; if (!im) { g.fillStyle = '#ffffff1f'; g.fillRect(a, top, sw, hh); return; } const cw = Math.min(im[3], im[4] * sw / hh); g.drawImage(im[0], im[1] + clamp((im[5] == null ? .5 : im[5]) * im[3] - cw / 2, 0, im[3] - cw), im[2], Math.max(1, cw), im[4], a, top, sw, hh); });
+    const bar = (x, y, w_, h_, r, s) => { g.fillStyle = s; g.beginPath(); g.roundRect ? g.roundRect(x, y, w_, h_, r) : g.rect(x, y, w_, h_); g.fill(); }; bar(W / 2 - 3.5, 0, 7, H - 8, 4, '#0007'); bar(W / 2 - 1.5, 1, 3, H - 10, 2, '#fff');
+    const m = Math.max(16, W * .04), L = W - 2 * m, k = Math.max(14, L * Math.min(1, W / THIN / n)), p = place() / n; bar(m, H - 4, L, 3, 2, '#ffffff33'); bar(m + (L - k) * p, H - 4, k, 3, 2, '#ffffffd9'); // where this is in the whole
+  }
+  const x_ = e => { const r = cv.getBoundingClientRect(); return o.turned && o.turned() ? e.clientY - r.top : e.clientX - r.left; };
+  function to(x, mine) { const was = Math.floor(place()); c = clamp(x, 0, o.n() - .001); if (Math.floor(c) !== was && mine) window.ribbonTick && window.ribbonTick(); o.look && o.look(c); draw(); }
+  function roll(goal, end) { // glides to a place, or runs out by itself
+    cancelAnimationFrame(raf); let last = performance.now(); const s0 = place(), t0 = last; const step = t => { const dt = Math.min(40, t - last); last = t; if (goal != null) { const q = RM ? 1 : clamp((t - t0) / 380, 0, 1), e = 1 - Math.pow(1 - q, 3); to(s0 + (goal - s0) * e, false); if (q < 1) raf = requestAnimationFrame(step); else end(); return; } vel *= Math.pow(.9972, dt); const p = place(); to(p + vel * dt, true); if (Math.abs(vel) > .0012 && place() !== p) raf = requestAnimationFrame(step); else { vel = 0; end(); } }; raf = requestAnimationFrame(step);
+  }
+  function settled() { if (o.rest(place())) { roll(o.now(), () => { c = null; draw(); }); return; } clearTimeout(idle); idle = setTimeout(() => roll(o.now(), () => { c = null; o.look && o.look(null); draw(); }), 5000); }
+  cv.addEventListener('pointerdown', e => { if (e.button > 0) return; e.stopPropagation(); clearTimeout(idle); cancelAnimationFrame(raf); const x = x_(e); down = { x, last: x, at: performance.now(), from: place(), moving: false, was: Math.abs(vel) > .004 }; vel = 0; try { cv.setPointerCapture(e.pointerId); } catch { } });
+  cv.addEventListener('pointermove', e => { if (!down) return; const x = x_(e), n = performance.now(); if (!down.moving && Math.abs(x - down.x) > 7) { down.moving = true; down.x = x; o.start && o.start(); } if (!down.moving) return; const dt = Math.max(1, n - down.at), v = -(x - down.last) / THIN / dt; vel = vel * .55 + v * .45; down.last = x; down.at = n; to(down.from - (x - down.x) / THIN, true); });
+  const up = e => { if (!down) return; const d = down; down = null; if (d.moving) { if (performance.now() - d.at > 90) vel = 0; roll(null, settled); return; } if (e.type !== 'pointerup' || d.was) { if (c != null) settled(); return; } const x = x_(e); let hit = -1; lay((i, a, b) => { if (x >= a && x < b) hit = i; }); if (hit < 0) return; o.start && o.start(); roll(hit + .5, () => { c = null; o.go(hit); draw(); }); }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 10, PageDown: -10 }[e.key]; if (d) { e.preventDefault(); R.home(); o.key(d); draw(); } });
   addEventListener('resize', draw); return R;
 }

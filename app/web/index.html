@@ -73,7 +73,10 @@
     <div id="ctl"><button class="round side" id="mecho" hidden aria-label="Echo"><svg><use href="#i-echo"/></svg></button><button class="bare" id="mb" aria-label="Previous verse"><svg><use href="#i-back"/></svg></button><button id="mp" aria-label="Play"><svg><use id="mpu" href="#i-play"/></svg></button><button class="bare" id="mn" aria-label="Next verse"><svg><use href="#i-next"/></svg></button><button class="round side" id="mmore" aria-label="What this painting shows, and settings"><svg><use href="#i-more"/></svg></button></div>
     <canvas id="mrib" class="rib" tabindex="0" role="slider" aria-label="Place in this part"></canvas>
   </div>
-  <div id="cine"><button class="round" id="cx" aria-label="Back to the words"><svg><use href="#i-close"/></svg></button><button id="cp" aria-label="Pause"><svg><use id="cpu" href="#i-pause"/></svg></button></div>
+  <div id="cine"><div class="ctop"><button class="round" id="cx" aria-label="Back to the words"><svg><use href="#i-close"/></svg></button><div><b id="ct"></b><span id="ct2"></span></div></div>
+    <div class="cmid"><button class="round" id="cb" aria-label="Previous verse"><svg><use href="#i-back"/></svg></button><button id="cp" aria-label="Pause"><svg><use id="cpu" href="#i-pause"/></svg></button><button class="round" id="cn" aria-label="Next verse"><svg><use href="#i-next"/></svg></button></div>
+    <canvas id="crib" class="rib" role="slider" aria-label="Place in this part"></canvas></div>
+  <button id="peek" hidden aria-label="Go to this painting"><canvas id="pki" width="640" height="360"></canvas><b id="pkr"></b><span id="pkt"></span></button>
 </section>
 
 <section id="echo" class="view" hidden aria-label="Echo">

@@ -57,7 +57,7 @@ h1,h2{font-family:var(--ro);font-weight:400;letter-spacing:-.02em;text-wrap:bala
 .bare{width:56px;height:56px;display:grid;place-items:center}.bare svg{width:29px;height:29px}
 #mp,#cp{width:74px;height:74px;border-radius:50%;background:#fff;color:var(--t);display:grid;place-items:center}#mp svg,#cp svg{width:31px;height:31px}
 #mrib{bottom:max(16px,var(--sb))}
-#cine{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .3s}#cx{position:absolute;right:16px;top:calc(max(14px,var(--st) + 4px))}#cp{position:absolute;left:50%;top:50%;margin:-37px}
+#cine{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .3s}
 #moment.cine #mui{opacity:0;pointer-events:none;visibility:hidden}#moment.cine .shade{opacity:0}.shade{transition:opacity .4s}#moment.cine{background:#000}#moment.cine.ctl #cine{opacity:1}#moment.cine.ctl #cine button{pointer-events:auto}
 #moment.wait #mp{animation:br 1.2s infinite alternate}@keyframes br{to{opacity:.55}}
 
@@ -124,3 +124,14 @@ h1,h2{font-family:var(--ro);font-weight:400;letter-spacing:-.02em;text-wrap:bala
 #canvas .tshade{height:112px}
 @media (min-width:700px){#ctl{padding:0;gap:10px;margin-left:-12px}#ctl .side,#ctl #mecho{position:relative;left:auto;right:auto;margin-left:14px}#ctl #mecho{order:6}#ctl #mb,#ctl #mn{margin:0}}
 @media (orientation:portrait){#echo q{font-size:min(calc(23*var(--q,1)*var(--u)),calc(3.1vh*var(--q,1)))}}
+/* the whole film: a player that lies the way the film lies */
+#cine{background:linear-gradient(#000a,transparent 26%,transparent 62%,#000c)}#moment.cine.ctl #cine canvas{pointer-events:auto}#moment.turn #cine{inset:auto;left:50%;top:50%;width:100vh;height:100vw;width:100dvh;transform:translate(-50%,-50%) rotate(90deg);--sl:var(--st);--sr:var(--sb);--cb_:12px}
+#cine{--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--cb_:max(12px,calc(var(--sb) - 4px))}
+.ctop{position:absolute;left:max(20px,calc(var(--sl) + 8px));right:20px;top:18px;display:flex;align-items:center;gap:16px}.ctop b{display:block;font:400 21px/1.15 var(--ro)}.ctop span{font-size:15px;color:#ffffffd0}
+.cmid{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:34px;pointer-events:none}.cmid #cb,.cmid #cn{width:54px;height:54px}
+#crib{bottom:var(--cb_);left:var(--sl);width:calc(100% - var(--sl) - var(--sr));height:58px}
+/* looking around in the filmstrip */
+#peek{position:absolute;z-index:4;left:50%;bottom:calc(max(16px,var(--sb)) + 84px);width:min(320px,82vw);margin-left:calc(min(320px,82vw)/-2);padding:0 0 14px;border-radius:22px;overflow:hidden;text-align:left;background:#1d1610;box-shadow:0 0 0 1px #ffffff2e,0 18px 60px #000b;animation:pk .22s cubic-bezier(.2,.8,.2,1)}@keyframes pk{from{transform:translateY(16px) scale(.96);opacity:0}}
+#peek canvas{display:block;width:100%;aspect-ratio:16/9}#peek b{display:block;margin:11px 16px 2px;color:var(--gold);font-weight:600;font-size:calc(15*var(--u))}#peek span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0 16px;font-size:calc(16*var(--u));line-height:1.35}
+#cine #peek{bottom:calc(var(--cb_) + 68px);width:250px;margin-left:-125px;padding-bottom:9px}#cine #peek span{-webkit-line-clamp:1}#cine #peek b{margin-top:7px}
+#ctl,#verse,#vr{transition:opacity .2s}#moment.peek #ctl,#moment.peek .cmid{opacity:0;pointer-events:none;visibility:hidden}#moment.peek #verse,#moment.peek #vr{opacity:.2}

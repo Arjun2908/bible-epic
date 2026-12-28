@@ -47,7 +47,9 @@ final class AppTests: XCTestCase {
     func testMoment() {
         app.launchArguments += ["-reader", "YES"]; home(); press("hgo", 8); shot("moment"); say("reading \(verse)"); let a = verse; press("mn", 5); say("next: \(verse)"); XCTAssertNotEqual(a, verse); shot("next verse")
         press("mmore", 2); shot("this painting"); app.swipeUp(); wait(1); shot("this painting large"); shut(); press("mp"); XCTAssertEqual(b("mp").label, "Play"); shot("paused"); press("mp")
-        press("mf", 2); shot("film upright"); press("cx"); XCTAssert(b("mp").waitForExistence(timeout: 15), "no way out of the film")
+        press("mf", 4); shot("film from an upright phone"); XCTAssert(app.frame.width > app.frame.height, "the screen did not turn for the film"); drag(0.65, 0.93, 0.35, 0.93); wait(1.5); shot("film looking around"); at(0.5, 0.25).tap(); wait(1)
+        press("cx", 4); XCTAssert(b("mp").waitForExistence(timeout: 15), "no way out of the film"); XCTAssert(app.frame.width < app.frame.height, "the screen did not turn back"); shot("back from the film")
+        let c = verse; drag(0.75, 0.93, 0.25, 0.93); wait(1); shot("looking around"); say("after looking around: \(verse)"); page.buttons["Go to this painting"].firstMatch.tap(); wait(3); say("gone there: from \(c) to \(verse)"); XCTAssertNotEqual(c, verse); shot("gone there")
         XCUIDevice.shared.orientation = .landscapeLeft; wait(4); shot("film sideways"); XCUIDevice.shared.orientation = .portrait; XCTAssert(b("mp").waitForExistence(timeout: 20), "turned back, the words are not there"); shot("turned back")
         drag(0.5, 0.25, 0.5, 0.8); XCTAssert(b("hgo").waitForExistence(timeout: 15), "drawing it down did not close it"); XCTAssertEqual(b("hgo").label, "Continue"); shot("closed")
         go("Genesis 22:8", 0.5); press("mecho", 2); shot("its echo"); press("ex"); shot("a verse with an echo")
@@ -62,6 +64,12 @@ final class AppTests: XCTestCase {
     func testLocked() {
         app.launch(); app.terminate(); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic","-data","\#(host)"]"#); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1")
         lock(25); shot("lock screen"); say("on the lock screen: \(((try? front.snapshot()).map(everything) ?? []).map(\.label).prefix(30))"); pauseAndPlay(); lock(40); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation") && !verse.hasSuffix(" 19:1"), "the page did not follow the voice"); XCTAssertEqual(b("mp").label, "Pause")
+    }
+    /// What was paused stays paused, whatever happens meanwhile.
+    func testPaused() {
+        app.launch(); app.terminate(); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic","-data","\#(host)"]"#); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1"); press("mp", 0.1); XCUIDevice.shared.press(.home); wait(8); let a = verse
+        lock(10); shot("lock screen, paused"); open(); wait(4); shot("paused before, paused after"); XCTAssertEqual(b("mp").label, "Play"); say("paused at \(a), now \(verse)"); press("mp", 6); shot("played again"); XCTAssertEqual(b("mp").label, "Pause")
+        for n in 1...3 { XCUIDevice.shared.press(.home); wait(Double(n)); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic"]"#); wait(1) }; wait(12); let c = verse; wait(9); say("in and out quickly: \(c), then \(verse)"); XCTAssertNotEqual(c, verse, "the film stands still"); shot("after going in and out")
     }
     func press() { XCUIDevice.shared.perform(Selector(("pressLockButton"))) }
     func lock(_ s: Double) { say("locked"); press(); wait(s); say("woken"); press(); wait(3) }
