@@ -22,6 +22,8 @@ final class AppTests: XCTestCase {
     /// A glass button, by the name that the page gives it.
     func b(_ id: String) -> XCUIElement { app.buttons[id].firstMatch }
     func press(_ id: String, _ then: Double = 1.5) { XCTAssert(b(id).waitForExistence(timeout: 20), "no button \(id)"); b(id).tap(); wait(then) }
+    /// The big button says this, if need be a little later: a simulator is slow.
+    func shows(_ s: String) { let e = expectation(for: NSPredicate(format: "label == %@", s), evaluatedWith: b("mp")); XCTAssertEqual(XCTWaiter().wait(for: [e], timeout: 12), .completed, "the button does not say \(s)") }
     func tab(_ n: String, _ then: Double = 3) { let t = app.tabBars.buttons[n].firstMatch; XCTAssert(t.waitForExistence(timeout: 10), "no tab \(n)"); t.tap(); wait(then) }
     func shut() { let x = app.navigationBars.buttons.matching(NSPredicate(format: "label IN {'Close', 'close'}")).firstMatch; if x.exists { x.tap() } else { app.swipeDown(velocity: .fast) }; wait(1.2) }
     /// The verse that the page shows, such as "Revelation 19:11".
@@ -46,7 +48,7 @@ final class AppTests: XCTestCase {
 
     func testMoment() {
         app.launchArguments += ["-reader", "YES"]; home(); press("hgo", 8); shot("moment"); say("reading \(verse)"); let a = verse; press("mn", 5); say("next: \(verse)"); XCTAssertNotEqual(a, verse); shot("next verse")
-        press("mmore", 2); shot("this painting"); app.swipeUp(); wait(1); shot("this painting large"); shut(); press("mp"); XCTAssertEqual(b("mp").label, "Play"); shot("paused"); press("mp")
+        press("mmore", 2); shot("this painting"); app.swipeUp(); wait(1); shot("this painting large"); shut(); press("mp"); shows("Play"); shot("paused"); press("mp")
         press("mf", 4); shot("film from an upright phone"); XCTAssert(app.frame.width > app.frame.height, "the screen did not turn for the film"); drag(0.65, 0.93, 0.35, 0.93); wait(1.5); shot("film looking around"); at(0.5, 0.25).tap(); wait(1)
         press("cx", 4); XCTAssert(b("mp").waitForExistence(timeout: 15), "no way out of the film"); XCTAssert(app.frame.width < app.frame.height, "the screen did not turn back"); shot("back from the film")
         let c = verse; drag(0.75, 0.93, 0.25, 0.93); wait(1); shot("looking around"); say("after looking around: \(verse)"); page.buttons["Go to this painting"].firstMatch.tap(); wait(3); say("gone there: from \(c) to \(verse)"); XCTAssertNotEqual(c, verse); shot("gone there")

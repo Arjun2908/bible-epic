@@ -76,7 +76,7 @@ const Moment = (() => {
   async function meet(w, x, tell) {
     told_ = tell; if (gone) open(w, x, { play: false }); else if (w !== u) change(w, x); const m = meeting = { w, x, p: performance.now(), goal: 0, ok: false }; hush(); want = true; how = 'film'; face(); title();
     try { await films(); if (!spot.has(w.id)) throw 0; } catch { if (meeting === m) { meeting = null; tell(null); } return; } if (meeting !== m) return;
-    const [i, a] = spot.get(w.id); m.goal = heard(m) + 2.5; if (m.goal > w.s - 1) { meeting = null; return tell(null); } v.muted = true; if (f !== i || v.error) source(i, a + m.goal); else { seek = a + m.goal; v.currentTime = seek; } v.play().catch(() => { });
+    const [i, a] = spot.get(w.id); m.goal = heard(m) + 3; if (m.goal > w.s - 1) { meeting = null; return tell(null); } v.muted = true; if (f !== i || v.error) source(i, a + m.goal); else { seek = a + m.goal; v.currentTime = seek; } v.play().catch(() => { });
   }
   function met() { // every frame until then
     const m = meeting; t = clamp(heard(m), 0, u.s); if (!m.ok && v.readyState >= 3 && !v.seeking && v.currentTime >= at() + m.goal - .3 && v.currentTime < at() + m.goal + 4) { v.pause(); m.ok = true; told_(v.currentTime - at()); } if (!m.ok && performance.now() - m.p > 12000) { meeting = null; v.muted = false; told_(null); return; } draw();
@@ -127,7 +127,7 @@ const Moment = (() => {
   function verse(d) { const B = u.d.beats; let b = beat + d; if (d < 0 && t > B[beat][1][0][1] + 2.5) b = beat; if (b < 0) { const n = U[u.i - 1]; if (n) { const w = want; change(n, 0); if (w) run(); } return; } if (!B[b]) return next(); jump(Math.max(0, B[b][1][0][1] - .15)); }
 
   /* ---------- the whole film: the painting turns and opens to its full width ---------- */
-  let hide = 0; function show() { box.classList.add('ctl'); Rib2.draw(); clearTimeout(hide); hide = setTimeout(() => { if (want && peeked < 0) box.classList.remove('ctl'); }, 3400); }
+  let hide = 0; function show() { box.classList.add('ctl'); Rib2.draw(); clearTimeout(hide); hide = setTimeout(() => { if (want && peeked < 0 && !window.keepControls) box.classList.remove('ctl'); }, 3400); }
   // the iPhone app turns the screen itself, and then `lying` calls. Elsewhere an upright phone gets the film lying on its side
   function whole(y, sure) { if (cine === y) return; if (window.turnPhone && !sure) { turnPhone(y); setTimeout(() => { if (!gone && cine !== y) whole(y, true); }, 1300); return; } peek(null); Rib.home(); Rib2.home(); cine = y; box.classList.toggle('turn', innerHeight > innerWidth); stage.style.transition = RM ? '' : 'transform .75s cubic-bezier(.5,0,.15,1)'; box.classList.toggle('cine', y); put(); setTimeout(() => stage.style.transition = '', 800); if (y) show(); }
   const lying = matchMedia('(orientation:landscape) and (max-height:520px)'); let wasLying = lying.matches; lying.addEventListener('change', () => { if (gone) return; if (lying.matches && !wasLying) { measure(); whole(true, true); } else if (!lying.matches && cine) { measure(); whole(false, true); } wasLying = lying.matches; });
@@ -137,7 +137,7 @@ const Moment = (() => {
     down: e => { }, start: w => { held = w === 'x' && !cine; if (held) pull0 = pull; box.style.transition = ''; },
     move: (dx, dy, w) => { if (cine) return; if (w === 'x') { pull = clamp(pull0 - dx / SW, -1, 1); pullAt = performance.now(); const x0 = camera; if (!want) { aim(); put(); } } else if (dy > 0) { const q = Math.min(1, dy / H); box.style.transform = `translateY(${dy * .62}px) scale(${1 - q * .16})`; box.style.borderRadius = Math.min(46, dy * .4) + 'px'; box.style.opacity = 1 - q * .3; } },
     end: (dx, dy, w, vx, vy) => { held = false; pullAt = performance.now(); if (cine) { const d = box.classList.contains('turn') ? -dx : dy; if (d > 70) whole(false); return; } if (w !== 'y') return; if (dy > H * .2 || vy > .7) shut(); else { box.style.transition = 'transform .35s cubic-bezier(.2,.8,.2,1),border-radius .35s,opacity .3s'; box.style.transform = box.style.borderRadius = box.style.opacity = ''; } },
-    tap: (x, y, e) => { if (peeked >= 0 && !e.target.closest('#peek')) { Rib.home(); Rib2.home(); peek(null); return; } if (cine && !e.target.closest('button')) { if (box.classList.contains('ctl')) box.classList.remove('ctl'); else show(); } },
+    tap: (x, y, e) => { if (peeked >= 0 && !e.target.closest('#peek')) { Rib.home(); Rib2.home(); peek(null); return; } if (cine && !e.target.closest('button')) { if (box.classList.contains('ctl') && !window.keepControls) box.classList.remove('ctl'); else show(); } },
   }); let pull0 = 0;
   const shut = () => { if (history.state && history.state.m) history.back(); else close(); };
   $('mx').onclick = shut; $('mp').onclick = $('cp').onclick = () => { want ? rest() : run(); if (cine) show(); }; $('mb').onclick = $('cb').onclick = () => { verse(-1); if (cine) show(); }; $('mn').onclick = $('cn').onclick = () => { verse(1); if (cine) show(); }; $('mf').onclick = () => whole(true); $('cx').onclick = () => whole(false); $('mmore').onclick = $('vim').onclick = more; $('mecho').onclick = () => Echo.open(echoAt);

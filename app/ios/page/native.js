@@ -70,7 +70,7 @@ const iphone = (() => {
     // the app's voice is speaking. Answers with the second at which the film stands ready, or null if it cannot; join() lets it run
     meet: (i, t) => { const u = ALL[i]; if (!u || u.blank) return null; if (!Moment.on) openMoment(u, t, { play: false }); return new Promise(r => { setTimeout(() => r(null), 15000); Moment.meet(u, t, x => { if (x === 'part') { send('part'); r(null); } else r(x); }); }); },
     join: () => Moment.join(),
-    reader: on => { reader = on; soon(); }, // VoiceOver: buttons that go away by themselves would be lost
+    reader: on => { reader = window.keepControls = on; soon(); }, // VoiceOver: buttons that go away by themselves would be lost
     get state() { return { view, moment: Moment.on ? Moment.state : null, verse: $('vrt').textContent }; },
   };
 })();
