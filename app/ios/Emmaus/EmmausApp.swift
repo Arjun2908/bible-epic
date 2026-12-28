@@ -14,14 +14,14 @@ struct Root: View {
             .ignoresSafeArea().background(.black).preferredColorScheme(.dark)
             .statusBarHidden(app.face.cine).persistentSystemOverlays(app.face.cine ? .hidden : .automatic)
             .sheet(isPresented: $app.open, onDismiss: { app.sheetGone() }) { PageSheet(app: app) }
-            .sheet(isPresented: $app.shelf) { DownloadsScreen(downloads: app.downloads) }
+            .sheet(isPresented: $app.shelf) { DownloadsScreen(downloads: app.downloads, films: app.films) }
     }
 }
 
 /// Between the page and what the phone does itself.
 @MainActor final class Emmaus: ObservableObject {
     static let shared = Emmaus()
-    let page = Page(), voice = Voice(), downloads = Downloads()
+    let page = Page(), voice = Voice(), downloads = Downloads(), films = Films()
     @Published private(set) var face = Face()
     @Published private(set) var sheet = Sheet()
     @Published var open = false
@@ -29,11 +29,13 @@ struct Root: View {
     private var at: (i: Int, t: Double, on: Bool, until: (Int, Double)?, told: TimeInterval)?
     private var turn = 0 // one more each time the app sleeps or wakes, so that what was begun before knows that it is late
     private var slept = false // the page has let go of a film that was paused
+    private var away = false  // the app has been in the background, and the server of the kept films is gone
     private var resume: (i: Int, t: Double, on: Bool)? // where the page has to go as soon as it can
     private let wheel = UISelectionFeedbackGenerator()
     private var watching: [NSObjectProtocol] = []
 
     private init() {
+        films.changed = { [weak self] in Task { await self?.tellFilms() } }
         page.heard = { [weak self] in self?.heard($0) }
         func on(_ n: Notification.Name, _ f: @escaping @MainActor (Emmaus) -> Void) { watching.append(NotificationCenter.default.addObserver(forName: n, object: nil, queue: .main) { _ in MainActor.assumeIsolated { f(Emmaus.shared) } }) }
         on(UIApplication.didEnterBackgroundNotification) { $0.asleep() }
@@ -44,7 +46,7 @@ struct Root: View {
     private func heard(_ m: [String: Any]) {
         func json<T: Decodable>(_ k: String, _: T.Type) -> T? { (m[k] as? String).flatMap { try? JSONDecoder().decode(T.self, from: Data($0.utf8)) } }
         switch m["do"] as? String {
-        case "ready": Log.note("page: ready"); reader(); Task { await downloads.resume(); if let r = resume { await wake(r) } else if voice.state != .off, UIApplication.shared.applicationState == .active { await meet(turn) } }
+        case "ready": Log.note("page: ready"); reader(); Task { await tellFilms(); await downloads.resume(); if let r = resume { await wake(r) } else if voice.state != .off, UIApplication.shared.applicationState == .active { await meet(turn) } }
         case "face":
             guard let f = json("face", Face.self) else { return Log.note("page: a face that cannot be read") }
             UIApplication.shared.isIdleTimerDisabled = f.awake
@@ -72,13 +74,14 @@ struct Root: View {
     func type(_ s: String) { Task { await page.ask("iphone.type(t)", ["t": s]) } }
     func choose(_ n: Int, _ v: String) { Task { await page.ask("iphone.choose(n, v)", ["n": n, "v": v]) } }
     func room(_ h: CGFloat) { page.run("iphone.tab(\(Int(h)))") }
+    private func tellFilms(again: Bool = false) async { let m = await films.open(again: again); await page.ask("if (typeof iphone === 'object' && iphone) iphone.films(m)", ["m": m]) }
     private func reader() { page.run("iphone.reader(\(UIAccessibility.isVoiceOverRunning || UserDefaults.standard.bool(forKey: "reader")))") }
     func sheetGone() { page.run("iphone.shut()") }
 
     // MARK: a locked phone. The page sleeps and its film stops, so the narration goes on by itself from the same second
 
     private func asleep() {
-        turn += 1; let mine = turn; guard at != nil || voice.state != .off else { return }
+        away = true; turn += 1; let mine = turn; guard at != nil || voice.state != .off else { return }
         if voice.state == .off, let a = at, a.on { let t = a.t + min(1, ProcessInfo.processInfo.systemUptime - a.told); Log.note("asleep: the voice goes on from \(a.i) \(t.short)"); voice.until = a.until; voice.speak(a.i, at: t) }
         let on = voice.state != .off; slept = !on; if !on { Log.note("asleep: paused, so nothing goes on") }
         Task { // the page's film would keep the lock screen for itself, and could be started there. It says that it has stopped only while the page is kept awake a little
@@ -90,9 +93,8 @@ struct Root: View {
 
     private func awake() {
         turn += 1; let mine = turn; page.view.setAllMediaPlaybackSuspended(false)
-        Task { await downloads.resume() }
-        guard voice.i != nil else { if slept, let a = at { slept = false; Task { await wake((a.i, a.t, false)) } }; return }
-        Task { await meet(mine) }
+        Task { await downloads.resume() }; guard away else { return }; away = false; let quiet = voice.i == nil, paused = slept; slept = false
+        Task { await tellFilms(again: true); if quiet { if paused, let a = at { await wake((a.i, a.t, false)) } } else { await meet(mine) } }
     }
 
     /// The voice goes on speaking while the page makes the film ready a little ahead of it. When the voice gets there, the film goes on in its place.
@@ -134,6 +136,8 @@ struct Face: Decodable, Equatable {
         return true
     }
     func application(_ a: UIApplication, supportedInterfaceOrientationsFor w: UIWindow?) -> UIInterfaceOrientationMask { Self.mask }
+
+    func application(_ a: UIApplication, handleEventsForBackgroundURLSession id: String, completionHandler: @escaping () -> Void) { Emmaus.shared.films.finished = completionHandler }
 
     static func to(_ y: Bool) {
         wide = y; was = UIDevice.current.orientation; set(y ? .landscape : .portrait)

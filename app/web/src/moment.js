@@ -37,7 +37,7 @@ const Moment = (() => {
   function slide(e) { const b = $('verse'), w = $('vw'), h = w.offsetHeight, r = b.clientHeight - 34, over = Math.max(0, h - r), y = e ? e.offsetTop - w.offsetTop : 0; w.style.transform = over ? `translateY(${over - clamp(y - r * .45, 0, over)}px)` : ''; }
 
   /* ---------- sound and film ---------- */
-  function source(i, s) { v.classList.remove('on'); f = i; born = performance.now(); v.textContent = ''; v.removeAttribute('src'); const q = document.createElement('source'); q.type = 'video/mp4'; q.src = FILMS[i].url + '#t=' + s.toFixed(2); q.onerror = lost; v.append(q); v.load(); seek = s; }
+  function source(i, s) { v.classList.remove('on'); f = i; born = performance.now(); v.textContent = ''; v.removeAttribute('src'); const q = document.createElement('source'); q.type = 'video/mp4'; q.src = filmUrl(FILMS[i]) + '#t=' + s.toFixed(2); q.onerror = lost; v.append(q); v.load(); seek = s; }
   function lost() { if (gone || how !== 'film') return; if (tries++ < 2 && navigator.onLine !== false) { source(spot.get(u.id)[0], at() + t); if (want) v.play().catch(() => { }); } else voice(); }
   function voice() { how = 'voice'; v.classList.remove('on'); v.textContent = ''; v.load(); f = -1; note('The film can’t be reached right now. Here are the painting and the voice.'); if (want) { wakeAudio(); speak(u, t); } }
   function run() { // called by a tap: an iPhone gives sound only then

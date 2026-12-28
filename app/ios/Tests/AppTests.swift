@@ -96,7 +96,8 @@ final class AppTests: XCTestCase {
     // MARK: a part kept on the phone
 
     func testDownloads() {
-        home(); press("hkeep", 3); let keep = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Keep ' AND label ENDSWITH 'MB'")).firstMatch; XCTAssert(keep.waitForExistence(timeout: 40), "nothing to keep"); say("offered: \(keep.label)"); let name = keep.label.components(separatedBy: ",")[0].dropFirst(5); keep.tap()
+        home(); press("hkeep", 3); let keep = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Keep ' AND NOT (label CONTAINS 'phone')")).firstMatch; XCTAssert(keep.waitForExistence(timeout: 40), "nothing to keep"); let name = keep.label.dropFirst(5); keep.tap(); wait(1.5); shot("what to keep")
+        let choice = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Paintings and voice'")).firstMatch; XCTAssert(choice.waitForExistence(timeout: 10), "no choice"); say("offered: \(choice.label) of \(name)"); choice.tap()
         let have = app.buttons["\(name) is on this phone"].firstMatch; XCTAssert(have.waitForExistence(timeout: 120), "the part was not fetched"); shot("part kept"); shut(); app.terminate()
         mac("/away?1"); app.launchArguments += ["-films", "off"]; home(); shot("story offline"); press("hgo", 12); let a = verse; shot("moment offline"); wait(14); say("offline: from \(a) to \(verse)"); XCTAssertNotEqual(a, verse); mac("/away?0")
     }

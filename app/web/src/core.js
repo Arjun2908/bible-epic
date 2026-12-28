@@ -9,6 +9,7 @@ const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('emmaus
 let X, ALL = [], U = [], LOOK = {}, UI = null; // the index, the episodes, where to look in each painting, covers and portraits
 const later = [], on = (k, f) => later.push(f), pos = { t: 0 }; // what src/voice.js asks for
 const byId = new Map(), num = n => n.toLocaleString('en-US');
+const filmUrl = q => (window.filmAt && filmAt(q)) || q.url; // the iPhone app may have the film on the phone
 const json = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); };
 // three descriptions came out of the data with a word in the wrong place
 const REPAIR = [['s01e01a', 57, 'An empty sunlit clearing in a garden of fruit trees and flowers, a single great shaft of golden-white light falling from above onto the grass at its centre.'], ['s01e01b', 23, 'Saplings push up through dark garden soil and rise into young trees, their leaves unfurling, golden light from above.'], ['s08e07c', 8, 'Simon Peter by dim moonlight, half awake, his eyes heavy, struggling to stay awake.']];

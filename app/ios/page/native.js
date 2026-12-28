@@ -17,6 +17,7 @@ const iphone = (() => {
     cine: [['cx', 'round', 'xmark'], ['cb', 'round', 'chevron.left'], ['cp', 'play', 'play.fill'], ['cn', 'round', 'chevron.right']], echo: [['ex', 'round', 'xmark'], ['eb', 'side', 'chevron.left'], ['et', 'title', ''], ['en', 'side', 'chevron.right']],
   };
   const MID = new Set(['mb', 'mp', 'mn', 'mmore', 'mecho', 'cb', 'cp', 'cn']); // these step aside while someone looks around in the filmstrip
+  let kept = {}; window.filmAt = q => kept[q.id]; // films that are on this phone
   window.turnPhone = on => send('turn', { on }); window.ribbonTick = () => { if (Moment.on) send('tick'); };
   const M = $('moment'), seen = e => !e.closest('[hidden]') && getComputedStyle(e).display !== 'none';
   let last = '', busy = false, reader = false;
@@ -69,6 +70,7 @@ const iphone = (() => {
     wake: (i, t, on) => { const u = ALL[i]; if (!u || u.blank) return; if (!Moment.on) openMoment(u, t, { play: on }); else if (on) Moment.travel(u, t); else Moment.stay(u, t); },
     // the app's voice is speaking. Answers with the second at which the film stands ready, or null if it cannot; join() lets it run
     meet: (i, t) => { const u = ALL[i]; if (!u || u.blank) return null; if (!Moment.on) openMoment(u, t, { play: false }); return new Promise(r => { setTimeout(() => r(null), 15000); Moment.meet(u, t, x => { if (x === 'part') { send('part'); r(null); } else r(x); }); }); },
+    films: m => { kept = m; },
     join: () => Moment.join(),
     reader: on => { reader = window.keepControls = on; soon(); }, // VoiceOver: buttons that go away by themselves would be lost
     get state() { return { view, moment: Moment.on ? Moment.state : null, verse: $('vrt').textContent }; },
