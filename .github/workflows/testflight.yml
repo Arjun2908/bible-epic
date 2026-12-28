@@ -4,6 +4,11 @@ name: testflight
 #   APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY (the whole text of the .p8 file). Without them it only builds.
 on:
   workflow_dispatch:
+    inputs:
+      mac:
+        description: Which Mac. If none is free, try the other one
+        type: choice
+        options: [macos-26, macos-15]
 permissions:
   contents: read
 concurrency:
@@ -11,7 +16,7 @@ concurrency:
 jobs:
   app:
     if: github.ref == 'refs/heads/main'
-    runs-on: macos-15
+    runs-on: ${{ inputs.mac }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -22,7 +27,7 @@ jobs:
       - name: Build
         run: |
           set -o pipefail
-          X=$(for x in /Applications/Xcode_*.app; do v=$(DEVELOPER_DIR=$x/Contents/Developer xcrun --sdk iphoneos --show-sdk-version 2> /dev/null); case $v in 2[6-9]*) echo "$v $x";; esac; done | sort -V | tail -1 | cut -d' ' -f2)
+          X=$(for x in /Applications/Xcode_*.app; do v=$(DEVELOPER_DIR=$x/Contents/Developer xcrun --sdk iphoneos --show-sdk-version 2> /dev/null); case $v in 26*) echo "$v $x";; esac; done | sort -V | tail -1 | cut -d' ' -f2)
           echo "DEVELOPER_DIR=$X/Contents/Developer" >> "$GITHUB_ENV"; export DEVELOPER_DIR=$X/Contents/Developer; xcodebuild -version
           cd app/ios && xcodegen --quiet
           # not signed here: the hand-over signs it with a certificate that Apple keeps
