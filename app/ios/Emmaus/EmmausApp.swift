@@ -73,7 +73,7 @@ struct Root: View {
 
     private func asleep() { if let a = at, a.on { Log.note("asleep: the voice goes on from \(a.i) \(a.t.short)"); voice.until = a.until; voice.speak(a.i, at: a.t)
         Task { // the page's film would keep the lock screen for itself
-            let r = await page.ask("Moment.sleep(); return document.hidden + ' ' + $('film').readyState"); Log.note("asleep: the film is let go, \(r ?? "no answer")"); voice.shout()
+            let r = await page.ask("Moment.sleep(true); return document.hidden + ' ' + $('film').readyState"); Log.note("asleep: the film is let go, \(r ?? "no answer")"); voice.shout()
         } } }
     private func awake() {
         Task { await downloads.resume() }
