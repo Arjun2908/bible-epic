@@ -72,8 +72,8 @@ struct Root: View {
     // MARK: a locked phone. The page sleeps and its film stops, so the narration goes on by itself from the same second
 
     private func asleep() { if let a = at, a.on { Log.note("asleep: the voice goes on from \(a.i) \(a.t.short)"); voice.until = a.until; voice.speak(a.i, at: a.t)
-        Task { // the page's film would keep the lock screen for itself
-            let r = await page.ask("Moment.sleep(true); return document.hidden + ' ' + $('film').readyState"); await page.view.setAllMediaPlaybackSuspended(true); Log.note("asleep: the film is let go, \(r ?? "no answer")"); voice.shout()
+        Task { // the page's film would keep the lock screen for itself. It says that it has stopped only while the page is kept awake a little
+            let r = await page.ask("Moment.sleep(true); await new Promise(r => setTimeout(r, 4000)); return document.hidden + ' ' + $('film').readyState"); await page.view.setAllMediaPlaybackSuspended(true); Log.note("asleep: the film is let go, \(r ?? "no answer")"); voice.shout()
         } } }
     private func awake() {
         page.view.setAllMediaPlaybackSuspended(false)
