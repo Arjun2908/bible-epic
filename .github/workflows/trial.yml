@@ -1,0 +1,40 @@
+name: free trial
+# Can the missing paintings and better voices be made for nothing, with open models on a free machine? Results go to the branch pictures/trial-*. No paid service is called.
+on:
+  push:
+    branches: ['trial/free']
+permissions:
+  contents: write
+jobs:
+  paint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy: {fail-fast: false, matrix: {model: [klein, zimage]}}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools and model
+        run: |
+          grep -m1 "model name" /proc/cpuinfo; nproc; free -g | head -2
+          git clone -q --depth 1 --recursive --shallow-submodules https://github.com/leejet/stable-diffusion.cpp /tmp/sd && cmake -S /tmp/sd -B /tmp/sd/b -DCMAKE_BUILD_TYPE=Release > /dev/null && cmake --build /tmp/sd/b -j4 --target sd-cli > /dev/null && cp /tmp/sd/b/bin/sd-cli .
+          mkdir models; H=https://huggingface.co; g() { curl -sSfL --retry 3 -o "models/$1" "$H/$2" && ls -la "models/$1"; }
+          g qwen.gguf unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+          if [ ${{ matrix.model }} = klein ]; then g klein.gguf leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf; g vae2.safetensors Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors; else g zimage.gguf leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf; g ae.safetensors Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors; fi
+      - run: python3 trial/paint.py ${{ matrix.model }} out
+      - &send
+        name: Send
+        if: always()
+        env: {GH_TOKEN: '${{ github.token }}', B: 'pictures/trial-${{ github.job }}-${{ matrix.model || matrix.kind }}'}
+        run: |
+          ls out/* || exit 0; mkdir -p s; for f in out/*; do case $f in *.png) ffmpeg -loglevel error -y -i $f -q:v 3 s/$(basename $f .png).jpg;; *) cp $f s/;; esac; done
+          cd s && git init -q -b x && git add . && git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "free trial" && git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "x:refs/heads/$B"
+  voices:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: {fail-fast: false, matrix: {kind: [kokoro, qwen]}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -q ffmpeg sox > /dev/null; pip install -q kokoro-onnx soundfile scipy; for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSfLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+          if [ ${{ matrix.kind }} = qwen ]; then pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q qwen-tts; fi
+      - run: python3 trial/voices.py out $([ ${{ matrix.kind }} = qwen ] && echo qwen)
+      - *send
