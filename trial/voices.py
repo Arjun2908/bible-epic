@@ -36,7 +36,10 @@ if len(sys.argv)<3:
             for s in b['segs']:
                 for w in re.findall(r"(?<![.!?“‘] )(?<!^)\b[A-Z][a-z]+(?:-[A-Z][a-z]+)*\b",s['text']): W[w]=W.get(w,0)+1
     from kokoro_onnx.tokenizer import Tokenizer
-    T=Tokenizer(); open(OUT+'/names.txt','w').write('\n'.join(f"{w}\t{n}\t{T.phonemize(w,'en-gb')}" for w,n in sorted(W.items(),key=lambda x:-x[1])))
+    T=Tokenizer(); p=T.phonemize("Then Pilate took Jesus and had Him flogged. Pilate answered, What I have written, I have written.",'en-gb'); w=T.phonemize('Pilate','en-gb').strip(); print('PILATE',w,p)
+    for name,q in (('pilate-now',p),('pilate-new',p.replace(w,'pˈaɪlət'))):
+        s,sr=k.create(q,voice='bm_george',speed=.88,lang='en-gb',is_phonemes=True); sf.write('t.wav',s,sr); subprocess.run(['ffmpeg','-y','-loglevel','error','-i','t.wav','-b:a','96k',f'{OUT}/{name}.mp3'],check=True)
+    open(OUT+'/names.txt','w').write('\n'.join(f"{w}\t{n}\t{T.phonemize(w,'en-gb')}" for w,n in sorted(W.items(),key=lambda x:-x[1])))
 else:
     import torch; from qwen_tts import Qwen3TTSModel
     m=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign',device_map='cpu',dtype=torch.float32)
