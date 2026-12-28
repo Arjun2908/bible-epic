@@ -32,7 +32,7 @@ jobs:
           cd app/ios && xcodegen --quiet
           # not signed here: the hand-over signs it with a certificate that Apple keeps
           xcodebuild archive -project Emmaus.xcodeproj -scheme Emmaus -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/Emmaus.xcarchive" CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=${{ github.run_number }} > "$RUNNER_TEMP/build.txt" 2>&1 || { grep -E "error:" "$RUNNER_TEMP/build.txt" | head -20; tail -20 "$RUNNER_TEMP/build.txt"; exit 1; }
-          A="$RUNNER_TEMP/Emmaus.xcarchive/Products/Applications/Emmaus.app"; du -sh "$A"; ls "$A"; for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion MinimumOSVersion CFBundleIcons DTSDKName ITSAppUsesNonExemptEncryption; do echo "$k: $(/usr/libexec/PlistBuddy -c "Print :$k" "$A/Info.plist" | tr '\n' ' ')"; done
+          A="$RUNNER_TEMP/Emmaus.xcarchive/Products/Applications/Emmaus.app"; du -sh "$A"; ls "$A"; for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion MinimumOSVersion UIDeviceFamily DTSDKName ITSAppUsesNonExemptEncryption; do echo "$k: $(/usr/libexec/PlistBuddy -c "Print :$k" "$A/Info.plist" | tr '\n' ' ')"; done
       - name: Hand over to TestFlight
         env:
           TEAM: ${{ secrets.APPLE_TEAM_ID }}

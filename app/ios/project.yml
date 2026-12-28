@@ -6,7 +6,6 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    TARGETED_DEVICE_FAMILY: "1"
     MARKETING_VERSION: "0.1"
     CURRENT_PROJECT_VERSION: "1"
     ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
@@ -20,7 +19,7 @@ targets:
       - { path: page, type: folder, buildPhase: resources }      # what makes the page part of the app
       - { path: fonts/Marcellus-Regular.ttf, buildPhase: resources }
       - { path: data, type: folder, buildPhase: resources }     # a packed edition put here goes into the app itself (data/README.txt)
-    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: io.github.arjun2908.bibleepic } }    # for ever: Apple knows the app by it. The name of the app is not in it, because that may still change
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: io.github.arjun2908.bibleepic, TARGETED_DEVICE_FAMILY: "1" } }    # for ever: Apple knows the app by it. The name of the app is not in it, because that may still change
     info:
       path: Emmaus/Info.plist
       properties:
