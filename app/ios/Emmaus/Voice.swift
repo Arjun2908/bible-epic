@@ -36,6 +36,7 @@ import UIKit
 
     /// The page is awake again and speaks for itself.
     func leave() { held = now; work?.cancel(); state = .off; node.stop(); engine.stop(); beat?.cancel(); beat = nil; i = nil; until = nil; LockScreen.shared.leave(self) }
+    func shout() { shown = "" } // say everything on the lock screen again
     func play() { if state == .off, let i { speak(i, at: held) } }
     func pause() { guard state != .off else { return }; held = now; work?.cancel(); state = .off; node.stop(); beat?.cancel(); beat = nil; show() }
     func skip(_ way: Int) {

@@ -66,12 +66,15 @@ struct Root: View {
     func type(_ s: String) { Task { await page.ask("iphone.type(t)", ["t": s]) } }
     func choose(_ n: Int, _ v: String) { Task { await page.ask("iphone.choose(n, v)", ["n": n, "v": v]) } }
     func room(_ h: CGFloat) { page.run("iphone.tab(\(Int(h)))") }
-    private func reader() { page.run("iphone.reader(\(UIAccessibility.isVoiceOverRunning))") }
+    private func reader() { page.run("iphone.reader(\(UIAccessibility.isVoiceOverRunning || UserDefaults.standard.bool(forKey: "reader")))") }
     func sheetGone() { page.run("iphone.shut()") }
 
     // MARK: a locked phone. The page sleeps and its film stops, so the narration goes on by itself from the same second
 
-    private func asleep() { if let a = at, a.on { Log.note("asleep: the voice goes on from \(a.i) \(a.t.short)"); voice.until = a.until; voice.speak(a.i, at: a.t) } }
+    private func asleep() { if let a = at, a.on { Log.note("asleep: the voice goes on from \(a.i) \(a.t.short)"); voice.until = a.until; voice.speak(a.i, at: a.t)
+        Task { // the page's film would keep the lock screen for itself
+            let r = await page.ask("Moment.sleep(); return document.hidden + ' ' + $('film').readyState"); Log.note("asleep: the film is let go, \(r ?? "no answer")"); voice.shout()
+        } } }
     private func awake() {
         Task { await downloads.resume() }
         guard let i = voice.i else { return }; let t = voice.now, on = voice.state != .off; voice.leave()

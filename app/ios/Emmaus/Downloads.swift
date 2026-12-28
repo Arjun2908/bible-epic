@@ -46,7 +46,7 @@ struct DownloadsScreen: View {
                 Section { Text("A part you keep can be seen, read and heard without a connection. Its film still needs one.").foregroundStyle(.secondary) }.listRowBackground(Color.clear)
                 section("The story, in order", false); section("The companion", true)
             }
-            .scrollContentBackground(.hidden).navigationBarTitleDisplayMode(.inline)
+            .scrollContentBackground(.hidden).contentMargins(.top, 0, for: .scrollContent).listSectionSpacing(14).navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .principal) { Text("Keep on this phone").font(.title(23)).accessibilityAddTraits(.isHeader) }
                 ToolbarItem(placement: .topBarTrailing) { Button(role: .close) { dismiss() } }

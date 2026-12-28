@@ -28,9 +28,9 @@ final class AppTests: XCTestCase {
     var verse: String { page.staticTexts.matching(NSPredicate(format: "label MATCHES %@", "[1-3A-Z][A-Za-z ]+ [0-9]+:[0-9–-]+ ?")).allElementsBoundByIndex.map(\.label).first ?? "none" }
 
     func home() { app.launch(); XCTAssert(b("hgo").waitForExistence(timeout: 90), "the app did not open"); wait(2) }
-    func go(_ ref: String) {
+    func go(_ ref: String, _ then: Double = 6) {
         tab("Search", 2); let f = app.searchFields.firstMatch; XCTAssert(f.waitForExistence(timeout: 10), "no field to search in"); f.tap(); f.typeText(ref + "\n"); wait(4)
-        let hit = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", ref + ",")).firstMatch; XCTAssert(hit.waitForExistence(timeout: 20), "\(ref) was not found"); hit.tap(); XCTAssert(b("mp").waitForExistence(timeout: 20), "no moment"); wait(6); say("at \(verse)")
+        let hit = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", ref + ",")).firstMatch; XCTAssert(hit.waitForExistence(timeout: 20), "\(ref) was not found"); hit.tap(); XCTAssert(b("mp").waitForExistence(timeout: 20), "no moment"); wait(then); say("at \(verse)")
     }
 
     // MARK: every page, for the eye
@@ -45,12 +45,12 @@ final class AppTests: XCTestCase {
     }
 
     func testMoment() {
-        home(); press("hgo", 8); shot("moment"); say("reading \(verse)"); let a = verse; press("mn", 5); say("next: \(verse)"); XCTAssertNotEqual(a, verse); shot("next verse")
+        app.launchArguments += ["-reader", "YES"]; home(); press("hgo", 8); shot("moment"); say("reading \(verse)"); let a = verse; press("mn", 5); say("next: \(verse)"); XCTAssertNotEqual(a, verse); shot("next verse")
         press("mmore", 2); shot("this painting"); app.swipeUp(); wait(1); shot("this painting large"); shut(); press("mp"); XCTAssertEqual(b("mp").label, "Play"); shot("paused"); press("mp")
-        press("mf", 2); shot("film upright"); wait(4); at(0.5, 0.3).tap(); at(0.9, 0.1).tap(); XCTAssert(b("mp").waitForExistence(timeout: 15), "no way out of the film")
+        press("mf", 2); shot("film upright"); press("cx"); XCTAssert(b("mp").waitForExistence(timeout: 15), "no way out of the film")
         XCUIDevice.shared.orientation = .landscapeLeft; wait(4); shot("film sideways"); XCUIDevice.shared.orientation = .portrait; XCTAssert(b("mp").waitForExistence(timeout: 20), "turned back, the words are not there"); shot("turned back")
         drag(0.5, 0.25, 0.5, 0.8); XCTAssert(b("hgo").waitForExistence(timeout: 15), "drawing it down did not close it"); XCTAssertEqual(b("hgo").label, "Continue"); shot("closed")
-        go("Genesis 22:8"); shot("a verse with an echo"); if b("mecho").exists { press("mecho", 2); shot("its echo"); press("ex") } else { XCTFail("no echo") }
+        go("Genesis 22:8", 0.5); press("mecho", 2); shot("its echo"); press("ex"); shot("a verse with an echo")
     }
 
     /// iOS ends the page when memory runs out. It comes back to the same second.
@@ -61,7 +61,7 @@ final class AppTests: XCTestCase {
     /// Started from outside, because an app that a test has started may be kept awake by the test.
     func testLocked() {
         app.launch(); app.terminate(); mac("/simctl", #"["launch","app.emmaus.Emmaus","-data","\#(host)"]"#); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1")
-        lock(25); shot("lock screen"); pauseAndPlay(); lock(40); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation") && !verse.hasSuffix(" 19:1"), "the page did not follow the voice"); XCTAssertEqual(b("mp").label, "Pause")
+        lock(25); shot("lock screen"); say("on the lock screen: \(((try? front.snapshot()).map(everything) ?? []).map(\.label).prefix(30))"); pauseAndPlay(); lock(40); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation") && !verse.hasSuffix(" 19:1"), "the page did not follow the voice"); XCTAssertEqual(b("mp").label, "Pause")
     }
     func press() { XCUIDevice.shared.perform(Selector(("pressLockButton"))) }
     func lock(_ s: Double) { say("locked"); press(); wait(s); say("woken"); press(); wait(3) }
