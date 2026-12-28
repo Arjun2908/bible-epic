@@ -9,7 +9,9 @@ import UIKit
     var going: Bool { state != .off }
 
     private let engine = AVAudioEngine(), node = AVAudioPlayerNode(), format = AVAudioFormat(standardFormatWithSampleRate: 24_000, channels: 1)!
-    private var unit: Story.Unit?, episode: Episode?, held = 0.0 { didSet { heldAt = ProcessInfo.processInfo.systemUptime } }, heldAt = 0.0, shown = "", queue: [(at: Double, from: Double, to: Double)] = [] // seconds of the player, seconds of the episode
+    private var unit: Story.Unit?, episode: Episode?, shown = "", queue: [(at: Double, from: Double, to: Double)] = [] // seconds of the player, seconds of the episode
+    private var heldAt = 0.0
+    private var held = 0.0 { didSet { heldAt = ProcessInfo.processInfo.systemUptime } } // the last second that is known, and when that was
     private var work: Task<Void, Never>?, beat: Task<Void, Never>?, watching: NSObjectProtocol?
     private static let loud = Place.json("loudness.json", [String: Double].self) ?? [:]
 
