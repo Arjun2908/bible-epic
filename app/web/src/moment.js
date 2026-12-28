@@ -71,7 +71,8 @@ const Moment = (() => {
   async function budget(n) { let w = u, left = n * 60, x = t; while (w && w.s - x < left && U[w.i + 1]) { left -= w.s - x; w = U[w.i + 1]; x = 0; } try { await data(w); } catch { return; } let B = w.d.beats[0]; for (const q of w.d.beats) if (last_(q) <= x + left && last_(q) > x) B = q; stopAt = { i: w.i, t: last_(B) + .4, n, say: `Ends after ${B[0]}.` }; }
   let hushed = false; const hush_ = on => { if (on) { hushed = want; rest(); } else if (hushed) { hushed = false; run(); } };
   function travel(w, x) { change(w, x).then(() => { }); run(); title(); }
-  const sleep = sure => { if (gone || !(want || sure) || how !== 'film') return; f = -1; v.classList.remove('on'); v.textContent = ''; v.load(); if (navigator.mediaSession) try { navigator.mediaSession.metadata = null; navigator.mediaSession.playbackState = 'none'; } catch { } }; // the iPhone app speaks by itself then, and the lock screen is for its voice
+  const sleep = sure => { if (sure && AC) { AC.close().catch(() => { }); AC = null; } // an open sound engine counts as a player too
+    if (gone || !(want || sure) || how !== 'film') return; f = -1; v.classList.remove('on'); v.textContent = ''; v.load(); if (navigator.mediaSession) try { navigator.mediaSession.metadata = null; navigator.mediaSession.playbackState = 'none'; } catch { } }; // the iPhone app speaks by itself then, and the lock screen is for its voice
   const stay = (w, x) => { rest(); if (w === u) jump(x); else change(w, x); };
   v.addEventListener('loadedmetadata', () => { if (seek != null && Math.abs(v.currentTime - seek) > .6) v.currentTime = seek; });
   v.addEventListener('pause', () => { if (!gone && want && !telling && how === 'film' && !v.seeking && !document.hidden && v.readyState > 2 && !v.ended) { want = false; face(); } });

@@ -43,6 +43,9 @@ import UIKit
         try s.setCategory(.playback, mode: .spokenAudio); try s.setActive(true)
     }
 
+    /// The system gives the lock screen to whoever began to play last. So begin again.
+    func claim(_ o: any Sounding) throws { let c = MPNowPlayingInfoCenter.default(); c.playbackState = .stopped; c.nowPlayingInfo = nil; try take(o) }
+
     func leave(_ o: any Sounding) { guard owner === o else { return }; owner = nil; MPNowPlayingInfoCenter.default().nowPlayingInfo = nil }
 
     func show(_ o: any Sounding, title: String, verse: String, at t: Double, of s: Double, playing: Bool) {
