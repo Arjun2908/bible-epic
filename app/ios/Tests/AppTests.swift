@@ -74,7 +74,7 @@ final class AppTests: XCTestCase {
         for n in 1...3 {
             let all = (try? front.snapshot()).map(everything) ?? []
             guard let x = all.first(where: { $0.elementType == .button && $0.label == b }), let card = all.first(where: { $0.label.contains("Revelation") }) else { say("no button \(b), only \(all.filter { $0.elementType == .button }.map(\.label))"); wait(3); continue }
-            front.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap(); let title = String(card.label.prefix(9)), at = mac("/find", title).split(separator: " ").compactMap { Double($0) }; guard at.count == 2 else { say("the card \(card.label) is not on the picture"); continue }
+            front.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap(); let at = mac("/find", "Babylon").split(separator: " ").compactMap { Double($0) }; guard at.count == 2 else { say("the card \(card.label) is not on the picture"); continue }
             let H = front.frame.height, y = CGFloat(at[1]) * H - (card.frame.minY + 11) + x.frame.midY, X = x.frame.midX + 14 // the card is 14 points from the edge
             front.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: X, dy: y)).tap(); let ok = done().waitForExistence(timeout: 12)
             say("pressed \(b) at \(Int(X)), \(Int(y)), try \(n): \(ok ? "it worked" : "nothing happened")"); if ok { return }
