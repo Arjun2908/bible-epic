@@ -60,12 +60,12 @@ final class AppTests: XCTestCase {
 
     /// Started from outside, because an app that a test has started may be kept awake by the test.
     func testLocked() {
-        app.launch(); app.terminate(); mac("/simctl", #"["launch","app.emmaus.Emmaus","-data","\#(host)"]"#); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1")
+        app.launch(); app.terminate(); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic","-data","\#(host)"]"#); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1")
         lock(25); shot("lock screen"); say("on the lock screen: \(((try? front.snapshot()).map(everything) ?? []).map(\.label).prefix(30))"); pauseAndPlay(); lock(40); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation") && !verse.hasSuffix(" 19:1"), "the page did not follow the voice"); XCTAssertEqual(b("mp").label, "Pause")
     }
     func press() { XCUIDevice.shared.perform(Selector(("pressLockButton"))) }
     func lock(_ s: Double) { say("locked"); press(); wait(s); say("woken"); press(); wait(3) }
-    func open() { XCUIDevice.shared.press(.home); wait(2); mac("/simctl", #"["launch","app.emmaus.Emmaus"]"#); wait(6) }
+    func open() { XCUIDevice.shared.press(.home); wait(2); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic"]"#); wait(6) }
     /// Pause and Play must each turn into the other; otherwise the press did not reach the app.
     func pauseAndPlay() { push("Pause") { self.front.buttons["Play"] }; shot("lock screen paused"); push("Play") { self.front.buttons["Pause"] } }
     /// The system gives the places on the player's card and not on the screen, so the title is looked for on a picture of the screen. The first touch,

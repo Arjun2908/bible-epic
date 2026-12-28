@@ -1,7 +1,7 @@
 # The Xcode project is made from this file: run `xcodegen` in this folder. See README.md.
 name: Emmaus
 options:
-  bundleIdPrefix: app.emmaus
+  bundleIdPrefix: io.github.arjun2908
   deploymentTarget: { iOS: "26.0" }
 settings:
   base:
@@ -20,6 +20,7 @@ targets:
       - { path: page, type: folder, buildPhase: resources }      # what makes the page part of the app
       - { path: fonts/Marcellus-Regular.ttf, buildPhase: resources }
       - { path: data, type: folder, buildPhase: resources }     # a packed edition put here goes into the app itself (data/README.txt)
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: io.github.arjun2908.bibleepic } }    # for ever: Apple knows the app by it. The name of the app is not in it, because that may still change
     info:
       path: Emmaus/Info.plist
       properties:
@@ -33,7 +34,6 @@ targets:
         UIBackgroundModes: [audio]
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
         NSAppTransportSecurity: { NSAllowsLocalNetworking: true }
-        NSLocalNetworkUsageDescription: While the app is being built, its pictures and voice come from your own computer.
         ITSAppUsesNonExemptEncryption: false
   Tests:
     type: bundle.ui-testing

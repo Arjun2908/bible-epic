@@ -19,10 +19,10 @@ With a free account Apple lets the app run for **7 days**; then build and instal
 
 Sound with the screen locked needs only a line in `Info.plist`, which is there. I found no text that says whether a free account may use it, so that is **unverified**.
 
-## What a paid account adds
-It costs [99 US dollars a year](https://developer.apple.com/support/enrollment/). It brings TestFlight (others can try the app) and the App Store. Apps also stop expiring after a week (from memory, not checked).
+## On iPhones with TestFlight
+The workflow `testflight` builds the app on GitHub's free Mac and hands it to Apple; no Mac of one's own is needed. It is started by hand, from `main`. It needs an app record in App Store Connect with the bundle ID `io.github.arjun2908.bibleepic` and four repository secrets, which only Arjun enters (named at the top of `.github/workflows/testflight.yml`). Without them it builds and stops there. The build number is the number of the run.
 
-**The verse on the Home Screen is left out.** A widget is a second small program and can only learn the current verse through an app group, which [has to be registered with an Apple developer team](https://developer.apple.com/documentation/xcode/configuring-app-groups).
+The bundle ID is for ever once the first build is handed over. The name of the app can still change.
 
 ## How it is made
 | File | What it does |
