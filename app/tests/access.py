@@ -13,7 +13,7 @@ try:
   with sync_playwright() as p:
     b=p.chromium.launch(executable_path=shutil.which('google-chrome'),args=['--autoplay-policy=no-user-gesture-required','--mute-audio'])
     for size,px in ((390,844),16),((320,568),16),((390,844),30),((844,390),16),((1280,800),16):
-        c=b.new_context(viewport=dict(width=size[0],height=size[1]),has_touch=size[0]<1000,is_mobile=size[0]<1000,reduced_motion='reduce' if size[0]==320 else 'no-preference'); g=c.new_page(); g.set_default_timeout(20000); err=[]; g.on('pageerror',lambda e:err.append(str(e)[:200])); E=g.evaluate; at=f'{size[0]}x{size[1]}'+(' large letters' if px>16 else '')
+        c=b.new_context(viewport=dict(width=size[0],height=size[1]),has_touch=size[0]<1000,is_mobile=size[0]<1000,reduced_motion='reduce' if size[0]==320 else 'no-preference'); c.add_init_script("for(const [k,v] of [['welcomed',1],['hints',{strip:1,tap:1,film:1,close:1,eye:1,swipe:1,tabs:1,canvas:1,land:1}]])try{localStorage.setItem('emmaus.next.'+k,JSON.stringify(v))}catch{}"); g=c.new_page(); g.set_default_timeout(20000); err=[]; g.on('pageerror',lambda e:err.append(str(e)[:200])); E=g.evaluate; at=f'{size[0]}x{size[1]}'+(' large letters' if px>16 else '')
         def look(n):
             q=E(LOOK); ck(f'{at}: {n}',not q,q or ''); OUT and g.screenshot(path=f"{OUT}/{at.replace(' ','-')}-{n.replace(' ','-')}.jpg",type='jpeg',quality=75)
         g.goto('http://localhost:8836/'); g.wait_for_function('document.documentElement.dataset.ready'); px>16 and g.add_style_tag(content=f'html{{font-size:{px}px!important}}'); time.sleep(1); look('story')

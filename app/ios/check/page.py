@@ -6,7 +6,7 @@ srv=subprocess.Popen([sys.executable,H+'/../../tests/serve.py',sys.argv[1],str(P
 def ck(what,ok,x=''): print('ok ' if ok else 'BAD',what,x,flush=True); ok or bad.append(what)
 try:
   with sync_playwright() as p:
-    b=p.chromium.launch(executable_path=shutil.which('google-chrome'),args=['--autoplay-policy=no-user-gesture-required','--mute-audio']); g=b.new_context(viewport=dict(width=402,height=874),has_touch=True,is_mobile=True).new_page(); g.on('pageerror',lambda e:ck(f'page error: {e}',False)); g.set_default_timeout(30000)
+    b=p.chromium.launch(executable_path=shutil.which('google-chrome'),args=['--autoplay-policy=no-user-gesture-required','--mute-audio']); g=b.new_context(viewport=dict(width=402,height=874),has_touch=True,is_mobile=True).new_page(); g.add_init_script("for(const [k,v] of [['welcomed',1],['hints',{strip:1,tap:1,film:1,close:1,eye:1,swipe:1,tabs:1,canvas:1,land:1}]])try{localStorage.setItem('emmaus.next.'+k,JSON.stringify(v))}catch{}"); g.on('pageerror',lambda e:ck(f'page error: {e}',False)); g.set_default_timeout(30000)
     g.add_init_script("window.sent=[]; window.webkit={messageHandlers:{emmaus:{postMessage:m=>sent.push(JSON.parse(JSON.stringify(m)))}}}")
     def index(r): t=open(sys.argv[1]+'/index.html').read(); r.fulfill(body=t.replace('</head>','<link rel="stylesheet" href="page/native.css"></head>').replace('</body>','<script src="page/native.js"></script></body>'),content_type='text/html')
     g.route(f'http://localhost:{PORT}/',index); g.route('**/page/native.*',lambda r:r.fulfill(path=H+'/../page/'+r.request.url.split('/')[-1]))

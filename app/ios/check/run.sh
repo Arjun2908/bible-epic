@@ -18,7 +18,7 @@ swiftc -O "$IOS/check/find.swift" -o /tmp/find || echo "no find"
 xcrun simctl bootstatus "$UDID" -b > /dev/null
 python3 "$IOS/check/server.py" "$SITE" "$OUT" "$UDID" & SERVER=$!
 BAD=0
-for t in ${TESTS:-testMoment testPaused testLocked testLook testDownloads testPageEnds}; do
+for t in ${TESTS:-testWelcome testMoment testPaused testLocked testLook testDownloads testPageEnds}; do
   S=$(date '+%Y-%m-%d %H:%M:%S'); echo "=== $t"; xcodebuild test-without-building "${X[@]}" -only-testing "Tests/AppTests/$t" > "$OUT/$t.txt" 2>&1 && echo "PASSED $t" || { echo "FAILED $t"; grep -E 'error:' "$OUT/$t.txt" | sed 's/.*error: //' | head -8; BAD=1; }
   xcrun simctl spawn "$UDID" log show --start "$S" --style compact --predicate 'subsystem == "app.emmaus"' 2> /dev/null | grep app.emmaus: | sed -E 's/^[0-9-]+ ([0-9:.]+) .*\[app\.emmaus:app\] /\1 APP /' | tee -a "$OUT/app.txt"
   [ $t = testLocked ] && xcrun simctl spawn "$UDID" log show --start "$S" --info --style compact --predicate '(process == "mediaremoted" OR process == "SpringBoard") AND (eventMessage CONTAINS[c] "emmaus") AND (eventMessage CONTAINS "PlaybackState changed" OR eventMessage CONTAINS "setting supportedCommands" OR eventMessage CONTAINS[c] "sendcommand" OR eventMessage CONTAINS[c] "active player" OR eventMessage CONTAINS[c] "activeplayer" OR eventMessage CONTAINS[c] "elected")' 2> /dev/null | cut -c1-300 | head -40

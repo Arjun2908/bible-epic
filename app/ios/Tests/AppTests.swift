@@ -29,7 +29,14 @@ final class AppTests: XCTestCase {
     /// The verse that the page shows, such as "Revelation 19:11".
     var verse: String { page.staticTexts.matching(NSPredicate(format: "label MATCHES %@", "[1-3A-Z][A-Za-z ]+ [0-9]+:[0-9–-]+ ?")).allElementsBoundByIndex.map(\.label).first ?? "none" }
 
-    func home() { app.launch(); XCTAssert(b("hgo").waitForExistence(timeout: 90), "the app did not open"); wait(2) }
+    /// The tour greets a new phone. All tests but one step past it.
+    func home() { app.launch(); past(); XCTAssert(b("hgo").waitForExistence(timeout: 90), "the app did not open"); wait(2) }
+    func past() { let s = page.buttons["Skip the tour"].firstMatch; if s.waitForExistence(timeout: 45) { s.tap(); wait(1.5) } }
+    func testWelcome() {
+        app.launchArguments += ["-tour", "again"]; app.launch(); let go = page.buttons["Begin"].firstMatch; XCTAssert(go.waitForExistence(timeout: 90), "no welcome"); wait(1); shot("welcome"); go.tap(); wait(1.5); shot("where to begin")
+        page.buttons.matching(NSPredicate(format: "label BEGINSWITH 'With a story I know'")).firstMatch.tap(); wait(0.8); shot("flying in"); XCTAssert(b("mf").waitForExistence(timeout: 30), "the story did not open"); for n in 1...7 { wait(3); shot("first minute \(n)") }
+    }
+
     func go(_ ref: String, _ then: Double = 6) {
         tab("Search", 2); let f = app.searchFields.firstMatch; XCTAssert(f.waitForExistence(timeout: 10), "no field to search in"); f.tap(); f.typeText(ref + "\n"); wait(4)
         let hit = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", ref + ",")).firstMatch; XCTAssert(hit.waitForExistence(timeout: 20), "\(ref) was not found"); hit.tap(); XCTAssert(b("mp").waitForExistence(timeout: 20), "no moment"); wait(then); say("at \(verse)")
@@ -64,12 +71,12 @@ final class AppTests: XCTestCase {
 
     /// Started from outside, because an app that a test has started may be kept awake by the test.
     func testLocked() {
-        app.launch(); app.terminate(); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic","-data","\#(host)"]"#); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1")
+        app.launch(); app.terminate(); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic","-data","\#(host)"]"#); past(); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1")
         lock(25); shot("lock screen"); say("on the lock screen: \(((try? front.snapshot()).map(everything) ?? []).map(\.label).prefix(30))"); pauseAndPlay(); lock(40); open(); say("page now at \(verse)"); shot("page after the lock"); XCTAssert(verse.hasPrefix("Revelation") && !verse.hasSuffix(" 19:1"), "the page did not follow the voice"); XCTAssertEqual(b("mp").label, "Pause")
     }
     /// What was paused stays paused, whatever happens meanwhile.
     func testPaused() {
-        app.launch(); app.terminate(); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic","-data","\#(host)"]"#); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1"); press("mp", 0.1); XCUIDevice.shared.press(.home); wait(8); let a = verse
+        app.launch(); app.terminate(); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic","-data","\#(host)"]"#); past(); XCTAssert(b("hgo").waitForExistence(timeout: 90)); wait(2); go("Revelation 19:1"); press("mp", 0.1); XCUIDevice.shared.press(.home); wait(8); let a = verse
         lock(10); shot("lock screen, paused"); open(); wait(4); shot("paused before, paused after"); XCTAssertEqual(b("mp").label, "Play"); say("paused at \(a), now \(verse)"); press("mp", 6); shot("played again"); XCTAssertEqual(b("mp").label, "Pause")
         for n in 1...3 { XCUIDevice.shared.press(.home); wait(Double(n)); mac("/simctl", #"["launch","io.github.arjun2908.bibleepic"]"#); wait(1) }; wait(12); let c = verse; wait(9); say("in and out quickly: \(c), then \(verse)"); XCTAssertNotEqual(c, verse, "the film stands still"); shot("after going in and out")
     }

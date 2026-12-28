@@ -6,7 +6,7 @@ def ck(n,ok,x=''):
     global bad; bad+=not ok; print('ok ' if ok else 'BAD',n,x)
 try:
   with sync_playwright() as p:
-    b=p.chromium.launch(executable_path=shutil.which('google-chrome'),args=['--autoplay-policy=no-user-gesture-required','--mute-audio']); c=b.new_context(viewport=dict(width=390,height=844),device_scale_factor=2,has_touch=True,is_mobile=True); g=c.new_page(); err=[]; g.on('pageerror',lambda e:err.append(str(e)[:200])); s=c.new_cdp_session(g)
+    b=p.chromium.launch(executable_path=shutil.which('google-chrome'),args=['--autoplay-policy=no-user-gesture-required','--mute-audio']); c=b.new_context(viewport=dict(width=390,height=844),device_scale_factor=2,has_touch=True,is_mobile=True); c.add_init_script("for(const [k,v] of [['welcomed',1],['hints',{strip:1,tap:1,film:1,close:1,eye:1,swipe:1,tabs:1,canvas:1,land:1}]])try{localStorage.setItem('emmaus.next.'+k,JSON.stringify(v))}catch{}"); g=c.new_page(); err=[]; g.on('pageerror',lambda e:err.append(str(e)[:200])); s=c.new_cdp_session(g)
     def drag(x0,y0,x1,y1,n=12,hold=0):
         P=lambda x,y:[dict(x=x,y=y,id=1)]
         s.send('Input.dispatchTouchEvent',dict(type='touchStart',touchPoints=P(x0,y0)))

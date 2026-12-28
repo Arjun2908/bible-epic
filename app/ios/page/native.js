@@ -22,14 +22,14 @@ const iphone = (() => {
   const M = $('moment'), seen = e => !e.closest('[hidden]') && getComputedStyle(e).display !== 'none';
   let last = '', busy = false, reader = false;
   function face() {
-    busy = false; if (!view) return; const s = Moment.on ? Moment.state : null, cine = !!s && s.cine && !Echo.on; let set = Echo.on ? 'echo' : cine ? 'cine' : s ? 'moment' : view;
+    busy = false; if (!view) return; const s = Moment.on ? Moment.state : null, cine = !!s && s.cine && !Echo.on; let set = Welcome.on ? null : Echo.on ? 'echo' : cine ? 'cine' : s ? 'moment' : view;
     if ((set === 'moment' && M.style.transform) || (cine && !reader && !M.classList.contains('ctl')) || (set === 'home' && $('home').classList.contains('drag'))) set = null; // a page that is being drawn down takes its buttons along by letting them go
     const items = []; if (set) for (const [id, kind, icon] of SETS[set]) {
-      const e = $(id); if (!e || !seen(e) || (MID.has(id) && M.classList.contains('peek'))) continue; const r = e.getBoundingClientRect(); if (r.width < 2) continue; let sym = icon, text = e.tagName === 'H1' || kind === 'pill' || kind === 'solid' || kind === 'chip' || kind === 'name' ? e.textContent.trim() : '';
+      const e = $(id); if (!e || !seen(e) || (MID.has(id) && (M.classList.contains('peek') || M.classList.contains('hint')))) continue; const r = e.getBoundingClientRect(); if (r.width < 2) continue; let sym = icon, text = e.tagName === 'H1' || kind === 'pill' || kind === 'solid' || kind === 'chip' || kind === 'name' ? e.textContent.trim() : '';
       if (id === 'mp' || id === 'cp') sym = s.want ? 'pause.fill' : 'play.fill'; if (id === 'lname' && $('lch').style.display === 'none') sym = '';
       items.push({ id, kind, icon: sym, text, label: e.getAttribute('aria-label') || text, x: Math.round(r.x * 2) / 2, y: Math.round(r.y * 2) / 2, w: Math.round(r.width * 2) / 2, h: Math.round(r.height * 2) / 2 });
     }
-    const f = JSON.stringify({ tab: TAB[view], bar: !Moment.on && !Echo.on, cine, awake: !!s && s.want, items, note: $('note').hidden ? '' : $('note').textContent }); if (f !== last) { last = f; send('face', { face: f }); }
+    const f = JSON.stringify({ tab: TAB[view], bar: !Moment.on && !Echo.on && !Welcome.on, cine, awake: !!s && s.want, items, note: $('note').hidden ? '' : $('note').textContent }); if (f !== last) { last = f; send('face', { face: f }); }
   }
   const soon = () => { if (!busy) { busy = true; setTimeout(face, 40); } }; let late = 0;
   new MutationObserver(L => { for (const m of L) if (!(m.target.closest && m.target.closest('#vw,#covers,#shc'))) { soon(); clearTimeout(late); late = setTimeout(soon, 450); return; } }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden', 'class', 'aria-label', 'href'] });

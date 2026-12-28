@@ -46,7 +46,7 @@ struct Root: View {
     private func heard(_ m: [String: Any]) {
         func json<T: Decodable>(_ k: String, _: T.Type) -> T? { (m[k] as? String).flatMap { try? JSONDecoder().decode(T.self, from: Data($0.utf8)) } }
         switch m["do"] as? String {
-        case "ready": Log.note("page: ready"); reader(); Task { await tellFilms(); await downloads.resume(); if let r = resume { await wake(r) } else if voice.state != .off, UIApplication.shared.applicationState == .active { await meet(turn) } }
+        case "ready": Log.note("page: ready"); reader(); if UserDefaults.standard.string(forKey: "tour") == "again" { page.run("Hints.again(); Welcome.open()") }; Task { await tellFilms(); await downloads.resume(); if let r = resume { await wake(r) } else if voice.state != .off, UIApplication.shared.applicationState == .active { await meet(turn) } }
         case "face":
             guard let f = json("face", Face.self) else { return Log.note("page: a face that cannot be read") }
             UIApplication.shared.isIdleTimerDisabled = f.awake

@@ -11,7 +11,7 @@ def step(what,f):
     except Exception as e: check(what,False,str(e).split('\n')[0][:260])
 with sync_playwright() as p:
     b=p.chromium.launch(channel='chrome',args=['--autoplay-policy=no-user-gesture-required','--mute-audio']) if KIND=='chrome' else p.webkit.launch()
-    c=b.new_context(viewport=dict(width=390,height=844),device_scale_factor=2,has_touch=True,is_mobile=True); g=c.new_page(); g.set_default_timeout(60000); err=[]; g.on('pageerror',lambda e:err.append(str(e)[:200])); got=[]; g.on('response',lambda r:got.append((r.status,r.url)) if r.status>=400 else None)
+    c=b.new_context(viewport=dict(width=390,height=844),device_scale_factor=2,has_touch=True,is_mobile=True); c.add_init_script("for(const [k,v] of [['welcomed',1],['hints',{strip:1,tap:1,film:1,close:1,eye:1,swipe:1,tabs:1,canvas:1,land:1}]])try{localStorage.setItem('emmaus.next.'+k,JSON.stringify(v))}catch{}"); g=c.new_page(); g.set_default_timeout(60000); err=[]; g.on('pageerror',lambda e:err.append(str(e)[:200])); got=[]; g.on('response',lambda r:got.append((r.status,r.url)) if r.status>=400 else None)
     pic=lambda n:g.screenshot(path=f'{OUT}/{KIND}-{n}.jpg',type='jpeg',quality=80) if OUT else None
     W=lambda s,ms=60000:g.wait_for_function(s,timeout=ms)
     def fresh(): t=time.time(); g.goto(URL); W('document.documentElement.dataset.ready'); d=time.time()-t; time.sleep(1.5); pic('home'); return g.evaluate('U.length')==222,f"{g.inner_text('#ht')} after {d:.1f} s".replace('\n',' ')
