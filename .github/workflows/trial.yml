@@ -9,16 +9,16 @@ jobs:
   voices:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
-    strategy: {fail-fast: false, matrix: {kind: [kokoro, qwen]}}
+    strategy: {fail-fast: false, matrix: {kind: [qwen]}}
     steps:
       - uses: actions/checkout@v4
       - run: |
           sudo apt-get update -q > /dev/null; sudo apt-get install -y -q ffmpeg sox > /dev/null; pip install -q kokoro-onnx soundfile scipy; for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSfLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
           if [ ${{ matrix.kind }} = qwen ]; then pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q qwen-tts; fi
-      - run: python3 trial/voices.py out $([ ${{ matrix.kind }} = qwen ] && echo qwen)
+      - run: python3 trial/narrators.py out
       - name: Send
         if: always()
-        env: {GH_TOKEN: '${{ github.token }}', B: 'pictures/trial-${{ github.job }}-${{ matrix.model || matrix.kind }}'}
+        env: {GH_TOKEN: '${{ github.token }}', B: 'pictures/trial-${{ github.job }}-${{ matrix.kind }}-narrators'}
         run: |
           ls out/* || exit 0; mkdir -p s; for f in out/*; do case $f in *.png) ffmpeg -loglevel error -y -i $f -q:v 3 s/$(basename $f .png).jpg;; *) cp $f s/;; esac; done
           cd s && git init -q -b x && git add . && git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "free trial" && git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "x:refs/heads/$B"
