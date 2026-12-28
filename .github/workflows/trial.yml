@@ -9,20 +9,17 @@ jobs:
   paint:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
-    strategy: {fail-fast: false, matrix: {model: [klein]}}
+    strategy: {fail-fast: false, matrix: {model: [klein, zimage, hair]}}
     steps:
       - uses: actions/checkout@v4
       - name: Tools and model
         run: |
+          sudo apt-get update -qq; sudo apt-get install -y -q --no-install-recommends ffmpeg > /dev/null
           grep -m1 "model name" /proc/cpuinfo; nproc; free -g | head -2
           git clone -q --depth 1 --recursive --shallow-submodules https://github.com/leejet/stable-diffusion.cpp /tmp/sd && cmake -S /tmp/sd -B /tmp/sd/b -DCMAKE_BUILD_TYPE=Release > /dev/null && cmake --build /tmp/sd/b -j4 --target sd-cli > /dev/null && cp /tmp/sd/b/bin/sd-cli .
           mkdir models; H=https://huggingface.co; g() { curl -sSfL --retry 3 -o "models/$1" "$H/$2" && ls -la "models/$1"; }
           g qwen.gguf unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
-          if [ ${{ matrix.model }} = klein ]; then g klein.gguf leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf; g vae2.safetensors Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors; else g zimage.gguf leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf; g ae.safetensors Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors; fi
-      - run: curl -sSfL -o film.mp4 https://github.com/Arjun2908/bible-epic/releases/download/s08e02b/s08e02b.mp4; python3 trial/hair.py out
-      - name: Send
-        if: always()
-        env: {GH_TOKEN: '${{ github.token }}', B: 'pictures/trial-hair'}
+          if [ ${{ matrix.model }} != zimage ]; then g klein.gguf leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf; g vae2.safetensors Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors; else g zimage.gguf leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf; g ae.safetensors Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors; fi
+      - env: {GH_TOKEN: '${{ github.token }}'}
         run: |
-          ls out/* || exit 0; mkdir -p s; for f in out/*; do case $f in *.png) ffmpeg -loglevel error -y -i $f -q:v 3 s/$(basename $f .png).jpg;; *) cp $f s/;; esac; done
-          cd s && git init -q -b x && git add . && git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "free trial" && git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "x:refs/heads/$B"
+          if [ ${{ matrix.model }} = hair ]; then curl -sSfL -o film.mp4 https://github.com/Arjun2908/bible-epic/releases/download/s08e02b/s08e02b.mp4; python3 -u trial/hair.py out; else python3 -u trial/paint.py ${{ matrix.model }} out; fi

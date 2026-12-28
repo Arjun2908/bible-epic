@@ -1,5 +1,6 @@
 """A free trial: scenes of Esther 4-7, already described, painted by an open model on a free machine. usage: paint.py MODEL OUT"""
 import json,re,subprocess,sys,time,os
+from send import send
 M,OUT=sys.argv[1:3]; os.makedirs(OUT,exist_ok=True); D='models/'
 def load(u): return json.load(open(f'episodes/{u}/episode.json'))
 F,G=load('s07e03f'),load('s07e03g')
@@ -15,6 +16,7 @@ def run(name,prompt,refs=(),w=1344,h=768,seed=7):
         for r in refs: a+=['-r',r]
     p=subprocess.run(a,capture_output=True,text=True); ok=os.path.exists(f'{OUT}/{M}-{name}.png'); print(name,'ok' if ok else 'FAILED',round(time.time()-t),'s',flush=True)
     if not ok: print((p.stdout+p.stderr)[-1500:])
+    send(OUT,'paint-'+M)
     return f'{OUT}/{M}-{name}.png'
 style=G['style']; ref={}
 for k in ('ESTHER','XERXES'):
