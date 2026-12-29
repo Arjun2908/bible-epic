@@ -1,0 +1,53 @@
+name: film free
+run-name: "film free ${{ inputs.unit }}"
+# Makes the film of a unit whose pictures came from the free painter (paint_free.yml): narration with the voices of cast.json, score, and a camera that moves through the depth of every painting.
+# No service, no key, no cost. Needs episodes/UNIT/layout.json. Result: UNIT.mp4, UNIT-light.mp4 and voice.flac on the release UNIT; episode.json (shots), the timeline and check frames in the repo.
+on:
+  workflow_dispatch:
+    inputs:
+      unit: {description: "unit id", required: true}
+permissions: {contents: write}
+concurrency: {group: "film-free-${{ inputs.unit }}", cancel-in-progress: true}
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env: {U: "${{ inputs.unit }}", GH_TOKEN: "${{ github.token }}", DEPTH: /home/runner/depth.onnx}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline\nepisodes\nassets\n"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy scipy soundfile Pillow opencv-python-headless onnxruntime kokoro-onnx && sudo apt-get update -qq && sudo apt-get install -y -q ffmpeg >/dev/null
+      - name: Models
+        run: |
+          mkdir -p tts; curl -fsSL --retry 4 -o $DEPTH https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits.onnx
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -fsSL --retry 4 -o "tts/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"; done
+      - name: Words, pictures, voices, shots
+        run: |
+          python pipeline/bsb.py build && python pipeline/gate.py "episodes/$U/episode.json"
+          python pipeline/collect_paint.py "$U" "https://github.com/$GITHUB_REPOSITORY"
+          python pipeline/revoice.py fresh "$U"
+          python pipeline/autoshots.py "episodes/$U/episode.json" && python pipeline/gate.py "episodes/$U/episode.json"
+          cp "episodes/$U/episode.json" "out/$U/episode.json"
+      - name: Film
+        run: |
+          python pipeline/mix.py "out/$U/episode.json" && python pipeline/assemble.py "out/$U/episode.json" /tmp/film.mp4 | tail -3
+          ffmpeg -y -loglevel error -i /tmp/film.mp4 -c:v libx264 -preset medium -crf 23 -maxrate 5M -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart "/tmp/$U.mp4"
+          ffmpeg -y -loglevel error -i /tmp/film.mp4 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "/tmp/$U-light.mp4"
+          python -c "import soundfile as s,sys; d,r=s.read(sys.argv[1]); s.write('/tmp/voice.flac',d,r,subtype='PCM_16')" "out/$U/narr/voice.wav"; ls -l /tmp/*.mp4
+          gh release view "$U" >/dev/null 2>&1 || gh release create "$U" --title "$U media" --notes "Generated art for $U"
+          gh release upload "$U" "/tmp/$U.mp4" "/tmp/$U-light.mp4" /tmp/voice.flac --clobber
+      - name: Check frames
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          u = os.environ['U']; S = json.load(open(f'out/{u}/episode.json'))['shots']; os.makedirs('/tmp/f'); os.makedirs('/tmp/s')
+          for n, s in enumerate(S): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(max(s['t1'] - .5, s['t0'])), '-i', f'/tmp/{u}.mp4', '-frames:v', '1', '-vf', 'scale=480:-2', '-q:v', '4', f'/tmp/f/{n:04d}.jpg'], check=True)
+          subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '1', '-i', '/tmp/f/%04d.jpg', '-vf', 'tile=4x8:padding=4', '-q:v', '4', '/tmp/s/film_%02d.jpg'], check=True)
+          PY
+          cp "out/$U/episode.json" /tmp/e.json; cp "out/$U/narr/timeline.json" /tmp/t.json; git config user.name github-actions; git config user.email github-actions@github.com
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main; mkdir -p "review/$U" "episodes/$U/narr"; cp /tmp/s/film_*.jpg "review/$U/"; cp /tmp/e.json "episodes/$U/episode.json"; cp /tmp/t.json "episodes/$U/narr/timeline.json"
+            git add --sparse "review/$U" "episodes/$U" && (git commit -qm "film: $U" || true); git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 12 + 3))
+          done; exit 1

@@ -38,5 +38,18 @@ def unit(u):
     for b in tl['beats']: b['end'] = b['segs'][-1]['end']
     sf.write(out + '/voice.wav', mix[:int(tl['total'] * SR)] * (.85 / np.abs(mix).max()), SR, subtype='PCM_16'); json.dump(tl, open(out + '/timeline.json', 'w'), indent=1, ensure_ascii=False)
     print(u, len(S), 'lines', round(tl['total']), 's, made in', round(time.time() - t), 's, fastest line', round(worst, 2), flush=True)
+def fresh(u):
+    """A part that was never a film: spoken from the start in its own time, like narrate.py, with the voices of cast.json."""
+    ep = json.load(open(f'{ROOT}/episodes/{u}/episode.json', encoding='utf-8')); out = f'{ROOT}/out/{u}/narr'; os.makedirs(out, exist_ok=True); V = ep.get('voices', {}); t = 1.0; beats = []; track = []
+    for b in ep['beats']:
+        segs = []; t0 = t
+        for j, s in enumerate(b['segs']):
+            assert s['sp'] == 'N' or s['sp'] in V, ('no voice for', s['sp']); c = who(s['sp'], V.get(s['sp'], ''), V.values()); x = speak(c, s['text'], c['speed']); x *= .085 / np.sqrt(np.mean(x ** 2)); n = int(.008 * SR); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n); e = t + len(x) / SR
+            segs.append(dict(sp=s['sp'], text=s['text'], start=round(t, 2), end=round(e, 2))); track.append((t, hall(x, *c['hall']) if c.get('hall') else x)); t = e + (.3 if j < len(b['segs']) - 1 else 0)
+        beats.append(dict(id=b['id'], start=round(t0, 2), end=round(t, 2), segs=segs)); t += b.get('pause', .85)
+    total = t + 1.5; mix = np.zeros(int((total + 3) * SR))
+    for st, x in track: j = int(st * SR); mix[j:j + len(x)] += x[:len(mix) - j]
+    sf.write(out + '/voice.wav', mix[:int(total * SR)] * (.85 / np.abs(mix).max()), SR, subtype='PCM_16'); json.dump(dict(total=round(total, 2), beats=beats), open(out + '/timeline.json', 'w'), indent=1, ensure_ascii=False); print(u, 'spoken new,', round(total), 's', flush=True)
 if __name__ == '__main__':
-    for u in sys.argv[1:]: unit(u)
+    if sys.argv[1] == 'fresh': [fresh(u) for u in sys.argv[2:]]
+    else: [unit(u) for u in sys.argv[1:]]

@@ -150,7 +150,9 @@ def main():
     tmp = outfile.replace('.mp4', '.silent.mp4')
     enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
-    uses, stills, prev, report, clips, used = {}, {}, None, [], {}, {}
+    uses, stills, prev, report, clips, used = {}, {}, None, [], {}, {}; views = {}; deep = None
+    if os.environ.get('DEPTH'):      # paintings of the free painter: the camera moves through the room, near people before the far wall (depth.py)
+        import depth; deep = depth.Depth(os.environ['DEPTH']); dust = depth.Dust(7)
     def fit(text, name, size, weight, color, tracking=0):      # long titles and passage lists shrink until they fit the frame
         ln = line_img(text, font(name, size, weight), color, tracking)
         while ln['w'] > 1700 and size > 24: size -= 4; tracking = int(tracking * 0.93); ln = line_img(text, font(name, size, weight), color, tracking)
@@ -162,6 +164,7 @@ def main():
         clip = None
         if art != 'END':
             if art not in stills: stills[art] = load_still(f"{media}/stills/{art}_t{sel.get(art, 1)}.jpg")
+            if deep and art not in views: views.clear(); raw = cv2.imread(f"{media}/stills/{art}_t{sel.get(art, 1)}.jpg"); views[art] = depth.View(raw, deep.of(raw))
             p = clip_of.get(art)
             if art not in clips and p and os.path.exists(p) and os.path.getsize(p) > 10000: clips[art] = Clip(p); used[art] = 0.0
         a, b = move_for(sh['motion'], use); dur = (n1 - n0) / FPS
@@ -178,6 +181,7 @@ def main():
             else:
                 if clip:
                     fr = clip.frame(int((off + (t - sh['t0']) * speed) * clip.fps)).astype(np.float32)
+                elif deep: fr = dust.on(views[art].frame(a, b, k).astype(np.float32), t)
                 else:
                     e = k * k * (3 - 2 * k) * 0.35 + k * 0.65
                     fr = rect_frame(stills[art], a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e).astype(np.float32)
