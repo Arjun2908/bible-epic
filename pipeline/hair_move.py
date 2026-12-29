@@ -84,7 +84,7 @@ def tidy(c, m, fh, cx, cy, side=0.0):
     old = np.uint8((ring > 0) & up & head & (L < b - 7) & black & (np.abs(tint - tb * L / b) < 24)); old = cv2.morphologyEx(old, cv2.MORPH_CLOSE, k(.06)); old = cv2.dilate(old, k(.14)) & (1 - inn)
     if old.sum() < 6: return c, m
     w = np.float32((ring > 0) & (old == 0) & (L > b - 14)) + np.float32(far > 0) * .5; sm = bl(s * w[..., None], .22 * f); wd = bl(w, .22 * f); bg = sm / np.maximum(wd, 1e-3)[..., None]; o = bl(old.astype(np.float32), .8); big = (c.shape[1], c.shape[0]); o = cv2.resize(o, big, interpolation=cv2.INTER_CUBIC)[..., None].clip(0, 1); return c * (1 - o) + cv2.resize(bg, big, interpolation=cv2.INTER_CUBIC) * o, m
-def move(F, keys, face, live=None):
+def move(F, keys, face, live=None, cut=None):      # cut: with two keys, the frame where the second takes over (a quick turn of the head)
     H, W = F[0].shape[:2]; T = sorted(keys); bs = [keys[t][1] for t in T]; p = int(.12 * bs[0][2]); reg = (max(0, min(b[0] for b in bs) - p), max(0, min(b[1] for b in bs) - p), min(W, max(b[0] + b[2] for b in bs) + p), min(H, max(b[1] + b[2] for b in bs) + p)); x0, y0, x1, y1 = reg; h, w = y1 - y0, x1 - x0; yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); L = []
     for t in T:
         pic, box = keys[t][:2]; E, m = layer(F[t], pic, box, keys[t][2] if len(keys[t]) > 2 else face, None if live is None else live[t]); c = F[t][y0:y1, x0:x1].astype(np.float32); M = np.zeros((h, w), np.float32); X, Y, S = box; c[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = E; M[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = m; L.append((c, M, flows(F, t, reg, keys[t][2] if len(keys[t]) > 2 else face), F[t][y0:y1, x0:x1].astype(np.float32)))
@@ -93,8 +93,9 @@ def move(F, keys, face, live=None):
         o = f.copy(); c = f[y0:y1, x0:x1].astype(np.float32); num = 0; den = 0; ms = 0
         for (P, M, A, K), k in zip(L, T):
             i = T.index(k); lo = T[i - 1] if i else -1e9; hi = T[i + 1] if i + 1 < len(T) else 1e9; g = 1.0 if t == k else (max(0, 1 - (k - t) / (k - lo)) if t < k else max(0, 1 - (t - k) / (hi - k)))      # between two keys one fades into the other
-            if yaw is not None: g = float(np.exp(-((yaw[t] - yaw[k]) / .028) ** 2 - ((t - k) / 24) ** 2) + 1e-6)      # by how far the head is turned, not by time
-            if g <= 0: continue
+            if yaw is not None: far = lambda q: ((yaw[t] - yaw[q]) / .028) ** 2 + ((t - q) / 24) ** 2; g = float(np.exp(min(map(far, T)) - far(k)))      # by how far the head is turned, not by time
+            if cut is not None: g = 1 / (1 + np.exp(np.clip((t - cut) * (1 if i == 0 else -1) * 1.6, -30, 30)))
+            if g <= 1e-4: continue
             fl = cv2.resize(A[t], (w, h), interpolation=cv2.INTER_LINEAR); mx, my = xx + fl[..., 0], yy + fl[..., 1]; r = lambda a: cv2.remap(a, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); m = r(M)
             num = num + r(P) * (m * g)[..., None]; den = den + m * g; ms = ms + g
         full = den
