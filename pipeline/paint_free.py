@@ -12,8 +12,8 @@ def plain(p):
 if 'CITYZ' in e['blocks']: e['blocks']['CITYZ'] = CITY
 if 'FORMLESS' in e['blocks']: e['blocks']['FORMLESS'] = 'The light is pure, empty, formless light, like sun through morning mist, soft and even' # God is never shown with a figure; every such painting is looked at
 if 'HANDS' in e['blocks']: e['blocks']['HANDS'] = 'The frame holds only hands and forearms, cropped close at the elbows'
-B = e['blocks']; B.update({k: v for k, v in {'NOPEOPLE': 'The place is deserted and silent', 'EMPTY': 'A pure, deserted landscape of earth, plants, water and sky',
-    'RUBBLE': 'the ruins of a small ancient hill town: broken walls of pale golden limestone, low heaps of rubble with grass growing on them, a few poor, flat-roofed huts between them'}.items() if k in B})
+e['blocks'].update({k: v for k, v in {'NOPEOPLE': 'The place is deserted and silent', 'EMPTY': 'A pure, deserted landscape of earth, plants, water and sky',
+    'RUBBLE': 'the ruins of a small ancient hill town: broken walls of pale golden limestone, low heaps of rubble with grass growing on them, a few poor, flat-roofed huts between them'}.items() if k in e['blocks']})
 def text(p):
     lonely = '{NOPEOPLE}' in p or '{EMPTY}' in p
     for _ in range(5): p = re.sub(r'\{(\w+)\}', lambda m: e['blocks'].get(m[1]) or (e['characters'][m[1]]['desc'] if m[1] in e['characters'] else m[0]), p)
