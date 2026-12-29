@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       parts: {description: "all, or part numbers like 0,36 (then without the final step)", default: "all"}
+      expect: {description: "what may differ this time, e.g. words voice (after new voices); the new table goes to the branch data/table", default: ""}
       fresh: {description: "download everything again instead of using the cache", type: boolean, default: false}
   push:
     branches: ['app/data-**']
@@ -80,6 +81,7 @@ jobs:
   final:
     needs: [plan, part]
     if: needs.plan.outputs.all == 'true'
+    permissions: {contents: write}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
@@ -104,11 +106,12 @@ jobs:
           path: |
             out/app-work/ec
             out/app-work/scenes
-          key: app-data-final-${{ hashFiles('app/data/epic.py', 'app/data/hi.py', 'app/data/extras.py', 'app/data/requirements.txt', 'app/data/tables/scenes.json', 'app/data/tables/echoes.json') }}
+          key: app-data-final-${{ hashFiles('app/data/epic.py', 'app/data/hi.py', 'app/data/extras.py', 'app/data/requirements.txt', 'app/data/tables/scenes.json', 'app/data/tables/echoes.json', 'episodes/**/timeline.json') }}
       - uses: actions/download-artifact@v4
         with: {pattern: "part-*", path: out/app/parts}
       - run: python app/data/build.py final
       - name: Compare with the first build
+        env: {EXPECT: "${{ inputs.expect }}"}
         run: |
           set -o pipefail
           { echo '### The full edition against the first build'; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
@@ -116,6 +119,11 @@ jobs:
           { echo '```'; echo '### The small edition'; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           python app/data/compare.py out/app/small app/data/tables/full.json small | tee -a "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: The new table
+        if: ${{ inputs.expect != '' }}
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir /tmp/t && python app/data/compare.py summary out/app/full > /tmp/t/full.json && cd /tmp/t && git init -q -b x && git add . && git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "the table of this data" && git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" x:refs/heads/data/table
       - uses: actions/upload-artifact@v4
         with: {name: app-data-small, path: out/app/small, compression-level: 0, retention-days: 90, if-no-files-found: error, overwrite: true}
       - uses: actions/upload-artifact@v4
