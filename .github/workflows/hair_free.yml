@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       machines: {description: "how many machines share it", default: "12"}
+      jobs: {description: "list of jobs on studio/in", default: "jobs.json"}
+      first: {description: "number of the first result branch hair/N (another run may still work)", default: "0"}
 permissions:
   contents: write
 jobs:
@@ -30,5 +32,5 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -q --no-install-recommends ffmpeg > /dev/null; mkdir models; g() { curl -sSfL --retry 5 -o "models/$1" "https://huggingface.co/$2"; }
           g qwen.gguf unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf; g klein.gguf leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf; g vae2.safetensors Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors
-      - env: {GH_TOKEN: "${{ github.token }}"}
+      - env: {GH_TOKEN: "${{ github.token }}", JOBS: "${{ inputs.jobs }}", FIRST: "${{ inputs.first }}"}
         run: python3 -u pipeline/hair_free.py ${{ matrix.k }} ${{ inputs.machines }} out

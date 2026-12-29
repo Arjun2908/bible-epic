@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Jobs of the kind `hair` from the branch studio/in, done on a free machine with FLUX.2 klein (Apache 2.0). usage: hair_free.py K N OUT   every N-th job from the K-th; results on hair/K"""
 import json, os, subprocess, sys, time, urllib.request
-K, N, OUT = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]; RAW = 'https://raw.githubusercontent.com/Arjun2908/bible-epic/studio/in/'; B = f'hair/{K}'; URL = f"https://x-access-token:{os.environ['GH_TOKEN']}@github.com/{os.environ['GITHUB_REPOSITORY']}"; D = 'models/'
+K, N, OUT = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]; RAW = 'https://raw.githubusercontent.com/Arjun2908/bible-epic/studio/in/'; LIST = os.environ.get('JOBS') or 'jobs.json'; B = f"hair/{K + int(os.environ.get('FIRST') or 0)}"; URL = f"https://x-access-token:{os.environ['GH_TOKEN']}@github.com/{os.environ['GITHUB_REPOSITORY']}"; D = 'models/'
 get = lambda p: urllib.request.urlopen(RAW + p, timeout=60).read()
 if subprocess.run(['git', 'clone', '-q', '--depth', '1', '-b', B, URL, OUT]).returncode: os.makedirs(OUT); subprocess.run(['git', 'init', '-q', '-b', B, OUT], check=True)
 git = lambda *a: subprocess.run(['git', '-C', OUT, '-c', 'user.name=github-actions', '-c', 'user.email=github-actions@github.com', *a], check=True); T0 = time.time()
-for j in [j for j in json.loads(get('jobs.json'))['jobs'] if j['kind'] == 'hair'][K::N]:
+for j in [j for j in json.loads(get(LIST))['jobs'] if j['kind'] == 'hair'][K::N]:
     f = f"{OUT}/{j['id']}.jpg"
     if os.path.exists(f): continue
     if time.time() - T0 > 4.8 * 3600: print('time is over; start again for the rest'); break
