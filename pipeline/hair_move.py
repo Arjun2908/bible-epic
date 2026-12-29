@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Carry the longer hair of one repainted key frame through a whole moving clip. Only the hair is replaced: the face, the lips, the clothes and the background stay the film's own.
+  move(frames, {t: (picture of the model, (x, y, side))}, face) -> new frames      frames: BGR; t: the key frame's number; face: (x, y, height) of the face in the first key frame
+How: what the model really changed in the key frame is the hair. It follows the picture's own movement (optical flow, calmed over space and time)."""
+import cv2, numpy as np
+bl = lambda a, s: cv2.GaussianBlur(a, (0, 0), max(float(s), .6))
+def layer(key, pic, box, face):
+    """-> (painted picture in the key frame's own colours, mask 0-1), both as large as the region `reg`"""
+    x, y, s = box; C = key[y:y + s, x:x + s].astype(np.float32); E = cv2.resize(pic, (s, s), interpolation=cv2.INTER_LANCZOS4).astype(np.float32); n = s / 768; C = C[:s, :s]
+    d = bl(np.abs(E - C).mean(2), 6 * n); keep = d < np.percentile(d, 55)
+    for c in range(3): a, b = np.polyfit(E[..., c][keep], C[..., c][keep], 1); E[..., c] = np.clip(E[..., c] * a + b, 0, 255)
+    D = np.abs(E - C).mean(2); d = bl(D, 5 * n); v = bl(D / (C.mean(2) + 25) * 70, 5 * n); m = np.uint8((d > 14) | (v > 24)); k = lambda q: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (max(3, int(q * n)) | 1,) * 2)
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, k(9)); m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, k(25))
+    fx, fy, fh = face[0] - x, face[1] - y, face[2]; yy, xx = np.mgrid[0:s, 0:s].astype(np.float32)
+    near = ((xx - fx) / (1.55 * fh)) ** 2 + ((yy - fy - .25 * fh) / (1.75 * fh)) ** 2 < 1; m[~near] = 0       # hair is near the head; a changed fold of cloth far away is not hair
+    q, l, st, _ = cv2.connectedComponentsWithStats(m)
+    if q > 1: big = st[1:, 4].max(); m = np.isin(l, [t for t in range(1, q) if st[t, 4] > .04 * big]).astype(np.uint8)
+    # hair is dark: leave out cloth, hills and sky that the painter only shaded anew; but the place of the old curls belongs to it, and no holes stay inside
+    LE, LC = bl(E.mean(2), 3 * n), bl(C.mean(2), 3 * n); dark = np.percentile(LC[near], 8); light = (LE > dark + 62) & (LC > dark + 62) & (((xx - fx) / (.8 * fh)) ** 2 + ((yy - fy) / (.8 * fh)) ** 2 > 1); light = cv2.morphologyEx(np.uint8(light), cv2.MORPH_OPEN, k(15)); m[light > 0] = 0
+    hair = np.uint8((LE < dark + np.clip(.45 * (np.median(LC[~near]) - dark), 6, 48)) & near) if (~near).sum() > 99 else np.zeros((s, s), np.uint8); q, l = cv2.connectedComponents(np.uint8(hair | m)); ids = np.unique(l[(m > 0) & (yy < fy + .2 * fh)]); m = np.uint8(m | (hair & np.isin(l, ids[ids > 0]))); m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, k(21))
+    c, hi = cv2.findContours(m, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_SIMPLE)
+    for i, x_ in enumerate(c):
+        if hi[0][i][3] >= 0 and cv2.contourArea(x_) < .12 * fh * fh: cv2.drawContours(m, c, i, 1, -1)
+    m = bl(cv2.dilate(m, k(17)).astype(np.float32), 5 * n)
+    inner = np.float32((((xx - fx) / (.36 * fh)) ** 2 + ((yy - fy - .10 * fh) / (.42 * fh)) ** 2 < 1) & (d < 26)) if len(face) < 4 or not face[3] else np.zeros((s, s), np.float32)      # the living face stays; a head seen from behind has none
+    m = m * (1 - bl(inner, .05 * fh)); e = np.ones((s, s), np.float32); b = max(4, int(36 * n)); r = np.linspace(0, 1, b, dtype=np.float32); H, W = key.shape[:2]
+    if y > 0: e[:b] *= r[:, None]
+    if y + s < H: e[-b:] *= r[::-1, None]
+    if x > 0: e[:, :b] *= r
+    if x + s < W: e[:, -b:] *= r[::-1]
+    # the same dark brown in every scene: as dark as his hair was before, a little lighter and warmer
+    L, L0 = E.mean(2), C.mean(2); top = (((xx - fx) / (.75 * fh)) ** 2 + ((yy - fy + .45 * fh) / (.55 * fh)) ** 2 < 1) & (yy < fy - .1 * fh) if fh * 2.2 < s else np.ones((s, s), bool); old = np.percentile(L0[top], 25); hair = (m > .6) & (L < old + 75) & (L < .8 * np.median(L0) + 30)
+    if hair.sum() > 200:
+        g = np.clip((old * 1.25 + 9) / max(np.median(L[hair]), 1), .5, 1.05); w = np.clip((old + 95 - L) / 45, 0, 1)[..., None] * m[..., None]; E = E * (1 - w * (1 - g))
+    return E, m * e
+def flows(F, k, reg, fh):
+    """for every frame t: where each point of frame t was in the key frame k (region reg), calm in space and time"""
+    x0, y0, x1, y1 = reg; q = min(1.0, 420 / (x1 - x0)); g = [cv2.cvtColor(cv2.resize(f[y0:y1, x0:x1], None, fx=q, fy=q, interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY) for f in F]; dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); dis.setUseSpatialPropagation(True)
+    gx = bl(np.hypot(cv2.Sobel(g[k], cv2.CV_32F, 1, 0), cv2.Sobel(g[k], cv2.CV_32F, 0, 1)), 2) + .5; S = .11 * fh * q * 2; out = [None] * len(F)
+    for way in (range(k, len(F)), range(k, -1, -1)):
+        last = None
+        for t in way:
+            fl = dis.calc(g[t], g[k], None if last is None else last.copy()); last = fl; w = np.minimum(gx, 30.0); den = bl(w, S); out[t] = np.stack([bl(fl[..., c] * w, S) / den for c in (0, 1)], 2)
+    A = np.array(out); ker = np.hanning(9)[1:-1].astype(np.float32); ker /= ker.sum(); P = np.concatenate([A[:1]] * 3 + [A] + [A[-1:]] * 3); A = sum(ker[i] * P[i:i + len(F)] for i in range(7)); A[k] *= 0
+    return A / q
+def move(F, keys, face):
+    H, W = F[0].shape[:2]; T = sorted(keys); x, y, s = keys[T[0]][1]; p = int(.12 * s); reg = (max(0, x - p), max(0, y - p), min(W, x + s + p), min(H, y + s + p)); x0, y0, x1, y1 = reg; h, w = y1 - y0, x1 - x0; yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); L = []
+    for t in T:
+        pic, box = keys[t][:2]; E, m = layer(F[t], pic, box, keys[t][2] if len(keys[t]) > 2 else face); c = F[t][y0:y1, x0:x1].astype(np.float32); M = np.zeros((h, w), np.float32); X, Y, S = box; c[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = E; M[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = m; L.append((c, M, flows(F, t, reg, face[2]), F[t][y0:y1, x0:x1].astype(np.float32)))
+    out = []
+    for t, f in enumerate(F):
+        o = f.copy(); c = f[y0:y1, x0:x1].astype(np.float32); num = 0; den = 0; ms = 0
+        for (P, M, A, K), k in zip(L, T):
+            i = T.index(k); lo = T[i - 1] if i else -1e9; hi = T[i + 1] if i + 1 < len(T) else 1e9; g = 1.0 if t == k else (max(0, 1 - (k - t) / (k - lo)) if t < k else max(0, 1 - (t - k) / (hi - k)))      # between two keys one fades into the other
+            if g <= 0: continue
+            fl = cv2.resize(A[t], (w, h), interpolation=cv2.INTER_LINEAR); mx, my = xx + fl[..., 0], yy + fl[..., 1]; r = lambda a: cv2.remap(a, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); m = r(M)
+            num = num + r(P) * (m * g)[..., None]; den = den + m * g; ms = ms + g
+        m = np.clip(den / ms, 0, 1)[..., None] if ms else 0; new = num / np.maximum(den, 1e-4)[..., None] if ms else c; o[y0:y1, x0:x1] = np.clip(c * (1 - m) + new * m, 0, 255).astype(np.uint8); out.append(o)
+    return out
