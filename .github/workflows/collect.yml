@@ -26,4 +26,4 @@ jobs:
               else: miss.append(f['id'])
           json.dump(F,open('app/web/films.json','w'),ensure_ascii=False,separators=(',',':')); print('light films',sum('light' in f for f in F),'of',len(F),'missing',miss,'together',round(sum(f.get('light',0) for f in F)/1e9,1),'GB')
           PY
-          git diff --stat | tail -1; git add -A episodes app/web/films.json; git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "The clocks of the new voices, and the light films" || exit 0; git pull -q --rebase origin main; git push -q origin HEAD:main
+          git diff --stat | tail -1; git add -A episodes app/web/films.json; git config user.name github-actions; git config user.email github-actions@github.com; git commit -qm "The clocks of the new voices, and the light films" || exit 0; git pull -q --rebase origin main; git push -q origin HEAD:main
