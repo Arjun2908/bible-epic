@@ -1,19 +1,17 @@
 name: hair film
 run-name: "hair film ${{ inputs.part }}"
-# A finished film with the longer hair of Jesus. The changed clips and stills lie as UNIT.zip on the release `long-hair` (made with pipeline/hair_move.py).
-# Every unit is rendered again exactly as before, only with those clips; then they are joined, and the SOUND is copied from the published film. The published film is not touched.
-# Result on the release `long-hair`: PART.mp4 and PART-light.mp4. No service, no key, no cost.
+# A finished film with the longer hair of Jesus, as a test film. The changed clips and stills lie on the branch `hairclips/UNIT` (clips/…, stills/…; made with pipeline/hair_move.py).
+# Every unit is rendered again exactly as before, only with those clips; then they are joined, and the SOUND is copied from the published film.
+# Nothing published is touched and no release is made: the light film comes back on the branch `hairfilm/PART` in pieces under 90 MB (cat them together). No service, no key, no cost.
 on:
   workflow_dispatch:
     inputs:
       part: {description: "part id", required: true}
-      units: {description: "units with changed clips, as JSON, e.g. [\"s08e06a\"]", required: true}
-      only: {description: "join: only join and copy the sound", default: ""}
+      units: {description: "all units of the part, as JSON, e.g. [\"s08e06a\"]", required: true}
 permissions: {contents: write}
 concurrency: {group: "hair-film-${{ inputs.part }}", cancel-in-progress: true}
 jobs:
   unit:
-    if: inputs.only != 'join'
     strategy: {fail-fast: false, matrix: {u: "${{ fromJSON(inputs.units) }}"}}
     runs-on: ubuntu-latest
     timeout-minutes: 340
@@ -25,34 +23,37 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q numpy scipy soundfile Pillow opencv-python-headless && sudo apt-get update -qq && sudo apt-get install -y -q ffmpeg >/dev/null
       - run: |
-          python pipeline/bsb.py build; mkdir -p "out/$EP/narr" /tmp/z /tmp/h
-          gh release download "$EP" --pattern '*.zip' --pattern voice.flac --dir /tmp/z; gh release download long-hair --pattern "$EP.zip" --dir /tmp/h
+          python pipeline/bsb.py build; mkdir -p "out/$EP/narr" /tmp/z
+          gh release download "$EP" --pattern '*.zip' --pattern voice.flac --dir /tmp/z
           for z in /tmp/z/*.zip; do unzip -q -o "$z" -d "out/$EP"; rm "$z"; done
           cp "episodes/$EP/narr/timeline.json" "out/$EP/narr/timeline.json"; python -c "import soundfile as s,sys; d,r=s.read('/tmp/z/voice.flac'); s.write(sys.argv[1],d,r,subtype='PCM_16')" "out/$EP/narr/voice.wav"
           python pipeline/reuse.py "episodes/$EP/episode.json"
-          unzip -l "/tmp/h/$EP.zip" | awk 'NR>3 && $4 {print $4}' | while read f; do [ -z "$f" ] || [ -f "out/$EP/$f" ] || { echo "::error::$f is not part of $EP"; exit 1; }; done
-          unzip -q -o "/tmp/h/$EP.zip" -d "out/$EP"
+          git clone -q --depth 1 -b "hairclips/$EP" "https://github.com/$GITHUB_REPOSITORY" /tmp/h; cd /tmp/h
+          find clips stills -type f 2>/dev/null | while read f; do [ -f "$GITHUB_WORKSPACE/out/$EP/$f" ] || { echo "::error::$f is not part of $EP"; exit 1; }; cp "$f" "$GITHUB_WORKSPACE/out/$EP/$f"; done
       - run: |
-          python pipeline/mix.py "out/$EP/episode.json"; python pipeline/assemble.py "out/$EP/episode.json" /tmp/film.mp4 | tail -2
-          ffmpeg -y -loglevel error -i /tmp/film.mp4 -c:v libx264 -preset medium -crf 23 -maxrate 5M -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart "/tmp/$EP.mp4"
-          gh release upload long-hair "/tmp/$EP.mp4" --clobber
+          python pipeline/mix.py "out/$EP/episode.json"; python pipeline/assemble.py "out/$EP/episode.json" /tmp/film.mp4 | tail -2; mkdir /tmp/u
+          ffmpeg -y -loglevel error -i /tmp/film.mp4 -c:v libx264 -preset medium -crf 23 -maxrate 5M -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart "/tmp/u/$EP.mp4"
+      - uses: actions/upload-artifact@v4
+        with: {name: "unit-${{ matrix.u }}", path: /tmp/u, retention-days: 7, compression-level: 0}
   join:
     needs: unit
-    if: always() && (needs.unit.result == 'success' || inputs.only == 'join')
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    env: {PART: "${{ inputs.part }}", GH_TOKEN: "${{ github.token }}", UNITS_FROM: long-hair}
+    env: {PART: "${{ inputs.part }}", GH_TOKEN: "${{ github.token }}", UNITS_DIR: /tmp/u}
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: "pipeline\nepisodes\nassets\ncompile\n"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/u, merge-multiple: true}
       - run: pip install -q numpy scipy soundfile Pillow opencv-python-headless && sudo apt-get update -qq && sudo apt-get install -y -q ffmpeg >/dev/null
       - run: |
           python pipeline/bsb.py build && python pipeline/compile.py "$PART" out/part
           gh release download "$PART" --pattern "$PART.mp4" --dir /tmp/now
           n() { ffprobe -v error -select_streams v -count_packets -show_entries stream=nb_read_packets -of csv=p=0 "$1" | tr -d ,; }
           a=$(n "out/part/$PART.mp4"); b=$(n "/tmp/now/$PART.mp4"); echo "pictures: new $a, published $b"; [ "$a" = "$b" ] || { echo "::error::the lengths differ"; exit 1; }
-          ffmpeg -y -v error -i "out/part/$PART.mp4" -i "/tmp/now/$PART.mp4" -map 0:v -map 1:a -map_chapters 1 -c copy -movflags +faststart "/tmp/$PART.mp4"
-          ffmpeg -y -v error -i "/tmp/$PART.mp4" -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "/tmp/$PART-light.mp4"
-          ls -l /tmp/*.mp4; gh release upload long-hair "/tmp/$PART.mp4" "/tmp/$PART-light.mp4" --clobber
+          ffmpeg -y -v error -i "out/part/$PART.mp4" -i "/tmp/now/$PART.mp4" -map 0:v -map 1:a -map_chapters 1 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart /tmp/light.mp4; ls -l /tmp/light.mp4
+          mkdir /tmp/o; cd /tmp/o; git init -q -b out; git config user.name "bible-epic-bot"; git config user.email "bot@users.noreply.github.com"
+          split -b 90m -d /tmp/light.mp4 light.; sha256sum /tmp/light.mp4 > sha.txt; git add .; git commit -qm "test film with longer hair: $PART"
+          git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/hairfilm/$PART"
