@@ -3,7 +3,7 @@ import json,sys,os,subprocess,re
 R=sys.argv[1].rstrip('/')+'/'; A=R+'app/'; bad=[]
 def ok(c,m): bad.append(m) if not c else None
 P=json.load(open(R+'compile/parts.json')); units=[u for p in P for u in p['units']]
-F=json.load(open(A+'web/films.json')); fresh=json.loads(subprocess.check_output([sys.executable,A+'data/films.py',R])); ok(F==fresh,'web/films.json is out of date: run data/films.py'); ok(len(F)==48 and sum(len(f['units']) for f in F)==222,'films.json: 48 films and 222 episodes expected')
+F=json.load(open(A+'web/films.json')); fresh=json.loads(subprocess.check_output([sys.executable,A+'data/films.py',R])); ok([{k:v for k,v in f.items() if k!='light'} for f in F]==fresh,'web/films.json is out of date: run data/films.py'); ok(all(1e8<f.get('light',0)<1.2e9 for f in F),'films.json: a light film has no size (collect.yml writes them)'); ok(len(F)==48 and sum(len(f['units']) for f in F)==222,'films.json: 48 films and 222 episodes expected')
 f=A+'web/land.json'
 if os.path.exists(f):
     L=json.load(open(f)); ids=set(L['places']); seen=set(); ok('CC BY 4.0' in L['source'],'land.json: the source credit is missing')

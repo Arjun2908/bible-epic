@@ -105,7 +105,9 @@ final class AppTests: XCTestCase {
     func testDownloads() {
         home(); press("hkeep", 3); let keep = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Keep ' AND NOT (label CONTAINS 'phone')")).firstMatch; XCTAssert(keep.waitForExistence(timeout: 40), "nothing to keep"); let name = keep.label.dropFirst(5); keep.tap(); wait(1.5); shot("what to keep")
         let choice = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Paintings and voice'")).firstMatch; XCTAssert(choice.waitForExistence(timeout: 10), "no choice"); say("offered: \(choice.label) of \(name)"); choice.tap()
-        let have = app.buttons["\(name) is on this phone"].firstMatch; XCTAssert(have.waitForExistence(timeout: 120), "the part was not fetched"); shot("part kept"); shut(); app.terminate()
-        mac("/away?1"); app.launchArguments += ["-films", "off"]; home(); shot("story offline"); press("hgo", 12); let a = verse; shot("moment offline"); wait(14); say("offline: from \(a) to \(verse)"); XCTAssertNotEqual(a, verse); mac("/away?0")
+        let have = app.buttons["\(name) is on this phone"].firstMatch; XCTAssert(have.waitForExistence(timeout: 120), "the part was not fetched"); shot("part kept")
+        have.tap(); wait(1); let film = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Add the film'")).firstMatch; XCTAssert(film.waitForExistence(timeout: 10), "no film to add"); say("offered: \(film.label)"); film.tap(); wait(3); shot("film on its way")
+        let both = app.buttons["\(name) and its film are on this phone"].firstMatch; XCTAssert(both.waitForExistence(timeout: 400), "the film was not fetched"); shot("film kept"); shut(); app.terminate()
+        mac("/away?1"); app.launchArguments += ["-films", "off"]; home(); shot("story offline"); press("hgo", 12); let a = verse; shot("moment offline"); wait(14); say("offline: from \(a) to \(verse)"); XCTAssertNotEqual(a, verse); press("mf", 8); shot("film offline"); wait(6); shot("film offline, later"); mac("/away?0")
     }
 }
