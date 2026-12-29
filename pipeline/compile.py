@@ -12,7 +12,7 @@ def run(*a, **k): return subprocess.run(a, check=True, **k)
 def out(*a): return subprocess.run(a, check=True, capture_output=True, text=True).stdout
 def frames(p): return int(out('ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', p).strip().strip(','))
 def fetch(unit, path):
-    a = next(x for x in json.loads(out('gh', 'api', f'repos/{REPO}/releases/tags/{unit}'))['assets'] if x['name'] == unit + '.mp4')
+    a = next(x for x in json.loads(out('gh', 'api', f'repos/{REPO}/releases/tags/{os.environ.get('UNITS_FROM') or unit}'))['assets'] if x['name'] == unit + '.mp4')
     for _ in range(4):
         with open(path, 'wb') as f: subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream', f"repos/{REPO}/releases/assets/{a['id']}"], stdout=f)
         if os.path.getsize(path) == a['size']: return
