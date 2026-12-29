@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       unit: {description: "unit id", required: true}
+      only: {description: "with again: only these, e.g. E07a~3,A01a~2", default: ""}
       again: {description: "only the wrong ones (repaint.json)", type: boolean, default: false}
       machines: {description: "how many machines share it", default: "9"}
 permissions:
@@ -33,5 +34,5 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -q --no-install-recommends ffmpeg > /dev/null; mkdir models; g() { curl -sSfL --retry 5 -o "models/$1" "https://huggingface.co/$2"; }
           g qwen.gguf unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf; g zimage.gguf leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf; g ae.safetensors Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
-      - env: {GH_TOKEN: "${{ github.token }}"}
+      - env: {GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}"}
         run: python3 -u pipeline/paint_free.py ${{ inputs.unit }} ${{ matrix.k }} ${{ inputs.machines }} out ${{ inputs.again && 'again' || '' }}

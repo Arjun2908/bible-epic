@@ -22,7 +22,7 @@ def text(p):
     return plain(p + ' ' + st)
 if subprocess.run(['git', 'clone', '-q', '--depth', '1', '-b', B, URL, OUT]).returncode: os.makedirs(OUT); subprocess.run(['git', 'init', '-q', '-b', B, OUT], check=True)
 git = lambda *a: subprocess.run(['git', '-C', OUT, '-c', 'user.name=github-actions', '-c', 'user.email=github-actions@github.com', *a], check=True)
-T0 = time.time(); R = json.load(open(ROOT + '/pipeline/repaint.json')).get(U, {}); S = [dict(id=i if '~' in i else i + '~2', prompt=p or next(s['prompt'] for s in e['stills'] if s['id'] == i.partition('~')[0]), seed='23') for i, p in R.items()][K::N] if sys.argv[5:] == ['again'] else [s for s in e['stills'] if s['tag'] != 'REF'][K::N]; print(U, len(S), 'pictures', flush=True)
+T0 = time.time(); R = json.load(open(ROOT + '/pipeline/repaint.json')).get(U, {}); S = [dict(id=i if '~' in i else i + '~2', prompt=p or next(s['prompt'] for s in e['stills'] if s['id'] == i.partition('~')[0]), seed='23') for i, p in R.items() if not os.environ.get('ONLY') or i in os.environ['ONLY'].split(',')][K::N] if sys.argv[5:] == ['again'] else [s for s in e['stills'] if s['tag'] != 'REF'][K::N]; print(U, len(S), 'pictures', flush=True)
 for s in S:
     f = f"{OUT}/{s['id']}.jpg"
     if os.path.exists(f): continue

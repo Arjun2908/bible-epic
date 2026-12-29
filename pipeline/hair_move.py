@@ -93,7 +93,7 @@ def move(F, keys, face, live=None):
         o = f.copy(); c = f[y0:y1, x0:x1].astype(np.float32); num = 0; den = 0; ms = 0
         for (P, M, A, K), k in zip(L, T):
             i = T.index(k); lo = T[i - 1] if i else -1e9; hi = T[i + 1] if i + 1 < len(T) else 1e9; g = 1.0 if t == k else (max(0, 1 - (k - t) / (k - lo)) if t < k else max(0, 1 - (t - k) / (hi - k)))      # between two keys one fades into the other
-            if yaw is not None: g = float(np.exp(-((yaw[t] - yaw[k]) / .05) ** 2 - ((t - k) / 45) ** 2) + 1e-6)      # by how far the head is turned, not by time
+            if yaw is not None: g = float(np.exp(-((yaw[t] - yaw[k]) / .028) ** 2 - ((t - k) / 24) ** 2) + 1e-6)      # by how far the head is turned, not by time
             if g <= 0: continue
             fl = cv2.resize(A[t], (w, h), interpolation=cv2.INTER_LINEAR); mx, my = xx + fl[..., 0], yy + fl[..., 1]; r = lambda a: cv2.remap(a, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); m = r(M)
             num = num + r(P) * (m * g)[..., None]; den = den + m * g; ms = ms + g
