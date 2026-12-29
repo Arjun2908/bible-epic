@@ -4,7 +4,25 @@
 How: what the model really changed in the key frame is the hair. It follows the picture's own movement (optical flow, calmed over space and time)."""
 import cv2, numpy as np
 bl = lambda a, s: cv2.GaussianBlur(a, (0, 0), max(float(s), .6))
-def layer(key, pic, box, face):
+def living(F, face, det):
+    """the eyes, nose and mouth in every frame (5 points of the face finder `det`, calmed): they always stay the film's own, so he looks, blinks and speaks as before"""
+    N = len(F); P = np.full((N, 5, 2), np.nan, np.float32); x, y, h = face[:3]; H, W = F[0].shape[:2]; r = 2.4 * h; q = min(1.0, 300 / r / 2)
+    for t in range(0, N, 3):
+        a, b, c, d = max(0, int(x - r)), max(0, int(y - r)), min(W, int(x + r)), min(H, int(y + r)); g = cv2.cvtColor(cv2.resize(F[t][b:d, a:c], None, fx=q, fy=q, interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2RGB)
+        best = [(abs(o['box'][0] + o['box'][2] / 2 - (x - a) * q) + abs(o['box'][1] + o['box'][3] / 2 - (y - b) * q), o) for o in det.detect_faces(g) if .5 < o['box'][3] / (h * q) < 1.9]
+        if best and min(best, key=lambda z: z[0])[0] < 1.1 * h * q: k = min(best, key=lambda z: z[0])[1]['keypoints']; P[t] = np.array([k[n] for n in ('left_eye', 'right_eye', 'nose', 'mouth_left', 'mouth_right')], np.float32) / q + [a, b]
+    ok = ~np.isnan(P[:, 0, 0])
+    if ok.sum() < 3: return None
+    for i in range(5):
+        for j in range(2): v = np.interp(np.arange(N), np.where(ok)[0], P[ok, i, j]); P[:, i, j] = np.convolve(np.pad(v, 3, 'edge'), np.hanning(9)[1:-1] / np.hanning(9)[1:-1].sum(), 'valid')
+    return P
+def core(p, shape, fh):
+    """round the eyes and the mouth; narrow on the side that is turned away, where the hair begins right beside the eye"""
+    m = np.zeros(shape, np.uint8); q = []
+    for e, o in ((p[0], -1), (p[1], 1)): w = o * min(.16 * fh, .42 * abs(e[0] - p[2][0])); q += [(e[0] + w, e[1] - .05 * fh), (e[0] + w, e[1] + .05 * fh), (e[0], e[1] - .10 * fh)]
+    for e, o in ((p[3], -1), (p[4], 1)): w = o * min(.07 * fh, .3 * abs(e[0] - p[2][0])); q += [(e[0] + w, e[1]), (e[0] + w * .5, e[1] + .09 * fh), (e[0], e[1] - .08 * fh)]
+    cv2.fillConvexPoly(m, cv2.convexHull(np.int32(np.round(np.array(q)))), 1); return np.clip(bl(m.astype(np.float32), .028 * fh), 0, 1)
+def layer(key, pic, box, face, pts=None):
     """-> (painted picture in the key frame's own colours, mask 0-1), both as large as the region `reg`"""
     x, y, s = box; C = key[y:y + s, x:x + s].astype(np.float32); E = cv2.resize(pic, (s, s), interpolation=cv2.INTER_LANCZOS4).astype(np.float32); n = s / 768; C = C[:s, :s]
     d = bl(np.abs(E - C).mean(2), 6 * n); keep = d < np.percentile(d, 55)
@@ -23,7 +41,7 @@ def layer(key, pic, box, face):
         if hi[0][i][3] >= 0 and cv2.contourArea(x_) < .12 * fh * fh: cv2.drawContours(m, c, i, 1, -1)
     m = bl(cv2.dilate(m, k(17)).astype(np.float32), 5 * n)
     inner = np.float32((((xx - fx) / (.36 * fh)) ** 2 + ((yy - fy - .10 * fh) / (.42 * fh)) ** 2 < 1) & (d < 26)) if len(face) < 4 or not face[3] else np.zeros((s, s), np.float32)      # the living face stays; a head seen from behind has none
-    m = m * (1 - bl(inner, .05 * fh)); e = np.ones((s, s), np.float32); b = max(4, int(36 * n)); r = np.linspace(0, 1, b, dtype=np.float32); H, W = key.shape[:2]
+    m = m * (1 - (bl(inner, .05 * fh) if pts is None else core(pts - [x, y], (s, s), fh))); e = np.ones((s, s), np.float32); b = max(4, int(36 * n)); r = np.linspace(0, 1, b, dtype=np.float32); H, W = key.shape[:2]
     if y > 0: e[:b] *= r[:, None]
     if y + s < H: e[-b:] *= r[::-1, None]
     if x > 0: e[:, :b] *= r
@@ -43,10 +61,10 @@ def flows(F, k, reg, fh):
             fl = dis.calc(g[t], g[k], None if last is None else last.copy()); last = fl; w = np.minimum(gx, 30.0); den = bl(w, S); out[t] = np.stack([bl(fl[..., c] * w, S) / den for c in (0, 1)], 2)
     A = np.array(out); ker = np.hanning(9)[1:-1].astype(np.float32); ker /= ker.sum(); P = np.concatenate([A[:1]] * 3 + [A] + [A[-1:]] * 3); A = sum(ker[i] * P[i:i + len(F)] for i in range(7)); A[k] *= 0
     return A / q
-def move(F, keys, face):
+def move(F, keys, face, live=None):
     H, W = F[0].shape[:2]; T = sorted(keys); x, y, s = keys[T[0]][1]; p = int(.12 * s); reg = (max(0, x - p), max(0, y - p), min(W, x + s + p), min(H, y + s + p)); x0, y0, x1, y1 = reg; h, w = y1 - y0, x1 - x0; yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); L = []
     for t in T:
-        pic, box = keys[t][:2]; E, m = layer(F[t], pic, box, keys[t][2] if len(keys[t]) > 2 else face); c = F[t][y0:y1, x0:x1].astype(np.float32); M = np.zeros((h, w), np.float32); X, Y, S = box; c[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = E; M[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = m; L.append((c, M, flows(F, t, reg, face[2]), F[t][y0:y1, x0:x1].astype(np.float32)))
+        pic, box = keys[t][:2]; E, m = layer(F[t], pic, box, keys[t][2] if len(keys[t]) > 2 else face, None if live is None else live[t]); c = F[t][y0:y1, x0:x1].astype(np.float32); M = np.zeros((h, w), np.float32); X, Y, S = box; c[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = E; M[Y - y0:Y - y0 + S, X - x0:X - x0 + S] = m; L.append((c, M, flows(F, t, reg, face[2]), F[t][y0:y1, x0:x1].astype(np.float32)))
     out = []
     for t, f in enumerate(F):
         o = f.copy(); c = f[y0:y1, x0:x1].astype(np.float32); num = 0; den = 0; ms = 0
@@ -55,5 +73,6 @@ def move(F, keys, face):
             if g <= 0: continue
             fl = cv2.resize(A[t], (w, h), interpolation=cv2.INTER_LINEAR); mx, my = xx + fl[..., 0], yy + fl[..., 1]; r = lambda a: cv2.remap(a, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); m = r(M)
             num = num + r(P) * (m * g)[..., None]; den = den + m * g; ms = ms + g
+        if live is not None and ms: k_ = 1 - core(live[t] - [x0, y0], (h, w), face[2]); den = den * k_; num = num * k_[..., None]
         m = np.clip(den / ms, 0, 1)[..., None] if ms else 0; new = num / np.maximum(den, 1e-4)[..., None] if ms else c; o[y0:y1, x0:x1] = np.clip(c * (1 - m) + new * m, 0, 255).astype(np.uint8); out.append(o)
     return out
