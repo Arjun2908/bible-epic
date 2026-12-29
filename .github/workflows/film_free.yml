@@ -38,6 +38,10 @@ jobs:
           python -c "import soundfile as s,sys; d,r=s.read(sys.argv[1]); s.write('/tmp/voice.flac',d,r,subtype='PCM_16')" "out/$U/narr/voice.wav"; ls -l /tmp/*.mp4
           gh release view "$U" >/dev/null 2>&1 || gh release create "$U" --title "$U media" --notes "Generated art for $U"
           gh release upload "$U" "/tmp/$U.mp4" "/tmp/$U-light.mp4" /tmp/voice.flac --clobber
+      - name: Are all words heard
+        run: |
+          pip install -q faster-whisper; mkdir -p "episodes/$U/narr" "review/$U"; cp "out/$U/narr/timeline.json" "episodes/$U/narr/timeline.json"; echo "{\"id\":\"$U\",\"units\":[\"$U\"],\"joins\":[0]}" > /tmp/part.json
+          python pipeline/listen.py "/tmp/$U.mp4" /tmp/part.json /tmp/listen.json && cat /tmp/listen.json
       - name: Check frames
         run: |
           python - <<'PY'
@@ -48,6 +52,6 @@ jobs:
           PY
           cp "out/$U/episode.json" /tmp/e.json; cp "out/$U/narr/timeline.json" /tmp/t.json; git config user.name github-actions; git config user.email github-actions@github.com
           for i in 1 2 3 4 5 6; do
-            git fetch -q origin main && git reset -q --hard origin/main; mkdir -p "review/$U" "episodes/$U/narr"; cp /tmp/s/film_*.jpg "review/$U/"; cp /tmp/e.json "episodes/$U/episode.json"; cp /tmp/t.json "episodes/$U/narr/timeline.json"
+            git fetch -q origin main && git reset -q --hard origin/main; mkdir -p "review/$U" "episodes/$U/narr"; cp /tmp/s/film_*.jpg /tmp/listen.json "review/$U/"; cp /tmp/e.json "episodes/$U/episode.json"; cp /tmp/t.json "episodes/$U/narr/timeline.json"
             git add --sparse "review/$U" "episodes/$U" && (git commit -qm "film: $U" || true); git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 12 + 3))
           done; exit 1
