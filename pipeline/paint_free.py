@@ -5,10 +5,17 @@ With `again` at the end: only the pictures that were wrong, with the clearer wor
 import json, os, re, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); U, K, N, OUT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; B = f'paint/{U}-{"again" if sys.argv[5:] == ["again"] else ""}{K}'; URL = f"https://x-access-token:{os.environ['GH_TOKEN']}@github.com/{os.environ['GITHUB_REPOSITORY']}"
 e = json.load(open(f'{ROOT}/episodes/{U}/episode.json', encoding='utf-8')); D = 'models/'
+CITY = 'Jerusalem in the fifth century before Christ, a small ancient hill town: low, square, flat-roofed houses of rough golden stone close together inside one plain stone wall, and on the highest place one plain rectangular stone building with a flat roof and a dark open doorway; all roofs are flat and low'
+def plain(p):
+    """This painter paints what it reads, also after the word no ("no towers" gave towers). So it hears only what is there."""
+    p = re.sub(r'(?<=[.!?] )(No|Nobody|Nothing|Never|There (is|are) no)\b[^.]*\.', '', re.sub(r'\s+', ' ', p)); p = re.sub(r'[;,]?( and| or)? \bno [\w-]+( [\w-]+)?(?=[,.;:])', '', p); return re.sub(r'\s+', ' ', re.sub(r'\.( ?\.)+', '.', p)).strip()
+if 'CITYZ' in e['blocks']: e['blocks']['CITYZ'] = CITY
+if 'FORMLESS' in e['blocks']: e['blocks']['FORMLESS'] = 'The light is pure, empty, formless light, like sun through morning mist, soft and even' # God is never shown with a figure; every such painting is looked at
+if 'HANDS' in e['blocks']: e['blocks']['HANDS'] = 'The frame holds only hands and forearms, cropped close at the elbows'
 def text(p):
     for _ in range(5): p = re.sub(r'\{(\w+)\}', lambda m: e['blocks'].get(m[1]) or (e['characters'][m[1]]['desc'] if m[1] in e['characters'] else m[0]), p)
     assert not re.search(r'\{\w+\}', p), p
-    return re.sub(r'\s+', ' ', p) + ' ' + e['style']
+    return plain(p + ' ' + e['style'])
 if subprocess.run(['git', 'clone', '-q', '--depth', '1', '-b', B, URL, OUT]).returncode: os.makedirs(OUT); subprocess.run(['git', 'init', '-q', '-b', B, OUT], check=True)
 git = lambda *a: subprocess.run(['git', '-C', OUT, '-c', 'user.name=github-actions', '-c', 'user.email=github-actions@github.com', *a], check=True)
 T0 = time.time(); R = json.load(open(ROOT + '/pipeline/repaint.json')).get(U, {}); S = [dict(id=i if '~' in i else i + '~2', prompt=p, seed='23') for i, p in R.items()][K::N] if sys.argv[5:] == ['again'] else [s for s in e['stills'] if s['tag'] != 'REF'][K::N]; print(U, len(S), 'pictures', flush=True)
