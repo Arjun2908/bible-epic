@@ -12,13 +12,17 @@ def plain(p):
 if 'CITYZ' in e['blocks']: e['blocks']['CITYZ'] = CITY
 if 'FORMLESS' in e['blocks']: e['blocks']['FORMLESS'] = 'The light is pure, empty, formless light, like sun through morning mist, soft and even' # God is never shown with a figure; every such painting is looked at
 if 'HANDS' in e['blocks']: e['blocks']['HANDS'] = 'The frame holds only hands and forearms, cropped close at the elbows'
+B = e['blocks']; B.update({k: v for k, v in {'NOPEOPLE': 'The place is deserted and silent', 'EMPTY': 'A pure, deserted landscape of earth, plants, water and sky',
+    'RUBBLE': 'the ruins of a small ancient hill town: broken walls of pale golden limestone, low heaps of rubble with grass growing on them, a few poor, flat-roofed huts between them'}.items() if k in B})
 def text(p):
+    lonely = '{NOPEOPLE}' in p or '{EMPTY}' in p
     for _ in range(5): p = re.sub(r'\{(\w+)\}', lambda m: e['blocks'].get(m[1]) or (e['characters'][m[1]]['desc'] if m[1] in e['characters'] else m[0]), p)
     assert not re.search(r'\{\w+\}', p), p
-    return plain(p + ' ' + e['style'])
+    st = re.sub(r'where people are described[^.]*\.', '' if lonely else 'the people wear simple garments of linen or wool of that time.', e['style']); st = st.replace('ago: Cin', 'ago. Cin').replace(':  Cin', '. Cin')
+    return plain(p + ' ' + st)
 if subprocess.run(['git', 'clone', '-q', '--depth', '1', '-b', B, URL, OUT]).returncode: os.makedirs(OUT); subprocess.run(['git', 'init', '-q', '-b', B, OUT], check=True)
 git = lambda *a: subprocess.run(['git', '-C', OUT, '-c', 'user.name=github-actions', '-c', 'user.email=github-actions@github.com', *a], check=True)
-T0 = time.time(); R = json.load(open(ROOT + '/pipeline/repaint.json')).get(U, {}); S = [dict(id=i if '~' in i else i + '~2', prompt=p, seed='23') for i, p in R.items()][K::N] if sys.argv[5:] == ['again'] else [s for s in e['stills'] if s['tag'] != 'REF'][K::N]; print(U, len(S), 'pictures', flush=True)
+T0 = time.time(); R = json.load(open(ROOT + '/pipeline/repaint.json')).get(U, {}); S = [dict(id=i if '~' in i else i + '~2', prompt=p or next(s['prompt'] for s in e['stills'] if s['id'] == i.partition('~')[0]), seed='23') for i, p in R.items()][K::N] if sys.argv[5:] == ['again'] else [s for s in e['stills'] if s['tag'] != 'REF'][K::N]; print(U, len(S), 'pictures', flush=True)
 for s in S:
     f = f"{OUT}/{s['id']}.jpg"
     if os.path.exists(f): continue
