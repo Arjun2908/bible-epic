@@ -8,12 +8,12 @@ on:
 permissions:
   contents: write # only for the branch pictures/ios
 concurrency:
-  group: iphone
+  group: iphone-intel
   cancel-in-progress: true
 jobs:
   simulator:
-    runs-on: macos-15
-    timeout-minutes: 45
+    runs-on: macos-15-intel
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
         with:
