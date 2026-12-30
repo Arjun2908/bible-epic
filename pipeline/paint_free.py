@@ -14,12 +14,26 @@ if 'FORMLESS' in e['blocks']: e['blocks']['FORMLESS'] = 'The light is pure, empt
 if 'HANDS' in e['blocks']: e['blocks']['HANDS'] = 'The frame holds only hands and forearms, cropped close at the elbows'
 e['blocks'].update({k: v for k, v in {'NOPEOPLE': 'The place is deserted and silent', 'EMPTY': 'A pure, deserted landscape of earth, plants, water and sky',
     'RUBBLE': 'the ruins of a small ancient hill town: broken walls of pale grey-beige limestone, low heaps of rubble with grass growing on them, a few poor, flat-roofed huts between them'}.items() if k in e['blocks']})
+PEOPLE = r"\b(m[ae]n|wom[ae]n|people|persons?|boys?|girls?|child(ren)?|bab(y|ies)|(grand)?(father|mother|son|daughter)s?|brothers?|sisters?|famil(y|ies)|wife|wives|husband|bride|groom|widows?|kings?|queens?|priests?|servants?|slaves?|masters?|crowds?|soldiers?|guards?|he|his|she|her|they|their|farmers?|shepherds?|runners?|figures?|messengers?|merchants?|traders?|Christians|believers|villagers|mourners|sailors?|faces|singers?|dancers?|friends?|neighbou?rs?|teachers?|elders?|prophets?|apostles?|strangers?|guests?|host|builders?|potter|smith|judges?|riders?|athletes?|wrestlers?|beggars?|angels?|lovers?|beloved|Jesus|Paul|John|Peter|James|Timothy|Titus|Moses|Abraham|Solomon)\b"
+CLOTHES = 'long, simple tunics and mantles of plain wool or linen'
+def dressed(p):
+    """What the style says about clothing. The old sentence, "the people wear …", brought bystanders and loose legs into still lifes, landscapes and portraits (James, 30 Dec)."""
+    if re.search(r'\bNo people\b|The place is (empty|deserted) and silent|A pure, deserted landscape', p): return ''
+    close = re.search(r'\bClose\b', p); part = re.search(r"\b(hands?|fists?|fingers?|foot|feet|forearms?|arms?)\b", p)
+    if close and part and not re.search(r'\b(face|eyes|head|beard|One (man|woman)|Two|Three)\b', p): return ''
+    if not re.search(PEOPLE, p, re.I): return ' A still life.' if close else ' The place is empty and silent.'
+    one = re.search(r'\bOne (young |old )?(man|woman|boy|girl)\b', p)
+    if one: return f" {'She' if one[2] in ('woman', 'girl') else 'He'} is alone in the picture, fully dressed in {'a long, simple tunic and a mantle of plain wool or linen' if not close else 'plain wool or linen'}."
+    return f' Only these are in the picture, fully dressed in {CLOTHES}.'
+PLACES = [(r'\bin Jerusalem\b', ''), (r'\bJerusalem\b', 'the small, old, walled hill town'), (r'\b(an?|the) (tall, |shut, |tall |shut |great |old )*city gate\b', 'a plain, square gateway in a thick wall of rough stones'), (r'\bopen window\b', 'small, square opening in the thick wall'),
+    (r'\bwindow\b', 'small, square opening in the wall'), (r'\bwindows\b', 'small, square openings in the walls'), (r'\bwooden harp\b', 'wooden lyre with two curved arms'), (r'\bharp\b', 'small lyre with two curved arms')]      # these words bring modern skylines, pointed arches, panes of glass and concert harps
 def text(p):
-    lonely = '{NOPEOPLE}' in p or '{EMPTY}' in p or bool(re.search(r'\bNo people\.', p)); p = re.sub(r'\bNo people\.', 'The place is empty and silent.', p)      # it paints what is named, even after "no"
+    raw = p; p = re.sub(r'\bNo people\b[^.]*\.', 'The place is empty and silent.', p)      # it paints what is named, even after "no"
     for _ in range(5): p = re.sub(r'\{(\w+)\}', lambda m: e['blocks'].get(m[1]) or (e['characters'][m[1]]['desc'] if m[1] in e['characters'] else m[0]), p)
     assert not re.search(r'\{\w+\}', p), p
-    st = re.sub(r'where people are described[^.]*\.', '' if lonely else 'the people wear simple garments of linen or wool of that time.', e['style']); st = st.replace('ago: Cin', 'ago. Cin').replace(':  Cin', '. Cin')
-    return plain(p + ' ' + st)
+    for a, b in PLACES: p = re.sub(a, b, p)
+    st = re.sub(r':? ?where people are described[^.]*\.', '.', e['style'])
+    return plain(p + dressed(raw + ' ' + p) + ' ' + st)
 if subprocess.run(['git', 'clone', '-q', '--depth', '1', '-b', B, URL, OUT]).returncode: os.makedirs(OUT); subprocess.run(['git', 'init', '-q', '-b', B, OUT], check=True)
 git = lambda *a: subprocess.run(['git', '-C', OUT, '-c', 'user.name=github-actions', '-c', 'user.email=github-actions@github.com', *a], check=True)
 def send():      # a push that fails once (GitHub is busy) must not end the job
