@@ -86,6 +86,10 @@ P('H02a', "Soft rain falls on a green hill village at evening, warm lamplight in
 P('H03b', "At night the watchman of a small walled village holds up a torch and calls out, because grey wolves come down from the hill. One man. Wide view.")
 P('H12b', "At a common table three strangers with greedy hands take all the bread for themselves, while a poor widow and her child look on. Medium view.")
 
+P('A07b', "Close view: clear water runs over dark hands and washes them clean, sunlight in every drop.")
+P('B11b', "A man with outstretched hands gropes his way through a pitch-dark gorge. One man. Wide view.")
+P('G14b', "Seen from far off: {JOHNO}, and a friend sit on a garden bench under a vine and talk until evening. Two people. Wide view.")
+
 NOTES = ["Text: selected whole verses of 1, 2 and 3 John and Jude, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "JN John in old age speaks his letters; PE people who are quoted (1 John 4:20); JU Jude.",
  "Dramatized: John's old age in Ephesus (told by the early church, not by Scripture), the lady of 2 John, Gaius, everyday scenes. God is never pictured: only light."]

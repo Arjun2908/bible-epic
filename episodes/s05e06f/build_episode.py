@@ -95,6 +95,20 @@ P('O06b', "A great, pure fire burns on a dark mountain top in the night, and no 
 P('O07a', "Huge, dark waves break over a rock, and on the rock burns one small flame that does not go out. No people. Wide view.", 'I')
 P('O07b', "A heap of gold and silver lies unregarded before the threshold of a small house full of warm light. No people. Medium view.")
 P('O14a', "A young stag stands on a mountain ridge full of spice shrubs before the rising sun. No people. Very wide view.")
+P('B10b', "Musicians with harps and flutes play before a richly laid golden table in a cedar hall at night. Medium-wide view.")
+P('B11b', "Close view of {SOL}, an empty golden cup in his hand, his eyes tired. One man.")
+P('B11c', "Wind drives sand over a half-finished palace wall at dusk. No people. Wide view.")
+P('D01b', "Close view of a poor man with tears in his eyes and nobody beside him. One man.")
+P('E15b', "Seen from behind: a man in a plain white shirt walks alone and empty-handed into evening mist. One man. Wide view.")
+P('F09b', "An old couple walk arm in arm through a vineyard in the last light. Two people, seen from behind. Wide view.")
+P('F11b', "Broken chariots and a fallen banner lie on a hill in the rain, and one sparrow sits on a wheel. No people. Medium view.")
+P('F11c', "A wise old man with a scroll begs for bread at a market. One man in front. Medium view.")
+P('H01b', "Close view of a girl of twelve who prays with open hands under a blossoming tree. One child.")
+P('H04b', "Close view of a very old man in bed, awake at the first grey light, listening to a bird. One man.")
+P('K03b', "Close view: a red apple in the shade of green leaves, a drop of dew on it.")
+P('L16b', "Close view: golden resin drops of myrrh on a thorny twig in the sun.")
+P('N12b', "Rows of vines with fresh, light-green shoots on a hillside in the earliest morning light. No people. Wide view.")
+
 NOTES = ["Text: selected whole verses of Ecclesiastes and the Song of Songs, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "SO the Teacher, spoken by the voice of Solomon ('the son of David, king in Jerusalem'); SW the bride, SM the beloved, DJ the daughters of Jerusalem in 6:10; N the headings. BSB prints no speakers in this edition; their division follows the usual headings.",
  "The Song of Songs is shown only in gardens, vineyards, animals and weather; the lovers are never seen from near."]

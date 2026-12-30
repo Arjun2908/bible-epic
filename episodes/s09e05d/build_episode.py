@@ -75,6 +75,13 @@ P('E11b', "A great tent of clear, golden light without walls or ground stands hi
 P('B15b', "Seen from behind: a man in a plain cream robe sits down in the dust beside a weeping young man and lays an arm round his shoulders. Two men. Medium view.")
 P('J21b', "A flock of white sheep streams through an open gate onto a green hill in the sunrise. No people. Very wide view.")
 
+P('C07b', "Close view: a tear falls on dark earth between the gnarled roots of an olive tree.")
+P('E12b', "Close view: one drop of dark red falls on the pure white step of a great house of light.", 'I')
+P('G09b', "Three tents of goat hair stand under an oak on a hill in the evening, an old man in a red mantle sits before one. Wide view.")
+P('G12b', "Endless grains of sand on a sea shore glitter in the low sun like stars. No people. Close, low view.")
+P('H23b', "A countless crowd in white stands on hills of light, row behind row. Very wide view.", 'I')
+P('J05b', "Close view: a father's big hand holds the hand of his small daughter firmly in a crowd.")
+
 NOTES = ["Text: selected whole verses of Hebrews 3-13, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "N the narrator speaks the letter: its writer is not named in Scripture, so he is only seen with his face in shadow. G God's words (3:7-8, 11:18, 13:5), PE the answer in 13:6.",
  "Chapter 11 shows the people of faith in pictures borrowed from their own films (list \"reuse\"). God is never pictured: only light."]

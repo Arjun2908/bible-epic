@@ -85,6 +85,13 @@ P('J18b', "Close view of {PETERO}, wind in his grey hair, tears and a smile. One
 P('E12b', "{SILAS}, walks away over a hill road with a leather bag, and looks back once and waves. One man. Wide view.")
 P('A07b', "Close view: a thin stream of molten gold runs out of a crucible, pure and shining, into a clay mould.")
 
+P('A08b', "A young mother in poor clothes looks up from her work and beams, as if someone she loves had come in. One woman. Medium view.")
+P('A18b', "Close view: two iron slave rings lie open on the ground beside scattered coins.")
+P('E02b', "An old shepherd kneels and lets a small lamb drink from his cupped hands. One man. Medium view.")
+P('G01b', "Close view: a broad, scarred fisherman's hand holds a thin reed awkwardly over papyrus.")
+P('G16b', "{PETERO}, stands up from the table and tells with both hands what he has seen, while the lamp flickers. One man. Medium view.")
+P('J09b', "Close view: an old father's hand holds a lamp up at an open door, moths circle round it.")
+
 NOTES = ["Text: selected whole verses of 1 and 2 Peter, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PE Peter speaks his letters; N the Scripture he quotes; G the voice of the Father (2 Peter 1:17) and God's word in 1 Peter 1:16; SC the scoffers (2 Peter 3:4).",
  "Peter's memories (the transfiguration, the breakfast on the shore) are borrowed from the Gospel films. 2 Peter 2 is left out. Peter's death is not told. God is never pictured: only light and cloud."]

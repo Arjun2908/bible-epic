@@ -83,6 +83,13 @@ P('D07b', "Seen from behind: a father stands with wide open arms on a hill path,
 P('D11b', "A swarm of locusts turns away over a green valley with vineyards like a dark cloud that is driven off. No people. Wide view.")
 P('E01b', "Close view: one dry stalk in flames, and behind it only red darkness.")
 
+P('A06b', "Seen from far off: a small troop of riders crosses a wide, dry plain between two rivers toward the west. Very wide view.")
+P('A10b', "Close view: a dusty little wooden harp hangs on the branch of an olive tree and moves in the wind.")
+P('C10b', "Close view of a hand that draws back from the outstretched hand of a brother.")
+P('C13b', "Close view of an old man of Judah who weeps with his forehead on cold, wet stone.")
+P('D03b', "Close view: glowing liquid silver in a clay crucible, clear and still as a mirror, small red flames round it.")
+P('D17b', "A small carved wooden box is opened, and in it on blue cloth lie shining precious stones. Close view.")
+
 NOTES = ["Text: selected whole verses of Nehemiah 13 and Malachi 1-4, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "NE Nehemiah, who tells chapter 13 himself; ML Malachi; G the words of the LORD; PE the answers of the people; N the narrator (Malachi 3:16).",
  "3:1 and 4:5 are followed by pictures of John the Baptist and of the boy Jesus in the temple because the Gospels name John as this messenger (Matthew 11:10-14); they are borrowed from those films. God is never pictured: only light, fire and cloud.",

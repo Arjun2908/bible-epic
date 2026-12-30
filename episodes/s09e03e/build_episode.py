@@ -79,6 +79,10 @@ P('F17a', "Close view: the bare forearm and shoulder of an older man with old, h
 P('F18a', "The papyrus letter is finished: {PAUL}, lays his hand on the rolled letter and looks out of the door into the first light with a tired, tender smile. One man. Medium view.")
 R('F18b', 's09e03a', 'F23a')
 
+P('C13b', "Close view: a long iron chain breaks in the middle, and light flashes through the gap.")
+P('F01b', "Close view: a kind man's hand under the elbow of a young man who gets to his feet.")
+P('F14b', "{PAUL}, stands on a hill in the sunrise and stretches out both arms, a city small and grey behind him. One man, seen from behind. Wide view.")
+
 NOTES = ["Text: selected whole verses of the letter to the Galatians, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letter; N the Scripture he quotes (3:8, 3:13, 5:14); CH the churches of Judea (1:23).",
  "Dramatized: the scribe, the messenger, the reading in Galatia, the listeners' faces. 2:11-14 is told in the letter itself. 4:24 ff. (Hagar and Sarah) is not in the selection."]

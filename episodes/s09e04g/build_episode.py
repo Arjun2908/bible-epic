@@ -77,6 +77,12 @@ P('M13b', "An old lighthouse keeper's widow lights a big fire on a dark coast, a
 P('E25b', "Seen from behind: a man walks out of a narrow, black gorge into a wide, bright valley. One man. Wide view.")
 P('G14b', "A lonely shepherdess on a far hill stops and listens to a voice in the distance, one hand at her ear. One woman. Medium view.")
 
+P('F15b', "Close view of a small dirty hand in a big warm hand.")
+P('J01b', "Seen from behind: a young woman stands in a wide field at sunrise with arms spread out. One woman. Wide view.")
+P('J02b', "A bent, grey old tree stands in a storm that bends all the others one way, and it alone grows straight up to the light. No people. Wide view.")
+P('J20b', "Two enemies sit on one bench and eat from one dish, embarrassed and silent. Two men. Medium view.")
+P('N02b', "At a Roman quay people with open arms come toward {PHOEBE}, who climbs out of a boat. Medium-wide view.")
+
 NOTES = ["Text: selected whole verses of Romans 3-16, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letter; N the Scripture he quotes.",
  "Dramatized: the listeners and the everyday scenes. Phoebe (16:1-2) as the bearer of the letter is a widely held conclusion from her commendation, not stated in the text."]

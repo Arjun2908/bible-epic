@@ -89,6 +89,14 @@ P('L55a', "A broken scorpion's sting and an old broken iron sword lie on a sunli
 P('L57a', "{PAUL}, stands at the open window over the harbour with both arms lifted, laughing and weeping in the light of sunrise. One man. Medium view.")
 P('L58a', "{COR}, go back to work in the early morning: a mason, a weaver, a harbour porter, a mother with children, all with bright, steady faces. Medium-wide view.")
 
+P('A10b', "A grey-haired woman steps into the gap between two quarrelling groups and stretches out her hands to both sides. Medium view.")
+P('A10c', "Close view: two hands that were clenched open and reach for each other.")
+P('C13b', "Close view: straw turns to black ash, and beside it a bar of gold glows brighter in the fire.")
+P('D19b', "Seen from outside at night: a poor small house, and from its one window comes a wonderfully bright light. No people. Medium-wide view.")
+P('E25b', "Close view of an old believer whose eyes are lifted to a clear light above, a calm smile on his face. One man.")
+P('L54b', "A black cloth is swallowed up by golden waves of light. Close, abstract view, no people.", 'I')
+P('L58b', "Close view: the hands of a mason set a stone into fresh mortar in the early sun.")
+
 NOTES = ["Text: selected whole verses of 1 Corinthians 1-15, cut from the BSB by program; chapter 13 is complete; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letter; JS Jesus (11:24-25); CO the people of Corinth and the parts of the body (1:12, 12:21); N the Scripture he quotes (2:9, 15:54-55).",
  "Dramatized: the scribe, the reading, the listeners, and the small everyday scenes for chapter 13. Resurrection pictures carry the tag I (spoken of, not yet happened)."]

@@ -83,6 +83,17 @@ P('I16a', "A calm evening on the sea after a storm, a broad path of gold light o
 P('I17a', "Close view: {PAUL}, takes the thin reed into his own hand and bends low over the papyrus to write the last line himself. One man.")
 P('I18a', "{PAUL}, stands at the shore at sunrise and looks after a small ship with a cream sail, one hand lifted. One man, seen from behind. Very wide view.")
 
+P('B08b', "Close view of a little girl who has fallen asleep against the shoulder of a man in a plum-brown mantle.")
+P('B17b', "{PAUL}, sits on a rock by the sea and looks back along the coast, his chin in his hand. One man. Wide view.")
+P('C06b', "{TIM}, sits among bales of cloth, tells with lively hands, and {SILAS}, and {PAUL}, bend toward him. Three men. Medium view.")
+P('D15b', "An old man and a child sit together on a hill before sunrise and wait. Two people, seen from behind. Wide view.")
+P('F23b', "Close view: morning light falls through an open door on a clean, empty stone floor.")
+P('G03b', "Two families of dock workers share one pot of soup on a harbour wall. Medium view.")
+P('G07b', "Persecuted believers, bruised and tired, sit against a wall and suddenly lift their faces into a warm, bright light. Medium view.", 'I')
+P('H02b', "An old, calm man lays a hand on the letter and shakes his head, while the others fall silent. Medium view.")
+P('H04b', "Close view: a golden crown lies on black stone, and a cold blue light glints on it.")
+R('I08b', 's09e03d', 'A02a')
+
 NOTES = ["Text: selected whole verses of 1 and 2 Thessalonians, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks both letters; CR the people of 1 Thessalonians 5:3.",
  "Dramatized: writing, carrying and reading the letters, and the faces of the people. The coming of the Lord (1 Thess 4:16-17; 2 Thess 1:7-10; 2:8) is shown only as light, clouds and angels (tag I: spoken of, not yet happened). The 'man of lawlessness' (2 Thess 2:3-4) is an unnamed figure seen from behind, no real person."]

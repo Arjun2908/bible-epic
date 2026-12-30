@@ -89,6 +89,8 @@ P('H15b', "A star stands clear and still over black mountains. No people. Very w
 P('F13b', "Close view of the resolute face of a young soldier in a plain round helmet, spray and dark clouds behind him. One man.")
 P('G20b', "{PAULO}, prays at night by the wall, the sleeping soldier beside him on the floor. Two men. Medium-wide view.")
 
+P('F12b', "Close view of a woman who kneels at the window and prays, black clouds mirrored in her calm eyes. One woman.")
+
 NOTES = ["Text: selected whole verses of Ephesians and Philippians 1-2, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters; N the words he quotes (5:14).",
  "Dramatized: the room in Rome, the soldier, the listeners, everyday scenes. The Father is never pictured: only light. Tag I marks pictures of unseen things or things to come."]

@@ -79,6 +79,14 @@ P('M11a', "A Jewish elder, a Roman senator, a Greek dock worker and an African w
 P('M14a', "In a far, foreign land a herdsman in a fur cloak shares his fire and his food with a lost stranger. Two men. Night. Medium view.")
 R('M15a', 's10e01b', 'E06a')
 
+P('C04b', "{PAUL}, sits with his face in both hands beside the table, the reed fallen from it. One man. Medium view.")
+P('F01b', "Close view of an old, patched tent wall with light shining through its thin places.")
+P('I07b', "{PAUL}, sits doubled up in pain on the edge of a mat at night. One man. Medium view.")
+P('I10b', "Close view of {PAUL}, wind in his face, his eyes shining. One man.")
+P('L21b', "Close view: the last spark of a lamp goes out, and a thin thread of smoke rises.")
+P('M01b', "The accuser stands alone before a dark, still pool and sees his own face in it. One man. Medium view.")
+P('M14b', "Close view: a woollen blanket is laid by firelight round the shoulders of a shivering stranger.")
+
 NOTES = ["Text: selected whole verses of 1 Corinthians 16, 2 Corinthians and Romans 1-2, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters; JS the Lord's words to him (2 Cor 12:9); N the Scripture he quotes (Rom 1:17).",
  "Dramatized: the scribe, the listeners, the everyday scenes. 2 Cor 11:24-28 lists what Paul went through; the pictures show single moments of it without blood. Paul's thorn (12:7) is shown as a thorn because nobody knows what it was."]

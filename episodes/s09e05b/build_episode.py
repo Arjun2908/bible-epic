@@ -81,6 +81,12 @@ P('G21a', "{PHLM}, lifts {ONES}, up from the ground by both arms. Two men. Mediu
 P('G22a', "A woman prepares a clean guest bed with fresh linen and sets a lamp and flowers beside it. One woman. Medium view.")
 P('G25a', "At the long evening table of the farmhouse {ONES}, sits beside {PHLM}, like a brother among {COLO}. Medium-wide view.", 'I')
 
+P('A12b', "Close view of the old runner's face, sweat and joy, the low sun behind him. One man.")
+P('B12b', "Close view: the same brown hand holds first a golden cup, and beside it a cracked wooden bowl.")
+R('C18b', 's08e08b', 'A39a')
+P('E16b', "Close view of an old shepherd singing with closed eyes, a child leaning on him. Two people.")
+P('G16b', "Close view of {ONES}, his eyes full of fear and hope. One man.")
+
 NOTES = ["Text: selected whole verses of Philippians 3-4, Colossians and Philemon, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters.",
  "Dramatized: the room in Rome, the listeners, everyday scenes. How Philemon received Onesimus is not told in Scripture; those pictures (G17a, G21a, G25a) show what the letter asks for and carry the tag I. That Onesimus stole or fled over a wall is not said either (Philemon 18 says only 'if he has wronged you or owes you anything')."]

@@ -88,6 +88,9 @@ P('J04a', "A soldier passes by a market stall full of bright wares without turni
 R('N17b', 's08e07e', 'J27a')
 P('A16b', "A wide road runs from a dark, stormy land into a bright one, and countless people walk on it in the footsteps of one single man in front. Seen from behind. Very wide view.")
 
+P('D10b', "Close view: a hand has closed so tightly round gold coins that thorns seem to grow out between the fingers.")
+P('L08b', "Seen from behind: many people, old and young, stand on a hill with their faces to a rising, blinding white light. Wide view.", 'I')
+
 NOTES = ["Text: selected whole verses of 1 Timothy, Titus, 2 Timothy and Hebrews 1-2, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters; N the narrator speaks Hebrews, whose writer is not named in Scripture.",
  "Dramatized: Paul's last prison, Luke as his scribe (2 Tim 4:11 says only that Luke is with him), Titus in Crete, everyday scenes. Paul's death is not told in the New Testament; the picture L22a only shows him led out."]
