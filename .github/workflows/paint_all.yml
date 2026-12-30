@@ -1,0 +1,39 @@
+name: paint all
+run-name: "paint all ${{ inputs.units }}"
+# All pictures that are still missing in the units, in this order, a few at a time (pipeline/paint_plan.py, paint_free.py). Free machines, an open model, no paid service, no key.
+on:
+  workflow_dispatch:
+    inputs:
+      units: {description: "unit ids in order, with spaces", required: true}
+      size: {description: "pictures a job", default: "6"}
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {k: "${{ steps.p.outputs.k }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/pipeline/paint_plan.py\n/episodes/*/episode.json", sparse-checkout-cone-mode: false}
+      - id: p
+        env: {UNITS: "${{ inputs.units }}", SIZE: "${{ inputs.size }}"}
+        run: python3 pipeline/paint_plan.py "https://github.com/$GITHUB_REPOSITORY" "$SIZE" $UNITS >> "$GITHUB_OUTPUT"
+  paint:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    name: "${{ matrix.j.u }} ${{ matrix.j.ids }}"
+    strategy: {fail-fast: false, max-parallel: 17, matrix: {j: "${{ fromJSON(needs.plan.outputs.k) }}"}}      # three machines stay free for films and repaints
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "/pipeline/paint_free.py\n/pipeline/repaint.json\n/episodes/${{ matrix.j.u }}/", sparse-checkout-cone-mode: false}
+      - id: bin
+        uses: actions/cache@v4
+        with: {path: sd-cli, key: sd-cli-2}
+      - if: steps.bin.outputs.cache-hit != 'true'
+        run: git clone -q --depth 1 --recursive --shallow-submodules https://github.com/leejet/stable-diffusion.cpp /tmp/sd && cmake -S /tmp/sd -B /tmp/sd/b -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null && cmake --build /tmp/sd/b -j4 --target sd-cli > /dev/null && cp /tmp/sd/b/bin/sd-cli .
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -q --no-install-recommends ffmpeg > /dev/null; mkdir models; g() { curl -sSfL --retry 5 -o "models/$1" "https://huggingface.co/$2"; }
+          g qwen.gguf unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf; g zimage.gguf leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf; g ae.safetensors Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
+      - env: {GH_TOKEN: "${{ github.token }}", IDS: "${{ matrix.j.ids }}", QUEUE: "q${{ github.run_number }}x"}
+        run: python3 -u pipeline/paint_free.py ${{ matrix.j.u }} ${{ matrix.j.k }} 1 out
