@@ -15,9 +15,9 @@ B.update({
  "PRIESTS": "Judean priests, bearded men in ankle-length tunics of plain white linen with woven sashes and white linen caps, barefoot",
  "VESSELS": "plain bowls, dishes and jugs of beaten gold and silver",
  "TRAIN": "a long caravan of Judean families with donkeys, camels and mules loaded with bundles, jars and rolled blankets",
- "RBG": "Behind there are only fallen, fire-blackened golden stones and weeds, out of focus",
+ "RBG": "Behind there are only fallen blocks of pale grey-beige limestone and green weeds, out of focus",
  "ALTARE": "a large, square altar of rough, unhewn, newly set pale field stones with a clear, quiet fire on it",
- "FOUND": "a long, low, rectangular foundation of new, huge, squared, pale golden stones laid on bare ground among old ruins",
+ "FOUND": "a long, low, rectangular foundation of new, huge, squared, pale limestone blocks laid on bare ground among old ruins",
  "NEIGH": "four leaders of the neighbouring peoples, men between forty and sixty with light-brown skin, in ankle-length striped robes of dark green, rust and ochre with fringed hems and pointed felt caps",
  "OLDP": "very old Judean priests and family heads of about eighty with wrinkled olive-brown skin and long white beards, in plain white and grey robes, leaning on sticks",
 })
