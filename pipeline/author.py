@@ -19,7 +19,7 @@ def R(i, unit, still, tag='T'):       # a picture (and its clip) that is already
     e = L(unit); s = next(s for s in e['stills'] if s['id'] == still); clip = [c['id'] for c in e['clips'] if c['from'] == still][-1:] or [None]
     _reuse.append({"id": i, "unit": unit, "still": still, "take": e['selects'].get(still, 1), "clip": clip[0], "tag": tag, "shows": re.sub(r'[{}]', '', s['prompt'])[:140]})
 def L(u): return json.load(open(f'episodes/{u}/episode.json'))
-def beats(passages, sp, skip=()):
+def beats(passages, sp, skip=(), main='N'):      # main: who speaks the words outside quotation marks (the writer of a letter); a name, or {book: name}
     inq = False; words = 0
     for book, ch, x, y in passages:
         for v in range(x, y + 1):
@@ -30,7 +30,7 @@ def beats(passages, sp, skip=()):
                 elif part == '”': inq = False; q += 1
                 elif part.strip():
                     if inq: assert who, ('no speaker for', book, ch, v, part)
-                    s = ('N' if not inq else who if isinstance(who, str) else who[min(q, len(who) - 1)])
+                    s = ((main if isinstance(main, str) else main.get(book, 'N')) if not inq else who if isinstance(who, str) else who[min(q, len(who) - 1)])
                     segs.append({"sp": s, "text": part.strip()}); words += len(part.split())
             _beats.append({"id": f"b{book.lower()}{ch}_{v:02d}", "ref": {"book": book, "ch": ch, "v": [v, v]}, "segs": segs})
     print(len(_beats), 'beats', words, 'words, quotation open at the end:', inq); return words
