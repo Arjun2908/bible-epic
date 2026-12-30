@@ -3,9 +3,9 @@
 usage: paint_free.py UNIT K N OUT      paints every N-th picture from the K-th on; sends each to the branch paint/UNIT-K as soon as it is there, and leaves out what is there already.
 With `again` at the end: only the pictures that were wrong, with the clearer words of repaint.json; they are called ID~2 (or ID~3 …, when the list says so) and the highest is used in place of ID."""
 import json, os, re, subprocess, sys, time, urllib.request
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); U, K, N, OUT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; B = f'paint/{U}-{"again" if sys.argv[5:] == ["again"] else os.environ.get("QUEUE", "")}{K}'; URL = f"https://x-access-token:{os.environ['GH_TOKEN']}@github.com/{os.environ['GITHUB_REPOSITORY']}"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); U, K, N, OUT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; B = f'paint/{U}-{"again" + os.environ.get("GITHUB_RUN_ID", "") + "x" if sys.argv[5:] == ["again"] else os.environ.get("QUEUE", "")}{K}'; URL = f"https://x-access-token:{os.environ['GH_TOKEN']}@github.com/{os.environ['GITHUB_REPOSITORY']}"
 e = json.load(open(f'{ROOT}/episodes/{U}/episode.json', encoding='utf-8')); D = 'models/'
-CITY = 'Jerusalem in the fifth century before Christ, a small ancient hill town: low, square, flat-roofed houses of rough golden stone close together inside one plain stone wall, and on the highest place one plain rectangular stone building with a flat roof and a dark open doorway; all roofs are flat and low'
+CITY = 'Jerusalem in the fifth century before Christ, a small ancient hill town: low, square, flat-roofed houses of rough, pale limestone close together inside one plain stone wall, and on the highest place one plain rectangular stone building with a flat roof and a dark open doorway; all roofs are flat and low'
 def plain(p):
     """This painter paints what it reads, also after the word no ("no towers" gave towers). So it hears only what is there."""
     p = re.sub(r'(?<=[.!?] )(No|Nobody|Nothing|Never|There (is|are) no)\b[^.]*\.', '', re.sub(r'\s+', ' ', p)); p = re.sub(r'[;,]?( and| or)? \bno [\w-]+( [\w-]+)?(?=[,.;:])', '', p); return re.sub(r'\s+', ' ', re.sub(r'\.( ?\.)+', '.', p)).strip()
@@ -13,7 +13,7 @@ if 'CITYZ' in e['blocks']: e['blocks']['CITYZ'] = CITY
 if 'FORMLESS' in e['blocks']: e['blocks']['FORMLESS'] = 'The light is pure, empty, formless light, like sun through morning mist, soft and even' # God is never shown with a figure; every such painting is looked at
 if 'HANDS' in e['blocks']: e['blocks']['HANDS'] = 'The frame holds only hands and forearms, cropped close at the elbows'
 e['blocks'].update({k: v for k, v in {'NOPEOPLE': 'The place is deserted and silent', 'EMPTY': 'A pure, deserted landscape of earth, plants, water and sky',
-    'RUBBLE': 'the ruins of a small ancient hill town: broken walls of pale golden limestone, low heaps of rubble with grass growing on them, a few poor, flat-roofed huts between them'}.items() if k in e['blocks']})
+    'RUBBLE': 'the ruins of a small ancient hill town: broken walls of pale grey-beige limestone, low heaps of rubble with grass growing on them, a few poor, flat-roofed huts between them'}.items() if k in e['blocks']})
 def text(p):
     lonely = '{NOPEOPLE}' in p or '{EMPTY}' in p
     for _ in range(5): p = re.sub(r'\{(\w+)\}', lambda m: e['blocks'].get(m[1]) or (e['characters'][m[1]]['desc'] if m[1] in e['characters'] else m[0]), p)
