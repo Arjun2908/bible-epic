@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e05c/episode.json (1 Timothy; Titus; 2 Timothy; Hebrews 1-2, selected verses). Run from the repo root. New pictures by the free painter; some are borrowed from Genesis, the Gospels and Acts."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e05c'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e05c'; C = {}; B = dict(B)
 B["PAULL"] = "Paul, a short, compact, very worn Jewish man of about sixty-five with a deeply lined, narrow face, a high, bald forehead, thin white-grey hair at the sides, joined thick grey brows, a long, hooked nose and a full, pointed, grey-white beard, in a threadbare dark-grey tunic"
 B["DUNG"] = "a dark, damp dungeon of big, rough grey stones with one small round opening in the ceiling through which cold light falls"
 B["LUKE"] = "Luke, a lean, gentle Greek man of about fifty-five with short brown-grey hair and a short beard, in a fawn-coloured mantle"
@@ -91,6 +91,6 @@ P('A16b', "A wide road runs from a dark, stormy land into a bright one, and coun
 NOTES = ["Text: selected whole verses of 1 Timothy, Titus, 2 Timothy and Hebrews 1-2, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters; N the narrator speaks Hebrews, whose writer is not named in Scripture.",
  "Dramatized: Paul's last prison, Luke as his scribe (2 Tim 4:11 says only that Luke is with him), Titus in Crete, everyday scenes. Paul's death is not told in the New Testament; the picture L22a only shows him led out."]
-finish(ID, "I Have Finished the Race", "1 Timothy; Titus; 2 Timothy; Hebrews 1-2", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of the letters named.", "Paul's last prison is dramatized; his death is not told in the New Testament."], a['style'], takes=1)
+finish(ID, "I Have Finished the Race", "1 Timothy; Titus; 2 Timothy; Hebrews 1-2", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of the letters named.", "Paul's last prison is dramatized; his death is not told in the New Testament."], STYLE, takes=1)
 json.dump({"letters": {"A": "b1ti1_", "B": "b1ti2_", "C": "b1ti4_", "D": "b1ti6_", "E": "btit1_", "F": "btit2_", "G": "btit3_", "H": "b2ti1_", "J": "b2ti2_", "K": "b2ti3_", "L": "b2ti4_", "M": "bheb1_", "N": "bheb2_"}, "sort": True,
  "cues": {"tension": ["D10a", "L16a"], "swell": ["A17a", "L22a"], "strike": "N14b", "resolve": "N18a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

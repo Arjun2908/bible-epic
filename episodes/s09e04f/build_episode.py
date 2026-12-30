@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e04f/episode.json (1 Corinthians 16, 2 Corinthians, Romans 1-2, selected verses). Run from the repo root. New pictures by the free painter; many are borrowed from Acts, Genesis, Exodus and the Gospels."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e04f'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e04f'; C = {}; B = dict(B)
 B["COR"] = "Christians of Corinth, rich and poor, clean-shaven Greek and Roman men, a few bearded Jews, women with pinned-up hair, slaves in short tunics, light and dark-skinned, in tunics and mantles of cream, saffron, green, blue and rose"
 VO = {"PL": "bm_george 1", "JS": "am_adam 1"}
 X = lambda c, x, y=None: ('2CO', c, x, y or x)
@@ -82,6 +82,6 @@ R('M15a', 's10e01b', 'E06a')
 NOTES = ["Text: selected whole verses of 1 Corinthians 16, 2 Corinthians and Romans 1-2, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters; JS the Lord's words to him (2 Cor 12:9); N the Scripture he quotes (Rom 1:17).",
  "Dramatized: the scribe, the listeners, the everyday scenes. 2 Cor 11:24-28 lists what Paul went through; the pictures show single moments of it without blood. Paul's thorn (12:7) is shown as a thorn because nobody knows what it was."]
-finish(ID, "Treasure in Jars of Clay", "1 Corinthians 16; 2 Corinthians; Romans 1-2", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 and 2 Corinthians and Romans.", "The writing and reading of the letters are dramatized."], a['style'], takes=1)
+finish(ID, "Treasure in Jars of Clay", "1 Corinthians 16; 2 Corinthians; Romans 1-2", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 and 2 Corinthians and Romans.", "The writing and reading of the letters are dramatized."], STYLE, takes=1)
 json.dump({"letters": {"A": "b1co16_", "B": "b2co1_", "C": "b2co2_", "D": "b2co3_", "E": "b2co4_", "F": "b2co5_", "G": "b2co9_", "H": "b2co11_", "I": "b2co12_", "J": "b2co13_", "K": "brom1_", "L": "brom1_", "M": "brom2_", "N": "b2co8_"}, "sort": True,
  "cues": {"tension": ["E08a", "H25b", "L21a"], "swell": ["E07a", "F17a"], "strike": "L18a", "resolve": "M15a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

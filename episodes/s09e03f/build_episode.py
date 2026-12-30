@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e03f/episode.json (1 and 2 Thessalonians, selected verses). Run from the repo root. New pictures by the free painter; many are borrowed from Acts and the Gospels."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e03f'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e03f'; C = {}; B = dict(B)
 B["THES"] = "Christians of Thessalonica, dock workers, craftsmen, women with pinned-up hair and old people in simple tunics and mantles of cream, brown, green and blue"
 VO = {"PL": "bm_george 1", "CR": "am_eric"}
 X = lambda c, x, y=None: ('1TH', c, x, y or x)
@@ -86,6 +86,6 @@ P('I18a', "{PAUL}, stands at the shore at sunrise and looks after a small ship w
 NOTES = ["Text: selected whole verses of 1 and 2 Thessalonians, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks both letters; CR the people of 1 Thessalonians 5:3.",
  "Dramatized: writing, carrying and reading the letters, and the faces of the people. The coming of the Lord (1 Thess 4:16-17; 2 Thess 1:7-10; 2:8) is shown only as light, clouds and angels (tag I: spoken of, not yet happened). The 'man of lawlessness' (2 Thess 2:3-4) is an unnamed figure seen from behind, no real person."]
-finish(ID, "Until He Comes", "1-2 Thessalonians", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 and 2 Thessalonians.", "The writing, carrying and reading of the letters are dramatized."], a['style'], takes=1)
+finish(ID, "Until He Comes", "1-2 Thessalonians", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 and 2 Thessalonians.", "The writing, carrying and reading of the letters are dramatized."], STYLE, takes=1)
 json.dump({"letters": {"A": "b1th1_", "B": "b1th2_", "C": "b1th3_", "D": "b1th4_", "E": "b1th5_", "F": "b1th5_", "G": "b2th1_", "H": "b2th2_", "I": "b2th3_"}, "sort": True,
  "cues": {"tension": ["A06a", "E03a", "H03a"], "swell": ["D16a", "G10a"], "strike": "H08a", "resolve": "I18a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

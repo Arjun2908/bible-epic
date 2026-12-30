@@ -14,4 +14,5 @@ P = {
  "CHURCH": "Christians of a Greek city, men clean-shaven or with short beards, women with pinned-up hair or head shawls, old and young, light and dark-skinned, in simple tunics and mantles of cream, brown, green, blue and rose",
  "JCHURCH": "Jewish believers, bearded men in long tunics and mantles, women with linen head shawls and children, in brown, grey, ochre and dull blue wool",
 }
-STYLE = None
+STYLE = "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. The Greek and Roman world of the first century, two thousand years ago: where people are described they are fully dressed in simple tunics and mantles of wool or linen of that time. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no modern objects."
+STYLE_SOL = "Classical oil painting on canvas, visible expressive brushstrokes and palette-knife texture, dramatic chiaroscuro, warm golden light, rich earthy palette of ochre, umber, olive and deep blue. The hill country of Israel about three thousand years ago: where people are described they are fully dressed in simple garments of wool or linen of that time. Cinematic 16:9 landscape composition. No text, no letters, no borders, no watermark, no modern objects."

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e05a/episode.json (Ephesians; Philippians 1-2, selected verses). Run from the repo root. New pictures by the free painter; many are borrowed from the Gospels, Acts, Genesis and the prophets."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e05a'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e05a'; C = {}; B = dict(B)
 B["CELL"] = "the plain, whitewashed room of a rented house in Rome with a tiled floor and one high, open window"
 B["SOLD"] = "one clean-shaven, bareheaded Roman soldier with short brown hair in a knee-length dull-red tunic, a leather belt and a brown cloak"
 B["EPHC"] = "Christians of Ephesus, clean-shaven Greek men, bearded Jews, women with pinned-up hair, slaves and children, in simple tunics and mantles of cream, ochre, green, blue and rose"
@@ -92,6 +92,6 @@ P('G20b', "{PAULO}, prays at night by the wall, the sleeping soldier beside him 
 NOTES = ["Text: selected whole verses of Ephesians and Philippians 1-2, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters; N the words he quotes (5:14).",
  "Dramatized: the room in Rome, the soldier, the listeners, everyday scenes. The Father is never pictured: only light. Tag I marks pictures of unseen things or things to come."]
-finish(ID, "Every Knee Shall Bow", "Ephesians; Philippians 1-2", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Ephesians and Philippians.", "The writing and reading of the letters are dramatized."], a['style'], takes=1)
+finish(ID, "Every Knee Shall Bow", "Ephesians; Philippians 1-2", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Ephesians and Philippians.", "The writing and reading of the letters are dramatized."], STYLE, takes=1)
 json.dump({"letters": {"A": "beph1_", "B": "beph2_", "C": "beph3_", "D": "beph4_", "E": "beph5_", "F": "beph6_", "G": "bphp1_", "H": "bphp2_"}, "sort": True,
  "cues": {"tension": ["F12a", "H08b"], "swell": ["B14a", "H10a"], "strike": "F16a", "resolve": "H16b"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

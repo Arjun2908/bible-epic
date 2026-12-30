@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e05b/episode.json (Philippians 3-4; Colossians; Philemon, selected verses). Run from the repo root. New pictures by the free painter; some are borrowed from Genesis, the Gospels and Acts."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e05b'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e05b'; C = {}; B = dict(B)
 B["SOLD"] = "one clean-shaven, bareheaded Roman soldier with short brown hair in a knee-length dull-red tunic, a leather belt and a brown cloak"
 B["ONES"] = "Onesimus, a thin, quick young slave of about twenty-two with light-brown skin, a narrow face, large, wary dark eyes and short, curly black hair, clean-shaven, in a short, patched, undyed tunic"
 B["PHLM"] = "Philemon, a well-to-do householder of Colossae of about fifty-five with a broad, clean-shaven face, bushy grey brows and short grey hair, in a long white tunic and a dark-green mantle"
@@ -84,6 +84,6 @@ P('G25a', "At the long evening table of the farmhouse {ONES}, sits beside {PHLM}
 NOTES = ["Text: selected whole verses of Philippians 3-4, Colossians and Philemon, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letters.",
  "Dramatized: the room in Rome, the listeners, everyday scenes. How Philemon received Onesimus is not told in Scripture; those pictures (G17a, G21a, G25a) show what the letter asks for and carry the tag I. That Onesimus stole or fled over a wall is not said either (Philemon 18 says only 'if he has wronged you or owes you anything')."]
-finish(ID, "No Longer a Slave, but a Brother", "Philippians 3-4; Colossians; Philemon", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Philippians, Colossians and Philemon.", "How Philemon received Onesimus is not told; those scenes are imagined."], a['style'], takes=1)
+finish(ID, "No Longer a Slave, but a Brother", "Philippians 3-4; Colossians; Philemon", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Philippians, Colossians and Philemon.", "How Philemon received Onesimus is not told; those scenes are imagined."], STYLE, takes=1)
 json.dump({"letters": {"A": "bphp3_", "B": "bphp4_", "C": "bcol1_", "D": "bcol2_", "E": "bcol3_", "F": "bcol4_", "G": "bphm1_"}, "sort": True,
  "cues": {"tension": ["D15a", "G16a"], "swell": ["C18a", "G10a"], "strike": "D14a", "resolve": "G25a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

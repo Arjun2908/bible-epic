@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e05f/episode.json (1, 2 and 3 John; Jude, selected verses). Run from the repo root. New pictures by the free painter; John's memories are borrowed from the Gospel films."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e05f'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e05f'; C = {}; B = dict(B)
 B["JUDE"] = "Jude, a bearded Galilean Jewish man of about fifty with a long, thoughtful face, a straight nose and black-grey hair to his ears, in an undyed linen tunic and an olive-green mantle"
 B["CHIL"] = "believers of Ephesus, young and old, in simple tunics and mantles of cream, ochre, green, blue and rose"
 B["GAIUS"] = "Gaius, a hearty, clean-shaven, round-faced man of about sixty with white hair, in a cream tunic and a rust-red mantle"
@@ -89,6 +89,6 @@ P('H12b', "At a common table three strangers with greedy hands take all the brea
 NOTES = ["Text: selected whole verses of 1, 2 and 3 John and Jude, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "JN John in old age speaks his letters; PE people who are quoted (1 John 4:20); JU Jude.",
  "Dramatized: John's old age in Ephesus (told by the early church, not by Scripture), the lady of 2 John, Gaius, everyday scenes. God is never pictured: only light."]
-finish(ID, "God Is Love", "1-3 John; Jude", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 to 3 John and Jude.", "John's old age in Ephesus comes from early church tradition, not from Scripture."], a['style'], takes=1)
+finish(ID, "God Is Love", "1-3 John; Jude", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 to 3 John and Jude.", "John's old age in Ephesus comes from early church tradition, not from Scripture."], STYLE, takes=1)
 json.dump({"letters": {"A": "b1jn1_", "B": "b1jn2_", "C": "b1jn3_", "D": "b1jn4_", "E": "b1jn5_", "F": "b2jn1_", "G": "b3jn1_", "H": "bjud1_"}, "sort": True,
  "cues": {"tension": ["B11a", "H12a"], "swell": ["A05b", "D12a"], "strike": "H13b", "resolve": "H25b"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

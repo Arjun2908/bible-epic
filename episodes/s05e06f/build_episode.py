@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s05e06f/episode.json (Ecclesiastes; Song of Songs, selected verses). Run from the repo root. New pictures by the free painter; Song of Songs is shown in gardens, vineyards, animals and weather, never as a love scene."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *
-ID = 's05e06f'; C = {}; a = L('s07e04a'); B = {}
+from author import *; from people import STYLE_SOL
+ID = 's05e06f'; C = {}; B = {}
 B["SOL"] = "Solomon, king of Israel, a stooping Israelite man of about sixty with a tired, deeply lined, full face, curly grey hair to his ears and a full grey beard, a plain narrow gold band round his head, in a white linen robe with a gold border and a heavy crimson wool mantle"
 B["JER"] = "ancient Jerusalem, a small hill town of flat-roofed stone houses with a strong wall in green hills"
 VO = {"SO": "am_michael 1", "SW": "af_heart", "SM": "am_adam -1", "DJ": "bf_isabella"}
@@ -98,6 +98,6 @@ P('O14a', "A young stag stands on a mountain ridge full of spice shrubs before t
 NOTES = ["Text: selected whole verses of Ecclesiastes and the Song of Songs, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "SO the Teacher, spoken by the voice of Solomon ('the son of David, king in Jerusalem'); SW the bride, SM the beloved, DJ the daughters of Jerusalem in 6:10; N the headings. BSB prints no speakers in this edition; their division follows the usual headings.",
  "The Song of Songs is shown only in gardens, vineyards, animals and weather; the lovers are never seen from near."]
-finish(ID, "A Time for Everything", "Ecclesiastes; Song of Songs", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Ecclesiastes and the Song of Songs.", "The Song of Songs is shown in gardens, vineyards and animals."], a['style'], takes=1)
+finish(ID, "A Time for Everything", "Ecclesiastes; Song of Songs", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Ecclesiastes and the Song of Songs.", "The Song of Songs is shown in gardens, vineyards and animals."], STYLE_SOL, takes=1)
 json.dump({"letters": {"A": "becc1_", "B": "becc2_", "C": "becc3_", "D": "becc4_", "E": "becc5_", "F": "becc9_", "G": "becc11_", "H": "becc12_", "J": "bsng1_", "K": "bsng2_", "L": "bsng4_", "M": "bsng6_", "N": "bsng7_", "O": "bsng8_"}, "sort": True,
  "cues": {"tension": ["C08a", "H02a"], "swell": ["C11b", "K11a"], "strike": "H06a", "resolve": "O14a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

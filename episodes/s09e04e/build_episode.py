@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e04e/episode.json (1 Corinthians 1-15, selected verses). Run from the repo root. New pictures by the free painter; many are borrowed from the Gospels, Acts, Genesis and Exodus."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e04e'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e04e'; C = {}; B = dict(B)
 B["COR"] = "Christians of Corinth, rich and poor, clean-shaven Greek and Roman men, a few bearded Jews, women with pinned-up hair, slaves in short tunics, light and dark-skinned, in tunics and mantles of cream, saffron, green, blue and rose"
 VO = {"PL": "bm_george 1", "JS": "am_adam 1", "CO": "am_echo"}
 X = lambda c, x, y=None: ('1CO', c, x, y or x)
@@ -92,6 +92,6 @@ P('L58a', "{COR}, go back to work in the early morning: a mason, a weaver, a har
 NOTES = ["Text: selected whole verses of 1 Corinthians 1-15, cut from the BSB by program; chapter 13 is complete; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letter; JS Jesus (11:24-25); CO the people of Corinth and the parts of the body (1:12, 12:21); N the Scripture he quotes (2:9, 15:54-55).",
  "Dramatized: the scribe, the reading, the listeners, and the small everyday scenes for chapter 13. Resurrection pictures carry the tag I (spoken of, not yet happened)."]
-finish(ID, "The Greatest of These Is Love", "1 Corinthians 1-15", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 Corinthians.", "The writing, carrying and reading of the letter are dramatized."], a['style'], takes=1)
+finish(ID, "The Greatest of These Is Love", "1 Corinthians 1-15", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 Corinthians.", "The writing, carrying and reading of the letter are dramatized."], STYLE, takes=1)
 json.dump({"letters": {"A": "b1co1_", "B": "b1co2_", "C": "b1co3_", "D": "b1co6_", "E": "b1co9_", "F": "b1co10_", "G": "b1co11_", "H": "b1co12_", "J": "b1co13_", "K": "b1co15_", "L": "b1co15_"}, "sort": True,
  "cues": {"tension": ["A12a", "C13a"], "swell": ["J13b", "L57a"], "strike": "L52b", "resolve": "L58a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

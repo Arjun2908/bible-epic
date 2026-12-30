@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e03e/episode.json (the letter to the Galatians, selected verses). Run from the repo root. New pictures by the free painter; many are borrowed from Acts, Genesis, Exodus and the Gospels."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e03e'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e03e'; C = {}; B = dict(B)
 B["GAL"] = "Christians of a highland town in Galatia, sunburnt farmers, craftsmen and mothers with children, the men clean-shaven or with short beards, in simple wool tunics and mantles of ochre, brown, dull green and dull blue"
 B["PETERM"] = "Peter, a broad, thickset, strong Jewish man of about forty-five with a wide, open, wind-burnt face, a short broad nose, thick, curly dark-brown hair and a full, curly dark-brown beard, in a rust-brown wool tunic with a wide leather belt and a dark-grey mantle"
 VO = {"PL": "bm_george 1", "CH": "am_echo"}
@@ -82,6 +82,6 @@ R('F18b', 's09e03a', 'F23a')
 NOTES = ["Text: selected whole verses of the letter to the Galatians, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letter; N the Scripture he quotes (3:8, 3:13, 5:14); CH the churches of Judea (1:23).",
  "Dramatized: the scribe, the messenger, the reading in Galatia, the listeners' faces. 2:11-14 is told in the letter itself. 4:24 ff. (Hagar and Sarah) is not in the selection."]
-finish(ID, "Set Free", "Galatians", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of the letter to the Galatians.", "The writing, carrying and reading of the letter are dramatized."], a['style'], takes=1)
+finish(ID, "Set Free", "Galatians", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of the letter to the Galatians.", "The writing, carrying and reading of the letter are dramatized."], STYLE, takes=1)
 json.dump({"letters": {"A": "bgal1_", "B": "bgal2_", "C": "bgal3_", "D": "bgal4_", "E": "bgal5_", "F": "bgal6_"}, "sort": True,
  "cues": {"tension": ["A08b", "B11a"], "swell": ["B20b", "C28b"], "strike": "C13a", "resolve": "F18a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

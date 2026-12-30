@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e05d/episode.json (Hebrews 3-13, selected verses). Run from the repo root. Chapter 11 retells Genesis to the prophets and borrows the pictures of those films; the rest is new, by the free painter."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e05d'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e05d'; C = {}; B = dict(B)
 VO = {"G": "bm_george -2", "PE": "am_echo"}
 X = lambda c, x, y=None: ('HEB', c, x, y or x)
 Q = {('HEB', c, v): 'N' for c in range(3, 14) for v in range(1, 41)}; Q.update({('HEB', 3, 7): 'G', ('HEB', 3, 8): 'G', ('HEB', 11, 18): 'G', ('HEB', 13, 5): 'G', ('HEB', 13, 6): 'PE'})
@@ -78,6 +78,6 @@ P('J21b', "A flock of white sheep streams through an open gate onto a green hill
 NOTES = ["Text: selected whole verses of Hebrews 3-13, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "N the narrator speaks the letter: its writer is not named in Scripture, so he is only seen with his face in shadow. G God's words (3:7-8, 11:18, 13:5), PE the answer in 13:6.",
  "Chapter 11 shows the people of faith in pictures borrowed from their own films (list \"reuse\"). God is never pictured: only light."]
-finish(ID, "By Faith", "Hebrews 3-13", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Hebrews 3 to 13.", "Scripture does not say who wrote this letter."], a['style'], takes=1)
+finish(ID, "By Faith", "Hebrews 3-13", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Hebrews 3 to 13.", "Scripture does not say who wrote this letter."], STYLE, takes=1)
 json.dump({"letters": {"A": "bheb3_", "B": "bheb4_", "C": "bheb5_", "D": "bheb7_", "E": "bheb9_", "F": "bheb10_", "G": "bheb11_", "H": "bheb12_", "J": "bheb13_"}, "sort": True,
  "cues": {"tension": ["A08a", "G35b"], "swell": ["F19a", "G40a"], "strike": "G29b", "resolve": "J21a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

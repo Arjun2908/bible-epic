@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e04g/episode.json (Romans 3-16, selected verses). Run from the repo root. New pictures by the free painter; many are borrowed from Genesis, the Gospels, Acts and the prophets."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e04g'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e04g'; C = {}; B = dict(B)
 B["ROMS"] = "Christians of Rome, slaves and free people, clean-shaven Romans, bearded Jews, Greeks and Africans, women with pinned-up hair, in simple tunics and mantles of cream, brown, green, blue and rose"
 VO = {"PL": "bm_george 1"}
 Y = lambda c, x, y=None: ('ROM', c, x, y or x)
@@ -80,6 +80,6 @@ P('G14b', "A lonely shepherdess on a far hill stops and listens to a voice in th
 NOTES = ["Text: selected whole verses of Romans 3-16, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PL Paul speaks his letter; N the Scripture he quotes.",
  "Dramatized: the listeners and the everyday scenes. Phoebe (16:1-2) as the bearer of the letter is a widely held conclusion from her commendation, not stated in the text."]
-finish(ID, "More Than Conquerors", "Romans 3-16", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Romans.", "That Phoebe carried the letter is a common conclusion from Romans 16, not told directly."], a['style'], takes=1)
+finish(ID, "More Than Conquerors", "Romans 3-16", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of Romans.", "That Phoebe carried the letter is a common conclusion from Romans 16, not told directly."], STYLE, takes=1)
 json.dump({"letters": {"A": "brom3_", "B": "brom4_", "C": "brom5_", "D": "brom6_", "E": "brom7_", "F": "brom8_", "G": "brom10_", "H": "brom11_", "J": "brom12_", "K": "brom13_", "L": "brom14_", "M": "brom15_", "N": "brom16_"}, "sort": True,
  "cues": {"tension": ["E15a", "F35a"], "swell": ["E25a", "F39a"], "strike": "D04b", "resolve": "N27b"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e01f/episode.json (the letter of James, selected verses). Run from the repo root. New pictures by the free painter; the pictures James speaks in are borrowed from the films that told them."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e01f'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e01f'; C = {}; B = dict(B)
 VO = {"JB": "bm_daniel", "PE": "am_echo"}
 J = lambda c, x, y=None: ('JAS', c, x, y or x)
 Q = {('JAS', c, v): 'JB' for c in range(1, 6) for v in range(1, 28)}
@@ -91,6 +91,6 @@ P('E20b', "In a lamplit doorway an old mother throws both arms round the neck of
 NOTES = ["Text: selected whole verses of the letter of James, cut from the BSB by program. Chapters 1 to 5 are all represented; what is left out is left out whole, verse by verse.",
  "JB James the brother of the Lord speaks his letter; N the Scripture he quotes (2:8, 2:23, 4:6); PE the people he quotes (2:3, 2:16, 2:18, 4:13).",
  "Who carried and read the letter is not told; those pictures are dramatized. Most pictures are borrowed from the films of the stories James speaks of (Abraham, Rahab, Job, Elijah) and from the parables."]
-finish(ID, "Faith That Works", "James", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of the letter of James.", "The writing, carrying and reading of the letter are dramatized."], a['style'], takes=1)
+finish(ID, "Faith That Works", "James", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of the letter of James.", "The writing, carrying and reading of the letter are dramatized."], STYLE, takes=1)
 json.dump({"letters": {"A": "bjas1_", "B": "bjas2_", "C": "bjas3_", "D": "bjas4_", "E": "bjas5_"}, "sort": True,
  "cues": {"tension": ["C05b", "D01b"], "swell": ["A17a", "B23a"], "strike": "C06a", "resolve": "E20a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)

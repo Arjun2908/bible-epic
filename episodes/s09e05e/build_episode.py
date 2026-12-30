@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds episodes/s09e05e/episode.json (1 and 2 Peter, selected verses). Run from the repo root. New pictures by the free painter; Peter's memories are borrowed from the Gospel films."""
 import sys; sys.path.insert(0, 'pipeline')
-from author import *; from people import P as B
-ID = 's09e05e'; C = {}; a = L('s07e04a'); B = dict(B)
+from author import *; from people import P as B, STYLE
+ID = 's09e05e'; C = {}; B = dict(B)
 B["EXIL"] = "scattered believers of Asia Minor, highland farmers, herdsmen, servants and mothers with children, in simple tunics and mantles of brown, ochre, dull green and dull red"
 VO = {"PE": "am_onyx 1", "G": "bm_george -2", "SC": "am_echo"}
 X = lambda c, x, y=None: ('1PE', c, x, y or x)
@@ -88,6 +88,6 @@ P('A07b', "Close view: a thin stream of molten gold runs out of a crucible, pure
 NOTES = ["Text: selected whole verses of 1 and 2 Peter, cut from the BSB by program; what is left out is left out whole, verse by verse.",
  "PE Peter speaks his letters; N the Scripture he quotes; G the voice of the Father (2 Peter 1:17) and God's word in 1 Peter 1:16; SC the scoffers (2 Peter 3:4).",
  "Peter's memories (the transfiguration, the breakfast on the shore) are borrowed from the Gospel films. 2 Peter 2 is left out. Peter's death is not told. God is never pictured: only light and cloud."]
-finish(ID, "A Living Hope", "1-2 Peter", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 and 2 Peter.", "The writing of the letters and the everyday scenes are dramatized."], a['style'], takes=1)
+finish(ID, "A Living Hope", "1-2 Peter", C, B, VO, NOTES, ["Every spoken word is Scripture: selected verses of 1 and 2 Peter.", "The writing of the letters and the everyday scenes are dramatized."], STYLE, takes=1)
 json.dump({"letters": {"A": "b1pe1_", "B": "b1pe2_", "C": "b1pe3_", "D": "b1pe4_", "E": "b1pe5_", "G": "b2pe1_", "J": "b2pe3_"}, "sort": True,
  "cues": {"tension": ["D12a", "E08b"], "swell": ["A03b", "G18a"], "strike": "J10a", "resolve": "J18a"}}, open(f'episodes/{ID}/layout.json', 'w'), indent=1)
