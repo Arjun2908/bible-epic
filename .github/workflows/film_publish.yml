@@ -1,0 +1,26 @@
+name: film publish
+run-name: "film publish ${{ inputs.unit }}"
+# Takes a film that the Mac has put together (branch studio/film-UNIT, mac/film.py) to its release, and its shots and check frames to the repo. A minute of work.
+on:
+  workflow_dispatch:
+    inputs:
+      unit: {description: "unit id", required: true}
+permissions: {contents: write}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: {U: "${{ inputs.unit }}", GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline"}
+      - run: |
+          git fetch -q --depth 1 origin "+refs/heads/studio/film-$U:refs/f"; mkdir /tmp/f; git archive refs/f | tar -x -C /tmp/f; cd /tmp/f
+          for f in "$U.mp4" "$U-light.mp4"; do cat "$f".?? > "/tmp/$f"; done; ls -l /tmp/*.mp4; cd "$GITHUB_WORKSPACE"
+          gh release view "$U" >/dev/null 2>&1 || gh release create "$U" --title "$U media" --notes "Generated art for $U"
+          gh release upload "$U" "/tmp/$U.mp4" "/tmp/$U-light.mp4" /tmp/f/voice.flac --clobber
+          git config user.name github-actions; git config user.email github-actions@github.com
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main; mkdir -p "review/$U" "episodes/$U/narr"; cp /tmp/f/film_*.jpg "review/$U/"; cp /tmp/f/listen.json "review/$U/" || true; cp /tmp/f/episode.json "episodes/$U/episode.json"; cp /tmp/f/timeline.json "episodes/$U/narr/timeline.json"
+            git add --sparse "review/$U" "episodes/$U" && (git commit -qm "film: $U" || true); git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 12 + 3))
+          done; exit 1

@@ -4,9 +4,10 @@ Finds missing, cut-off or garbled narration. It does not judge tone, and unusual
 import sys, os, json, re, difflib, subprocess
 import soundfile as sf
 from faster_whisper import WhisperModel
+WAV = os.environ.get('LISTEN_WAV', '/tmp/a.wav')
 film, part, dst = sys.argv[1:]; part = json.load(open(part)); root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', film, '-vn', '-ac', '1', '-ar', '16000', '/tmp/a.wav'], check=True)
-M = WhisperModel('small.en', device='cpu', compute_type='int8', cpu_threads=os.cpu_count()); X = sf.read('/tmp/a.wav', dtype='float32')[0]
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', film, '-vn', '-ac', '1', '-ar', '16000', WAV], check=True)
+M = WhisperModel('small.en', device='cpu', compute_type='int8', cpu_threads=os.cpu_count()); X = sf.read(WAV, dtype='float32')[0]
 segs, _ = M.transcribe(X, word_timestamps=True, vad_filter=True, condition_on_previous_text=False)
 W = [(w.start, w.end, w.word) for s in segs for w in s.words]; norm = lambda t: re.sub(r"[^a-z' ]", ' ', t.lower().replace('’', "'")).split()
 rows, said, hit = [], 0, 0

@@ -2,7 +2,7 @@
 """Fetch the pictures of a unit from the branches paint/UNIT-*; the highest repaint (ID~3 before ID~2 before ID) wins.
 usage: collect_paint.py UNIT REPOSITORY-URL   -> out/UNIT/stills/ID_t1.jpg ; stops if a picture is missing"""
 import json, os, subprocess, sys
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); U, URL = sys.argv[1:3]; G = '/tmp/paint'; g = lambda *a: subprocess.run(['git', '-C', G, *a], check=True, capture_output=True).stdout
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); U, URL = sys.argv[1:3]; G = os.environ.get('PAINT_GIT', '/tmp/paint'); g = lambda *a: subprocess.run(['git', '-C', G, *a], check=True, capture_output=True).stdout
 os.makedirs(G, exist_ok=True); g('init', '-q'); g('fetch', '-q', '--depth', '1', URL, f'+refs/heads/paint/{U}-*:refs/p/*'); best = {}
 for r in g('for-each-ref', '--format=%(refname)', 'refs/p').decode().split():
     for f in g('ls-tree', '-r', '--name-only', r).decode().split():

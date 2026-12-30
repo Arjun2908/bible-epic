@@ -5,7 +5,9 @@ Writes out/<id>/stills/<reuse id>_t1.jpg and out/<id>/clips/V-<reuse id>.mp4, an
 Lay the shots in that copy (or copy the shots back) and give it to gate.py, mix.py and assemble.py. Never give it to generate.py."""
 import sys, os, glob, io, json, shutil, subprocess, time, urllib.request, zipfile, tempfile
 REPO = 'Arjun2908/bible-epic'
-def gh(*a): return subprocess.run(['gh', 'api', *a], check=True, capture_output=True).stdout
+def gh(*a):
+    if os.environ.get('NO_GH'): return urllib.request.urlopen(urllib.request.Request('https://api.github.com/' + a[-1], headers={'User-Agent': 'emmaus-studio'}), timeout=60).read()      # the Mac: the repo is public, no sign-in needed
+    return subprocess.run(['gh', 'api', *a], check=True, capture_output=True).stdout
 class Far(io.RawIOBase):      # a file on the web, read piece by piece: a borrowed picture or clip is a few MB, its zip up to 3 GB
     def __init__(s, url, size): s.url, s.size, s.at = url, size, 0
     def seekable(s): return True
