@@ -7,6 +7,9 @@ os.makedirs(G, exist_ok=True); g('init', '-q'); g('fetch', '-q', '--depth', '1',
 for r in g('for-each-ref', '--format=%(refname)', 'refs/p').decode().split():
     for f in g('ls-tree', '-r', '--name-only', r).decode().split():
         if f.endswith('.jpg'): i, _, n = f[:-4].partition('~'); best[i] = max(best.get(i, (0,)), (int(n or 1), r, f))
+if subprocess.run(['git', '-C', G, 'fetch', '-q', '--depth', '1', URL, '+refs/heads/studio/out:refs/mac'], capture_output=True).returncode == 0:      # painted on the Mac
+    for f in g('ls-tree', '-r', '--name-only', 'refs/mac').decode().split():
+        if f.startswith(f'paint/{U}/') and f.endswith('.jpg'): i, _, n = f[:-4].split('/')[-1].partition('~'); best[i] = max(best.get(i, (0,)), (int(n or 1), 'refs/mac', f))
 need = [s['id'] for s in json.load(open(f'{ROOT}/episodes/{U}/episode.json', encoding='utf-8'))['stills'] if s['tag'] != 'REF']; miss = [i for i in need if i not in best]; assert not miss, ('not painted yet', miss)
 D = f'{ROOT}/out/{U}/stills'; os.makedirs(D, exist_ok=True)
 for i in need: open(f'{D}/{i}_t1.jpg', 'wb').write(g('show', f'{best[i][1]}:{best[i][2]}'))
