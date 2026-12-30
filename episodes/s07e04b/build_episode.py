@@ -5,7 +5,7 @@ import author; from author import *
 ID = 's07e04b'; C = {}; a = L('s07e04a'); B = {k: a['blocks'][k] for k in ['NEH', 'HANANI', 'TOWNJ', 'JUDS']}
 B.update({
  "EZRA": "Ezra the priest and scribe, a Judean man of about fifty with olive-brown skin, a high forehead, a strong, straight nose and a full, wavy, dark beard with two broad grey streaks, wearing a plain, wound, cream linen head cloth, an ankle-length robe of dark-brown wool, a cream sash and a cream mantle with a narrow blue border",
- "SQUARE": "a wide, paved square before a strong city gate of pale golden limestone in ancient Jerusalem, low, flat-roofed stone houses round it",
+ "SQUARE": "a wide square of beaten earth before a high wall of rough, pale limestone blocks with one plain, rectangular gateway under a flat stone beam, low, flat-roofed, windowless stone houses at the sides",
  "PLAT": "a high, plain platform of fresh wooden beams",
  "LEVS": "Levites, bearded men in ankle-length robes of plain white linen with woven sashes and white head cloths",
  "SACK": "Judeans in rough, dark-brown sackcloth with grey dust on their hair and faces",
