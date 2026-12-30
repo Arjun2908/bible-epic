@@ -15,7 +15,7 @@ if 'HANDS' in e['blocks']: e['blocks']['HANDS'] = 'The frame holds only hands an
 e['blocks'].update({k: v for k, v in {'NOPEOPLE': 'The place is deserted and silent', 'EMPTY': 'A pure, deserted landscape of earth, plants, water and sky',
     'RUBBLE': 'the ruins of a small ancient hill town: broken walls of pale grey-beige limestone, low heaps of rubble with grass growing on them, a few poor, flat-roofed huts between them'}.items() if k in e['blocks']})
 def text(p):
-    lonely = '{NOPEOPLE}' in p or '{EMPTY}' in p
+    lonely = '{NOPEOPLE}' in p or '{EMPTY}' in p or bool(re.search(r'\bNo people\.', p)); p = re.sub(r'\bNo people\.', 'The place is empty and silent.', p)      # it paints what is named, even after "no"
     for _ in range(5): p = re.sub(r'\{(\w+)\}', lambda m: e['blocks'].get(m[1]) or (e['characters'][m[1]]['desc'] if m[1] in e['characters'] else m[0]), p)
     assert not re.search(r'\{\w+\}', p), p
     st = re.sub(r'where people are described[^.]*\.', '' if lonely else 'the people wear simple garments of linen or wool of that time.', e['style']); st = st.replace('ago: Cin', 'ago. Cin').replace(':  Cin', '. Cin')
