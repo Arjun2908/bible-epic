@@ -28,8 +28,9 @@ jobs:
           python pipeline/bsb.py build && python pipeline/gate.py "episodes/$U/episode.json"
           python pipeline/collect_paint.py "$U" "https://github.com/$GITHUB_REPOSITORY"
           python pipeline/revoice.py fresh "$U"
-          python pipeline/autoshots.py "episodes/$U/episode.json" && python pipeline/gate.py "episodes/$U/episode.json"
-          cp "episodes/$U/episode.json" "out/$U/episode.json"
+          python pipeline/reuse.py "episodes/$U/episode.json"      # pictures and clips borrowed from finished parts; writes out/$U/episode.json
+          cp "episodes/$U/layout.json" "out/$U/layout.json"; python pipeline/autoshots.py "out/$U/episode.json" && python pipeline/gate.py "out/$U/episode.json"
+          python -c "import json,sys; a,b=sys.argv[1:]; e,o=json.load(open(a)),json.load(open(b)); e['shots'],e['cues']=o['shots'],o['cues']; json.dump(e,open(a,'w',encoding='utf-8'),indent=1,ensure_ascii=False)" "episodes/$U/episode.json" "out/$U/episode.json"; cp "episodes/$U/episode.json" /tmp/e.json
       - name: Film
         run: |
           python pipeline/mix.py "out/$U/episode.json" && python pipeline/assemble.py "out/$U/episode.json" /tmp/film.mp4 | tail -3
@@ -50,7 +51,7 @@ jobs:
           for n, s in enumerate(S): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(max(s['t1'] - .5, s['t0'])), '-i', f'/tmp/{u}.mp4', '-frames:v', '1', '-vf', 'scale=480:-2', '-q:v', '4', f'/tmp/f/{n:04d}.jpg'], check=True)
           subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '1', '-i', '/tmp/f/%04d.jpg', '-vf', 'tile=4x8:padding=4', '-q:v', '4', '/tmp/s/film_%02d.jpg'], check=True)
           PY
-          cp "out/$U/episode.json" /tmp/e.json; cp "out/$U/narr/timeline.json" /tmp/t.json; git config user.name github-actions; git config user.email github-actions@github.com
+          cp "out/$U/narr/timeline.json" /tmp/t.json; git config user.name github-actions; git config user.email github-actions@github.com
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main; mkdir -p "review/$U" "episodes/$U/narr"; cp /tmp/s/film_*.jpg /tmp/listen.json "review/$U/"; cp /tmp/e.json "episodes/$U/episode.json"; cp /tmp/t.json "episodes/$U/narr/timeline.json"
             git add --sparse "review/$U" "episodes/$U" && (git commit -qm "film: $U" || true); git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 12 + 3))

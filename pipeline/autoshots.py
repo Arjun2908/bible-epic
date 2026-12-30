@@ -34,6 +34,7 @@ for s in ep['stills']:
         m = re.fullmatch(r'([A-Z]+)(\d+)([a-z]?)', i); assert m and m[1] in lay['letters'], ('no beat for still', i)
         b = f"{lay['letters'][m[1]]}{int(m[2]):02d}"
     assert b in under, ('unknown beat', i, b); under[b].append(i)
+if lay.get('sort'): under = {b: sorted(v) for b, v in under.items()}      # borrowed and new pictures of a verse in the order of their ids
 for b, more in lay.get('again', {}).items(): under[b] += more
 starts = [0.0] + [b['start'] - 0.3 for b in tl['beats'][1:]] + [tl['total']]     # the picture changes just before the voice starts
 groups = []                                                                       # a beat without a picture keeps the pictures of the beat before it
@@ -82,7 +83,7 @@ for t0, t1, ids in groups:
 for a, b in zip(shots, shots[1:]): b['t0'] = a['t1']
 end = at['END'] = shots[-1]['t1']; shots.append({"t0": end, "t1": round(end + END, 2), "art": "END", "action": "End card", "motion": "fade"})
 for c in ep.get('clips', []):
-    c.pop('cut', None)
+    if not str(c.get('prompt', '')).startswith('(borrowed'): c.pop('cut', None)
     if c['from'] in lay.get('cut', {}): c['cut'] = lay['cut'][c['from']]
 ep['shots'] = shots; c = lay.get('cues', {}); T = lambda v: [at[x] for x in v] if isinstance(v, list) else None if v is None else at[v]
 ep['cues'] = {k: T(v) for k, v in c.items()}
