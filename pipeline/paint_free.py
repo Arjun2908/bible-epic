@@ -22,6 +22,12 @@ def text(p):
     return plain(p + ' ' + st)
 if subprocess.run(['git', 'clone', '-q', '--depth', '1', '-b', B, URL, OUT]).returncode: os.makedirs(OUT); subprocess.run(['git', 'init', '-q', '-b', B, OUT], check=True)
 git = lambda *a: subprocess.run(['git', '-C', OUT, '-c', 'user.name=github-actions', '-c', 'user.email=github-actions@github.com', *a], check=True)
+def send():      # a push that fails once (GitHub is busy) must not end the job
+    for k in range(6):
+        try: return git('push', '-q', URL, f'HEAD:refs/heads/{B}')
+        except subprocess.CalledProcessError:
+            if k == 5: raise
+            time.sleep(20 * (k + 1))
 T0 = time.time(); R = json.load(open(ROOT + '/pipeline/repaint.json')).get(U, {}); S = [dict(id=i if '~' in i else i + '~2', prompt=p or next(s['prompt'] for s in e['stills'] if s['id'] == i.partition('~')[0]), seed='23') for i, p in R.items() if not os.environ.get('ONLY') or i in os.environ['ONLY'].split(',')][K::N] if sys.argv[5:] == ['again'] else [s for s in e['stills'] if s['tag'] != 'REF' and s['id'] in os.environ['IDS'].split(',')] if os.environ.get('IDS') else [s for s in e['stills'] if s['tag'] != 'REF'][K::N]; print(U, len(S), 'pictures', flush=True)
 for s in S:
     f = f"{OUT}/{s['id']}.jpg"
@@ -32,4 +38,4 @@ for s in S:
     t = time.time(); r = subprocess.run(['./sd-cli', '--diffusion-model', D + 'zimage.gguf', '--vae', D + 'ae.safetensors', '--llm', D + 'qwen.gguf', '--steps', '8', '--cfg-scale', '1.0', '--diffusion-fa', '-W', '1344', '-H', '768', '--seed', s.get('seed', '11'), '-t', '4', '-p', text(s['prompt']), '-o', 'p.png'], capture_output=True, text=True)
     if not os.path.exists('p.png'): print(s['id'], 'FAILED', (r.stdout + r.stderr)[-800:], flush=True); continue
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', 'p.png', '-q:v', '1', f], check=True); os.remove('p.png'); print(s['id'], round(time.time() - t), 's', flush=True)
-    git('add', '.'); git('commit', '-qm', s['id']); git('push', '-q', URL, f'HEAD:refs/heads/{B}')
+    git('add', '.'); git('commit', '-qm', s['id']); send()
