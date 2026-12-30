@@ -23,6 +23,7 @@ def main(path):
     shots = ep.get('shots', [])
     for a, b in zip(shots, shots[1:]):
         if abs(a['t1'] - b['t0']) > 1e-6: bad += 1; print('GAP between shots', a, b)
+    arts = set(arts) | {r['id'] for r in ep.get('reuse', [])}      # borrowed pictures (reuse.py)
     for s in shots:
         if s['art'] not in arts: bad += 1; print('UNKNOWN ART', s)
         if s['t1'] - s['t0'] > 10.0: bad += 1; print('SHOT OVER 10 s', s)
