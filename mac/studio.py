@@ -19,7 +19,9 @@ if not os.path.isdir(OUT + '/.git'):
 told = False
 def send():
     global told
-    git('add', '-A'); git('commit', '-qm', 'painted on the Mac', ok=True); r = git('push', '-q', 'origin', 'HEAD:refs/heads/studio/out', ok=True)
+    git('add', '-A'); git('commit', '-qm', 'painted on the Mac', ok=True)
+    if git('rev-parse', '-q', '--verify', 'HEAD', ok=True).returncode: return      # nothing painted yet, so nothing to send
+    r = git('push', '-q', 'origin', 'HEAD:refs/heads/studio/out', ok=True)
     if r.returncode and not told: told = True; say('The pictures are safe in ~/emmaus-studio/out, but this Mac may not send them to GitHub. In the Claude app on this Mac, add the folder emmaus-studio to the chat, and Claude collects them.'); LOG.write(r.stderr[-400:] + '\n')
 MEM = 32 if FAKE else int(subprocess.run(['sysctl', '-n', 'hw.memsize'], capture_output=True, text=True).stdout) // 2 ** 30; Q = 8 if MEM >= 30 else 4; model = kind = None
 def load(k):
