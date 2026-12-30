@@ -61,7 +61,7 @@ P('A06a', "{TATTENAI}, sits at a low table and presses his seal into a small lum
 P('A08a', "Close view: a mason's hands with a bronze chisel and a wooden mallet work the edge of a huge, squared, pale golden stone. {HANDS}: exactly two hands. {NOWRITE}.")
 P('A08b', "Long cedar beams are laid across a high wall of pale golden stone by {WORKERS}, against a bright sky. Seen from below. Medium-wide view.")
 P('A11a', "Close view of a white-bearded Judean elder with a deeply wrinkled face and a brown mantle, his hand on his heart, answering quietly and with dignity. {ONE}. {NOHALO}. {SITEBG}.")
-P('A11b', "Painted as a memory in soft golden haze: the temple of Solomon in its glory, one tall, long, flat-roofed house of pale golden stone with two free-standing bronze pillars before its doorway, on a hill in evening light. {EMPTY}. No gable, no rows of columns. Wide view.")
+R('A11b', 's05e06c', 'B48b')      # Solomon's temple as in its own film
 P('A12a', "Painted as a memory under a red, smoky sky: broken walls of golden stone burn on a hill, and a long, dark line of captives moves away into the distance. {NOBLOOD}. Very wide view.")
 P('A13a', "{CYRUS}, sits on a high wooden seat and gives an order with an open hand to a kneeling scribe with a blank clay tablet. {TWO}. {BHALL}. {NOWRITE}. Medium view.")
 P('A17a', "A courier in a short, dusty, ochre tunic and a felt cap gallops alone over an endless steppe at sunrise. {ONE}. Seen from the side. Wide view.")
