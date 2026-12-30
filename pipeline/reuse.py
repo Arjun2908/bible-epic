@@ -3,9 +3,24 @@
 usage: reuse.py EPISODE.json [--units s01e01a,... | --no-fetch]   (needs gh; copies files, generates nothing, costs nothing; --no-fetch only writes the merged episode.json, enough for laying shots)
 Writes out/<id>/stills/<reuse id>_t1.jpg and out/<id>/clips/V-<reuse id>.mp4, and out/<id>/episode.json: the episode with an ordinary still and clip entry for every borrowed picture.
 Lay the shots in that copy (or copy the shots back) and give it to gate.py, mix.py and assemble.py. Never give it to generate.py."""
-import sys, os, glob, json, shutil, subprocess, zipfile, tempfile
+import sys, os, glob, io, json, shutil, subprocess, time, urllib.request, zipfile, tempfile
 REPO = 'Arjun2908/bible-epic'
 def gh(*a): return subprocess.run(['gh', 'api', *a], check=True, capture_output=True).stdout
+class Far(io.RawIOBase):      # a file on the web, read piece by piece: a borrowed picture or clip is a few MB, its zip up to 3 GB
+    def __init__(s, url, size): s.url, s.size, s.at = url, size, 0
+    def seekable(s): return True
+    def readable(s): return True
+    def tell(s): return s.at
+    def seek(s, o, w=0): s.at = (0, s.at, s.size)[w] + o; return s.at
+    def readinto(s, b):
+        if s.at >= s.size or not len(b): return 0
+        for k in range(5):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(s.url, headers={'Range': f'bytes={s.at}-{min(s.size, s.at + len(b)) - 1}'}), timeout=90) as r:
+                    assert r.status == 206; d = r.read()
+                b[:len(d)] = d; s.at += len(d); return len(d)
+            except (OSError, AssertionError) as e: err = e; time.sleep(3 * k)
+        raise OSError(f'could not read {s.url}: {err}')
 def main():
     path = sys.argv[1]; ep = json.load(open(path, encoding='utf-8')); root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(path))))
     only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 and sys.argv[2] == '--units' else None
@@ -26,6 +41,13 @@ def main():
             if not asset['name'].endswith('.zip') or not want: continue
             if asset['name'] == 'media.zip' and not any(k.startswith('stills/') for k in want): continue
             if asset['name'].startswith('clips-') and not any(k.startswith('clips/') for k in want): continue
+            try:
+                with zipfile.ZipFile(io.BufferedReader(Far(asset['browser_download_url'], asset['size']), 1 << 20)) as f:
+                    for n in [n for n in f.namelist() if n in want]:
+                        data = f.read(n)
+                        for x in want.pop(n): open(x, 'wb').write(data)
+                continue
+            except (OSError, zipfile.BadZipFile) as e: print(unit, asset['name'], 'whole, because', e, flush=True)
             with tempfile.TemporaryDirectory(dir=out) as tmp:
                 z = os.path.join(tmp, 'a.zip')
                 for _ in range(4):                                   # downloads break off now and then
@@ -37,7 +59,9 @@ def main():
                         if n in want:
                             data = f.read(n)
                             for x in want.pop(n): open(x, 'wb').write(data)
-        missing += [f'{unit}: {k}' for k in want]; print(unit, 'done', flush=True)
+        for r in lent:                                             # no clip was kept for this picture: the painting itself with a camera move
+            if r['unit'] == unit and f"clips/{r['clip']}.mp4" in want: print(unit, r['still'], 'has no clip any more'); r['clip'] = None
+        missing += [f'{unit}: {k}' for k in want if k.startswith('stills/')]; print(unit, 'done', flush=True)
     for r in ep.get('reuse', []):
         ep['stills'].append({'id': r['id'], 'tag': r['tag'], 'refs': [], 'prompt': f"(from the repo: {r['file']}) {r.get('note', '')}" if r.get('file') else f"(borrowed from {r['unit']} {r['still']})"}); ep['selects'][r['id']] = 1
         if r.get('clip'):
