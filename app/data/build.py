@@ -1,8 +1,8 @@
 """Build the data of the app from the repository and its public releases. Needs ffmpeg, curl and requirements.txt; no account and no key.
 
   build.py all             everything, one part after the other, then the final step: hours on a small machine
-  build.py part 7 [8 ...]  only these parts (0 to 47): OUT/parts/part-7. Parts don't need each other, so they can run side by side
-  build.py final           the shared files from all 48 parts: OUT/full (222 episodes with voice, under 970,000,000 bytes) and OUT/small (six parts with voice, under 256 MB with the page)
+  build.py part 7 [8 ...]  only these parts (0 to 57): OUT/parts/part-7. Parts don't need each other, so they can run side by side
+  build.py final           the shared files from all 58 parts: OUT/full (249 episodes with voice, under 1,025,000,000 bytes) and OUT/small (six parts with voice, under 256 MB with the page)
   build.py list            what is downloaded for each part and for the final step
   build.py files           the pictures from refs/ that the final step reads, for `git sparse-checkout add --stdin`
 
@@ -20,8 +20,8 @@ import epic
 from epic import R,W,P,Pack,ep,tiles,table,rd,dump
 OUT=os.path.abspath(A.out or os.environ.get('OUT') or R+'out/app')+'/'
 SMALL={0,7,15,26,30,36} # the parts that have voice and sharp paintings in the small edition
-QUALITY=dict(full=45,small=40) # of the canvas blocks
-LIMIT=dict(full=970_000_000,small=256*2**20-4_000_000) # GitHub Pages takes 1,000,000,000 bytes and the page itself may use 30 MB; a claude.ai artifact takes 256 MB with the page
+QUALITY=dict(full=42,small=40) # of the canvas blocks
+LIMIT=dict(full=1_025_000_000,small=256*2**20-4_000_000) # GitHub Pages takes 1,000,000,000 bytes; the scenes (50 MB) are not used by the website, and the page itself needs about 25 MB (app/tests/site.py checks the sum); a claude.ai artifact takes 256 MB with the page
 FLY={0,1,2,3,4,5,9,10,11,12,20,21,22,25,26,27,31,32,33,34,38,39} # episodes, counted over the whole canvas, that the opening flies past closely enough to need more than micro.webp
 def part(pi,T):
     import hi,voice,bake

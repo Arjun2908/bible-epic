@@ -1,7 +1,7 @@
 name: app data
 run-name: "app data ${{ inputs.parts || '' }}"
 # Rebuilds the data of the app (app/data/build.py) from the repository and its public releases, checks it against app/data/tables/full.json and keeps it as two build artifacts:
-# app-data-full (222 episodes with voice, about 970 MB) and app-data-small (six parts with voice, about 260 MB). No release, no Pages, no secrets, no credits.
+# app-data-full (249 episodes with voice, about 1 GB) and app-data-small (six parts with voice, about 260 MB). No release, no Pages, no secrets, no credits.
 # A full build reads about 32 GB of paintings the first time. To push without one, or with a few parts only, put a line in the commit message:  data: none   or   data: 0,36
 on:
   workflow_dispatch:
@@ -37,9 +37,9 @@ jobs:
           import os, re, json
           m = re.search(r'^data: *(none|all|[\d, ]+)\s*$', os.environ['MESSAGE'], re.M)
           s = (os.environ['ASKED'] or (m[1] if m else 'all')).strip()
-          n = list(range(48)) if s == 'all' else [] if s == 'none' else sorted({int(x) for x in s.replace(',', ' ').split()})
-          assert all(0 <= x < 48 for x in n), n
-          print('parts=' + json.dumps(n)); print('all=' + str(len(n) == 48).lower())
+          n = list(range(58)) if s == 'all' else [] if s == 'none' else sorted({int(x) for x in s.replace(',', ' ').split()})
+          assert all(0 <= x < 58 for x in n), n
+          print('parts=' + json.dumps(n)); print('all=' + str(len(n) == 58).lower())
           PY
   part:
     needs: plan

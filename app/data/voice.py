@@ -1,6 +1,6 @@
 """Narration in pieces of about a minute, cut in the middle of a pause. usage: voice.py WORK REPO [episode ...]
 Reads voice.flac of every episode from its GitHub release and writes WORK/v/<episode>.bin and .json: [[start, offset, bytes, samples, extra]].
-mp3, variable bit rate, quality 8, 24 kHz mono: about 32 kbit/s, clearly nearer to the original than constant 32 kbit/s, and every browser can decode it.
+mp3, variable bit rate, quality 8.7, 24 kHz mono: about 31 kbit/s, clearly nearer to the original than constant 32 kbit/s, and every browser can decode it.
 Encoders put silence in front. `extra` is what a browser that does not remove it has too much, in samples, so voice.js can tell (LEAD is the silence in front).
 Every piece is decoded again and laid over the original: one that is off by more than 5 ms stops the build."""
 import json,os,subprocess,struct,sys,time,numpy as np
@@ -22,7 +22,7 @@ def episode(u,W,R):
     out=[]; blob=b''; off=[]
     for s,e in zip(cut,cut[1:]+[T]):
         a=raw[round(s*SR):round(e*SR)]; f=V+'.mp3'
-        subprocess.run(FF+['-f','s16le','-ar',str(SR),'-ac','1','-i','-','-c:a','libmp3lame','-q:a','8','-map_metadata','-1','-id3v2_version','0',f],input=a.tobytes(),check=True); m=open(f,'rb').read()
+        subprocess.run(FF+['-f','s16le','-ar',str(SR),'-ac','1','-i','-','-c:a','libmp3lame','-q:a','8.7','-map_metadata','-1','-id3v2_version','0',f],input=a.tobytes(),check=True); m=open(f,'rb').read()
         i=m.index(b'Xing',0,200); assert struct.unpack('>I',m[i+4:i+8])[0]&1; total=struct.unpack('>I',m[i+8:i+12])[0]*576
         d=np.frombuffer(subprocess.run(FF+['-i',f,'-f','s16le','pipe:1'],capture_output=True,check=True).stdout,np.int16); assert 0<=len(d)-len(a)<576,(u,s,len(d),len(a))
         L=[(a[z:z+SR*8].astype(np.float32),d[z:z+SR*8].astype(np.float32)) for z in (0,len(a)//2,max(0,len(a)-SR*8))]; L=[lag(x,y) for x,y in L if x.std()>100]; assert L or a.std()<100,(u,s); off+=L # silence has no place

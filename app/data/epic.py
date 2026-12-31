@@ -1,6 +1,6 @@
 """What every step shares: where things are, the order of the parts, which paintings an episode has, reading releases, and the pack format.
 EPIC: the repository, as standard the one this file is in. WORK: a folder for downloads and half-finished pieces; every step goes on where it stopped."""
-import json,os,sys,struct,io,subprocess,tarfile,time,zipfile,zlib
+import json,os,sys,struct,io,shutil,subprocess,tarfile,time,zipfile,zlib
 HERE=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(os.environ.get('EPIC') or HERE+'/../..')+'/'; W=os.path.abspath(os.environ.get('WORK') or R+'out/app-work')+'/'
 B='https://github.com/Arjun2908/bible-epic/releases/download/'
 sys.path.insert(0,R+'pipeline')
@@ -13,6 +13,7 @@ def bible():
         with tarfile.open(R+'pipeline/bsb_source_48a9feb.tar.xz') as z: z.extractall(R+'bsb/src1',filter='data')
     subprocess.run([sys.executable,R+'pipeline/bsb.py','build'],check=True)
 P=json.load(open(R+'compile/parts.json')); P=[p for p in P if p['cut']=='story']+[p for p in P if p['cut']!='story']
+FREE={u for p in P if p['cut']!='story' and p['n']>11 for u in p['units']} # painted by the free painter: their pictures are on the branches paint/* and studio/out, not in a media.zip
 E={}
 def ep(u):
     if u not in E: E[u]=json.load(open(R+f'episodes/{u}/episode.json',encoding='utf-8'))
@@ -54,6 +55,12 @@ class Zip:
         i=s.names[name]; d=s.f.get(i.header_offset,min(i.compress_size+400,s.f.n-i.header_offset)); n,x=struct.unpack('<HH',d[26:30]); a=30+n+x; d=d[a:a+i.compress_size]
         if len(d)<i.compress_size: d=s.f.get(i.header_offset+a,i.compress_size)
         d=d if i.compress_type==0 else zlib.decompress(d,-15); assert zlib.crc32(d)==i.CRC,(s.f.path,name); return d
+def freepics(u):
+    """the pictures of such an episode, the newest of each, as pipeline/collect_paint.py gathers them. Returns their folder"""
+    d=f'{R}out/{u}/stills/'
+    if not os.path.exists(d+'.all'):
+        g=W+'paint/'+u; r=subprocess.run([sys.executable,R+'pipeline/collect_paint.py',u,'https://github.com/Arjun2908/bible-epic'],env={**os.environ,'PAINT_GIT':g},capture_output=True,text=True); assert not r.returncode,(u,r.stderr[-600:]); shutil.rmtree(g,ignore_errors=True); open(d+'.all','w').close(); print(r.stdout.strip()[:120],flush=True)
+    return d
 Z={}
 def media(path):
     if path not in Z:

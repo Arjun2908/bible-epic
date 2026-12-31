@@ -14,6 +14,7 @@ JN=[i for i,x in enumerate(PE) if x[0]=='josephn'][0]
 def who(k,u): return JN if k=='JOSEPH' and u.startswith('s08') else K2.get(k)
 FN={'daniel':['DAN'],'jeremiah':['JEREM','JPO','JCO','PJ','PHJ'],'ezekiel':['EZEK'],'elijah':['ELIJAH'],'elisha':['ELISHA']}
 X=table('phrases'); describe.NAMES.update(X['names']); describe.PHRASES.update(X['phrases'])
+REPAINT={u:q for u,q in json.load(open(R+'pipeline/repaint.json',encoding='utf-8')).items() if u in epic.FREE}
 SEEN={(x['unit'],x['tile']):x['text'] for x in table('descriptions')} # written by looking at the painting; they go before the rules
 def desc(s,e):
     if 'spoken' not in e: e['spoken']=' '.join(x['text'] for b in e['beats'] for x in b['segs'])
@@ -31,6 +32,9 @@ def make():
         for ui,u in enumerate(p['units']):
             e=json.load(open(f'episodes/{u}/episode.json')); t=json.load(open(f'episodes/{u}/narr/timeline.json')); fi=tiles(u); N=len(fi); st={s['id']:s for s in e['stills']}; ru={r['id']:r for r in e.get('reuse',[])}
             m=re.match(r'^(.*?) \((.*)\)$',tit[ui]); name,ref=(m[1],m[2]) if m else (tit[ui],'')
+            for x,q in REPAINT.get(u,{}).items(): # what was painted again was painted from other words
+                x,_,n=x.partition('~'); n=int(n or 2); y=st.get(x)
+                if y and q and n>=y.get('again',0): y['prompt'],y['again']=q,n
             tl=[None]*N
             for a,k in fi.items():
                 s=st.get(a); r=ru.get(a)
