@@ -35,6 +35,7 @@ def text(p):
     for _ in range(5): p = re.sub(r'\{(\w+)\}', lambda m: e['blocks'].get(m[1]) or (e['characters'][m[1]]['desc'] if m[1] in e['characters'] else m[0]), p)
     assert not re.search(r'\{\w+\}', p), p
     for a, b in PLACES: p = re.sub(a, b, p)
+    p = re.sub(r'\b(long|strong), ((slightly|strongly) )?(hooked|curved|bent) nose', 'narrow, slightly curved nose of natural size', p)      # Paul got a clown's nose twice
     if re.search(r'papyrus|scroll|\bwrit|letter|scribe|inkpot|dictat', p): p = re.sub(r'\b((thin|short|small|split|old),? )*reed\b(?! (mat|flute|basket|bed|roof|hut|pipe))', 'thin, straight, plain wooden stick', p)      # a reed became a goose feather
     st = re.sub(r':? ?where people are described[^.]*\.', '.', e['style'])
     return plain(p + dressed(raw + ' ' + p) + ' ' + st)
