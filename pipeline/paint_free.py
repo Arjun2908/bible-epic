@@ -25,7 +25,7 @@ def dressed(p):
     one = re.search(r'\bOne (young |old )?(man|woman|boy|girl)\b', p)
     if one: return f" {'She' if one[2] in ('woman', 'girl') else 'He'} is alone in the picture, fully dressed in {'a long, simple tunic and a mantle of plain wool or linen' if not close else 'plain wool or linen'}."
     return f' Only these are in the picture, fully dressed in {CLOTHES}.'
-PLACES = [(r'\bin Jerusalem\b', ''), (r'\bJerusalem\b', 'the small, old, walled hill town'), (r'\b(an?|the) (tall, |shut, |tall |shut |great |old )*city gate\b', 'a plain, square gateway in a thick wall of rough stones'), (r'\bopen window\b', 'small, square opening in the thick wall'),
+PLACES = [(r'(?<!saucer )\b((small|clay|oil|single|little|bronze|flat|open),? )*lamp(s?)\b', r'small, flat, open clay saucer lamp\3'), (r'\bin Jerusalem\b', ''), (r'\bJerusalem\b', 'the small, old, walled hill town'), (r'\b(an?|the) (tall, |shut, |tall |shut |great |old )*city gate\b', 'a plain, square gateway in a thick wall of rough stones'), (r'\bopen window\b', 'small, square opening in the thick wall'),
     (r'\bwindow\b', 'small, square opening in the wall'), (r'\bwindows\b', 'small, square openings in the walls'), (r'\bwooden harp\b', 'wooden lyre with two curved arms'), (r'\bharp\b', 'small lyre with two curved arms')]      # these words bring modern skylines, pointed arches, panes of glass and concert harps
 def text(p):
     raw = p; p = re.sub(r'\bNo people\b[^.]*\.', 'The place is empty and silent.', p)      # it paints what is named, even after "no"
