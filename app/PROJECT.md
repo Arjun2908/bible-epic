@@ -13,7 +13,7 @@ The whole Bible is one painting, and you are inside it. Every agent reads this f
 ## The release we are building
 | Part | What the user gets | State (27 Dec 2026) |
 |---|---|---|
-| Canvas | All 19,989 paintings, people, echoes, find, together | built; faster, lighter, usable without sight or touch |
+| Canvas | All 22,063 paintings, people, echoes, find, together | built; faster, lighter, usable without sight or touch |
 | Movie mode | From any moment, the finished film fills the screen; leave and you are at the same moment | built; checked in the iPhone simulator |
 | The land | The story on a painted map, and where each person's life happened | built and reviewed |
 | Words | The printed Berean Standard Bible, letter for letter, on every screen | built. In 21 passages the voice and the films leave words out or say a wrong word; Arjun decided on 27 Dec 2026 to leave the films as they are |
