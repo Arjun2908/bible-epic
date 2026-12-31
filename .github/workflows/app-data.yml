@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       parts: {description: "all, or part numbers like 0,36 (then without the final step)", default: "all"}
-      expect: {description: "what may differ this time, e.g. words voice (after new voices); the new table goes to the branch data/table", default: ""}
+      expect: {description: "what may differ this time, e.g. words voice (after new voices) or more (after new episodes); the new table goes to the branch data/table", default: ""}
       fresh: {description: "download everything again instead of using the cache", type: boolean, default: false}
   push:
     branches: ['app/data-**']

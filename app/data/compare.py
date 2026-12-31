@@ -6,6 +6,7 @@ tables/full.json is the summary of the full edition with the printed words and t
 Must be equal: every word with its time, every shot, every description, the number and order of the paintings, the voice pieces with start and length, people, echoes, scenes, the text for find.
 Must look equal: every painting, as nine shades of grey (a painting in another place, or another picture, shows), the canvas blocks, faces, echoes.
 EXPECT="words voice" in the environment: new voices were recorded on purpose, so the times of the words and the voice pieces may differ. The words themselves are still compared, by the text for find.
+EXPECT="more": episodes and people were added on purpose. Every episode of the old table must still be there in the old order and the same, but for the numbers of the people in `tiles`; what is counted over all episodes may differ.
 Reported only: sizes and whether the bytes are the same."""
 import json,sys,os,io,hashlib,base64,subprocess,numpy as np
 from multiprocessing import Pool
@@ -44,7 +45,10 @@ def write(S): # one episode per line
 def off(a,b): a,b=(np.frombuffer(base64.b64decode(x),np.uint8).astype(int) for x in (a,b)); return abs(a-b) if len(a)==len(b) else np.array([999])
 def main():
     if sys.argv[1]=='summary': write(summary(sys.argv[2])); return
-    N,O=(summary(x) if os.path.isdir(x) else json.load(open(x)) for x in sys.argv[1:3]); N=json.loads(json.dumps(N)); O=json.loads(json.dumps(O)); bad=[]; worst=[]
+    N,O=(summary(x) if os.path.isdir(x) else json.load(open(x)) for x in sys.argv[1:3]); N=json.loads(json.dumps(N)); O=json.loads(json.dumps(O)); bad=[]; worst=[]; W=os.environ.get('EXPECT','').split()
+    if 'more' in W: W+=['tiles']; old={e['id'] for e in O['episodes']}; print('new episodes:',*(e['id'] for e in N['episodes'] if e['id'] not in old)); N['episodes']=[e for e in N['episodes'] if e['id'] in old]; O['shared']={k:v for k,v in O['shared'].items() if k in ('echoes',) }; O['looks']={k:v for k,v in O['looks'].items() if k=='echoes'}
+    if 'more' in W: # places are counted over the whole canvas, so they moved
+        for S in (N,O): S['shared']['echoes']=[[e[0]]+[x[:2] for x in e[1:]] for e in S['shared']['echoes']]
     def same(what,a,b):
         if a!=b: bad.append(what)
         return a==b
@@ -56,7 +60,7 @@ def main():
     same('scenes',[{k:v for k,v in s.items() if k!='look'} for s in N['scenes']],[{k:v for k,v in s.items() if k!='look'} for s in O['scenes']]); [like('scene '+a['id'],a['look'],b['look']) for a,b in zip(N['scenes'],O['scenes'])]
     same('the list of episodes',[e['id'] for e in N['episodes']],[e['id'] for e in O['episodes']]); eq=n=0
     for a,b in zip(N['episodes'],O['episodes']):
-        both=[k for k in b if k in a and k not in os.environ.get('EXPECT','').split()]; [same(f"{b['id']}: {k}",a[k],b[k]) for k in both if k in ('name','n','s','words','shots','tiles','verses','spoken','voice','blocks')]; like(b['id']+' canvas',a['block'],b['block'])
+        both=[k for k in b if k in a and k not in W]; [same(f"{b['id']}: {k}",a[k],b[k]) for k in both if k in ('name','n','s','words','shots','tiles','verses','spoken','voice','blocks')]; like(b['id']+' canvas',a['block'],b['block'])
         if 'voice' in b and 'voice' not in a and 'small' not in sys.argv: bad.append(b['id']+': no voice and no sharp paintings')
         if 'voice' in a and 'voice' in b:
             d=off(a['paintings'],b['paintings']); worst.append((int(d.max()),b['id'])); n+=1; eq+=a['bytes']==b['bytes']; [bad.append(f"{b['id']} painting {k} looks different ({int(d[k*9:k*9+9].max())} of 255)") for k in range(len(d)//9) if d[k*9:k*9+9].max()>NEAR]
