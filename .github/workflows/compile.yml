@@ -30,7 +30,8 @@ jobs:
           python -c "import json;print(json.load(open('out/part/part.json'))['description'])" > /tmp/notes.txt
           T=$(python -c "import json;p=json.load(open('out/part/part.json'));print(p['title'],'('+p['passage']+')')")
           gh release view "$PART" >/dev/null 2>&1 && gh release edit "$PART" --title "$T" --notes-file /tmp/notes.txt || gh release create "$PART" --title "$T" --notes-file /tmp/notes.txt
-          gh release upload "$PART" "out/part/$PART.mp4" --clobber
+          ffmpeg -y -v error -i "out/part/$PART.mp4" -map 0:v -map 0:a -map_chapters 0 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "out/part/$PART-light.mp4"; ls -l out/part/*.mp4      # the copy that is kept on a phone
+          gh release upload "$PART" "out/part/$PART.mp4" "out/part/$PART-light.mp4" --clobber
       - name: Check frames
         run: |
           python - <<'PY'
@@ -46,5 +47,5 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p compile/done && cp /tmp/part.json "compile/done/$PART.json" && cp /tmp/joins.jpg "compile/done/$PART.jpg"
             git add --sparse compile/done && (git commit -q -m "compiled: $PART" || echo same)
-            if git push -q origin HEAD:main; then gh workflow run listen.yml --ref main -f part="$PART"; exit 0; fi; sleep $((RANDOM % 12 + 3))
+            if git push -q origin HEAD:main; then for t in 1 2 3; do gh workflow run listen.yml --ref main -f part="$PART" && exit 0; sleep 10; done; exit 0; fi; sleep $((RANDOM % 12 + 3))
           done; exit 1
