@@ -14,6 +14,7 @@ JN=[i for i,x in enumerate(PE) if x[0]=='josephn'][0]
 def who(k,u): return JN if k=='JOSEPH' and u.startswith('s08') else K2.get(k)
 FN={'daniel':['DAN'],'jeremiah':['JEREM','JPO','JCO','PJ','PHJ'],'ezekiel':['EZEK'],'elijah':['ELIJAH'],'elisha':['ELISHA']}
 X=table('phrases'); describe.NAMES.update(X['names']); describe.PHRASES.update(X['phrases'])
+NEW=table('descriptions_new') # the same for the 27 parts of December 2026, by the id of the picture
 REPAINT={u:q for u,q in json.load(open(R+'pipeline/repaint.json',encoding='utf-8')).items() if u in epic.FREE}
 SEEN={(x['unit'],x['tile']):x['text'] for x in table('descriptions')} # written by looking at the painting; they go before the rules
 def desc(s,e):
@@ -47,7 +48,7 @@ def make():
                         if s2: q=set(re.findall(r'\{([A-Z0-9_]+)\}',s2['prompt']))|set(s2.get('refs',[])); w=sorted({who(x,su) for x in q}-{None}); d=desc(s2,e2)
                     elif r.get('file'):
                         f=(r['file'].split('/')[-1]+' '+r.get('note','')).upper(); w=sorted({i for i,x in enumerate(PE) if x[0] in FN and any(z in f for z in FN[x[0]])}); d='A portrait of '+' and '.join(PE[i][1] for i in w)+', set before another painting.' if w else ''
-                d=SEEN.get((u,k)) or d; tl[k]=[d,'TID'.find(tg) if tg in 'TID' else 1,w]; tags[tl[k][1]]+=1
+                d=SEEN.get((u,k)) or NEW.get(u,{}).get(a) or d; tl[k]=[d,'TID'.find(tg) if tg in 'TID' else 1,w]; tags[tl[k][1]]+=1
                 for x in w: thr[x].append(gt+k)
             sh=[[round(x['t0'],2),round(x['t1'],2),fi[x['art']]] for x in e['shots'] if x['art']!='END']; bs=[]
             for b,x in zip(e['beats'],t['beats']):
