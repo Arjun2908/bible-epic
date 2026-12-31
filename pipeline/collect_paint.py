@@ -14,5 +14,10 @@ if subprocess.run(['git', '-C', G, 'fetch', '-q', '--depth', '1', URL, '+refs/he
         if f.startswith(f'paint/{U}/') and f.endswith('.jpg'): i, _, n = f[:-4].split('/')[-1].partition('~'); best[i] = max(best.get(i, (0,)), (int(n or 1), 'refs/mac', f))
 need = [s['id'] for s in json.load(open(f'{ROOT}/episodes/{U}/episode.json', encoding='utf-8'))['stills'] if s['tag'] != 'REF']; miss = [i for i in need if i not in best]; assert not miss, ('not painted yet', miss)
 D = f'{ROOT}/out/{U}/stills'; os.makedirs(D, exist_ok=True)
-for i in need: open(f'{D}/{i}_t1.jpg', 'wb').write(g('show', f'{best[i][1]}:{best[i][2]}'))
-print(U, len(need), 'pictures, painted again:', *(best[i][2][:-4] for i in need if best[i][0] > 1))
+from heal import heal
+healed = 0
+for i in need:
+    data = g('show', f'{best[i][1]}:{best[i][2]}')
+    if best[i][:2] == (1, 'refs/mac'): data, h = heal(data); healed += h      # one white fleck in the Mac's first pictures
+    open(f'{D}/{i}_t1.jpg', 'wb').write(data)
+print(U, len(need), 'pictures,', healed, 'healed, painted again:', *(best[i][2][:-4] for i in need if best[i][0] > 1))
