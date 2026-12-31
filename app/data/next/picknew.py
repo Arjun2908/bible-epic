@@ -19,7 +19,7 @@ def one(u):
     out.sort(reverse=True); return u,out[:8],ppl
 if __name__=='__main__':
     from multiprocessing import Pool
-    us=[u for u in D if os.path.exists(f'foc/{u}.json')]; print(set(D)-set(us))
+    ch=json.load(open('choosenew.json')) if os.path.exists('choosenew.json') else {}; us=[u for u in D if os.path.exists(f'foc/{u}.json') and u not in ch]; print(set(D)-set(us))
     with Pool(2) as p: R=p.map(one,us)
     for u,o,pp in R:
         for q in pp: P[q[0]].append(q[1:])
@@ -36,7 +36,7 @@ if __name__=='__main__':
             X=j%2*(8*122+10); Y=j//2*280; d.text((X+2,Y+1),n,fill='white')
             for m,(u,k,x) in enumerate(l): S.paste(cut(u,k,x),(X+m*122,Y+14)); d.text((X+m*122+30,Y+1),str(k),fill='yellow')
         S.save(f'cov{i//12}.jpg',quality=88)
-    pr=[(k,sorted(v,reverse=True)[:14]) for k,v in P.items() if k in('esther','mordecai','ezra','nehemiah')]
+    pr=[(k,sorted(v,reverse=True)[:14]) for k,v in P.items() if k in('esther','mordecai','ezra','nehemiah')] or [('none',[])]
     S=Image.new('RGB',(14*122,280*len(pr))); d=ImageDraw.Draw(S)
     for j,(n,l) in enumerate(pr):
         d.text((2,j*280+1),n,fill='white')
