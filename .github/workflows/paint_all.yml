@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 355
     name: "${{ matrix.j.u }} ${{ matrix.j.ids }}"
-    strategy: {fail-fast: false, max-parallel: 17, matrix: {j: "${{ fromJSON(needs.plan.outputs.k) }}"}}      # three machines stay free for films and repaints
+    strategy: {fail-fast: false, max-parallel: 19, matrix: {j: "${{ fromJSON(needs.plan.outputs.k) }}"}}      # one machine stays free to publish films; the films and repaints are made on the Mac
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: "/pipeline/paint_free.py\n/pipeline/repaint.json\n/episodes/${{ matrix.j.u }}/", sparse-checkout-cone-mode: false}
