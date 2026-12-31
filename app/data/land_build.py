@@ -23,6 +23,8 @@ def text(r): b,c,v=r; return BSB.get(b,{}).get(str(c),{}).get(str(v))
 def say(r): return f'{r[0]} {r[1]}:{r[2]}'
 FULL=dict(GEN='Genesis',EXO='Exodus',LEV='Leviticus',NUM='Numbers',DEU='Deuteronomy',JOS='Joshua',JDG='Judges',RUT='Ruth',EZR='Ezra',NEH='Nehemiah',EST='Esther',JOB='Job',PSA='Psalm',PRO='Proverbs',ISA='Isaiah',JER='Jeremiah',LAM='Lamentations',EZK='Ezekiel',DAN='Daniel',HOS='Hosea',JOL='Joel',AMO='Amos',OBA='Obadiah',JON='Jonah',MIC='Micah',NAM='Nahum',HAB='Habakkuk',ZEP='Zephaniah',MAL='Malachi',MAT='Matthew',MRK='Mark',LUK='Luke',JHN='John',ACT='Acts',ROM='Romans',EPH='Ephesians',PHP='Philippians',HEB='Hebrews',JAS='James',REV='Revelation')
 FULL.update({'1SA':'1 Samuel','2SA':'2 Samuel','1KI':'1 Kings','2KI':'2 Kings','1CH':'1 Chronicles','2CH':'2 Chronicles','1CO':'1 Corinthians','1TH':'1 Thessalonians','1PE':'1 Peter','1JN':'1 John'})
+for k,v in dict(HAG='Haggai',ZEC='Zechariah',MAL='Malachi',ECC='Ecclesiastes',SNG='Song of Songs',ROM='Romans',GAL='Galatians',EPH='Ephesians',PHP='Philippians',COL='Colossians',PHM='Philemon',TIT='Titus',HEB='Hebrews',JAS='James',JUD='Jude').items(): FULL.setdefault(k,v)
+FULL.update({'2CO':'2 Corinthians','2TH':'2 Thessalonians','1TI':'1 Timothy','2TI':'2 Timothy','2PE':'2 Peter','2JN':'2 John','3JN':'3 John'})
 def pretty(r): return f'{FULL[r[0]]} {r[1]}:{r[2]}'
 # --- places
 PL={}
